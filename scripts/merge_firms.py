@@ -247,6 +247,15 @@ def apply_overrides(firms: list[dict], problems: list[str]) -> list[dict]:
                 for k in ("address", "lat", "lng", "precision", "region"):
                     if o.get(k) is not None:
                         cur[k] = o[k]
+        # Corrected pins for existing offices (from scripts/check_addresses.py), HQ included. Matched by city + country.
+        for fix in p.get("set_coords", []):
+            cur = next((o for o in f.get("offices") or [] if office_key(o) == office_key(fix)), None)
+            if cur is None:
+                problems.append(f"override set_coords: {f['name']} has no office in {fix.get('city')}")
+            else:
+                for k in ("lat", "lng", "address", "precision"):
+                    if k in fix:
+                        cur[k] = fix[k]
         if "hq_city" in p:
             target = office_key({"city": p["hq_city"]})[0]
             if not any(office_key(o)[0] == target for o in f.get("offices") or []):
@@ -255,6 +264,12 @@ def apply_overrides(firms: list[dict], problems: list[str]) -> list[dict]:
                 for o in f["offices"]:
                     o["is_hq"] = office_key(o)[0] == target
                 f["hq_city"] = p["hq_city"]
+                # The removal above skips the HQ; now the HQ has moved, drop the old HQ city if the patch asked to
+                # (but not a city this patch re-added, the remove-then-add way of replacing an office).
+                re_added = {office_key(o)[0] for o in p.get("add_offices", [])}
+                still = drop_cities - re_added
+                if still:
+                    f["offices"] = [o for o in f["offices"] if o.get("is_hq") or office_key(o)[0] not in still]
     for d in review_drops + ov.get("drop", []):
         f = find(d["name"], d.get("website"))
         if f is not None:
@@ -267,8 +282,8 @@ REVIEW_SET_KEYS = {"website", "aum_usd_bn", "aum_note", "employees", "founded", 
 
 
 def load_review(problems: list[str]) -> tuple[list[dict], list[dict]]:
-    """Read data/review/*.jsonl: {"name","website","action":"update"|"drop","set","add_offices","add_aliases",
-    "hq_city","reason","sources"}. Returns (patches, drops) in the shape apply_overrides uses."""
+    """Read data/review/*.jsonl: {"name","website","action":"update"|"drop","set","add_offices","remove_offices",
+    "set_coords","add_aliases","hq_city","reason","sources"}. Returns (patches, drops) in the shape apply_overrides uses."""
     patches, drops = [], []
     for path in sorted((ROOT / "data" / "review").glob("*.jsonl")):
         for i, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
@@ -288,7 +303,8 @@ def load_review(problems: list[str]) -> tuple[list[dict], list[dict]]:
             bad = set(r.get("set", {})) - REVIEW_SET_KEYS
             if bad:
                 problems.append(f"review {path.name}:{i} ignoring unsupported set keys {sorted(bad)}")
-            p = {k: r[k] for k in ("name", "website", "add_offices", "add_aliases", "hq_city", "sources") if k in r}
+            keys = ("name", "website", "add_offices", "remove_offices", "set_coords", "add_aliases", "hq_city", "sources")
+            p = {k: r[k] for k in keys if k in r}
             p["set"] = {k: v for k, v in r.get("set", {}).items() if k in REVIEW_SET_KEYS}
             patches.append(p)
     return patches, drops

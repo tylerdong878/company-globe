@@ -1,6 +1,6 @@
 """Flag offices more than 40 km from their city's centre (catches wrong-city geocodes).
 
-City centres come from Nominatim (1 req/s, generic User-Agent) and are cached in data/city_centres.json.
+City centres come from Photon (komoot, OpenStreetMap data; 1 req/s, generic User-Agent) and are cached in data/city_centres.json.
 Usage: python scripts/check_coords.py [data/quant_firms.json]
 """
 import json, math, time, urllib.request, urllib.parse, os, sys
@@ -15,21 +15,32 @@ def km(a,b):
 REG={'US','CA','AU'}
 def key(o): return f"{o['city']}|{(o.get('region') or '') if o['country_code'] in REG else ''}|{o['country_code']}"
 cities=sorted({key(o) for r in firms for o in r['offices']})
+# Photon files some territories under their sovereign state.
+ALT_CC = {"HK": {"CN"}, "MO": {"CN"}, "PR": {"US"}}
+
+
+def photon_city(c, rg, cc):
+    """City centre from Photon (komoot's OpenStreetMap geocoder); None if nothing in the right country."""
+    q = ", ".join(x for x in (c, rg) if x)
+    url = "https://photon.komoot.io/api/?" + urllib.parse.urlencode({"q": q, "limit": 5, "lang": "en"})
+    req = urllib.request.Request(url, headers={"User-Agent": "company-globe-research/0.1"})
+    feats = json.load(urllib.request.urlopen(req, timeout=20)).get("features") or []
+    ok = {cc} | ALT_CC.get(cc, set())
+    in_cc = [f for f in feats if (f["properties"].get("countrycode") or "").upper() in ok]
+    places = [f for f in in_cc if f["properties"].get("osm_key") in ("place", "boundary")]
+    hit = (places or in_cc or [None])[0]
+    if not hit:
+        return None
+    lng, lat = hit["geometry"]["coordinates"]
+    return [float(lat), float(lng)]
 for k in cities:
     c,rg,cc=k.split('|')
     if k in cache: continue
-    q=urllib.parse.urlencode(dict({'city':c,'countrycodes':cc.lower(),'format':'json','limit':1},**({'state':rg} if rg else {})))
     try:
-        req=urllib.request.Request('https://nominatim.openstreetmap.org/search?'+q,headers={'User-Agent':'company-globe-research/0.1'})
-        res=json.load(urllib.request.urlopen(req,timeout=20))
-        if not res:
-            q=urllib.parse.urlencode({'q':c+(', '+rg if rg else ''),'countrycodes':cc.lower(),'format':'json','limit':1})
-            req=urllib.request.Request('https://nominatim.openstreetmap.org/search?'+q,headers={'User-Agent':'company-globe-research/0.1'})
-            time.sleep(1.1); res=json.load(urllib.request.urlopen(req,timeout=20))
-        cache[k]=[float(res[0]['lat']),float(res[0]['lon'])] if res else None
-    except Exception as e:
-        cache[k]=None; print('ERR',k,e)
-    time.sleep(1.1)
+        cache[k]=photon_city(c, rg, cc)
+    except Exception as e:  # network trouble: leave it uncached so a rerun retries
+        print('ERR',k,e)
+    time.sleep(1.0)
 json.dump(cache,open(cache_p,'w',encoding='utf-8'),ensure_ascii=False)
 print('unresolved',[k for k,v in cache.items() if v is None])
 for r in firms:

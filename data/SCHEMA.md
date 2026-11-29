@@ -91,10 +91,16 @@ same record as its HQ — e.g. Optiver's Chicago office goes in Optiver's record
 
 Corrections to firms that already exist, applied after the merge (before `overrides.json`). One object per line:
 
-- `{"name", "website", "action": "update", "set": {...}, "add_offices": [...], "add_aliases": [...], "hq_city", "reason", "sources"}`
+- `{"name", "website", "action": "update", "set": {...}, "add_offices": [...], "remove_offices": [...], "set_coords": [...], "add_aliases": [...], "hq_city", "reason", "sources"}`
 - `{"name", "website", "action": "drop", "reason", "sources"}`
 
 A record matches a firm by exact name or alias, falling back to website. Allowed `set` keys: `website`, `aum_usd_bn`,
 `aum_note`, `employees`, `founded`, `confidence`, `description`, `category`, `tags`, `native_name`. Offices in
 `add_offices` are appended, or upgrade an existing office in the same city when they're more precise. They never
 become the HQ; use `hq_city` to move it.
+
+- `remove_offices` lists city names to drop. It skips the HQ unless the same record moves the HQ with `hq_city`.
+  A city that is removed and re-added in one record is replaced, which is how to fix a non-HQ office's pin when the
+  new one isn't more precise.
+- `set_coords` overwrites `lat`, `lng` and optionally `address` / `precision` of an existing office, HQ included,
+  matched by `city` + `country_code` (`scripts/check_addresses.py` finds candidates).

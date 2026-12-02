@@ -285,7 +285,9 @@ def load_review(problems: list[str]) -> tuple[list[dict], list[dict]]:
     """Read data/review/*.jsonl: {"name","website","action":"update"|"drop","set","add_offices","remove_offices",
     "set_coords","add_aliases","hq_city","reason","sources"}. Returns (patches, drops) in the shape apply_overrides uses."""
     patches, drops = [], []
-    for path in sorted((ROOT / "data" / "review").glob("*.jsonl")):
+    # Natural order (w3 before w10), so a later round's records can refer to offices an earlier round added.
+    natural = lambda p: [int(t) if t.isdigit() else t for t in re.split(r"(\d+)", p.name)]
+    for path in sorted((ROOT / "data" / "review").glob("*.jsonl"), key=natural):
         for i, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
             if not line.strip():
                 continue
@@ -308,6 +310,19 @@ def load_review(problems: list[str]) -> tuple[list[dict], list[dict]]:
             p["set"] = {k: v for k, v in r.get("set", {}).items() if k in REVIEW_SET_KEYS}
             patches.append(p)
     return patches, drops
+
+
+def aum_basis(rec: dict) -> str | None:
+    """How aum_usd_bn was measured, read from aum_note: "regulatory" (SEC Form ADV regulatory AUM, which is gross and
+    inflated by leverage), "band_floor" (bottom of a China AMAC size band) or "reported" (a firm or press figure)."""
+    if rec.get("aum_usd_bn") is None:
+        return None
+    n = (rec.get("aum_note") or "").lower()
+    if "amac" in n or "band" in n:
+        return "band_floor"
+    if "regulatory" in n or "5f" in n or "raum" in n or ("adv" in n and "gross" in n):
+        return "regulatory"
+    return "reported"
 
 
 def slug(name: str) -> str:
@@ -346,10 +361,17 @@ def main() -> None:
 
     firms = apply_overrides(list(by_key.values()), problems)
     firms.sort(key=lambda r: r["name"].lower())
+    short_names = {k: v for k, v in json.loads((ROOT / "data" / "short_names.json").read_text(encoding="utf-8")).items()
+                   if not k.startswith("_")}
+    for name in sorted(set(short_names) - {r["name"] for r in firms}):
+        problems.append(f"short_names.json: no firm named {name!r}")
     used_ids: set[str] = set()
     for rec in firms:
         fix_hq(rec)
         validate(rec, problems)
+        rec["aum_basis"] = aum_basis(rec)
+        if rec["name"] in short_names:
+            rec["short_name"] = short_names[rec["name"]]
         base = slug(rec["name"])
         fid, i = base, 2
         while fid in used_ids:

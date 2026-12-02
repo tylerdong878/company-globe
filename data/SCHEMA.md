@@ -87,6 +87,16 @@ same record as its HQ — e.g. Optiver's Chicago office goes in Optiver's record
 - `sources`: 1–4 URLs actually used (firm contact/careers/locations page preferred; also news, LinkedIn, regulator filings).
 - `confidence`: `high` (verified on firm site or multiple sources), `medium` (one secondary source), `low` (unverified / inferred).
 
+### Fields the merge adds
+
+`scripts/merge_firms.py` writes these into `quant_firms.json`; research records don't set them.
+
+- `id`: URL-safe slug of the name, unique.
+- `aum_basis`: how `aum_usd_bn` was measured, read from `aum_note`: `regulatory` (SEC Form ADV regulatory AUM, gross),
+  `band_floor` (bottom of an AMAC size band) or `reported`. `null` when there's no AUM.
+- `short_name`: curated map label from `data/short_names.json`, only for names the app can't shorten well itself.
+- `segments`: which raw files the record came from.
+
 ## Review records (`data/review/*.jsonl`)
 
 Corrections to firms that already exist, applied after the merge (before `overrides.json`). One object per line:

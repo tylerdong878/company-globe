@@ -1,0 +1,21 @@
+{
+  "_about": "Short map labels for firms whose name doesn't shorten well automatically (scripts/merge_firms.py copies these into short_name). Keys are exact firm names.",
+  "Allianz Global Investors Systematic Equity": "AllianzGI Systematic",
+  "Capital Fund Management": "CFM",
+  "Capstone Investment Advisors": "Capstone",
+  "Chicago Trading Company": "CTC",
+  "Citadel Securities": "Citadel Securities",
+  "Connor, Clark & Lunn Investment Management": "CC&L",
+  "Cubist Systematic Strategies": "Cubist",
+  "D. E. Shaw & Co.": "D. E. Shaw",
+  "Dimensional Fund Advisors": "Dimensional",
+  "Hudson River Trading": "HRT",
+  "Los Angeles Capital Management": "LACM",
+  "Millburn Ridgefield Corporation": "Millburn",
+  "PGIM Quantitative Solutions": "PGIM Quant",
+  "Qube Research & Technologies": "QRT",
+  "Robeco Quantitative Investing": "Robeco QI",
+  "Schonfeld Strategic Advisors": "Schonfeld",
+  "Susquehanna International Group": "SIG",
+  "Virtu Financial": "Virtu"
+}

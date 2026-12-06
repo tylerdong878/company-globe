@@ -9,6 +9,8 @@
     {"name": "Liquid Capital", "reason": "uk-ireland agent: London books moved into Mako in 2022; the APAC business is the separate Liquid Capital Group record"}
   ],
   "merge": [
+    {"into": {"name": "Dolat Capital"}, "from": {"name": "Dolat Algotech"}, "set": {"website": "https://www.dolatcapital.com"}, "reason": "round 6: same group; the Dolat Capital record already carried Dolat Algotech as an alias and the group site covers both"},
+    {"into": {"name": "Axiomquant Investment"}, "from": {"name": "AXQ Capital"}, "set": {"website": "https://www.axqcap.cn/"}, "reason": "round 6: same AXQ brand (axqcap.cn / axqcap.com); the Beijing manager lists a New York office and the Jersey City entity lists Beijing/Shanghai research teams"},
     {"into": {"name": "Gotham Asset Management", "website": "https://www.gothamfunds.com"},
      "from": {"name": "Gotham Asset Management", "website": "https://www.gothamassetmanagement.com"},
      "set": {"website": "https://www.gothamfunds.com"}, "reason": "same firm; both domains serve the Gotham site"},
@@ -98,14 +100,11 @@
         "lat": 40.7128, "lng": -74.006, "precision": "city", "is_hq": false},
        {"city": "Beijing", "region": null, "country": "China", "country_code": "CN", "address": null,
         "lat": 39.9042, "lng": 116.4074, "precision": "city", "is_hq": false}]},
-    {
-      "name": "WizardQuant",
-      "reason": "china agent found the SFC-licensed HK entity after writing the record (SFC CE BHF430)",
-      "add_offices": [
-        {"city": "Hong Kong", "region": null, "country": "Hong Kong", "country_code": "HK",
-         "address": "1604-05 Prudential Tower, 21 Canton Road, Tsim Sha Tsui, Kowloon",
-         "lat": 22.2967, "lng": 114.1690, "precision": "address", "is_hq": false}
-      ]
-    }
+    {"name": "WizardQuant", "reason": "china agent found the SFC-licensed HK entity after writing the record (SFC CE BHF430); pin re-checked in round 6",
+     "add_offices": [
+       {"city": "Hong Kong", "region": null, "country": "Hong Kong", "country_code": "HK", "address": "1604-05 Prudential Tower, 21 Canton Road, Tsim Sha Tsui, Kowloon", "lat": 22.2987, "lng": 114.1679, "precision": "address", "is_hq": false}]},
+    {"name": "Caladan", "reason": "round 7: AlphaLab Capital is Caladan's former name (named in a 2024 r/quant crypto thread)", "add_aliases": ["AlphaLab Capital", "Alpha Labs Capital"]},
+    {"name": "WorldQuant", "reason": "round 7: WorldQuant Millennium Advisors (WMA) is the WorldQuant-Millennium joint venture, with no separate registration or offices (Hedgeweek, Jul 2026)", "add_aliases": ["WorldQuant Millennium Advisors", "WMA"]},
+    {"name": "WizardQuant", "reason": "round 10: 珠海宽德 is WizardQuant's Zhuhai entity (its own nowcoder company page, id 1240)", "add_aliases": ["珠海宽德"]}
   ]
 }

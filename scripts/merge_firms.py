@@ -1,10 +1,11 @@
-"""Merge data/raw/*.jsonl into data/quant_firms.json (+ CSV of offices), deduplicating firms.
+"""Merge a vertical's raw/*.jsonl into its firm file (+ CSV of offices), deduplicating firms. The quant vertical is
+data/raw -> data/quant_firms.json; `--vertical ai` is data/ai/raw -> data/ai/ai_firms.json (see scripts/verticals.py).
 
 Dedup key: website domain when present, else normalized name. Records that collide are merged:
 offices are unioned (by city+country, keeping the higher-precision entry), aliases/tags/sources unioned,
 scalar fields taken from the higher-confidence record.
 
-Usage: python scripts/merge_firms.py [--report]
+Usage: python scripts/merge_firms.py [--vertical quant|ai] [--report]
 """
 from __future__ import annotations
 
@@ -16,12 +17,21 @@ import unicodedata
 from pathlib import Path
 from urllib.parse import urlparse
 
-ROOT = Path(__file__).resolve().parent.parent
-RAW = ROOT / "data" / "raw"
-OUT_JSON = ROOT / "data" / "quant_firms.json"
-OUT_CSV = ROOT / "data" / "quant_offices.csv"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from verticals import VERTICALS, pick  # noqa: E402
 
-CATEGORIES = {"quant_hedge_fund", "multi_strategy", "prop_trading", "cta", "quant_asset_manager", "crypto_quant"}
+ROOT = Path(__file__).resolve().parent.parent
+VERTICAL, V = pick()
+RAW = V["raw"]
+OUT_JSON = V["firms_path"]
+OUT_CSV = V["offices_path"]
+
+CATEGORIES = set(V["categories"])
+# One name per city, so the map doesn't show two clusters for the same place (applied after all corrections).
+CITY_NAMES = {"Bangalore": "Bengaluru", "Kraków": "Krakow", "Gurgaon": "Gurugram", "Bombay": "Mumbai",
+              "New York City": "New York", "NYC": "New York", "Washington, D.C.": "Washington", "Washington DC": "Washington",
+              "Montréal": "Montreal", "Zürich": "Zurich", "Frankfurt am Main": "Frankfurt", "Tel Aviv-Yafo": "Tel Aviv",
+              "Taipei City": "Taipei", "Hong Kong SAR": "Hong Kong", "Kiev": "Kyiv"}
 CONF_RANK = {"high": 3, "medium": 2, "low": 1, None: 0}
 PREC_RANK = {"address": 2, "city": 1, None: 0}
 NAME_SUFFIXES = re.compile(
@@ -167,10 +177,19 @@ def fix_hq(rec: dict) -> None:
         o["is_hq"] = o is target
 
 
+def fill_hq_city(rec: dict, problems: list[str]) -> None:
+    """A record that names no HQ city takes its HQ office's city (and says so in the report)."""
+    hq = next((o for o in rec.get("offices") or [] if o.get("is_hq")), None)
+    if not rec.get("hq_city") and hq:
+        rec["hq_city"] = hq["city"]
+        rec["hq_country"] = rec.get("hq_country") or hq.get("country")
+        problems.append(f"{rec['name']}: no hq_city in the record; took its first-listed office ({hq['city']})")
+
+
 def apply_overrides(firms: list[dict], problems: list[str]) -> list[dict]:
     """Apply data/review/*.jsonl and data/overrides.json: rewrite text, patch fields/offices, drop firms.
     Targets match by exact name or alias, falling back to website (site key, so divisions stay distinct)."""
-    path = ROOT / "data" / "overrides.json"
+    path = V["overrides"]
     ov = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
     def find(name: str, website: str | None = None) -> dict | None:
@@ -264,6 +283,10 @@ def apply_overrides(firms: list[dict], problems: list[str]) -> list[dict]:
                 for o in f["offices"]:
                     o["is_hq"] = office_key(o)[0] == target
                 f["hq_city"] = p["hq_city"]
+                # The HQ country follows the new HQ office (Insilico Medicine moved from Cambridge MA to Hong Kong).
+                new_hq = next(o for o in f["offices"] if o["is_hq"])
+                if new_hq.get("country"):
+                    f["hq_country"] = new_hq["country"]
                 # The removal above skips the HQ; now the HQ has moved, drop the old HQ city if the patch asked to
                 # (but not a city this patch re-added, the remove-then-add way of replacing an office).
                 re_added = {office_key(o)[0] for o in p.get("add_offices", [])}
@@ -278,7 +301,9 @@ def apply_overrides(firms: list[dict], problems: list[str]) -> list[dict]:
 
 
 REVIEW_SET_KEYS = {"website", "aum_usd_bn", "aum_note", "employees", "founded", "confidence", "description",
-                   "category", "tags", "native_name"}
+                   "category", "tags", "native_name",
+                   # AI vertical
+                   "funding_usd_bn", "funding_note", "parent", "notable_models"}
 
 
 def load_review(problems: list[str]) -> tuple[list[dict], list[dict]]:
@@ -287,7 +312,7 @@ def load_review(problems: list[str]) -> tuple[list[dict], list[dict]]:
     patches, drops = [], []
     # Natural order (w3 before w10), so a later round's records can refer to offices an earlier round added.
     natural = lambda p: [int(t) if t.isdigit() else t for t in re.split(r"(\d+)", p.name)]
-    for path in sorted((ROOT / "data" / "review").glob("*.jsonl"), key=natural):
+    for path in sorted(V["review"].glob("*.jsonl"), key=natural):
         for i, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
             if not line.strip():
                 continue
@@ -323,6 +348,10 @@ def aum_basis(rec: dict) -> str | None:
     if "regulatory" in n or "5f" in n or "raum" in n or ("adv" in n and "gross" in n):
         return "regulatory"
     return "reported"
+
+
+# Sites whose robots.txt bars AI crawlers: their pages aren't kept as sources.
+EXCLUDED_SOURCES = ("tradermath.org", "teamblind.com")
 
 
 def slug(name: str) -> str:
@@ -361,15 +390,36 @@ def main() -> None:
 
     firms = apply_overrides(list(by_key.values()), problems)
     firms.sort(key=lambda r: r["name"].lower())
-    short_names = {k: v for k, v in json.loads((ROOT / "data" / "short_names.json").read_text(encoding="utf-8")).items()
-                   if not k.startswith("_")}
+    # Sites whose robots.txt bars AI crawlers aren't cited, even where an early round used them alongside others.
+    for rec in firms:
+        kept = [u for u in rec.get("sources", []) if not any(h in u for h in EXCLUDED_SOURCES)]
+        if len(kept) < len(rec.get("sources", [])) and not kept:
+            problems.append(f"{rec['name']}: its only sources are excluded sites; add another source")
+        rec["sources"] = kept
+    sn_path = V["short_names"]
+    short_names = {k: v for k, v in json.loads(sn_path.read_text(encoding="utf-8")).items()
+                   if not k.startswith("_")} if sn_path.exists() else {}
     for name in sorted(set(short_names) - {r["name"] for r in firms}):
         problems.append(f"short_names.json: no firm named {name!r}")
     used_ids: set[str] = set()
+    # The app's combined view loads every dataset at once, so ids must be unique across them. Quant ids came first and
+    # stay; an AI firm whose slug is taken gets a suffix. A new quant firm that collides with an AI id is reported.
+    others = {}
+    for key, v in VERTICALS.items():
+        path = ROOT / v["dir"] / v["firms"]
+        if key != VERTICAL and path.exists():
+            others[key] = {f["id"] for f in json.loads(path.read_text(encoding="utf-8"))["firms"]}
+    if VERTICAL != "quant":
+        used_ids |= others.get("quant", set())
     for rec in firms:
+        for o in rec.get("offices") or []:
+            o["city"] = CITY_NAMES.get(o.get("city"), o.get("city"))
+        rec["hq_city"] = CITY_NAMES.get(rec.get("hq_city"), rec.get("hq_city"))
         fix_hq(rec)
+        fill_hq_city(rec, problems)
         validate(rec, problems)
-        rec["aum_basis"] = aum_basis(rec)
+        if VERTICAL == "quant":
+            rec["aum_basis"] = aum_basis(rec)
         if rec["name"] in short_names:
             rec["short_name"] = short_names[rec["name"]]
         base = slug(rec["name"])
@@ -378,6 +428,9 @@ def main() -> None:
             fid, i = f"{base}-{i}", i + 1
         used_ids.add(fid)
         rec["id"] = fid
+        for key, ids in others.items():
+            if VERTICAL == "quant" and fid in ids:
+                problems.append(f"{rec['name']}: id {fid!r} is also an id in the {key} dataset; rename one of them")
         rec["segments"] = rec.pop("_segments")
         rec.pop("patch_only", None)
 

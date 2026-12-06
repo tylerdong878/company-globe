@@ -1,12 +1,15 @@
 """Flag offices more than 40 km from their city's centre (catches wrong-city geocodes).
 
 City centres come from Photon (komoot, OpenStreetMap data; 1 req/s, generic User-Agent) and are cached in data/city_centres.json.
-Usage: python scripts/check_coords.py [data/quant_firms.json]
+Usage: python scripts/check_coords.py [--vertical quant|ai] [--fetch] [firms.json]
 """
 import json, math, time, urllib.request, urllib.parse, os, sys
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-firms=json.load(open(sys.argv[1] if len(sys.argv)>1 else os.path.join(ROOT,'data','quant_firms.json'),encoding='utf-8'))['firms']
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from verticals import pick  # noqa: E402
+args=[a for i,a in enumerate(sys.argv[1:],1) if not a.startswith('--') and sys.argv[i-1]!='--vertical']
+firms=json.load(open(args[0] if args else pick()[1]['firms_path'],encoding='utf-8'))['firms']
 cache_p=os.path.join(ROOT,'data','city_centres.json')
 cache=json.load(open(cache_p,encoding='utf-8')) if os.path.exists(cache_p) else {}
 def km(a,b):
@@ -33,9 +36,13 @@ def photon_city(c, rg, cc):
         return None
     lng, lat = hit["geometry"]["coordinates"]
     return [float(lat), float(lng)]
-for k in cities:
+# New cities are looked up on Photon only with --fetch (the owner hasn't decided whether to keep using Photon).
+missing=[k for k in cities if k not in cache]
+if missing and '--fetch' not in sys.argv:
+    print('not checked (no cached city centre; rerun with --fetch to look them up):', len(missing), missing[:20])
+    missing=[]
+for k in missing:
     c,rg,cc=k.split('|')
-    if k in cache: continue
     try:
         cache[k]=photon_city(c, rg, cc)
     except Exception as e:  # network trouble: leave it uncached so a rerun retries

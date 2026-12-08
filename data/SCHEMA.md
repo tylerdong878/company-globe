@@ -79,6 +79,10 @@ same record as its HQ — e.g. Optiver's Chicago office goes in Optiver's record
   `commodities`, `fx`, `crypto`, `trend_following`, `factor`, `multi_manager`, `futures`.
 - `aum_usd_bn` / `employees`: best recent estimate or `null`. Never guess wildly. Optional `aum_note` says what the
   figure is and how old it is, e.g. "Form ADV regulatory AUM (gross), 2026" or "AMAC band RMB 10-20bn, midpoint".
+- `founders`: optional list of the people who founded the firm, as the firm or a sourced reference names them (not
+  later executives). Divisions leave it out.
+- `products`: optional list of up to five current flagship products or services, by the names the firm uses (for AI
+  companies, apps and platforms; model families go in `notable_models`).
 - `offices`: **every** known office worldwide (HQ plus all satellites, including small research/dev offices).
   - `country_code`: ISO 3166-1 alpha-2.
   - `lat` / `lng`: decimal degrees, 4 dp. Use the building's coordinates when the address is known (`precision: "address"`),
@@ -101,14 +105,17 @@ same record as its HQ — e.g. Optiver's Chicago office goes in Optiver's record
 
 Corrections to firms that already exist, applied after the merge (before `overrides.json`). One object per line:
 
-- `{"name", "website", "action": "update", "set": {...}, "add_offices": [...], "remove_offices": [...], "set_coords": [...], "add_aliases": [...], "hq_city", "reason", "sources"}`
+- `{"name", "website", "action": "update", "set": {...}, "add_offices": [...], "remove_offices": [...], "set_coords": [...], "add_aliases": [...], "hq_city", "rename", "reason", "sources"}`
 - `{"name", "website", "action": "drop", "reason", "sources"}`
 
 A record matches a firm by exact name or alias, falling back to website. Allowed `set` keys: `website`, `aum_usd_bn`,
-`aum_note`, `employees`, `founded`, `confidence`, `description`, `category`, `tags`, `native_name`. Offices in
+`aum_note`, `employees`, `founded`, `confidence`, `description`, `category`, `tags`, `native_name`, `founders`,
+`products` (and the AI fields `funding_usd_bn`, `funding_note`, `parent`, `notable_models`). Offices in
 `add_offices` are appended, or upgrade an existing office in the same city when they're more precise. They never
 become the HQ; use `hq_city` to move it.
 
+- `rename` gives the name a firm now trades under; the old name becomes an alias, so search still finds it. The
+  firm's `id` follows the new name.
 - `remove_offices` lists city names to drop. It skips the HQ unless the same record moves the HQ with `hq_city`.
   A city that is removed and re-added in one record is replaced, which is how to fix a non-HQ office's pin when the
   new one isn't more precise.

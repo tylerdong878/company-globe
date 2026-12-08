@@ -5,7 +5,7 @@ Dedup key: website domain when present, else normalized name. Records that colli
 offices are unioned (by city+country, keeping the higher-precision entry), aliases/tags/sources unioned,
 scalar fields taken from the higher-confidence record.
 
-Usage: python scripts/merge_firms.py [--vertical quant|ai] [--report]
+Usage: python scripts/merge_firms.py [--vertical quant|ai|aero] [--report]
 """
 from __future__ import annotations
 
@@ -88,7 +88,9 @@ def name_keys_for(rec: dict) -> list[str]:
 
 
 def office_key(o: dict) -> tuple:
-    city = unicodedata.normalize("NFKD", (o.get("city") or "")).encode("ascii", "ignore").decode().lower()
+    # Spelling variants of one city (Bangalore / Bengaluru) are the same office.
+    city = CITY_NAMES.get(o.get("city"), o.get("city")) or ""
+    city = unicodedata.normalize("NFKD", city).encode("ascii", "ignore").decode().lower()
     city = re.sub(r"[^a-z]", "", city)
     return (city, (o.get("country_code") or o.get("country") or "").upper())
 
@@ -246,6 +248,13 @@ def apply_overrides(firms: list[dict], problems: list[str]) -> list[dict]:
         for a in p.get("add_aliases", []):
             if a not in f.setdefault("aliases", []):
                 f["aliases"].append(a)
+        # A firm that now trades under another name keeps the old one as an alias, so search still finds it.
+        if p.get("rename") and p["rename"] != f["name"]:
+            old = f["name"]
+            f["name"] = p["rename"]
+            f["aliases"] = [a for a in f.get("aliases") or [] if a != p["rename"]]
+            if old not in f["aliases"]:
+                f["aliases"].append(old)
         if "hq" in p:
             hq = next((o for o in f.get("offices") or [] if o.get("is_hq")), None)
             if hq is None:
@@ -303,7 +312,9 @@ def apply_overrides(firms: list[dict], problems: list[str]) -> list[dict]:
 REVIEW_SET_KEYS = {"website", "aum_usd_bn", "aum_note", "employees", "founded", "confidence", "description",
                    "category", "tags", "native_name",
                    # AI vertical
-                   "funding_usd_bn", "funding_note", "parent", "notable_models"}
+                   "funding_usd_bn", "funding_note", "parent", "notable_models",
+                   # profiles (both verticals)
+                   "founders", "products"}
 
 
 def load_review(problems: list[str]) -> tuple[list[dict], list[dict]]:
@@ -330,7 +341,8 @@ def load_review(problems: list[str]) -> tuple[list[dict], list[dict]]:
             bad = set(r.get("set", {})) - REVIEW_SET_KEYS
             if bad:
                 problems.append(f"review {path.name}:{i} ignoring unsupported set keys {sorted(bad)}")
-            keys = ("name", "website", "add_offices", "remove_offices", "set_coords", "add_aliases", "hq_city", "sources")
+            keys = ("name", "website", "add_offices", "remove_offices", "set_coords", "add_aliases", "hq_city", "rename",
+                    "sources")
             p = {k: r[k] for k in keys if k in r}
             p["set"] = {k: v for k, v in r.get("set", {}).items() if k in REVIEW_SET_KEYS}
             patches.append(p)
@@ -402,15 +414,19 @@ def main() -> None:
     for name in sorted(set(short_names) - {r["name"] for r in firms}):
         problems.append(f"short_names.json: no firm named {name!r}")
     used_ids: set[str] = set()
-    # The app's combined view loads every dataset at once, so ids must be unique across them. Quant ids came first and
-    # stay; an AI firm whose slug is taken gets a suffix. A new quant firm that collides with an AI id is reported.
-    others = {}
+    # The app's combined view loads every dataset at once, so ids must be unique across them. Datasets earlier in
+    # VERTICALS keep their ids (quant, then AI, then aerospace): a firm whose slug an earlier dataset has taken gets a
+    # suffix, and a new firm that collides with a later dataset's id is reported.
+    order = list(VERTICALS)
+    later: dict[str, set[str]] = {}
     for key, v in VERTICALS.items():
         path = ROOT / v["dir"] / v["firms"]
         if key != VERTICAL and path.exists():
-            others[key] = {f["id"] for f in json.loads(path.read_text(encoding="utf-8"))["firms"]}
-    if VERTICAL != "quant":
-        used_ids |= others.get("quant", set())
+            ids = {f["id"] for f in json.loads(path.read_text(encoding="utf-8"))["firms"]}
+            if order.index(key) < order.index(VERTICAL):
+                used_ids |= ids
+            else:
+                later[key] = ids
     for rec in firms:
         for o in rec.get("offices") or []:
             o["city"] = CITY_NAMES.get(o.get("city"), o.get("city"))
@@ -428,8 +444,8 @@ def main() -> None:
             fid, i = f"{base}-{i}", i + 1
         used_ids.add(fid)
         rec["id"] = fid
-        for key, ids in others.items():
-            if VERTICAL == "quant" and fid in ids:
+        for key, ids in later.items():
+            if fid in ids:
                 problems.append(f"{rec['name']}: id {fid!r} is also an id in the {key} dataset; rename one of them")
         rec["segments"] = rec.pop("_segments")
         rec.pop("patch_only", None)

@@ -25,6 +25,34 @@ VERTICALS = {
         "logos": "web/public/logos-ai",
         "categories": ["frontier_lab", "model_builder", "applied_ai", "ai_infra", "ai_hardware", "embodied_ai"],
     },
+    "aero": {
+        "dir": "data/aero",
+        "firms": "aero_firms.json",
+        "offices_csv": "aero_offices.csv",
+        "logos": "web/public/logos-aero",
+        "categories": ["launch", "spacecraft", "aircraft", "defense_prime", "defense_tech", "propulsion_systems"],
+    },
+    "semi": {
+        "dir": "data/semi",
+        "firms": "semi_firms.json",
+        "offices_csv": "semi_offices.csv",
+        "logos": "web/public/logos-semi",
+        "categories": ["fabless", "idm", "foundry_osat", "equipment", "eda_ip", "materials"],
+    },
+    "quantum": {
+        "dir": "data/quantum",
+        "firms": "quantum_firms.json",
+        "offices_csv": "quantum_offices.csv",
+        "logos": "web/public/logos-quantum",
+        "categories": ["superconducting", "atoms_ions", "photonic_spin", "software", "sensing_networking", "enabling_tech"],
+    },
+    "tech": {
+        "dir": "data/tech",
+        "firms": "tech_firms.json",
+        "offices_csv": "tech_offices.csv",
+        "logos": "web/public/logos-tech",
+        "categories": ["big_tech", "enterprise_software", "consumer_internet", "fintech", "dev_cloud", "security"],
+    },
 }
 
 

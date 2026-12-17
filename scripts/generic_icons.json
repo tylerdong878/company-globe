@@ -1,0 +1,18 @@
+{
+ "_about": "Fingerprints (12x12 difference hash, hex) of icons that belong to a platform, not a firm: site builders, hosting placeholders and Google's default. scripts/fetch_logos.py rejects icons within 10 bits of one.",
+ "638da4986383333273a4aa1ae18e383a01c0": "GoDaddy (parked domain)",
+ "0000c033045c9c69a69a69a69a6986608200": "GoDaddy website builder placeholder",
+ "0000c033045c9c69a69269a69a690e610000": "GoDaddy website builder placeholder",
+ "3c0fa088e03f478060060060063c6cfe03c0": "Google's default icon (the site has none)",
+ "c04d049849b094c966966966966966c88c04": "LinkedIn",
+ "3106284cc6a8e3825b25be386a84cc6a8310": "React",
+ "7c0e00c0083083083881c80c88cc00e007c0": "Vercel",
+ "000000000002f54f28ca84b4000000000000": "Wix",
+ "7c0fc0f52733b33b9a99ad9accceccecc7c0": "WordPress",
+ "000000000000000000300480480480480480": "blank white square",
+ "1c03a03107107103303a01a0fa0e18806800": "generic person avatar",
+ "3c0730c18c4c80c80c89eb3ac74ce83c03c0": "site-template icon shared by unrelated firms",
+ "0301b035066cdb4f3ce38db4ecc3201b0030": "site-template icon shared by unrelated firms",
+ "0003003003003003603303303303a01c0000": "site-template icon shared by unrelated firms",
+ "000c0480200130030030c313313b12f0c000": "site-template icon shared by unrelated firms"
+}

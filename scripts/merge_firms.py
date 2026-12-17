@@ -5,7 +5,7 @@ Dedup key: website domain when present, else normalized name. Records that colli
 offices are unioned (by city+country, keeping the higher-precision entry), aliases/tags/sources unioned,
 scalar fields taken from the higher-confidence record.
 
-Usage: python scripts/merge_firms.py [--vertical quant|ai|aero] [--report]
+Usage: python scripts/merge_firms.py [--vertical quant|ai|aero|semi|quantum|tech] [--report]
 """
 from __future__ import annotations
 
@@ -415,7 +415,7 @@ def main() -> None:
         problems.append(f"short_names.json: no firm named {name!r}")
     used_ids: set[str] = set()
     # The app's combined view loads every dataset at once, so ids must be unique across them. Datasets earlier in
-    # VERTICALS keep their ids (quant, then AI, then aerospace): a firm whose slug an earlier dataset has taken gets a
+    # VERTICALS keep their ids (quant, then AI, aerospace, semiconductors, quantum, tech): a firm whose slug an earlier dataset has taken gets a
     # suffix, and a new firm that collides with a later dataset's id is reported.
     order = list(VERTICALS)
     later: dict[str, set[str]] = {}

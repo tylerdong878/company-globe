@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 data/address_check.json
+node_modules/
+web/dist/

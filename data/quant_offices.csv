@@ -33,7 +33,7 @@ accent-groupe,Accent Groupe,prop_trading,https://www.accentgroupe.com,Utrecht,Ut
 accent-groupe,Accent Groupe,prop_trading,https://www.accentgroupe.com,Larnaca,,Cyprus,CY,"Leontos Sofou 29, 6021 Larnaca",34.912,33.6355,address,False,high
 accuracap,AccuraCap,quant_asset_manager,https://www.accuracap.com,Noida,Uttar Pradesh,India,IN,"Office 919, 9th Floor, Wave Silver Tower, Sector 18, Noida 201301",28.57,77.326,address,True,high
 ace-capital,Ace Capital,quant_hedge_fund,https://acecapital.com.br,Sao Paulo,SP,Brazil,BR,"Rua Funchal 418, Cj 2901, Vila Olimpia, Sao Paulo, SP 04551-060",-23.5936,-46.6905,address,True,high
-ace-trading,Ace Trading,prop_trading,,Istanbul,,Turkey,TR,,41.0064,28.9759,city,True,medium
+ace-trading,Ace Trading,prop_trading,https://acetrade.com.tr/,Istanbul,,Turkey,TR,,41.0064,28.9759,city,True,medium
 acheron-trading,Acheron Trading,crypto_quant,https://www.acherontrading.com,Singapore,,Singapore,SG,"#12-07 Suntec Tower One, 7 Temasek Boulevard, Singapore 038987",1.2954,103.8584,address,True,high
 acheron-trading,Acheron Trading,crypto_quant,https://www.acherontrading.com,Hong Kong,,Hong Kong,HK,"Concordia Plaza, 1 Science Museum Road, Tsim Sha Tsui, Kowloon, Hong Kong",22.3019,114.1786,address,False,high
 acheron-trading,Acheron Trading,crypto_quant,https://www.acherontrading.com,Amsterdam,,Netherlands,NL,"Singel 126, 1015 AE Amsterdam, Netherlands",52.376,4.8904,address,False,high
@@ -42,15 +42,15 @@ ae-capital,AE Capital,quant_hedge_fund,https://www.aecapital.com.au,Melbourne,VI
 aethon-fund,Aethon Fund,quant_hedge_fund,,New York,NY,United States,US,,40.7128,-74.006,city,True,low
 afbi,AFBI,multi_strategy,https://afbilp.com,New York,NY,United States,US,"200 Vesey St, 24th Floor, New York, NY 10281",40.7136,-74.0149,address,True,high
 afbi,AFBI,multi_strategy,https://afbilp.com,Miami Beach,FL,United States,US,"605 Lincoln Rd, Ste 303, Miami Beach, FL 33139",25.7908,-80.1346,address,False,high
-agave-capital,Agave Capital,quant_hedge_fund,,London,,United Kingdom,GB,"City Tower, 40 Basinghall Street, London EC2V 5DE",51.5072,-0.1276,city,True,low
+agave-capital,Agave Capital,quant_hedge_fund,https://www.agavecapital.com/,London,,United Kingdom,GB,"City Tower, 40 Basinghall Street, London EC2V 5DE",51.517,-0.0912,address,True,low
 agf-systematic-agfiq,AGF Systematic (AGFiQ),quant_asset_manager,https://www.agf.com,Toronto,ON,Canada,CA,"CIBC Square, 81 Bay Street, Suite 4000, Toronto, ON M5J 0G1",43.6442,-79.3774,address,True,medium
 agf-systematic-agfiq,AGF Systematic (AGFiQ),quant_asset_manager,https://www.agf.com,Boston,MA,United States,US,"53 State Street, Suite 1300, Boston, MA 02109",42.3584,-71.0561,address,False,medium
 agility-trading,Agility Trading,cta,https://www.agilitytrading.com,Boca Raton,FL,United States,US,"One Boca Place, 2255 Glades Road, Ste. 324A, Boca Raton, FL 33431",26.36877,-80.12636,address,True,medium
 agreya-capital-advisors,Agreya Capital Advisors,quant_asset_manager,https://agreyacapital.com,Mumbai,Maharashtra,India,IN,"603 B Wing, Kamla City, Trade World, Senapati Bapat Marg, Lower Parel, Mumbai 400013",19.076,72.8777,city,True,medium
 ailixiang-private-fund,Ailixiang Private Fund,quant_hedge_fund,,Shanghai,Shanghai,China,CN,上海市徐汇区兴国路89弄4号,31.1727,121.4143,address,True,low
 aituobang-private-fund,Aituobang Private Fund,quant_hedge_fund,,Zhuhai,Guangdong,China,CN,广东省珠海市香洲区兴盛一路128号3712办公,22.1574,113.5193,address,True,medium
-ajo-vista,AJO Vista,quant_asset_manager,https://ajovista.com,Boston,MA,United States,US,"85 Newbury Street, Fourth Floor, Boston, MA 02116",42.35175,-71.07476,address,True,medium
-ajo-vista,AJO Vista,quant_asset_manager,https://ajovista.com,Philadelphia,PA,United States,US,"230 South Broad Street, 20th Floor, Philadelphia, PA 19102",39.9485,-75.16459,address,False,medium
+ajo-vista,AJO Vista,quant_asset_manager,https://ajovista.com,Boston,MA,United States,US,"85 Newbury Street, Fourth Floor, Boston, MA 02116",42.35175,-71.07476,address,False,medium
+ajo-vista,AJO Vista,quant_asset_manager,https://ajovista.com,Philadelphia,PA,United States,US,"230 South Broad Street, 20th Floor, Philadelphia, PA 19102",39.9485,-75.16459,address,True,medium
 akuna-capital,Akuna Capital,prop_trading,https://akunacapital.com,Chicago,IL,United States,US,"333 S Wabash Ave, Floor 26, Chicago, IL 60604",41.8775,-87.6259,address,True,high
 akuna-capital,Akuna Capital,prop_trading,https://akunacapital.com,London,,United Kingdom,GB,"30 Crown Place, Office 10.11, London EC2A 4EB",51.5213,-0.082,address,False,high
 akuna-capital,Akuna Capital,prop_trading,https://akunacapital.com,Sydney,NSW,Australia,AU,"Level 19, Tower 3, International Towers, 300 Barangaroo Ave, Sydney NSW 2000",-33.8635,151.202,address,False,high
@@ -196,15 +196,15 @@ axiomquant-investment,Axiomquant Investment,quant_hedge_fund,https://www.axqcap.
 axxela-research-analytics,Axxela Research & Analytics,prop_trading,https://axxela.in,Kolkata,West Bengal,India,IN,"PS Srijan Corporate Park, Sector 5, Salt Lake, Kolkata 700091",22.5726,88.3639,city,True,medium
 axxela-research-analytics,Axxela Research & Analytics,prop_trading,https://axxela.in,Mumbai,Maharashtra,India,IN,"Unit 502, 5th Floor, Prudential Building, Central Avenue, Hiranandani Business Park, Powai, Mumbai 400076",19.1178,72.9112,address,False,medium
 axxela-research-analytics,Axxela Research & Analytics,prop_trading,https://axxela.in,Gurugram,Haryana,India,IN,"12th Floor, Tower 10B, DLF Cyber City, DLF Phase 2, Sector 24, Gurugram, Haryana 122002",28.4973,77.0918,address,False,medium
-axxela-research-analytics,Axxela Research & Analytics,prop_trading,https://axxela.in,Bengaluru,Karnataka,India,IN,,12.9716,77.5946,city,False,medium
+axxela-research-analytics,Axxela Research & Analytics,prop_trading,https://axxela.in,Bengaluru,Karnataka,India,IN,"Angkor West Building, Bagmane Capital Tech Park, Bengaluru- 560048",12.9716,77.5946,city,False,medium
 b2c2,B2C2,crypto_quant,https://www.b2c2.com,London,,United Kingdom,GB,"41 Lothbury, London EC2R 7HF, United Kingdom",51.515,-0.0879,address,True,high
-b2c2,B2C2,crypto_quant,https://www.b2c2.com,New York,NY,United States,US,,40.7128,-74.006,city,False,high
+b2c2,B2C2,crypto_quant,https://www.b2c2.com,New York,NY,United States,US,"22 Cortlandt St, Suite 901, New York, NY 10007",40.71,-74.0102,address,False,high
 b2c2,B2C2,crypto_quant,https://www.b2c2.com,Tokyo,,Japan,JP,"Izumi Garden Tower 22F, 1-6-1 Roppongi, Minato-ku, Tokyo",35.6645,139.7395,address,False,high
 b2c2,B2C2,crypto_quant,https://www.b2c2.com,Singapore,,Singapore,SG,"68 Duxton Road, #02-01, Singapore 089527",1.2778,103.843,address,False,high
 b2c2,B2C2,crypto_quant,https://www.b2c2.com,Luxembourg,,Luxembourg,LU,"33 Boulevard Prince Henri, L-1724 Luxembourg",49.6098,6.1248,address,False,high
 b2c2,B2C2,crypto_quant,https://www.b2c2.com,Paris,,France,FR,,48.8566,2.3522,city,False,high
 b2c2,B2C2,crypto_quant,https://www.b2c2.com,Lisbon,,Portugal,PT,,38.7223,-9.1393,city,False,high
-b2c2,B2C2,crypto_quant,https://www.b2c2.com,Zielona Gora,,Poland,PL,,51.9356,15.5062,city,False,high
+b2c2,B2C2,crypto_quant,https://www.b2c2.com,Zielona Gora,,Poland,PL,"Międzyrzecka 12, 65-127 Zielona Góra",51.9356,15.5062,city,False,high
 baishi-private-fund,Baishi Private Fund,quant_hedge_fund,,Hangzhou,Zhejiang,China,CN,浙江省杭州市上城区新业路228号来福士中心2幢14层04室,30.251,120.2083,address,True,low
 baiying-investment,Baiying Investment,quant_hedge_fund,,Nanjing,Jiangsu,China,CN,江苏省南京市建邺区应天大街888号河西金鹰世界B座2808室,32.0259,118.7358,address,True,medium
 balyasny-asset-management,Balyasny Asset Management,multi_strategy,https://www.bamfunds.com,Chicago,IL,United States,US,"444 W. Lake Street, 50th Floor, Chicago, IL 60606",41.8858,-87.639,address,True,high
@@ -253,6 +253,7 @@ belvedere-trading,Belvedere Trading,prop_trading,https://www.belvederetrading.co
 belvedere-trading,Belvedere Trading,prop_trading,https://www.belvederetrading.com,New York,NY,United States,US,,40.7128,-74.006,city,False,high
 belvedere-trading,Belvedere Trading,prop_trading,https://www.belvederetrading.com,Singapore,,Singapore,SG,"9 Raffles Place, Singapore 048619",1.2844,103.8514,address,False,high
 berkeley-brothers-asset-management-boxiong,Berkeley Brothers Asset Management (Boxiong),quant_hedge_fund,https://www.berkeleybrothers.com,Shanghai,Shanghai,China,CN,上海市徐汇区云锦路600号航汇大厦B区1101室,31.1657,121.4531,address,True,medium
+berkeley-brothers-asset-management-boxiong,Berkeley Brothers Asset Management (Boxiong),quant_hedge_fund,https://www.berkeleybrothers.com,Changsha,,China,CN,长沙市天心区芙蓉中路三段266号弘林国际大厦,28.228,112.939,city,False,medium
 besseggen,Besseggen,prop_trading,https://www.besseggen.in,Noida,Uttar Pradesh,India,IN,"1115, 11th Floor, Astralis Tower, Supernova, Plot No. 3, Sector 94, Noida, Uttar Pradesh 201301",28.551,77.3238,address,True,medium
 besseggen,Besseggen,prop_trading,https://www.besseggen.in,Panchkula,Haryana,India,IN,"4th Floor, Anant Raj IT Park, Plot No. 1, Sector 22, Panchkula, Haryana 134109",30.6946,76.8803,address,False,medium
 bhft,BHFT,prop_trading,https://bhft.com,Dubai,Dubai,United Arab Emirates,AE,,25.0743,55.1886,city,True,medium
@@ -474,7 +475,7 @@ citadel-securities,Citadel Securities,prop_trading,https://www.citadelsecurities
 citadel-securities,Citadel Securities,prop_trading,https://www.citadelsecurities.com,Tokyo,,Japan,JP,"Marunouchi Nijubashi Building, 3-2-3 Marunouchi, Chiyoda-ku, Tokyo 100-0005",35.6787,139.7623,address,False,high
 citadel-securities,Citadel Securities,prop_trading,https://www.citadelsecurities.com,Shanghai,,China,CN,,31.2304,121.4737,city,False,high
 citadel-securities,Citadel Securities,prop_trading,https://www.citadelsecurities.com,Gurugram,Haryana,India,IN,"Level 4, Two Horizon Centre, Golf Course Road, DLF Phase 5, Sector 43, Gurugram 122002",28.4498,77.0966,address,False,high
-clear-capital-group,Clear Capital Group,prop_trading,https://www.clearcapgroup.com,Chicago,IL,United States,US,,41.8781,-87.6298,city,True,high
+clear-capital-group,Clear Capital Group,prop_trading,https://www.clearcapgroup.com,Chicago,IL,United States,US,"141 W. Jackson Blvd., Suite 1450A, Chicago, IL 60604",41.878072,-87.632658,address,True,high
 clear-market-view,Clear Market View,prop_trading,,Chicago,IL,United States,US,,41.8781,-87.6298,city,True,medium
 clearalpha-technologies,ClearAlpha Technologies,multi_strategy,https://www.clearalphatech.com,Greenwich,CT,United States,US,"500 West Putnam Avenue, Suite 400, Greenwich, CT 06830",41.019,-73.6446,address,True,medium
 clopen-research-capital,Clopen Research Capital,prop_trading,https://www.clopen-research.com,Gurugram,Haryana,India,IN,"SF-221, 2nd Floor, IT Complex, JMD Megapolis, Sohna Road, Gurugram",28.4595,77.0266,city,True,high
@@ -516,13 +517,13 @@ cubist-systematic-strategies,Cubist Systematic Strategies,quant_hedge_fund,https
 cubist-systematic-strategies,Cubist Systematic Strategies,quant_hedge_fund,https://point72.com/cubist/,Chicago,IL,United States,US,"110 North Wacker Drive, Suite 3900, Chicago, IL 60606",41.8846,-87.6372,address,False,medium
 cubist-systematic-strategies,Cubist Systematic Strategies,quant_hedge_fund,https://point72.com/cubist/,Bengaluru,Karnataka,India,IN,"RMZ Ecoworld, Campus 32, 2nd Floor, Sarjapur-Marathahalli Outer Ring Road, Bengaluru, Karnataka 560103",12.9716,77.5946,city,False,medium
 cubist-systematic-strategies,Cubist Systematic Strategies,quant_hedge_fund,https://point72.com/cubist/,Dubai,,United Arab Emirates,AE,"Unit L34-02, Level 34, ICD Brookfield Place, DIFC, Dubai",25.2048,55.2708,city,False,medium
-cubist-systematic-strategies,Cubist Systematic Strategies,quant_hedge_fund,https://point72.com/cubist/,Paris,,France,FR,"22 Boulevard Malesherbes, 75008 Paris",48.8566,2.3522,city,False,medium
+cubist-systematic-strategies,Cubist Systematic Strategies,quant_hedge_fund,https://point72.com/cubist/,Paris,,France,FR,"22 Boulevard Malesherbes, 75008 Paris",48.8727,2.3217,address,False,medium
 cubist-systematic-strategies,Cubist Systematic Strategies,quant_hedge_fund,https://point72.com/cubist/,Sydney,NSW,Australia,AU,"Suite 4, Level 43, Quay Quarter Tower, 50 Bridge Street, Sydney NSW 2000",-33.8688,151.2093,city,False,medium
-cubist-systematic-strategies,Cubist Systematic Strategies,quant_hedge_fund,https://point72.com/cubist/,Toronto,ON,Canada,CA,"1 Adelaide Street East, 30th Floor, Toronto, ON M5C 2V9",43.6532,-79.3832,city,False,medium
+cubist-systematic-strategies,Cubist Systematic Strategies,quant_hedge_fund,https://point72.com/cubist/,Toronto,ON,Canada,CA,"1 Adelaide Street East, 30th Floor, Toronto, ON M5C 2V9",43.6505,-79.3782,address,False,medium
 cubist-systematic-strategies,Cubist Systematic Strategies,quant_hedge_fund,https://point72.com/cubist/,Tokyo,,Japan,JP,"Otemachi One Tower 11F, 1-2-1 Otemachi, Chiyoda-ku, Tokyo 100-0004",35.6877,139.7627,address,False,medium
 cumberland,Cumberland,crypto_quant,https://www.cumberland.io,Chicago,IL,United States,US,"540 W Madison St, Chicago, IL 60661",41.8825,-87.6417,address,True,high
 cumberland,Cumberland,crypto_quant,https://www.cumberland.io,Greenwich,CT,United States,US,,41.0262,-73.6282,city,False,high
-cumberland,Cumberland,crypto_quant,https://www.cumberland.io,London,,United Kingdom,GB,,51.5072,-0.1276,city,False,high
+cumberland,Cumberland,crypto_quant,https://www.cumberland.io,London,,United Kingdom,GB,"122 Leadenhall Street, 36th Floor, London EC3V 4AB",51.5138,-0.0823,address,False,high
 cumberland,Cumberland,crypto_quant,https://www.cumberland.io,Montreal,QC,Canada,CA,,45.5019,-73.5674,city,False,high
 cumberland,Cumberland,crypto_quant,https://www.cumberland.io,Toronto,ON,Canada,CA,,43.6532,-79.3832,city,False,high
 cumberland,Cumberland,crypto_quant,https://www.cumberland.io,Singapore,,Singapore,SG,,1.284,103.851,city,False,high
@@ -578,7 +579,6 @@ deepwin-private-fund-diewei,Deepwin Private Fund (Diewei),quant_hedge_fund,http:
 deepx-asset-management-shendu,DeepX Asset Management (Shendu),quant_hedge_fund,,Hangzhou,Zhejiang,China,CN,浙江省杭州市上城区海归驿站兰巷130号,30.2068,120.1456,address,True,high
 deeter-analytics,Deeter Analytics,prop_trading,https://deeteranalytics.com,Austin,TX,United States,US,,30.2672,-97.7431,city,True,medium
 dehe-private-fund,Dehe Private Fund,quant_hedge_fund,,Shanghai,Shanghai,China,CN,上海市浦东新区福山路388号越秀大厦办公楼1705A室,31.2269,121.5262,address,True,medium
-derivative-sailing-yanhang,Derivative Sailing (Yanhang),quant_hedge_fund,http://www.yanhangfund.com,Beijing,Beijing,China,CN,北京市朝阳区北京市朝阳区建外大街丁12号楼英皇集团中心2507,39.9064,116.4386,address,True,medium
 derivatives-asset-management-yansheng,Derivatives Asset Management (Yansheng),quant_hedge_fund,http://www.derivatives-china.com,Shenzhen,Guangdong,China,CN,广东省深圳市南山区粤海街道高新南十道16号金地威新中心A座2301,22.5304,113.9469,address,True,high
 deshengbaichuan-private-fund,Deshengbaichuan Private Fund,quant_hedge_fund,,Shanghai,Shanghai,China,CN,上海市黄浦区广东路500号世界贸易大厦1004,31.2346,121.4773,address,True,low
 dexterity-capital,Dexterity Capital,crypto_quant,https://www.dexterity.capital,London,,United Kingdom,GB,,51.5072,-0.1276,city,True,medium
@@ -586,7 +586,8 @@ dg-partners,DG Partners,cta,https://dgpartners.co.uk,London,,United Kingdom,GB,"
 dharmacapital,Dharmacapital,prop_trading,,Singapore,,Singapore,SG,"2 Central Boulevard, #40-10, IOI Central Boulevard Towers, Singapore 018916",1.2798,103.8515,address,True,medium
 diaman-partners,Diaman Partners,quant_asset_manager,https://www.diamanpartners.com,Ta' Xbiex,,Malta,MT,"ST Tower Business Center, Level 15, Office B, Triq Testaferrata, Ta' Xbiex",35.9011,14.4928,address,True,medium
 diametric-capital,Diametric Capital,quant_hedge_fund,https://www.diametriccapital.com,Boston,MA,United States,US,"131 Dartmouth Street, 3rd Floor, Boston, MA 02116",42.3467,-71.0756,address,True,medium
-diamond-capital-management,Diamond Capital Management,cta,,Pewaukee,WI,United States,US,"W252N4915 Aberdeen Drive, Pewaukee, WI 53072",43.0806,-88.2612,city,True,medium
+diametric-capital,Diametric Capital,quant_hedge_fund,https://www.diametriccapital.com,New York,NY,United States,US,"1230 Avenue of the Americas, New York, NY 10020",40.758959,-73.981026,address,False,medium
+diamond-capital-management,Diamond Capital Management,cta,,Pewaukee,WI,United States,US,"W252N4915 Aberdeen Drive, Pewaukee, WI 53072",43.1075,-88.25,address,True,medium
 differential-capital,Differential Capital,quant_asset_manager,https://differential.co.za,Johannesburg,Gauteng,South Africa,ZA,,-26.205,28.0497,city,True,medium
 digital-wave-finance,Digital Wave Finance,crypto_quant,https://apply.workable.com/dwf/,Zug,ZG,Switzerland,CH,"Aabachstrasse 8, 6300 Zug",47.1731,8.5114,address,True,medium
 dihai-private-fund,Dihai Private Fund,quant_hedge_fund,http://www.shdhfund.com,Shanghai,Shanghai,China,CN,上海市浦东新区峨山路91弄120号1幢5层503A2单元,31.2166,121.5221,address,True,high
@@ -686,6 +687,7 @@ edgestream-partners,Edgestream Partners,quant_hedge_fund,https://www.edgestreaml
 edgestream-partners,Edgestream Partners,quant_hedge_fund,https://www.edgestreamlp.com,New York,NY,United States,US,"650 5th Avenue, Suite 2420, New York, NY 10019",40.7605,-73.9765,address,False,high
 efficient-frontier,Efficient Frontier,crypto_quant,https://www.efficientfrontier.io,Gibraltar,,Gibraltar,GI,"Block 2, Watergardens, Gibraltar",36.1471,-5.3551,address,True,medium
 egret-quant-bailu,Egret Quant (Bailu),quant_hedge_fund,https://www.egretquant.com,Hangzhou,Zhejiang,China,CN,浙江省杭州市上城区五星路188号荣安大厦22F,30.24,120.2058,address,True,high
+egret-quant-bailu,Egret Quant (Bailu),quant_hedge_fund,https://www.egretquant.com,Shanghai,,China,CN,上海市浦东新区花园石桥路33号花旗集团大厦701B室,31.2325,121.4692,city,False,high
 elequin-capital,Elequin Capital,quant_hedge_fund,https://www.elequincapital.com,New York,NY,United States,US,"1333 Broadway, Suite 500, New York, NY 10018",40.7514,-73.9877,address,True,medium
 elequin-capital,Elequin Capital,quant_hedge_fund,https://www.elequincapital.com,Darien,CT,United States,US,"19 Old Kings Hwy S, Suite 200, Darien, CT 06820",41.0757,-73.4693,address,False,medium
 elequin-capital,Elequin Capital,quant_hedge_fund,https://www.elequincapital.com,Radnor,PA,United States,US,"201 King Of Prussia Road Suite 650, Radnor, PA 19087",40.0811,-75.3888,address,False,medium
@@ -718,7 +720,7 @@ entropy-trading,Entropy Trading,crypto_quant,https://entropytrading.com,Singapor
 episteme-capital,Episteme Capital,cta,https://www.epistemecap.com,London,England,United Kingdom,GB,"39 Dover Street, London W1S 4NN",51.5088,-0.142,address,True,high
 episteme-capital,Episteme Capital,cta,https://www.epistemecap.com,West Palm Beach,FL,United States,US,"515 North Flagler Drive, Suite 350, West Palm Beach, FL 33401",26.7166,-80.0505,address,False,high
 epoch-capital,Epoch Capital,prop_trading,https://epoch.capital,Sydney,NSW,Australia,AU,"The Rocks, Sydney NSW",-33.86,151.2083,city,True,high
-epoch-capital,Epoch Capital,prop_trading,https://epoch.capital,London,,United Kingdom,GB,,51.5072,-0.1276,city,False,high
+epoch-capital,Epoch Capital,prop_trading,https://epoch.capital,London,,United Kingdom,GB,"Second Floor, 44 Whitfield Street, London, W1T 2RH",51.520238,-0.134841,address,False,high
 epoch-capital,Epoch Capital,prop_trading,https://epoch.capital,New York,NY,United States,US,"One World Trade Center, New York, NY 10007",40.7128,-74.006,city,False,high
 eqvilent,Eqvilent,prop_trading,https://www.eqvilent.com,Dubai,,United Arab Emirates,AE,"Unit 905, Level 9, Index Tower, DIFC, Dubai",25.2074,55.2777,address,True,medium
 eqvilent,Eqvilent,prop_trading,https://www.eqvilent.com,London,,United Kingdom,GB,"1 Bedford Street, London WC2E 9HG, United Kingdom",51.5107,-0.1238,address,False,medium
@@ -732,7 +734,7 @@ estee-advisors,Estee Advisors,prop_trading,https://www.esteeadvisors.com,Short H
 estlander-partners,Estlander & Partners,cta,https://www.estlanderpartners.com,Vaasa,,Finland,FI,"Storalånggatan 34 C, 65100 Vaasa",63.0972,21.6177,address,True,medium
 ethflow,Ethflow,crypto_quant,https://ethflow.io,Warsaw,,Poland,PL,,52.2297,21.0122,city,True,medium
 ethflow,Ethflow,crypto_quant,https://ethflow.io,Krakow,,Poland,PL,,50.0647,19.945,city,False,medium
-ets-asset-management-factory,ETS Asset Management Factory,quant_asset_manager,https://www.etsfactory.com,Pozuelo de Alarcón,Comunidad de Madrid,Spain,ES,,40.4347,-3.8148,city,True,high
+ets-asset-management-factory,ETS Asset Management Factory,quant_asset_manager,https://www.etsfactory.com,Pozuelo de Alarcón,Comunidad de Madrid,Spain,ES,"Calle Cañada de la Carrera 2-4, Urbanización La Cabaña, 28223 Pozuelo de Alarcón (Madrid)",40.4347,-3.8148,city,True,high
 euclidean-technologies-management,Euclidean Technologies Management,quant_asset_manager,https://www.euclidean.com,Seattle,WA,United States,US,"701 5th Avenue, Suite 4200, Seattle, WA 98104",47.6045,-122.3305,address,True,medium
 event-horizon-labs,Event Horizon Labs,quant_hedge_fund,https://www.ehl.markets,San Francisco,CA,United States,US,,37.7749,-122.4194,city,True,medium
 everestquant,EverestQuant,quant_hedge_fund,https://www.everestquant.com,London,,United Kingdom,GB,"170 Piccadilly, London W1J 9EJ",51.5083,-0.1393,address,True,medium
@@ -743,7 +745,7 @@ evolution-asset-management,Evolution Asset Management,quant_hedge_fund,https://w
 evolution-labs-capital-yuanlan,Evolution Labs Capital (Yuanlan),quant_hedge_fund,http://www.evolutionlabs.com.cn,Shanghai,Shanghai,China,CN,上海市徐汇区龙田路190号（北区）1号楼4-5层,31.1768,121.4363,address,True,high
 evovest,Evovest,quant_asset_manager,https://www.evovest.com,Montreal,QC,Canada,CA,"4 Place Ville-Marie, Suite 300, Montreal, QC H3B 2E7",45.5022,-73.5682,address,True,medium
 excellence-private-fund-jiaaolingxian,Excellence Private Fund (Jiaaolingxian),quant_hedge_fund,,Hangzhou,Zhejiang,China,CN,浙江省杭州市西湖区文三路477号华星科技大厦521室,30.2785,120.1201,address,True,low
-exoalpha,ExoAlpha,crypto_quant,,Paris,,France,FR,"121 rue de la Faisanderie, 75016 Paris (registered office)",48.8566,2.3522,city,True,medium
+exoalpha,ExoAlpha,crypto_quant,https://www.tellurianexoalpha.com/,Paris,,France,FR,"121 rue de la Faisanderie, 75016 Paris (registered office)",48.8656,2.2739,address,True,medium
 exoduspoint-capital-management,ExodusPoint Capital Management,multi_strategy,https://www.exoduspoint.com,New York,NY,United States,US,"65 East 55th Street, 6th Floor, New York, NY 10022",40.761,-73.9725,address,True,high
 exoduspoint-capital-management,ExodusPoint Capital Management,multi_strategy,https://www.exoduspoint.com,Stamford,CT,United States,US,"The Metro Center, One Station Place, Suite 430, Stamford, CT 06902",41.0465,-73.542,address,False,high
 exoduspoint-capital-management,ExodusPoint Capital Management,multi_strategy,https://www.exoduspoint.com,London,,United Kingdom,GB,"20 St James's Street, London SW1A 1ES",51.5065,-0.1385,address,False,high
@@ -757,7 +759,7 @@ exoduspoint-capital-management,ExodusPoint Capital Management,multi_strategy,htt
 exoduspoint-capital-management,ExodusPoint Capital Management,multi_strategy,https://www.exoduspoint.com,Bala Cynwyd,PA,United States,US,"2 Bala Plaza, Suite 300, Bala Cynwyd, PA 19004",40.0002,-75.2289,address,False,high
 exoduspoint-capital-management,ExodusPoint Capital Management,multi_strategy,https://www.exoduspoint.com,San Jose,CA,United States,US,"3031 Tisch Way, San Jose, CA 95128",37.3172,-121.948,address,False,high
 exoduspoint-capital-management,ExodusPoint Capital Management,multi_strategy,https://www.exoduspoint.com,Montclair,NJ,United States,US,"28 Valley Road, Office 110, Montclair, NJ 07042",40.8159,-74.2214,address,False,high
-exoduspoint-capital-management,ExodusPoint Capital Management,multi_strategy,https://www.exoduspoint.com,Franklin,TN,United States,US,"725 Cool Springs Blvd, Suite 600, Franklin, TN 37067",35.9252,-86.8689,city,False,high
+exoduspoint-capital-management,ExodusPoint Capital Management,multi_strategy,https://www.exoduspoint.com,Franklin,TN,United States,US,"725 Cool Springs Blvd, Suite 600, Franklin, TN 37067",35.9457,-86.8068,address,False,high
 exoduspoint-capital-management,ExodusPoint Capital Management,multi_strategy,https://www.exoduspoint.com,Miami,FL,United States,US,"3350 Virginia Street, Office 214, Miami, FL 33133",25.729,-80.2416,address,False,high
 exoduspoint-capital-management,ExodusPoint Capital Management,multi_strategy,https://www.exoduspoint.com,Miami Beach,FL,United States,US,"429 Lenox Avenue, Office 463, Miami Beach, FL 33139",25.7738,-80.1394,address,False,high
 exoduspoint-capital-management,ExodusPoint Capital Management,multi_strategy,https://www.exoduspoint.com,San Rafael,CA,United States,US,"1000 4th Street, Office 304, San Rafael, CA 94901",37.9731,-122.5271,address,False,high
@@ -767,7 +769,7 @@ exoduspoint-capital-management,ExodusPoint Capital Management,multi_strategy,htt
 exoduspoint-capital-management,ExodusPoint Capital Management,multi_strategy,https://www.exoduspoint.com,San Mateo,CA,United States,US,"3 East Third Avenue, Office 218, San Mateo, CA 94401",37.5631,-122.3259,address,False,high
 exoduspoint-capital-management,ExodusPoint Capital Management,multi_strategy,https://www.exoduspoint.com,Coral Gables,FL,United States,US,"150 Alhambra Circle, Office 1004, Coral Gables, FL 33134",25.7527,-80.2578,address,False,high
 exponential-trading,Exponential Trading,prop_trading,https://exponentialtrading.com.au,Sydney,NSW,Australia,AU,"19 Martin Place (MLC Centre), Sydney NSW 2000",-33.8684,151.2096,address,True,medium
-falconx,FalconX,crypto_quant,https://www.falconx.io,San Mateo,CA,United States,US,,37.563,-122.3255,city,True,high
+falconx,FalconX,crypto_quant,https://www.falconx.io,San Mateo,CA,United States,US,"1850 Gateway Dr, 6th Floor, San Mateo, CA 94404",37.557,-122.2802,address,True,high
 falconx,FalconX,crypto_quant,https://www.falconx.io,New York,NY,United States,US,,40.7128,-74.006,city,False,high
 falconx,FalconX,crypto_quant,https://www.falconx.io,London,,United Kingdom,GB,,51.5072,-0.1276,city,False,high
 falconx,FalconX,crypto_quant,https://www.falconx.io,Valletta,,Malta,MT,,35.8989,14.5146,city,False,high
@@ -797,7 +799,7 @@ five-rings,Five Rings,prop_trading,https://fiverings.com,Boca Raton,FL,United St
 five-rings,Five Rings,prop_trading,https://fiverings.com,London,,United Kingdom,GB,"201 Bishopsgate, 7th Floor, London EC2M 3AB",51.5203,-0.0805,address,False,high
 five-rings,Five Rings,prop_trading,https://fiverings.com,Amsterdam,,Netherlands,NL,"Gustav Mahlerplein 28, 1082 MA Amsterdam",52.3373,4.873,address,False,high
 flexible-plan-investments,Flexible Plan Investments,quant_asset_manager,https://www.flexibleplan.com,Bloomfield Hills,MI,United States,US,"3883 Telegraph Rd, Ste 100, Bloomfield Hills, MI 48302",42.584,-83.2804,address,True,medium
-florin-court-capital,Florin Court Capital,cta,https://www.florincourt.com,London,,United Kingdom,GB,"20 Thayer Street, London W1U 2QN",51.5074,-0.1278,city,True,medium
+florin-court-capital,Florin Court Capital,cta,https://www.florincourt.com,London,,United Kingdom,GB,"20 Thayer Street, London W1U 2QN",51.5175,-0.1513,address,True,medium
 florin-court-capital,Florin Court Capital,cta,https://www.florincourt.com,Abu Dhabi,,United Arab Emirates,AE,"ADGM, Al Maryah Island",24.501,54.389,city,False,medium
 flow-assessment-management-shanliu,Flow Assessment Management (Shanliu),cta,http://flowam.com,Shanghai,Shanghai,China,CN,上海市浦东新区福山路388号越秀大厦305室,31.2269,121.5262,address,True,low
 flow-traders,Flow Traders,prop_trading,https://www.flowtraders.com,Amsterdam,North Holland,Netherlands,NL,"Jacob Bontiusplaats 9, 1018 LL Amsterdam",52.3712,4.9277,address,True,high
@@ -915,7 +917,7 @@ gift-street-capital,Gift Street Capital,prop_trading,https://www.giftstreetcapit
 giray-fund-zhongyanjingrui,Giray Fund (Zhongyanjingrui),quant_hedge_fund,,Beijing,Beijing,China,CN,北京市朝阳区光华路乙10号院1号楼众秀大厦37层3706室,39.9123,116.4623,address,True,medium
 gladius-capital-management,Gladius Capital Management,quant_hedge_fund,https://www.gladiusgroup.com,Park City,UT,United States,US,"1835 Three Kings Drive #50, Park City, UT 84060",40.659,-111.5161,address,True,medium
 gladius-capital-management,Gladius Capital Management,quant_hedge_fund,https://www.gladiusgroup.com,Chicago,IL,United States,US,"815 W. Van Buren Suite 415, Chicago, IL 60607",41.8766,-87.6481,address,False,medium
-gladius-capital-management,Gladius Capital Management,quant_hedge_fund,https://www.gladiusgroup.com,Hong Kong,,Hong Kong,HK,"Unit 558, 5/F, Lee Garden Three, 1 Sunning Road, Causeway Bay, Hong Kong",22.2818,114.1583,city,False,medium
+gladius-capital-management,Gladius Capital Management,quant_hedge_fund,https://www.gladiusgroup.com,Hong Kong,,Hong Kong,HK,"Unit 558, 5/F, Lee Garden Three, 1 Sunning Road, Causeway Bay, Hong Kong",22.2778,114.1852,address,False,medium
 glenhaven-capital,Glenhaven Capital,cta,,Houston,TX,United States,US,"1800 Bering Dr., Suite 730, Houston, TX 77057",29.74811,-95.47958,address,True,high
 global-delta-capital,Global Delta Capital,quant_asset_manager,https://www.globaldeltacapital.com,Somerville,MA,United States,US,"49-55 Davis Square, 3rd Floor, Somerville, MA 02144",42.39669,-71.12243,address,True,medium
 global-sigma-group,Global Sigma Group,cta,https://www.globalsigmagroup.com,Boca Raton,FL,United States,US,"1900 Glades Rd #430, Boca Raton, FL 33431",26.36817,-80.12122,address,True,medium
@@ -928,7 +930,7 @@ gnomon-alpha,Gnomon Alpha,cta,https://www.gnomonalpha.com,Oakbrook Terrace,IL,Un
 goku-technology,Goku Technology,quant_hedge_fund,http://www.goku-tech.com,Shanghai,Shanghai,China,CN,上海市浦东新区银城中路68号时代金融中心46楼05-08,31.2436,121.5021,address,True,medium
 goku-technology,Goku Technology,quant_hedge_fund,http://www.goku-tech.com,Singapore,,Singapore,SG,"1 Coleman Street, #10-06, The Adelphi, Singapore 179803",1.2912,103.8514,address,False,medium
 goku-technology,Goku Technology,quant_hedge_fund,http://www.goku-tech.com,Beijing,,China,CN,北京市海淀区北四环西路56号（华美时代广场03-162）,39.9832,116.3057,address,False,medium
-golden-meadow-investment,Golden Meadow Investment,quant_hedge_fund,http://goldenmeadow.us,Jersey City,NJ,United States,US,,40.7178,-74.0431,city,True,medium
+golden-meadow-investment,Golden Meadow Investment,quant_hedge_fund,http://goldenmeadow.us,Jersey City,NJ,United States,US,"239 Washington Street, Suite 306, Jersey City, NJ 07302",40.716,-74.0376,address,True,medium
 goose-pond-asset-management,Goose Pond Asset Management,quant_hedge_fund,https://www.goosepondlp.com,Newton,MA,United States,US,"215 Valentine Street, West Newton, MA 02465",42.339,-71.2154,address,True,medium
 gotham-asset-management,Gotham Asset Management,quant_asset_manager,https://www.gothamfunds.com,New York,NY,United States,US,"300 Park Avenue, 24th Floor, New York, NY 10022",40.757,-73.9733,address,True,high
 gotham-asset-management,Gotham Asset Management,quant_asset_manager,https://www.gothamfunds.com,Port Washington,NY,United States,US,"358 Main Street, Port Washington, NY 11050-2738",40.8316,-73.7018,address,False,high
@@ -978,8 +980,8 @@ gsr,GSR,crypto_quant,https://www.gsr.io,London,,United Kingdom,GB,"3rd Floor, 65
 gsr,GSR,crypto_quant,https://www.gsr.io,New York,NY,United States,US,,40.7128,-74.006,city,False,high
 gsr,GSR,crypto_quant,https://www.gsr.io,Jersey City,NJ,United States,US,"101 Hudson Street, 21st Floor, Jersey City, NJ 07302",40.71802,-74.0345,address,False,high
 gsr,GSR,crypto_quant,https://www.gsr.io,Singapore,,Singapore,SG,"1 Wallich Street, #17-02, Singapore 078881",1.277,103.8455,address,False,high
-gsr,GSR,crypto_quant,https://www.gsr.io,Zug,ZG,Switzerland,CH,,47.1662,8.5155,city,False,high
-gsr,GSR,crypto_quant,https://www.gsr.io,Malaga,,Spain,ES,,36.7213,-4.4214,city,False,high
+gsr,GSR,crypto_quant,https://www.gsr.io,Zug,ZG,Switzerland,CH,"Baarerstrasse 77, 6300 Zug",47.1773,8.5177,address,False,high
+gsr,GSR,crypto_quant,https://www.gsr.io,Malaga,,Spain,ES,"Edificio Eurocomsur, Oficina 6, C/ Mauricio Moro Pareto 2, 29006 Málaga",36.713707,-4.43449,address,False,high
 gts,GTS,prop_trading,https://www.gtsx.com,New York,NY,United States,US,"625 Sixth Avenue, New York, NY 10011",40.7398,-73.9947,address,True,high
 gts,GTS,prop_trading,https://www.gtsx.com,New York,NY,United States,US,"40 Wall Street, 38th Floor, New York, NY 10005",40.7069,-74.009,address,False,high
 gts,GTS,prop_trading,https://www.gtsx.com,Jupiter,FL,United States,US,"110 Front Street, Suite 300, Jupiter, FL 33477",26.9447,-80.0773,address,False,high
@@ -997,11 +999,11 @@ haipu-investments,Haipu Investments,quant_hedge_fund,https://www.haipu-investmen
 hairunda-investment,Hairunda Investment,quant_hedge_fund,,Shenzhen,Guangdong,China,CN,广东省深圳市福田区福田区深南大道与香蜜湖路交界东南侧绿景广场第副楼栋一座17层17I号（仅限办公）,22.5388,114.0252,address,True,medium
 hanhui-investment,HanHui Investment,quant_hedge_fund,,Shanghai,Shanghai,China,CN,上海市浦东新区世纪大道826号陆家嘴中心T3座18楼A15室,31.2332,121.5114,address,True,medium
 hanrong-investment-management,Hanrong Investment Management,quant_hedge_fund,https://www.hanrongam.com,Shanghai,Shanghai,China,CN,上海市浦东新区崮山路538号中港汇901B,31.2444,121.553,address,True,medium
+hanrong-investment-management,Hanrong Investment Management,quant_hedge_fund,https://www.hanrongam.com,Shenzhen,,China,CN,广东省深圳市南山区登良路恒裕中心A座802,22.5467,114.0544,city,False,medium
 hansheng-capital,Hansheng Capital,quant_hedge_fund,,Shenzhen,Guangdong,China,CN,广东省深圳市南山区粤海街道华润万象府西塔34D,22.5458,113.952,address,True,medium
 hantak-investment,Hantak Investment,quant_hedge_fund,,Beijing,Beijing,China,CN,北京市海淀区知春路17-7号北航致真大厦D座24层,39.9762,116.345,address,True,high
 hanut-alternate-investments,Hanut Alternate Investments,quant_asset_manager,https://hanutcapital.com,Kolkata,West Bengal,India,IN,"Grosvenor House, 21 Camac Street, Kolkata 700016",22.5462,88.3532,address,True,high
 haoze-zhiyuan-asset-management,Haoze Zhiyuan Asset Management,quant_hedge_fund,http://www.hzzyfund.com,Beijing,Beijing,China,CN,北京市朝阳区光华路4号院1号楼19层2210,39.912,116.467,address,True,medium
-hap-trading,HAP Trading,prop_trading,,New York,NY,United States,US,"395 Hudson Street, Suite 701, New York, NY 10014",40.729,-74.0076,address,True,medium
 hard-eight-trading,Hard Eight Trading,prop_trading,https://www.hard8trading.com,Chicago,IL,United States,US,,41.8781,-87.6298,city,True,medium
 harriot-dmcc,Harriot DMCC,prop_trading,,Dubai,Dubai,United Arab Emirates,AE,"Unit 804, Fortune Executive Tower, Cluster T, Jumeirah Lakes Towers, Dubai",25.0798,55.1499,address,True,medium
 hash-private-fund-hainan-haxi,Hash Private Fund (Hainan Haxi),quant_hedge_fund,,Shanghai,Shanghai,China,CN,上海市浦东新区福山路388号越秀大厦905,31.2269,121.5262,address,True,medium
@@ -1009,6 +1011,7 @@ hbk-investments,HBK Investments,multi_strategy,https://www.hbk.com,Dallas,TX,Uni
 hbk-investments,HBK Investments,multi_strategy,https://www.hbk.com,New York,NY,United States,US,"452 Fifth Avenue, Suite 2200, New York, NY 10018",40.7525,-73.982,address,False,high
 hbk-investments,HBK Investments,multi_strategy,https://www.hbk.com,London,,United Kingdom,GB,"11 Waterloo Place, 3rd Floor, London SW1Y 4AU",51.5078,-0.1325,address,False,high
 hc-investment-huacheng,HC Investment (Huacheng),quant_hedge_fund,,Beijing,Beijing,China,CN,北京市朝阳区建国路118号21层2109,39.9061,116.4572,address,True,low
+hc-technologies,HC Technologies,prop_trading,https://www.hctech.com,Chicago,IL,United States,US,"141 W Jackson Boulevard, Suite 1801, Chicago, IL 60604",41.8781,-87.6327,address,True,low
 headlands-technologies,Headlands Technologies,prop_trading,https://www.headlandstech.com,Chicago,IL,United States,US,"110 N Wacker Dr, Floor 54, Chicago, IL 60606",41.8835,-87.6372,address,True,high
 headlands-technologies,Headlands Technologies,prop_trading,https://www.headlandstech.com,New York,NY,United States,US,"520 5th Ave, Floor 9, New York, NY 10036",40.7548,-73.98,address,False,high
 headlands-technologies,Headlands Technologies,prop_trading,https://www.headlandstech.com,Amsterdam,,Netherlands,NL,"Gustav Mahlerlaan 1027, Floor 4, 1082 MK Amsterdam",52.3375,4.8745,address,False,high
@@ -1020,7 +1023,6 @@ heji-private-fund,Heji Private Fund,quant_hedge_fund,https://www.hejifund.com,Sh
 hengbang-zhaofeng-private-fund,Hengbang Zhaofeng Private Fund,quant_hedge_fund,https://www.hengbangcapital.com,Shenzhen,Guangdong,China,CN,广东省深圳市南山区粤海街道高新区社区高新南九道39号深圳清华大学研究院新大楼B3103,22.5314,113.9382,address,True,low
 hengru-asset-management,Hengru Asset Management,quant_hedge_fund,https://www.hengrush.com,Shanghai,Shanghai,China,CN,上海市黄浦区茂名南路59号西部公寓11BC,31.2208,121.4577,address,True,medium
 hengruixin-private-fund,Hengruixin Private Fund,quant_hedge_fund,,Chongqing,Chongqing,China,CN,重庆市江北区庆云路1号国金中心T1办公楼15楼单元3及5-7,29.5787,106.5694,address,True,low
-henning-carey-proprietary-trading,Henning-Carey Proprietary Trading,prop_trading,,Chicago,IL,United States,US,"141 W Jackson Boulevard, Suite 1801, Chicago, IL 60604",41.8781,-87.6327,address,True,low
 heqi-investment,Heqi Investment,quant_hedge_fund,,Shanghai,Shanghai,China,CN,上海市虹口区海伦路440号金融街海伦中心A座7楼04单元,31.2605,121.4849,address,True,medium
 heronglian-private-fund,Heronglian Private Fund,quant_hedge_fund,,Shenzhen,Guangdong,China,CN,广东省深圳市南山区沙河街道中新街社区深南大道9018号华侨城大厦A座1408A,22.5375,113.9775,address,True,low
 hexie-haoshu-investment,Hexie Haoshu Investment,quant_hedge_fund,,Beijing,Beijing,China,CN,北京市东城区建国门内大街8号中粮广场A座410室,39.9062,116.4237,address,True,low
@@ -1039,7 +1041,7 @@ hillsdale-investment-management,Hillsdale Investment Management,quant_asset_mana
 hillside-technologies,Hillside Technologies,prop_trading,,New York,NY,United States,US,"122 E 42nd St, Suite 4505, New York, NY 10168",40.7514,-73.9768,address,True,medium
 hilsian-asset-management-huishi,Hilsian Asset Management (Huishi),cta,https://www.hilsiancapital.com,Shanghai,Shanghai,China,CN,上海市浦东新区世纪大道1196号世纪汇二座905-906室,31.2286,121.5228,address,True,medium
 hnk-alpha,HNK Alpha,prop_trading,https://www.hnkalpha.com,Singapore,,Singapore,SG,"30 Cecil Street, #16-02, Prudential Tower, Singapore 049712",1.2828,103.8499,address,True,medium
-holaspa-global-trading,Holaspa Global Trading,prop_trading,,North Sydney,NSW,Australia,AU,"Suite 904, 213 Miller Street, North Sydney NSW 2060",-33.8361,151.2079,address,True,medium
+holaspa-global-trading,Holaspa Global Trading,prop_trading,https://holaspa.com/,North Sydney,NSW,Australia,AU,"Suite 904, 213 Miller Street, North Sydney NSW 2060",-33.8361,151.2079,address,True,medium
 hold-brothers,Hold Brothers,prop_trading,https://www.hold.com,New York,NY,United States,US,"One Pennsylvania Plaza, Suite 1510, New York, NY 10119",40.7515,-73.9929,address,True,medium
 hold-brothers,Hold Brothers,prop_trading,https://www.hold.com,Hoboken,NJ,United States,US,"79 Hudson Street, Suite 505, Hoboken, NJ 07030",40.7366,-74.0299,address,False,medium
 hongmeng-investment,Hongmeng Investment,quant_hedge_fund,,Shenzhen,Guangdong,China,CN,广东省深圳市南山区西北工业大学三航科技大厦2302,22.5309,113.9368,address,True,medium
@@ -1090,7 +1092,7 @@ huoli-asset-management,Huoli Asset Management,quant_hedge_fund,http://www.huolia
 hyperion-decimus,Hyperion Decimus,crypto_quant,https://www.hyperiondecimus.com,Maitland,FL,United States,US,"125 S. Swoope Ave, Suite 203, Maitland, FL 32751",28.6273,-81.3619,address,True,medium
 hyperithm,Hyperithm,crypto_quant,https://www.hyperithm.com,Seoul,,South Korea,KR,,37.5665,126.978,city,True,high
 hyperithm,Hyperithm,crypto_quant,https://www.hyperithm.com,Tokyo,,Japan,JP,"7F BizFeel Nihonbashi Kodenmacho, 7-16 Nihonbashi Kodenmacho, Chuo-ku, Tokyo",35.6918,139.7781,address,False,high
-hyphe,Hyphe,crypto_quant,https://hyphe.com,Munich,Bavaria,Germany,DE,,48.1371,11.5754,city,True,high
+hyphe,Hyphe,crypto_quant,https://hyphe.com,Munich,Bavaria,Germany,DE,"Adelgundenstraße 2, 80538 Munich",48.1371,11.5754,city,True,high
 ifquant-yifu,IFQuant (Yifu),quant_hedge_fund,,Hangzhou,Zhejiang,China,CN,浙江省杭州市萧山区盈丰街道润奥商务中心2幢802、803室,30.2344,120.2324,address,True,medium
 ifund-asset-management-aifang,iFund Asset Management (Aifang),quant_hedge_fund,http://www.ifundasset.com,Shanghai,Shanghai,China,CN,上海市浦东新区兰花路333号5楼502-506,31.2083,121.5585,address,True,high
 iii-capital-management,III Capital Management,multi_strategy,https://www.iiicm.com,Boca Raton,FL,United States,US,"777 Yamato Road, Suite 300, Boca Raton, FL 33431",26.3945,-80.0979,address,True,medium
@@ -1103,7 +1105,7 @@ imc-trading,IMC Trading,prop_trading,https://www.imc.com,Amsterdam,North Holland
 imc-trading,IMC Trading,prop_trading,https://www.imc.com,Chicago,IL,United States,US,"233 South Wacker Drive, Suite 4300, Chicago, IL 60606",41.8789,-87.6359,address,False,high
 imc-trading,IMC Trading,prop_trading,https://www.imc.com,New York,NY,United States,US,"100 Park Ave, Suite 3215, New York, NY 10017",40.7505,-73.979,address,False,high
 imc-trading,IMC Trading,prop_trading,https://www.imc.com,Sydney,NSW,Australia,AU,"Level 42, Quay Quarter Tower, 50 Bridge Street, Sydney NSW 2000",-33.863,151.21,address,False,high
-imc-trading,IMC Trading,prop_trading,https://www.imc.com,Hong Kong,,Hong Kong,HK,"Two International Finance Centre, 8 Finance Street, Central, Hong Kong",22.2793,114.1628,city,False,high
+imc-trading,IMC Trading,prop_trading,https://www.imc.com,Hong Kong,,Hong Kong,HK,"Two International Finance Centre, 8 Finance Street, Central, Hong Kong",22.286,114.1576,address,False,high
 imc-trading,IMC Trading,prop_trading,https://www.imc.com,Mumbai,Maharashtra,India,IN,"34th Level, Altimus, Dr GM Bhosale Marg, Worli, Mumbai 400018",19.0104,72.8183,address,False,high
 imc-trading,IMC Trading,prop_trading,https://www.imc.com,London,,United Kingdom,GB,"Unit 2B, 100 Liverpool Street, London EC2M 2AT",51.5178,-0.0822,address,False,high
 imc-trading,IMC Trading,prop_trading,https://www.imc.com,Zug,Zug,Switzerland,CH,"Poststrasse 2, 6300 Zug",47.16783,8.51665,address,False,high
@@ -1138,7 +1140,7 @@ invesco-quantitative-strategies,Invesco Quantitative Strategies,quant_asset_mana
 invesco-quantitative-strategies,Invesco Quantitative Strategies,quant_asset_manager,https://www.invesco.com/corporate/en/home.html,New York,NY,United States,US,,40.7128,-74.006,city,False,medium
 invesco-quantitative-strategies,Invesco Quantitative Strategies,quant_asset_manager,https://www.invesco.com/corporate/en/home.html,Boston,MA,United States,US,,42.3601,-71.0589,city,False,medium
 invesco-quantitative-strategies,Invesco Quantitative Strategies,quant_asset_manager,https://www.invesco.com/corporate/en/home.html,Melbourne,VIC,Australia,AU,,-37.8136,144.9631,city,False,medium
-invesco-quantitative-strategies,Invesco Quantitative Strategies,quant_asset_manager,https://www.invesco.com/corporate/en/home.html,Tokyo,,Japan,JP,,35.6762,139.6503,city,False,medium
+invesco-quantitative-strategies,Invesco Quantitative Strategies,quant_asset_manager,https://www.invesco.com/corporate/en/home.html,Tokyo,,Japan,JP,"14F Roppongi Hills Mori Tower, 6-10-1 Roppongi, Minato-ku, Tokyo 106-6114",35.6602,139.7292,address,False,medium
 investmath-capital-yushu,Investmath Capital (Yushu),quant_hedge_fund,http://www.investmath-capital.com,Shanghai,Shanghai,China,CN,上海市徐汇区淮海中路1285弄29号,31.2117,121.4425,address,True,high
 investmath-capital-yushu,Investmath Capital (Yushu),quant_hedge_fund,http://www.investmath-capital.com,Singapore,,Singapore,SG,"176 Orchard Road, #05-05 The Centrepoint, Singapore 238843",1.3019,103.8397,address,False,high
 ionic-capital-management,Ionic Capital Management,quant_hedge_fund,https://www.ioniccap.com,New York,NY,United States,US,"475 Fifth Avenue, 9th Floor, New York, NY 10017",40.7527,-73.9813,address,True,high
@@ -1146,7 +1148,7 @@ irage,iRage,prop_trading,https://www.irage.in,Mumbai,Maharashtra,India,IN,"Boome
 irage,iRage,prop_trading,https://www.irage.in,GIFT City,Gujarat,India,IN,"Unit 1 & 2, 17th Floor, GIFT One Tower, Zone 5, GIFT City, Gandhinagar 382050",23.1609,72.6839,address,False,high
 irage,iRage,prop_trading,https://www.irage.in,Kolkata,West Bengal,India,IN,"J1/14, Block EP & GP, 9th Floor, Sector V, Salt Lake City, Kolkata 700091",22.5735,88.4331,address,False,high
 irivest-investment-managers,IRIVEST Investment Managers,quant_asset_manager,https://www.irivest.com,Luxembourg,,Luxembourg,LU,"24 avenue de la Liberté, L-1930 Luxembourg",49.6045,6.1298,address,True,medium
-irivest-investment-managers,IRIVEST Investment Managers,quant_asset_manager,https://www.irivest.com,Paris,,France,FR,"68 rue Pierre Charron, 75008 Paris",48.8535,2.3484,city,False,medium
+irivest-investment-managers,IRIVEST Investment Managers,quant_asset_manager,https://www.irivest.com,Paris,,France,FR,"68 rue Pierre Charron, 75008 Paris",48.87,2.3044,address,False,medium
 isam,ISAM,cta,https://www.isam.com,London,,United Kingdom,GB,"40 Leadenhall Street, London EC3A 2BJ",51.5133,-0.0786,address,True,high
 isam,ISAM,cta,https://www.isam.com,Hong Kong,,Hong Kong,HK,"Suite 3601-2, Tower Two, Times Square, 1 Matheson Street, Causeway Bay",22.2781,114.1822,address,False,high
 isam,ISAM,cta,https://www.isam.com,Boca Raton,FL,United States,US,"5100 Town Center Circle, Tower II, Suite 450, Boca Raton, FL 33486",26.3627,-80.122,address,False,high
@@ -1157,7 +1159,7 @@ iv-capital,IV Capital,prop_trading,https://iv-capital.com,Frankfurt,Hesse,German
 iv-capital,IV Capital,prop_trading,https://iv-capital.com,London,,United Kingdom,GB,"128 City Road, London EC1V 2NX",51.5266,-0.0884,address,False,medium
 iv-capital,IV Capital,prop_trading,https://iv-capital.com,Riga,,Latvia,LV,"Roberta Hirša iela 1, Rīga",56.9635,24.1132,address,False,medium
 iv-capital,IV Capital,prop_trading,https://iv-capital.com,Dubai,,United Arab Emirates,AE,,25.2048,55.2708,city,False,medium
-ixi-investments,IXI Investments,cta,https://www.ixi.com,Limassol,,Cyprus,CY,,34.7071,33.0226,city,True,medium
+ixi-investments,IXI Investments,cta,https://www.ixi.com,Limassol,,Cyprus,CY,"Syntagmatos Square, Old Port, Building X1, 1st Floor, 3042 Limassol, Cyprus",34.7071,33.0226,city,True,medium
 j-d-turner-capital,J.D. Turner Capital,cta,https://www.jdturnercapital.com,Rosedale,MD,United States,US,"1514 Cavel Rd, Rosedale, MD 21237",39.333,-76.506,address,True,medium
 j-royal-asset-management-junrong,J.Royal Asset Management (Junrong),quant_hedge_fund,http://www.jroyal.cn,Shanghai,Shanghai,China,CN,上海市浦东新区杨高南路729号第13层01B单元,31.2158,121.5304,address,True,high
 jacobs-levy-equity-management,Jacobs Levy Equity Management,quant_asset_manager,https://jlem.com,Florham Park,NJ,United States,US,"100 Campus Drive, Florham Park, NJ 07932",40.7833,-74.4303,address,True,high
@@ -1252,7 +1254,7 @@ kapitalo-investimentos,Kapitalo Investimentos,multi_strategy,https://www.kapital
 kapitalo-investimentos,Kapitalo Investimentos,multi_strategy,https://www.kapitalo.com.br,Rio de Janeiro,RJ,Brazil,BR,"Av. Ataulfo de Paiva, 1235, 4 andar, Leblon, Rio de Janeiro, RJ 22440-034",-22.984,-43.2213,address,False,medium
 karamazov-quants,Karamazov Quants,prop_trading,,Gandhinagar,Gujarat,India,IN,"Unit P03-02B, 3rd floor, Tower A, WTC Gift City, Block 51, Road 5E, Zone 5, GIFT City, Gandhinagar",23.16,72.684,city,True,low
 katonah-eve,Katonah EvE,cta,https://www.katonaheve.com,Chicago,IL,United States,US,"425 S. Financial Place, Suite 1525, Chicago, IL 60605",41.8757,-87.6331,address,True,medium
-kbit-management,Kbit Management,crypto_quant,https://www.kbit.com,San Diego,CA,United States,US,,32.7157,-117.1611,city,True,medium
+kbit-management,Kbit Management,crypto_quant,https://www.kbit.com,San Diego,CA,United States,US,"10089 Willow Creek Road, Suite 200, San Diego, CA 92131",32.9013,-117.1094,address,True,medium
 kendall-square-capital-kaidu,Kendall Square Capital (Kaidu),quant_hedge_fund,http://www.kendallsquarecap.com,Beijing,Beijing,China,CN,北京市朝阳区建国路91号金地中心A座32层3207-3215,39.9089,116.4677,address,True,high
 kepos-capital,Kepos Capital,quant_hedge_fund,https://www.keposcapital.com,New York,NY,United States,US,"11 Times Square, 35th Floor, New York, NY 10036",40.7568,-73.9897,address,True,high
 kepos-capital,Kepos Capital,quant_hedge_fund,https://www.keposcapital.com,Naples,FL,United States,US,"4850 Tamiami Trail North, Naples, FL 34103",26.1086,-81.7495,address,False,high
@@ -1260,7 +1262,7 @@ kerdos,Kerdos,prop_trading,https://www.kerdos.de,Düsseldorf,North Rhine-Westpha
 kershner-trading-group,Kershner Trading Group,prop_trading,https://www.kershnertrading.com,Austin,TX,United States,US,"1825-B Kramer Lane, Suite 200, Austin, TX 78758",30.3869,-97.7067,address,True,medium
 kershner-trading-group,Kershner Trading Group,prop_trading,https://www.kershnertrading.com,New York,NY,United States,US,,40.7128,-74.006,city,False,medium
 kershner-trading-group,Kershner Trading Group,prop_trading,https://www.kershnertrading.com,Shanghai,,China,CN,,31.2304,121.4737,city,False,medium
-keyrock,Keyrock,crypto_quant,https://keyrock.com,Brussels,,Belgium,BE,"Avenue Louise 480, 1050 Brussels",50.8503,4.3517,city,True,high
+keyrock,Keyrock,crypto_quant,https://keyrock.com,Brussels,,Belgium,BE,"Avenue Louise 480, 1050 Brussels",50.8171,4.3722,address,True,high
 keyrock,Keyrock,crypto_quant,https://keyrock.com,London,,United Kingdom,GB,"Keyrock UK Limited, 53-64 Chancery Lane, London WC2A 1QS",51.5175,-0.1129,address,False,high
 keyrock,Keyrock,crypto_quant,https://keyrock.com,New York,NY,United States,US,,40.7128,-74.006,city,False,high
 keyrock,Keyrock,crypto_quant,https://keyrock.com,Chicago,IL,United States,US,,41.8781,-87.6298,city,False,high
@@ -1329,7 +1331,7 @@ lighthouse-investment-partners,Lighthouse Investment Partners,multi_strategy,htt
 lilong-asset-management,Lilong Asset Management,quant_hedge_fund,,Shanghai,Shanghai,China,CN,上海市黄浦区中山南路1777弄2号楼,31.2096,121.4947,address,True,low
 lind-capital,Lind Capital,prop_trading,https://lindcapital.com,Aarhus,,Denmark,DK,"Mariane Thomsens Gade 2F, 9th floor, 8000 Aarhus C",56.1653,10.2285,address,True,high
 linden-advisors,Linden Advisors,multi_strategy,https://www.lindenlp.com,New York,NY,United States,US,"590 Madison Avenue, 32ND Floor, New York, NY 10022",40.7621,-73.9726,address,True,medium
-linden-advisors,Linden Advisors,multi_strategy,https://www.lindenlp.com,Hong Kong,,Hong Kong,HK,"Room 3201, Champion Tower, 3 Garden Road, Central, Hong Kong",22.28,114.1588,city,False,medium
+linden-advisors,Linden Advisors,multi_strategy,https://www.lindenlp.com,Hong Kong,,Hong Kong,HK,"Room 3201, Champion Tower, 3 Garden Road, Central, Hong Kong",22.2785,114.1605,address,False,medium
 linden-shore,Linden Shore,crypto_quant,https://www.lindenshore.com,New York,NY,United States,US,,40.7127,-74.006,city,True,medium
 linghan-private-fund,Linghan Private Fund,quant_hedge_fund,,Hangzhou,Zhejiang,China,CN,浙江省杭州市萧山区广孚中心2707-2室,30.2464,120.2376,address,True,medium
 lingjun-investment,Lingjun Investment,quant_hedge_fund,https://www.lingjuninvest.com,Beijing,Beijing,China,CN,北京市海淀区海淀大街3号鼎好DH3-A座5层,39.9832,116.3083,address,True,high
@@ -1349,7 +1351,7 @@ lmr-partners,LMR Partners,multi_strategy,https://www.lmrpartners.com,Zurich,,Swi
 lmr-partners,LMR Partners,multi_strategy,https://www.lmrpartners.com,Glasgow,,United Kingdom,GB,"6th Floor, 180 West George Street, Glasgow G2 2NR",55.8627,-4.2575,address,False,high
 lmr-partners,LMR Partners,multi_strategy,https://www.lmrpartners.com,Dubai,,United Arab Emirates,AE,"Unit L19-01, ICD Brookfield Place, Al Mustaqbal Street, DIFC",25.2126,55.281,address,False,high
 lmr-partners,LMR Partners,multi_strategy,https://www.lmrpartners.com,Dublin,,Ireland,IE,"35 Shelbourne Road, Ballsbridge, Dublin D04 A4E0",53.3309,-6.23218,address,False,high
-lo-tech,LO:TECH,crypto_quant,https://lo.tech,London,,United Kingdom,GB,,51.5072,-0.1276,city,True,medium
+lo-tech,LO:TECH,crypto_quant,https://lo.tech,London,,United Kingdom,GB,"101 New Cavendish Street, 1st Floor South, London W1W 6XH",51.5206,-0.1411,address,True,medium
 logica-capital-advisers,Logica Capital Advisers,quant_hedge_fund,https://www.logicafunds.com,Los Angeles,CA,United States,US,"11726 San Vicente Blvd., Suite 260, Los Angeles, CA 90049",34.0532,-118.4665,address,True,medium
 long-life-quant-jiuqi-lianghe,Long Life Quant (Jiuqi Lianghe),quant_hedge_fund,http://www.liangheinvest.com,Shenzhen,Guangdong,China,CN,广东省深圳市福田区福华路中央西谷大厦1301,22.5296,114.0353,address,True,medium
 long-trend-capital-rongcheng,Long Trend Capital (Rongcheng),quant_hedge_fund,http://www.rongchengtech.com,Shanghai,Shanghai,China,CN,上海市浦东新区佳京路455弄2号,31.2726,121.6072,address,True,medium
@@ -1473,7 +1475,7 @@ meson-quantitative-management,Meson Quantitative Management,quant_hedge_fund,htt
 met-traders,Met Traders,prop_trading,https://mettraders.com,London,England,United Kingdom,GB,"79 Maygrove Road, London NW6 2EG",51.5462,-0.1979,address,True,high
 met-traders,Met Traders,prop_trading,https://mettraders.com,Dubai,,United Arab Emirates,AE,,25.2048,55.2708,city,False,high
 metagram-investment-yuantu,Metagram Investment (Yuantu),quant_hedge_fund,http://www.metagraminvest.com,Shanghai,Shanghai,China,CN,上海市浦东新区杨高南路99弄保利浦开金融中心T1楼21层2103单元,31.2212,121.5324,address,True,high
-methodica-capital-partners,Methodica Capital Partners,quant_hedge_fund,,Copenhagen,,Denmark,DK,,55.6761,12.5683,city,True,medium
+methodica-capital-partners,Methodica Capital Partners,quant_hedge_fund,https://methodica.net/,Copenhagen,,Denmark,DK,"C/O NOHO ApS, Flæsketorvet 68, 1., 1711 København V",55.6761,12.5683,city,True,medium
 methodical-investment-management,Methodical Investment Management,quant_asset_manager,https://methodical.co.za,Cape Town,Western Cape,South Africa,ZA,"3 Cardiff Castle, 58 Main Street, Newlands, Cape Town, 7700",-33.9769,18.4586,address,True,high
 metori-capital-management,Metori Capital Management,cta,https://www.metori.com,Paris,Île-de-France,France,FR,"9 rue de la Paix, 75002 Paris",48.8691,2.3308,address,True,high
 metori-capital-management,Metori Capital Management,cta,https://www.metori.com,Princeton,NJ,United States,US,"98 Olden Lane, Princeton, NJ 08540",40.3348,-74.667,address,False,high
@@ -1575,6 +1577,7 @@ ninety-one-4factor,Ninety One 4Factor,quant_asset_manager,https://ninetyone.com,
 ninety-one-4factor,Ninety One 4Factor,quant_asset_manager,https://ninetyone.com,Cape Town,Western Cape,South Africa,ZA,"36 Hans Strijdom Avenue, Foreshore, Cape Town",-33.9157,18.4223,address,False,medium
 ningxia-desheng-fund-management,Ningxia Desheng Fund Management,quant_hedge_fund,,Yinchuan,Ningxia,China,CN,宁夏回族自治区银川市金凤区宁夏银川市金凤区力德财富中心24层03室,38.4719,106.2464,address,True,medium
 nino-options,Nino Options,prop_trading,https://www.nino-options.nl,Amsterdam,North Holland,Netherlands,NL,"Beursplein 5, 1012 JW Amsterdam",52.3744,4.896,address,True,medium
+nino-options,Nino Options,prop_trading,https://www.nino-options.nl,Paris,,France,FR,,48.8567,2.3522,city,False,medium
 nitor-energy,Nitor Energy,prop_trading,https://nitorenergy.com,Aarhus,,Denmark,DK,"Europaplads 8B, 1., 8000 Aarhus C",56.1532,10.2118,address,True,high
 niuda-investment,Niuda Investment,quant_hedge_fund,,Zhuhai,Guangdong,China,CN,广东省珠海市香洲区横琴新区琴朗道88号1401-1402办公,22.1166,113.5432,city,True,medium
 nj-asset-management,NJ Asset Management,quant_asset_manager,https://www.njmutualfund.com,Mumbai,Maharashtra,India,IN,,19.076,72.8777,city,True,medium
@@ -1610,13 +1613,15 @@ olz,OLZ,quant_asset_manager,https://olz.ch,Zurich,Zurich,Switzerland,CH,"Gessner
 omniscience-capital,OmniScience Capital,quant_asset_manager,https://www.omnisciencecapital.com,Mumbai,Maharashtra,India,IN,"Awfis, 1st Floor, B Wing, Parinee Crescenzo, G Block, BKC, Mumbai 400051",19.0672,72.865,address,True,medium
 one-eleven-capital,One Eleven Capital,quant_hedge_fund,https://www.111cap.com,Paris,Île-de-France,France,FR,"9 rue de la Paix, 75002 Paris",48.8691,2.3308,address,True,high
 one-river-asset-management,One River Asset Management,quant_hedge_fund,https://www.oneriveram.com,Stamford,CT,United States,US,"2200 Atlantic Street, Suite 310, Stamford, CT 06902",41.0491,-73.5396,address,True,high
+one-river-asset-management,One River Asset Management,quant_hedge_fund,https://www.oneriveram.com,Santa Barbara,CA,United States,US,,34.417,-119.7,city,False,high
+one-river-asset-management,One River Asset Management,quant_hedge_fund,https://www.oneriveram.com,Zurich,,Switzerland,CH,,47.3744,8.5411,city,False,high
 open-futures,Open Futures,prop_trading,https://www.openfutures.in,New Delhi,Delhi,India,IN,"401/403 Chiranjiv Tower, 43 Nehru Place, New Delhi 110019",28.5497,77.2501,address,True,high
 open-futures,Open Futures,prop_trading,https://www.openfutures.in,Noida,Uttar Pradesh,India,IN,"Riana Tower, Floor 6, Plot A-59, Sector 136, Noida 201305",28.51,77.404,address,False,high
 open-futures,Open Futures,prop_trading,https://www.openfutures.in,Gurugram,Haryana,India,IN,"407, 4th Floor, Palm Spring Plaza, Sector 54, Golf Course Road, Gurugram 122001",28.4453,77.1014,address,False,high
 open-futures,Open Futures,prop_trading,https://www.openfutures.in,GIFT City,Gujarat,India,IN,"Unit 652, 6th Floor, Signature Building, Block 13B, Zone 1, GIFT SEZ, Gandhinagar 382355",23.16,72.685,address,False,high
 optica,Optica,quant_hedge_fund,https://optica.xyz,Seattle,WA,United States,US,,47.6062,-122.3321,city,True,medium
 optimax-energy,Optimax Energy,prop_trading,https://www.optimax-energy.de,Leipzig,Saxony,Germany,DE,"Käthe-Kollwitz-Straße 1, 04109 Leipzig",51.3417,12.3688,address,True,high
-optimus-prime-securities-research,Optimus Prime Securities & Research,prop_trading,,Bengaluru,Karnataka,India,IN,,12.9716,77.5946,city,True,medium
+optimus-prime-securities-research,Optimus Prime Securities & Research,prop_trading,https://www.optimusprimeresearch.com/,Bengaluru,Karnataka,India,IN,,12.9716,77.5946,city,True,medium
 optiver,Optiver,prop_trading,https://www.optiver.com,Amsterdam,North Holland,Netherlands,NL,"Strawinskylaan 3095, 1077 ZX Amsterdam",52.3398,4.8699,address,True,high
 optiver,Optiver,prop_trading,https://www.optiver.com,Austin,TX,United States,US,"11501 Alterra Parkway, Suite 600, Austin, TX 78758",30.40065,-97.71988,address,False,high
 optiver,Optiver,prop_trading,https://www.optiver.com,Chicago,IL,United States,US,"130 East Randolph, Suite 800, Chicago, IL 60601",41.8847,-87.6221,address,False,high
@@ -1667,6 +1672,7 @@ parhelion,Parhelion,prop_trading,http://parheliontrading.com,London,,United King
 parhelion,Parhelion,prop_trading,http://parheliontrading.com,New York,NY,United States,US,,40.7128,-74.006,city,False,high
 parhelion,Parhelion,prop_trading,http://parheliontrading.com,Dubai,,United Arab Emirates,AE,,25.2048,55.2708,city,False,high
 parigain-asset-management-juncheng,Parigain Asset Management (Juncheng),quant_hedge_fund,http://www.parigain.com,Zhuhai,Guangdong,China,CN,广东省珠海市香洲区横琴粤澳深度合作区琴朗道91号1911办公,22.1423,113.5173,address,True,medium
+parigain-asset-management-juncheng,Parigain Asset Management (Juncheng),quant_hedge_fund,http://www.parigain.com,Shenzhen,,China,CN,深圳市南山区高新南九道39号湾区创新大厦B座3003房,22.5467,114.0544,city,False,medium
 parx-trading,ParX Trading,prop_trading,,New York,NY,United States,US,"675 W 59th Street, Suite 1010, New York, NY 10019",40.7725,-73.9925,address,True,medium
 patronus-tradetech,Patronus Tradetech,prop_trading,https://patronustradetech.com,Noida,Uttar Pradesh,India,IN,"A-107, Ithum Tower A, Sector 62, Noida, Uttar Pradesh 201301",28.6263,77.3725,address,True,high
 pdt-partners,PDT Partners,quant_hedge_fund,https://www.pdtpartners.com,New York,NY,United States,US,"60 Columbus Circle, 18th Floor, New York, NY 10023",40.7685,-73.9825,address,True,high
@@ -1704,7 +1710,7 @@ pinpoint-asset-management,Pinpoint Asset Management,multi_strategy,https://www.p
 pinpoint-asset-management,Pinpoint Asset Management,multi_strategy,https://www.pinpointfund.com,Mumbai,Maharashtra,India,IN,,19.076,72.8777,city,False,medium
 pinpoint-asset-management,Pinpoint Asset Management,multi_strategy,https://www.pinpointfund.com,Tokyo,,Japan,JP,,35.6812,139.7671,city,False,medium
 pinpoint-asset-management,Pinpoint Asset Management,multi_strategy,https://www.pinpointfund.com,Singapore,,Singapore,SG,"1 Wallich Street, #24-05 Guoco Tower, Singapore 078881",1.2769,103.8457,address,False,medium
-pl-capital-aqua,PL Capital AQUA,quant_asset_manager,https://www.plindia.com,Mumbai,Maharashtra,India,IN,,19.076,72.8777,city,True,medium
+pl-capital-aqua,PL Capital AQUA,quant_asset_manager,https://www.plindia.com,Mumbai,Maharashtra,India,IN,"3rd Floor, Sadhana House, 570, P. B. Marg, Behind Mahindra Tower, Mumbai - 400 018",19.076,72.8777,city,True,medium
 plato-investment-management,Plato Investment Management,quant_asset_manager,https://plato.com.au,Sydney,NSW,Australia,AU,"Level 25, Australia Square Tower, 264 George Street, Sydney NSW 2000",-33.8649,151.2078,address,True,medium
 plutus-research,Plutus Research,prop_trading,https://www.plutusresearch.com,Bengaluru,Karnataka,India,IN,"Whitefield, Bengaluru",12.9698,77.75,city,True,medium
 plutus-research,Plutus Research,prop_trading,https://www.plutusresearch.com,Ahmedabad,Gujarat,India,IN,,23.0225,72.5714,city,False,medium
@@ -1782,7 +1788,12 @@ qcam-currency-asset-management,QCAM Currency Asset Management,quant_asset_manage
 qcp-capital,QCP Capital,crypto_quant,https://www.qcpgroup.com/,Singapore,,Singapore,SG,"30 Cecil Street, #12-01, Prudential Tower, Singapore 049712",1.2828,103.8499,address,True,medium
 qdra,QDRA,cta,https://qdra.com.au,Sydney,NSW,Australia,AU,,-33.8688,151.2093,city,True,medium
 qed-capital-advisors,QED Capital Advisors,quant_asset_manager,https://qedcap.com,Mumbai,MH,India,IN,"104, Rajan House, Appasaheb Marathe Marg, Prabhadevi, Mumbai 400025",19.0131,72.8282,address,True,high
-qi-cap-investments,QI Cap Investments,prop_trading,,Gurugram,Haryana,India,IN,,28.4595,77.0266,city,True,low
+qi-cap-investments,QI Cap Investments,prop_trading,https://www.qicap.ai/,Gurugram,Haryana,India,IN,"G-27, Quest Offices, 15th Floor, Ocus Quantum Mall, Sector 51, Gurugram, Haryana 122003",28.4595,77.0266,city,True,low
+qi-cap-investments,QI Cap Investments,prop_trading,https://www.qicap.ai/,Mumbai,,India,IN,"8th Floor, Cnergy IT Park, RB Anant Desai Marg, Prabhadevi, Mumbai, Maharashtra 400025",19.0761,72.8775,city,False,low
+qi-cap-investments,QI Cap Investments,prop_trading,https://www.qicap.ai/,Bengaluru,,India,IN,,12.9789,77.5917,city,False,low
+qi-cap-investments,QI Cap Investments,prop_trading,https://www.qicap.ai/,Gandhinagar,,India,IN,GIFT City,23.223,72.65,city,False,low
+qi-cap-investments,QI Cap Investments,prop_trading,https://www.qicap.ai/,Singapore,,Singapore,SG,"33 Ubi Avenue 3, #08-68, Vertex, Singapore 408868",1.283,103.833,city,False,low
+qi-cap-investments,QI Cap Investments,prop_trading,https://www.qicap.ai/,Dubai,,United Arab Emirates,AE,,25.2047,55.2708,city,False,low
 qian-guan-fund-management,Qian Guan Fund Management,quant_hedge_fund,,Beijing,Beijing,China,CN,北京市朝阳区东四环中路60号楼21层2107,39.9124,116.4851,address,True,medium
 qianshangquan-private-fund,Qianshangquan Private Fund,quant_hedge_fund,,Shanghai,Shanghai,China,CN,上海市闵行区剑川路1000弄龙湖蓝海引擎606室,31.0291,121.4109,address,True,medium
 qianxiang-asset-management,Qianxiang Asset Management,quant_hedge_fund,http://www.qxinvest.com,Shanghai,Shanghai,China,CN,上海市浦东新区福山路500号城建国际中心8楼,31.2245,121.5274,address,True,high
@@ -1948,13 +1959,13 @@ renaissance-technologies,Renaissance Technologies,quant_hedge_fund,https://www.r
 research-affiliates,Research Affiliates,quant_asset_manager,https://www.researchaffiliates.com,Newport Beach,CA,United States,US,"660 Newport Center Drive, Suite 300, Newport Beach, CA 92660",33.61904,-117.87416,address,True,high
 research-affiliates,Research Affiliates,quant_asset_manager,https://www.researchaffiliates.com,London,,United Kingdom,GB,"78-79 Pall Mall, London SW1Y 5ES",51.506,-0.1365,address,False,high
 resolve-asset-management,ReSolve Asset Management,cta,https://investresolve.com,Toronto,ON,Canada,CA,"401 Bay Street, 16th Floor, Toronto, ON M5H 2Y4",43.6518,-79.3811,address,True,medium
-revolution-capital-management,Revolution Capital Management,cta,,Denver,CO,United States,US,"600 17th Street, Suite 610 S, Denver, CO 80202",39.7454,-104.9902,address,True,low
+revolution-capital-management,Revolution Capital Management,cta,https://www.revolutionfutures.com/,Denver,CO,United States,US,"600 17th Street, Suite 610 S, Denver, CO 80202",39.7454,-104.9902,address,True,low
 riturn-asset-management-ningyongfu,Riturn Asset Management (Ningyongfu),quant_hedge_fund,http://nyffund.com,Shanghai,Shanghai,China,CN,上海市浦东新区民生路1188号1188金融中心1608A单元,31.2286,121.5438,address,True,medium
 rk-capital-management-weston,RK Capital Management (Weston),quant_hedge_fund,https://rkcapl.com,Weston,FL,United States,US,"2500 Weston Road, Suite 211, Weston, FL 33331",26.0856,-80.3716,address,True,medium
 robeco-quantitative-investing,Robeco Quantitative Investing,quant_asset_manager,https://www.robeco.com,Rotterdam,South Holland,Netherlands,NL,"Weena 850, 3014 DA Rotterdam",51.9224,4.4693,address,True,medium
-rock-bund-capital,Rock Bund Capital,crypto_quant,,Singapore,,Singapore,SG,,1.2903,103.852,city,True,medium
-rock-bund-capital,Rock Bund Capital,crypto_quant,,Shanghai,,China,CN,,31.2304,121.4737,city,False,medium
-rock-bund-capital,Rock Bund Capital,crypto_quant,,Hong Kong,,Hong Kong,HK,,22.2793,114.1628,city,False,medium
+rock-bund-capital,Rock Bund Capital,crypto_quant,https://www.rockbundcapital.com/,Singapore,,Singapore,SG,,1.2903,103.852,city,True,medium
+rock-bund-capital,Rock Bund Capital,crypto_quant,https://www.rockbundcapital.com/,Shanghai,,China,CN,,31.2304,121.4737,city,False,medium
+rock-bund-capital,Rock Bund Capital,crypto_quant,https://www.rockbundcapital.com/,Hong Kong,,Hong Kong,HK,,22.2793,114.1628,city,False,medium
 rokos-capital-management,Rokos Capital Management,multi_strategy,https://www.rokoscapital.com,London,,United Kingdom,GB,"23 Savile Row, London W1S 2ET",51.511,-0.1405,address,True,medium
 rokos-capital-management,Rokos Capital Management,multi_strategy,https://www.rokoscapital.com,New York,NY,United States,US,"645 Fifth Avenue, New York, NY 10022",40.7596,-73.9764,address,False,medium
 rokos-capital-management,Rokos Capital Management,multi_strategy,https://www.rokoscapital.com,Singapore,,Singapore,SG,"9 Temasek Boulevard, #12-01/02, Suntec Tower Two, Singapore 038989",1.2958,103.8593,address,False,medium
@@ -1984,8 +1995,8 @@ saccade-capital,Saccade Capital,prop_trading,https://www.saccadecapital.com,Sing
 sage-investment-management-ruice,Sage Investment Management (Ruice),quant_hedge_fund,,Beijing,Beijing,China,CN,北京市朝阳区曙光西里甲5号院21号楼10层1005单元,39.9604,116.4477,address,True,low
 sagora-capital,Sagora Capital,prop_trading,https://www.sagoracapital.de,Hettenshausen,Bavaria,Germany,DE,"Sperlring 2, 85276 Hettenshausen",48.5013,11.5236,city,True,high
 saichild-proprietary-trading,Saichild Proprietary Trading,prop_trading,https://www.saichild.com/spt,Seoul,,South Korea,KR,,37.5665,126.978,city,True,medium
-samvitti-capital,Samvitti Capital,quant_asset_manager,,Bengaluru,Karnataka,India,IN,,12.9716,77.5946,city,True,medium
-samvitti-capital,Samvitti Capital,quant_asset_manager,,Mulki,Karnataka,India,IN,,13.091,74.794,city,False,medium
+samvitti-capital,Samvitti Capital,quant_asset_manager,https://www.samvitticapital.in/,Bengaluru,Karnataka,India,IN,"No.16, II A Cross, SBI Colony, Koramangala, 3rd Block, Bangalore 560 034",12.9716,77.5946,city,True,medium
+samvitti-capital,Samvitti Capital,quant_asset_manager,https://www.samvitticapital.in/,Mulki,Karnataka,India,IN,,13.091,74.794,city,False,medium
 sanctum-fi,Sanctum FI,quant_asset_manager,https://www.sanctumfi.com,London,,United Kingdom,GB,"Summit House, 12 Red Lion Square, London WC1R 4HQ",51.5187,-0.1188,address,True,high
 sapientia-technologies-zhilong-capital,Sapientia Technologies (Zhilong Capital),quant_hedge_fund,,Shenzhen,Guangdong,China,CN,广东省深圳市福田区深南大道7888号东海国际中心B座4层401D,22.5394,114.0166,address,True,medium
 sarpen-quant-investments,Sarpen Quant Investments,quant_hedge_fund,https://www.sarpen.com.br,Sao Paulo,SP,Brazil,BR,"Av. Brigadeiro Faria Lima 2179, cj. 42, Jardim Paulistano, São Paulo, SP 01452-000",-23.576,-46.6874,address,True,medium
@@ -2018,7 +2029,7 @@ schonfeld-strategic-advisors,Schonfeld Strategic Advisors,multi_strategy,https:/
 schonfeld-strategic-advisors,Schonfeld Strategic Advisors,multi_strategy,https://www.schonfeld.com,Bellevue,WA,United States,US,"10655 NE 4th Street, Suite 630, Bellevue, WA 98004",47.6138,-122.1977,address,False,high
 schroders-qep,Schroders QEP,quant_asset_manager,https://www.schroders.com,London,England,United Kingdom,GB,"1 London Wall Place, London EC2Y 5AU",51.5175,-0.093,address,True,medium
 schroders-qep,Schroders QEP,quant_asset_manager,https://www.schroders.com,Sydney,NSW,Australia,AU,"Level 17, 39 Martin Place, Sydney NSW 2000",-33.8688,151.2093,city,False,medium
-schroders-qep,Schroders QEP,quant_asset_manager,https://www.schroders.com,Hong Kong,,Hong Kong,HK,"Level 33, Two Pacific Place, 88 Queensway, Hong Kong",22.2793,114.1628,city,False,medium
+schroders-qep,Schroders QEP,quant_asset_manager,https://www.schroders.com,Hong Kong,,Hong Kong,HK,"Level 33, Two Pacific Place, 88 Queensway, Hong Kong",22.277,114.1643,address,False,medium
 schroders-qep,Schroders QEP,quant_asset_manager,https://www.schroders.com,New York,NY,United States,US,"7 Bryant Park, 19th Floor, New York, NY 10018",40.7531,-73.9855,address,False,medium
 science-wave-capital,Science Wave Capital,quant_hedge_fund,,Istanbul,,Turkey,TR,"Zorlu Center, Levazim, Besiktas, Istanbul",41.0665,29.018,address,True,medium
 scient-capital,Scient Capital,quant_asset_manager,https://www.scientcapital.com/,Mumbai,MH,India,IN,"Unit 216, Trade Center, Bandra Kurla Complex, Bandra East, Mumbai 400051",19.0731,72.8699,address,True,medium
@@ -2038,13 +2049,13 @@ seven-capital-management,Seven Capital Management,quant_asset_manager,https://ww
 seven-points-capital,Seven Points Capital,prop_trading,https://www.sevenpointscapital.com,New York,NY,United States,US,"150 East 52nd Street, New York, NY 10022",40.7575,-73.9705,address,True,medium
 seven-points-capital,Seven Points Capital,prop_trading,https://www.sevenpointscapital.com,Phoenix,AZ,United States,US,,33.4484,-112.074,city,False,medium
 seven-points-capital,Seven Points Capital,prop_trading,https://www.sevenpointscapital.com,Fort Lauderdale,FL,United States,US,,26.1224,-80.1373,city,False,medium
-seven-points-capital,Seven Points Capital,prop_trading,https://www.sevenpointscapital.com,London,,United Kingdom,GB,,51.5072,-0.1276,city,False,medium
-seven-research,Seven Research,quant_hedge_fund,https://www.sevenresearch.com,New York,NY,United States,US,,40.7128,-74.006,city,True,high
+seven-points-capital,Seven Points Capital,prop_trading,https://www.sevenpointscapital.com,London,,United Kingdom,GB,"1 Fore Street Avenue, Office 03-121, London EC2Y 9DT",51.5179,-0.0902,address,False,medium
+seven-research,Seven Research,quant_hedge_fund,https://www.sevenresearch.com,New York,NY,United States,US,"61-63 Crosby Street, New York, NY",40.7222,-73.9983,address,True,high
 shangguoxiang-private-fund,Shangguoxiang Private Fund,cta,,Beijing,Beijing,China,CN,北京市朝阳区东大桥路8号院3号楼8层801、802、803室,39.9144,116.4441,address,True,medium
 shanghairongqitouziguanliyouxiangongsi,Shanghairongqitouziguanliyouxiangongsi,quant_hedge_fund,,Shanghai,Shanghai,China,CN,上海市徐汇区肇嘉浜路807号五洲国际大厦901室,31.1998,121.4433,address,True,medium
 shangya-investment-elegant,Shangya Investment (Elegant),quant_hedge_fund,http://www.shangyafund.com,Shanghai,Shanghai,China,CN,上海市浦东新区浦东新区杨高南路759号陆家嘴世纪金融广场2号楼903室,31.215,121.5305,address,True,medium
 shanhai-fund,Shanhai Fund,quant_hedge_fund,,Shenzhen,Guangdong,China,CN,广东省深圳市福田区沙头街道天安社区深南大道6023号耀华创建大厦16层1611单元,22.5376,114.018,address,True,low
-share-india-securities,Share India Securities,prop_trading,https://www.shareindia.com,Noida,Uttar Pradesh,India,IN,,28.5355,77.391,city,True,medium
+share-india-securities,Share India Securities,prop_trading,https://www.shareindia.com,Noida,Uttar Pradesh,India,IN,"A-15, Sector-64, Noida, Distt. Gautam Buddha Nagar, Uttar Pradesh-201301",28.5355,77.391,city,True,medium
 share-india-securities,Share India Securities,prop_trading,https://www.shareindia.com,GIFT City,Gujarat,India,IN,,23.1609,72.6839,city,False,medium
 shayu-asset-management,Shayu Asset Management,quant_hedge_fund,,Guangzhou,Guangdong,China,CN,广东省广州市番禺区南村镇万惠二路113号1123,23.0069,113.3453,address,True,medium
 shengbo-asset-management,Shengbo Asset Management,quant_hedge_fund,,Zhengzhou,Henan,China,CN,河南省郑州市金水区郑东新区东风南路东金水东路北绿地新都会9号楼2807室,34.7709,113.7635,address,True,medium
@@ -2069,6 +2080,7 @@ shufa-private-fund,Shufa Private Fund,quant_hedge_fund,https://www.shufasimu.com
 shuiduiquan-asset-management,Shuiduiquan Asset Management,quant_hedge_fund,,Hangzhou,Zhejiang,China,CN,浙江省杭州市淳安县千岛湖镇万成商业中心6幢805室,29.6093,119.073,address,True,medium
 shuimu-changliang-tsinghua-long-term-quant,Shuimu Changliang (Tsinghua Long-term Quant),quant_hedge_fund,,Beijing,Beijing,China,CN,北京市海淀区东升科技园北领地 B-2栋 515B,40.0441,116.3495,address,True,medium
 sichuan-quantitative-thinking-investment-qicheng,Sichuan Quantitative Thinking Investment (Qicheng),quant_hedge_fund,,Chengdu,Sichuan,China,CN,四川省成都市武侯区天府大道北段28号茂业中心C座2517、2518室,30.5916,104.0636,address,True,medium
+signalbridge-wealth,SignalBridge Wealth,quant_asset_manager,https://www.signalbridgewealth.com/,Fairfield,CT,United States,US,,41.1408,-73.2613,city,True,medium
 siliang-capital,Siliang Capital,quant_hedge_fund,,Beijing,Beijing,China,CN,北京市海淀区中关村南大街2号A座1701,39.9642,116.3172,address,True,medium
 silver-valley-management,Silver Valley Management,quant_hedge_fund,,West Vancouver,BC,Canada,CA,,49.3311,-123.1595,city,True,medium
 simplex-asset-management,Simplex Asset Management,multi_strategy,https://www.simplexasset.com,Tokyo,,Japan,JP,"Shin-Marunouchi Building, 1-5-1 Marunouchi, Chiyoda-ku, Tokyo",35.6827,139.7643,address,True,high
@@ -2099,7 +2111,7 @@ spatium-capital,Spatium Capital,quant_asset_manager,https://www.spatiumcapital.c
 spectral-technologies,Spectral Technologies,prop_trading,https://spectraltechnologies.com,Dubai,Dubai,United Arab Emirates,AE,,25.0743,55.1886,city,True,medium
 spring-valley-asset-management,Spring Valley Asset Management,cta,https://www.springvalleyam.com,Morristown,NJ,United States,US,"365 South Street, Suite 204, Morristown, NJ 07960",40.7814,-74.4677,address,True,medium
 spruce-asset-management-yunshanshu,Spruce Asset Management (Yunshanshu),cta,http://www.sprucefunds.com,Beijing,Beijing,China,CN,北京市朝阳区北京市朝阳区天溪园3号楼1单元202,40.0352,116.4078,address,True,medium
-sqm-technologies,SQM Technologies,prop_trading,https://sqmtechs.com,Taipei,,Taiwan,TW,,25.033,121.5654,city,True,medium
+sqm-technologies,SQM Technologies,prop_trading,https://sqmtechs.com,Taipei,,Taiwan,TW,"9F-2, No.207, Dunhua N. Rd., Songshan Dist., Taipei, Taiwan",25.033,121.5654,city,True,medium
 sqs-trading,SQS Trading,crypto_quant,https://sqs.cx,New York,NY,United States,US,"Hudson Square, Manhattan, New York, NY",40.7262,-74.0076,city,True,high
 squarepoint-capital,Squarepoint Capital,quant_hedge_fund,https://www.squarepoint-capital.com,London,,United Kingdom,GB,"One Ropemaker Street, London EC2Y 9AW",51.519,-0.0898,address,True,high
 squarepoint-capital,Squarepoint Capital,quant_hedge_fund,https://www.squarepoint-capital.com,Bengaluru,Karnataka,India,IN,,12.9716,77.5946,city,False,high
@@ -2149,6 +2161,7 @@ sumo,Sumo,prop_trading,https://www.sumo.co,New York,NY,United States,US,,40.7128
 sumo,Sumo,prop_trading,https://www.sumo.co,Lisbon,,Portugal,PT,,38.7223,-9.1393,city,False,medium
 sumo,Sumo,prop_trading,https://www.sumo.co,Vancouver,BC,Canada,CA,,49.2609,-123.114,city,False,medium
 sunny-capital-management-shangyi,Sunny Capital Management (Shangyi),quant_hedge_fund,http://www.sunny-capital.com,Beijing,Beijing,China,CN,北京市朝阳区呼家楼街道东三环中路5号楼财富金融中心（FFC）6层604室,39.9165,116.4545,address,True,medium
+sunny-capital-management-shangyi,Sunny Capital Management (Shangyi),quant_hedge_fund,http://www.sunny-capital.com,Shanghai,,China,CN,上海市浦东新区世纪大道1499号世纪财富广场1102,31.2325,121.4692,city,False,medium
 sunrise-futures,Sunrise Futures,prop_trading,https://www.sunrisefutures.com,Chicago,IL,United States,US,"30 S Wacker Dr, Suite 1706, Chicago, IL 60606",41.8812,-87.637,address,True,high
 superfund,Superfund,cta,https://www.superfund.com,Vienna,Vienna,Austria,AT,"Marc-Aurel-Straße 10-12, 1010 Wien",48.2123,16.3737,address,True,high
 superfund,Superfund,cta,https://www.superfund.com,Warsaw,Masovian,Poland,PL,"Superfund TFI S.A., ul. Stawki 40, 01-040 Warszawa",52.2511,20.9827,address,False,high
@@ -2171,9 +2184,11 @@ susquehanna-international-group,Susquehanna International Group,prop_trading,htt
 susquehanna-international-group,Susquehanna International Group,prop_trading,https://sig.com,Mumbai,Maharashtra,India,IN,"No. 84, 8th Floor, 3 North Avenue, Maker Maxity, Bandra Kurla Complex, Mumbai 400051",19.0631,72.8653,address,False,high
 susquehanna-international-group,Susquehanna International Group,prop_trading,https://sig.com,Singapore,,Singapore,SG,"1 Wallich Street, #26-02, Guoco Tower, Singapore 078881",1.2765,103.8457,address,False,high
 susquehanna-international-group,Susquehanna International Group,prop_trading,https://sig.com,Tokyo,,Japan,JP,"Azabudai Hills, 1-1-2 Azabudai, Minato-ku, Tokyo 106-0041",35.6605,139.7397,address,False,high
+susquehanna-international-group,Susquehanna International Group,prop_trading,https://sig.com,Hamilton,,Bermuda,BM,,32.2942,-64.7819,city,False,high
+susquehanna-international-group,Susquehanna International Group,prop_trading,https://sig.com,Richmond,VA,United States,US,,37.5408,-77.4367,city,False,high
 sydney-quant,Sydney Quant,prop_trading,https://www.sydneyquant.com,Sydney,NSW,Australia,AU,,-33.8688,151.2093,city,True,medium
 symmetry-financials,Symmetry Financials,prop_trading,,Ebene,Plaines Wilhems,Mauritius,MU,"19 Bank Street, Cybercity, Ebene 72201",-20.2411,57.4965,address,True,low
-symmetry-financials,Symmetry Financials,prop_trading,,Hong Kong,,Hong Kong,HK,"Room 1205, 12/F, Winning Commercial Building, 46-48 Hillwood Road, Tsim Sha Tsui, Kowloon, Hong Kong",22.2818,114.1583,city,False,low
+symmetry-financials,Symmetry Financials,prop_trading,,Hong Kong,,Hong Kong,HK,"Room 1205, 12/F, Winning Commercial Building, 46-48 Hillwood Road, Tsim Sha Tsui, Kowloon, Hong Kong",22.3026,114.1743,address,False,low
 system-2-advisors,System 2 Advisors,quant_hedge_fund,https://www.s2adv.com,Summit,NJ,United States,US,"47 Maple Street, 303 A, Summit, NJ 07901",40.7168,-74.3592,address,True,medium
 systematic-alpha-oy,Systematic Alpha Oy,quant_hedge_fund,https://systematicalpha.fi,Helsinki,,Finland,FI,"Kanavaranta 3-7 E, 00160 Helsinki",60.169,24.9598,address,True,medium
 systematica-investments,Systematica Investments,quant_hedge_fund,https://www.systematica.com,Geneva,Geneva,Switzerland,CH,"6th Floor, Rue Vallin 2, 1201 Geneva",46.20617,6.14234,address,True,high
@@ -2182,7 +2197,6 @@ systematica-investments,Systematica Investments,quant_hedge_fund,https://www.sys
 systematica-investments,Systematica Investments,quant_hedge_fund,https://www.systematica.com,New York,NY,United States,US,"135 W 50th St, New York, NY 10020",40.7609,-73.9823,address,False,high
 systematica-investments,Systematica Investments,quant_hedge_fund,https://www.systematica.com,Singapore,,Singapore,SG,"Winsland House I, 3 Killiney Road, Singapore 239519",1.2997,103.8403,address,False,high
 systematica-investments,Systematica Investments,quant_hedge_fund,https://www.systematica.com,Shanghai,,China,CN,"Room 2060, Level 20, HKRI Centre Tower 1, 288 Shimen 1st Road, Jing'an District, Shanghai",31.23,121.459,address,False,high
-t-g-securities,T G Securities,prop_trading,http://www.tgshk.com,Hong Kong,,Hong Kong,HK,"Suite 1409, 14/F, North Tower, World Finance Centre, 19 Canton Road, Tsim Sha Tsui, Kowloon, Hong Kong",22.297,114.1684,address,True,medium
 t3-trading-group,T3 Trading Group,prop_trading,https://www.t3trading.com,New York,NY,United States,US,"88 Pine Street, New York, NY 10005",40.7058,-74.0072,address,True,medium
 t3-trading-group,T3 Trading Group,prop_trading,https://www.t3trading.com,Los Angeles,CA,United States,US,,34.0522,-118.2437,city,False,medium
 t3-trading-group,T3 Trading Group,prop_trading,https://www.t3trading.com,Millburn,NJ,United States,US,"348 Millburn Avenue, Millburn, NJ 07041",40.7238,-74.3075,address,False,medium
@@ -2288,12 +2302,12 @@ true-beacon,True Beacon,quant_asset_manager,https://www.truebeacon.com,GIFT City
 true-horizon-asset-management-zhonghexin,True Horizon Asset Management (Zhonghexin),quant_hedge_fund,http://www.zhxzc.com,Zhengzhou,Henan,China,CN,河南省郑州市管城回族区寿丰街50号凯利国际中心A座8层818,34.748,113.7712,address,True,medium
 true-partner-capital,True Partner Capital,quant_hedge_fund,https://www.truepartnercapital.com,Hong Kong,,Hong Kong,HK,"Suite 115, 5/F, The Quayside, 77 Hoi Bun Road, Kwun Tong, Kowloon",22.3105,114.2215,address,True,high
 true-partner-capital,True Partner Capital,quant_hedge_fund,https://www.truepartnercapital.com,Chicago,IL,United States,US,,41.8781,-87.6298,city,False,high
-true-partner-capital,True Partner Capital,quant_hedge_fund,https://www.truepartnercapital.com,Singapore,,Singapore,SG,,1.284,103.851,city,False,high
+true-partner-capital,True Partner Capital,quant_hedge_fund,https://www.truepartnercapital.com,Singapore,,Singapore,SG,"50 Raffles Place, Singapore Land Tower, Level 19-01 048623",1.284,103.851,city,False,high
 true-partner-capital,True Partner Capital,quant_hedge_fund,https://www.truepartnercapital.com,Amsterdam,,Netherlands,NL,,52.3676,4.9041,city,False,high
 trv-trading,TRV Trading,prop_trading,https://www.trvtradinggroup.com,Auckland,,New Zealand,NZ,"6 Ward Street, New Lynn, Auckland",-36.9089,174.6882,address,True,high
 tsuru-capital,Tsuru Capital,prop_trading,https://www.tsurucapital.com,Tokyo,Tokyo,Japan,JP,"Holland Hills Mori Tower RoP #605, 5-11-1 Toranomon, Minato-ku, Tokyo 105-0001",35.6613,139.744,address,True,high
 tsy-capital,TSY Capital,prop_trading,https://tsycapital.com,Hong Kong,,Hong Kong,HK,"Level 25, 33 Des Voeux Road Central, Hong Kong",22.283,114.1573,address,True,high
-ttg-capital,TTG Capital,prop_trading,,London,England,United Kingdom,GB,"25 Old Broad Street, London EC2N 1HQ",51.5153,-0.0857,address,True,medium
+ttg-capital,TTG Capital,prop_trading,https://www.ttg-capital.com/,London,England,United Kingdom,GB,"25 Old Broad Street, London EC2N 1HQ",51.5153,-0.0857,address,True,medium
 tudor-investment-corporation,Tudor Investment Corporation,multi_strategy,https://www.tudor.com,Stamford,CT,United States,US,"200 Elm Street, Stamford, CT 06902",41.056,-73.5385,address,True,high
 tudor-investment-corporation,Tudor Investment Corporation,multi_strategy,https://www.tudor.com,New York,NY,United States,US,"51 Astor Place, 11th & 12th Floors, New York, NY 10003",40.73,-73.9921,address,False,high
 tudor-investment-corporation,Tudor Investment Corporation,multi_strategy,https://www.tudor.com,Palm Beach,FL,United States,US,"109 Royal Palm Way, Suite 2, Palm Beach, FL 33480",26.7056,-80.035,address,False,high
@@ -2337,6 +2351,7 @@ unigestion,Unigestion,quant_asset_manager,https://www.unigestion.com,London,,Uni
 unigestion,Unigestion,quant_asset_manager,https://www.unigestion.com,New York,NY,United States,US,"66 Hudson Boulevard East, 24th Floor, New York, NY 10001",40.7553,-73.9996,address,False,medium
 universa-investments,Universa Investments,quant_hedge_fund,https://www.universa.net,Miami,FL,United States,US,"2601 S. Bayshore Drive, Suite 2030, Miami, FL 33133",25.7324,-80.2336,address,True,medium
 uranus-research-pengjin-zhongyang,Uranus Research (Pengjin Zhongyang),quant_hedge_fund,http://www.uranus-research.com,Chengdu,Sichuan,China,CN,四川省成都市武侯区高新区交子大道233号1栋1单元25层2508号,30.5839,104.0545,address,True,high
+uranus-research-pengjin-zhongyang,Uranus Research (Pengjin Zhongyang),quant_hedge_fund,http://www.uranus-research.com,Shanghai,,China,CN,,31.2325,121.4692,city,False,high
 ursa-labs,Ursa Labs,prop_trading,https://ursalabs.in,Noida,Uttar Pradesh,India,IN,"C-100, Sector 63, Noida, Uttar Pradesh 201301",28.5961,77.3795,address,True,medium
 utr8-group,UTR8 Group,prop_trading,https://www.utr8-group.com,Utrecht,Utrecht,Netherlands,NL,"Groenmarktstraat 58-60, 3521 AV Utrecht",52.0832,5.1075,address,True,high
 utr8-group,UTR8 Group,prop_trading,https://www.utr8-group.com,Hong Kong,,Hong Kong,HK,"27F, 88WL, 88 Wing Lok Street, Sheung Wan, Hong Kong",22.2866,114.1497,address,False,high
@@ -2344,7 +2359,6 @@ utr8-group,UTR8 Group,prop_trading,https://www.utr8-group.com,Baar,Zug,Switzerla
 utr8-group,UTR8 Group,prop_trading,https://www.utr8-group.com,George Town,Grand Cayman,Cayman Islands,KY,"3F, Signal House, off Fairbanks Rd, George Town KY1-9012",19.2776,-81.3684,address,False,high
 v-quant-trading,V-Quant Trading,prop_trading,https://v-quant.com,Limassol,,Cyprus,CY,"5 Zinonos, 3040 Limassol",34.6786,33.0413,city,True,medium
 v-square-quantitative-management,V-Square Quantitative Management,quant_asset_manager,https://www.vsqm.com,Chicago,IL,United States,US,"320 N Sangamon St, Suite 1225, Chicago, IL 60607",41.8869,-87.6511,address,True,medium
-validea-capital-management,Validea Capital Management,quant_asset_manager,https://www.signalbridgewealth.com/,Fairfield,CT,United States,US,,41.1408,-73.2613,city,True,medium
 valkyrie-trading,Valkyrie Trading,prop_trading,https://www.valkyrietrading.com,Chicago,IL,United States,US,"425 S Financial Place, Suite 3200, Chicago, IL 60605",41.8762,-87.633,address,True,high
 valkyrie-trading,Valkyrie Trading,prop_trading,https://www.valkyrietrading.com,London,,United Kingdom,GB,"167-169 Great Portland Street, 5th Floor, London W1W 5PF",51.5217,-0.1437,address,False,high
 valtrust-partners,Valtrust Partners,quant_asset_manager,https://valtrustpartners.com,New Delhi,DL,India,IN,"315, 3rd Floor, Rectangle-1, D-4, Saket District Centre, New Delhi 110017",28.528,77.2175,address,True,high
@@ -2575,6 +2589,7 @@ xy-investments-xiyue,XY Investments (Xiyue),quant_hedge_fund,http://www.xy-inv.c
 y-intercept,Y-Intercept,quant_hedge_fund,https://www.y-intercept.org,Hong Kong,,Hong Kong,HK,"Suites 701-702 & 712-716, 7/F, One International Finance Centre, 1 Harbour View Street, Central",22.2851,114.157,address,True,high
 yanbo-chengfeng-asset-management,Yanbo Chengfeng Asset Management,quant_hedge_fund,http://yanbofund.com,Shanghai,Shanghai,China,CN,上海市崇明区新征北路699弄388号A201室,31.624,121.7036,address,True,medium
 yanfu-investments,Yanfu Investments,quant_hedge_fund,https://yanfuinvestments.com,Shanghai,Shanghai,China,CN,上海市徐汇区瑞平路275号保利西岸C座7楼,31.183,121.4514,address,True,high
+yanfu-investments,Yanfu Investments,quant_hedge_fund,https://yanfuinvestments.com,Beijing,,China,CN,,39.9067,116.3975,city,False,high
 yangze-investment,Yangze Investment,quant_hedge_fund,,Shanghai,Shanghai,China,CN,上海市黄浦区蒙自路757号3007A室,31.199,121.4781,address,True,medium
 yanhe-investment-management,Yanhe Investment Management,quant_hedge_fund,http://www.yanhe-fund.com,Shanghai,Shanghai,China,CN,上海市浦东新区源深路355号源深金融大厦A座1805室,31.2383,121.5285,address,True,high
 yanxi-private-fund,Yanxi Private Fund,quant_hedge_fund,,Wuhan,Hubei,China,CN,湖北省武汉市东西湖区径河街道临空港大道金北一路49号迪马数智天地D2号楼6层610,30.6537,114.1312,address,True,medium
@@ -2631,6 +2646,8 @@ zhengjin-investment,Zhengjin Investment,quant_hedge_fund,,Shenzhen,Guangdong,Chi
 zhengren-quant,Zhengren Quant,quant_hedge_fund,http://40415.pocms.stonescloud.com,Hangzhou,Zhejiang,China,CN,浙江省杭州市萧山区台泥公亮大楼1803室,30.1839,120.2595,address,True,high
 zhenli-private-fund,Zhenli Private Fund,quant_hedge_fund,,Hefei,Anhui,China,CN,安徽省合肥市蜀山区望江西路666号A5楼18层1801、1806室,31.8334,117.1392,address,True,medium
 zhicheng-zhuoyuan-investment,Zhicheng Zhuoyuan Investment,quant_hedge_fund,http://www.zczyfund.cn,Zhuhai,Guangdong,China,CN,广东省珠海市香洲区横琴新区荣珠道191号写字楼708房-2,22.1166,113.5432,address,True,high
+zhicheng-zhuoyuan-investment,Zhicheng Zhuoyuan Investment,quant_hedge_fund,http://www.zczyfund.cn,Kunming,,China,CN,云南省昆明市官渡区古渡口路2699号滇池ONE3-4-1,25.0464,102.7094,city,False,high
+zhicheng-zhuoyuan-investment,Zhicheng Zhuoyuan Investment,quant_hedge_fund,http://www.zczyfund.cn,Shanghai,,China,CN,上海市浦东新区震旦国际大楼6F03,31.2325,121.4692,city,False,high
 zhitong-investment-management,Zhitong Investment Management,quant_hedge_fund,,Shanghai,Shanghai,China,CN,上海市浦东新区浦电路438号双鸽大厦16B,31.225,121.5289,address,True,medium
 zhixinrongke-private-fund,Zhixinrongke Private Fund,cta,,Shanghai,Shanghai,China,CN,上海市杨浦区国霞路16号7层703室,31.312,121.5018,address,True,medium
 zhongchengfuguo-private-fund,Zhongchengfuguo Private Fund,quant_hedge_fund,,Shenzhen,Guangdong,China,CN,广东省深圳市福田区福田街道岗厦社区金田路3038号现代商务大厦2102A-07,22.5369,114.0586,address,True,medium

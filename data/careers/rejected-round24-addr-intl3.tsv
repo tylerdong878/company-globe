@@ -1,0 +1,965 @@
+name	reason
+Amazon / HPE / FIS / eBay / Netflix / Instacart / Pinterest / Reddit / Figma / Airbnb / SumUp / Vinted / ServiceNow / Nintendo / Northrop / Rocket Lab / Isar / Hexcel / Helsing / PsiQuantum / Q.ANT / May Mobility	site robots.txt bars ClaudeBot (per TASK.md); skipped without fetching
+IBM / Samsung Electronics / Microsoft / Airbus / Oracle / Tencent / BAE Systems / Safran / Thales / RTX / onsemi / DJI	wave 12 found no street addresses on their pages; skipped per TASK.md
+semi|Ambiq Micro (Hsinchu, TW)	extracted text names another city (Zhubei); likely another office: 15F -2, No. 8, Ziqiang S. Rd., Zhubei City, Hsinchu County 302044, Taiwan (R.O.C.)
+aero|SSC Space (Solna, SE)	only a postal box given: P.O. Box 4207, 171 04 Solna, Sweden
+aero|Fincantieri (Monfalcone, IT)	only a postal box given: Casella Postale n. 307, 34074 Monfalcone
+semi|Qnity Electronics (Hsinchu, TW)	extracted text names another city (Taoyuan); likely another office: No. 6, Lane 280, Zhongshan North Rd., Dayuan Dist., Taoyuan City 337055, Taiwan, Hsinchu
+semi|Qnity Electronics (Shenzhen, CN)	extracted text names another city (Shanghai); likely another office: No. 398, Yuandian Road, Xinzhuang Industrial Zone, Minhang District, Shanghai 201108, PRC,
+semi|GigaDevice (Shenzhen, CN)	address text carries phone numbers (mixed office block): 15F, Zhanxiang Building, No.505 Zhangjiang Road, Shanghai, China, 201210, 86-21-20221991, 
+semi|GigaDevice (Shanghai, CN)	address text carries phone numbers (mixed office block): 018982, 65-69085680, Shanghai
+semi|GigaDevice (Hsinchu, TW)	address text carries phone numbers (mixed office block): 215127, 86-512-87180588, Hsinchu
+aero|Contec (Luxembourg, LU)	extracted text too short or garbled: Address 1.35 Rue J-F Kennedy 7327 Steinsel, Luxembourg
+tech|JD.com (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Huawei (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|China State Shipbuilding Corporation (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|China State Shipbuilding Corporation (Guangzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Alibaba Group (Nanjing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Mercado Libre (Montevideo, UY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Mercado Libre (Buenos Aires, AR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Meituan (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|KE Holdings (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Ericsson (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Xiaomi (Wuhan, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Micron Technology (Hyderabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Micron Technology (Penang, MY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Ukrainian Defense Industry (Kyiv, UA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SK hynix (Cheongju, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SK hynix (Wuxi, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SK hynix (Chongqing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tata Electronics (Jagiroad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tata Electronics (Dholera, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tata Electronics (Ahmedabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|OPPO (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|vivo (Dongguan, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Amkor Technology (Gwangju, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Entain (Douglas, IM)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Saab (Karlskoga, SE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Saab (Malmö, SE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Huatian Technology (Tianshui, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Global Industrial & Defence Solutions (Rawalpindi, PK)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Fincantieri (Venice, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Fincantieri (Genoa, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Fincantieri (Ancona, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Fincantieri (Castellammare di Stabia, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Fincantieri (Palermo, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Fincantieri (Sestri Levante, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Fincantieri (La Spezia, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Fincantieri (Tulcea, RO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Fincantieri (Vũng Tàu, VN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Hindustan Aeronautics Limited (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Hindustan Aeronautics Limited (Tumakuru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Hindustan Aeronautics Limited (Nashik, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Hindustan Aeronautics Limited (Koraput, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Hindustan Aeronautics Limited (Kanpur, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Transsion (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Synopsys (Hyderabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Synopsys (Noida, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Synopsys (Ho Chi Minh City, VN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Synopsys (Yerevan, AM)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Kuaishou (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Dahua Technology (Hangzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|MediaTek (Seongnam, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Hexagon AB (Stockholm, SE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Embraer (São José dos Campos, BR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Embraer (Gavião Peixoto, BR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Embraer (Botucatu, BR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Lam Research (Batu Kawan, MY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Lam Research (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tongfu Microelectronics (Nantong, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tongfu Microelectronics (Hefei, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tongfu Microelectronics (Xiamen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tongfu Microelectronics (Suzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SMIC (Tianjin, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SMIC (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|ChangXin Memory Technologies (Hefei, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|ChangXin Memory Technologies (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Polska Grupa Zbrojeniowa (Radom, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Polska Grupa Zbrojeniowa (Stalowa Wola, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Polska Grupa Zbrojeniowa (Tarnów, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Evolution AB (Stockholm, SE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Evolution AB (Riga, LV)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Evolution AB (Tbilisi, GE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Zoho (Tenkasi, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Zoho (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Zoho (Mumbai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Zoho (Kolkata, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Zoho (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Zoho (Dubai, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Zoho (Johannesburg, ZA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Unisplendour (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Sanan Optoelectronics (Xiamen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Sanan Optoelectronics (Quanzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Sanan Optoelectronics (Changsha, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|GlobalFoundries (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|GlobalFoundries (Penang, MY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|GlobalFoundries (Pune, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Moog (Tewkesbury, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Moog (Carrigaline, IE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Moog (Halifax, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Moog (Bergamo, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Cadence Design Systems (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Cadence Design Systems (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Cadence Design Systems (Noida, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Cadence Design Systems (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Cadence Design Systems (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Cadence Design Systems (Pune, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Cadence Design Systems (Belo Horizonte, BR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Cadence Design Systems (Hsinchu, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Cadence Design Systems (Hyderabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Cadence Design Systems (Nanjing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Databricks (Auckland, NZ)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|CAE (Bogotá, CO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|CAE (Ottawa, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|CAE (Vienna, AT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|CAE (Burgess Hill, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|CAE (Varese, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|CAE (Abu Dhabi, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Aselsan (Ankara, TR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Aselsan (Akyurt, TR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Aselsan (Gölbaşı, TR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|UTAC (Dongguan, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|UTAC (Karawang, ID)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|UTAC (Chachoengsao, TH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|CSG (Šternberk, CZ)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Atlassian (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|EchoStar (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|EchoStar (Hyderabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|EchoStar (Noida, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Grab (Jakarta, ID)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Grab (Kuala Lumpur, MY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Grab (Ho Chi Minh City, VN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Grab (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|ASMPT (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|ASMPT (Huizhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Silan Microelectronics (Chengdu, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Silan Microelectronics (Xiamen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Bharat Electronics (Ghaziabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Bharat Electronics (Pune, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Bharat Electronics (Machilipatnam, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Bharat Electronics (Chennai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Bharat Electronics (Navi Mumbai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Bharat Electronics (Hyderabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Blue Origin (Krakow, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Advantech (Taipei, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Arm (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Qnity Electronics (Zhunan, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Qnity Electronics (Cheonan, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Hanwha Aerospace (Seongnam, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Hanwha Aerospace (Daejeon, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Hanwha Aerospace (Asan, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Entegris (Zhudong, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Dayforce (Ebene, MU)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Dayforce (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Dayforce (Manila, PH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Kongsberg Gruppen (Asker, NO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Kongsberg Gruppen (Kjeller, NO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Kongsberg Gruppen (Horten, NO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Kongsberg Gruppen (Tromsø, NO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Hua Hong Semiconductor (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Hua Hong Semiconductor (Wuxi, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Baykar (Istanbul, TR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Anker Innovations (Changsha, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Trend Micro (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Bilibili (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Eternal (Gurugram, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Unisem (Kuala Lumpur, MY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Anduril Industries (Sydney, AU)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Anduril Industries (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Anduril Industries (Dublin, IE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Allegro (Poznań, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Allegro (Warsaw, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Allegro (Prague, CZ)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Allegro (Krakow, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Allegro (Wrocław, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Allegro (Gdańsk, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Wolfspeed (Ipoh, MY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Playtech (Douglas, IM)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Kingsoft (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Nexchip (Hefei, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|East Money (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Hyundai Rotem (Uiwang, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Hyundai Rotem (Changwon, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Cochin Shipyard (Mumbai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Cochin Shipyard (Kolkata, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Cochin Shipyard (Port Blair, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Cochin Shipyard (Howrah, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Cochin Shipyard (Udupi, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|JD Health (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Pivdenmash (Dnipro, UA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Roketsan (Ankara, TR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Swiggy (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Citadel (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Citadel (Gurugram, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Tencent Music Entertainment (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Wingtech Technology (Jiaxing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Hithink RoyalFlush (Hangzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Kanzhun (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Bharat Dynamics (Ibrahimpatnam, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Bharat Dynamics (Visakhapatnam, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Phison (Zhunan, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Allegro MicroSystems (Parañaque, PH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Allegro MicroSystems (Muntinlupa, PH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Allegro MicroSystems (Buenos Aires, AR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Allegro MicroSystems (Prague, CZ)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|OmniVision Group (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|iFood (São Paulo, BR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Companhia Brasileira de Cartuchos (Ribeirão Pires, BR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Technoprobe (Agrate Brianza, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Technoprobe (Hsinchu, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Denel (Centurion, ZA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Denel (Kempton Park, ZA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Susquehanna International Group (Hamilton, BM)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Rappi (Bogotá, CO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|DB HiTek (Eumseong, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Samsara (Mexico City, MX)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|KESM Industries (Bayan Lepas, MY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|VeriSilicon (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|VeriSilicon (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|VAT Group (Penang, MY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|VAT Group (Arad, RO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Data Patterns (Thiruvananthapuram, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Ubiquiti (Taipei, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Ubiquiti (Riga, LV)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Ubiquiti (Prague, CZ)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Ubiquiti (Kyiv, UA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Ubiquiti (Stockholm, SE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Ubiquiti (Bucharest, RO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Ubiquiti (Krakow, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Ubiquiti (Pilsen, CZ)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Ubiquiti (Kaunas, LT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Shanghai Belling (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Shanghai Belling (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Shanghai Belling (Xi'an, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|TUSAŞ Engine Industries (Eskişehir, TR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Hana Micron (Asan, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Unigroup Guoxin Microelectronics (Tangshan, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|LIG Defense & Aerospace (Seongnam, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|LIG Defense & Aerospace (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|LIG Defense & Aerospace (Daejeon, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|LIG Defense & Aerospace (Gimcheon, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|LIG Defense & Aerospace (Gumi, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|LIG Defense & Aerospace (Changwon, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Silicon Labs (Hyderabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Silicon Labs (Budapest, HU)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Silicon Labs (Hsinchu, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Silicon Labs (Espoo, FI)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Silicon Labs (Oslo, NO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Hellenic Aerospace Industry (Tanagra, GR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|BE Semiconductor Industries (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Goa Shipyard (Vasco da Gama, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|GalaxyCore (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Citadel Securities (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Sigurd Microelectronics (Suzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Sigurd Microelectronics (Ningbo, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Sigurd Microelectronics (Wuxi, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|UBTech Robotics (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|UBTech Robotics (Liuzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|UBTech Robotics (Xiamen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|UBTech Robotics (Hangzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|UBTech Robotics (Wuxi, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|UBTech Robotics (Jiujiang, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|UBTech Robotics (Shijiazhuang, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Onto Innovation (Hsinchu, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SG Micro (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SG Micro (Harbin, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SG Micro (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SG Micro (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SG Micro (Chengdu, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SG Micro (Dalian, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Garden Reach Shipbuilders & Engineers (Ranchi, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Korea Aerospace Industries (Goseong, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Episil Holding (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|MOSPEC Semiconductor (Taipei, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Shanghai Fudan Microelectronics Group (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Shanghai Fudan Microelectronics Group (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Shield AI (Melbourne, AU)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Shield AI (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Schiebel (Riyadh, SA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|ASE Technology Holding (Kaohsiung, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Inspur (Jinan, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|MiniMax (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|MiniMax (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|MiniMax (Chengdu, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|MiniMax (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|MiniMax (Chongqing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Korean Air Aerospace Division (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Korean Air Aerospace Division (Daejeon, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Korean Air Aerospace Division (Busan, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Hygon Information Technology (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|AMEC (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Maxscend Microelectronics (Wuxi, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Lattice Semiconductor (Manila, PH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Lattice Semiconductor (Penang, MY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Lattice Semiconductor (Taipei, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Samsung Electronics Device Solutions (Yongin, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Samsung Electronics Device Solutions (Hwaseong, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Samsung Electronics Device Solutions (Pyeongtaek, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Samsung Electronics Device Solutions (Xi'an, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SmartSens Technology (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Mastercard (Pune, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Mastercard (Toronto, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Mastercard (Mexico City, MX)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Mastercard (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Mastercard (Gurugram, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Mastercard (São Paulo, BR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Mastercard (Manila, PH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Mastercard (Bogotá, CO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Mastercard (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Snap (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Snap (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Snap (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Snap (Paris, FR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Snap (Taipei, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Snap (Vienna, AT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|PIESAT (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Meteksan Savunma (Ankara, TR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Ingenic Semiconductor (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Ingenic Semiconductor (Hefei, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Ingenic Semiconductor (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Empyrean Technology (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Avio (Airola, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Avio (Rivalta di Torino, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|ByteDance Seed (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|ByteDance Seed (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|ByteDance Seed (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Tenstorrent (Toronto, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Tenstorrent (Belgrade, RS)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Tenstorrent (Vancouver, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Tenstorrent (Munich, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Tenstorrent (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Tenstorrent (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Tenstorrent (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Tenstorrent (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Tenstorrent (Gdańsk, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Tenstorrent (Warsaw, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Tenstorrent (New Taipei City, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Tata Advanced Systems (Hyderabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Tata Advanced Systems (Vadodara, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|indie Semiconductor (Chennai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tenstorrent (Toronto, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tenstorrent (Belgrade, RS)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tenstorrent (Vancouver, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tenstorrent (Munich, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tenstorrent (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tenstorrent (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tenstorrent (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tenstorrent (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tenstorrent (Gdańsk, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tenstorrent (Warsaw, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tenstorrent (New Taipei City, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Fortinet (Burnaby, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Fortinet (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Fortinet (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Fortinet (Frankfurt, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Fortinet (Paris, FR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Fortinet (Utrecht, NL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Fortinet (Prague, CZ)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Fortinet (Madrid, ES)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Fortinet (Milan, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Global Payments (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Global Payments (Pune, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Global Payments (Quezon City, PH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Global Payments (Mexico City, MX)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Global Payments (Hong Kong, HK)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Global Payments (Warsaw, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Global Payments (Chengdu, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Global Payments (Manchester, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Global Payments (Bucharest, RO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Rubrik (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Rubrik (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Rubrik (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Rubrik (Paris, FR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Rubrik (Amsterdam, NL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Rubrik (Sydney, AU)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Rubrik (Frankfurt, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Rubrik (Hamburg, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Rubrik (Munich, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Rubrik (Berlin, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Rubrik (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Alibaba Health (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|ASR Microelectronics (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Upstage (Yongin, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Upstage (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Upstage (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Ineffable Intelligence (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Sarvam AI (Delhi, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Sarvam AI (Mumbai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Sarvam AI (Chennai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|XMC (Wuhan, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|XMC (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|XMC (Suzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|XMC (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Toast (Dublin, IE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Toast (Chennai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Toast (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Toast (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Toast (Sydney, AU)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Toast (Taipei, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Centiva Capital (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Hwatsing Technology (Tianjin, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Jingjia Micro (Changsha, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Jingjia Micro (Shijiazhuang, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Kingsemi (Shenyang, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|EM Microelectronic (Marin-Epagnier, CH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|EM Microelectronic (Prague, CZ)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|3PEAK (Suzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Piotech (Shenyang, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Piotech (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|LawZero (Montreal, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|LawZero (Berlin, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Pragmatic Semiconductor (Cambridge, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Pragmatic Semiconductor (Durham, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Pony.ai (Guangzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|01.AI (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Baichuan AI (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Baidu ERNIE (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|DeepSeek (Hangzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Inception (G42) (Abu Dhabi, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|inclusionAI (Hangzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Meituan LongCat (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|ModelBest (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Motif Technologies (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Nanbeige LLM Lab (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Qwen (Tongyi Lab) (Hangzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|StepFun (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Tencent Hunyuan (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Xiaomi MiMo (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|XVERSE Technology (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|EDGE Group (Abu Dhabi, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Havelsan (Ankara, TR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Hindustan Shipyard (Visakhapatnam, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Israel Aerospace Industries (Lod, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|PAL Indonesia (Surabaya, ID)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Plasan (Sasa, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Rafael Advanced Defense Systems (Kiryat Bialik, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Romarm (Bucharest, RO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Saudi Arabian Military Industries (Riyadh, SA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Fujian Jinhua Integrated Circuit (Jinjiang, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SilTerra (Kulim, MY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Yangtze Memory Technologies (Wuhan, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Terra Drone (Riyadh, SA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Cerebras Systems (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Wayve (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Wayve (Yokohama, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Wayve (Leonberg, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Wayve (Herzliya, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Wayve (Vancouver, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Guidewire Software (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Guidewire Software (Toronto, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Guidewire Software (Krakow, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Guidewire Software (Kuala Lumpur, MY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Guidewire Software (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Guidewire Software (Mississauga, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Guidewire Software (Dublin, IE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Guidewire Software (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Guidewire Software (Sydney, AU)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Skyverse Technology (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Biren Technology (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Enflame (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Allwinner Technology (Zhuhai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|BTQ Technologies (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|BTQ Technologies (Taipei, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|BTQ Technologies (Vaduz, LI)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Paytm (Mumbai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Paytm (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Paytm (Gurugram, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Paytm (Ahmedabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Paytm (Hyderabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Paytm (Chennai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Paytm (Pune, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Paytm (Luxembourg, LU)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|XtalPi (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|XtalPi (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|XtalPi (Liverpool, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Axera (Chongqing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Sino Wealth Electronic (Xi'an, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Sino Wealth Electronic (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Zeus (Paju, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Planet (Ljubljana, SI)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|MKS (Nogales, MX)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|SentinelOne (Brno, CZ)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|SentinelOne (Prague, CZ)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|SentinelOne (Tel Aviv, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|SentinelOne (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|SentinelOne (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|SentinelOne (Amsterdam, NL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|SentinelOne (Noida, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Denglin Technology (Suzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Denglin Technology (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Denglin Technology (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Denglin Technology (Hangzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Denglin Technology (Chengdu, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|GoDaddy (Nottingham, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|GoDaddy (Iași, RO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|GoDaddy (Gurugram, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|GoDaddy (Belgrade, RS)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|GoDaddy (Pune, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Wayfair (Toronto, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Wayfair (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Wayfair (Galway, IE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Wayfair (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Wayfair (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Abnormal AI (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Minieye (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Minieye (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Minieye (Wuhan, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Minieye (Nanjing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Minieye (Suzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Minieye (Guangzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Soulbrain (Gongju, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Soulbrain (Paju, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Soulbrain (Yongin, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Soulbrain (Daejeon, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Moon Active (Tel Aviv, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Moon Active (Kyiv, UA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Moon Active (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Oppstar (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Satellogic (Córdoba, AR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Cresta (Bucharest, RO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Cresta (Cluj-Napoca, RO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Cresta (Taipei, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Cohesity (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Cohesity (Pune, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Cohesity (Dublin, IE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Cohesity (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Cohesity (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Cohesity (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Cohesity (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Cohesity (Dubai, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Cohesity (Mumbai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Lalamove (Hong Kong, HK)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Lalamove (Parañaque, PH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Lalamove (Taipei, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Lalamove (São Paulo, BR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Lalamove (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Lalamove (Bangkok, TH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Lalamove (Dhaka, BD)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Lalamove (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Lalamove (Jakarta, ID)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Lalamove (Berlin, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Lalamove (Istanbul, TR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Lalamove (Kuala Lumpur, MY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Lalamove (Ho Chi Minh City, VN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Algolia (Paris, FR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Algolia (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Algolia (Bucharest, RO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|CADDi (Hanoi, VN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|CADDi (Ho Chi Minh City, VN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|CADDi (Bangkok, TH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|APT Satellite (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Cambricon Technologies (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Cambricon Technologies (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Cambricon Technologies (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Cohu (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Intekplus (Daejeon, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|Rigetti Computing (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|Rigetti Computing (Sydney, AU)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Zillow (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Zillow (Mexico City, MX)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Moore Threads (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|JF Technology (Kunshan, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Zipline (Kigali, RW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Zipline (Abidjan, CI)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Lightricks (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Jump Trading (Bristol, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Jump Trading (Paris, FR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Jump Trading (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Jump Trading (Hong Kong, HK)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Jump Trading (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Jump Trading (Sydney, AU)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Jump Trading (Mumbai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Jump Trading (GIFT City, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Mobileye (Jerusalem, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Mobileye (Petah Tikva, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Ovzon (Stockholm, SE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Imagination Technologies (Hyderabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Imagination Technologies (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Imagination Technologies (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Power Integrations (Penang, MY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Power Integrations (Pasig, PH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Eve Air Mobility (São José dos Campos, BR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Eve Air Mobility (Taubaté, BR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Vertical Aerospace (Kemble, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|KCTech (Anseong, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|iCapital (Lisbon, PT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|iCapital (Jaipur, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Iluvatar CoreX (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Iluvatar CoreX (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Iluvatar CoreX (Nanjing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Iluvatar CoreX (Xi'an, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|XTX Markets (Yerevan, AM)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|XTX Markets (Kajaani, FI)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Gilat Satellite Networks (Petah Tikva, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Spacecom (Ramat Gan, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Synspective (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|ADTechnology (Suwon, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Ajinextek (Daegu, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|ASICLAND (Suwon, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Dongwoon Anatech (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|ELAN Microelectronics (Hsinchu, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|HiDeep (Seongnam, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Holtek Semiconductor (Hsinchu, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|LOT Vacuum (Osan, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Melexis (Ieper, BE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|poLight (Tønsberg, NO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|S&S Tech (Daegu, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Telechips (Seongnam, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tokai Carbon Korea (Anseong, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|CIQTEK (Hefei, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|QuantumCTek (Hefei, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Kakao (Jeju City, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Nykaa (Mumbai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|PDD Holdings (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|CiDi (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|CiDi (Chongqing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|CiDi (Chengdu, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|CiDi (Tianjin, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|CiDi (Liuzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Dymon Asia Capital (Bangkok, TH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Figure AI (São Paulo, BR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Figure AI (Mexico City, MX)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Leena AI (New Delhi, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Perplexity (Toronto, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Perplexity (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Perplexity (Dublin, IE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Perplexity (Belgrade, RS)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Raphe mPhibr (New Delhi, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Lovable (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Lovable (Lund, SE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Turing.com (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Turing.com (Hyderabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Turing.com (Gurugram, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Xiao-i (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Xiao-i (Hong Kong, HK)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Xiao-i (Abu Dhabi, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Contentful (Berlin, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Contentful (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Contentful (Paris, FR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Contentful (Munich, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Wenge AI (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Wenge AI (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Quantlab (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Etched (Taipei, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Etched (Taoyuan, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Altera (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Altera (Jerusalem, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Altera (Toronto, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Altera (Marlow, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Altera (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Altera (Haifa, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Altera (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Zepz (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|QI Cap Investments (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|QI Cap Investments (Dubai, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Modal (Stockholm, SE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Groq (Toronto, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Groq (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|d-Matrix (Belgrade, RS)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|d-Matrix (Sydney, AU)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|CuspAI (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|CuspAI (Amsterdam, NL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|CuspAI (Berlin, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|CuspAI (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Trexquant Investment (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|BHFT (Dubai, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|BHFT (Geneva, CH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|BHFT (Hong Kong, HK)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|BHFT (Tbilisi, GE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Deep Blue Aerospace (Xi'an, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Tekever (Lisbon, PT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SambaNova (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SambaNova (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SambaNova (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SambaNova (Stockholm, SE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Black Wing Asset Management (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Black Wing Asset Management (Chengdu, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|Multiverse Computing (San Sebastián, ES)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|Multiverse Computing (Paris, FR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Lightmatter (Hsinchu, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Rebellions (Seongnam, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Alber Blanc (Limassol, CY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Alber Blanc (Haarlem, NL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Alber Blanc (Lugano, CH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Alber Blanc (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|BlueCrest Capital Management (Geneva, CH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|G-20 Group (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|G-20 Group (Hong Kong, HK)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Kronos Research (Taipei, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Kronos Research (Hong Kong, HK)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Kronos Research (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Kronos Research (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Kronos Research (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Profound (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Profound (Buenos Aires, AR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Profound (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Vinci (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Vinci (Munich, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Vinci (Paris, FR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Vinci (Grenoble, FR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Vinci (Leuven, BE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Skyeton (Kyiv, UA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Axelera AI (Amsterdam, NL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Axelera AI (Florence, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Booking.com (Amsterdam, NL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Booking.com (Manchester, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Booking.com (Tel Aviv, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Booking.com (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Booking.com (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Doctolib (Levallois-Perret, FR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Doctolib (Berlin, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Doctolib (Milan, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Doctolib (Nantes, FR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Doctolib (Cologne, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Doctolib (Hamburg, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Personio (Munich, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Personio (Berlin, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Personio (Dublin, IE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Personio (Madrid, ES)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Personio (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Personio (Amsterdam, NL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Saildrone (Copenhagen, DK)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Saildrone (Dubai, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Saildrone (Abu Dhabi, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Pingfanghe Investment (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|ANYbotics (Zurich, CH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|ANYbotics (Barcelona, ES)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Observe.AI (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Observe.AI (Hyderabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Da Vinci Trading (Hong Kong, HK)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Da Vinci Trading (Mumbai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Yanfu Investments (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Prodigal (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Prodigal (Mumbai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|DataSnipper (Kuala Lumpur, MY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|DataSnipper (Mexico City, MX)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Fluidstack (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|PaXini (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|PaXini (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|PaXini (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|PaXini (Tianjin, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|PaXini (Wuhan, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Skydio (Zurich, CH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Skydio (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Skydio (Tampere, FI)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|VAST (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|VAST (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|VAST (Hangzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|VAST (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Nexthop AI (Vancouver, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Nexthop AI (Dublin, IE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Olix (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Olix (Bristol, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Olix (Toronto, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Loft Orbital (Abu Dhabi, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Speak (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Speak (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Juicebox (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Retym (Tel Aviv, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Retym (Yerevan, AM)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Mobvoi (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|voize (Warsaw, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|CloudWalk Technology (Guangzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Sumo (Lisbon, PT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Sumo (Vancouver, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|IV Capital (Dubai, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Atto Trading (Kyiv, UA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Atto Trading (Lisbon, PT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Jump Crypto (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Jump Crypto (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Parhelion (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Parhelion (Dubai, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Rock Bund Capital (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Rock Bund Capital (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Rock Bund Capital (Hong Kong, HK)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Wintermute (Hong Kong, HK)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|FuriosaAI (Hsinchu, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|IBM Research (Melbourne, AU)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Lumilens (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Lumilens (Krakow, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Kandou AI (Pune, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|DriveWealth (Hyderabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|TradingView (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|TradingView (Málaga, ES)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|TradingView (Tbilisi, GE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Laurion Capital Management (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Kershner Trading Group (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Broccoli AI (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Prime Trading (Auckland, NZ)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Tage iDriver (Chizhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|Classiq (Tel Aviv, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Airdoc (Changsha, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|SiMa.ai (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|planqc (Munich, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|planqc (Cambridge, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|Alice & Bob (Paris, FR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|Alice & Bob (Aubervilliers, FR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|WisdomAI (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Mecka AI (Toronto, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Plutus Research (Ahmedabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Acrab (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Acrab (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|AlphaMatrix Securities (Mumbai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|AlphaMatrix Securities (New Delhi, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|AlphaMatrix Securities (Kolkata, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Altonomy (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Anti Capital (Taipei, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Anti Capital (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|CyantArb (Nicosia, CY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|CyantArb (Dubai, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Grasshopper (Ho Chi Minh City, VN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Nine Mile (Amsterdam, NL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Nonco (Mexico City, MX)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Nonco (Sao Paulo, BR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|SSW-Trading (Gibraltar, GI)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Vatic Labs (Abu Dhabi, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Vatic Labs (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|1X Technologies (Moss, NO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|42dot (Warsaw, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|CScale (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|CScale (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Deep Origin (Yerevan, AM)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Eridu (Taipei, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Human Archive (Gurugram, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Inceptive (Berlin, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Inceptive (Zurich, CH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Isomorphic Labs (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Isomorphic Labs (Lausanne, CH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Odyssey (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Odyssey (Zurich, CH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Sanas (Manila, PH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Sanas (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Sapient Intelligence (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Spirit AI (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Spirit AI (Hangzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Spirit AI (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Starship Technologies (Tallinn, EE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Starship Technologies (Helsinki, FI)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Typeface (Hyderabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Orienspace (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Orienspace (Wuxi, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Space Pioneer (Xi'an, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Space Pioneer (Zhengzhou, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|AttoTude (Nuremberg, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|EdgeCortix (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|EFFECT Photonics (New Taipei, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|HiSilicon (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|SiEngine Technology (Wuhan, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Tensordyne (Munich, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Zhaoxin (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|Sygaldry Technologies (Copenhagen, DK)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|QuintoAndar (Mexico City, MX)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|QuintoAndar (Buenos Aires, AR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Strava (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Trendyol (Istanbul, TR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Trendyol (Riyadh, SA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Trendyol (Bucharest, RO)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Harrison.ai (Sydney, AU)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Harrison.ai (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Spacety (Changsha, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Spacety (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Liangdao Investment (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Cohere Health (Hyderabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Pixxel (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Heart Aerospace (Gothenburg, SE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Flux Auto (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Suki (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Uranus Research (Pengjin Zhongyang) (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Hyperithm (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Contek (Prague, CZ)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Order Capital (Dubai, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Order Capital (Amsterdam, NL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Agon (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Agon (Berlin, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Scientech Research (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Teesta Investment (Kolkata, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Teesta Investment (Mumbai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|OSTC (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Nino Options (Paris, FR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Quant Matter (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Quant Matter (Jakarta, ID)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Met Traders (Dubai, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Samvitti Capital (Mulki, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Obsidian Capital (Ahmedabad, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|NJ Asset Management (Mumbai, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|NJ Asset Management (Surat, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Aquion (Vancouver, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Aquion (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Copacabana Gestão de Recursos (Sao Paulo, BR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|26 Miles Capital (GIFT City, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Ace Trading (Istanbul, TR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|DWF Labs (Abu Dhabi, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|DWF Labs (Dubai, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Ethflow (Warsaw, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Ethflow (Krakow, PL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Fasanara Digital (Ferrara, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Granite River Trading (George Town, KY)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Mathrix (Amsterdam, NL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Mathrix (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Presto Labs (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Presto Labs (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Quant Hill (Moscow, RU)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Raven Trading (Sofia, BG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Raven Trading (Milan, IT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Share India Securities (GIFT City, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Spartak Trading (Amsterdam, NL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|DeepInfra (Sofia, BG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|GMI Cloud (Taipei, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Higgsfield (Almaty, KZ)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Inferact (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Infinigence AI (Shanghai, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Neurotechnology (Vilnius, LT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Noeri (Zurich, CH)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Periodic Labs (Montreal, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|PhaseV (Tel Aviv, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Unconventional AI (Tel Aviv, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Agon (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Agon (Berlin, DE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|CAS Space (Beijing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|Subaru Aerospace Company (Handa, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Ethernovia (Pune, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|MatX (Tel Aviv, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Unconventional AI (Tel Aviv, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Velaura AI (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|Microsoft Azure Quantum (Kongens Lyngby, DK)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Clio (Burnaby, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Druva (Pune, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Kavak (Mexico City, MX)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|Kavak (Buenos Aires, AR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Silicon Intelligence (Nanjing, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Cicada (Dubai, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Pudu Robotics (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|Quantum Machines (Tel Aviv, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Spectral Technologies (Dubai, AE)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Adalat AI (Bengaluru, IN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Peanut.Trade (Lisbon, PT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Humbility (Vilnius, LT)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Telexistence (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Shengguanda (SGD) (Shenzhen, CN)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|OpenScale (Jakarta, ID)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Saichild Proprietary Trading (Seoul, KR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|UC Capital (Taipei, TW)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|LightOn (Paris, FR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Liquidity Trading (Istanbul, TR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|qSpark (Tel Aviv, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Quantlane (Prague, CZ)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|NeuReality (Tel Aviv, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Tabnine (Tel Aviv, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|QuamCore (Herzliya, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Cohen Capital (Montreal, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Dexterity Capital (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|Folkvang (Singapore, SG)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quant|MThales (Tel Aviv, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Euclyd (Eindhoven, NL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Kyutai (Paris, FR)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Leonardo.Ai (Sydney, AU)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|rinna (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+ai|Taalas (Toronto, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+aero|PLD Space (Elche, ES)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|D-Robotics (Hong Kong, HK)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Euclyd (Eindhoven, NL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Taalas (Toronto, CA)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+semi|Xsight Labs (Tel Aviv, IL)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|Fujitsu Research Quantum Laboratory (Tokyo, JP)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+quantum|Quantum Motion (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found
+tech|IFS (London, GB)	site crawled (home + up to 5 contact/location pages); no street address for this city found

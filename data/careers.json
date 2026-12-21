@@ -1,0 +1,4786 @@
+{
+ "checked": "2026-12-15",
+ "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever or Ashby) or Kadoa's open quant jobs dataset (MIT licence), whichever lists more.",
+ "firms": {
+  "323-trading": {
+   "careers": "https://323trading.nl/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "3red-partners": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "newgrad": "2026-07"
+  },
+  "aarhus-trading": {
+   "careers": "https://aarhustrading.dk/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "abama-asset-management": {
+   "careers": "https://app.mokahr.com/m/social-recruitment/abmfund/142724?locale=zh-CN",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "abbey-capital": {
+   "careers": "https://www.abbeycapital.com/careers/",
+   "students": "https://www.abbeycapital.com/careers/grad-guide/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "abc-arbitrage": {
+   "careers": "https://www.abc-arbitrage.com/career/",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "breezy",
+   "cities": {
+    "18 rue du 4 Septembre": 4,
+    "18 rue du 4 septembre": 2,
+    "Singapore": 1,
+    "Paris": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "abraxas-capital-management": {
+   "careers": "https://www.abraxascm.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "acadian-asset-management": {
+   "careers": "https://www.acadian-asset.com/careers",
+   "students": null,
+   "jobs": 6,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Boston": 5,
+    "Sydney": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-09",
+    "2027": "2026-10"
+   },
+   "newgrad": "2026-08"
+  },
+  "accent-groupe": {
+   "careers": "https://www.accentgroupe.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "acheron-trading": {
+   "careers": "https://www.acherontrading.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "agf-systematic-agfiq": {
+   "careers": "https://www.agf.com/corporate/careers/index.jsp",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "akuna-capital": {
+   "careers": "https://akunacapital.com/work-with-us/",
+   "students": "https://akunacapital.com/work-with-us/internships/",
+   "jobs": 31,
+   "early": 5,
+   "via": "greenhouse",
+   "cities": {
+    "Chicago": 21,
+    "Sydney": 3,
+    "Shanghai": 3,
+    "Singapore": 2,
+    "Virtual": 1,
+    "Remote": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-07",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-07"
+  },
+  "alber-blanc": {
+   "careers": "https://alberblanc.com/careers/",
+   "students": null,
+   "jobs": 14,
+   "early": null,
+   "via": "teamtailor",
+   "checked": "2026-12-14"
+  },
+  "algert-global": {
+   "careers": "https://www.algertglobal.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "algoz": {
+   "careers": "https://algoz.io/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "all-options": {
+   "careers": "https://www.alloptions-international.com/careers",
+   "students": null,
+   "jobs": 11,
+   "early": 4,
+   "via": "bamboohr",
+   "cities": {
+    "Austin": 8,
+    "Amsterdam": 3
+   },
+   "checked": "2026-12-14",
+   "opens": {
+    "2027": "2026-11"
+   },
+   "newgrad": "2026-11"
+  },
+  "allspring-systematic-edge": {
+   "careers": "https://www.allspringglobal.com/corporate/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "allways-capital-management-changxing": {
+   "careers": "https://www.jscxinvestment.com/inside/6/55.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "alphagrep": {
+   "careers": "https://www.alpha-grep.com/career/",
+   "students": null,
+   "jobs": 15,
+   "early": 2,
+   "via": "kadoa",
+   "checked": "2026-11-30"
+  },
+  "alphasimplex-group": {
+   "careers": "https://virtus.wd5.myworkdayjobs.com/en-US/VirtusCareers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "altris": {
+   "careers": "https://www.altris.co.il/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "amber-group": {
+   "careers": "https://www.ambergroup.io/careers",
+   "students": null,
+   "jobs": 3,
+   "early": 1,
+   "via": "lever",
+   "cities": {
+    "Hong Kong": 2,
+    "Singapore": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "ampersan": {
+   "careers": "https://www.ampersan.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "ansatz-capital": {
+   "careers": "https://jobs.lever.co/ansatzcapital",
+   "students": null,
+   "jobs": 5,
+   "early": 1,
+   "via": "lever",
+   "cities": {
+    "New York": 3,
+    "London": 2
+   },
+   "checked": "2026-11-30"
+  },
+  "apt-portfolio": {
+   "careers": "https://www.aptportfolio.com/career/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14",
+   "interview": "'our interviews are strategically personalized on the basis of application forms and the initial understanding of the candidate derived from his/her CV and cover letter.' The page also mentions an onsite interview.",
+   "interviewUrl": "https://www.aptportfolio.com/career/index.html"
+  },
+  "aqr-capital-management": {
+   "careers": "https://www.aqr.com/Our-Firm/Careers",
+   "students": "https://www.aqr.com/Our-Firm/Greenwich-Internships",
+   "jobs": 44,
+   "early": 3,
+   "via": "greenhouse",
+   "cities": {
+    "Greenwich": 32,
+    "Bengaluru": 9,
+    "London": 3
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-06",
+    "2027": "2026-05"
+   },
+   "newgrad": "2026-06",
+   "interview": "AQR India (Bangalore) internships: 'After applying, students will be asked to take an online test and participate in a comprehensive interview process. The results will be announced through each student's respective placement coordinators.' (No stages found for the Greenwich internships.)",
+   "interviewUrl": "https://www.aqr.com/Our-Firm/Bangalore-Internships"
+  },
+  "aquatic-capital-management": {
+   "careers": "https://job-boards.greenhouse.io/aquaticcapitalmanagement",
+   "students": null,
+   "jobs": 12,
+   "early": 3,
+   "via": "greenhouse",
+   "cities": {
+    "Chicago": 11,
+    "New York": 4,
+    "London": 2
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-05",
+    "2027": "2026-04"
+   }
+  },
+  "arfima-trading": {
+   "careers": "https://www.arfima.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "arrowstreet-capital": {
+   "careers": "https://arrowstreetcapital.wd5.myworkdayjobs.com/Arrowstreet",
+   "students": "https://www.arrowstreetcapital.com/student-careers/",
+   "jobs": 20,
+   "early": 4,
+   "via": "workday",
+   "cities": {
+    "Boston": 20
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-08",
+    "2027": "2026-07"
+   }
+  },
+  "arts-asset-management": {
+   "careers": "https://www.arts.co.at/de/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "aspect-capital": {
+   "careers": "https://www.aspectcapital.com/careers/",
+   "students": "https://www.aspectcapital.com/careers/team/research-internships-with-aspect-capital/",
+   "jobs": 8,
+   "early": 4,
+   "via": "hibob",
+   "cities": {
+    "London": 7,
+    "China": 1
+   }
+  },
+  "astratinvest": {
+   "careers": "https://career.astratinvest.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "atto-trading": {
+   "careers": "https://atto-trading.com/join-us",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 4,
+    "Miami": 1,
+    "Kyiv": 1,
+    "Lisboa": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "auros": {
+   "careers": "https://www.auros.global/careers",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Hong Kong": 2,
+    "New York": 1,
+    "UK": 1,
+    "Europe": 1,
+    "Singapore": 1,
+    "Asia": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "auspice-capital-advisors": {
+   "careers": "https://www.auspicecapital.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "avantis-investors": {
+   "careers": "https://americancentury.wd5.myworkdayjobs.com/AvantisCareers",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Kansas City": 1,
+    "Los Angeles": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "axiom-markets": {
+   "careers": "https://www.axiommarkets.com/jobs/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "axiomquant-investment": {
+   "careers": "https://www.axqcap.cn/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2026-03",
+    "2027": "2026-09"
+   }
+  },
+  "b2c2": {
+   "careers": "https://www.b2c2.com/join-b2c2/careers",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "London": 3,
+    "New York": 1,
+    "Lisbon": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "balyasny-asset-management": {
+   "careers": "https://www.bamfunds.com/careers",
+   "students": "https://www.bamfunds.com/careers/internships",
+   "jobs": 137,
+   "early": 23,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "interview": "'An important part of our recruiting process is interviews with our campus team and the team you might be joining.' The internships FAQ lists 'What does the interview process look like?' and 'Do you have internship programs for freshmen and sophomores?', but the answers did not load for our client (hidden or script-rendered).",
+   "interviewUrl": "https://www.bamfunds.com/news-and-insights/how-to-land-a-balyasny-internship"
+  },
+  "bastion-trading": {
+   "careers": "https://bastiontrading.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "bd-energy": {
+   "careers": "https://bdenergy.dk/career",
+   "students": "https://bdenergy.dk/unsolicited-Student-Quantitative-Analyst/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "belvedere-trading": {
+   "careers": "https://jobs.lever.co/belvederetrading",
+   "students": "https://www.belvederetrading.com/new-graduates-campus-recruiting",
+   "jobs": 10,
+   "early": 4,
+   "via": "lever",
+   "cities": {
+    "Chicago": 10,
+    "New York": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-08",
+    "2027": "2026-08"
+   },
+   "newgrad": "2026-08",
+   "interview": "1) Apply early (rolling review); 2) a timed at-home technical challenge: a probability and logic test for quant traders, a coding challenge for developers; 3) a virtual first round with a developer, quant trader or researcher (technical and behavioral); 4) a half-day final round, in person or virtual.",
+   "interviewUrl": "https://www.belvederetrading.com/new-graduates-campus-recruiting"
+  },
+  "berkeley-brothers-asset-management-boxiong": {
+   "careers": "https://www.berkeleybrothers.com/boxiong/lxwm/rczp/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "bhft": {
+   "careers": "https://bhft.com/join-us",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "smartrecruiters",
+   "cities": {
+    "Tbilisi": 1,
+    "New York": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "black-wing-asset-management": {
+   "careers": "https://www.blackwingasset.com/index.php?m=content&c=index&a=lists&catid=11",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "blackedge-capital": {
+   "careers": "https://job-boards.greenhouse.io/blackedgecapital",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Chicago": 2
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-08"
+   },
+   "newgrad": "2026-07"
+  },
+  "blackrock-systematic": {
+   "careers": "https://careers.blackrock.com/",
+   "students": "https://careers.blackrock.com/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30",
+   "programs": [
+    {
+     "name": "Spring Insight Event (BlackRock EMEA)",
+     "for": "eligibility not shown in the text read",
+     "when": "week-long, spring; London and Edinburgh offices",
+     "url": "https://careers.blackrock.com/students-and-graduates-emea"
+    }
+   ],
+   "interview": "How we hire: online application and pre-interview assessment ('you record answers to questions based on the program you applied to'; for Software Engineering and Analytics & Modeling 'this includes a coding challenge'), then interviews with representatives of the business.",
+   "interviewUrl": "https://careers.blackrock.com/students-and-graduates"
+  },
+  "blocktech": {
+   "careers": "https://www.block-tech.io/careers",
+   "students": null,
+   "jobs": 16,
+   "early": 3,
+   "via": "ashby",
+   "cities": {
+    "Amsterdam": 10,
+    "Singapore": 6
+   },
+   "checked": "2026-11-30"
+  },
+  "bluefin-companies": {
+   "careers": "https://www.bfcm.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "bluesky-capital": {
+   "careers": "https://www.blueskycapitalmanagement.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "boerboel-trading": {
+   "careers": "https://www.boerboeltrading.com/jobs.html",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 2,
+    "London": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "boke-private-fund": {
+   "careers": "https://www.bokefunds.com/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "brevan-howard": {
+   "careers": "https://careers.brevanhoward.com",
+   "students": "https://careers.brevanhoward.com/gb/en/early-careers",
+   "jobs": 28,
+   "early": 17,
+   "via": "workday",
+   "cities": {
+    "Bengaluru": 9,
+    "New York": 7,
+    "London": 6,
+    "Abu Dhabi": 2,
+    "Israel": 1,
+    "Geneva": 1,
+    "(multiple)": 1,
+    "Singapore": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-09",
+    "2027": "2026-09"
+   },
+   "interview": "Several stages that may include online assessments, applied exercises and interactive discussions. Selected applicants first complete virtual assessments.",
+   "interviewUrl": "https://careers.brevanhoward.com/gb/en/early-careers"
+  },
+  "bridgewater-associates": {
+   "careers": "https://www.bridgewater.com/careers",
+   "students": null,
+   "jobs": 15,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Westport": 8,
+    "New York": 5,
+    "New York City & Westport": 1,
+    "Singapore": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-04"
+   },
+   "newgrad": "2026-08",
+   "programs": [
+    {
+     "name": "Summer 2028 Investment Associate internship",
+     "for": "Class of 2029 graduates",
+     "when": "summer 2028; status 'Accepting applications' on 2026-12-02",
+     "url": "https://www.bridgewater.com/careers"
+    },
+    {
+     "name": "Immersion Program: Macro Investing",
+     "for": "eligibility not stated on the page read",
+     "when": "event 2027-01-08; first-round interviews 12/3-12/15; applications closed",
+     "url": "https://www.bridgewater.com/careers"
+    },
+    {
+     "name": "Immersion Program: Economic Research",
+     "for": "eligibility not stated on the page read",
+     "when": "applications open January 2027; event March 2027",
+     "url": "https://www.bridgewater.com/careers"
+    },
+    {
+     "name": "Hackathon",
+     "for": "eligibility not stated on the page read",
+     "when": "multi-day event in New York City; applications open February 2027; event April 2027",
+     "url": "https://www.bridgewater.com/careers"
+    }
+   ]
+  },
+  "bridgeway-capital-management": {
+   "careers": "https://bridgeway.com/about-us/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "brummer-partners": {
+   "careers": "https://www.brummer.se/en/about-us/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "caladan": {
+   "careers": "https://caladan.xyz/careers",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Singapore": 4,
+    "Kraków": 1,
+    "New York": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "campbell-company": {
+   "careers": "https://www.campbell.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "capital-fund-management": {
+   "careers": "https://www.cfm.com/join-us/",
+   "students": null,
+   "jobs": 28,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-14",
+   "programs": [
+    {
+     "name": "Women in Quantitative Finance Scholarship",
+     "for": "women students (level not stated on the page read)",
+     "when": "not stated",
+     "url": "https://www.cfm.com/community-and-academic-partnerships/"
+    }
+   ]
+  },
+  "capstone-investment-advisors": {
+   "careers": "https://www.capstoneco.com/careers/",
+   "students": null,
+   "jobs": 13,
+   "early": 7,
+   "via": "greenhouse",
+   "cities": {
+    "London": 10,
+    "New York": 3
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2027": "2026-09"
+   }
+  },
+  "capula-investment-management": {
+   "careers": "https://www.capulaglobal.com/working-at-capula/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30",
+   "opens": {
+    "2027": "2026-08"
+   },
+   "newgrad": "2026-08",
+   "interview": "'Submit an application via our website. We will review your application and selected candidates will be invited to an initial video interview with the Talent team. If successful, you may be invited to additional interviews with our Chief of Staff, a technical round with our quantitative strategists, and a final round with our trading teams.'",
+   "interviewUrl": "https://www.capulaglobal.com/working-at-capula/"
+  },
+  "century-frontier-asset-management": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "charlesworth-research": {
+   "careers": "https://www.charlesworthresearch.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "chengjun-asset-management": {
+   "careers": "https://cjquant.com/jobs",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "chengqi-asset-management": {
+   "careers": "https://www.cqfunds.com/service-center/",
+   "students": "https://www.cqfunds.com/trainee/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "chicago-trading-company": {
+   "careers": "https://www.chicagotrading.com/careers-at-ctc/",
+   "students": "https://www.chicagotrading.com/early-careers-at-ctc/",
+   "jobs": 23,
+   "early": null,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-07",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-06",
+   "interview": "How We Recruit: apply (choose the role and submit application and resume); 01 Complete an Assessment ('a quantitative aptitude assessment or coding exercise'; practice materials may be provided); 02 Meet the Team ('behavioral and technical interviews focused on how they think, solve problems, and work with others'); 03 Get to Know CTC ('Finalists may be invited to meet employees, explore the office').",
+   "interviewUrl": "https://www.chicagotrading.com/early-careers-at-ctc/"
+  },
+  "chimera-securities": {
+   "careers": "https://www.chimerasecurities.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "citadel": {
+   "careers": "https://www.citadel.com/careers/",
+   "students": null,
+   "jobs": 67,
+   "early": 43,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-07",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-07",
+   "programs": [
+    {
+     "name": "Discover Citadel",
+     "for": null,
+     "when": null,
+     "url": "https://www.citadel.com/careers/students/discover-citadel/"
+    },
+    {
+     "name": "Citadel Datathons (incl. Women's Datathon)",
+     "for": null,
+     "when": null,
+     "url": "https://www.citadel.com/careers/students/datathons/"
+    },
+    {
+     "name": "Terminal",
+     "for": null,
+     "when": null,
+     "url": "https://www.citadel.com/careers/students/terminal/"
+    },
+    {
+     "name": "The Trading Invitational",
+     "for": null,
+     "when": null,
+     "url": "https://www.citadel.com/careers/students/the-trading-invitational/"
+    }
+   ]
+  },
+  "citadel-securities": {
+   "careers": "https://www.citadelsecurities.com/careers/",
+   "students": null,
+   "jobs": 80,
+   "early": 32,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-07",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-07",
+   "programs": [
+    {
+     "name": "Discover Citadel Securities",
+     "for": null,
+     "when": null,
+     "url": "https://www.citadelsecurities.com/careers/students/discover-citadel-securities/"
+    },
+    {
+     "name": "Ignite Women's Trading Program",
+     "for": null,
+     "when": null,
+     "url": "https://www.citadelsecurities.com/careers/students/ignite-womens-trading-program/"
+    },
+    {
+     "name": "The Trading Invitational / Quant Invitational",
+     "for": null,
+     "when": null,
+     "url": "https://www.citadelsecurities.com/careers/students/the-trading-invitational/"
+    },
+    {
+     "name": "Datathons",
+     "for": null,
+     "when": null,
+     "url": "https://www.citadelsecurities.com/careers/students/datathons/apply-for-the-womens-datathon/"
+    }
+   ]
+  },
+  "clear-capital-group": {
+   "careers": "https://www.clearcapgroup.com/job-openings",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "clearalpha-technologies": {
+   "careers": "https://www.clearalphatech.com/join",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "clopen-research-capital": {
+   "careers": "https://www.clopen-research.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "cmt-digital": {
+   "careers": "https://cmt.digital/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "connor-clark-lunn-investment-management": {
+   "careers": "https://cclinvest.cclgroup.com/careers/",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Vancouver": 4,
+    "Toronto": 2
+   },
+   "checked": "2026-11-30",
+   "newgrad": "2026-08"
+  },
+  "constella-capital": {
+   "careers": "https://www.constella.capital/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "contek": {
+   "careers": "https://contek.io/career/recWpnA8g0ibg",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "cr-asset-management-chengrui": {
+   "careers": "http://www.crassets.com/website/w/h?mt=1&mc=341766&cc=192731",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "crabel-capital-management": {
+   "careers": "https://crabel.com/careers/",
+   "students": null,
+   "jobs": 1,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Milwaukee": 1,
+    "Los Angeles": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "criterion-arbitrage-trading": {
+   "careers": "https://www.criterion-trading.nl/join.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "cross-options": {
+   "careers": "https://www.crossoptions.net/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "cubist-systematic-strategies": {
+   "careers": "https://careers.point72.com/",
+   "students": null,
+   "jobs": 27,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 12,
+    "Singapore": 5,
+    "Dubai": 3,
+    "Chicago": 2,
+    "Taiwan": 2,
+    "Hong Kong": 1,
+    "London": 1,
+    "Bengaluru": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-05"
+   },
+   "programs": [
+    {
+     "name": "Cubist Quant Academy",
+     "for": "people graduating with an undergraduate or advanced STEM degree (quant research analyst and quant developer tracks); not a first- or second-year program",
+     "when": "year-long rotational program, launched 2021; dates not shown",
+     "url": "https://point72.com/blog/five-years-of-the-cubist-quant-academy/"
+    }
+   ]
+  },
+  "cumberland": {
+   "careers": "https://www.cumberland.io/careers",
+   "students": null,
+   "jobs": 15,
+   "early": null,
+   "via": "drw.com listings",
+   "cities": {
+    "London": 6,
+    "Chicago": 4,
+    "New York": 3,
+    "Greenwich": 2
+   },
+   "checked": "2026-11-30"
+  },
+  "d-e-shaw-co": {
+   "careers": "https://www.deshaw.com/careers",
+   "students": "https://www.deshaw.com/careers/internships",
+   "jobs": 109,
+   "early": 12,
+   "via": "kadoa",
+   "checked": "2026-12-14",
+   "opens": {
+    "2026": "2025-05",
+    "2027": "2026-07"
+   },
+   "interview": "Interviews ask questions that test your skills for the role and may include a case study: a discussion, a written response or a work-like exercise. Trading and fundamental-analyst interviews assume no technical or financial background but test statistical and logical reasoning. Systems roles test CS and programming. No prior finance knowledge is needed.",
+   "interviewUrl": "https://www.deshaw.com/careers/interviewing-guide"
+  },
+  "da-vinci-trading": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "newgrad": "2026-09"
+  },
+  "danske-commodities": {
+   "careers": "https://danskecommodities.com/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "dcm-systematic": {
+   "careers": "https://www.dcm-systematic.com/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "deeter-analytics": {
+   "careers": "https://jobs.ashbyhq.com/deeter-analytics",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "US - Remote": 4
+   },
+   "checked": "2026-11-30",
+   "newgrad": "2026-08"
+  },
+  "derivatives-asset-management-yansheng": {
+   "careers": "https://derivatives-china.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "digital-wave-finance": {
+   "careers": "https://apply.workable.com/dwf/",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "workable",
+   "cities": {
+    "Zug": 6
+   },
+   "checked": "2026-11-30"
+  },
+  "dimensional-fund-advisors": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "opens": {
+    "2026": "2025-08",
+    "2027": "2026-09"
+   },
+   "newgrad": "2026-06"
+  },
+  "direct-alpha": {
+   "careers": "https://directalpha.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "dolat-capital": {
+   "careers": "https://www.dolatcapital.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "dominice-co": {
+   "careers": "https://www.dominice.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "drakai-capital": {
+   "careers": "https://www.drakaicapital.com/careers/",
+   "students": "https://www.drakaicapital.com/vacancy/data-scientist-internship/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "drury-capital": {
+   "careers": "https://www.drurycapital.com/firm-overview/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "drw": {
+   "careers": "https://www.drw.com/work-at-drw",
+   "students": "https://www.drw.com/work-at-drw/interns",
+   "jobs": 101,
+   "early": null,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-07",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-07",
+   "interview": "1) Submit a resume (reviewed on a rolling basis, so apply early); 2) a timed at-home technical challenge: a quantitative challenge on probability and logic, or a coding challenge on CS fundamentals; 3) a Zoom/phone interview with a developer, quant trader or researcher (technical and behavioral); 4) a final round on site: introductions in the afternoon of day one, then a full day of technical and behavioral interviews.",
+   "interviewUrl": "https://www.drw.com/work-at-drw/interns"
+  },
+  "ducheng-investment-management": {
+   "careers": "http://www.shducheng.com.cn/join.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "dv-trading": {
+   "careers": "https://dvtrading.co/join-dv/",
+   "students": null,
+   "jobs": 70,
+   "early": 21,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 19,
+    "London": 17,
+    "Chicago": 16,
+    "Hong Kong": 12,
+    "Singapore": 5,
+    "Remote": 4,
+    "Dubai": 3,
+    "Toronto": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-08",
+    "2027": "2026-08"
+   },
+   "newgrad": "2026-05"
+  },
+  "dwf-labs": {
+   "careers": "https://www.dwf-labs.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "dymon-asia-capital": {
+   "careers": "https://www.dymonasia.com/join-us/",
+   "students": null,
+   "jobs": 22,
+   "early": 9,
+   "via": "greenhouse",
+   "cities": {
+    "Singapore": 17,
+    "Bangalore": 3,
+    "Hong Kong": 2
+   },
+   "opens": {
+    "2027": "2026-11"
+   }
+  },
+  "dynamic-beta-investments": {
+   "careers": "https://dynamic-beta-investments-llc.breezy.hr/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "eagle-seven": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "newgrad": "2026-08"
+  },
+  "eclipse-trading": {
+   "careers": "https://www.eclipsetrading.com/careers",
+   "students": null,
+   "jobs": 16,
+   "early": 3,
+   "via": "greenhouse",
+   "cities": {
+    "Hong Kong": 9,
+    "Hong Kong/ Shanghai/ Sydney": 2,
+    "Shanghai": 2,
+    "Chicago": 2,
+    "Hong Kong/ Sydney": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "edgehog-trading": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "newgrad": "2026-07"
+  },
+  "edgestream-partners": {
+   "careers": "https://job-boards.greenhouse.io/edgestream",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Princeton": 4
+   },
+   "checked": "2026-11-30"
+  },
+  "elequin-capital": {
+   "careers": "https://www.elequincapital.com/join",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "elk-capital-markets": {
+   "careers": "https://elkcapitalmarkets.com/join-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "ellington-management-group": {
+   "careers": "https://www.ellington.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "enflux": {
+   "careers": "https://enflux.zohorecruit.com/jobs/Careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "engineers-gate": {
+   "careers": "https://job-boards.greenhouse.io/engineersgate",
+   "students": null,
+   "jobs": 9,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "London": 3,
+    "New York": 2,
+    "Singapore": 2,
+    "Hong Kong": 2
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-08"
+   }
+  },
+  "enspired": {
+   "careers": "https://enspired.recruitee.com/",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "recruitee",
+   "cities": {
+    "Vienna": 4
+   },
+   "checked": "2026-12-14"
+  },
+  "epoch-capital": {
+   "careers": "https://epoch.capital/careers/",
+   "students": null,
+   "jobs": 1,
+   "early": null,
+   "via": "greenhouse",
+   "checked": "2026-12-14"
+  },
+  "eqvilent": {
+   "careers": "https://www.eqvilent.com/careers",
+   "students": null,
+   "jobs": 26,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 25,
+    "Malta": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "eschaton-trading": {
+   "careers": "https://www.eschatontrading.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "estee-advisors": {
+   "careers": "https://www.esteeadvisors.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "euclidean-technologies-management": {
+   "careers": "https://www.euclidean.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "event-horizon-labs": {
+   "careers": "https://www.ehl.markets/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "everestquant": {
+   "careers": "https://www.everestquant.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "evergreen-statistical-trading": {
+   "careers": "https://www.evergreenstat.com/careers",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Bellevue": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "evolution-asset-management": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "evolution-labs-capital-yuanlan": {
+   "careers": "https://www.evolutionlabs.com.cn/stationWebsite/w/h?mt=2&mc=34596087&cc=30974416",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "exoduspoint-capital-management": {
+   "careers": "https://job-boards.greenhouse.io/exoduspoint",
+   "students": null,
+   "jobs": 5,
+   "early": 3,
+   "via": "greenhouse",
+   "cities": {
+    "Anywhere": 2,
+    "Hong Kong": 2,
+    "Wynnewood": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2026-02"
+   }
+  },
+  "exponential-trading": {
+   "careers": "https://exponentialtrading.com.au/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "falconx": {
+   "careers": "https://www.falconx.io/work-with-us",
+   "students": null,
+   "jobs": 14,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 10,
+    "Bengaluru": 3,
+    "Malta": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "fasanara-digital": {
+   "careers": "https://www.fasanara.com/careers",
+   "students": null,
+   "jobs": 9,
+   "early": null,
+   "via": "workable",
+   "cities": {
+    "London": 8,
+    "Ferrara": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "fenix-one": {
+   "careers": "https://www.fenix-one.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "final": {
+   "careers": "https://www.final.co.il/career/",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "comeet",
+   "cities": {
+    "Ramat Hasharon": 6
+   }
+  },
+  "finovesta": {
+   "careers": "https://finovesta.de/careers_archive/wertpapierhaendler-m-w-d/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "finq": {
+   "careers": "https://finqai.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "finyx": {
+   "careers": "https://finyx.io/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "five-rings": {
+   "careers": "https://fiverings.com/careers/",
+   "students": "https://fiverings.com/campus-recruiting/",
+   "jobs": 22,
+   "early": 14,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 15,
+    "London": 5,
+    "Amsterdam": 2
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-07",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-06"
+  },
+  "flexible-plan-investments": {
+   "careers": "https://www.flexibleplan.com/about/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "flow-traders": {
+   "careers": "https://www.flowtraders.com/careers/",
+   "students": "https://www.flowtraders.com/careers/graduates/",
+   "jobs": 46,
+   "early": 6,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-08",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-07",
+   "interview": "Technology roles use a HackerRank test (multiple-choice or open-ended questions about the role). Flow Traders suggests practising mental math. Only penultimate- and final-year students can apply to the Graduate Trader program. There is no deadline: roles close once filled.",
+   "interviewUrl": "https://www.flowtraders.com/careers"
+  },
+  "flowdesk": {
+   "careers": "https://www.flowdesk.co/careers",
+   "students": null,
+   "jobs": 10,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "London": 2,
+    "Singapore": 2,
+    "New York": 2,
+    "Dubai": 2,
+    "Paris": 1,
+    "Hong Kong": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "fort": {
+   "careers": "https://www.fortlp.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "fulcrum-asset-management": {
+   "careers": "https://fulcrumasset.com/about-us/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "futures-first": {
+   "careers": "https://futuresfirst.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "g-20-group": {
+   "careers": "https://g20.group/careers",
+   "students": null,
+   "jobs": 15,
+   "early": 1,
+   "via": "workable",
+   "cities": {
+    "Zürich": 6,
+    "Hong Kong": 4,
+    "London": 4,
+    "Chicago": 1
+   },
+   "checked": "2026-11-30",
+   "newgrad": "2026-08"
+  },
+  "g-research": {
+   "careers": "https://www.gresearch.com/vacancies/",
+   "students": "https://www.gresearch.com/students-graduates/graduates/",
+   "jobs": 69,
+   "early": 11,
+   "via": "kadoa",
+   "checked": "2026-12-14",
+   "opens": {
+    "2026": "2026-02",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-10",
+   "interview": "Engineering internships: apply online, then an online skills test (HackerRank), then an assessment centre. The process usually takes one to two weeks. Quant research interns join the 10-week Summer Research Programme, whose page said 'Applications are now open!' on 2026-11-30.",
+   "interviewUrl": "https://www.gresearch.com/students-graduates/graduates/"
+  },
+  "galaxy": {
+   "careers": "https://www.galaxy.com/careers",
+   "students": "https://www.galaxy.com/digital-assets-academy-about",
+   "jobs": 51,
+   "early": 9,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 15,
+    "India": 14,
+    "Dallas": 6,
+    "Afton": 5,
+    "London": 4,
+    "Hong Kong": 3,
+    "Remote": 1,
+    "Bahamas": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-11"
+   }
+  },
+  "gam-cantab": {
+   "careers": "https://www.gam.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "garda-capital-partners": {
+   "careers": "https://www.gardacp.com/careers/",
+   "students": null,
+   "jobs": 8,
+   "early": 3,
+   "via": "greenhouse",
+   "cities": {
+    "Wayzata": 5,
+    "Wayzata (WYZ": 2,
+    "Scottsdale": 1,
+    "Geneva": 1,
+    "GVA - Non-Investment": 1,
+    "New York": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-10",
+    "2027": "2026-08"
+   }
+  },
+  "gelber-group": {
+   "careers": "https://www.gelbergroup.com/careers/",
+   "students": null,
+   "jobs": 13,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Chicago": 7,
+    "White Plains": 4,
+    "Amsterdam": 2
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-08",
+    "2027": "2026-09"
+   }
+  },
+  "geneva-trading": {
+   "careers": "https://www.genevatrading.com/career-in-trading/",
+   "students": "https://www.genevatrading.com/trading-internship/",
+   "jobs": 12,
+   "early": 4,
+   "via": "greenhouse",
+   "cities": {
+    "Chicago Office": 8,
+    "Dublin Ireland Office": 3,
+    "London": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-06",
+    "2027": "2026-09"
+   }
+  },
+  "genk-capital": {
+   "careers": "https://join.genkcapital.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "geode-capital-management": {
+   "careers": "https://www.geodecapital.com/careers",
+   "students": null,
+   "jobs": 9,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Boston": 9
+   },
+   "checked": "2026-12-14"
+  },
+  "gladius-capital-management": {
+   "careers": "https://www.gladiusgroup.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "gmo": {
+   "careers": "https://www.gmo.com/americas/careers/",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Boston": 7
+   },
+   "checked": "2026-11-30",
+   "newgrad": "2026-08"
+  },
+  "goku-technology": {
+   "careers": "https://www.goku-tech.com/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "graham-capital-management": {
+   "careers": "https://www.grahamcapital.com/careers/",
+   "students": null,
+   "jobs": 13,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "Norwalk": 8,
+    "London": 5,
+    "New York": 4,
+    "West Palm Beach": 3
+   },
+   "checked": "2026-11-30",
+   "newgrad": "2026-10",
+   "interview": "'Intern candidates participate in a rigorous interview process that typically involves discussions with various department heads and/or senior members of each team.'",
+   "interviewUrl": "https://www.grahamcapital.com/careers/"
+  },
+  "granite-river-trading": {
+   "careers": "https://graniteriver.io/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "grasshopper": {
+   "careers": "https://grasshopperasia.com/careers/",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Singapore": 5,
+    "Vietnam": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "graviton-research-capital": {
+   "careers": "https://www.gravitontrading.com/careers.html",
+   "students": null,
+   "jobs": 20,
+   "early": 3,
+   "via": "greenhouse",
+   "cities": {
+    "Gurugram": 10,
+    "Singapore": 8,
+    "Amsterdam": 2,
+    "London": 2,
+    "Noida": 1,
+    "New York": 1,
+    "Graviton Research Capital Pte. Ltd": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2027": "2026-10"
+   },
+   "newgrad": "2026-10"
+  },
+  "gravity-team": {
+   "careers": "https://www.gravityteam.co/careers",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "teamtailor",
+   "checked": "2026-12-14"
+  },
+  "great-point-capital": {
+   "careers": "https://www.greatpointcapital.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "green-key-partners": {
+   "careers": "https://greenkeytrading.io/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "group-one-trading": {
+   "careers": "https://group1.com/careers/",
+   "students": "https://group1.com/our-internship/",
+   "jobs": 11,
+   "early": 4,
+   "via": "applicantpro",
+   "cities": {
+    "Chicago": 9,
+    "New York": 6
+   },
+   "checked": "2026-11-30"
+  },
+  "gsa-capital": {
+   "careers": "https://www.gsacapital.com/join-us",
+   "students": null,
+   "jobs": 11,
+   "early": 5,
+   "via": "greenhouse",
+   "cities": {
+    "London": 10,
+    "Virtual": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-09"
+   },
+   "programs": [
+    {
+     "name": "General Trading & Technology Insight Programme 2027",
+     "for": "first-year undergraduate or postgraduate STEM students from any university (second-years considered in certain cases)",
+     "when": "Spring 2027, London office; travel and accommodation covered",
+     "url": "https://www.gsacapital.com/join-us"
+    }
+   ],
+   "interview": "How we hire: fill out an application; remote interviews ('we'll check your technical foundations through a set of remote interviews, including live coding tasks. We'll also explore what motivates you'); a take-home practical test ('a task that mirrors the complexities you'd face as part of our team'); on-site interviews ('your chance to engage with potential colleagues and understand the dynamics of our workplace').",
+   "interviewUrl": "https://www.gsacapital.com/join-us"
+  },
+  "gsr": {
+   "careers": "https://www.gsr.io/careers",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "London": 5,
+    "Singapore": 4,
+    "New York": 1,
+    "Zug": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "gts": {
+   "careers": "https://gtsx.com/careers/",
+   "students": null,
+   "jobs": 16,
+   "early": null,
+   "via": "icims",
+   "checked": "2026-12-14",
+   "opens": {
+    "2026": "2025-08",
+    "2027": "2026-03"
+   },
+   "newgrad": "2026-08"
+  },
+  "hard-eight-trading": {
+   "careers": "https://www.hard8trading.com/careers.html",
+   "students": "https://www.hard8trading.com/careers/campusrecruiting.html",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "hbk-investments": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "opens": {
+    "2026": "2025-12"
+   }
+  },
+  "headlands-technologies": {
+   "careers": "https://www.headlandstech.com/careers/",
+   "students": null,
+   "jobs": 8,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "Amsterdam": 7,
+    "Chicago": 7,
+    "London": 6,
+    "New York": 6,
+    "Singapore": 2
+   },
+   "checked": "2026-11-30",
+   "newgrad": "2026-07"
+  },
+  "hengru-asset-management": {
+   "careers": "http://www.hengrush.com/website/w/h?mt=1&mc=10024004&cc=8098",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "high-flyer": {
+   "careers": "https://www.high-flyer.cn/join",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "highfort-hefu-investment": {
+   "careers": "http://www.highfortfunds.com/stationWebsite/w/h?mt=1&mc=1000739723&cc=10428617",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "hilbert-group": {
+   "careers": "https://www.hilbert.group/company",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "hillsdale-investment-management": {
+   "careers": "https://www.hillsdaleinv.com/about/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "hnk-alpha": {
+   "careers": "https://www.hnkalpha.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "hopeseek-fund-management": {
+   "careers": "https://hopeseek.cn/hongxi/about/joinus/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "hudson-bay-capital-management": {
+   "careers": "https://www.hudsonbaycapital.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "hudson-river-trading": {
+   "careers": "https://www.hudsonrivertrading.com/careers/",
+   "students": null,
+   "jobs": 86,
+   "early": 13,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 63,
+    "London": 31,
+    "Singapore": 22,
+    "Chicago": 18,
+    "Austin": 14,
+    "Boulder": 5,
+    "Dublin": 4,
+    "Mumbai": 2
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-07",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-07",
+   "programs": [
+    {
+     "name": "Women in Trading and Technology Internship (WITTI), Winter 2026",
+     "for": null,
+     "when": "Winter 2026",
+     "url": "https://www.hudsonrivertrading.com/hrt-job/women-in-trading-and-technology-internship-witti-winter-2026/"
+    }
+   ]
+  },
+  "hull-tactical-asset-allocation": {
+   "careers": "https://www.hulltactical.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "ifund-asset-management-aifang": {
+   "careers": "http://www.ifundasset.com/website/w/h?mt=2&mc=56838918&cc=34816817",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "imc-trading": {
+   "careers": "https://www.imc.com/us/careers",
+   "students": "https://www.imc.com/us/careers/students-graduates",
+   "jobs": 161,
+   "early": 37,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-07",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-07",
+   "programs": [
+    {
+     "name": "Launchpad",
+     "for": "second-year university students interested in software engineering or quantitative trading",
+     "when": "two days in Chicago; dates not shown",
+     "url": "https://www.imc.com/us/careers/students-graduates/programs/launchpad"
+    }
+   ],
+   "interview": "1) Application with resume; 2) an assessment for some roles; 3) a series of interviews that test specific competencies. All US internships are limited to students in their penultimate year. IMC recommends applying for only one role.",
+   "interviewUrl": "https://www.imc.com/us/careers/recruitment-process"
+  },
+  "incommodities": {
+   "careers": "https://incommodities.com/join",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": "own_page"
+  },
+  "infinitequant": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "opens": {
+    "2026": "2026-02",
+    "2027": "2026-05"
+   }
+  },
+  "infinity-capital-wuliang": {
+   "careers": "http://www.infcap.cn/stationWebsite/w/h?mt=1&mc=1000976802&cc=31053078",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "inquant-systematic-investment-managers": {
+   "careers": "https://www.inquant.in/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "invesco-quantitative-strategies": {
+   "careers": "https://careers.invesco.com/",
+   "students": "https://careers.invesco.com/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "investmath-capital-yushu": {
+   "careers": "http://www.investmath-capital.com/stationWebsite/w/h?mt=1&mc=1001394715&cc=1987674222",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "irage": {
+   "careers": "https://www.irage.in/recruitment.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "isam": {
+   "careers": "https://isam.com/careers/",
+   "students": null,
+   "jobs": 13,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "London": 8,
+    "Cyprus": 3,
+    "Boca Raton": 1,
+    "Hong Kong": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2027": "2026-08"
+   },
+   "newgrad": "2026-07"
+  },
+  "istra": {
+   "careers": "https://istrallc.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "iv-capital": {
+   "careers": "https://iv-capital.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "ixi-investments": {
+   "careers": "https://www.ixi.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "j-royal-asset-management-junrong": {
+   "careers": "https://www.jroyal.cn/contact-us1.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "jacobs-levy-equity-management": {
+   "careers": "https://jlem.com/careers",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "kadoa",
+   "checked": "2026-11-30"
+  },
+  "jain-global": {
+   "careers": "https://www.jainglobal.com/careers",
+   "students": null,
+   "jobs": 27,
+   "early": 5,
+   "via": "workday",
+   "cities": {
+    "New York": 14,
+    "(multiple)": 4,
+    "London": 3,
+    "Hong Kong Office": 2,
+    "Singapore Office": 2,
+    "Singapore": 1,
+    "London Office": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2026-02",
+    "2027": "2026-10"
+   },
+   "newgrad": "2026-07"
+  },
+  "jane-street": {
+   "careers": "https://www.janestreet.com/join-jane-street/overview/",
+   "students": "https://www.janestreet.com/join-jane-street/internships/",
+   "jobs": 219,
+   "early": 66,
+   "via": "janestreet",
+   "cities": {
+    "New York": 86,
+    "London": 59,
+    "Hong Kong": 57,
+    "Singapore": 15,
+    "Chicago": 1,
+    "Austin": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-07",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-06",
+   "programs": [
+    {
+     "name": "FTTP",
+     "for": "first-year undergraduates",
+     "when": "a few days in the office; dates not shown on page",
+     "url": "https://www.janestreet.com/join-jane-street/programs-and-events/fttp/"
+    },
+    {
+     "name": "FOCUS",
+     "for": "first-year university students who have experienced barriers to access in advanced STEM education",
+     "when": "multi-day; dates not shown",
+     "url": "https://www.janestreet.com/join-jane-street/programs-and-events/focus/"
+    },
+    {
+     "name": "Bridge",
+     "for": "first- and second-year university students (Strategy and Product, or Institutional Sales and Trading)",
+     "when": "daylong; London and New York",
+     "url": "https://www.janestreet.com/join-jane-street/programs-and-events/bridge/"
+    },
+    {
+     "name": "WiSE",
+     "for": "self-identifying women, transgender and/or gender-expansive students about to start their first year of university",
+     "when": "multi-day; dates not shown",
+     "url": "https://www.janestreet.com/join-jane-street/programs-and-events/wise/"
+    },
+    {
+     "name": "INSIGHT",
+     "for": "women, transgender and/or gender-expansive university students (year not stated)",
+     "when": "multi-day; topics and locations vary",
+     "url": "https://www.janestreet.com/join-jane-street/programs-and-events/insight/"
+    },
+    {
+     "name": "SEE",
+     "for": "a select group of university students (year not stated)",
+     "when": "several days",
+     "url": "https://www.janestreet.com/join-jane-street/programs-and-events/see/"
+    },
+    {
+     "name": "Portal",
+     "for": "university students in cities without a Jane Street office",
+     "when": "a weekend",
+     "url": "https://www.janestreet.com/join-jane-street/programs-and-events/portal/"
+    },
+    {
+     "name": "Preview",
+     "for": "students at any point in their academic career",
+     "when": "day-long; sign up to be notified",
+     "url": "https://www.janestreet.com/join-jane-street/programs-and-events/preview/"
+    },
+    {
+     "name": "IN FOCUS",
+     "for": "undergraduate and graduate students who have experienced barriers to access in advanced STEM education",
+     "when": "dates moving to May 2027; applications to re-open later",
+     "url": "https://www.janestreet.com/join-jane-street/programs-and-events/in-focus/"
+    }
+   ],
+   "interview": "Interviews focus on collaborative problem solving; 'asking great questions is more important than knowing all the answers'. Structure varies by discipline (quant trading, quant research, software and others), and applicants are considered for every open role, not only the one applied for.",
+   "interviewUrl": "https://www.janestreet.com/join-jane-street/interviewing/"
+  },
+  "jasper-capital-dayan": {
+   "careers": "http://www.jaspercapital.com/index/joinus",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "jedi-asset-management-jindan": {
+   "careers": "http://www.jediam.com/stationWebsite/w/h?mt=1&mc=29531347&cc=581646",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "jiaqi-investment": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jinde-asset-management": {
+   "careers": "http://www.jindefund.com/list.aspx?node=13&f=cn",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "jpeg-trading": {
+   "careers": "https://www.jpeg-trading.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "jrc-capital-management": {
+   "careers": "https://jrconline.com/karriere/",
+   "students": "https://jrconline.com/sekretarin-assistentin-in-teilzeit-ggf-werkstudentin-m-w-d/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "jueshuo-asset-management": {
+   "careers": "http://jueshuofund.com/stationWebsite/w/h?mt=1&mc=44928217&cc=30996988",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "jump-crypto": {
+   "careers": "https://jumpcrypto.com/careers",
+   "students": null,
+   "jobs": 2,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "London": 2
+   },
+   "checked": "2026-11-30"
+  },
+  "jump-trading": {
+   "careers": "https://www.jumptrading.com/careers",
+   "students": null,
+   "jobs": 83,
+   "early": 34,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-08",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-07"
+  },
+  "kailasa-capital": {
+   "careers": "https://kailasacapital.in/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "kairon-labs": {
+   "careers": "https://kaironlabs.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "kaleidoscope-capital": {
+   "careers": "https://www.kldscap.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "kbit-management": {
+   "careers": "https://kbit.pinpointhq.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "keyrock": {
+   "careers": "https://keyrock.com/careers/",
+   "students": null,
+   "jobs": 11,
+   "early": 6,
+   "via": "ashby",
+   "cities": {
+    "Brussels": 10,
+    "London": 10,
+    "Geneva": 5,
+    "Zurich": 5,
+    "Zug": 4,
+    "Amsterdam": 4,
+    "Madrid": 4,
+    "Berlin": 4
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2026-02"
+   }
+  },
+  "kore-trading": {
+   "careers": "https://www.koretrading.com/front-page/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "ks-fund-kaisi": {
+   "careers": "https://www.ks-fund.cn/careers",
+   "students": "https://www.ks-fund.cn/menus/9eQxoegAlrCLl9dYAYm9UBo/child_menus/70Qwgbl96vI6l3B5w5R3hqD",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "kunwang-private-fund": {
+   "careers": "https://www.kunwangfund.com/stationWebsite/w/h?mt=2&mc=1001257000&cc=177818708",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "landscape-capital-management": {
+   "careers": "https://www.landscapecapital.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "life-trading": {
+   "careers": "https://www.lifetrading.com.au/careers/",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Sydney": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "linden-shore": {
+   "careers": "https://www.lindenshore.com/careers-new-1",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "lingjun-investment": {
+   "careers": "https://www.lingjuninvest.com/overview",
+   "students": "https://www.lingjuninvest.com/campus-recruitment",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "liquidity-trading": {
+   "careers": "http://www.liquiditytrading.com.tr/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "lmr-partners": {
+   "careers": "https://www.lmrpartners.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "lo-tech": {
+   "careers": "https://careers.lo.tech",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "homerun",
+   "cities": {
+    "London": 2,
+    "New York": 2
+   }
+  },
+  "long-life-quant-jiuqi-lianghe": {
+   "careers": "http://www.liangheinvest.com/stationWebsite/w/h?mt=1&mc=55265386&cc=8224212",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "longqi-scientific-investment": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "longtail-alpha": {
+   "careers": "https://www.longtailalpha.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "luoshu-investment": {
+   "careers": "https://www.luoshu.com/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "lynx-asset-management": {
+   "careers": "https://careers.lynxhedge.se/",
+   "students": "https://www.lynxhedge.se/internship/",
+   "jobs": 1,
+   "early": null,
+   "via": "teamtailor",
+   "checked": "2026-12-14"
+  },
+  "ma-capital": {
+   "careers": "https://ma-capital.com/career-with-us/",
+   "students": null,
+   "jobs": 9,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 4,
+    "Dubai": 2,
+    "Chicago": 2,
+    "London": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "machina-capital": {
+   "careers": "https://www.machinacap.com/vacancies/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "magnetar-capital": {
+   "careers": "https://www.magnetar.com/careers",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Evanston": 4
+   },
+   "checked": "2026-11-30"
+  },
+  "mako-group": {
+   "careers": "https://www.mako.com/early-careers",
+   "students": "https://www.mako.com/early-careers",
+   "jobs": 3,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "London": 1,
+    "Sydney": 1,
+    "Singapore": 1
+   },
+   "checked": "2026-12-14",
+   "programs": [
+    {
+     "name": "Summer internship",
+     "for": "students in their penultimate year of study",
+     "when": "one month, runs annually from July",
+     "url": "https://www.mako.com/early-careers"
+    },
+    {
+     "name": "Graduate Trader programme",
+     "for": "graduates starting their careers",
+     "when": "18 months, starts late September",
+     "url": "https://www.mako.com/early-careers"
+    },
+    {
+     "name": "Software Engineer graduate programme",
+     "for": "graduates starting their careers",
+     "when": "12 months, starts late September",
+     "url": "https://www.mako.com/early-careers"
+    }
+   ]
+  },
+  "man-ahl": {
+   "careers": "https://www.man.com/careers",
+   "students": "https://www.man.com/students-and-graduates",
+   "jobs": 5,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "London": 3,
+    "Sofia": 1,
+    "Boston": 1,
+    "Massachusetts": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-09"
+   },
+   "interview": "The process varies by programme. Some processes include behaviour-based psychometric assessments, and the job advert says if so. Shortlisted candidates then have a pre-recorded video or telephone interview, followed by later stages. Internships are 12-week placements for penultimate-year students.",
+   "interviewUrl": "https://www.man.com/students-and-graduates"
+  },
+  "man-group": {
+   "careers": "https://www.man.com/careers",
+   "students": "https://www.man.com/students-and-graduates",
+   "jobs": 66,
+   "early": 5,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-10",
+    "2027": "2026-11"
+   },
+   "newgrad": "2026-08",
+   "interview": "The process varies by programme. Some processes include behaviour-based psychometric assessments, and the job advert says if so. Shortlisted candidates then have a pre-recorded video or telephone interview, followed by later stages. Internships are 12-week placements for penultimate-year students.",
+   "interviewUrl": "https://www.man.com/students-and-graduates"
+  },
+  "man-numeric": {
+   "careers": "https://www.man.com/careers",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Massachusetts": 4,
+    "Boston": 3,
+    "New York": 1,
+    "Shanghai": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "manifold-trading": {
+   "careers": "https://www.manifoldtrading.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "maoyuan-quant": {
+   "careers": "https://www.mycapital.net/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "maps-trading-systems": {
+   "careers": "https://mapstradingsystems.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "market-wizards": {
+   "careers": "https://www.marketwizards.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "marshall-wace": {
+   "careers": "https://www.mwam.com/join-us/",
+   "students": "https://www.mwam.com/student-events/",
+   "jobs": 1,
+   "early": 1,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-07",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-06",
+   "programs": [
+    {
+     "name": "Technology Spring Insight Day",
+     "for": "students (eligibility not stated on the page read)",
+     "when": "spring; London only",
+     "url": "https://www.mwam.com/student-events/"
+    },
+    {
+     "name": "Women in Quant Investing Insight Day",
+     "for": "women students (year not stated on the page read)",
+     "when": "London only; date not stated",
+     "url": "https://www.mwam.com/student-events/"
+    }
+   ],
+   "interview": "'While the exact process varies by role, you can expect interviews and an ability assessment for technical positions.' For graduate and early-careers programmes: 'You can expect technical assessments and interviews with our team members'.",
+   "interviewUrl": "https://www.mwam.com/join-us/early-careers/"
+  },
+  "martingale-asset-management": {
+   "careers": "https://www.martingale.com/contact/form/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "mathisys-advisors": {
+   "careers": "https://www.mathisys-india.com/culture-career/index.htm",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "maven-securities": {
+   "careers": "https://www.mavensecurities.com/jobs/",
+   "students": null,
+   "jobs": 31,
+   "early": 4,
+   "via": "greenhouse",
+   "cities": {
+    "London": 13,
+    "Chicago": 9,
+    "Amsterdam": 4,
+    "Hong Kong": 3,
+    "Monaco": 2
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-09",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-06",
+   "interview": "Application through Greenhouse, then an initial review and screening call, then one or more interview rounds, with online assessments or technical tests where relevant. A decision usually comes 2-3 weeks after the final interview. Roles normally have no deadline.",
+   "interviewUrl": "https://www.mavensecurities.com/careers-overview/"
+  },
+  "maverick-derivatives": {
+   "careers": "https://www.maverickderivatives.com/careers.html",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Singapore": 1,
+    "Amsterdam": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "mazi-asset-management": {
+   "careers": "https://www.mazi-assetmanagement.co.za/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "mega-faith-associates-zhaoxin": {
+   "careers": "https://mega-faith.com/jobs",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "mengxi-investment": {
+   "careers": "https://www.mxifund.com/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "mesh-capital": {
+   "careers": "https://www.meshcapital.com/Careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "mft-energy": {
+   "careers": "https://mft-energy.com/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "mhc-digital-group": {
+   "careers": "https://mhcdigitalgroup.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "micro-trading-weiguan-boyi": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "midpoint-markets": {
+   "careers": "https://www.midpointmarkets.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-10"
+   }
+  },
+  "millennium-management": {
+   "careers": "https://mlp.eightfold.ai/careers",
+   "students": "https://www.mlp.com/careers/students/",
+   "jobs": 246,
+   "early": null,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-08",
+    "2027": "2026-08"
+   },
+   "interview": "The process varies by role: a combination of technical and non-technical assessments plus interviews with teams. Candidates may submit at most two applications.",
+   "interviewUrl": "https://www.mlp.com/careers/students/"
+  },
+  "minghong-investment": {
+   "careers": "https://join.mhfunds.com/index",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "mingshi-investment": {
+   "careers": "https://www.mingshiim.com/join",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "mishu-asset-management": {
+   "careers": "https://shmszc.cn/join-us.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "moreton-capital-partners": {
+   "careers": "https://moretoncp.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "mount-lucas-management": {
+   "careers": "https://www.mtlucas.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "mqs-management": {
+   "careers": "https://www.mqsmanagement.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "mu-xin-asset-management": {
+   "careers": "http://www.muxinasset.com/website/w/h?mt=1&mc=3230388&cc=3022230",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "nine-mile": {
+   "careers": "https://www.nmftrading.com/careers",
+   "students": null,
+   "jobs": 9,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Sydney": 8,
+    "Amsterdam": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "nitor-energy": {
+   "careers": "https://nitorenergy.com/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "niuda-investment": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nk-securities-research": {
+   "careers": "https://www.nksecurities.com/open-positions.html",
+   "students": null,
+   "jobs": 16,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Gurugram": 13,
+    "Gurugram/Gandhinagar/Singapore": 1,
+    "Singapore": 1,
+    "Remote": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "northpool": {
+   "careers": "https://www.northpool.nl/vacancies",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "numerai": {
+   "careers": "https://numer.ai/jobs",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "nymbus-capital": {
+   "careers": "https://www.nymbus.ca/carrieres/",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "bamboohr",
+   "cities": {
+    "Montreal": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "occudo-quantitative-strategies": {
+   "careers": "https://occudo.com/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "old-mission-capital": {
+   "careers": "https://www.oldmissioncapital.com/careers/",
+   "students": null,
+   "jobs": 38,
+   "early": 10,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "opens": {
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-07"
+  },
+  "omniscience-capital": {
+   "careers": "https://www.omnisciencecapital.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "one-river-asset-management": {
+   "careers": "https://www.oneriveram.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "open-futures": {
+   "careers": "https://openfutures.in/join-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "optimax-energy": {
+   "careers": "https://www.optimax-energy.de/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "optimus-prime-securities-research": {
+   "careers": "https://optimusprimeresearch.zohorecruit.in/jobs/Careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "optiver": {
+   "careers": "https://www.optiver.com/join-us/jobs/",
+   "students": "https://www.optiver.com/join-us/students/",
+   "jobs": 146,
+   "early": 32,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-07",
+    "2027": "2026-06"
+   },
+   "newgrad": "2026-06",
+   "programs": [
+    {
+     "name": "FutureFocus (Quants / Tech)",
+     "for": "first- and second-year students",
+     "when": "five days; 2027 editions in Chicago (Quants, Tech) and Amsterdam (Quants) showed 'Applications are open' on 2026-11-30; early-year programs also listed for Sydney, Mumbai, Shanghai, Singapore",
+     "url": "https://www.optiver.com/join-us/students/programs/futurefocus/"
+    }
+   ],
+   "interview": "For software engineers, Optiver describes a technical assessment where you need confident knowledge of C++, Java or Python and must explain design decisions, plus behavioural assessments. Optiver says strong performers in its student programs can go straight to an internship or full-time offer.",
+   "interviewUrl": "https://www.optiver.com/join-us/stories/optiver-interview-tips-for-software-engineers/"
+  },
+  "ora-traders": {
+   "careers": "https://www.oratraders.com/vacancies/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "order-capital": {
+   "careers": "https://ordercapital.com/join-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "paloma-partners": {
+   "careers": "https://www.paloma.com/careers",
+   "students": null,
+   "jobs": 1,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Flexible": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "panagora-asset-management": {
+   "careers": "https://www.panagora.com/careers-panagora-asset-management/",
+   "students": null,
+   "jobs": 3,
+   "early": 1,
+   "via": "workday",
+   "cities": {
+    "MA Boston - PanAgora": 3
+   },
+   "checked": "2026-11-30"
+  },
+  "pandtong-quantitative-research": {
+   "careers": "https://www.pandtong.com/careersEn/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "paradox-private-fund-pulaide": {
+   "careers": "http://www.paradoxasset.com/index.php/Article/index?typeid=104",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "parigain-asset-management-juncheng": {
+   "careers": "http://www.parigain.com/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "patronus-tradetech": {
+   "careers": "https://patronustradetech.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "pdt-partners": {
+   "careers": "https://pdtpartners.com/careers",
+   "students": null,
+   "jobs": 15,
+   "early": 3,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 14,
+    "London": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-08",
+    "2027": "2026-07"
+   }
+  },
+  "peak6": {
+   "careers": "https://peak6.com/careers",
+   "students": "https://peak6.com/campus/",
+   "jobs": 73,
+   "early": 4,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2026-03",
+    "2027": "2026-08"
+   },
+   "programs": [
+    {
+     "name": "Trading Bootcamp",
+     "for": "college juniors",
+     "when": "one week, two sessions (May and August), Chicago; 'Accepting applications in August with interviewing in the spring'",
+     "url": "https://peak6.com/campus/"
+    },
+    {
+     "name": "Trading Experience for Women+",
+     "for": "women-identifying college juniors",
+     "when": "nine weeks, June-August, Chicago; 'Accepting applications beginning in July with interviews throughout the fall'",
+     "url": "https://peak6.com/campus/"
+    }
+   ],
+   "interview": "Stage 1 Application ('Receive an assessment as the next step in the process'); Stage 2 one-hour Zoom interview ('a mix of technical and behavioral questions'); Stage 3 half-day Zoom final interview ('Meet with leadership and future team members'); Stage 4 offer decision, typically 2 weeks.",
+   "interviewUrl": "https://peak6.com/campus/"
+  },
+  "picton-investments": {
+   "careers": "https://pictonmahoney.bamboohr.com/careers",
+   "students": null,
+   "jobs": 22,
+   "early": null,
+   "via": "bamboohr",
+   "cities": {
+    "Toronto": 14,
+    "Montreal": 5,
+    "Calgary": 2,
+    "Edmonton": 1
+   },
+   "checked": "2026-12-14",
+   "newgrad": "2026-08"
+  },
+  "pinely": {
+   "careers": "https://pinely.com/careers",
+   "students": "https://pinely.com/internship",
+   "jobs": 16,
+   "early": 3,
+   "via": "ashby",
+   "cities": {
+    "Amsterdam": 15,
+    "Singapore": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "pingfanghe-investment": {
+   "careers": "https://www.alpha2fund.com/joinus.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "pinpoint-asset-management": {
+   "careers": "https://www.pinpointfund.com/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "pl-capital-aqua": {
+   "careers": "https://www.plindia.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "plutus-research": {
+   "careers": "https://plutusresearch.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "pnt-options": {
+   "careers": "https://www.pntoptions.com/your-opportunity",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "point72": {
+   "careers": "https://careers.point72.com/",
+   "students": null,
+   "jobs": 203,
+   "early": 21,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-03",
+    "2027": "2026-03"
+   },
+   "newgrad": "2026-08",
+   "programs": [
+    {
+     "name": "Point72 Academy (incl. Insight Weeks, e.g. Tokyo)",
+     "for": "eligibility not stated on the pages read",
+     "when": "'Actual dates and interview processes vary by program and region'",
+     "url": "https://point72.com/point72-academy/"
+    },
+    {
+     "name": "2028 Point72 Academy Investment Analyst Summer Internship Program (US)",
+     "for": "students graduating between December 2028 and July 2029",
+     "when": "8-week summer internship, June to August 2028; posting first published 2026-10-19",
+     "url": "https://boards.greenhouse.io/point72/jobs/8876354002?gh_jid=8876354002"
+    }
+   ]
+  },
+  "polymer-capital-management": {
+   "careers": "https://polymercapital.com/join-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "portofino-technologies": {
+   "careers": "https://www.portofino.tech/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "prescient-investment-management": {
+   "careers": "https://www.prescient.co.za/our-people/vacancies/",
+   "students": "https://www.prescient.co.za/our-people/graduate-programme/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "presto-labs": {
+   "careers": "https://jobs.lever.co/prestolabs",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "South Korea": 2
+   },
+   "checked": "2026-11-30"
+  },
+  "priogen-energy": {
+   "careers": "https://www.priogen.com/career/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "progressive-capital-partners": {
+   "careers": "https://www.progressivecapital.com/news/detail/stellenangebot-quant-analyst-80-100",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "pythagoras-management-company": {
+   "careers": "https://pythagoras.investments/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "qblue-balanced": {
+   "careers": "https://qbluebalanced.com/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "qcam-currency-asset-management": {
+   "careers": "https://q-cam.com/jobs/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "qcp-capital": {
+   "careers": "https://www.qcpgroup.com/careers/",
+   "students": null,
+   "jobs": 11,
+   "early": 5,
+   "via": "workable",
+   "cities": {
+    "Singapore": 11
+   },
+   "checked": "2026-11-30"
+  },
+  "qi-cap-investments": {
+   "careers": "https://www.qicap.ai/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "qianxiang-asset-management": {
+   "careers": "https://www.qxinvest.com/stationWebsite/w/h?mt=2&mc=3816892&cc=236920624",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "qianxiang-private-fund-beijing": {
+   "careers": "https://www.qianxiang.cn/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "qminers": {
+   "careers": "https://qminers.com/en/hiring",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "qode-advisors": {
+   "careers": "https://qodeinvest.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "qraft-technologies": {
+   "careers": "https://www.qraftec.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "qst-financial": {
+   "careers": "https://qstfin.com/careers/quant-researcher",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "qtron-investments": {
+   "careers": "https://www.qtroninvestments.com/index.html@p=141.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "quadeye": {
+   "careers": "https://www.quadeye.com/jobs",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "quadrature-capital": {
+   "careers": "https://www.quadrature.ai/careers/join-us/",
+   "students": "https://www.quadrature.ai/careers/internships/",
+   "jobs": 6,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "London": 4,
+    "New York": 2
+   },
+   "checked": "2026-11-30",
+   "stated": "Internship applications open September until December (quadrature.ai/careers/join-us/)",
+   "interview": "CV and cover letter, then a phone interview (20-45 min), then onsite interviews, then final interviews.",
+   "interviewUrl": "https://www.quadrature.ai/careers/how-we-hire/"
+  },
+  "quant-matter": {
+   "careers": "https://quantmatter.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "quantbot-technologies": {
+   "careers": "https://www.quantbot.com/careers/",
+   "students": null,
+   "jobs": 4,
+   "early": 3,
+   "via": "greenhouse",
+   "cities": {
+    "Hong Kong": 3,
+    "London": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-10",
+    "2027": "2026-08"
+   }
+  },
+  "quantbox-research": {
+   "careers": "https://www.quantboxresearch.com/careers/",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Bengaluru": 6,
+    "Singapore": 4,
+    "Hong Kong": 3,
+    "Amsterdam": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "quantedge-capital": {
+   "careers": "https://www.quantedge.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "quantica-capital": {
+   "careers": "https://quantica-capital.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "quantinno-capital-management": {
+   "careers": "https://www.quantinno.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "quantinv-asset-management": {
+   "careers": "https://quantinv.com/join.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "quantiq": {
+   "careers": "https://www.quantiqpartners.com/careers",
+   "students": null,
+   "jobs": 11,
+   "early": 3,
+   "via": "greenhouse",
+   "cities": {
+    "Austin": 7,
+    "Chicago": 2,
+    "Gurugram": 2
+   },
+   "checked": "2026-12-14",
+   "opens": {
+    "2027": "2026-06"
+   },
+   "newgrad": "2026-06"
+  },
+  "quantizer-research": {
+   "careers": "https://quantizer.com/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "quantlab": {
+   "careers": "https://www.quantlab.com/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "quantlane": {
+   "careers": "https://www.quantlane.com/career",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Prague": 2
+   },
+   "checked": "2026-11-30"
+  },
+  "quantpi-investment": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "qube-research-technologies": {
+   "careers": "https://job-boards.greenhouse.io/quberesearchandtechnologies",
+   "students": null,
+   "jobs": 208,
+   "early": 14,
+   "via": "greenhouse",
+   "cities": {
+    "London": 80,
+    "Hong Kong": 54,
+    "Paris": 21,
+    "New York": 12,
+    "Sydney": 10,
+    "Mumbai": 5,
+    "Amsterdam": 5,
+    "Chicago": 4
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2027": "2026-09"
+   },
+   "newgrad": "2026-09"
+  },
+  "quoniam-asset-management": {
+   "careers": "https://www.quoniam.com/en/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "r-g-niederhoffer-capital-management": {
+   "careers": "https://www.niederhoffer.com/career-opportunities/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "radix-trading": {
+   "careers": "https://job-boards.greenhouse.io/radixuniversity",
+   "students": null,
+   "jobs": 13,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Chicago": 13,
+    "New York": 6,
+    "Radix Trading Amsterdam": 3
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-05"
+   }
+  },
+  "ramsey-quantitative-systems": {
+   "careers": "https://www.rqsi.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "raven-trading": {
+   "careers": "https://raven-trading.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "readystate-asset-management": {
+   "careers": "https://www.readyx.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30",
+   "opens": {
+    "2027": "2026-08"
+   }
+  },
+  "record": {
+   "careers": "https://recordfg.com/careers/",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "peoplehr"
+  },
+  "renaissance-technologies": {
+   "careers": "https://www.rentec.com/Careers.action?jobs=true",
+   "students": null,
+   "jobs": 13,
+   "early": null,
+   "via": "own_page",
+   "checked": "2026-12-14"
+  },
+  "robeco-quantitative-investing": {
+   "careers": "https://www.robeco.com/en-int/careers",
+   "students": "https://www.robeco.com/en-int/careers/summer-internship",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "rock-bund-capital": {
+   "careers": "https://job-boards.greenhouse.io/rockbund",
+   "students": null,
+   "jobs": 9,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Shanghai": 7,
+    "Singapore": 1,
+    "Hong Kong": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "rokos-capital-management": {
+   "careers": "https://www.rokoscapital.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "ruiliang-private-fund": {
+   "careers": "http://www.ruiliangfund.com/join/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "sagora-capital": {
+   "careers": "https://www.sagoracapital.de/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "saichild-proprietary-trading": {
+   "careers": "https://www.saichild.com/careers",
+   "students": "https://www.saichild.com/internship",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "scalp-trade": {
+   "careers": "https://scalptrade.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "schonfeld-strategic-advisors": {
+   "careers": "https://www.schonfeld.com/careers/",
+   "students": "https://www.schonfeld.com/careers/students-and-early-career/",
+   "jobs": 67,
+   "early": 15,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-09",
+    "2027": "2026-09"
+   },
+   "programs": [
+    {
+     "name": "Schonfeld Sophomore Internship",
+     "for": "second-year students",
+     "when": "10 weeks (summer)",
+     "url": "https://www.schonfeld.com/careers/students-and-early-career/"
+    }
+   ]
+  },
+  "schroders-qep": {
+   "careers": "https://www.schroders.com/en/global/individual/careers/",
+   "students": "https://www.schroders.com/en/global/individual/careers/emerging-talent/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "scientech-research": {
+   "careers": "https://www.scientechresearch.io/jobopenings",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "selini-capital": {
+   "careers": "https://www.selinicapital.com/careers",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "London": 2,
+    "Global": 1,
+    "Open to location": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "seven-points-capital": {
+   "careers": "https://sevenpointscapital.pinpointhq.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "seven-research": {
+   "careers": "https://www.sevenresearch.com/careers",
+   "students": null,
+   "jobs": 16,
+   "early": 8,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 16
+   },
+   "checked": "2026-12-14",
+   "opens": {
+    "2027": "2026-07"
+   }
+  },
+  "shangya-investment-elegant": {
+   "careers": "http://www.shangyafund.com/stationWebsite/w/h?mt=1&mc=3440393&cc=31323273",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "share-india-securities": {
+   "careers": "https://www.shareindia.com/about-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "shengguanda-sgd": {
+   "careers": "http://www.sz-sgd.com/stationWebsite/w/h?mt=2&mc=43969298&cc=31059234",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "shenghengliangyan-private-fund": {
+   "careers": "http://www.shenghenginvestment.cn/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "shengquan-hengyuan-investment": {
+   "careers": "https://www.sqhyfund.com/join/formal.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "simplex-trading": {
+   "careers": "https://simplextrading.com/careers/",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Chicago": 5
+   },
+   "checked": "2026-12-14"
+  },
+  "sky-quant": {
+   "careers": "https://sky-quant.eu/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "solidus-tech": {
+   "careers": "https://www.solidus-tech.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "spark-investment-management": {
+   "careers": "https://www.sparkim.com/careers/",
+   "students": "https://www.sparkim.com/role/two-week-internships/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "sparkland": {
+   "careers": "https://www.sparkland.io/careers",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Onsite": 1,
+    "Remote": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "spartak-trading": {
+   "careers": "https://www.spartaktrading.com/job-board/all-positions",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "spectral-technologies": {
+   "careers": "https://spectraltechnologies.com/ru/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "squarepoint-capital": {
+   "careers": "https://job-boards.greenhouse.io/squarepointcapital",
+   "students": null,
+   "jobs": 88,
+   "early": 9,
+   "via": "greenhouse",
+   "cities": {
+    "London": 40,
+    "Montreal": 15,
+    "Singapore": 8,
+    "New York": 7,
+    "Bengaluru": 7,
+    "Houston": 4,
+    "Geneva": 3,
+    "Warsaw": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-07",
+    "2027": "2026-05"
+   }
+  },
+  "ssw-trading": {
+   "careers": "https://sswgroup.com/jobs/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "starkiller-capital": {
+   "careers": "https://www.starkiller.capital/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "stevens-capital-management": {
+   "careers": "https://job-boards.greenhouse.io/scm",
+   "students": null,
+   "jobs": 29,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "Radnor": 20,
+    "Jersey City": 9
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-07",
+    "2027": "2026-08"
+   }
+  },
+  "suena": {
+   "careers": "https://suena-energy.jobs.personio.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "summittx-capital": {
+   "careers": "https://www.summittxcapital.com/join-our-team/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14",
+   "opens": {
+    "2026": "2025-11"
+   }
+  },
+  "sunrise-futures": {
+   "careers": "https://www.sunrisefutures.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "susquehanna-international-group": {
+   "careers": "https://sig.com/careers/",
+   "students": "https://sig.com/careers/interns-co-ops/",
+   "jobs": 279,
+   "early": 67,
+   "via": "jibe",
+   "cities": {
+    "Bala Cynwyd": 123,
+    "Dublin": 42,
+    "Hong Kong": 34,
+    "Sydney": 28,
+    "New York": 24,
+    "London": 14,
+    "Hamilton": 4,
+    "Richmond": 4
+   },
+   "checked": "2026-12-14",
+   "opens": {
+    "2026": "2025-06",
+    "2027": "2026-04"
+   },
+   "newgrad": "2026-06",
+   "programs": [
+    {
+     "name": "Quantitative Trading Discovery Programs",
+     "for": "students not yet eligible for SIG's internships",
+     "when": "listed on careers.sig.com; dates not readable (JavaScript page)",
+     "url": "https://careers.sig.com/quantitative-trading-discovery-programs/jobs"
+    },
+    {
+     "name": "Technology Discovery Programs",
+     "for": "students not yet eligible for SIG's internships",
+     "when": "listed on careers.sig.com; dates not readable",
+     "url": "https://careers.sig.com/technology-discovery-programs/jobs"
+    },
+    {
+     "name": "Quant Discovery Programs (Quant Systematic Trading + Quant Research)",
+     "for": "researchers exploring a career outside academia",
+     "when": "listed on careers.sig.com; dates not readable",
+     "url": "https://careers.sig.com/quantitative-systematic-trading-quantitative-research-discovery-programs/jobs"
+    }
+   ]
+  },
+  "systematica-investments": {
+   "careers": "https://systematica.pinpointhq.com/",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "kadoa",
+   "checked": "2026-12-14"
+  },
+  "tanius-technology": {
+   "careers": "https://www.tanius.com/jobs",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Alamo": 7,
+    "New York": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "techsharpe-quant-tiansuan": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "teza-technologies": {
+   "careers": "https://www.teza.com/careers/",
+   "students": "https://www.teza.com/internship27/",
+   "jobs": 8,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Austin": 6,
+    "London": 5,
+    "Yerevan": 5
+   },
+   "checked": "2026-11-30",
+   "newgrad": "2026-07"
+  },
+  "tgs-management": {
+   "careers": "https://www.tgsmc.com/join-our-team/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "thn-capital": {
+   "careers": "https://thncapital.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "tianyan-capital": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tibra": {
+   "careers": "https://www.tibra.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "timefolio-asset-management": {
+   "careers": "https://www.timefolio.co.kr/m31.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "tobam": {
+   "careers": "https://www.tobam.fr/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "tower-research-capital": {
+   "careers": "https://tower-research.com/careers/",
+   "students": "https://tower-research.com/internships/",
+   "jobs": 94,
+   "early": 20,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 32,
+    "Singapore": 16,
+    "Gurugram": 11,
+    "London": 11,
+    "Hong Kong": 10,
+    "Montreal": 7,
+    "Gift City": 2,
+    "Montréal": 2
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-06",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-07",
+   "programs": [
+    {
+     "name": "TACTIC - Quantitative Trader/Researcher Summer 2027",
+     "for": "2028 graduates (as listed)",
+     "when": "Summer 2027, London",
+     "url": "https://tower-research.com/internships/"
+    }
+   ],
+   "interview": "Tower says candidates who interview 'talk to actual people' (no AI interviewers). It gives no stage list.",
+   "interviewUrl": "https://tower-research.com/preparing-for-a-quant-internship-interview-how-to-stand-out-in-the-age-of-ai/"
+  },
+  "tradebot-systems": {
+   "careers": "https://www.tradebot.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "tradias": {
+   "careers": "https://www.tradias.de/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "transmarket-group": {
+   "careers": "https://www.transmarketgroup.com/careers",
+   "students": null,
+   "jobs": 17,
+   "early": 3,
+   "via": "greenhouse",
+   "cities": {
+    "Chicago": 17
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-06",
+    "2027": "2026-06"
+   },
+   "newgrad": "2026-06",
+   "interview": "TMG's own interview-prep pages list topics, not stages. Quantitative trading: stochastic calculus, linear algebra, financial derivatives, options Greeks, market making and market microstructure, probability and statistics, programming. Algorithmic trading: linear algebra, probability/statistics, linear regression, machine learning, C++/OOP, data structures and algorithms, financial markets.",
+   "interviewUrl": "https://www.transmarketgroup.com/quantitative-trading-interview-prep"
+  },
+  "transtrend": {
+   "careers": "https://www.transtrend.com/en/werken-bij/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "trexquant-investment": {
+   "careers": "https://trexquant.com/careers",
+   "students": "https://trexquant.com/university-program",
+   "jobs": 39,
+   "early": 4,
+   "via": "workable",
+   "cities": {
+    "Stamford": 21,
+    "New York": 7,
+    "Beijing": 5,
+    "Gurugram": 4,
+    "United States": 2
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2027": "2026-09"
+   },
+   "newgrad": "2026-07",
+   "interview": "Global Alpha Researcher program: 'The selection process typically includes a resume screen, a technical assessment and interviews with Trexquant researchers.' Global Alpha Trader program: 'an initial interview, an evaluation of your strategy and a final interview with a senior member'.",
+   "interviewUrl": "https://trexquant.com/global-alpha-researcher"
+  },
+  "triasima-portfolio-management": {
+   "careers": "https://triasima.com/en/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "trillium-trading": {
+   "careers": "https://www.trlm.com/careers-trader/",
+   "students": "https://www.trlm.com/careers-internship/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14",
+   "opens": {
+    "2026": "2025-10",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-07",
+   "programs": [
+    {
+     "name": "Trading intern class",
+     "for": "students between their junior and senior year of college (not a first- or second-year program)",
+     "when": "typically begins mid-June; Summer 2027 spots 'expected to be filled by January 2027'",
+     "url": "https://www.trlm.com/careers-internship/"
+    }
+   ]
+  },
+  "true-beacon": {
+   "careers": "https://www.truebeacon.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "ttg-capital": {
+   "careers": "https://www.ttg-capital.com/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "tudor-investment-corporation": {
+   "careers": "https://www.tudor.com/careers/",
+   "students": null,
+   "jobs": 5,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 3,
+    "All": 2,
+    "Stamford": 1,
+    "London": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-09"
+   }
+  },
+  "two-prime": {
+   "careers": "https://twoprime.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "two-sigma": {
+   "careers": "https://www.twosigma.com/careers/",
+   "students": "https://www.twosigma.com/graduate-students/",
+   "jobs": 67,
+   "early": 10,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-07",
+    "2027": "2026-08"
+   },
+   "newgrad": "2026-08",
+   "interview": "A combination of technical and behavioral interviews. Two Sigma says it gets tens of thousands of internship applications and recommends applying as early as you can.",
+   "interviewUrl": "https://www.twosigma.com/careers/internships/"
+  },
+  "ubiquant": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "uc-capital": {
+   "careers": "https://www.uccapital.com.tw/zh/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "unicorn-investment-managers": {
+   "careers": "https://unicornim.in/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "universa-investments": {
+   "careers": "https://www.universa.net/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "uranus-research-pengjin-zhongyang": {
+   "careers": "https://app.mokahr.com/social-recruitment/uranus-research/54174",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "v-square-quantitative-management": {
+   "careers": "https://www.vsqm.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "valkyrie-trading": {
+   "careers": "https://jobs.lever.co/valkyrietrading",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Chicago": 5
+   },
+   "checked": "2026-11-30",
+   "newgrad": "2026-07"
+  },
+  "vatic-labs": {
+   "careers": "https://www.vaticlabs.ai/careers/",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 4,
+    "Abu Dhabi": 2
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2027": "2026-11"
+   }
+  },
+  "vector-trading": {
+   "careers": "https://www.vectrading.com/roles.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "verition-fund-management": {
+   "careers": "https://www.verition.com/careers",
+   "students": "https://www.verition.com/internships",
+   "jobs": 21,
+   "early": 8,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 7,
+    "Hong Kong": 7,
+    "London": 7,
+    "Greenwich": 5,
+    "Norwalk": 5,
+    "Singapore": 3,
+    "Chicago": 3,
+    "Dubai": 2
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2026-01",
+    "2027": "2026-08"
+   }
+  },
+  "versor-investments": {
+   "careers": "https://www.versorinvest.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "vici-holdings": {
+   "careers": "https://www.viciholdings.com/contact/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "virtu-financial": {
+   "careers": "https://www.virtu.com/careers/",
+   "students": null,
+   "jobs": 41,
+   "early": 12,
+   "via": "greenhouse",
+   "cities": {
+    "Singapore": 13,
+    "New York": 11,
+    "Austin": 8,
+    "Dublin": 7,
+    "London": 2,
+    "Remote": 1,
+    "Hong Kong": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-07",
+    "2027": "2026-06"
+   },
+   "newgrad": "2026-06"
+  },
+  "vitesse-capital": {
+   "careers": "https://vitessecap.com/jobs.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "vivcourt-trading": {
+   "careers": "https://www.vivcourt.com/careers/",
+   "students": "https://www.vivcourt.com/careers/trading-internship/",
+   "jobs": 4,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Sydney": 4
+   },
+   "checked": "2026-12-14",
+   "interview": "Graduate Trader: an online technical test (sequences, probability, statistics), a behavioural phone screen, then two interview rounds (behavioural and technical) before an offer. Graduate SWE: three interview rounds, ending with a technical onsite. Internships are for penultimate-year students. Graduate roles need AU/NZ citizenship or Australian PR.",
+   "interviewUrl": "https://www.vivcourt.com/careers/graduate-trader/"
+  },
+  "voleon-group": {
+   "careers": "https://voleon.com/jobs",
+   "students": null,
+   "jobs": 62,
+   "early": 5,
+   "via": "ashby",
+   "cities": {
+    "Berkeley": 39,
+    "New York": 32,
+    "Remote": 32,
+    "London": 10
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-08",
+    "2027": "2026-06"
+   },
+   "newgrad": "2026-06"
+  },
+  "voloridge-investment-management": {
+   "careers": "https://www.voloridge.com/join-our-team",
+   "students": null,
+   "jobs": 9,
+   "early": 4,
+   "via": "greenhouse",
+   "cities": {
+    "Jupiter": 9
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-05",
+    "2027": "2026-07"
+   },
+   "newgrad": "2026-07",
+   "programs": [
+    {
+     "name": "Quantitative Research Fellowship 2027",
+     "for": "eligibility not read",
+     "when": "2027",
+     "url": "https://www.voloridge.com/join-our-team"
+    }
+   ],
+   "interview": "Submit resume, then an application and compliance questionnaire, an HR video interview, assessments, video/telephone interview(s), and finally one to two days of on-site interviews (sometimes virtual).",
+   "interviewUrl": "https://www.voloridge.com/join-our-team"
+  },
+  "walleye-capital": {
+   "careers": "https://www.walleyecapital.com/careers",
+   "students": "https://www.walleyecapital.com/campus-faq",
+   "jobs": 14,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 11,
+    "Miami": 2,
+    "Boston": 2,
+    "London": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-07",
+    "2027": "2026-06"
+   },
+   "newgrad": "2026-06",
+   "interview": "Intern processes usually have 4-6 rounds: an initial assessment or coding test, then behavioral and/or technical interviews. Most positions also include a case study. Each application has its own deadline.",
+   "interviewUrl": "https://www.walleyecapital.com/campus-faq"
+  },
+  "wanyan-capital": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "weiss-asset-management": {
+   "careers": "https://boards.greenhouse.io/weissassetmanagement",
+   "students": null,
+   "jobs": 3,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Boston": 2,
+    "Hong Kong": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2027": "2026-03"
+   }
+  },
+  "wenbo-investment": {
+   "careers": "https://www.wenbofund.com/contact/hire.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "wincent": {
+   "careers": "https://www.wincent.com/careers",
+   "students": "https://www.wincent.com/careers/internships",
+   "jobs": 16,
+   "early": 1,
+   "via": "ashby",
+   "cities": {
+    "Bratislava": 6,
+    "Europe": 6,
+    "Prague": 2,
+    "Czechia": 1,
+    "Slovakia": 1,
+    "Hong Kong": 1,
+    "Brno": 1
+   },
+   "checked": "2026-11-30"
+  },
+  "wintermute": {
+   "careers": "https://www.wintermute.com/company/careers",
+   "students": "https://www.wintermute.com/campus",
+   "jobs": 18,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "London": 10,
+    "New York": 4,
+    "London/New York": 3,
+    "London/New York/Singapore": 1,
+    "Singapore": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-09"
+   },
+   "newgrad": "2026-06",
+   "interview": "Trader Assessment Day route: 'Your CV gets you into the online assessment, the assessment gets you into the room, and the room gets you to a final interview': apply with CV by 21 September; online assessments to be completed by 28 September; invitations to the in-person Trader Assessment Day by 2 October.",
+   "interviewUrl": "https://www.wintermute.com/insights/news/announcements/wintermute-trader-assessment-day-2026"
+  },
+  "winton": {
+   "careers": "https://job-boards.greenhouse.io/winton",
+   "students": null,
+   "jobs": 7,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "London": 7
+   },
+   "checked": "2026-11-30",
+   "newgrad": "2026-09"
+  },
+  "wizardquant": {
+   "careers": "https://www.wizardquant.com/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "wolverine-asset-management": {
+   "careers": "https://www.wolve.com/careers",
+   "students": null,
+   "jobs": 17,
+   "early": 3,
+   "via": "pinpoint",
+   "cities": {
+    "Chicago": 17
+   },
+   "checked": "2026-12-14",
+   "newgrad": "2026-08",
+   "interview": "Meet Wolverine at a campus career fair or apply online, then an on-campus interview (usually the day after the fair) or a phone screen with technical questions, then later interviews with travel arranged by recruiting.",
+   "interviewUrl": "https://www.wolve.com/careers"
+  },
+  "woorton": {
+   "careers": "https://woorton.welcomekit.co/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "worldquant": {
+   "careers": "https://www.worldquant.com/careers/",
+   "students": null,
+   "jobs": 79,
+   "early": 2,
+   "via": "kadoa",
+   "checked": "2026-11-30",
+   "newgrad": "2026-08",
+   "interview": "How we hire: 01 Apply online (resume, academic background and relevant experience); 02 Complete an assessment ('Depending on the role, you may be asked to complete a self-paced quantitative, technical or coding assessment'); 03 Meet the team ('Talk with recruiters, hiring managers and potential colleagues'); 04 Join and build.",
+   "interviewUrl": "https://www.worldquant.com/careers/"
+  },
+  "wright-research": {
+   "careers": "https://www.wrightresearch.in/job/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "wuya-capital": {
+   "careers": "https://www.wuyacapital.com/join.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "wuzhi-investment": {
+   "careers": "http://www.wonderwiz.cn/stationWebsite/w/h?mt=1&mc=42367771&cc=30994252",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "x-square-investment-xuanxin": {
+   "careers": "http://www.xsquareinvestment.com/stationWebsite/w/h?mt=2&mc=19080573&cc=30760316",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "xaia-investment": {
+   "careers": "https://www.xaia.com/de/unternehmen/karriere",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "xantium": {
+   "careers": "https://www.xantium.com/careers",
+   "students": null,
+   "jobs": 10,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "London": 10,
+    "New York": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-08",
+    "2027": "2026-08"
+   }
+  },
+  "xbto": {
+   "careers": "https://www.xbto.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "xiaoyong-private-fund": {
+   "careers": "https://www.xyasset.cn/index/Lists/index/catid/47.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "xitai-capital": {
+   "careers": "http://www.xitaicapital.cn/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "xr-trading": {
+   "careers": "https://recruiting.paylocity.com/recruiting/jobs/All/5c109104-7c4d-415c-9ee4-54e3af55f9e7/XR-Trading-LLC",
+   "students": null,
+   "jobs": 3,
+   "early": 1,
+   "via": "paylocity",
+   "cities": {
+    "Chicago": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "xtx-markets": {
+   "careers": "https://www.xtxmarkets.com/careers",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Singapore": 3,
+    "London": 3,
+    "Finland": 1
+   },
+   "checked": "2026-11-30",
+   "opens": {
+    "2026": "2025-09"
+   }
+  },
+  "xuanyuan-investment": {
+   "careers": "https://www.xuanyuaninv.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "xy-capital": {
+   "careers": "https://www.xycapitalgroup.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "y-intercept": {
+   "careers": "https://www.y-intercept.org/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "yanbo-chengfeng-asset-management": {
+   "careers": "http://yanbofund.com/stationWebsite/w/h?mt=1&mc=1001463041&cc=266117534",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "yanfu-investments": {
+   "careers": null,
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "yms-financial": {
+   "careers": "https://www.ymsfinancial.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "youwin-capital-youwen": {
+   "careers": "http://index.youwenzichan.com/stationWebsite/w/h?mt=1&mc=47584374&cc=30882759",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "yujin-private-fund": {
+   "careers": "https://www.yujinamc.com/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "zenx-quant-zhixing-tongda": {
+   "careers": "https://zenxquant.com/jobs.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "zhicheng-zhuoyuan-investment": {
+   "careers": "https://zczyfund.cn/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  },
+  "zhongliangtou-asset-management": {
+   "careers": "http://www.quantcn.com/stationWebsite/w/h?mt=1&mc=8090278&cc=30986728",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-11-30"
+  }
+ }
+}

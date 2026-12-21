@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-07",
  "about": [
   "Each source ranks firms its own way: career-site and community tier lists, employer surveys, graduate pay and, for China, size and returns. Every source says which firms it puts above which. A Bradley-Terry model pools those comparisons into one score per firm, and tiers are the natural breaks in those scores.",
   "Sources count for more when they are recent and when they state a method or a sample (a survey of thousands counts for more than one blog post). A firm needs at least two sources to be tiered, so firms with little public discussion are left off. Being left off says nothing about a firm.",
@@ -448,7 +448,7 @@
     {
      "id": "tgs-management",
      "tier": "A",
-     "score": 0.725,
+     "score": 0.724,
      "lists": 5,
      "stability": 0.68,
      "also": {
@@ -599,7 +599,7 @@
     {
      "id": "jump-trading",
      "tier": "A",
-     "score": 0.644,
+     "score": 0.643,
      "lists": 17,
      "stability": 1.0,
      "also": {},
@@ -1556,7 +1556,7 @@
      "tier": "B",
      "score": 0.429,
      "lists": 16,
-     "stability": 0.97,
+     "stability": 0.96,
      "also": {},
      "why": "Placed by 16 sources; top tier or #1 in 2.",
      "evidence": [
@@ -1629,7 +1629,7 @@
     {
      "id": "tower-research-capital",
      "tier": "B",
-     "score": 0.423,
+     "score": 0.422,
      "lists": 12,
      "stability": 0.93,
      "also": {},
@@ -2076,7 +2076,7 @@
      "tier": "B",
      "score": 0.341,
      "lists": 6,
-     "stability": 0.71,
+     "stability": 0.7,
      "also": {
       "C": 0.26
      },
@@ -2298,7 +2298,7 @@
     {
      "id": "virtu-financial",
      "tier": "C",
-     "score": 0.246,
+     "score": 0.245,
      "lists": 11,
      "stability": 0.74,
      "also": {
@@ -2356,7 +2356,7 @@
     {
      "id": "chicago-trading-company",
      "tier": "C",
-     "score": 0.243,
+     "score": 0.244,
      "lists": 6,
      "stability": 0.8,
      "also": {
@@ -2591,7 +2591,7 @@
     {
      "id": "winton",
      "tier": "C",
-     "score": 0.191,
+     "score": 0.192,
      "lists": 2,
      "stability": 0.81,
      "also": {
@@ -11589,7 +11589,7 @@
    "url": "https://thewallstreetquants.com/cone1-firm-list",
    "date": "2026",
    "measures": "prestige",
-   "firms": 56,
+   "firms": 55,
    "weight": 0.8,
    "why": "Career sites and editorial tier lists (no stated scoring method).",
    "kind": "tiers",
@@ -11698,11 +11698,12 @@
      "label": "HFT - Other Players",
      "rank": 2,
      "ids": [
-      "hap-trading",
       "quantlab",
       "headlands-technologies"
      ],
-     "other": []
+     "other": [
+      "HAP"
+     ]
     },
     {
      "label": "Prop Trading - Other Players",

@@ -1,0 +1,21 @@
+name	reason
+insitro	Still HOLD: office known (279 East Grand Avenue, South San Francisco; site footer, 2026-12-06) but no round since 2023 or firm-stated headcount found. Its purpose and join-us pages give no team size, Greenhouse slug insitro returns 404, and SiliconANGLE has no coverage after 2020.
+Uber AI Solutions	Still HOLD: named AI-data unit of Uber (criterion 4), but no page read in rounds 4-5 names an office of the unit; not added at the parent HQ. Not re-fetched this round.
+Qualcomm AI Research	Still HOLD: named AI unit (criterion 4), but Epoch credits Qualcomm with nothing since 2023 (CSV read 2026-12-06), the qualcomm.com research page is JavaScript-only (round 4) and no office list was read.
+BioMap Research	Still HOLD: Epoch-credited (xTrimoPGLM-100B, 2023-07) but HQ unresolved. biomap.com is JS-only (round 4); 21jingji.com, which reported a confidential HKEX filing (2026-03-26), bars ClaudeBot; a web search returned only aggregator profiles calling it Beijing-based. Add once its HKEX filing is public or a fetchable page states the HQ.
+Xiaoice	Not added: notability not shown by an allowed source. No Epoch credit since 2023 (CSV 2026-12-06), no round since 2023 or stated headcount found, SiliconANGLE coverage ends in 2018, and xiaoice.com is JS-only (round 4).
+PPIO	Not reached again: AI and edge cloud; ppio.com is JS-only and www.ppio.com robots.txt redirects (round 4); SiliconANGLE has nothing; no HKEX document located this round.
+Mech-Mind Robotics	HOLD, scope call: notable (HKEX 09615, listed 2026-08) but it sells AI 3D-vision cameras and robot software rather than robots, and its HQ conflicts (Xiongan registered office vs Beijing/Shanghai). Prospectus /listedco/listconews/sehk/2026/0824/2026082400017.pdf not read this round (budget). The Mujin precedent would include it.
+Geekplus	Out of scope: warehouse AMR and goods-to-person robot maker (HKEX 02590), i.e. classic warehouse automation, consistent with the Locus Robotics and Exotec rejections.
+Manycore	Out of scope: 3D interior-design software company (Kujiale/Coohom; HKEX 00068) that added AI; Epoch credits nothing to it since 2023.
+Liner	Not added: notability not sourced. getliner.com returns HTTP 410 to our User-Agent (2026-12-06), SiliconANGLE has no funding coverage, and Epoch has no credit.
+VUNO	HOLD: in-scope medical-imaging AI firm, HQ found (9F Sinnonhyeon Tower, 479 Gangnam-daero, Seocho-gu, Seoul; vuno.co/en footer, 2026-12-06), but no stated headcount or post-2023 round found (ko Wikipedia page has no infobox; SiliconANGLE has nothing). Its KOSDAQ annual report on DART would give headcount.
+Relevance AI	Not added: notability not shown. relevanceai.com (2026-12-06) states no team size or funding, SiliconANGLE has no coverage, and its Ashby board had one Sydney role (round 4).
+Gnani.ai	Not added: no Epoch credit since 2023 (CSV 2026-12-06), nothing on SiliconANGLE, and gnani.ai was robots-blocked in round 1; notability unsourced.
+WIZ.AI	Not added: notability unsourced. SiliconANGLE search returns nothing and wiz.ai robots.txt looped in round 1 (not retried).
+VinAI	Not added: notability not shown. vinai.io (footer (c) 2024) lists only automotive in-cabin and surround-view products (InteriorSense, SurroundSense); no Epoch credit since 2023; no headcount or recent round found.
+Qutwo	Helsinki AI startup co-founded by Peter Sarlin: EUR 25M angel round at a EUR 325M valuation (tech.eu, 2026-05-06). Below the USD 50M bar; no headcount or Epoch credit.
+EvoluteIQ	Scope: business-process automation platform (SiliconANGLE, 2025-09-17, $53M); process-automation software rather than AI it builds itself.
+Xsight Labs	Scope: programmable networking chips (SiliconANGLE, 2026-07-30, $300M), not hardware made specifically for AI.
+Singularity	Scope: drone-interceptor maker (SiliconANGLE, 2026-07-14, $80M); defence hardware, not AI-native.
+Tulip	Scope: manufacturing-apps software company (SiliconANGLE, 2026-01-15, $120M); established software adding AI.

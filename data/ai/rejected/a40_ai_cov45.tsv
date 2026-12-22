@@ -1,0 +1,52 @@
+name	reason
+AKASA	Bar not shown from allowed sources (re-checked 2026-12-21): akasa.com/careers states no headcount; a web search found only aggregator figures (total ~$205M, a 2024 Series C) on cbinsights/builtin/bouncewatch-type profiles, no readable news or firm page stating a total with a round since 2023
+Humanloop	Reported joined Anthropic in 2025 (team acqui-hire); not verified from an allowed page this wave, left out as likely inactive
+Stainless	stainless.com/about (read 2026-12-21) says Anthropic is acquiring Stainless (SDK and MCP-server tooling, founded 2022); being acquired and not an AI-native product, left out
+Hex	Established data-analytics notebook software (hex.tech/about, read 2026-12-21: Hex 4.0 and a $100m raise for "agent-native" analytics); software with AI added, excluded per SCHEMA_ai
+Ankar	Bar not shown: ankar.ai home (read 2026-12-21; AI platform for R&D and patent teams, co-founder Wiem Gharbi) states no funding total or headcount
+Arondite	Bar not shown: arondite.com home (read 2026-12-21; defence AI, co-founders Will Blyth and Rob Underhill) states no funding total or headcount
+Arphie	Below bar: arphie.ai home (read 2026-12-21) gives a $2.9M seed led by General Catalyst (2024-11-14); no larger total stated
+Bolna	Bar not shown: bolna.ai home (read 2026-12-21; voice AI agents) states no funding total or headcount
+Superlinked	Bar not shown: superlinked.com home (read 2026-12-21) states no funding total or headcount
+Flow Engineering	flowengineering.com robots.txt bars our crawler (2026-12-21)
+Comma.ai	Bar not shown: comma.ai/about and /jobs (read 2026-12-21) state no headcount or funding total
+Toma	toma.com robots.txt bars our crawler (2026-12-21)
+Crossing Minds	crossingminds.com robots.txt gave no answer (2026-12-21); stayed away per brief
+Knownwell	Bar not shown: knownwell.com home (read 2026-12-21; commercial operating system for professional-services firms) states no funding total or headcount; AI-native status unclear
+Sylvera	Bar not shown: sylvera.com home (read 2026-12-21; carbon-credit ratings) states no funding total or headcount; /about is 404; AI-native status doubtful
+Gandeeva	Bar not shown: gandeeva.com home (read 2026-12-21; AI-guided structural biology drug discovery) states no funding total or headcount
+Autone	Below bar: autone.io JSON-LD (read 2026-12-21) gives 11-50 employees, founded 2021, London; no total of $50M+ stated
+Adonis	Bar not shown: adonis.io home (read 2026-12-21) states no funding total or headcount
+Bevel	Bar not shown: bevel.health home (read 2026-12-21; health app) states no funding total or headcount
+Agentmail	Bar not shown: agentmail.to home (read 2026-12-21; founded 2024) states no funding total or headcount
+Argmax	Bar not shown: argmaxinc.com home (read 2026-12-21) states no funding total or headcount
+Autoscience	Bar not shown: autoscience.ai home (read 2026-12-21) states no funding total or headcount
+Bindwell	Below bar: bindwell.ai (read 2026-12-21) says "Bindwell raises $6M", founded 2025, San Francisco, Y Combinator
+Civitai	Bar not shown: civitai.com home and /content/careers (read 2026-12-21) state no funding total or headcount
+Glif	Bar not shown: glif.app home (read 2026-12-21) states no funding total or headcount
+Athenian	Bar not shown: athenian.com (read 2026-12-21; engineering analytics, remote-first) states no funding total or headcount; not clearly AI-native
+Reface	Bar not shown: reface.ai home (read 2026-12-21) states no funding total or headcount
+Mem	Bar not shown: get.mem.ai (read 2026-12-21) states no funding total or headcount
+Nexusflow	nexusflow.ai robots.txt gave no answer (2026-12-21); stayed away per brief (Epoch credits Athene-V2, 2024-11)
+Equall	equall.ai redirects to equall.com, whose robots.txt bars our crawler (2026-12-21); Epoch credits SaulLM-large (2024-07)
+PleIAs	pleias.fr robots.txt bars our crawler (2026-12-21); Epoch credits Pleias 1.0 (2024-12) and Pleias-RAG (2025-04)
+Papla Media	papla.media robots.txt gave no answer (2026-12-21); stayed away per brief (Epoch credits Papla P1, 2025-03)
+AMD Silo AI	Likely in scope as a division of AMD (silo.ai, read 2026-12-21: "team of 300 AI scientists including 125+ PhDs"; open Poro 2 models 2026; Epoch credits Viking 2024-04) but no page read names its office city (no Wikipedia page, no GLEIF entry, AMD pages give none); left for a human to add with an HQ source
+310.ai	Bar met via Epoch (MP4, 2024-07) but no page read gives an HQ or office city (310.ai/about-us names founder Koosh Azimian; /contact and /careers give no location; no GLEIF entry), left for a human
+Refact.ai	Bar met via Epoch (Refact-1.6B, 2023-08) but refact.ai/about (read 2026-12-21) gives no HQ city (legal name Small Magellanic Cloud Ai Ltd.); not reached further
+Kotoba Technologies	kotoba.tech/news lists "Kotoba is joining ElevenLabs" (read 2026-12-21): acquired, not a distinct firm
+Haiper	haiper.ai (read 2026-12-21) is a script-only app page with no company facts; Epoch credits Haiper 2.0 (2024-10) but no readable page gave HQ or status
+Ruliad	Bar met via Epoch (DeepThought-8B, 2024-11; ruliad.co says independent research lab est. 2024) but ruliad.co home, /about, /contact and /careers (read 2026-12-21) give no location; left out
+JURA Bio	Not AI-native: cell-therapy biotech using ML (jurabio.com, read 2026-12-21: "George Church startup raises $16M"); below bar as well
+Galixir	galixir.com robots.txt gave no answer (2026-12-21); stayed away per brief
+TensorTour	tensortour.com robots.txt gave no answer (2026-12-21); stayed away per brief
+Beautiful.ai	Bar not shown: beautiful.ai home (read 2026-12-21; presentation software, JSON-LD founding date 2016) states no funding total or headcount; likely established software with AI added
+Accordance	Bar not shown: accordance.com home (read 2026-12-21; AI for tax and accounting, founded by Stanford AI Lab researchers) states no funding total or headcount
+Billion Hearts	billionhearts.ai robots.txt gave no answer (2026-12-21); stayed away per brief
+Petuum	Likely inactive: petuum.com (read 2026-12-21) now hosts an unrelated "Enterprise AI Explained" content site; Epoch credit was Amber/CrystalCoder (2023-12, with MBZUAI)
+ASC27	asc27.com home (read 2026-12-21) is a script-only page with no company facts; Epoch credits PLAPT (2024-02); bar and HQ not shown
+Ligand Pro	ligand.pro home (read 2026-12-21) has no readable content; Epoch credits MULAN (2024-06); HQ and status not shown
+TigerBot (Tigerobo)	tigerbot.com robots.txt gave no answer (2026-12-21); stayed away per brief (Epoch credits TigerBot-70B, 2023-09)
+Intelligent Internet	ii.inc home (read 2026-12-21) describes locally owned "Champions" and agents but gives no HQ, headcount or funding; Epoch credits II-Medical-8B (2025-05); scope and HQ not shown
+Tachyon	Not AI-native: tachyonindustrial.com (read 2026-12-21) is a space-technology platform founded by ex-SpaceX and national-lab staff
+Quest	Bar not shown: new.quest home (read 2026-12-21; Air Street portfolio) states no funding total or headcount

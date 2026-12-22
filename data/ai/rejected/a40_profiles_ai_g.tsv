@@ -1,0 +1,34 @@
+name	reason
+WisdomAI	founded not found: no founding year on wisdom.ai press and blog pages (16 news pages scanned); products written
+Salience Labs	needs products: saliencelabs.ai/product/ names only the OC-32M optical switch module (and its evaluation platform); 2 needed
+Taalas	needs products: taalas.com/products/ names only the HC1 Technology Demonstrator
+Volantis	needs products and founded: volantissemi.ai/product names only Volantis A-1; no year on its pages
+K Health	needs products: khealth.com/product names only PatientGPT
+Nabla	needs products: nabla.com names only Nabla Connect; Dictation and Coding pages are feature names
+TypeSafe AI	needs products: typesafe.ai names only its model Jev
+Avicena	needs products: avicena.tech names only LightBundle (and its eKit)
+Aescape	needs products, founders, founded: aescape.com/aescape-one names Aescape One only; /about serves a JS shell with no founder or year text
+WhiteLab Genomics	needs products: whitelabgx.com names only the ALFRED platform (about-us: founded 2019, already stored)
+Siro	needs products: siro.ai names only Ask Siro; Record/Run/Evaluate/Improve are feature pages
+Charta Health	needs products: chartahealth.com/products lists descriptive modules (Smart coding platform, HEDIS & quality analytics, ...), not product names
+TensorWave	needs products: tensorwave.com/products are AMD MI300X/MI325X/MI355X accelerators and managed Kubernetes/Slurm services, not TensorWave product names
+Mindee	needs products: mindee.com/platform and /product pages are generic OCR APIs (Invoice, Receipt, Classifier, Splitter)
+GMI Cloud	needs products and founded: gmicloud.ai names Prime Inference, Dedicated Inference, MaaS (only one reads as a product name); no year found
+Gambit Security	needs founded: gambit.security/about-us JSON-LD lists co-founders but no foundingDate; press pages give no year
+Kai	needs founded: kai.security/about JSON-LD lists co-founders but no foundingDate; /solutions pages are generic (CAASM, CTEM, EASM)
+Regard	needs founded: regard.com/about-us JSON-LD names founders but no year; YC slug regard 404
+Numerion Labs	needs founded and products: YC page lists founders but year_founded null; numerionlabs.ai/drug-hunting-platform names no product
+Qualified Health	needs founded and products: qualifiedhealthai.com/about-us names co-founders but no year; /our-solutions is generic
+Nebius	needs founded: nebius.com blog says Nebius AI (the cloud platform) launched November 2023; the group's founding year stays ambiguous
+Weaviate	needs founded: six weaviate.io news/blog pages from its sitemap state no founding year; en Wikipedia Weaviate 404
+Brain Co.	founded not written: brain.co/blog/introducing-brain-co-9gk9a dates the founding conversation to February 2024 but states no founding year (founders written)
+Leju Robotics	needs founders and products: zh Wikipedia 乐聚机器人 infobox has no founder or product row; lejurobot.com gave no answer
+rinna	needs founded and founders: rinna.co.jp robots.txt disallows us
+Xiao-i	xiaoi.com robots.txt disallows us
+MetaX	metax-tech.com robots.txt disallows us; zh Wikipedia 沐曦 404
+Joinsilicon	joinsilicon.com robots.txt disallows us
+Inception (G42)	inceptionai.ai answered a Cloudflare block page (403); not retried
+Physical Intelligence	physicalintelligence.company answered 429; not retried
+Midjourney	midjourney.com answered 403
+Noxtua	founders not written: noxtua.com/company/about calls Dr. Leif-Nissen Lundbaek CEO & Co-Founder (founded in Berlin in 2017), but our data gives Noxtua parent C.H.Beck, so the checker treats it as a division; a human should decide whether it is an independent firm
+OpenScale	needs products: openscale.so/models lists hosted open models (DeepSeek, GLM, Qwen, Kimi) plus Ergo 1.0 and Muse Ember 1.1, whose maker the pages do not state

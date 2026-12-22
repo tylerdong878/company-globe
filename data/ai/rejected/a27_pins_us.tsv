@@ -1,0 +1,185 @@
+name	reason
+Cubist Systematic Strategies	[quant] San Francisco | 4 Embarcadero Center, Suite 800, San Francisco, CA 94111: Census matched 4 THE EMBARCADERO, not Embarcadero Center
+Ellington Management Group	[quant] Torrance | Torrance, CA 90503: no house number in address
+Epoch Capital	[quant] New York | One World Trade Center, New York, NY 10007: Census No_Match (Public_AR_Current)
+Mesh Capital	[quant] Jersey City | One Evertrust Plaza, Suite 302, Jersey City, NJ 07302: Census No_Match (Public_AR_Current)
+Purple Valley Capital	[quant] Jacksonville | Jacksonville, FL 32205: no house number in address
+SQS Trading	[quant] New York | Hudson Square, Manhattan, New York, NY: no house number in address
+Trexquant Investment	[quant] Stamford | 300 First Stamford Place, Fifth Floor West, Suite 510, Stamford, CT 06902: matched 300 STAMFORD AVE, a different street
+Agility Robotics	[ai] Salem | 4698 Truax Drive SE, Salem, OR 97317: Census No_Match (Public_AR_Current)
+Apple Machine Learning Research	[ai] Cupertino | One Apple Park Way, Cupertino, CA 95014: Census No_Match (Public_AR_Current)
+Blitzy	[ai] Cambridge | 1 Kendall Square, Suite 200, Cambridge, MA 02139: Census No_Match (Public_AR_Current)
+BrightAI	[ai] Palo Alto | 1001 Page Mill Road, Building 3, Palo Alto, CA 94304: Census No_Match (Public_AR_Current)
+C3.ai	[ai] Huntsville | Office #160, 4100 Market Street, Huntsville, AL 35808: Census No_Match (Public_AR_Current)
+Carbon Robotics	[ai] Richland | 2570 Schaeffer Way, Richland, WA: Census No_Match (Public_AR_Current)
+ChipAgents	[ai] San Jose | 6280 America Center Drive, Suite 200, San Jose, CA 95002: Census No_Match (Public_AR_Current)
+Cradle	[ai] Cambridge | Cambridge Innovation Center, 1 Broadway, Cambridge, MA: Census Tie (Public_AR_Current)
+d-Matrix	[ai] Santa Clara | 5201 Great America Parkway, Santa Clara, CA 95054: Census No_Match (Public_AR_Current)
+Databricks	[ai] New York | 5 Bryant Park, 9th Floor, New York, NY 10018: Census No_Match (Public_AR_Current)
+Forterra	[ai] Clarksburg | 22521 Gateway Center Drive, Clarksburg, MD 20871: Census No_Match (Public_AR_Current)
+FuriosaAI	[ai] Santa Clara | 5201 Great America Parkway, Santa Clara, CA 95054: Census No_Match (Public_AR_Current)
+Humanoid	[ai] Cambridge | 1 Broadway, Cambridge, MA 02142: Census Tie (Public_AR_Current)
+Invisible Technologies	[ai] New York | 410 Townsend St, Suite 300, New York, NY 10011: Census No_Match (Public_AR_Current)
+iPronics	[ai] Santa Clara | 5201 Great America Parkway, Suite 519, Santa Clara, CA: Census No_Match (Public_AR_Current)
+Kodiak AI	[ai] Lancaster | 3901 Corporate Drive, #300, Lancaster, TX: Census No_Match (Public_AR_Current)
+Kodiak AI	[ai] Odessa | 16530 W. Basin Street, Odessa, TX 79763: Census No_Match (Public_AR_Current)
+LG AI Research	[ai] Ann Arbor | 24 Frank Lloyd Wright Dr., Suite A3400, Ann Arbor, MI 48105-9484: Census No_Match (Public_AR_Current)
+Luminance	[ai] Dallas | 3090 Nowitzki Way, Dallas, TX 75219: Census No_Match (Public_AR_Current)
+MatX	[ai] Mountain View | 490 E. Middlefield Road, Mountain View, CA 94043: Census No_Match (Public_AR_Current)
+Model ML	[ai] New York | West 41st St, New York: no house number in address
+Model ML	[ai] San Francisco | Market St, San Francisco: no house number in address
+Mythic	[ai] Austin | 3200 Gracie Kiltz Ln, Ste 500, Austin, TX 78758: Census No_Match (Public_AR_Current)
+Norm Ai	[ai] New York | 7 World Trade Center, 39th Floor, New York, NY 10007: Census No_Match (Public_AR_Current)
+Qure.ai	[ai] New York | 200 Vesey Street, 24th Floor, New York, NY 10281: Census No_Match (Public_AR_Current)
+Recursion	[ai] New York | 66 Hudson Blvd E, New York, NY 10001: Census No_Match (Public_AR_Current)
+Snorkel AI	[ai] New York | 11733 East 33rd Street, New York, NY 10016: Census No_Match (Public_AR_Current)
+SoundHound AI	[ai] New York | 250 Vesey Street, New York, NY 10281: Census No_Match (Public_AR_Current)
+Tenstorrent	[ai] Santa Clara | 2600 Great America Way #501, Santa Clara, CA 95054: Census No_Match (Public_AR_Current)
+Uniphore	[ai] Palo Alto | 1001 Page Mill Road, Building 2, Palo Alto, CA 94304: Census No_Match (Public_AR_Current)
+Writer	[ai] New York | 1 Pennsylvania Plaza, Suite 1820, New York, NY 10119: Census No_Match (Public_AR_Current)
+Air	[aero] Pittsburgh | 116 15th St., Suite 601, Pittsburgh, PA 15222: Census Tie (Public_AR_Current)
+Air Industries Group	[aero] Barkhamsted | Barkhamsted, CT 06063: no house number in address
+Albany Engineered Composites	[aero] Rochester | 325 Corporate Drive, Rochester, NH 03801: matched 325 CORPORATE DR, PORTSMOUTH (29 km, different city; zip 03801 is Portsmouth)
+AST SpaceMobile	[aero] Midland | 2901 Enterprise Lane, Midland, TX 79706: Census No_Match (Public_AR_Current)
+Astra	[aero] Alameda | 1900 Skyhawk Street, Alameda, CA 94501: Census No_Match (Public_AR_Current)
+Axiom Space	[aero] Houston | 600 Gemini St, Houston, TX 77058: match 33 km from current pin: 600 GEMINI ST, HOUSTON, TX, 77058
+Beyond Gravity	[aero] Titusville | Titusville, FL 32780: no house number in address
+Boeing	[aero] Arlington | 929 Long Bridge Drive, Arlington, VA: Census No_Match (Public_AR_Current)
+BWX Technologies	[aero] Barberton | 24703 Euclid Ave., Barberton, OH 44203: Census No_Match (Public_AR_Current)
+BWX Technologies	[aero] Mount Vernon | 250 Renovare Blvd., Mount Vernon, IN 47620: Census No_Match (Public_AR_Current)
+Chemring	[aero] Toone | 155 Kilgore Drive, Toone, TN 38381: Census No_Match (Public_AR_Current)
+Chemring	[aero] Salem | 1 Northeastern Blvd, Salem, NH 03079: street differs (NORTHEASTERN vs NORTHWESTERN SALEM NH 03079): 1 NORTHWESTERN DR, SALEM, NH, 03079
+Curtiss-Wright	[aero] Ashburn | 20130 Lakeview Center Plaza, Suite 200, Ashburn, VA 20147: Census No_Match (Public_AR_Current)
+DroneShield	[aero] Warrenton | 7140-B Farm Station Rd., Warrenton, VA 20187: Census No_Match (Public_AR_Current)
+Electro Optic Systems	[aero] Huntsville | 2865 Wall Triana Hwy SW, Huntsville, AL 35824: Census No_Match (Public_AR_Current)
+Figeac Aéro	[aero] Wichita | Wichita, KS 67226: no house number in address
+Firefly Aerospace	[aero] Leander | 2203 Scottsdale Dr, Leander, TX 78641: Census No_Match (Public_AR_Current)
+FN Herstal	[aero] McLean | McLean, VA 22102: no house number in address
+Forterra	[aero] Clarksburg | 22521 Gateway Center Drive, Clarksburg, MD 20871: Census No_Match (Public_AR_Current)
+Hadrian	[aero] Mesa | 10101 E. Pecos Road, Mesa, AZ 85212: Census No_Match (Public_AR_Current)
+Hanwha Aerospace	[aero] McLean | 8350 Broad St, Suite 1830, McLean, VA 22102: Census No_Match (Public_AR_Current)
+Hexcel	[aero] Stamford | Two Stamford Plaza, Stamford, CT 06901: matched 2 STAMFORD AVE, a different street
+HII	[aero] Pascagoula | 1000 Jerry St. Pe' Highway, Pascagoula, MS: Census No_Match (Public_AR_Current)
+HII	[aero] McLean | 8350 Broad Street, Suite 1400, McLean, VA 22102: Census No_Match (Public_AR_Current)
+Howmet Aerospace	[aero] Wichita Falls | Wichita Falls Operations, 6200 Central Freeway North, Wichita Falls, TX 76305: Census No_Match (Public_AR_Current)
+Kaman	[aero] Colorado Springs | 1350 Bellprat View, Colorado Springs, CO 80921: Census No_Match (Public_AR_Current)
+Kaman	[aero] Bennington | 25 Performance Drive, Bennington, VT 05201: Census No_Match (Public_AR_Current)
+Korea Aerospace Industries	[aero] Everett | 3003 West Casino Rd., Everett, WA 98204: Census No_Match (Public_AR_Current)
+L3Harris Technologies	[aero] Melbourne | 1025 W NASA Boulevard, Melbourne, FL 32919: Census No_Match (Public_AR_Current)
+Leonardo DRS	[aero] Bridgeton | 4201 Innovation Way, Bridgeton, MO 63044: Census No_Match (Public_AR_Current)
+Leonardo DRS	[aero] Germantown | 20511 Seneca Meadows Parkway, Germantown, MD 20876: Census No_Match (Public_AR_Current)
+Leonardo DRS	[aero] Huntsville | 7200 Redstone Gateway SW, Huntsville, AL 35808: Census No_Match (Public_AR_Current)
+Loar Group	[aero] Fenwick | 93 Nettie Fenwick Road, Fenwick, WV 26202: Census No_Match (Public_AR_Current)
+Moog	[aero] Christiansburg | 400 Technology Drive, Christiansburg, VA 24073: Census No_Match (Public_AR_Current)
+Nammo	[aero] Perry | 10625 Puckett Road, Perry, FL 32348: Census No_Match (Public_AR_Current)
+Panasonic Avionics	[aero] Lake Forest | Lake Forest, CA 92630: no house number in address
+Paramount Group	[aero] Fort Worth | Alliance Field, Fort Worth, TX 76177: no house number in address
+Parry Labs	[aero] Plano | 3033 W President George Bush Hwy #125, Plano, TX 75075: Census No_Match (Public_AR_Current)
+Redwire	[aero] Georgetown | 401 Exploration Way, Georgetown, IN 47122: Census No_Match (Public_AR_Current)
+Sonaca	[aero] Fredonia | 1075 Fillmore St, Fredonia, KS 66736: Census No_Match (Public_AR_Current)
+SpinLaunch	[aero] Long Beach | 3816 Stineman Court, Long Beach, CA 90808: Census No_Match (Public_AR_Current)
+SSC Space	[aero] Lower Gwynedd | SSC Space US Inc., Spring House Innovation Park, 727 Norristown Rd, Building 8, Suite 310, Lower Gwynedd, PA 19002: Census No_Match (Public_AR_Current)
+Stoke Space	[aero] Kent | 21009 59th Pl S, Kent, WA 98032: matched 59TH AVE S, not 59th Pl S
+Stratolaunch	[aero] Mojave | 555 Riccomini Ave, Mojave, CA 93501: Census No_Match (Public_AR_Current)
+Terran Orbital	[aero] Irvine | 15330 Barranca Pkwy, Irvine, CA 92618: Census No_Match (Public_AR_Current)
+Unseenlabs	[aero] Pittsboro | 120 Mosaic Blvd, Suite 200-24, Pittsboro, NC 27312: Census No_Match (Public_AR_Current)
+Virgin Galactic	[aero] Tustin | 1700 Flight Way, Tustin, CA 92782: Census No_Match (Public_AR_Current)
+X-Bow Systems	[aero] Luling | 201 Business Park Boulevard, Luling, TX 78648: Census No_Match (Public_AR_Current)
+Amtech Systems	[semi] Tempe | 58 S. River Drive, Suite 370, Tempe, AZ 85288: Census No_Match (Public_AR_Current)
+Camtek	[semi] Beaverton | Suite 1080, Beaverton, Oregon 97006: no house number in address
+ChipAgents	[semi] San Jose | 6280 America Center Drive, Suite 200, San Jose, CA 95002: Census No_Match (Public_AR_Current)
+d-Matrix	[semi] Santa Clara | 5201 Great America Pkwy, Ste 300, Santa Clara, CA 95054: Census No_Match (Public_AR_Current)
+EdgeQ	[semi] Santa Clara | 2755 Great America Way, Suite 135, Santa Clara, CA 95054: Census No_Match (Public_AR_Current)
+Efficient Computer	[semi] Pittsburgh | 224 North Euclid Avenue, Floor 4, Pittsburgh, PA 15206: Census No_Match (Public_AR_Current)
+GlobalFoundries	[semi] Malta | 400 Stonebreak Road Extension, Malta, NY 12020: Census No_Match (Public_AR_Current)
+GlobalFoundries	[semi] Santa Clara | 2600 Great America Way, Santa Clara, CA 95054: Census No_Match (Public_AR_Current)
+Innoscience	[semi] Santa Clara | 5451 Great America Pkwy, Santa Clara, CA 95054, USA: Census No_Match (Public_AR_Current)
+iPronics	[semi] Santa Clara | 5201 Great America Parkway, Suite 519, Santa Clara, CA: Census No_Match (Public_AR_Current)
+LX Semicon	[semi] Santa Clara | 5201 Great America Parkway, Suite 460, Santa Clara, CA 95054, USA: Census No_Match (Public_AR_Current)
+Marvell Technology	[semi] Santa Clara | 5488 Marvell Lane, Santa Clara, CA 95054: Census No_Match (Public_AR_Current)
+MatX	[semi] Mountain View | 490 E. Middlefield Road, Mountain View, CA 94043: Census No_Match (Public_AR_Current)
+Mythic	[semi] Austin | 3200 Gracie Kiltz Ln, Ste 500, Austin, TX 78758: Census No_Match (Public_AR_Current)
+Nearfield Instruments	[semi] Hillsboro | 3485 NE John Olsen Avenue, Hillsboro, Oregon 97124: Census No_Match (Public_AR_Current)
+NEXT Biometrics	[semi] Bellevue | 12011 Bel-Red Road, Suite 201, Bellevue, WA 98005: Census No_Match (Public_AR_Current)
+Parade Technologies	[semi] San Jose | San Jose, CA 95134: no house number in address
+PSK	[semi] Hillsboro | 6199 NE Casper Ct, Hillsboro, OR, USA 97124: Census No_Match (Public_AR_Current)
+Qnity Electronics	[semi] Circleville | 800 Du Pont Road, Circleville, OH 43113: Census No_Match (Public_AR_Current)
+Rambus	[semi] Morrisville | 4000 Paramount Pkwy, Suite 220, Morrisville, NC 27560: Census No_Match (Public_AR_Current)
+Rambus	[semi] Hillsboro | 8900 NE Walker Road, Suite 125, Hillsboro, OR 97006: Census No_Match (Public_AR_Current)
+SUSS MicroTec	[semi] Corona | 2520 Palisades Drive, Corona, CA 92882: Census No_Match (Public_AR_Current)
+Synopsys	[semi] Marlborough | 11 Apex Drive, Suite 302B, Marlborough, MA 01752: Census No_Match (Public_AR_Current)
+Tenstorrent	[semi] Santa Clara | 2600 Great America Way #501, Santa Clara, CA 95054: Census No_Match (Public_AR_Current)
+Teradyne	[semi] Deer Park | 21440 West Lake Cook Road, 6th Fl, Deer Park, IL 60010: Census No_Match (Public_AR_Current)
+Texas Instruments	[semi] Dallas | 12500 TI Blvd., Dallas, TX 75243: Census No_Match (Public_AR_Current)
+Texas Instruments	[semi] Lehi | 4000 Flash Drive, Lehi, UT 84043: Census No_Match (Public_AR_Current)
+Tokyo Electron	[semi] Austin | Tokyo Electron America: no house number in address
+Tokyo Ohka Kogyo	[semi] Hillsboro | 4600 NE Brookwood Parkway, Hillsboro, OR 97124, USA: Census No_Match (Public_AR_Current)
+TSMC	[semi] Phoenix | 5088 W. Innovation Circle, Phoenix, AZ 85083: Census No_Match (Public_AR_Current)
+Veeco	[semi] Waltham | 130 Turner Street, Building 2, Waltham, MA 02453: Census No_Match (Public_AR_Current)
+ViTrox	[semi] Hutto | 2535 FM 685, Suite 500, Hutto, TX 78634 (ViTrox Americas Inc.): Census No_Match (Public_AR_Current)
+Diraq	[quantum] Palo Alto | U.S. head office: no house number in address
+Diraq	[quantum] Los Angeles | Technology hub: no house number in address
+Diraq	[quantum] Chicago | Cryo-test facility: no house number in address
+Diraq	[quantum] Albuquerque | Cryo-test facility: no house number in address
+EPB Quantum	[quantum] Chattanooga | 10 W M.L.K. Blvd, Chattanooga, TN 37402: street differs (MLK vs M L KING CHATTANOOGA TN 37402): 10 E M L KING BLVD, CHATTANOOGA, TN, 37402
+IonQ	[quantum] College Park | 4505 Campus Drive, College Park, MD 20740: Census No_Match (Public_AR_Current)
+Monarch Quantum	[quantum] Mountain View | Monarch Quantum – Advanced Robotics & Packaging: no house number in address
+Monarch Quantum	[quantum] Boston | Monarch Quantum – PIC Center of Excellence: no house number in address
+Quantum Computing Inc.	[quantum] Hoboken | 5 Marine View Plaza, Suite 214, Hoboken, NJ 07030: Census No_Match (Public_AR_Current)
+Quantum Computing Inc.	[quantum] Tempe | Thin-film lithium niobate (TFLN) chip foundry: no house number in address
+Riverlane	[quantum] Cambridge | 1 Broadway, Suite 14, Cambridge, MA: Census Tie (Public_AR_Current)
+Riverlane	[quantum] College Park | Discovery District: no house number in address
+Addepar	[tech] Salt Lake City | 64 North Row, 5th floor, Mayfair, Salt Lake City, UT 84101: street differs (ROW vs SALT LAKE CITY UT 84103): 64 N ST, SALT LAKE CITY, UT, 84103
+Apple	[tech] Cupertino | One Apple Park Way, Cupertino, CA 95014: Census No_Match (Public_AR_Current)
+Arctic Wolf	[tech] San Antonio | 211 North Loop 1604 East Suite 130: matched S LOOP 1604 E (78264), not North Loop 1604 East
+Arctic Wolf	[tech] Pleasant Grove | 1221 S. Valley Grove Way Suite 200: Census No_Match (Public_AR_Current)
+Autodesk	[tech] San Francisco | One Market Plaza, San Francisco, CA: Census Tie (Public_AR_Current)
+Cegid	[tech] New York | 1140 6th Ave, Suites 1067/1068, New York, NY 10036: Census No_Match (Public_AR_Current)
+Celonis	[tech] New York | 1 World Trade Center, New York, NY 10007: Census No_Match (Public_AR_Current)
+Ciena	[tech] New Providence | 430 Mountain Avenue, Suite 301, New Providence, NJ 07974: Census No_Match (Public_AR_Current)
+Corpay	[tech] Atlanta | 3280 Peachtree Road, Suite 2400, Atlanta, GA 30305: Census Tie (Public_AR_Current)
+Cvent	[tech] Tysons | 1765 Greensboro Station Place, 7th floor, Tysons, VA 22102: Census No_Match (Public_AR_Current)
+Dell Technologies	[tech] Round Rock | 1 Dell Way, Round Rock, TX 78682: Census No_Match (Public_AR_Current)
+Dynatrace	[tech] Detroit | 5 Pennsylvania Plaza, 24th Floor, Detroit, MI 48226: Census No_Match (Public_AR_Current)
+Dynatrace	[tech] Denver | 280 Congress Street, 11th Floor, Denver, CO 80202: Census No_Match (Public_AR_Current)
+Embracer Group	[tech] San Mateo | Crystal Dynamics (studio): no house number in address
+Embracer Group	[tech] Austin | Aspyr, Crystal Southwest and Gunfire Games (studios): no house number in address
+Embracer Group	[tech] Bellevue | Crystal Northwest (studio): no house number in address
+Everpure	[tech] New York | 1 Pennsylvania Plaza, New York, NY 10119: Census No_Match (Public_AR_Current)
+Expedia Group	[tech] Seattle | 1111 Expedia Group Wy W, Seattle, WA 98119: Census No_Match (Public_AR_Current)
+Fiserv	[tech] Milwaukee | 600 N. Vel R. Phillips Ave., Milwaukee, WI 53203: Census No_Match (Public_AR_Current)
+Genesys	[tech] Menlo Park | 1302 El Camino Real, Suite 300, Menlo Park, CA 94025: Census No_Match (Public_AR_Current)
+Genesys	[tech] Durham | 3151 Elion Drive, Suite 501, Durham, NC 27709: Census No_Match (Public_AR_Current)
+Infor	[tech] Wichita | 4111 East 37th Street North, Wichita, KS 67220 (co-located with Koch headquarters): Census No_Match (Public_AR_Current)
+Interactive Brokers	[tech] Greenwich | One Pickwick Plaza, Greenwich, CT 06830: Census No_Match (Public_AR_Current)
+Intuit	[tech] Atlanta | 405 N Angier Ave NE, Atlanta, GA 30308: Census No_Match (Public_AR_Current)
+Intuit	[tech] Frisco | 3965 Dallas Pkwy, Frisco, TX 75034: Census No_Match (Public_AR_Current)
+Jack Henry & Associates	[tech] Monett | 663 W. Hwy 60, Monett, MO 65708: Census No_Match (Public_AR_Current)
+Kaseya	[tech] Orlando | 8427 Southpark Circle Suite 350, Orlando FL 32819: Census No_Match (Public_AR_Current)
+Kaseya	[tech] Norwalk | 501 Merritt 7 Corporate Park (Datto): Census No_Match (Public_AR_Current)
+Konami	[tech] Hawthorne | 1 Konami Way, Hawthorne, CA 90250: Census No_Match (Public_AR_Current)
+Microsoft	[tech] Redmond | One Microsoft Way, Redmond, Washington 98052: Census No_Match (Public_AR_Current)
+NetEase	[tech] Irvine | 300 Spectrum Center Drive, Suite 400, Irvine, CA 92618: Census No_Match (Public_AR_Current)
+Odoo	[tech] Brisbane | 8000 Marina Blvd Suite 300, Brisbane, CA 94005: Census No_Match (Public_AR_Current)
+Odoo	[tech] Buffalo | 40 Fountain Plaza Suite 1200, Buffalo, NY 14202: matched 40 FOUNTAIN PARK (14223), not Fountain Plaza
+Oracle	[tech] Austin | 2300 Oracle Way, Austin, TX 78741: Census No_Match (Public_AR_Current)
+Proofpoint	[tech] Pittsburgh | Crane Building, 40 24th Street, 2nd Floor, Pittsburgh, PA 15222: matched 40 S 24TH ST (15203, South Side), not 24th St (15222)
+Sage Group	[tech] Hillsboro | 8860 NE Von Neumann Drive, Hillsboro, OR 97006: matched NW Von Neumann Dr, input says NE
+Samsung Electronics	[tech] Taylor | 1530 FM 973, Taylor, TX: Census No_Match (Public_AR_Current)
+Samsung Electronics	[tech] Austin | 12100 Samsung Blvd, Austin, TX: Census No_Match (Public_AR_Current)
+Samsung Electronics	[tech] Plano | 6625 Excellence Way, Plano, TX: Census No_Match (Public_AR_Current)
+ServiceTitan	[tech] Glendale | 800 N Brand Blvd, Suite 100, Glendale, CA 91203: Census No_Match (Public_AR_Current)
+SS&C Technologies	[tech] Waltham | 10 CityPoint: Census No_Match (Public_AR_Current)
+SS&C Technologies	[tech] Kansas City | 64 Ct, Kansas City, MO 64133: Census No_Match (Public_AR_Current)
+Stripe	[tech] Seattle | 350 N. Orleans, Suite 5000S, Seattle, WA 98104: Census No_Match (Public_AR_Current)
+Stripe	[tech] New York | 1 Wilton Park, Wilton Place, Grand Canal Street Lower, New York, NY 10005: Census No_Match (Public_AR_Current)
+Stripe	[tech] Chicago | 354 Oyster Point Blvd, Chicago, IL 60654: Census No_Match (Public_AR_Current)
+The Trade Desk	[tech] Irvine | 400 Spectrum Center Drive, Suite 550, Irvine, CA 92618: Census No_Match (Public_AR_Current)
+The Trade Desk	[tech] Denver | 2001 16th Street, Suite 800, Denver, CO 80202: Census No_Match (Public_AR_Current)
+Toast	[tech] Boston | 333 Summer Street, Boston, MA 02210: street differs (SUMMER vs SUMNER BOSTON MA 02128): 333 SUMNER ST, BOSTON, MA, 02128
+Tyler Technologies	[tech] Yarmouth | One Tyler Drive, Yarmouth, ME 04096: Census No_Match (Public_AR_Current)
+Tyler Technologies	[tech] Troy | 840 W. Long Lake Road, Troy, MI 48098: match 1225 km from current pin: 840 W LONG LAKE RD, TROY, MI, 48098
+Tyler Technologies	[tech] Woburn | 500 West Cummings Park, Suite 3950, Woburn, MA 01801: Census No_Match (Public_AR_Current)
+Wayfair	[tech] Boston | 4 Copley Place, Boston: matched 4 COPLEY ST (02119), not Copley Place
+Workday	[tech] Pleasanton | 6110 Stoneridge Mall Road, Pleasanton, CA 94588: Census No_Match (Public_AR_Current)
+Workday	[tech] Frisco | 3001 Dallas Parkway, Suite 600, Frisco, TX 75034: Census No_Match (Public_AR_Current)

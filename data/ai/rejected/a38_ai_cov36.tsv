@@ -1,0 +1,64 @@
+name	reason
+Sandstone	Bar not met under SCHEMA_ai criterion 3: $30M Series A led by Lightspeed (sandstone.com/blog/sandstone-raises-series-a, 2026-06-09) plus $10M seed (Jan 2026), no stated total; no firm-stated headcount. Passes the TASK screen ($20M+ round since 2023): human call
+LightSource	Bar not met under SCHEMA_ai criterion 3: $33M Series A (lightsource.ai/about and /news, read 2026-12-20), no stated total or headcount. Passes the TASK screen ($20M+ round since 2023): human call
+Tonkean	Acquired by Coupa (tonkean.com links coupa.com/newsroom/coupa-acquires-tonkean..., read 2026-12-20); list under acquirer
+Truth Systems	Bar not met: $4M raised led by Gradient (truthsystems.ai, read 2026-12-20)
+Signal Labs	Not AI-native on its pages (workforce "Systems of Attention" platform; acquired BrassRing); $25M is signed contract value, not funding (signallabs.ai/company/newsroom, 2026-04)
+Notch	Bar not met under SCHEMA_ai criterion 3: $30M Series A (Mar 2026) bringing total funding to $45M (web search: fintech.global, en.globes.co.il, 2026-03-26); founders Rafael Broshi, Elool Jacoby, Yuval Peled per notch.cx/about. Passes the TASK screen ($20M+ round since 2023): human call
+ComputeDesk	Bar not met: "ComputeDesk raises $45M led by Lightspeed" (computedesk.com, read 2026-12-20), no stated total; GPU price indexes and compute futures trading, a fintech marketplace rather than AI infrastructure it builds: human call
+Endor Labs	Not AI-native: application-security (SCA) platform; $25M (2022), $70M Series A (2023), $93M Series B (2025) per endorlabs.com/news; security vendor, not AI it builds as the core product
+PredictHQ	Not AI-native: event/demand-intelligence data API (predicthq.com/press); funding items found are older Series A coverage
+ThoughtSpot	Established analytics/BI software (founded 2012) that added AI features; excluded per SCHEMA_ai
+Tome	Already in our data as Lightfield (Tome's team now runs lightfield.com, AI-native CRM; tome.app answers 404)
+Markato	Bar not met: US$6M seed plus extension (markato.com, read 2026-12-20)
+Covenant	covenant.com robots.txt bars us
+Warp Sciences	warp.xyz robots.txt bars us
+Ocean Security	AI email-security firm, but no funding total or headcount on ocean.security (about, careers, home; read 2026-12-20); not checked further
+Blink	blinkops.com answered HTTP 403; not retried
+Particle	Not reached beyond Lightspeed page (Series A, 2023); no stated total found
+Shortwave	Not reached beyond Lightspeed page (Series A); email client with AI features
+Cuein	Bar not met on Lightspeed page (seed, 2022); not checked further
+Fullview	Bar not met on Lightspeed page (seed, 2021); support tooling
+Mason	Not AI-native (e-commerce storefront tooling, seed 2017 per Lightspeed)
+NextBillion.ai	Not AI-native: mapping and routing APIs (Series A per Lightspeed)
+Chaos Labs	Not AI-native: DeFi risk management (fintech/crypto per Lightspeed)
+Data Sutram	Not checked beyond Lightspeed page (fintech, location intelligence); no stated figures
+A Security	Bar not met on Lightspeed page (seed, 2025)
+Avec	Bar not met on Lightspeed page (seed, 2024)
+ZyG	Not checked beyond Lightspeed page (2025, no stage); no figures
+Nirva	Bar not met on Lightspeed page (seed, 2025)
+Jarvie	Bar not met on Lightspeed page (seed, 2018)
+Yaysay	Not AI (consumer shop, seed 2023)
+Standard Economics	Bar not met on Lightspeed page (seed, 2025)
+Zaria	Not checked beyond Lightspeed page (fintech, 2025)
+Mstack	Not AI-native (specialty-chemicals supply, per Lightspeed page and mstack.ai domain); not checked further
+Eon	Not AI-native: cloud backup posture management (eon.io)
+DualBird	Not AI-native: cloud data-processing acceleration (Series A per Lightspeed)
+Tem	Energy-transaction company (tem.energy); no AI-native claim or figures found on its home page
+Exponent Energy	Not AI (EV battery charging)
+Diagonal	Not AI (therapeutics)
+Alpha-9 Oncology	Not AI (radiopharmaceuticals)
+Daybreak	Not AI-native (teen mental-health care)
+Curve Health	Not AI-native (virtual care)
+Frontera	Not checked beyond Lightspeed page (healthcare, seed)
+Aril Inc	Not AI-native per Lightspeed page (infrastructure, 2018)
+Astro	Not AI (web framework)
+Athos	Not AI (smart apparel)
+Terminal	Not AI (remote engineering hiring)
+Level	Not AI (no website on Lightspeed page)
+Summer	Not AI (student-loan help)
+Pie	Not checked beyond Lightspeed page (2025)
+Plan A	Not AI-native (carbon accounting)
+Pebble	Not checked beyond Lightspeed page (no stage)
+Hook	Not checked beyond Lightspeed page (Series A, 2020)
+Hasura	Now presents as PromptQL (hasura.io/about redirects to promptql.io/about: "PromptQL is built by the team at Hasura ... We've raised over $135M"); founded 2017 as GraphQL software, no round since 2023 or headcount stated: established software pivoting to AI, human call
+TerraFirma	Construction contractor using software and robotics ("Announcing our Series B", amount not stated on terrafirma.inc, read 2026-12-20); not shown to be AI-native or to meet the bar
+Okay	okayhq.com announces it has joined another company ("excited to join forces"); not active as a distinct firm
+LiteLLM	No funding total or headcount on litellm.ai (read 2026-12-20); not checked further
+Forge	withforge.com gives customer savings figures only; no funding or headcount found
+Mai	mai.co is marketing-spend analytics; no AI-native claim or figures found
+TraceData	tracedata.io robots.txt bars us
+Voltron Data	voltrondata.com robots.txt bars us
+MemVerge	memverge.ai/company/about gives no funding or headcount; not AI-native at its base (memory software, founded 2017)
+Rephrase.ai	Lightspeed lists it as private, but it was reported acquired by Adobe; not verified, left out
+Cohere Technologies	Same-name trap: wireless-spectrum company (Lightspeed infrastructure), not Cohere the AI lab

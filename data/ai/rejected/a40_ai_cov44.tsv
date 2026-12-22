@@ -1,0 +1,84 @@
+name	reason
+Supermaven	bvp.com/companies/supermaven (2026-12-21): "Supermaven was acquired by Cursor in November 2024", Status Acquired; listed under its acquirer, no separate record
+Qwak	bvp.com/companies/qwak (2026-12-21): Status Acquired (June 2024 on the page); no longer a distinct firm, no record
+SmarterDx	bvp.com/companies/smarterdx (2026-12-21): "New Mountain Capital acquired SmarterDx in May 2025", Status Acquired; not checked whether it still runs as a distinct brand, left out
+Seam AI	bvp.com/companies/seam-ai (2026-12-21): Status Acquired, "Acquired by Clarify", acquisition date 2026; left out
+Sweep	bvp.com/companies/sweep (2026-12-21): "Sweep was acquired by ServiceNow in September 2026"; acquirer's site bars our crawler; left out
+Fin	bvp.com/companies/fin (2026-12-21): "Fin was founded in 2011 as Intercom. In September 2026 Fin was acquired by Salesforce", Status Acquired; left out pending a human check of the acquisition and whether it stays a distinct brand
+Twin1	twin1.ai/about (2026-12-21): "Raised over $20 million"; founded 2025 (JSON-LD), San Mateo and London; below the funding bar, no headcount stated
+Graph AI	graphsafety.ai home (2026-12-21): "Graph AI Raises $13.3m Series A" led by Insight Partners; below the funding bar
+MeltPlan	meltplan.com/about (2026-12-21): "MeltPlan has raised $14 million to date"; below the bar
+Malachyte	malachyte.com home (2026-12-21): "$10M seed round"; below the bar
+Breaker	breakerindustries.com/about (2026-12-21): team page "Show all 26 people", founded 2023 (JSON-LD), funding shown only as government grants; below the bar
+Halter	halterhq.com/news/halter-raises-series-f (Dec 15 2026): US$255M Series F at US$5.3B, "Headquartered in Auckland, New Zealand, Halter employs more than 800 people", founded 2016 by Craig Piggott; meets the figure bars, but the product is solar-powered cattle collars plus connectivity and an app (ML "Cowgorithm", AI advisor Mav); held for a human AI-native call
+CopilotIQ	copilotiq.com home, about, careers (2026-12-21): no funding or headcount figures in the page text; Bessemer page gives no acquisition text; bar not shown
+Sett AI	sett.ai home, about, careers (2026-12-21): no funding or headcount figures in the page text; bar not shown
+Trajectory	trajectory.ai home and careers (2026-12-21): no figures found; bar not shown
+Paraglide	paraglide.ai home, about-us, careers (2026-12-21): no figures found; bar not shown
+Statespace	statespace.gg home, about, company, careers (2026-12-21): no figures found; bar not shown
+Noded AI	noded.so home and careers (2026-12-21): no funding or headcount figures; bar not shown
+AIMon	aimon.ai robots.txt denies our crawler (2026-12-21); left out
+Aivar	aivar.tech (2026-12-21): founded 2025 (JSON-LD), Coimbatore and Menlo Park addresses; no funding or headcount figures; bar not shown
+Modelcode	modelcode.ai home, about, careers (2026-12-21): no figures found; bar not shown
+TensorZero	tensorzero.com home (2026-12-21): no figures found; bar not shown
+Hunters	hunters.ai home, about-us, company, careers (2026-12-21): security-operations (SIEM) platform, Mountain View address; no figures found; not shown to be AI-native or over the bar
+Rosebud	rosebud.app home and about (2026-12-21): no figures found; bar not shown
+dCortex	dcortex.ai home (2026-12-21): no figures found; bar not shown
+Protectt AI	protectt.ai (2026-12-21): mobile app security, Mumbai, Dover and Dubai addresses; no figures found; not shown to be AI-native or over the bar
+Columnar	columnar.tech home and about (2026-12-21): data-connectivity tooling; no figures found; bar not shown
+Amperos	amperos.com home, about, company, careers (2026-12-21): no figures found; bar not shown
+Pivotal Health	pivotalhealth.ai robots.txt denies our crawler (2026-12-21); left out
+Nilus	nilus.com home, about, careers (2026-12-21): treasury-management software; no figures found; bar not shown
+Seismic Therapeutic	bvp.com/companies/seismic-therapeutic (2026-12-21): page gives no website link; not probed further this wave
+Sabi	sabi.com robots.txt denies our crawler (2026-12-21); left out
+Bold	agebold.com home, about, careers (2026-12-21): AI healthspan platform for seniors; no funding or headcount figures in the page text; bar not shown
+Raft	raft.ai home and about-us (2026-12-21): AI agents for freight forwarders, founded 2017 (JSON-LD); no funding total or headcount in the page text; bar not shown
+Foxglove	foxglove.dev/blog/foxglove-series-b (November 11, 2025): "$40M Series B ... led by Bessemer Venture Partners", data platform for physical AI; no funding total stated, so the USD 50m bar is not shown
+Choco	choco.com/us/press (2026-12-21): "AI-powered platform" for food distributors, founded 2018 by Daniel Khachab and Julian Hammer, "over $328 million raised"; no round since 2023 shown on the pages read and no headcount; bar not shown; also an ordering platform that added AI, so scope is unclear
+Verata Health	bvp.com/companies/verata-health (2026-12-21): "Verata Health was acquired by Olive in December 2020"; left out
+Pana	bvp.com/companies/pana (2026-12-21): "Pana was acquired by Coupa in March 2021"; left out
+Avantos	avantos.ai home (2026-12-21): Series A led by Bessemer announced; no amounts or headcount in the page text; bar not shown
+Picogrid	picogrid.com (2026-12-21): defense systems-integration software; no figures found; bar not shown
+Lumachain	lumachain.io home (2026-12-21): "Series A Fundraise Success", no amounts or headcount; bar not shown
+Solomon	solomontax.ai (2026-12-21): no figures found; bar not shown
+Datafy	datafy.io/about (2026-12-21): cloud storage cost tooling; no funding or headcount figures; not AI-native as shown
+Dome Systems	domesystems.ai (2026-12-21): founded 2024 (JSON-LD); no figures found; bar not shown
+illoca	illoca.com (2026-12-21): no figures found; bar not shown
+Axiamatic	axiamatic.com/company (2026-12-21): no funding or headcount figures; bar not shown
+Mural Health	muralhealth.com (2026-12-21): clinical-trial participant payments software, Berwyn PA, founded 2021; no figures found; not AI-native as shown
+House Rx	bvp.com/companies/house-rx (2026-12-21): page gives no website link; not probed
+Upside	upside.com/about (2026-12-21): cash-back commerce platform (offices Austin, Chicago, New York by its timeline); not an AI-native firm
+Delian Alliance Industries	delian.ai home (2026-12-21): GNSS-denied navigation for military UAVs; defense navigation hardware, not shown to meet the bar; no figures found
+Quest	new.quest home (2026-12-21): consumer personal-AI phone app by New Quest AI Inc.; no funding or headcount figures; bar not shown
+Automata	automata.tech home and about-us (2026-12-21): lab-automation hardware and software (LINQ), London, Boston and Virginia in its JSON-LD; no figures found and not an AI-native firm as shown
+LabGenius	labgeni.us robots.txt denies our crawler (2026-12-21); left out
+Ravelin	ravelin.com home and careers (2026-12-21): fraud-prevention platform; no funding or headcount figures; bar not shown
+Rundoo	rundoo.ai home JSON-LD and /about (2026-12-21): numberOfEmployees 90, "more than 75 Dooers" in San Mateo (R&D) and Chicago (go-to-market), founded 2021 by Nick Hershey and Andrew Beckman; meets the staff bar, but the product is a point-of-sale and ERP platform for supply stores that "more recently ... built AI directly into the product with Dooey"; left out as software that added AI (a human may decide otherwise)
+Hatch	bvp.com/companies/hatch (2026-12-21): "Hatch was acquired by Yelp in January 2026"; left out
+Zenzap	zenzap.co/about (2026-12-21): "$44M In total funding", founded 2022; below the funding bar
+Jack & Jill	jackandjill.ai/about-us (2026-12-21): "We're 28 people in London and San Francisco", founded 2024 (JSON-LD); below the staff bar, no funding total stated
+Clove	clove.com home and careers (2026-12-21): "$14 million seed round" led by Accel; below the bar
+RevenueBase	revenuebase.ai/about-us (2026-12-21): headquartered in Waltham, Massachusetts, founded 2021; no funding or headcount figures; bar not shown
+Lentra	lentra.ai home and careers (2026-12-21): lending-software cloud; no funding or headcount figures in the page text; bar not shown
+Recurrency	recurrency.com home (2026-12-21): no figures found; bar not shown
+Skippr	skippr.com home (2026-12-21): no figures found; bar not shown
+Ansible Health	ansiblehealth.com home (2026-12-21): no figures found; bar not shown
+Astelia	indexventures.com/companies/astelia and astelia.io (2026-12-21): vulnerability-exposure security platform; no funding or headcount figures; not AI-native as shown
+Feathery	feathery.io/about (2026-12-21): "$30M raised, including a Series A led by Portage Ventures (July 2026)", founded 2021 by Peter Dun and Zack Khan, San Francisco; below the funding bar (JSON-LD staff range 51-200 is a range, not a count)
+Subset	indexventures.com/companies/subset (2026-12-21): collaborative spreadsheet; subset.so answered 402; not AI-native as shown
+Superconductive	indexventures.com/companies/super-conductive (2026-12-21): data-quality tooling (superconductive.com); no figures found; not AI-native as shown
+Harmonic Security	harmonic.security/about (2026-12-21): AI-usage security platform founded August 2023 by Alastair Paterson and Bryan Woolgar-O'Neil, "2026 October Series B Announced"; no amount or total on its own pages and no solid news page read; bar not shown (lead list savethislead.com gives $50M; not used as a source)
+Oolka	savethislead.com Series B AI list (2026-12-21): $45M Series B led by Bessemer, Dec 10 2026, Bengaluru; single round below USD 50m and no stated total found; not probed further
+Karta	savethislead.com Series B AI list (2026-12-21): $50M Series B (Dec 10 2026), Miami, described as a financial technology company; not shown to be AI-native; not probed
+Method Security	savethislead.com Series B AI list (2026-12-21): Series B (Dec 4 2026), "a cybersecurity software firm"; not shown to be AI-native; not probed
+Maybern	savethislead.com Series B AI list (2026-12-21): fund-management software, New York; not AI-native as described; not probed
+Linq	savethislead.com Series B AI list (2026-12-21): Apple Messaging Service Provider, San Francisco; not AI-native as described; not probed
+Vumedi	savethislead.com Series B AI list (2026-12-21): physician video-learning platform, Oakland; not AI-native as described; not probed
+Daylight	savethislead.com Series B AI list (2026-12-21): Israeli cybersecurity startup; not shown to be AI-native; not probed
+Reach Security	savethislead.com Series B AI list (2026-12-21): "AI-powered security startup", San Francisco, $50M Series B (Oct 14 2026); not probed for lack of time
+Scarlet	savethislead.com Series B AI list (2026-12-21): description not stated; not probed
+Polyphron	polyphron.com (2026-12-21) news list: "Polyphron's $82M Series A December 16, 2026"; en.wowtale.net/2026/12/17/236531/ (Dec 17 2026): New York, total funding $101 million, CEO Matt Osman; meets the funding bar, but it manufactures engineered human tissue to generate data for AI models of human physiology; held for a human AI-native call
+Hyperagent	en.wowtale.net/2026/12/16/236480/ (Dec 16 2026): AI-agent platform "spun out of Airtable", $60M seed, CEO Howie Liu; hyperagent.com terms name Hyperagent, Inc. (DMCA address in West Hollywood, CA) while its blog footer reads "(c) 2026 Airtable"; HQ and separation from Airtable not established; held for a human
+Artera (artera.io)	en.wowtale.net/2026/12/18/236552/ mentions Artera (AI agents for patient communication) raising $65M; the name repeats known_ai "Artera" (ArteraAI, artera.ai), a different firm; not probed
+Manifest	manifest.sh home (2026-12-21): "we've raised a $60M seed round led by a16z and Laude Ventures", maker of Harbor (agent evals) and Terminal-Bench; en.wowtale.net/2026/12/18/236556/ dates the round December 15, 2026; meets the funding bar but HQ city and founders are not stated on the pages read; held as a lead
+Westmag	en.wowtale.net/2026/12/20/236584/ (Dec 20 2026): US robot-actuator maker, $80M Series A; hardware components, not AI-native; not probed

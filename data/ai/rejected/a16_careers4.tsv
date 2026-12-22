@@ -1,0 +1,25 @@
+name	reason
+Laurel	laurel.ai robots.txt bars AI crawlers (ClaudeBot/anthropic-ai/*); guessed ashby board 'laurel' (6) not used
+Arcade	guessed ashby board 'arcadeai' (5 postings): 4 say 'Arcade' but 0 name arcade.dev, and the name is shared (round 13 left ashby 'arcade' out for the same reason); careers page links jobs.arcade.dev, a script shell with no board reference
+Fourier	guessed ashby board 'fourier' (3 postings) is a hydrogen electrolyser company, not Fourier (fftai.com)
+DevRev	greenhouse board 'devrev' names DevRev in both postings but holds only 2 (Bangalore, Mumbai); devrev.ai answered 429 so its careers link could not be checked; too small to be its main board, count left out
+Sanctuary AI	wave 10 hit ashby 'sanctuary' (5, Indian cities): likely another firm; not used
+Rylo	wave 10 hit lever 'rylo' (8): 0 postings name Rylo
+Jump	wave 10 hit ashby 'jump' (3): 0 postings name Jump
+Boltz	stays out per task (boltz.com bars AI crawlers)
+depthfirst	stays out per task (robots ban precedent)
+Lexroom	stays out per task (robots ban precedent)
+Meshy	stays out per task (meshy.ai robots ban)
+Q.ANT	stays out per task
+Horizon3.ai (office)	Remote/US Remote/country-only postings (Japan, Canada, Mexico, Sweden, Germany, Singapore, Toronto 1) not added as offices: fewer than 2 on-site postings per city
+Reactor	reactor.inc robots.txt bars AI crawlers; guessed ashby board 'reactor' (15, all name it) not used
+Wabi	wabi.ai robots.txt bars AI crawlers; guessed ashby board 'wabi' (1) not used
+Siro	guessed ashby board 'siro' (16 postings, New York): 0 name Siro or siro.ai
+Snowflake AI Research	guessed ashby board 'snowflake' (407) is Snowflake-wide, not the research division's own count
+Essential AI	careers page links jobs.ashbyhq.com/essentialai but the posting API answers 404 (no public board), 2026-12-17
+Moonvalley	careers page links jobs.ashbyhq.com/moonvalley-ai but the posting API answers 404, 2026-12-17
+EvenUp	careers page links jobs.ashbyhq.com/evenup but the posting API answers 404, 2026-12-17
+Superhuman	careers page links job-boards.greenhouse.io/grammarly; that board's API lists 0 jobs and greenhouse 'superhuman' is 404, 2026-12-17
+Lightricks	careers page loads a Greenhouse front end (greenhouse-web.pages.dev); greenhouse 'lightricks' lists 0 jobs, real slug not found
+Corma	careers page mentions Ashby; ashby 'corma' lists 0 jobs, real slug not found
+World Labs	Ashby board (8) left out at merge: worldlabs.ai's Join Us link now goes to AMD's careers search, so the board may predate the acquisition (wave 11)

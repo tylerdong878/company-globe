@@ -1,0 +1,537 @@
+name	reason
+Futures First / Montreal (CA) [quant]	no geocodable street number: Boulevard Rene-Levesque Ouest, Montreal, Quebec (no street number)
+Darktrace / Vancouver (CA) [ai]	no street-level match for "1055 West Georgia Street, Vancouver BC V6E 3P3": West Georgia Street, Vancouver, British Columbia 
+Databricks / Vancouver (CA) [ai]	no street-level match for "1055 West Georgia Street, Vancouver, BC V6E 3P3": West Georgia Street, Vancouver, British Columbia 
+EliseAI / Toronto (CA) [ai]	no street-level match for "357 Bay St., Toronto, ON M5H 4A6": M5H 
+Harvey / Toronto (CA) [ai]	no street-level match for "302 Bay Street, Toronto, ON": Toronto Lake, Thunder Bay, Ontario (Lake) 
+Humanoid / Burnaby (CA) [ai]	no street-level match for "6060 Silver Dr, Burnaby, BC V5H 0H5": Silver Drive, Burnaby, British Columbia 
+Ideogram / Toronto (CA) [ai]	no street-level match for "320 Bay St, Toronto, ON M5H 4A6": M5H 
+Luminance / Vancouver (CA) [ai]	no street-level match for "333 Seymour St, Vancouver, BC V6B 5A6": Seymour Mews, Vancouver, British Columbia 
+RBC Borealis / Toronto (CA) [ai]	no street-level match for "777 Bay Street, Toronto, ON M5B 2H7": M5B 
+RBC Borealis / Montreal (CA) [ai]	no street-level match for "6666 Rue Saint-Urbain, Montreal, QC H2S 3H1": Saint-Urbain, Saint-Urbain; Charlevoix, Quebec (Village) 
+RBC Borealis / Vancouver (CA) [ai]	no street-level match for "401 West Georgia Street, Vancouver, BC V6B 5A1": West Georgia Street, Vancouver, British Columbia 
+Recursion / Montreal (CA) [ai]	no street-level match for "6666 Rue Saint-Urbain, Montreal, Quebec": Saint-Urbain, Saint-Urbain; Charlevoix, Quebec (Village) 
+Spellbook / St. John's (CA) [ai]	no street-level match for "99 Airport Road, Canada, A1A 4Y3": A1A 
+Superhuman / Vancouver (CA) [ai]	no street-level match for "353 Water Street, Vancouver, BC V6B 1B8": Water Street, Vancouver, British Columbia 
+Bombardier / Mississauga (CA) [aero]	no geocodable street number: Toronto Pearson International Airport (no street number)
+CAE / Montreal (CA) [aero]	no street-level match for "8585 Chemin de la Côte-de-Liesse, Saint-Laurent, Quebec": Lac Saint-Laurent, Gracefield; La Vallée-de-la-Gatineau, Quebec (Lake) 
+Draganfly / Saskatoon (CA) [aero]	no street-level match for "235 103rd Street East, Saskatoon, Saskatchewan S7N 1Y8": Saskatoon, Saskatchewan (City) 
+Howmet Aerospace / Laval (CA) [aero]	no street-level match for "4001 Autoroute des Laurentides, Canada; also 5515 Ernest Cormier, Laval H7C 2S9": Rue Ernest-Cormier, Laval, Quebec 
+Héroux-Devtek / Longueuil (CA) [aero]	no geocodable street number: 1111, Saint-Charles Street West, Suite 600, West Tower, Longueuil, Québec J4K 5G4 (no street number)
+Irving Shipbuilding / Halifax (CA) [aero]	aerospace/defense site not plainly an office, left at city precision: 3099 Barrington Street, Halifax, Nova Scotia B3K 5M7
+Magellan Aerospace / Mississauga (CA) [aero]	no street-level match for "3160 Derry Road East, Mississauga, ON L4T 1A9": Derry Road East, City Of Mississauga, Ontario 
+SSC Space / Lethbridge (CA) [aero]	no street-level match for "3425 2nd Avenue, Lethbridge, AB T1J 4V1": 3425 2 Avenue South, Lethbridge, Alberta 
+Volatus Aerospace / Vaughan (CA) [aero]	no street-level match for "6221 Hwy 7, Vaughan, ON L4H 0K8": L4H 
+Dolphin Semiconductor / Montreal (CA) [semi]	no geocodable street number: 100-333, Boulevard Décarie, Montréal (Québec) H4N3M9, Canada (no street number)
+PDF Solutions / Vancouver (CA) [semi]	no street-level match for "555 West Hastings Street, Canada, V6B 4N6": Quinte West, Hastings; Northumberland, Ontario (City) 
+Qualcomm / Vancouver (CA) [semi]	no street-level match for "2930 Virtual Way, Vancouver, BC V5M 0A5": Virtual Way, Vancouver, British Columbia 
+Rambus / Vancouver (CA) [semi]	no street-level match for "2925 Virtual Way, Vancouver, BC V5M 4X5": Virtual Way, Vancouver, British Columbia 
+Rambus / Montreal (CA) [semi]	no street-level match for "450 Rue Saint-Pierre, Montreal, QC H2Y 2M9": Saint-Pierre, Saint-Pierre; Joliette, Quebec (Town) 
+Semtech / Richmond (CA) [semi]	no geocodable street number: Sierra Wireless, ULC, 13811 Wireless Way, Richmond, British Columbia V6V 3A4 (no street number)
+Stathera / Montreal (CA) [semi]	no street-level match for "400 Boul de Maisonneuve Ouest., Montréal, QC H3A 1L4": 400 Boulevard De Maisonneuve Ouest, Montréal, Quebec 
+Synopsys / Ottawa (CA) [semi]	no street-level match for "84 Hines Road, Ontario K2K 3G3, Canada": Hines Lake, Grey, Ontario (Lake) 
+TSMC / Ottawa (CA) [semi]	match 141 km from current pin: 1000 Innovation Drive, City Of Kingston, Ontario (INTERPOLATED_POSITION)
+1QBit / Vancouver (CA) [quantum]	no street-level match for "1285 West Pender Street, Vancouver, BC V6E 4B1": West Pender Street, Vancouver, British Columbia 
+BTQ Technologies / Vancouver (CA) [quantum]	no street-level match for "700 West Georgia Street, Vancouver, BC V7Y 1B3": West Georgia Street, Vancouver, British Columbia 
+Quandela / Montreal (CA) [quantum]	no street-level match for "6666 Rue Saint-Urbain, Montréal, QC H2S 3H1": Saint-Urbain, Saint-Urbain; Charlevoix, Quebec (Village) 
+Xanadu / Toronto (CA) [quantum]	no street-level match for "777 Bay Street, Ontario, M5G 2C8": M5G 
+Arctic Wolf / Waterloo (CA) [tech]	no street-level match for "619A Kumpf Drive, Waterloo, ON N2V 1K8": Kumpf Drive, City Of Waterloo, Ontario 
+Ciena / Ottawa (CA) [tech]	no street-level match for "385 Terry Fox Drive, ": 385 Rue Terry-Fox, Mascouche, Quebec 
+Ericsson / Montreal (CA) [tech]	no street-level match for "8275 route Transcanadienne, Ville Saint-Laurent, Quebec H4S 0B6": Ville-Marie, Ville-Marie; Témiscamingue, Quebec (City) 
+Hopper / Montreal (CA) [tech]	no geocodable street number: Hopper Inc. 5795 Avenue de Gaspe, Montreal, Quebec, H2S 2X3 (no street number)
+iCapital / Toronto (CA) [tech]	no street-level match for "333 Bay Street, Toronto, ON M5H 2R2": M5H 
+Kaseya / Vancouver (CA) [tech]	no street-level match for "555 Robson St., ": Robson Lake, Manitoba (Lake) 
+Mews / Montreal (CA) [tech]	no street-level match for "1275 av des Canadiens-de-Montréal, ": Avenue Des Canadiens-De-Montréal, Montréal, Quebec 
+Okta / Toronto (CA) [tech]	no street-level match for "401 Bay Street, Toronto, On M5H2Y4": no result 500 
+PointClickCare / Mississauga (CA) [tech]	no street-level match for "5570 Explorer Drive, Mississauga, Ontario L4W 0C4": Explorer Drive, City Of Mississauga, Ontario 
+Samsung Electronics / Mississauga (CA) [tech]	no street-level match for "2050 Derry Rd W, Mississauga": Derry Road West, City Of Mississauga, Ontario 
+Shopify / Ottawa (CA) [tech]	no street-level match for "151 O'Connor Street, Ground floor, Ottawa": Ground Lake, Thunder Bay, Ontario (Lake) 
+Tipalti / Vancouver (CA) [tech]	no street-level match for "505 Burrard Street, Vancouver, BC V7X 1M5": Burrard Street, Vancouver, British Columbia 
+Workday / Vancouver (CA) [tech]	no street-level match for "601 W. Hastings, Vancouver BC, V6B 1M8": West Hastings Street, Vancouver, British Columbia 
+Xero / Vancouver (CA) [tech]	no street-level match for "333 Seymour St, ": Seymour Lake, Saskatchewan (Lake) 
+Neural Concept / Lausanne (CH) [ai]	no geocodable street number: EPFL Innovation Park, Building A, 1015 Lausanne (no street number)
+Beyond Gravity / Bern (CH) [aero]	no geocodable street number: 3011 Bern (no street number)
+Beyond Gravity / Emmen (CH) [aero]	no geocodable street number: 6032 Emmen (no street number)
+Beyond Gravity / Nyon (CH) [aero]	no geocodable street number: 1260 Nyon (no street number)
+Logitech / Lausanne (CH) [tech]	no geocodable street number: EPFL - Quartier de l'Innovation, Daniel Borel Innovation Center, CH-1015 Lausanne (no street number)
+Nexthink / Lausanne (CH) [tech]	no geocodable street number: Prilly (no street number)
+ETS Asset Management Factory / Pozuelo de Alarcón (ES) [quant]	no street-level match for "Calle Cañada de la Carrera 2-4, 28223 Pozuelo de Alarcón": CARRERA type=portal n=24 
+iPronics / Valencia (ES) [ai]	no geocodable street number: 46010 Valencia (no street number)
+GMV / Boecillo (ES) [aero]	no geocodable street number: 47151 Boecillo, Valladolid (no street number)
+GMV / Seville (ES) [aero]	no geocodable street number: 41092 Sevilla (no street number)
+GMV / L'Hospitalet de Llobregat (ES) [aero]	no geocodable street number: 08902 Hospitalet de Llobregat (no street number)
+GMV / Valencia (ES) [aero]	no geocodable street number: Av. Cortes Valencianas, 58, 46015 Valencia (no street number)
+GMV / Zaragoza (ES) [aero]	no geocodable street number: 50018 Zaragoza (no street number)
+GMV / Nigrán (ES) [aero]	no geocodable street number: 36350 Nigrán (Pontevedra) (no street number)
+ITP Aero / Zamudio (ES) [aero]	no street-level match for "edificio 300, 48170 Zamudio": no result 200 
+Satellogic / Barcelona (ES) [aero]	no geocodable street number: Carrer de Lluís Muntadas, 8, Sarrià-Sant Gervasi, 08035 Barcelona, Spain (no street number)
+Satlantis / Leioa (ES) [aero]	no geocodable street number: Parque Científico, Campus UPV Bizkaia, Edificio Sede, 2ª planta, 48940 Leioa, Bizkaia (no street number)
+Sonaca / Getafe (ES) [aero]	no geocodable street number: Polígono Industrial San Marcos, C/ Hermanos Lumiere s/n, 28906 Getafe (no street number)
+Sonaca / Boecillo (ES) [aero]	no street-level match for "C/ Jerónimo Muñoz 8-17, 47151 Boecillo": no result 200 
+Sonaca / Vitoria-Gasteiz (ES) [aero]	no street-level match for "c/ Marie Curie 2, 01510 Miñano": no result 200 
+Sonaca / Miranda de Ebro (ES) [aero]	no street-level match for "C/ Ayuelas 22, 09200 Miranda de Ebro": no result 200 
+Sonaca / Puerto Real (ES) [aero]	no geocodable street number: Polígono Industrial Trocadero, c/ Portugal s/n, 11510 Puerto Real (no street number)
+iPronics / Valencia (ES) [semi]	no street-level match for "C. del Convent dels Carmelites 2, 46010 Valencia": no result 200 
+Semidynamics / Barcelona (ES) [semi]	no geocodable street number: Av. de Josep Tarradellas, 20, 08029 Barcelona (no street number)
+Bentley Systems / Madrid (ES) [tech]	no street-level match for "Paseo de la Castellana 280, 28046 Madrid": no result 200 
+Cegid / Madrid (ES) [tech]	no street-level match for "C/ Rozabella 8, 28290 Las Rozas": no result 200 
+Cegid / Barcelona (ES) [tech]	no street-level match for "Av. Alcalde Barnils 64, 08174 Sant Cugat del Vallès": no result 200 
+Infor / Madrid (ES) [tech]	no street-level match for "Paseo de la Castellana 95, 28046 Madrid": CASTELLANA type=portal n=15 
+Infor / Barcelona (ES) [tech]	no street-level match for "Carrer de Bilbao 140, 08018 Barcelona": no result 200 
+Odoo / Valencia (ES) [tech]	no street-level match for "s/n portal 58, 46015 Valencia": no result 200 
+ZTE / Madrid (ES) [tech]	no street-level match for "Av de Europa 16, 28108 Alcobendas": EUROPA type=portal n=10 
+ArianeGroup / Le Haillan (FR) [aero]	no street-level match for "33185 Le Haillan": Le Haillan type=municipality score=0.95 
+ArianeGroup / Les Mureaux (FR) [aero]	aerospace/defense site not plainly an office, left at city precision: 66 Route de Verneuil, 78130 Les Mureaux
+ArianeGroup / Saint-Médard-en-Jalles (FR) [aero]	no street-level match for "33165 Saint-Médard-en-Jalles": Saint-Médard-en-Jalles type=municipality score=0.75 
+ArianeGroup / Toulouse (FR) [aero]	aerospace/defense site not plainly an office, left at city precision: 19 Chemin de la Loge, 31400 Toulouse
+ArianeGroup / Vernon (FR) [aero]	no street-level match for "27208 Vernon": Vernon type=municipality score=0.61 
+ArianeGroup / Vert-le-Petit (FR) [aero]	no street-level match for "91710 Vert-le-Petit": Vert-le-Petit type=municipality score=0.94 
+Daher / Orly (FR) [aero]	no street-level match for "7 avenue de l'Union, 94390 Orly": Avenue de l’Union 94310 Orly type=street score=0.71 
+Elixir Aircraft / La Rochelle (FR) [aero]	no street-level match for "17000 La Rochelle": La Rochelle type=municipality score=0.96 
+Figeac Aéro / Figeac (FR) [aero]	no street-level match for "46100 Figeac": Figeac type=municipality score=0.95 
+GMV / Toulouse (FR) [aero]	no street-level match for "31520 Toulouse": Toulouse type=municipality score=0.57 
+Hemeria / La Seyne-sur-Mer (FR) [aero]	no street-level match for "118 chemin de la Farlède 83500 La Seyne-sur-Mer, 118 chemin de la Farlède 83500 La Seyne-sur-Mer": chemin de la farlede 83500 La Seyne-sur-Mer type=street score=0.42 
+Howmet Aerospace / Dives-sur-Mer (FR) [aero]	no street-level match for "14160 Dives-sur-Mer": Dives-sur-Mer type=municipality score=0.94 
+Howmet Aerospace / Gennevilliers (FR) [aero]	no street-level match for "68 à 78 Rue du Moulin de Cage, 92230 Gennevilliers": Rue du Moulin de Cage 92230 Gennevilliers type=street score=0.74 
+Howmet Aerospace / Toulouse (FR) [aero]	no street-level match for "31128 Toulouse": Toulouse type=municipality score=0.50 
+KNDS / Bourges (FR) [aero]	no street-level match for "7 route de Guerry, 18000 Bourges": Route de Guerry 18000 Bourges type=street score=0.82 
+KNDS / Limoges (FR) [aero]	no street-level match for "72 Rte du Palais, 87000 Limoges": 72 rue des Places 87000 Limoges type=housenumber score=0.52 
+Mazagon Dock Shipbuilders / Paris (FR) [aero]	no street-level match for "75015 Paris": Paris 15e Arrondissement type=municipality score=0.87 
+The Exploration Company / Mérignac (FR) [aero]	no street-level match for "14 Rue Marcel Issartier, 33700 Mérignac": Rue Marcel Issartier 33700 Mérignac type=street score=0.81 
+Arm / Sophia Antipolis (FR) [semi]	no street-level match for "738 Avenue de Roumanille, 06410 Biot - Sophia Antipolis": Avenue Roumanille 06410 Biot type=street score=0.48 
+Dolphin Semiconductor / Meylan (FR) [semi]	no street-level match for "1bis A et 2 A, 38240 Meylan": 1bis Chemin de la Bâtie 38240 Meylan type=housenumber score=0.38 
+MEMSCAP / Bernin (FR) [semi]	no street-level match for "38926 Crolles Cedex": Crolles type=municipality score=0.45 
+Rambus / Aix-en-Provence (FR) [semi]	no street-level match for "805 avenue Jean René Guillibert Gauthier de la Lauziere, 13290 Aix-en-Provence": Avenue  Jean-René Guillibert Gautier de la Lauzière 13290 Aix-en-Provence type=street score=0.80 
+SEALSQ / Meyreuil (FR) [semi]	no street-level match for "13590 Meyreuil": Meyreuil type=municipality score=0.94 
+Soitec / Bernin (FR) [semi]	no street-level match for "38190 Bernin": Bernin type=municipality score=0.94 
+Synaptics / Biot (FR) [semi]	no street-level match for "750 avenue Roumanille, 06410 Biot": Avenue Roumanille 06410 Biot type=street score=0.76 
+Technoprobe / Rousset (FR) [semi]	no street-level match for "13790 Rousset": Rousset type=municipality score=0.94 
+VeriSilicon / Sophia Antipolis (FR) [semi]	no street-level match for "400 avenue Roumanille, 06906 Sophia Antipolis": Rue de Sophia-Antipolis 14200 Hérouville-Saint-Clair type=street score=0.39 
+IQM Quantum Computers / Paris (FR) [quantum]	no street-level match for "4 Rue Royale, 75001 Paris": Place du Palais Royal 75001 Paris type=street score=0.41 
+Quandela / Palaiseau (FR) [quantum]	no street-level match for "18 Bd Thomas Gobert, 91120 Palaiseau": Boulevard Thomas Gobert 91120 Palaiseau type=street score=0.63 
+Bentley Systems / Paris (FR) [tech]	no street-level match for "15/17 rue Traversière, 75012 Paris": 17 Rue Traversière 75012 Paris type=housenumber score=0.81 
+Manhattan Associates / Paris (FR) [tech]	no street-level match for "11-13 Cours Valmy, 92977 Paris La Défense Cedex": 13 Place De La Défense 92400 Courbevoie type=housenumber score=0.35 
+Boltz / London (GB) [ai]	no geocodable street number: King's Cross, London (no full postcode)
+Cohere / London (GB) [ai]	no geocodable street number: 100 New Oxford Street, London (no full postcode)
+Dexory / London (GB) [ai]	no geocodable street number: 110 Southwark Street, London (no full postcode)
+Dexory / Wallingford (GB) [ai]	no geocodable street number: Verda Park, Wallingford (no full postcode)
+Granola / London (GB) [ai]	no geocodable street number: Old Street, London (no full postcode)
+Model ML / London (GB) [ai]	no geocodable street number: King's Cross, London (no full postcode)
+Reflection AI / London (GB) [ai]	no geocodable street number: 2 Pancras Square, 1st Floor, London (no full postcode)
+Signal AI / London (GB) [ai]	no geocodable street number: 44 Featherstone Street, London (no full postcode)
+CAE / Oxford (GB) [aero]	no geocodable street number: London Oxford Airport (no full postcode)
+indie Semiconductor / Edinburgh (GB) [semi]	no geocodable street number: 80 Hanover Street, Edinburgh (no full postcode)
+Diraq / Cambridge (GB) [quantum]	no geocodable street number: Cryo-test facility (no full postcode)
+AVEVA / London (GB) [tech]	no geocodable street number: Cannon Street, London (no full postcode)
+Broadridge Financial Solutions / London (GB) [tech]	no geocodable street number: 12 Arthur Street (no full postcode)
+Canva / London (GB) [tech]	no geocodable street number: Hoxton Square, Shoreditch, London (no full postcode)
+Ciena / Belfast (GB) [tech]	no geocodable street number: Park House (no full postcode)
+SS&C Technologies / London (GB) [tech]	no geocodable street number: 1 Ropemaker Street (no full postcode)
+Xero / London (GB) [tech]	no geocodable street number: 7 Devonshire Square (no full postcode)
+Xero / Manchester (GB) [tech]	no geocodable street number: Landmark, St Peter's Square, 1 Oxford St (no full postcode)
+Xero / Milton Keynes (GB) [tech]	no geocodable street number: 5th Floor, 100 Avebury Boulevard (no full postcode)
+Graphcore / Bristol (GB) [ai]	no street-level match for "BS1 6BP": postcode not found 
+Parloa / London (GB) [ai]	no street-level match for "W2 1AY": postcode not found 
+Babcock International / Warrington (GB) [aero]	no street-level match for "WA3 6YD": postcode not found 
+Howmet Aerospace / Exeter (GB) [aero]	aerospace/defense site not plainly an office, left at city precision: Exeter Operations, Kestrel Way, Exeter, Devon EX2 7LG, United Kingdom
+Rheinmetall / Telford (GB) [aero]	no street-level match for "TF1 6QW": postcode not found 
+Graphcore / Bristol (GB) [semi]	no street-level match for "BS1 6BP": postcode not found 
+Quantinuum / London (GB) [quantum]	no street-level match for "SW1P 1BX": postcode not found 
+Kaseya / Reading (GB) [tech]	no street-level match for "RG2 6GB": postcode not found 
+Insilico Medicine / Hong Kong (HK) [ai]	no street-level match for "Hong Kong Science Park, Pak Shek Kok": MULTI-STOREY CAR PARK, 3 SCIENCE PARK WEST AVENUE, SHA TIN DISTRICT (score 70.0) 
+Model ML / Hong Kong (HK) [ai]	no street-level match for "Stanley St, Central, Hong Kong": STANLEY 11, 11 STANLEY STREET, CENTRAL & WESTERN DISTRICT (score 70.0) 
+SenseTime / Hong Kong (HK) [ai]	no street-level match for "Hong Kong Science Park, Shatin": HONG KONG SCIENCE MUSEUM, 2 SCIENCE MUSEUM ROAD, YAU TSIM MONG DISTRICT (score 64.29) 
+Sanken Electric / Hong Kong (HK) [semi]	no street-level match for "Suite 1026 Ocean Centre, Canton Road, Tsim Sha Tsui, Kowloon, Hong Kong": AND TSIM SHA TSUI FIRE STATION, 333 CANTON ROAD, YAU TSIM MONG DISTRICT (score 86.0) 
+Coupang / Hong Kong (HK) [tech]	no street-level match for "Wan Chai": , 99 KENNEDY ROAD, WAN CHAI DISTRICT (score 100.0) 
+Futu / Hong Kong (HK) [tech]	no street-level match for "Admiralty": , 18 HARCOURT ROAD, CENTRAL & WESTERN DISTRICT (score 75.0) 
+Qraft Technologies / Tokyo (JP) [quant]	no geocodable street number: Nihonbashi Muromachi 1-chome, Chuo-ku, Tokyo 103-0022 (romanized address; GSI needs Japanese)
+Appier / Tokyo (JP) [ai]	no geocodable street number: MORI Tower (Atago Green Hills), 40F, 2-5-1 Atago, Minato-ku, Tokyo 105-6240, Japan (romanized address; GSI needs Japanese)
+Sakana AI / Tokyo (JP) [ai]	no geocodable street number: Azabudai Hills Mori JP Tower 22F, 1-3-1 Azabudai, Minato-ku, Tokyo, 106-0041 JAPAN (romanized address; GSI needs Japanese)
+Superb AI / Tokyo (JP) [ai]	no geocodable street number: Otemachi, Tokyo (romanized address; GSI needs Japanese)
+Astroscale / Tokyo (JP) [aero]	no geocodable street number: Hulic Kinshicho Collabo Tree, 4-17-1 Kinshi, Sumida-ku, Tokyo 130-0013 (romanized address; GSI needs Japanese)
+CesiumAstro / Tokyo (JP) [aero]	no geocodable street number: Level 27, Tokyo Sankei Building, 1-7-2 Otemachi, Chiyoda-ku, Tokyo 100-0004, Japan (romanized address; GSI needs Japanese)
+IHI Aerospace / Tomioka (JP) [aero]	no street-level match for "群馬県富岡市藤木900番地": 群馬県富岡市藤木 GSI matched only to chome/town level: 群馬県富岡市藤木
+IHI Aerospace / Tokyo (JP) [aero]	no geocodable street number: Koto, Tokyo (romanized address; GSI needs Japanese)
+Interstellar Technologies / Taiki (JP) [aero]	no street-level match for "北海道広尾郡大樹町字芽武149番地7": 北海道大樹町芽武 GSI matched only to chome/town level: 北海道大樹町芽武
+ispace / Tokyo (JP) [aero]	no geocodable street number: Nihonbashi Honcho M-SQUARE 6F, 1-9-3 Nihonbashi Honcho, Chuo-ku, Tokyo 103-0023 (romanized address; GSI needs Japanese)
+Jamco / Toyonaka (JP) [aero]	no street-level match for "大阪府豊中市蛍池西町3-555": 大阪府豊中市螢池西町三丁目 GSI matched only to chome/town level: 大阪府豊中市螢池西町三丁目
+Mitsubishi Electric Space Systems / Kamakura (JP) [aero]	no geocodable street number: Kamakura Works (romanized address; GSI needs Japanese)
+Mitsubishi Heavy Industries Aircraft, Defense & Space / Tokyo (JP) [aero]	no geocodable street number: 2-3, Marunouchi 3-chome, Chiyoda-ku, Tokyo 100-8332 (romanized address; GSI needs Japanese)
+Mitsubishi Heavy Industries Aircraft, Defense & Space / Nagoya (JP) [aero]	no geocodable street number: 10, Oye-cho, Minato-ku, Nagoya, Aichi, 455-8515, Japan (romanized address; GSI needs Japanese)
+Mitsubishi Heavy Industries Aircraft, Defense & Space / Tobishima (JP) [aero]	no geocodable street number: 5, Kanaoka, Tobishima Village, Ama District, Aichi, 490-1445, Japan (romanized address; GSI needs Japanese)
+Moog / Hiratsuka (JP) [aero]	no geocodable street number: 1-8-37 Nishi-Shindo, Hiratsuka (romanized address; GSI needs Japanese)
+ShinMaywa Aircraft Division / Kobe (JP) [aero]	no geocodable street number: Konan Plant, Higashinada-ku, Kobe (romanized address; GSI needs Japanese)
+ShinMaywa Aircraft Division / Matsushige (JP) [aero]	no geocodable street number: Tokushima Plant, Matsushige, Itano District (romanized address; GSI needs Japanese)
+ShinMaywa Aircraft Division / Ono (JP) [aero]	no geocodable street number: Harima Plant, Ono (romanized address; GSI needs Japanese)
+SkyDrive / Osaka (JP) [aero]	no street-level match for "大阪府大阪市北区梅田1-3-1-800": 大阪府大阪市北区梅田一丁目３番１号 GSI matched only to chome/town level: 大阪府大阪市北区梅田一丁目３番１号
+Subaru Aerospace Company / Utsunomiya (JP) [aero]	no street-level match for "宇都宮製作所, 栃木県宇都宮市": 栃木県宇都宮市 GSI matched only to chome/town level: 栃木県宇都宮市
+ABLIC / Miyota (JP) [semi]	no geocodable street number: 4106-73 Oaza Miyota, Miyota-machi, Kitasaku-gun, Nagano 389-0293, Japan (romanized address; GSI needs Japanese)
+Advantest / Sendai (JP) [semi]	no geocodable street number: Sendai Laboratory (romanized address; GSI needs Japanese)
+Advantest / Kitakyushu (JP) [semi]	no geocodable street number: Kitakyushu R&D Center (romanized address; GSI needs Japanese)
+Aixtron / Tokyo (JP) [semi]	no geocodable street number: Shinagawa-ku, Tokyo 140-0001, Japan (romanized address; GSI needs Japanese)
+ASML / Tokyo (JP) [semi]	no geocodable street number: ASML Tokyo (Japan HQ), Gotenyama Trust Tower 4F, Kita Shinagawa 4-7-35, 140-0001 Tokyo, Japan (romanized address; GSI needs Japanese)
+Disco Corporation / Tokyo (JP) [semi]	no geocodable street number: Omori-Kita, Ota-ku, Tokyo (romanized address; GSI needs Japanese)
+EdgeCortix / Kawasaki (JP) [semi]	no geocodable street number: KDX Musashi Kosugi Bldg 10F, 3-1200, hin-Maruko Higashi, Nakahara-ku, Kawasaki-shi, Kanagawa 211-0004 (romanized address; GSI needs Japanese)
+Fujimi Incorporated / Inazawa (JP) [semi]	no geocodable street number: 1-1 Ichisukekodo, Nishijima-cho, Inazawa, Aichi 492-8329, Japan (romanized address; GSI needs Japanese)
+Fujimi Incorporated / Kakamigahara (JP) [semi]	no geocodable street number: 1-22 Techno Plaza, Kakamigahara, Gifu 509-0109, Japan (romanized address; GSI needs Japanese)
+Fuso Chemical / Osaka (JP) [semi]	no geocodable street number: Nippon Life Yodoyabashi Bldg 16F, 3-5-29 Kitahama, Chuo-ku, Osaka 541-0041 (romanized address; GSI needs Japanese)
+Fuso Chemical / Kamisu (JP) [semi]	no geocodable street number: 20 Higashiwada, Kamisu, Ibaraki 314-0102 (romanized address; GSI needs Japanese)
+Global Unichip / Yokohama (JP) [semi]	no geocodable street number: 12th Floor, Minato Mirai Center Building, 3-6-1 Minato Mirai, Nishi-ku, Yokohama-shi, Kanagawa 220-0012 (romanized address; GSI needs Japanese)
+Ibiden / Tokyo (JP) [semi]	no geocodable street number: 29F, Marunouchi Bldg. (romanized address; GSI needs Japanese)
+Imagination Technologies / Tokyo (JP) [semi]	no geocodable street number: AIOS Gotanda Annex Bldg 3F, 1-7-11 Higashi Gotanda, Shinagawa-ku, Tokyo 141-0022 (romanized address; GSI needs Japanese)
+Japan Electronic Materials / Kikuchi (JP) [semi]	no street-level match for "熊本県菊池市七城町蘇崎1396番5 (Kumamoto works)": 熊本県菊池市七城町蘇崎 GSI matched only to chome/town level: 熊本県菊池市七城町蘇崎
+JSR / Yokkaichi (JP) [semi]	no geocodable street number: Yokkaichi Plant and Laboratories, 510-8552 (romanized address; GSI needs Japanese)
+King Yuan Electronics / Fukuoka (JP) [semi]	no geocodable street number: 2-3-8 Momochihama, Sawara-ku, Fukuoka 814-0001 (romanized address; GSI needs Japanese)
+Kioxia / Yokkaichi (JP) [semi]	no geocodable street number: Yokkaichi Plant, 800 Yamanoisshiki-cho, Yokkaichi-shi, Mie 512-8550 (romanized address; GSI needs Japanese)
+Kioxia / Yokohama (JP) [semi]	no geocodable street number: Yokohama Technology Campus, 2-5-1 Kasama, Sakae-ku, Yokohama-shi, Kanagawa 247-8585, Japan (romanized address; GSI needs Japanese)
+Kioxia / Kawasaki (JP) [semi]	no geocodable street number: Komukai Suboffice of Yokohama Technology Campus, 1 Komukai-toshiba-cho, Saiwai-ku, Kawasaki-shi, Kanagawa 212-8581, Japan (romanized address; GSI needs Japanese)
+Kokusai Electric / Toyama (JP) [semi]	no geocodable street number: Toyama site, 939-2393 (romanized address; GSI needs Japanese)
+Kokusai Electric / Tonami (JP) [semi]	no geocodable street number: Tonami site, 939-1311 (romanized address; GSI needs Japanese)
+MediaTek / Tokyo (JP) [semi]	no geocodable street number: Higashi Gotanda, Shinagawa-ku, Tokyo 141-0022 (romanized address; GSI needs Japanese)
+Micron Technology / Hiroshima (JP) [semi]	no geocodable street number: 7-10 Yoshikawakogyodanchi, Higashihiroshima-shi, Hiroshima 739-0198 (romanized address; GSI needs Japanese)
+Micronics Japan / Hirakawa (JP) [semi]	no geocodable street number: 571-2 Machii Minamita, Hirakawa-shi, Aomori 036-0114, Japan (romanized address; GSI needs Japanese)
+Micronics Japan / Oita (JP) [semi]	no geocodable street number: 2-5-1 Takae-Nishi, Oita-shi, Oita 870-1117, Japan (romanized address; GSI needs Japanese)
+Mimasu Semiconductor Industry / Takasaki (JP) [semi]	no geocodable street number: 2174-1 Hotoda-machi, Takasaki, Gunma, Japan (romanized address; GSI needs Japanese)
+MIRISE Technologies / Toyota (JP) [semi]	no geocodable street number: 543 Kirigahora, Nishihirose-cho, Toyota, Aichi (romanized address; GSI needs Japanese)
+Nisshinbo Micro Devices / Fujimino (JP) [semi]	no geocodable street number: 2-1-1 Fukuoka, Fujimino City, Saitama 356-8510, Japan (romanized address; GSI needs Japanese)
+Nisshinbo Micro Devices / Kato (JP) [semi]	no geocodable street number: 30-1 Saho, Kato City, Hyogo 673-1447, Japan (romanized address; GSI needs Japanese)
+Nisshinbo Micro Devices / Ikeda (JP) [semi]	no geocodable street number: 13-1 Himemuro-cho, Ikeda City, Osaka 563-8501, Japan (romanized address; GSI needs Japanese)
+Nisshinbo Micro Devices / Yoshinogari (JP) [semi]	no geocodable street number: 950 Tateno, Yoshinogari-cho, Kanzaki-gun, Saga 842-0032, Japan (romanized address; GSI needs Japanese)
+Nisshinbo Micro Devices / Sasebo (JP) [semi]	no geocodable street number: Miuracho Alpha Bldg. No.302, 2-1 Miura-cho, Sasebo City, Nagasaki 857-0863, Japan (romanized address; GSI needs Japanese)
+Nisshinbo Micro Devices / Fukuoka (JP) [semi]	no geocodable street number: 1-1-2 Imajuku-higashi, Nishi-ku, Fukuoka City, Fukuoka 819-0161, Japan (romanized address; GSI needs Japanese)
+PANJIT International / Musashino (JP) [semi]	no geocodable street number: KS Building 6F, 1-31-11 Kichijoji Honcho, Musashino-shi, Tokyo 180-0004 (romanized address; GSI needs Japanese)
+PANJIT International / Kyoto (JP) [semi]	no geocodable street number: Sala Mercurio A205, 43 Higashikujo Shimotonoda-cho, Minami-ku, Kyoto 601-8047 (romanized address; GSI needs Japanese)
+Phison / Kawasaki (JP) [semi]	no geocodable street number: Phison Electronics Japan, Meiji Yasuda Life Kawasaki Building 5F, 6 Miyamoto-cho, Kawasaki-ku, Kawasaki (romanized address; GSI needs Japanese)
+Resonac / Osaka (JP) [semi]	no geocodable street number: J.NODE SHIN-OSAKA II 9F, 4-5-41 Miyahara, Yodogawa-ku, Osaka 532-0003, Japan (romanized address; GSI needs Japanese)
+Resonac / Nagoya (JP) [semi]	no geocodable street number: Meieki Daia Meitetsu Bldg. 12F, 1-17 Meieki 1-chome, Nishi-ku, Nagoya 451-0045, Japan (romanized address; GSI needs Japanese)
+Resonac / Kawasaki (JP) [semi]	no geocodable street number: Muza Kawasaki Central Tower 23F, 1310 Omiya-cho, Saiwai-ku, Kawasaki, Kanagawa, Japan (romanized address; GSI needs Japanese)
+Resonac / Chikusei (JP) [semi]	no geocodable street number: 1500 Ogawa, Chikusei-shi, Ibaraki 308-8521, Japan (romanized address; GSI needs Japanese)
+Resonac / Hitachi (JP) [semi]	no geocodable street number: 4-13-1 Higashi-cho, Hitachi-shi, Ibaraki 317-8555, Japan (romanized address; GSI needs Japanese)
+Resonac / Oyama (JP) [semi]	no geocodable street number: 480 Inuzuka, Oyama-shi, Tochigi 323-8678, Japan (romanized address; GSI needs Japanese)
+Resonac / Ichihara (JP) [semi]	no geocodable street number: 14 Goiminamikaigan, Ichihara-shi, Chiba 290-8567, Japan (romanized address; GSI needs Japanese)
+Rohm / Otsu (JP) [semi]	no geocodable street number: ROHM Shiga Plant, 2-8-1 Seiran, Otsu, Shiga 520-0833 (romanized address; GSI needs Japanese)
+Rohm / Hamamatsu (JP) [semi]	no geocodable street number: ROHM Device Manufacturing Hamamatsu Factory, 10 Sanwa-cho, Chuo-ku, Hamamatsu 435-0038 (romanized address; GSI needs Japanese)
+Rohm / Kasaoka (JP) [semi]	no geocodable street number: ROHM Device Manufacturing Kasaoka Factory, 55 Tomioka, Kasaoka, Okayama 714-0092 (romanized address; GSI needs Japanese)
+Rohm / Chikugo (JP) [semi]	no geocodable street number: ROHM Device Manufacturing Chikugo Factory, 883 Kamikitazima, Chikugo, Fukuoka 833-0033 (romanized address; GSI needs Japanese)
+Rohm / Miyazaki (JP) [semi]	no geocodable street number: LAPIS Semiconductor Miyazaki Plant, 727 Kihara, Kiyotake-cho, Miyazaki 889-1695 (romanized address; GSI needs Japanese)
+Rohm / Kameoka (JP) [semi]	no geocodable street number: ROHM Mechatech, 3-6-1 Tsuchida, Ooicho, Kameoka, Kyoto 612-0011 (romanized address; GSI needs Japanese)
+Rorze / Koshi (JP) [semi]	no geocodable street number: Kyushu Plant, 1-16 Fukuhara, Koshi, Kumamoto 861-1116 (romanized address; GSI needs Japanese)
+Rorze / Tsukuba (JP) [semi]	no geocodable street number: Rorze Lifescience, 430-1 Kamiyokoba, Tsukuba, Ibaraki 305-0854 (romanized address; GSI needs Japanese)
+Rorze / Hino (JP) [semi]	no geocodable street number: Rorze IAS, 2-2-1 Hino-honmachi, Hino, Tokyo 191-0011 (romanized address; GSI needs Japanese)
+RS Technologies / Ōsaki (JP) [semi]	no street-level match for "宮城県大崎市三本木音無字山崎26-2 (Sanbongi plant)": 宮城県大崎市三本木音無 GSI matched only to chome/town level: 宮城県大崎市三本木音無
+RS Technologies / Kurihara (JP) [semi]	no street-level match for "宮城県栗原市若柳武鎗字花水前1番地1 (DG Technologies Kurihara plant)": 宮城県栗原市若柳武鎗 GSI matched only to chome/town level: 宮城県栗原市若柳武鎗
+Samco / Kyoto (JP) [semi]	no geocodable street number: 36 Waraya-cho, Takeda, Fushimi-ku, Kyoto 612-8443, Japan (romanized address; GSI needs Japanese)
+Sandisk / Yokkaichi (JP) [semi]	no geocodable street number: Yokkaichi Plant, 800 Yamanoisshiki-cho, Yokkaichi-shi, Mie 512-8550 (romanized address; GSI needs Japanese)
+Sandisk / Fujisawa (JP) [semi]	no geocodable street number: 1 Kirihara-cho, Fujisawa, Kanagawa 252-0888 (romanized address; GSI needs Japanese)
+Sandisk / Kitakami (JP) [semi]	no geocodable street number: Kitakami Plant, 5-29 Kita Kogyo Danchi, Kitakami, Iwate 024-8555 (romanized address; GSI needs Japanese)
+Sandisk / Yokohama (JP) [semi]	no geocodable street number: Ofuna, 2-5-1 Kasama, Sakae-ku, Yokohama 247-8585 (romanized address; GSI needs Japanese)
+Screen Holdings / Kumiyama (JP) [semi]	no geocodable street number: Kumiyama site, 304-1 Sayama Shinkaichi, Kumiyama-cho, Kuse-gun, Kyoto 613-0034 (romanized address; GSI needs Japanese)
+Screen Holdings / Yasu (JP) [semi]	no geocodable street number: Yasu site, 2426-1 Mikami, Yasu, Shiga 520-2323 (romanized address; GSI needs Japanese)
+Screen Holdings / Hikone (JP) [semi]	no geocodable street number: Hikone site, 480-1 Takamiya-cho, Hikone, Shiga 522-0292 (romanized address; GSI needs Japanese)
+Screen Holdings / Taga (JP) [semi]	no geocodable street number: Taga site, 976-5 Shide Suwa, Taga-cho, Inukami-gun, Shiga 522-0314 (romanized address; GSI needs Japanese)
+Screen Holdings / Takaoka (JP) [semi]	no geocodable street number: Takaoka site, 933-0947 (romanized address; GSI needs Japanese)
+Screen Holdings / Tokyo (JP) [semi]	no geocodable street number: Monzen-nakacho site, 135-0044 (romanized address; GSI needs Japanese)
+Shibaura Mechatronics / Ebina (JP) [semi]	no geocodable street number: 5-14-1 Higashi-Kashiwagaya, Ebina, Kanagawa 243-0401 (Sagamino works) (romanized address; GSI needs Japanese)
+Shin-Etsu Chemical / Joetsu (JP) [semi]	no geocodable street number: 28-1 Nishifukushima, Kubiki-ku, Joetsu-shi, Niigata 942-8601, Japan (romanized address; GSI needs Japanese)
+Shin-Etsu Chemical / Echizen (JP) [semi]	no geocodable street number: 1-5 Kitago 2-chome, Echizen-shi, Fukui 915-8515, Japan (romanized address; GSI needs Japanese)
+Shin-Etsu Chemical / Annaka (JP) [semi]	no geocodable street number: 13-1 Isobe 2-chome, Annaka-shi, Gunma 379-0195, Japan (romanized address; GSI needs Japanese)
+Shin-Etsu Chemical / Kamisu (JP) [semi]	no geocodable street number: 1 Towada, Kamisu-shi, Ibaraki 314-0102, Japan (romanized address; GSI needs Japanese)
+Shin-Etsu Chemical / Osaka (JP) [semi]	no geocodable street number: 11-4 Edobori 1-chome, Nishi-ku, Osaka-shi, Osaka 550-0002, Japan (romanized address; GSI needs Japanese)
+Shin-Etsu Chemical / Nagoya (JP) [semi]	no geocodable street number: 5-28 Meieki 4-chome, Nakamura-ku, Nagoya-shi, Aichi 450-0002, Japan (romanized address; GSI needs Japanese)
+Shin-Etsu Chemical / Fukuoka (JP) [semi]	no geocodable street number: 12-20 Tenjin 1-chome, Chuo-ku, Fukuoka-shi, Fukuoka 810-0001, Japan (romanized address; GSI needs Japanese)
+Shindengen Electric Manufacturing / Asaka (JP) [semi]	no geocodable street number: 3-14-1 Saiwai-cho, Asaka City, Saitama 351-8503, Japan (romanized address; GSI needs Japanese)
+Shindengen Electric Manufacturing / Osaka (JP) [semi]	no geocodable street number: Minami Senba Heart Bldg., 2-3-2 Minami-Senba, Chuo-ku, Osaka 542-0081, Japan (romanized address; GSI needs Japanese)
+Shindengen Electric Manufacturing / Hamamatsu (JP) [semi]	no geocodable street number: 110-5 Itaya-cho, Chuo-ku, Hamamatsu, Shizuoka 430-0928, Japan (romanized address; GSI needs Japanese)
+Shindengen Electric Manufacturing / Utsunomiya (JP) [semi]	no geocodable street number: Flora Bldg., 1-9-15 Higashi Shukugo, Utsunomiya, Tochigi 321-0953, Japan (romanized address; GSI needs Japanese)
+Shinko Electric Industries / Nakano (JP) [semi]	no geocodable street number: Takaoka Plant (romanized address; GSI needs Japanese)
+Silvaco / Yokohama (JP) [semi]	no geocodable street number: Yokohama Landmark Tower 36F 2-2-1 Minatomirai, Nishi-ku, Yokohama-shi, Kanagawa 220-8136 (romanized address; GSI needs Japanese)
+SiTime / Tokyo (JP) [semi]	no geocodable street number: Nissin Building 3F, 1-8-27 Konan, Tokyo 108-0075, Japan (romanized address; GSI needs Japanese)
+Socionext / Kyoto (JP) [semi]	no geocodable street number: KRP Bldg.#10, 91 Chudoji Awata-cho, Shimogyo-ku, Kyoto 600-8815, Japan (romanized address; GSI needs Japanese)
+Socionext / Kawasaki (JP) [semi]	no geocodable street number: R&D Business Park Building D 10F, Kanagawa Science Park, 3-2-1 Sakado, Takatsu-ku, Kawasaki, Kanagawa 213-0012, Japan (romanized address; GSI needs Japanese)
+Socionext / Sendai (JP) [semi]	no geocodable street number: AER Bldg., 1-3-1 Chuo, Aoba-ku, Sendai, Miyagi 980-6114, Japan (romanized address; GSI needs Japanese)
+Sony Semiconductor Solutions / Atsugi (JP) [semi]	no geocodable street number: 4-14-1 Asahi-cho, Atsugi, Kanagawa (Sony Atsugi Technology Center) (romanized address; GSI needs Japanese)
+Stella Chemifa / Sakai (JP) [semi]	no geocodable street number: Sanbo Plant, Sakai-ku, Sakai, Osaka (romanized address; GSI needs Japanese)
+Stella Chemifa / Izumiotsu (JP) [semi]	no geocodable street number: Izumi Plant (romanized address; GSI needs Japanese)
+Stella Chemifa / Kitakyushu (JP) [semi]	no geocodable street number: Kitakyushu Plant, Yahatanishi-ku, Kitakyushu (romanized address; GSI needs Japanese)
+Stella Chemifa / Tokyo (JP) [semi]	no geocodable street number: 100-0005 (romanized address; GSI needs Japanese)
+SUMCO / Omura (JP) [semi]	no geocodable street number: SUMCO TECHXIV head office and Nagasaki plants, 1324-2 Masuragahara-machi, Omura, Nagasaki 856-8555 (romanized address; GSI needs Japanese)
+SUMCO / Miyazaki (JP) [semi]	no geocodable street number: SUMCO TECHXIV Miyazaki Plant, 1112 Kihara, Kiyotake-cho, Miyazaki 889-1693 (romanized address; GSI needs Japanese)
+SUMCO / Yokkaichi (JP) [semi]	no geocodable street number: High Purity Silicon, 5 Mita-cho, Yokkaichi, Mie 510-0841 (romanized address; GSI needs Japanese)
+SUMCO / Noda (JP) [semi]	no geocodable street number: SUMCO Technology, 314 Nishisangao, Noda, Chiba 278-0015 (romanized address; GSI needs Japanese)
+SUMCO / Imari (JP) [semi]	no geocodable street number: SUMCO Support, 826-1 Nagahama, Higashiyamashiro-cho, Imari, Saga 849-4271 (romanized address; GSI needs Japanese)
+Tazmo / Ibara (JP) [semi]	no geocodable street number: 6186 Kinoko-cho, Ibara-shi, Okayama 715-0004, Japan (romanized address; GSI needs Japanese)
+Tazmo / Tokyo (JP) [semi]	no geocodable street number: Ichigo Takadanobaba Bldg 5F, 29-8 Takadanobaba 1-chome, Shinjuku-ku, Tokyo 169-0075, Japan (romanized address; GSI needs Japanese)
+Tazmo / Yokkaichi (JP) [semi]	no geocodable street number: 3-16-803 Kunoshirocho, Yokkaichi, Mie 510-0072, Japan (romanized address; GSI needs Japanese)
+Tazmo / Kitakami (JP) [semi]	no geocodable street number: 3-11-30 Odori, Kitakami, Iwate 024-0061, Japan (romanized address; GSI needs Japanese)
+Tazmo / Sagamihara (JP) [semi]	no geocodable street number: 2-1-23 Kyowa, Chuo-ku, Sagamihara, Kanagawa 252-0234, Japan (romanized address; GSI needs Japanese)
+Tazmo / Izumo (JP) [semi]	no geocodable street number: 516-52 Nagahama-cho, Izumo, Shimane 693-0043, Japan (romanized address; GSI needs Japanese)
+TESEC / Minowa (JP) [semi]	no geocodable street number: Ina site, 16346 Nakaminowa, Minowa-machi, Kamiina-gun, Nagano (romanized address; GSI needs Japanese)
+Tokyo Electron / Nirasaki (JP) [semi]	no geocodable street number: Tokyo Electron Technology Solutions (romanized address; GSI needs Japanese)
+Tokyo Electron / Oshu (JP) [semi]	no geocodable street number: Tokyo Electron Technology Solutions (romanized address; GSI needs Japanese)
+Tokyo Electron / Fuchu (JP) [semi]	no geocodable street number: Tokyo Electron Technology Solutions (romanized address; GSI needs Japanese)
+Tokyo Electron / Koshi (JP) [semi]	no geocodable street number: Tokyo Electron Kyushu (romanized address; GSI needs Japanese)
+Tokyo Electron / Taiwa (JP) [semi]	no geocodable street number: Tokyo Electron Miyagi; Miyagi Technology Innovation Center (romanized address; GSI needs Japanese)
+Tokyo Electron / Sapporo (JP) [semi]	no geocodable street number: TEL Digital Design Square (romanized address; GSI needs Japanese)
+Tokyo Ohka Kogyo / Samukawa (JP) [semi]	no geocodable street number: 1590 Tabata, Samukawa-machi, Koza-gun, Kanagawa 253-0114, Japan (romanized address; GSI needs Japanese)
+Tokyo Ohka Kogyo / Koriyama (JP) [semi]	no geocodable street number: 1-23 Machiikedai, Koriyama City, Fukushima 963-0215, Japan (romanized address; GSI needs Japanese)
+Tokyo Ohka Kogyo / Utsunomiya (JP) [semi]	no geocodable street number: 21-5 Kiyohara Kogyo Danchi, Utsunomiya City, Tochigi 321-3231, Japan (romanized address; GSI needs Japanese)
+Tokyo Ohka Kogyo / Gotemba (JP) [semi]	no geocodable street number: 1-1 Komakado, Gotemba City, Shizuoka 412-0038, Japan (romanized address; GSI needs Japanese)
+Tokyo Ohka Kogyo / Aso (JP) [semi]	no geocodable street number: 4454-1 Miyaji, Ichinomiya-machi, Aso City, Kumamoto 869-2612, Japan (romanized address; GSI needs Japanese)
+Toyo Tanso / Osaka (JP) [semi]	no geocodable street number: Osaka Umeda Twin Towers South 16F, 1-13-1 Umeda, Kita-ku, Osaka 530-0001 (romanized address; GSI needs Japanese)
+TSMC / Kikuyo (JP) [semi]	no geocodable street number: Japan Advanced Semiconductor Manufacturing, Inc., 4106-1 Haramizu, Kikuyo-machi, Kikuchi-gun, Kumamoto 869-1102, Japan (romanized address; GSI needs Japanese)
+TSMC / Yokohama (JP) [semi]	no geocodable street number: TSMC Japan Limited, 21F Queen's Tower C, 2-3-5 Minatomirai, Nishi-ku, Yokohama 220-6221, Japan (romanized address; GSI needs Japanese)
+Ulvac / Susono (JP) [semi]	no geocodable street number: 1220-14 Suyama, Susono, Shizuoka 410-1231, Japan (romanized address; GSI needs Japanese)
+Ulvac / Tomisato (JP) [semi]	no geocodable street number: 10-1 Misawa, Tomisato, Chiba 286-0225, Japan (romanized address; GSI needs Japanese)
+Ulvac / Sanmu (JP) [semi]	no geocodable street number: 516 Yokota, Sammu, Chiba 289-1297, Japan (romanized address; GSI needs Japanese)
+Ulvac / Hachinohe (JP) [semi]	no geocodable street number: 6-1-16 North-Interchange Industrial Park, Hachinohe, Aomori 039-2245, Japan (romanized address; GSI needs Japanese)
+Ulvac / Kirishima (JP) [semi]	no geocodable street number: 3313-1 Kamino, Yokogawa-chou, Kirishima, Kagoshima 899-6301, Japan (romanized address; GSI needs Japanese)
+Ulvac / Kikuchi (JP) [semi]	no geocodable street number: 100-31 Yohitomi, Shisui-Machi, Kikuchi, Kumamoto 861-1201, Japan (romanized address; GSI needs Japanese)
+UTAC / Kyoto (JP) [semi]	no geocodable street number: Utac Japan Co., Ltd., #422, 4F, Building 6, KRP, 93 Chudoji Awata-cho, Shimogyo-ku, Kyoto 600-8815, Japan (romanized address; GSI needs Japanese)
+VeriSilicon / Tokyo (JP) [semi]	no geocodable street number: 35th Floor, Shinjuku Center Building, 1-25-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo 163-0635 (romanized address; GSI needs Japanese)
+Wafer Works / Yokohama (JP) [semi]	no geocodable street number: Epic Tower Shin Yokohama 9F, 3-2-3 Shinyokohama, Kohoku-ku, Yokohama, Kanagawa 222-0033 (romanized address; GSI needs Japanese)
+Classiq / Tokyo (JP) [quantum]	no geocodable street number: Shin Marunouchi Building, 9th floor, Tokyo (romanized address; GSI needs Japanese)
+Quantum Brilliance / Tokyo (JP) [quantum]	no geocodable street number: Toranomon Hills Business Tower, 15th floor (romanized address; GSI needs Japanese)
+QuEra Computing / Tsukuba (JP) [quantum]	no geocodable street number: AIST Tsukuba Central 2, 2-11A 3F, 1-1-1 Umezono, Tsukuba (romanized address; GSI needs Japanese)
+QuEra Computing / Tokyo (JP) [quantum]	no geocodable street number: QuEra Computing Japan Inc., Nihombashi (romanized address; GSI needs Japanese)
+Toshiba Quantum Technology / Kawasaki (JP) [quantum]	no geocodable street number: 72-34 Horikawa-cho, Saiwai-ku, Kawasaki-shi, Kanagawa 212-8585 (romanized address; GSI needs Japanese)
+Atlassian / Yokohama (JP) [tech]	no geocodable street number: 14F Yokohama Landmark Tower, 2-2-1 Minatomirai (romanized address; GSI needs Japanese)
+Bentley Systems / Tokyo (JP) [tech]	no geocodable street number: 7F BIZCORE Iidabashi, 2-7-3 Iidabashi, Chiyoda-ku, Tokyo 102-0072 (romanized address; GSI needs Japanese)
+Capcom / Osaka (JP) [tech]	no geocodable street number: Uchihiranomachi, Chūō-ku (romanized address; GSI needs Japanese)
+Casio / Tokyo (JP) [tech]	no geocodable street number: 6-2, Hon-machi 1-chome, Shibuya-ku, Tokyo 151-8543 (romanized address; GSI needs Japanese)
+Contentsquare / Tokyo (JP) [tech]	no geocodable street number: Marunouchi Kitaguchi Building 9F, 1-6-5 Marunouchi, Chiyoda-ku, Tokyo 100-0005 (romanized address; GSI needs Japanese)
+CyberAgent / Tokyo (JP) [tech]	no geocodable street number: Abema Towers, Udagawachō, Shibuya (romanized address; GSI needs Japanese)
+Dayforce / Tokyo (JP) [tech]	no geocodable street number: 7F, 1 Chome-6-2 Kojimachi, Chiyoda City, Tokyo (romanized address; GSI needs Japanese)
+Ericsson / Tokyo (JP) [tech]	no geocodable street number: Shiodome Building, 1-2-20 Kaigan, Minato City, Tokyo (romanized address; GSI needs Japanese)
+Fanatics / Tokyo (JP) [tech]	no geocodable street number: 1-3-1 Azabudai, Minato-ku, Tokyo (romanized address; GSI needs Japanese)
+Genesys / Tokyo (JP) [tech]	no geocodable street number: Kamiyacho Trust Tower 23F, 4-1-1 Toranomon, Minato-ku, Tokyo 105-6923 (romanized address; GSI needs Japanese)
+Hikvision / Tokyo (JP) [tech]	no geocodable street number: 4F, 3-8-1 Konan, Minato-ku, Tokyo 108-0075 (romanized address; GSI needs Japanese)
+Infor / Tokyo (JP) [tech]	no geocodable street number: Takarazuka Bldg 16th Flr, 1-1-3 Yurakucho, Chiyoda-ku, Tokyo 100-0006 (romanized address; GSI needs Japanese)
+Konami / Tokyo (JP) [tech]	no geocodable street number: Ginza, Chūō (romanized address; GSI needs Japanese)
+Konami / Zama (JP) [tech]	no geocodable street number: 5-1-1 Higashihara, Zama-shi (Tokyo Technical Center) (romanized address; GSI needs Japanese)
+Konami / Ichinomiya (JP) [tech]	no geocodable street number: 1 Ikejiri, Takata, Ichinomiya-shi (Ichinomiya Office) (romanized address; GSI needs Japanese)
+Nexon / Tokyo (JP) [tech]	no geocodable street number: Minato-ku (romanized address; GSI needs Japanese)
+Nintendo / Kyoto (JP) [tech]	no geocodable street number: 11-1 Kamitoba Hokodatecho, Minami-ku (romanized address; GSI needs Japanese)
+Nutanix / Tokyo (JP) [tech]	no geocodable street number: Building 15FL, 1-chome 4-1, Marunouchi, Chiyoda-ku, Tokyo (romanized address; GSI needs Japanese)
+OBIC / Osaka (JP) [tech]	no geocodable street number: 4-2-3 Hiranomachi, Chuo-ku, Osaka (OBIC Midosuji Building) (romanized address; GSI needs Japanese)
+OBIC / Yokohama (JP) [tech]	no geocodable street number: 1-4-1 Kitasaiwai, Nishi-ku, Yokohama (romanized address; GSI needs Japanese)
+OBIC / Nagoya (JP) [tech]	no geocodable street number: 3-28-12 Meieki, Nakamura-ku, Nagoya (Dai Nagoya Building) (romanized address; GSI needs Japanese)
+OBIC / Kyoto (JP) [tech]	no geocodable street number: Shijo-dori Karasuma, Shimogyo-ku, Kyoto (Kyoto Dia Building) (romanized address; GSI needs Japanese)
+OBIC / Fukuoka (JP) [tech]	no geocodable street number: 1-2-5 Hakataekimae, Hakata-ku, Fukuoka (romanized address; GSI needs Japanese)
+OBIC / Saitama (JP) [tech]	no geocodable street number: 1-7-5 Sakuragicho, Omiya-ku, Saitama (Sonic City Building) (romanized address; GSI needs Japanese)
+OBIC / Matsumoto (JP) [tech]	no geocodable street number: 1-17-18 Chuo, Matsumoto, Nagano (romanized address; GSI needs Japanese)
+Okta / Tokyo (JP) [tech]	no geocodable street number: Hikarie 30F, 2-21-1 Shibuya, Shibuya-ku, Tokyo 150-8510, Japan (romanized address; GSI needs Japanese)
+Rakuten Group / Tokyo (JP) [tech]	no geocodable street number: Rakuten Crimson House, 1-14-1 Tamagawa, Setagaya-ku, Tokyo 158-0094 (romanized address; GSI needs Japanese)
+Sega Sammy Holdings / Tokyo (JP) [tech]	no geocodable street number: Sumitomo Fudosan Osaki Garden Tower, 1-1-1 Nishi-Shinagawa, Shinagawa-ku, Tokyo 140-0033 (romanized address; GSI needs Japanese)
+Sharp / Osaka (JP) [tech]	no geocodable street number: 2-1-25 Kyutaromachi, Chuo-ku, Osaka 541-8522 (romanized address; GSI needs Japanese)
+Sharp / Chiba (JP) [tech]	no geocodable street number: Sharp Makuhari Building, 1-9-2 Nakase, Mihama-ku, Chiba 261-8520 (romanized address; GSI needs Japanese)
+Sharp / Tokyo (JP) [tech]	no geocodable street number: Seavans South Building, 1-2-3 Shibaura, Minato-ku, Tokyo 105-0023 (also Toyosu, Koto-ku) (romanized address; GSI needs Japanese)
+Sharp / Kashiwa (JP) [tech]	no geocodable street number: 273-1 Kashiwa, Kashiwa City, Chiba 277-0005 (romanized address; GSI needs Japanese)
+Sharp / Oi (JP) [tech]	no geocodable street number: 686-1 Nishioi, Oi-machi, Ashigarakami-gun, Kanagawa 258-8533 (romanized address; GSI needs Japanese)
+Sharp / Hakusan (JP) [tech]	no geocodable street number: 2480-1 Takematsu-machi, Hakusan City, Ishikawa 924-0021 (romanized address; GSI needs Japanese)
+Sharp / Taki (JP) [tech]	no geocodable street number: 1177-1 Gosana, Taki-cho, Taki-gun, Mie 519-2192 (romanized address; GSI needs Japanese)
+Sharp / Kameyama (JP) [tech]	no geocodable street number: 464 Kohgawa, Shiraki-cho, Kameyama City, Mie 519-0198 (romanized address; GSI needs Japanese)
+Sharp / Tenri (JP) [tech]	no geocodable street number: 2613-1 Ichinomoto-cho, Tenri City, Nara 632-8567 (romanized address; GSI needs Japanese)
+Sharp / Yamatokoriyama (JP) [tech]	no geocodable street number: 492 Minosho-cho, Yamato-Koriyama City, Nara 639-1186 (romanized address; GSI needs Japanese)
+Sharp / Yao (JP) [tech]	no geocodable street number: 3-1-72 Kita-Kamei-cho, Yao City, Osaka 581-8585 (romanized address; GSI needs Japanese)
+Sharp / Higashihiroshima (JP) [tech]	no geocodable street number: 2-13-1 Hachihonmatsu-Iida, Higashi-Hiroshima City, Hiroshima 739-0192 (romanized address; GSI needs Japanese)
+Sony Group / Tokyo (JP) [tech]	no geocodable street number: Sony City, Kōnan, Minato (romanized address; GSI needs Japanese)
+The Trade Desk / Tokyo (JP) [tech]	no geocodable street number: Ginza Six 6-10-1 Ginza, Chuo-ku, Tokyo 104-0061 Japan (romanized address; GSI needs Japanese)
+Veeva Systems / Tokyo (JP) [tech]	no geocodable street number: Ebisu Business Tower 5F, Ebisu 1-19-19, Shibuya Ku, Tokyo, 150-0013, Japan (romanized address; GSI needs Japanese)
+WiseTech Global / Kobe (JP) [tech]	no geocodable street number: Fukken Kaikan Building, 5-1-21 Kitanagasadori, Chuo-ku, Kobe 650-0012 (romanized address; GSI needs Japanese)
+Workday / Tokyo (JP) [tech]	no geocodable street number: 28F Roppongi Hills Mori Tower, 6-10-1 Roppongi, Minato-ku, Tokyo 106-6128 (romanized address; GSI needs Japanese)
+Zoho / Yokohama (JP) [tech]	no geocodable street number: Minato-Mirai-Center building 13F, 3-6-1 Minatomirai (romanized address; GSI needs Japanese)
+Zscaler / Tokyo (JP) [tech]	no geocodable street number: Level14, JP Tower, 2-7-2, Marunouchi, Chiyoda-ku, Tokyo 100-7014, Japan (romanized address; GSI needs Japanese)
+Agility Robotics / Salem (US) [ai]	no street-level match for "4698 Truax Drive SE, Salem, OR 97317": No_Match 
+C3.ai / Huntsville (US) [ai]	no street-level match for "4100 Market Street, Huntsville, AL 35808": No_Match 
+Carbon Robotics / Richland (US) [ai]	no street-level match for "2570 Schaeffer Way, Richland, WA ": No_Match 
+Cradle / Cambridge (US) [ai]	Census matched a different street: "1 Broadway, Cambridge, MA " -> 1 BROADWAY CT, CAMBRIDGE, MA, 02138
+d-Matrix / Santa Clara (US) [ai]	no street-level match for "5201 Great America Parkway, Santa Clara, CA 95054": No_Match 
+Forterra / Clarksburg (US) [ai]	no street-level match for "22521 Gateway Center Drive, Clarksburg, MD 20871": No_Match 
+FuriosaAI / Santa Clara (US) [ai]	no street-level match for "5201 Great America Parkway, Santa Clara, CA 95054": No_Match 
+Humanoid / Cambridge (US) [ai]	Census matched a different street: "1 Broadway, Cambridge, MA 02142" -> 1 BROADWAY CT, CAMBRIDGE, MA, 02138
+Kodiak AI / Lancaster (US) [ai]	no street-level match for "3901 Corporate Drive, Lancaster, TX ": No_Match 
+Kodiak AI / Odessa (US) [ai]	no street-level match for "16530 W. Basin Street, Odessa, TX 79763": No_Match 
+Luminance / Dallas (US) [ai]	no street-level match for "3090 Nowitzki Way, Dallas, TX 75219": No_Match 
+MatX / Mountain View (US) [ai]	no street-level match for "490 E. Middlefield Road, Mountain View, CA 94043": No_Match 
+Tenstorrent / Santa Clara (US) [ai]	no street-level match for "2600 Great America Way, Santa Clara, CA 95054": No_Match 
+Air / Pittsburgh (US) [aero]	Census match has a different ZIP (15222 vs 15215), left for a human: 116 15TH ST, PITTSBURGH, PA, 15215
+Albany Engineered Composites / Rochester (US) [aero]	aerospace/defense site not plainly an office, left at city precision: 325 Corporate Drive, Rochester, NH 03801
+AST SpaceMobile / Midland (US) [aero]	no street-level match for "2901 Enterprise Lane, Midland, TX 79706": No_Match 
+Astra / Alameda (US) [aero]	no street-level match for "1900 Skyhawk Street, Alameda, CA 94501": No_Match 
+Axiom Space / Houston (US) [aero]	aerospace/defense site not plainly an office, left at city precision: 600 Gemini St, Houston, TX 77058
+Boeing / Arlington (US) [aero]	no street-level match for "929 Long Bridge Drive, Arlington, VA ": No_Match 
+BWX Technologies / Barberton (US) [aero]	no street-level match for "24703 Euclid Ave., Barberton, OH 44203": No_Match 
+BWX Technologies / Mount Vernon (US) [aero]	no street-level match for "250 Renovare Blvd., Mount Vernon, IN 47620": No_Match 
+Chemring / Toone (US) [aero]	no street-level match for "155 Kilgore Drive, Toone, TN 38381": No_Match 
+Chemring / Salem (US) [aero]	no street-level match for "1 Northeastern Blvd, Salem, NH 03079": Match 
+Ducommun / Coxsackie (US) [aero]	no street-level match for "171 Stacey Road, Coxsackie, NY 12051": Match 
+Electro Optic Systems / Huntsville (US) [aero]	no street-level match for "2865 Wall Triana Hwy SW, Huntsville, AL 35824": No_Match 
+Firefly Aerospace / Leander (US) [aero]	no street-level match for "2203 Scottsdale Dr, Leander, TX 78641": No_Match 
+Forterra / Clarksburg (US) [aero]	no street-level match for "22521 Gateway Center Drive, Clarksburg, MD 20871": No_Match 
+Globalstar / Covington (US) [aero]	aerospace/defense site not plainly an office, left at city precision: 1351 Holiday Square Blvd., Covington, LA 70433
+Hadrian / Mesa (US) [aero]	no street-level match for "10101 E. Pecos Road, Mesa, AZ 85212": No_Match 
+HII / Pascagoula (US) [aero]	no street-level match for "1000 Jerry St. Pe' Highway, Pascagoula, MS ": No_Match 
+Howmet Aerospace / La Porte (US) [aero]	aerospace/defense site not plainly an office, left at city precision: La Porte Operations, 1110 E. Lincolnway, La Porte, IN 46350
+Howmet Aerospace / Wichita Falls (US) [aero]	no street-level match for "6200 Central Freeway North, Wichita Falls, TX 76305": No_Match 
+Howmet Aerospace / Morristown (US) [aero]	aerospace/defense site not plainly an office, left at city precision: Morristown Operations, 5650 Commerce Blvd., Morristown, TN 37814
+Howmet Aerospace / Cleveland (US) [aero]	aerospace/defense site not plainly an office, left at city precision: Cleveland Operations, 1600 Harvard Avenue, Cleveland, OH 44105
+Howmet Aerospace / Niles (US) [aero]	aerospace/defense site not plainly an office, left at city precision: Niles Operations, 1000 Warren Avenue, Niles, OH 44446
+Howmet Aerospace / Martinsville (US) [aero]	aerospace/defense site not plainly an office, left at city precision: Martinsville Operations, 101 RTI Way, Martinsville, VA 24112
+Howmet Aerospace / Torrance (US) [aero]	aerospace/defense site not plainly an office, left at city precision: Torrance Operations, 3000 W. Lomita Blvd., Torrance, CA 90505
+Howmet Aerospace / Fullerton (US) [aero]	no street-level match for "800 S. State College Boulevard and 801 S. Placentia Avenue, Fullerton, CA 92831": Match 
+Kaman / Bennington (US) [aero]	no street-level match for "25 Performance Drive, Bennington, VT 05201": No_Match 
+L3Harris Technologies / Melbourne (US) [aero]	no street-level match for "1025 W NASA Boulevard, Melbourne, FL 32919": No_Match 
+Leonardo DRS / Bridgeton (US) [aero]	no street-level match for "4201 Innovation Way, Bridgeton, MO 63044": No_Match 
+Leonardo DRS / Germantown (US) [aero]	no street-level match for "20511 Seneca Meadows Parkway, Germantown, MD 20876": No_Match 
+Leonardo DRS / Huntsville (US) [aero]	no street-level match for "7200 Redstone Gateway SW, Huntsville, AL 35808": No_Match 
+Loar Group / Fenwick (US) [aero]	no street-level match for "93 Nettie Fenwick Road, Fenwick, WV 26202": No_Match 
+Moog / Christiansburg (US) [aero]	no street-level match for "400 Technology Drive, Christiansburg, VA 24073": No_Match 
+Nammo / Perry (US) [aero]	no street-level match for "10625 Puckett Road, Perry, FL 32348": No_Match 
+Parry Labs / Plano (US) [aero]	no street-level match for "3033 W President George Bush Hwy, Plano, TX 75075": No_Match 
+Redwire / Georgetown (US) [aero]	no street-level match for "401 Exploration Way, Georgetown, IN 47122": No_Match 
+Sonaca / Fredonia (US) [aero]	no street-level match for "1075 Fillmore St, Fredonia, KS 66736": No_Match 
+SpinLaunch / Long Beach (US) [aero]	no street-level match for "3816 Stineman Court, Long Beach, CA 90808": No_Match 
+Stellant Systems / Torrance (US) [aero]	aerospace/defense site not plainly an office, left at city precision: 3100 Lomita Blvd, Torrance, California
+Stoke Space / Kent (US) [aero]	no street-level match for "21009 59th Pl S, Kent, WA 98032": Match 
+Stratolaunch / Mojave (US) [aero]	no street-level match for "555 Riccomini Ave, Mojave, CA 93501": No_Match 
+Terran Orbital / Irvine (US) [aero]	no street-level match for "15330 Barranca Pkwy, Irvine, CA 92618": No_Match 
+Virgin Galactic / Tustin (US) [aero]	no street-level match for "1700, Tustin, CA 92782": No_Match 
+X-Bow Systems / Luling (US) [aero]	no street-level match for "201 Business Park Boulevard, Luling, TX 78648": No_Match 
+ASML / San Jose (US) [semi]	Census match has a different ZIP (95131 vs 95134), left for a human: 80 W TASMAN DR, SAN JOSE, CA, 95134
+GlobalFoundries / Malta (US) [semi]	no street-level match for "400 Stonebreak Road Extension, Malta, NY 12020": No_Match 
+GlobalFoundries / Santa Clara (US) [semi]	no street-level match for "2600 Great America Way, Santa Clara, CA 95054": No_Match 
+Ibiden / Ipswich (US) [semi]	no street-level match for "33 Turnpike Rd Ipswich, 33 Turnpike Rd Ipswich, MA 01938": Match 
+Innoscience / Santa Clara (US) [semi]	no street-level match for "5451 Great America Pkwy, Santa Clara, CA 95054": No_Match 
+Lynred / Fairfield (US) [semi]	no street-level match for "373 US Highway 46W, Fairfield, NJ 07004": Match 
+Marvell Technology / Santa Clara (US) [semi]	no street-level match for "5488 Marvell Lane, Santa Clara, CA 95054": No_Match 
+MatX / Mountain View (US) [semi]	no street-level match for "490 E. Middlefield Road, Mountain View, CA 94043": No_Match 
+proteanTecs / Bridgewater (US) [semi]	no street-level match for "1200 Route 22 East, Bridgewater, NJ 08807": Match 
+PSK / Hillsboro (US) [semi]	no street-level match for "6199 NE Casper Ct, Hillsboro, OR 97124": No_Match 
+Qnity Electronics / Circleville (US) [semi]	no street-level match for "800 Du Pont Road, Circleville, OH 43113": No_Match 
+SUSS MicroTec / Corona (US) [semi]	no street-level match for "2520 Palisades Drive, Corona, CA 92882": No_Match 
+Tenstorrent / Santa Clara (US) [semi]	no street-level match for "2600 Great America Way, Santa Clara, CA 95054": No_Match 
+Texas Instruments / Dallas (US) [semi]	no street-level match for "12500 TI Blvd., Dallas, TX 75243": No_Match 
+Texas Instruments / Lehi (US) [semi]	no street-level match for "4000, Lehi, UT 84043": No_Match 
+Tokyo Ohka Kogyo / Hillsboro (US) [semi]	no street-level match for "4600 NE Brookwood Parkway, Hillsboro, OR 97124": No_Match 
+TSMC / Phoenix (US) [semi]	no street-level match for "5088 W. Innovation Circle, Phoenix, AZ 85083": No_Match 
+EPB Quantum / Chattanooga (US) [quantum]	no street-level match for "10 W M.L.K. Blvd, Chattanooga, TN 37402": Match 
+IonQ / College Park (US) [quantum]	no street-level match for "4505 Campus Drive, College Park, MD 20740": No_Match 
+Riverlane / Cambridge (US) [quantum]	Census matched a different street: "1 Broadway, Cambridge, MA " -> 1 BROADWAY CT, CAMBRIDGE, MA, 02138
+Addepar / Salt Lake City (US) [tech]	no street-level match for "64 North Row, Salt Lake City, UT 84101": Match 
+AlphaSense / Chicago (US) [tech]	no street-level match for "200 N LaSalle St, Chicago, IL 60601": Match 
+Cvent / Tysons (US) [tech]	no street-level match for "1765 Greensboro Station Place, Tysons, VA 22102": No_Match 
+Dell Technologies / Round Rock (US) [tech]	no street-level match for "1 Dell Way, Round Rock, TX 78682": No_Match 
+Ericsson / Lewisville (US) [tech]	Census match has a different ZIP (75056 vs 75067), left for a human: 2601 S VALLEY PKWY, LEWISVILLE, TX, 75067
+Expedia Group / Seattle (US) [tech]	no street-level match for "1111 Expedia Group Wy W, Seattle, WA 98119": No_Match 
+Fiserv / Milwaukee (US) [tech]	no street-level match for "600 N. Vel R. Phillips Ave., Milwaukee, WI 53203": No_Match 
+Infor / Wichita (US) [tech]	no street-level match for "4111 East 37th Street North, Wichita, KS 67220": No_Match 
+Intuit / Atlanta (US) [tech]	no street-level match for "405 N Angier Ave NE, Atlanta, GA 30308": No_Match 
+Intuit / Frisco (US) [tech]	no street-level match for "3965 Dallas Pkwy, Frisco, TX 75034": No_Match 
+Jack Henry & Associates / Monett (US) [tech]	no street-level match for "663 W. Hwy 60, Monett, MO 65708": No_Match 
+Kaseya / Orlando (US) [tech]	no street-level match for "8427 Southpark Circle, Orlando, FL 32819": No_Match 
+Konami / Hawthorne (US) [tech]	no street-level match for "1 Konami Way, Hawthorne, CA 90250": No_Match 
+Odoo / Brisbane (US) [tech]	no street-level match for "8000 Marina Blvd, Brisbane, CA 94005": No_Match 
+Odoo / Buffalo (US) [tech]	no street-level match for "40 Fountain Plaza, Buffalo, NY 14202": Match 
+Oracle / Austin (US) [tech]	no street-level match for "2300 Oracle Way, Austin, TX 78741": No_Match 
+Samsung Electronics / Taylor (US) [tech]	no street-level match for "1530 FM 973, Taylor, TX ": No_Match 
+Samsung Electronics / Austin (US) [tech]	no street-level match for "12100 Samsung Blvd, Austin, TX ": No_Match 
+Samsung Electronics / Plano (US) [tech]	no street-level match for "6625 Excellence Way, Plano, TX ": No_Match 
+Samsung Electronics / Newberry (US) [tech]	no street-level match for "284 Mawsons Way, Newberry, SC ": Match 
+Stripe / Chicago (US) [tech]	no street-level match for "354 Oyster Point Blvd, Chicago, IL 60654": No_Match 
+Toast / Boston (US) [tech]	no street-level match for "333 Summer Street, Boston, MA 02210": Match 
+Tyler Technologies / Troy (US) [tech]	match 1225 km from current pin: 840 W LONG LAKE RD, TROY, MI, 48098
+Workday / Pleasanton (US) [tech]	no street-level match for "6110 Stoneridge Mall Road, Pleasanton, CA 94588": No_Match 
+Ellington Management Group / Torrance (US) [quant]	no geocodable street number: Torrance, CA 90503 (no street number or state)
+Epoch Capital / New York (US) [quant]	no geocodable street number: One World Trade Center, New York, NY 10007 (no street number or state)
+Mesh Capital / Jersey City (US) [quant]	no geocodable street number: One Evertrust Plaza, Suite 302, Jersey City, NJ 07302 (no street number or state)
+Purple Valley Capital / Jacksonville (US) [quant]	no geocodable street number: Jacksonville, FL 32205 (no street number or state)
+SQS Trading / New York (US) [quant]	no geocodable street number: Hudson Square, Manhattan, New York, NY (no street number or state)
+Model ML / New York (US) [ai]	no geocodable street number: West 41st St, New York (no street number or state)
+Model ML / San Francisco (US) [ai]	no geocodable street number: Market St, San Francisco (no street number or state)
+Air Industries Group / Barkhamsted (US) [aero]	no geocodable street number: Barkhamsted, CT 06063 (no street number or state)
+Beyond Gravity / Titusville (US) [aero]	no geocodable street number: Titusville, FL 32780 (no street number or state)
+DroneShield / Warrenton (US) [aero]	no geocodable street number: 7140-B Farm Station Rd., Warrenton, VA 20187 (no street number or state)
+Figeac Aéro / Wichita (US) [aero]	no geocodable street number: Wichita, KS 67226 (no street number or state)
+FN Herstal / McLean (US) [aero]	no geocodable street number: McLean, VA 22102 (no street number or state)
+Hexcel / Stamford (US) [aero]	no geocodable street number: Two Stamford Plaza, Stamford, CT 06901 (no street number or state)
+Panasonic Avionics / Lake Forest (US) [aero]	no geocodable street number: Lake Forest, CA 92630 (no street number or state)
+Paramount Group / Fort Worth (US) [aero]	no geocodable street number: Alliance Field, Fort Worth, TX 76177 (no street number or state)
+Camtek / Beaverton (US) [semi]	no geocodable street number: Suite 1080, Beaverton, Oregon 97006 (no street number or state)
+Parade Technologies / San Jose (US) [semi]	no geocodable street number: San Jose, CA 95134 (no street number or state)
+Tokyo Electron / Austin (US) [semi]	no geocodable street number: Tokyo Electron America (no street number or state)
+Diraq / Palo Alto (US) [quantum]	no geocodable street number: U.S. head office (no street number or state)
+Diraq / Los Angeles (US) [quantum]	no geocodable street number: Technology hub (no street number or state)
+Diraq / Chicago (US) [quantum]	no geocodable street number: Cryo-test facility (no street number or state)
+Diraq / Albuquerque (US) [quantum]	no geocodable street number: Cryo-test facility (no street number or state)
+Monarch Quantum / Mountain View (US) [quantum]	no geocodable street number: Monarch Quantum – Advanced Robotics & Packaging (no street number or state)
+Monarch Quantum / Boston (US) [quantum]	no geocodable street number: Monarch Quantum – PIC Center of Excellence (no street number or state)
+Quantum Computing Inc. / Tempe (US) [quantum]	no geocodable street number: Thin-film lithium niobate (TFLN) chip foundry (no street number or state)
+Riverlane / College Park (US) [quantum]	no geocodable street number: Discovery District (no street number or state)
+Apple / Cupertino (US) [tech]	no geocodable street number: One Apple Park Way, Cupertino, CA 95014 (no street number or state)
+Arctic Wolf / San Antonio (US) [tech]	Census matched a different street: "211 North Loop 1604 East, San Antonio, TX (state from the current pin)" -> 211 W NORTH LOOP RD, SAN ANTONIO, TX, 78216
+Arctic Wolf / Pleasant Grove (US) [tech]	no street-level match for "1221 S. Valley Grove Way, Pleasant Grove, UT": no street match 
+Autodesk / San Francisco (US) [tech]	no geocodable street number: One Market Plaza, San Francisco, CA (no street number or state)
+Interactive Brokers / Greenwich (US) [tech]	no geocodable street number: One Pickwick Plaza, Greenwich, CT 06830 (no street number or state)
+Kaseya / Norwalk (US) [tech]	no street-level match for "501 Merritt 7 Corporate Park, Norwalk, CT": no street match 
+Microsoft / Redmond (US) [tech]	no geocodable street number: One Microsoft Way, Redmond, Washington 98052 (no street number or state)
+SS&C Technologies / Boston (US) [tech]	no geocodable street number: One Post Office Square (no street number or state)
+SS&C Technologies / Waltham (US) [tech]	no street-level match for "10 CityPoint, Waltham, MA": no street match 
+Tyler Technologies / Yarmouth (US) [tech]	no geocodable street number: One Tyler Drive, Yarmouth, ME 04096 (no street number or state)
+Wayfair / Boston (US) [tech]	no street-level match for "4 Copley Place, Boston, MA": no street match 
+Cubist Systematic Strategies / San Francisco (US) [quant]	no street-level match for "4 Embarcadero Center, San Francisco, CA 94111": Match 
+Trexquant Investment / Stamford (US) [quant]	no street-level match for "300 First Stamford Place, Stamford, CT 06902": Match 
+Blitzy / Cambridge (US) [ai]	no street-level match for "1 Kendall Square, Cambridge, MA 02139": No_Match 
+BrightAI / Palo Alto (US) [ai]	no street-level match for "1001 Page Mill Road, Palo Alto, CA 94304": No_Match 
+ChipAgents / San Jose (US) [ai]	no street-level match for "6280 America Center Drive, San Jose, CA 95002": No_Match 
+Databricks / New York (US) [ai]	no street-level match for "5 Bryant Park, New York, NY 10018": No_Match 
+Invisible Technologies / New York (US) [ai]	no street-level match for "410 Townsend St, New York, NY 10011": No_Match 
+iPronics / Santa Clara (US) [ai]	no street-level match for "5201 Great America Parkway, Santa Clara, CA ": No_Match 
+LG AI Research / Ann Arbor (US) [ai]	no street-level match for "24 Frank Lloyd Wright Dr., Ann Arbor, MI 48105": No_Match 
+Mythic / Austin (US) [ai]	no street-level match for "3200 Gracie Kiltz Ln, Austin, TX 78758": No_Match 
+Norm Ai / New York (US) [ai]	no street-level match for "7 World Trade Center, New York, NY 10007": No_Match 
+Qure.ai / New York (US) [ai]	no street-level match for "200 Vesey Street, New York, NY 10281": No_Match 
+Recursion / New York (US) [ai]	no street-level match for "66 Hudson Blvd E, New York, NY 10001": No_Match 
+Snorkel AI / New York (US) [ai]	no street-level match for "11733 East 33rd Street, New York, NY 10016": No_Match 
+SoundHound AI / New York (US) [ai]	no street-level match for "250 Vesey Street, New York, NY 10281": No_Match 
+Uniphore / Palo Alto (US) [ai]	no street-level match for "1001 Page Mill Road, Palo Alto, CA 94304": No_Match 
+Writer / New York (US) [ai]	no street-level match for "1 Pennsylvania Plaza, New York, NY 10119": No_Match 
+Curtiss-Wright / Ashburn (US) [aero]	no street-level match for "20130 Lakeview Center Plaza, Ashburn, VA 20147": No_Match 
+HII / McLean (US) [aero]	no street-level match for "8350 Broad Street, McLean, VA 22102": No_Match 
+Kaman / Colorado Springs (US) [aero]	no street-level match for "1350 Bellprat View, Colorado Springs, CO 80921": No_Match 
+MTU Aero Engines / Rocky Hill (US) [aero]	no street-level match for "400 Capital Boulevard, Rocky Hill, CT 06067": Match 
+SSC Space / Lower Gwynedd (US) [aero]	no street-level match for "727 Norristown Rd, Lower Gwynedd, PA 19002": No_Match 
+Unseenlabs / Pittsboro (US) [aero]	no street-level match for "120 Mosaic Blvd, Pittsboro, NC 27312": No_Match 
+Amtech Systems / Tempe (US) [semi]	no street-level match for "58 S. River Drive, Tempe, AZ 85288": No_Match 
+ChipAgents / San Jose (US) [semi]	no street-level match for "6280 America Center Drive, San Jose, CA 95002": No_Match 
+d-Matrix / Santa Clara (US) [semi]	no street-level match for "5201 Great America Pkwy, Santa Clara, CA 95054": No_Match 
+EdgeQ / Santa Clara (US) [semi]	no street-level match for "2755 Great America Way, Santa Clara, CA 95054": No_Match 
+Efficient Computer / Pittsburgh (US) [semi]	no street-level match for "224 North Euclid Avenue, Pittsburgh, PA 15206": No_Match 
+iPronics / Santa Clara (US) [semi]	no street-level match for "5201 Great America Parkway, Santa Clara, CA ": No_Match 
+LX Semicon / Santa Clara (US) [semi]	no street-level match for "5201 Great America Parkway, Santa Clara, CA 95054": No_Match 
+Mythic / Austin (US) [semi]	no street-level match for "3200 Gracie Kiltz Ln, Austin, TX 78758": No_Match 
+Nearfield Instruments / Hillsboro (US) [semi]	no street-level match for "3485 NE John Olsen Avenue, Hillsboro, OR 97124": No_Match 
+NEXT Biometrics / Bellevue (US) [semi]	no street-level match for "12011 Bel-Red Road, Bellevue, WA 98005": No_Match 
+Rambus / Morrisville (US) [semi]	no street-level match for "4000 Paramount Pkwy, Morrisville, NC 27560": No_Match 
+Rambus / Hillsboro (US) [semi]	no street-level match for "8900 NE Walker Road, Hillsboro, OR 97006": No_Match 
+Synopsys / Marlborough (US) [semi]	no street-level match for "11 Apex Drive, Marlborough, MA 01752": No_Match 
+Teradyne / Deer Park (US) [semi]	no street-level match for "21440 West Lake Cook Road, Deer Park, IL 60010": No_Match 
+Veeco / Waltham (US) [semi]	no street-level match for "130 Turner Street, Waltham, MA 02453": No_Match 
+ViTrox / Hutto (US) [semi]	no street-level match for "2535 FM 685, Hutto, TX 78634": No_Match 
+Quantum Computing Inc. / Hoboken (US) [quantum]	no street-level match for "5 Marine View Plaza, Hoboken, NJ 07030": No_Match 
+Cegid / New York (US) [tech]	no street-level match for "1140 6th Ave, New York, NY 10036": No_Match 
+Celonis / New York (US) [tech]	no street-level match for "1 World Trade Center, New York, NY 10007": No_Match 
+Ciena / New Providence (US) [tech]	no street-level match for "430 Mountain Avenue, New Providence, NJ 07974": No_Match 
+Corpay / Atlanta (US) [tech]	no street-level match for "3280 Peachtree Road, Atlanta, GA 30305": Tie 
+Dynatrace / Detroit (US) [tech]	no street-level match for "5 Pennsylvania Plaza, Detroit, MI 48226": No_Match 
+Dynatrace / Denver (US) [tech]	no street-level match for "280 Congress Street, Denver, CO 80202": No_Match 
+Everpure / New York (US) [tech]	no street-level match for "1 Pennsylvania Plaza, New York, NY 10119": No_Match 
+Genesys / Menlo Park (US) [tech]	no street-level match for "1302 El Camino Real, Menlo Park, CA 94025": No_Match 
+Genesys / Durham (US) [tech]	no street-level match for "3151 Elion Drive, Durham, NC 27709": No_Match 
+NetEase / Irvine (US) [tech]	no street-level match for "300 Spectrum Center Drive, Irvine, CA 92618": No_Match 
+SS&C Technologies / Kansas City (US) [tech]	no street-level match for "64 Ct, Kansas City, MO 64133": No_Match 
+Stripe / Seattle (US) [tech]	no street-level match for "350 N. Orleans, Seattle, WA 98104": No_Match 
+Stripe / New York (US) [tech]	no street-level match for "1 Wilton Park, New York, NY 10005": No_Match 
+The Trade Desk / Irvine (US) [tech]	no street-level match for "400 Spectrum Center Drive, Irvine, CA 92618": No_Match 
+The Trade Desk / Denver (US) [tech]	no street-level match for "2001 16th Street, Denver, CO 80202": No_Match 
+Tyler Technologies / Woburn (US) [tech]	no street-level match for "500 West Cummings Park, Woburn, MA 01801": No_Match 
+Workday / Frisco (US) [tech]	no street-level match for "3001 Dallas Parkway, Frisco, TX 75034": No_Match 

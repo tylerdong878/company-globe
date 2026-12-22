@@ -1,0 +1,44 @@
+name	reason
+insitro	Still HOLD: office confirmed (279 East Grand Ave, South San Francisco, on its site footer), but no round since 2023 or firm-stated headcount found; SiliconANGLE search found nothing.
+Uber AI Solutions	HOLD: named AI-data unit of Uber (criterion 4), but its page (uber.com/us/en/ai-solutions/) names no office; not added at the parent HQ.
+Qualcomm AI Research	Still HOLD: qualcomm.com AI research page is rendered by JavaScript (54 characters of text); no office list read.
+Tempus AI	Borderline scope, for a human: Nasdaq TEM, Chicago (Wikipedia infobox), precision-medicine and genomic testing company that brands itself on AI. Wikipedia infobox 2,300 employees (2024) has no captured citation; tempus.com robots.txt returned 429, so not fetched.
+Descript	No notability route: site says "Descript has raised a total of $100M" (OpenAI Startup Fund, a16z, Redpoint, Spark) but no round since 2023 or stated headcount was found. Offices if needed: SF HQ (Mission District, per Greenhouse posts) and Montreal (Greenhouse office).
+SandboxAQ	Borderline scope (quantum technology plus "large quantitative models"); has raised $950M (SiliconANGLE 2025-12-03) but its Ashby board is remote-only (US, Canada), so no office.
+VAST Data	Out of scope: data-storage and data-platform company (general infrastructure, not built only for AI), though Wikipedia lists it as AI ($30B, 2026-03).
+Speechify	No office: Greenhouse board (speechify) is remote-only with "No Office"; Wikipedia gives no HQ.
+Udio	No notability evidence: Wikipedia cites only a ~$10M seed (plus $8.5M earlier); Greenhouse offices New York and London.
+Topaz Labs	No notability evidence (no funding or stated headcount found); Lever board shows on-site roles in Dallas, TX.
+QuillBot	Not added: subsidiary of Learneo (not AI-native); Greenhouse board has 0 jobs; no notability source read.
+Picsart	Out of scope: established photo/video editing app that added AI features.
+Remini	Out of scope: app owned by Bending Spoons, an app acquirer, not an AI-native firm.
+Freepik	Out of scope: stock-content platform that added AI generation.
+Base44	Acquired by Wix (not AI-native); not a distinct AI firm to list.
+FaceApp	No notability evidence read; not checked further.
+Reface	No notability evidence read; no job board under reface.
+Moises	No notability evidence read; no job board under moises.
+Jasper	No notability evidence read (no round since 2023 found; no board under jasper/jasperai).
+Anterior	No notability evidence read; Ashby board shows New York, 29 W 30th Street Floor 11.
+Noetik	No notability evidence read; Greenhouse board shows South San Francisco and New York.
+Lindy	No notability evidence read; no job board under lindy.
+CassetteAI	Epoch-credited (CassetteAI, 2025-03) but no office: home and about pages name no city; no job board.
+310.ai	Epoch-credited (MP4, 2024-07) but no office: home page names no city; /about is 404; no job board.
+Cortex AI	Epoch-credited (MolmoAct 2, 2026-04) but not reached: no website identified.
+TensorTour	Epoch-credited (OmniVec, 2023-11) but not reached.
+Wand Technologies	Epoch-credited (Wuerstchen, 2023-09) but not reached.
+DataRobot	Not added: Wikipedia unicorn list shows last valuation 2021; no round since 2023 or stated headcount read. Enterprise ML platform, possibly in scope, for a later pass.
+Dataiku	Not added: last valuation on the Wikipedia list is 2021; general data-analytics platform, borderline AI-native.
+Eightfold.ai	Not added: last valuation on the Wikipedia list is 2021; no round since 2023 read.
+Hive	Not added: last valuation on the Wikipedia list is 2021; no round since 2023 read.
+Feedzai	Not added: AI fraud detection (Portugal/US); no round since 2023 read in this pass.
+Shift Technology	Not added: AI insurance fraud detection (France); last valuation on the Wikipedia list is 2021.
+6sense	Out of scope: B2B marketing software.
+Automation Anywhere	Out of scope: robotic process automation software that added AI.
+Vercel	Out of scope: web hosting/developer platform.
+CMR Surgical	Out of scope: surgical robots not driven by learned models.
+Exotec	Out of scope: warehouse automation robots.
+Locus Robotics	Out of scope: warehouse mobile robots.
+NextSilicon	Out of scope: general HPC processors, not AI-specific.
+Substrate	Out of scope: semiconductor lithography, not AI-specific.
+Plus.ai	Not checked: self-driving trucks (PlusAI, Santa Clara); later pass.
+Labs Companies	Not added: Wikipedia unicorn row ("Frontier Intelligences, Superintelligence, Human-enhancement AI") with no corroborating source found.

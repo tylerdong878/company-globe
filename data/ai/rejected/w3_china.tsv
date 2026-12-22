@@ -1,0 +1,51 @@
+name	reason
+Sand AI	Notability not verified: not in Epoch's all_ai_models.csv (checked 2026-12-03 for "Sand AI" and "MAGI-1"), no funding report found, and sand.ai did not answer for robots.txt
+Fourier	Still not verified: only trackers give funding totals, and they conflict ($235m+ vs $120m+); no solid news total, no firm-stated headcount, not in Epoch. Wikipedia: HQ Shanghai, founded 2015; fftai.com pages are JS-only
+QCraft	Still not verified: 36Kr reports only rounds of "several hundred million yuan" (Series C, C+) with no stated amount; no headcount or Epoch credit
+Alibaba	Covered by Qwen (Tongyi Lab) and Alibaba DAMO Academy (parent Alibaba Group)
+ByteDance	Covered by ByteDance Seed (parent ByteDance)
+Z.ai (Zhipu AI)	Covered by Z.ai
+Ant Group	Covered by inclusionAI (parent Ant Group)
+Tencent	Covered by Tencent Hunyuan (parent Tencent)
+Moonshot	Covered by Moonshot AI
+Baidu	Covered by Baidu ERNIE, Kunlunxin and Apollo Go (parent Baidu)
+Kuaishou Technology	Covered by Kling AI (parent Kuaishou Technology); Kolors models are Kling-team image models
+Xiaomi Corp	Covered by Xiaomi MiMo (parent Xiaomi)
+Kunlun Inc.	Covered by Skywork AI (parent Kunlun Tech)
+China Telecom	Covered by TeleAI (parent China Telecom)
+Baichuan	Covered by Baichuan AI
+Huawei	Covered by Huawei Noah's Ark Lab (Pangu models; parent Huawei)
+China Mobile	Covered by China Mobile Jiutian
+Meituan Inc	Covered by Meituan LongCat
+Megvii Inc	Covered by Megvii
+Insilico Medicine AI	Covered by Insilico Medicine
+Rednote	Covered by Rednote hi lab (dots.llm1; parent Xiaohongshu)
+PixVerse AI	Covered by PixVerse
+NetEase	Games and internet company; its AI unit (NetEase Fuxi) was rejected in round 2 (rejected-w2_discovery.tsv)
+Qilin Hesheng Network Technology Co.	APUS, a mobile-app and internet company that added LLMs (AiLMe, APUS-xDAN); not AI-native
+Shiyin Intelligent Technology Co.	Same Yiye Qingzhou / Skiff model family as EFFYIC (识因智能); screen under EFFYIC, not separately
+Shanghai Qiji Zhifeng	One Epoch-credited model (BAPO 32B, 2025-10); no company source, funding or headcount found showing an AI-native firm; left out pending evidence
+Guangzhou Lingju Information Technology Co Ltd.	One Epoch-credited model (Lingju Lingnao, 2025-03), a regional LLM filing; no evidence that it is AI-native rather than a software/IT vendor; no funding or headcount found
+Troy Information Technology Co.	One Epoch-credited model (Gezhi, 2025-03); an information-technology/software vendor by name; no evidence of an AI-native core product, funding or headcount
+Shanghai Lingyi Artificial Intelligence Technology Co.	One Epoch-credited model (Baigong, 2025-02); no company source, funding or headcount found
+Chengdu Tasi Technology Co.	One Epoch-credited model (TasiChat, 2025-02); no company source, funding or headcount found
+Suzhou Jueqing Diyu Intelligent Technology	One Epoch-credited model (Jueqing LLM, 2024-12); no company source, funding or headcount found
+Wuxi Sixiang Digital Intelligence Technology Co.	One Epoch-credited model (Jinshi, 2024-12); "digital intelligence" IT vendor by name; no evidence of an AI-native core product
+Shanghai Shuheng Information Technology Co.	One Epoch-credited model (Mingzhi Guwen, 2024-11); information-technology vendor by name; no funding or headcount found
+Shanghai Xingzhi Technology Co.	One Epoch-credited model (Aha, 2024-10); no company source, funding or headcount found
+Xinhua Zhiyun Technology Co.	Media-technology firm tied to Xinhua News Agency; one Epoch-credited domain model (Zhiyun Culture LLM, 2024-10); AI is a tool for media production, not shown to be the core product
+Jiangsu Huizhi Intelligent Digital Technology Co.	One Epoch-credited model (CarrotAI, 2024-07); no company source, funding or headcount found
+Beijing Zhijing Yunchuang Technology Co.	One Epoch-credited model (Zhizhe Qianwen, 2024-07); no company source, funding or headcount found
+Zhuhai Wujiefangzhou Intelligent Technology	One Epoch-credited model (Ark LLM, 2024-05); no company source, funding or headcount found
+Shanghai Digivio Information Technology Co.	One Epoch-credited model (Digivio, 2024-05); information-technology vendor by name; no funding or headcount found
+Xiaoyu Intelligence Information Technology (Yunnan) Co.	One Epoch-credited model (Xiaoyu Q&A, 2024-05), a regional Q&A model; no funding or headcount found
+Beijing Lituo Feiyuan Technology Co.	One Epoch-credited model (Xinyuan, 2024-05); no company source, funding or headcount found
+Zhejiang Lianxin Digital Co.	One Epoch-credited model (Insights into Human Harmony, 2024-04); digital-services vendor by name; no funding or headcount found
+Zhixin Shuchuang (Chongqing) Technology Co.	One Epoch-credited model (Phoenix, 2024-04); no company source, funding or headcount found
+Weitu AI	One Epoch-credited model (WeituAI 1.0, 2024-04), Hong Kong; no company source, funding or headcount found
+Zhuoshi Technology	One Epoch-credited model (Xuanji Yuheng, 2024-03); no company source, funding or headcount found
+Shuchi Information Technology ( Shanghai ) Co.	One Epoch-credited model (Hanhai, 2024-01); information-technology vendor by name; no funding or headcount found
+Zhujian Intelligence	One Epoch-credited model (Zhuhai-13B, 2023-12); no company source, funding or headcount found
+JancsiTech	One Epoch-credited model (KeAP, 2023-01, a protein model from an academic-style paper); no company source, funding or headcount found
+Rhegen Biotechnology	mRNA biotech whose RiboCode model supports its drug pipeline; a biotech using AI, not an AI-native company (borderline)
+Syngentech	Biotech credited for ERNIE-RNA (2024-03, with academic co-authors); not shown to be an AI-native company (borderline)

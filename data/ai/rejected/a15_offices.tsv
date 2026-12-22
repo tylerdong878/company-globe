@@ -1,0 +1,30 @@
+name	reason
+May Mobility	maymobility.com robots.txt bars us (ROBOTS_DENY, 2026-12-16); left out even though its Greenhouse board answers
+Telexistence	telexistence.com robots.txt gave no answer; stayed away
+Saltlux	saltlux.com robots.txt gave no answer; stayed away
+humans&	barred site (humansand.ai)
+Surge AI	surgehq.ai/careers: 1 posting each in New York, San Francisco and Seattle (Executive Assistant); Cork and London addresses in its privacy policy belong to Euverify, its GDPR representative
+PKSHA Technology	Fukuoka (PKSHA Infinity, 博多駅東1-12-6): 2 HRMOS postings, but only 1 on-site (QA tester, hybrid); the other is fully remote
+PKSHA Technology	Osaka and Fukuoka branches of サーキュレーション on the same HRMOS board: a consulting/staffing group company, not AI engineering; left for a human
+Abnormal AI	'Bay Area, CA - Hybrid' (3 postings) names no city; Singapore, New York, Chicago postings are remote; Las Vegas held
+NestAI	nestai.com/careers location filter lists Riga, Vilnius, Turku, Tampere, Tallinn, Stockholm, Oulu, Jyväskylä with 0 open jobs each; no other office evidence
+Sanctuary AI	Ashby board 'sanctuary' (remote Mumbai/Delhi, Dripping Springs TX) is not shown to be Sanctuary AI's; same-name trap
+TensorWave	Tucson, Miami, New Kensington postings are data-centre sites (as in earlier rounds)
+Path Robotics	San Francisco postings are multi-city 'Columbus, OH / San Francisco, CA'; Dallas, Norfolk, Cincinnati, Detroit 1 each; about-page cities are investor locations
+Qdrant	Ashby postings are all remote with country labels
+Turing	tur.ing/about: Nagoya, Osaka, Hiroshima, Fukuoka are zero-shot test-drive cities, not offices
+Preferred Networks	preferred.jp/company: Kobe appears only as Kobe University (MN-Core co-development)
+ABEJA	company page cities are in officer biographies; HRMOS 'abeja' board shows 1 Nagoya mention and its ownership was not verified
+Xelix	Wilmington DE address on about/contact pages (Pennsylvania Ave #4006) reads as a registered/mail address, not an office
+AI21 Labs	ai21.com/careers lists only Tel Aviv-Yafo and US Remote
+Spellbook	Ashby: Toronto 1 hybrid posting; rest remote
+Magic	Ashby: Seattle only as 1 secondary hybrid location
+Applied Compute	Ashby: New York only as 1 secondary location
+Tennr	privacy address 345 Hudson St is in held New York; 'Sydney' is a person's name
+Rad AI	radai.com/about cities are customers/advisors
+OpenEvidence	openevidence.com/about cities are in team biographies; Ashby board empty
+Profluent	Hong Kong and Singapore appear in privacy-policy text without office wording; Greenhouse only Emeryville
+Augment Code	careers page is JS-rendered with no board link; no new city
+Konan Technology	sitemap and guessed contact/about paths 404
+Standard AI	standard.ai answers 202 (bot wall) to every path
+PKSHA Technology	Sendai office (hrmos board) belongs to subsidiary BizFreak; left out at merge (wave 10)

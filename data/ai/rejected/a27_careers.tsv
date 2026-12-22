@@ -1,0 +1,30 @@
+name	reason
+iFlytek	no readable public job board linked from n/a (status n/a); no ATS link in page HTML
+Horizon Robotics	no readable public job board linked from n/a (status n/a); no ATS link in page HTML
+Google DeepMind	no readable public job board linked from https://deepmind.google/careers/ (status 200); no ATS link in page HTML
+Microsoft AI	no readable public job board linked from https://microsoft.ai/careers/ (status 200); no ATS link in page HTML
+Prometheus	no readable public job board linked from n/a (status n/a); no ATS link in page HTML
+Amazon AGI	no readable public job board linked from https://www.amazon.science/careers (status 200); no ATS link in page HTML
+Upstage	barred site in brief, not fetched
+Samsung Research	no readable public job board linked from https://research.samsung.com/careers (status 200); ATS links seen: [['workday', 'sec.wd3.myworkdayjobs.com/Samsung_Careers'], ['workday', 'sec.wd3.myworkdayjobs.com/ko-KR/Samsung_Careers'], ['workday', 'sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers']]
+MiniMax	no readable public job board linked from https://www.minimax.io/careers (status 200); no ATS link in page HTML
+humans&	barred site in brief, not fetched
+Meta Superintelligence Labs	no readable public job board linked from https://ai.meta.com/join-us/ (status 200); no ATS link in page HTML
+SenseTime	no readable public job board linked from https://www.sensetime.com/en/careers (status 200); no ATS link in page HTML
+Apple Machine Learning Research	no readable public job board linked from https://machinelearning.apple.com/work-with-us (status 200); no ATS link in page HTML
+Huawei Noah's Ark Lab	no readable public job board linked from https://www.noahlab.com.hk (status 200); no ATS link in page HTML
+01.AI	no readable public job board linked from https://www.01.ai/careers (status 200); no ATS link in page HTML
+Baidu ERNIE	no readable public job board linked from https://talent.baidu.com/jobs/campus (status 200); no ATS link in page HTML
+UBTech Robotics	no readable public job board linked from https://www.ubtrobot.com (status 200); no ATS link in page HTML
+Z.ai	no readable public job board linked from https://www.zhipuai.cn/careers (status 200); no ATS link in page HTML
+DeepSeek	no readable public job board linked from https://talent.deepseek.com/ (status 200); no ATS link in page HTML
+Hark	barred site in brief, not fetched
+Flapping Airplanes	firm site robots.txt bars our agents (https://flappingairplanes.com)
+Baichuan AI	no readable public job board linked from https://www.baichuan-ai.com (status 200); no ATS link in page HTML
+Google Research	no readable public job board linked from https://research.google/careers/ (status 200); no ATS link in page HTML
+Preferred Networks	no readable public job board linked from https://www.preferred.jp/ja/careers (status 200); no ATS link in page HTML
+Meituan LongCat	no readable public job board linked from https://longcat.ai/careers (status 200); no ATS link in page HTML
+Skywork AI	no readable public job board linked from https://skywork.ai/careers (status 200); no ATS link in page HTML
+China Mobile Jiutian	no readable public job board linked from n/a (status n/a); no ATS link in page HTML
+NAVER Cloud	no readable public job board linked from https://recruit.navercloudcorp.com (status 200); no ATS link in page HTML
+SpaceX Super Intelligence	linked board greenhouse:spacex is the parent SpaceX board (3584 postings), not the division own count

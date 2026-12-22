@@ -1,0 +1,170 @@
+name	reason
+SenseTime	Firm site JSON-LD (sensetime.com/en) gives SenseTime Building, No. 1900 Hongmei Road, Xuhui District, Shanghai, not a Hong Kong address; our HQ city is Hong Kong, so not moved (see NOTES).
+Granola	Only address on the firm pages is Granola Labs Ltd (UK), 4-6 Spicer Street, St Albans AL3 4PQ (docs.granola.ai privacy policy), a notice address outside London; not used.
+Boltz	boltz.com robots.txt disallows our agents.
+Model ML	No street address on served home/contact/privacy/legal/terms/about pages.
+Insilico Medicine	insilico.com is barred by the brief.
+Axelera AI	Firm page confirms our stored HQ address; no approved geocoder for NL, so nothing to change.
+Lunit	Firm page confirms our stored HQ address; no approved geocoder for KR, so nothing to change.
+NAVER Cloud	Firm page confirms our stored HQ address; no approved geocoder for KR, so nothing to change.
+Parloa	Firm page confirms our stored HQ address; no approved geocoder for DE, so nothing to change.
+Aleph Alpha	Firm page confirms our stored HQ address; no approved geocoder for DE, so nothing to change.
+Samsung Research	Firm page confirms our stored HQ address; no approved geocoder for KR, so nothing to change.
+Agile Robots	Firm page confirms our stored HQ address; no approved geocoder for DE, so nothing to change.
+Lightricks	Firm page confirms our stored HQ address; no approved geocoder for IL, so nothing to change.
+NEURA Robotics	Firm page confirms our stored HQ address; no approved geocoder for DE, so nothing to change.
+Haptik	Firm page confirms our stored HQ address; no approved geocoder for IN, so nothing to change.
+Legora	Home-page JSON-LD gives Vasagatan 16, postcode 111 20 (stored 111 22); no approved geocoder for Sweden; left unchanged, see NOTES.
+DataSnipper	Firm page confirms our stored HQ address; no approved geocoder for NL, so nothing to change.
+42dot	robots.txt answer ROBOTS_DENY(503) for our agents; not fetched.
+Verda	Firm page confirms our stored HQ address; no approved geocoder for FI, so nothing to change.
+XCENA	Firm page confirms our stored HQ address; no approved geocoder for KR, so nothing to change.
+Aidoc	Firm page confirms our stored HQ address; no approved geocoder for IL, so nothing to change.
+Buildots	Firm page confirms our stored HQ address; no approved geocoder for IL, so nothing to change.
+FuriosaAI	Firm page confirms our stored HQ address; no approved geocoder for KR, so nothing to change.
+Sarvam AI	Firm page confirms our stored HQ address; no approved geocoder for IN, so nothing to change.
+Neysa	Firm page confirms our stored HQ address; no approved geocoder for IN, so nothing to change.
+Qure.ai	Firm page confirms our stored HQ address; no approved geocoder for IN, so nothing to change.
+Einride	Firm page confirms our stored HQ address; no approved geocoder for SE, so nothing to change.
+Mobileye	Firm page confirms our stored HQ address; no approved geocoder for IL, so nothing to change.
+Novee	Firm page confirms our stored HQ address; no approved geocoder for IL, so nothing to change.
+Vahan	Firm page confirms our stored HQ address; no approved geocoder for IN, so nothing to change.
+Nebius	Firm page confirms our stored HQ address; no approved geocoder for NL, so nothing to change.
+Sapient Intelligence	Firm page confirms our stored HQ address; no approved geocoder for SG, so nothing to change.
+Krutrim	Firm page confirms our stored HQ address; no approved geocoder for IN, so nothing to change.
+Langdock	Firm page confirms our stored HQ address; no approved geocoder for DE, so nothing to change.
+Qdrant	Firm page confirms our stored HQ address; no approved geocoder for DE, so nothing to change.
+DEEPX	Firm pages disagree on the floor (home page 3F, contact page 5F, 20 Pangyoyeok-ro 241beon-gil); no approved geocoder for Korea; left unchanged.
+Hailo	Firm page confirms our stored HQ address; no approved geocoder for IL, so nothing to change.
+Weaviate	Firm page confirms our stored HQ address; no approved geocoder for NL, so nothing to change.
+YTL AI Labs	Firm page confirms our stored HQ address; no approved geocoder for MY, so nothing to change.
+Tandem Health	Firm page confirms our stored HQ address; no approved geocoder for SE, so nothing to change.
+Lovable	Firm page confirms our stored HQ address; no approved geocoder for SE, so nothing to change.
+Wrtn Technologies	Firm page confirms our stored HQ address; no approved geocoder for KR, so nothing to change.
+Mathpresso	Firm page confirms our stored HQ address; no approved geocoder for KR, so nothing to change.
+NestAI	Firm page confirms our stored HQ address; no approved geocoder for FI, so nothing to change.
+DeepL	Firm page confirms our stored HQ address; no approved geocoder for DE, so nothing to change.
+Black Forest Labs	Firm page confirms our stored HQ address; no approved geocoder for DE, so nothing to change.
+NAVER LABS	Firm page confirms our stored HQ address; no approved geocoder for KR, so nothing to change.
+Superb AI	No street address found on home/imprint/contact/privacy/legal/about/terms pages (KR).
+AIQ	Firm page confirms our stored HQ address; no approved geocoder for AE, so nothing to change.
+Dream	Firm page confirms our stored HQ address; no approved geocoder for IL, so nothing to change.
+LG AI Research	No street address found on home/imprint/contact/privacy/legal/about/terms pages (KR).
+Vitestro	Firm page confirms our stored HQ address; no approved geocoder for NL, so nothing to change.
+Bay	Firm page confirms our stored HQ address; no approved geocoder for IL, so nothing to change.
+Noxtua	No street address found on home/imprint/contact/privacy/legal/about/terms pages (DE).
+voize	Firm page confirms our stored HQ address; no approved geocoder for DE, so nothing to change.
+Saltlux	No street address found on home/imprint/contact/privacy/legal/about/terms pages (KR).
+Qodo	Firm page confirms our stored HQ address; no approved geocoder for IL, so nothing to change.
+Corma	Firm page confirms our stored HQ address; no approved geocoder for IL, so nothing to change.
+Bria	Firm page confirms our stored HQ address; no approved geocoder for IL, so nothing to change.
+Enter	No street address found on home/imprint/contact/privacy/legal/about/terms pages (BR).
+Konan Technology	No street address found on home/imprint/contact/privacy/legal/about/terms pages (KR).
+Sea AI Lab	Firm page confirms our stored HQ address; no approved geocoder for SG, so nothing to change.
+Pearl	Only addresses on its terms are a California state agency's; no own HQ street address.
+Sesame	Terms give a notice address in Woodbury, NY (not the HQ city).
+Tensordyne	Only addresses on its privacy policy are vendors' (Webflow, Retention.com).
+Firecrawl	Only address on its terms is a California state agency's; no own HQ street address.
+Arcee AI	Only address on its privacy policy is a California state agency's; no own HQ street address.
+Anakin	Privacy page gives a Dover, DE registered-agent address only.
+Coco Robotics	Merchant terms give 1746B Berkeley St, Santa Monica, CA 90404; our HQ city is Los Angeles, so not moved (see NOTES).
+River AI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Brain Co.	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+WisdomAI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Normal Computing	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Poolside	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Mythic	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Luminai	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Essential AI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Prosper AI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Dyna Robotics	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Field AI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+General Compute	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Mirendil	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Tenstorrent	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Inferact	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Hugging Face	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Fluidstack	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Turing.com	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Safe Superintelligence	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Horizon3.ai	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Reliable Robotics	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+MatX	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Microsoft AI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Outset	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Radical Numerics	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Human Archive	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Phaidra	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Genesis AI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Arda Industries	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Gatik	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Bunkerhill Health	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Monaco	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Ollama	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Accrual	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Standard AI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Formation Bio	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Chai Discovery	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Meta Superintelligence Labs	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Embo	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Inflection AI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Perplexity	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+PrismML	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Periodic Labs	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Physical Superintelligence	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+PhaseV	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+RadixArk	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Labelbox	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Jump	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Discovery Loop	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Mind Robotics	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Anthrogen	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Ayar Labs	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Nimble	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Lyte	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Nous Research	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Eka Robotics	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Qualified Health	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Vinci	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Dream Labs	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Dulo	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Engram	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Volantis	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Groq	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Gensmo	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Imbue	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Patronus AI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Radical AI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Midjourney	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Nexthop AI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Outrider	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Skild AI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Bland AI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Stack AV	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Marlowe	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Instabase	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+The Bot Company	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Scout AI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Within	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Agility Robotics	Only address found is a SPAC partner's in New York (press release); no own HQ address.
+Network Bio	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Eudia	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Gray Swan AI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Wispr	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Prodigal	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Crusoe	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Supio	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Tala Health	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+DevRev	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Anduril Industries	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Qventus	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Gumloop	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+GMI Cloud	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Datasaur	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Armadin	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Genspark	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Arcade	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+IBM Research	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Hippocratic AI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Google Research	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).
+Amazon AGI	Wave 30 sitemap pass: no own street address on up to 14 sitemap-listed legal/contact/privacy pages (or no sitemap).

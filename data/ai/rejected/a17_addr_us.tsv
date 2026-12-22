@@ -1,0 +1,343 @@
+name	reason
+Microsoft / New York	address only on a store/support/dealer page (https://www.microsoft.com/en-us/store/locations?icid=TopNavStoreLocations), not an office page
+Curtiss-Wright / New Brighton	could not read a clean street address next to the city name on https://curtisswright.com/company/facilities
+Rolls-Royce / Indianapolis	address only on a store/support/dealer page (https://www.rolls-royce.com/about/heritage-trust/visit/indianapolis-branch.aspx), not an office page
+MTU Aero Engines / Fort Worth	address names a military or government site; not pinned
+Nvidia / Austin	address only on a store/support/dealer page (https://www.nvidia.com/en-us/data-center/colocation-partners), not an office page
+Honeywell Aerospace / Phoenix	structured-data address is a placeholder or has no street number
+Sierra Nevada Corporation / Englewood	could not read a clean street address next to the city name on https://www.sncorp.com/who-we-are/global-reach
+Google / New York	could not read a clean street address next to the city name on https://about.google/company-info/locations/
+Interactive Brokers / Chicago	address only on a store/support/dealer page (https://www.interactivebrokers.com/en/support/institutional-sales-contacts.php?menu=B), not an office page
+Checkout.com / San Francisco	structured-data address is a placeholder or has no street number
+Kraken / San Francisco	address only on a store/support/dealer page (https://support.kraken.com/forms/360000614072), not an office page
+Workday / Atlanta	could not read a clean street address next to the city name on https://www.workday.com/en-us/company/about-workday/contact-us.html
+Veeva Systems / Philadelphia	could not read a clean street address next to the city name on https://www.veeva.com/contact-us/
+Veeva Systems / Philadelphia	could not read a clean street address next to the city name on https://www.veeva.com/contact-us/#locations
+SS&C Technologies / New York	could not read a clean street address next to the city name on https://www.ssctech.com/about/offices
+Nutanix / Bellevue	could not read a clean street address next to the city name on https://www.nutanix.com/company/global-offices
+Okta / New York	could not read a clean street address next to the city name on https://www.okta.com/contact/
+Brex / San Francisco	could not read a clean street address next to the city name on https://www.brex.com/
+Brex / San Francisco	could not read a clean street address next to the city name on https://www.brex.com/contact-us
+Brex / San Francisco	could not read a clean street address next to the city name on https://www.brex.com/locations
+Brex / San Francisco	could not read a clean street address next to the city name on https://www.brex.com/offices
+Brex / San Francisco	could not read a clean street address next to the city name on https://www.brex.com/about/locations
+Brex / San Francisco	could not read a clean street address next to the city name on https://www.brex.com/company/locations
+Brex / San Francisco	could not read a clean street address next to the city name on https://www.brex.com/about-us/locations
+Brex / San Francisco	could not read a clean street address next to the city name on https://www.brex.com/our-locations
+Brex / San Francisco	could not read a clean street address next to the city name on https://www.brex.com/about/contact
+Brex / San Francisco	could not read a clean street address next to the city name on https://www.brex.com/about
+Stripe / South San Francisco	structured-data address is a placeholder or has no street number
+BlackSky / Albuquerque	could not read a clean street address next to the city name on https://blacksky.com/company/contact-us/
+SiFive / Austin	could not read a clean street address next to the city name on https://www.sifive.com/locations
+iCapital / Boca Raton	could not read a clean street address next to the city name on https://icapital.com/locations/
+CADDi / Chicago	could not read a clean street address next to the city name on https://caddi.com/ja-jp/company/
+IBM	no street address for the target US cities found on the homepage, locations or contact pages read
+Samsung Electronics	no street address for the target US cities found on the homepage, locations or contact pages read
+Microsoft	no street address for the target US cities found on the homepage, locations or contact pages read
+RTX	no street address for the target US cities found on the homepage, locations or contact pages read
+Boeing	no street address for the target US cities found on the homepage, locations or contact pages read
+Oracle	no street address for the target US cities found on the homepage, locations or contact pages read
+Lockheed Martin	no street address for the target US cities found on the homepage, locations or contact pages read
+Tencent	no street address for the target US cities found on the homepage, locations or contact pages read
+General Dynamics	no street address for the target US cities found on the homepage, locations or contact pages read
+BAE Systems	no street address for the target US cities found on the homepage, locations or contact pages read
+Safran	no street address for the target US cities found on the homepage, locations or contact pages read
+Sony Group	no street address for the target US cities found on the homepage, locations or contact pages read
+Intel	no street address for the target US cities found on the homepage, locations or contact pages read
+Salesforce	no street address for the target US cities found on the homepage, locations or contact pages read
+Nokia	no street address for the target US cities found on the homepage, locations or contact pages read
+Lenovo	no street address for the target US cities found on the homepage, locations or contact pages read
+Indra	no street address for the target US cities found on the homepage, locations or contact pages read
+Leonardo	no street address for the target US cities found on the homepage, locations or contact pages read
+GE Aerospace	no street address for the target US cities found on the homepage, locations or contact pages read
+Qualcomm	no street address for the target US cities found on the homepage, locations or contact pages read
+Leidos	no street address for the target US cities found on the homepage, locations or contact pages read
+Rolls-Royce	no street address for the target US cities found on the homepage, locations or contact pages read
+HII	no street address for the target US cities found on the homepage, locations or contact pages read
+Nvidia	no street address for the target US cities found on the homepage, locations or contact pages read
+L3Harris Technologies	no street address for the target US cities found on the homepage, locations or contact pages read
+Nvidia	no street address for the target US cities found on the homepage, locations or contact pages read
+Applied Materials	no street address for the target US cities found on the homepage, locations or contact pages read
+Fiserv	no street address for the target US cities found on the homepage, locations or contact pages read
+Honeywell Aerospace	no street address for the target US cities found on the homepage, locations or contact pages read
+Visa	no street address for the target US cities found on the homepage, locations or contact pages read
+Textron	no street address for the target US cities found on the homepage, locations or contact pages read
+NXP Semiconductors	no street address for the target US cities found on the homepage, locations or contact pages read
+Broadcom	no street address for the target US cities found on the homepage, locations or contact pages read
+AMD	no street address for the target US cities found on the homepage, locations or contact pages read
+Analog Devices	site robots.txt bars our crawler; left out
+Fincantieri	no street address for the target US cities found on the homepage, locations or contact pages read
+Flutter Entertainment	no street address for the target US cities found on the homepage, locations or contact pages read
+Motorola Solutions	no street address for the target US cities found on the homepage, locations or contact pages read
+Howmet Aerospace	no street address for the target US cities found on the homepage, locations or contact pages read
+onsemi	no street address for the target US cities found on the homepage, locations or contact pages read
+Renesas Electronics	no street address for the target US cities found on the homepage, locations or contact pages read
+SpaceX	no street address for the target US cities found on the homepage, locations or contact pages read
+Booking Holdings	no street address for the target US cities found on the homepage, locations or contact pages read
+Embraer	no street address for the target US cities found on the homepage, locations or contact pages read
+Lam Research	no street address for the target US cities found on the homepage, locations or contact pages read
+Elbit Systems	no street address for the target US cities found on the homepage, locations or contact pages read
+Microchip Technology	no street address for the target US cities found on the homepage, locations or contact pages read
+HelloFresh	no street address for the target US cities found on the homepage, locations or contact pages read
+Teledyne Technologies	no street address for the target US cities found on the homepage, locations or contact pages read
+Melrose Industries	no street address for the target US cities found on the homepage, locations or contact pages read
+KLA	no street address for the target US cities found on the homepage, locations or contact pages read
+Nexperia	no street address for the target US cities found on the homepage, locations or contact pages read
+Cadence Design Systems	site robots.txt bars our crawler; left out
+Databricks	no street address for the target US cities found on the homepage, locations or contact pages read
+Sandisk	no street address for the target US cities found on the homepage, locations or contact pages read
+Daher	no street address for the target US cities found on the homepage, locations or contact pages read
+DJI	no street address for the target US cities found on the homepage, locations or contact pages read
+EchoStar	no street address for the target US cities found on the homepage, locations or contact pages read
+Snowflake	no street address for the target US cities found on the homepage, locations or contact pages read
+Blue Origin	no street address for the target US cities found on the homepage, locations or contact pages read
+Nubank	no street address for the target US cities found on the homepage, locations or contact pages read
+Konami	no street address for the target US cities found on the homepage, locations or contact pages read
+Diodes Incorporated	site robots.txt bars our crawler; left out
+Viasat	no street address for the target US cities found on the homepage, locations or contact pages read
+Anduril Industries	no street address for the target US cities found on the homepage, locations or contact pages read
+Wise	no street address for the target US cities found on the homepage, locations or contact pages read
+Marvell Technology	no street address for the target US cities found on the homepage, locations or contact pages read
+Spotify	site robots.txt bars our crawler; left out
+Jack Henry & Associates	no street address for the target US cities found on the homepage, locations or contact pages read
+Anthropic	no street address for the target US cities found on the homepage, locations or contact pages read
+Anduril Industries	no street address for the target US cities found on the homepage, locations or contact pages read
+Google DeepMind	no street address for the target US cities found on the homepage, locations or contact pages read
+F5	no street address for the target US cities found on the homepage, locations or contact pages read
+Squarepoint Capital	no street address for the target US cities found on the homepage, locations or contact pages read
+Colt CZ Group	no street address for the target US cities found on the homepage, locations or contact pages read
+OpenAI	no street address for the target US cities found on the homepage, locations or contact pages read
+Latécoère	no street address for the target US cities found on the homepage, locations or contact pages read
+Wolfspeed	no street address for the target US cities found on the homepage, locations or contact pages read
+MongoDB	no street address for the target US cities found on the homepage, locations or contact pages read
+Austal	no street address for the target US cities found on the homepage, locations or contact pages read
+AVEVA	no street address for the target US cities found on the homepage, locations or contact pages read
+Qualtrics	no street address for the target US cities found on the homepage, locations or contact pages read
+Wix	no street address for the target US cities found on the homepage, locations or contact pages read
+Veeam	no street address for the target US cities found on the homepage, locations or contact pages read
+Mistral AI	no street address for the target US cities found on the homepage, locations or contact pages read
+Citadel	no street address for the target US cities found on the homepage, locations or contact pages read
+Palantir Technologies	no street address for the target US cities found on the homepage, locations or contact pages read
+Aernnova	no street address for the target US cities found on the homepage, locations or contact pages read
+Flix	no street address for the target US cities found on the homepage, locations or contact pages read
+Canva	site robots.txt bars our crawler; left out
+FACC	no street address for the target US cities found on the homepage, locations or contact pages read
+Mobileye	no street address for the target US cities found on the homepage, locations or contact pages read
+OmniVision Group	no street address for the target US cities found on the homepage, locations or contact pages read
+MDA Space	no street address for the target US cities found on the homepage, locations or contact pages read
+ASM International	no street address for the target US cities found on the homepage, locations or contact pages read
+Meta Superintelligence Labs	no street address for the target US cities found on the homepage, locations or contact pages read
+Shinko Electric Industries	no street address for the target US cities found on the homepage, locations or contact pages read
+Oshkosh Defense	no street address for the target US cities found on the homepage, locations or contact pages read
+Monolithic Power Systems	no street address for the target US cities found on the homepage, locations or contact pages read
+Coinbase	no street address for the target US cities found on the homepage, locations or contact pages read
+Kaseya	no street address for the target US cities found on the homepage, locations or contact pages read
+Klarna	no street address for the target US cities found on the homepage, locations or contact pages read
+miHoYo	no street address for the target US cities found on the homepage, locations or contact pages read
+Darktrace	no street address for the target US cities found on the homepage, locations or contact pages read
+Susquehanna International Group	no street address for the target US cities found on the homepage, locations or contact pages read
+Interactive Brokers	no street address for the target US cities found on the homepage, locations or contact pages read
+MACOM	site robots.txt bars our crawler; left out
+Waymo	no street address for the target US cities found on the homepage, locations or contact pages read
+SES	no street address for the target US cities found on the homepage, locations or contact pages read
+Theon International	site robots.txt bars our crawler; left out
+Kaman	no street address for the target US cities found on the homepage, locations or contact pages read
+Cisco	no street address for the target US cities found on the homepage, locations or contact pages read
+HP Inc.	no street address for the target US cities found on the homepage, locations or contact pages read
+Prometheus	site robots.txt bars our crawler; left out
+Apple	no street address for the target US cities found on the homepage, locations or contact pages read
+Dell Technologies	no street address for the target US cities found on the homepage, locations or contact pages read
+Cirrus Aircraft	no street address for the target US cities found on the homepage, locations or contact pages read
+Astronics	no street address for the target US cities found on the homepage, locations or contact pages read
+Karman Space & Defense	no street address for the target US cities found on the homepage, locations or contact pages read
+Cohere	no street address for the target US cities found on the homepage, locations or contact pages read
+AeroVironment	no street address for the target US cities found on the homepage, locations or contact pages read
+Ubiquiti	no street address for the target US cities found on the homepage, locations or contact pages read
+Photronics	no street address for the target US cities found on the homepage, locations or contact pages read
+Joby Aviation	no street address for the target US cities found on the homepage, locations or contact pages read
+Nordic Semiconductor	no street address for the target US cities found on the homepage, locations or contact pages read
+Amlogic	no street address for the target US cities found on the homepage, locations or contact pages read
+Qube Research & Technologies	no street address for the target US cities found on the homepage, locations or contact pages read
+Pilatus Aircraft	no street address for the target US cities found on the homepage, locations or contact pages read
+Teledyne DALSA	no street address for the target US cities found on the homepage, locations or contact pages read
+Silicon Labs	no street address for the target US cities found on the homepage, locations or contact pages read
+LG Electronics	no street address for the target US cities found on the homepage, locations or contact pages read
+Verkada	no street address for the target US cities found on the homepage, locations or contact pages read
+Agile Robots	no street address for the target US cities found on the homepage, locations or contact pages read
+Vantor	no street address for the target US cities found on the homepage, locations or contact pages read
+Heckler & Koch	no street address for the target US cities found on the homepage, locations or contact pages read
+Onto Innovation	no street address for the target US cities found on the homepage, locations or contact pages read
+IonQ	no street address for the target US cities found on the homepage, locations or contact pages read
+Writer	no street address for the target US cities found on the homepage, locations or contact pages read
+CoreWeave	no street address for the target US cities found on the homepage, locations or contact pages read
+Beyond Gravity	no street address for the target US cities found on the homepage, locations or contact pages read
+Arista Networks	no street address for the target US cities found on the homepage, locations or contact pages read
+Garmin	no street address for the target US cities found on the homepage, locations or contact pages read
+Meta	no street address for the target US cities found on the homepage, locations or contact pages read
+Supermicro	no street address for the target US cities found on the homepage, locations or contact pages read
+Relativity Space	no street address for the target US cities found on the homepage, locations or contact pages read
+Zoox	no street address for the target US cities found on the homepage, locations or contact pages read
+United Launch Alliance	no street address for the target US cities found on the homepage, locations or contact pages read
+Kraken	no street address for the target US cities found on the homepage, locations or contact pages read
+Crusoe	no street address for the target US cities found on the homepage, locations or contact pages read
+SpaceX Super Intelligence	no street address for the target US cities found on the homepage, locations or contact pages read
+Crane Aerospace & Electronics	no street address for the target US cities found on the homepage, locations or contact pages read
+Relex	no street address for the target US cities found on the homepage, locations or contact pages read
+Legora	no street address for the target US cities found on the homepage, locations or contact pages read
+Firefly Aerospace	no street address for the target US cities found on the homepage, locations or contact pages read
+Lattice Semiconductor	no street address for the target US cities found on the homepage, locations or contact pages read
+AMI Labs	no street address for the target US cities found on the homepage, locations or contact pages read
+Applied Intuition	no street address for the target US cities found on the homepage, locations or contact pages read
+Microsoft AI	site robots.txt bars our crawler; left out
+Scale AI	no street address for the target US cities found on the homepage, locations or contact pages read
+Samsung Electronics Device Solutions	no street address for the target US cities found on the homepage, locations or contact pages read
+Adobe	no street address for the target US cities found on the homepage, locations or contact pages read
+Cloudflare	no street address for the target US cities found on the homepage, locations or contact pages read
+CoStar Group	no street address for the target US cities found on the homepage, locations or contact pages read
+CrowdStrike	no street address for the target US cities found on the homepage, locations or contact pages read
+DoorDash	no street address for the target US cities found on the homepage, locations or contact pages read
+Kraken Technologies	no street address for the target US cities found on the homepage, locations or contact pages read
+Mastercard	no street address for the target US cities found on the homepage, locations or contact pages read
+Snap	no street address for the target US cities found on the homepage, locations or contact pages read
+AST SpaceMobile	no street address for the target US cities found on the homepage, locations or contact pages read
+Cognition	no street address for the target US cities found on the homepage, locations or contact pages read
+Contentsquare	no street address for the target US cities found on the homepage, locations or contact pages read
+Hudson River Trading	no street address for the target US cities found on the homepage, locations or contact pages read
+Aurora	no street address for the target US cities found on the homepage, locations or contact pages read
+ByteDance Seed	no street address for the target US cities found on the homepage, locations or contact pages read
+Reflection AI	site robots.txt bars our crawler; left out
+Tenstorrent	no street address for the target US cities found on the homepage, locations or contact pages read
+Tenstorrent	no street address for the target US cities found on the homepage, locations or contact pages read
+Fortinet	site robots.txt bars our crawler; left out
+Global Payments	no street address for the target US cities found on the homepage, locations or contact pages read
+Rubrik	no street address for the target US cities found on the homepage, locations or contact pages read
+Trimble	no street address for the target US cities found on the homepage, locations or contact pages read
+Upstage	site robots.txt bars our crawler; left out
+Google Research	no street address for the target US cities found on the homepage, locations or contact pages read
+Toast	no street address for the target US cities found on the homepage, locations or contact pages read
+Lasertec	no street address for the target US cities found on the homepage, locations or contact pages read
+Poolside	no street address for the target US cities found on the homepage, locations or contact pages read
+Quantexa	no street address for the target US cities found on the homepage, locations or contact pages read
+Thinking Machines Lab	no street address for the target US cities found on the homepage, locations or contact pages read
+EM Microelectronic	site robots.txt bars our crawler; left out
+SkyWater Technology	no street address for the target US cities found on the homepage, locations or contact pages read
+Docusign	no street address for the target US cities found on the homepage, locations or contact pages read
+Expedia Group	no street address for the target US cities found on the homepage, locations or contact pages read
+humans&	site robots.txt bars our crawler; left out
+Reka AI	no street address for the target US cities found on the homepage, locations or contact pages read
+Safe Superintelligence	no street address for the target US cities found on the homepage, locations or contact pages read
+BETA Technologies	no street address for the target US cities found on the homepage, locations or contact pages read
+Voyager Technologies	no street address for the target US cities found on the homepage, locations or contact pages read
+FICO	no street address for the target US cities found on the homepage, locations or contact pages read
+Roku	no street address for the target US cities found on the homepage, locations or contact pages read
+Inflection AI	no street address for the target US cities found on the homepage, locations or contact pages read
+Apple Machine Learning Research	no street address for the target US cities found on the homepage, locations or contact pages read
+Essential AI	no street address for the target US cities found on the homepage, locations or contact pages read
+Inception Labs	no street address for the target US cities found on the homepage, locations or contact pages read
+Mirendil	no street address for the target US cities found on the homepage, locations or contact pages read
+Block	no street address for the target US cities found on the homepage, locations or contact pages read
+SiTime	no street address for the target US cities found on the homepage, locations or contact pages read
+Wayve	no street address for the target US cities found on the homepage, locations or contact pages read
+Guidewire Software	no street address for the target US cities found on the homepage, locations or contact pages read
+Miro	no street address for the target US cities found on the homepage, locations or contact pages read
+Harvey	no street address for the target US cities found on the homepage, locations or contact pages read
+EV Group	no street address for the target US cities found on the homepage, locations or contact pages read
+BTQ Technologies	no street address for the target US cities found on the homepage, locations or contact pages read
+Cato Networks	site robots.txt bars our crawler; left out
+Robinhood	no street address for the target US cities found on the homepage, locations or contact pages read
+ElevenLabs	no street address for the target US cities found on the homepage, locations or contact pages read
+Glean	no street address for the target US cities found on the homepage, locations or contact pages read
+Planet	no street address for the target US cities found on the homepage, locations or contact pages read
+MKS	no street address for the target US cities found on the homepage, locations or contact pages read
+1Password	no street address for the target US cities found on the homepage, locations or contact pages read
+AppLovin	no street address for the target US cities found on the homepage, locations or contact pages read
+Ramp	no street address for the target US cities found on the homepage, locations or contact pages read
+SentinelOne	no street address for the target US cities found on the homepage, locations or contact pages read
+D-Wave Quantum	no street address for the target US cities found on the homepage, locations or contact pages read
+GoDaddy	no street address for the target US cities found on the homepage, locations or contact pages read
+SoFi	no street address for the target US cities found on the homepage, locations or contact pages read
+Wayfair	no street address for the target US cities found on the homepage, locations or contact pages read
+Lightelligence	no street address for the target US cities found on the homepage, locations or contact pages read
+Globalstar	no street address for the target US cities found on the homepage, locations or contact pages read
+DV Trading	no street address for the target US cities found on the homepage, locations or contact pages read
+Amazon Leo	no street address for the target US cities found on the homepage, locations or contact pages read
+Spire Global	no street address for the target US cities found on the homepage, locations or contact pages read
+Brex	no street address for the target US cities found on the homepage, locations or contact pages read
+Electronic Arts	no street address for the target US cities found on the homepage, locations or contact pages read
+GoodLeap	no street address for the target US cities found on the homepage, locations or contact pages read
+Intuitive Machines	no street address for the target US cities found on the homepage, locations or contact pages read
+Galaxy	no street address for the target US cities found on the homepage, locations or contact pages read
+Synthesia	no street address for the target US cities found on the homepage, locations or contact pages read
+Cresta	no street address for the target US cities found on the homepage, locations or contact pages read
+ispace	no street address for the target US cities found on the homepage, locations or contact pages read
+Cohesity	no street address for the target US cities found on the homepage, locations or contact pages read
+Lalamove	no street address for the target US cities found on the homepage, locations or contact pages read
+Mirakl	no street address for the target US cities found on the homepage, locations or contact pages read
+Take-Two Interactive	no street address for the target US cities found on the homepage, locations or contact pages read
+DeepL	no street address for the target US cities found on the homepage, locations or contact pages read
+Sierra	no street address for the target US cities found on the homepage, locations or contact pages read
+Archer Aviation	no street address for the target US cities found on the homepage, locations or contact pages read
+BlackSky	no street address for the target US cities found on the homepage, locations or contact pages read
+Héroux-Devtek	no street address for the target US cities found on the homepage, locations or contact pages read
+Rigetti Computing	site robots.txt bars our crawler; left out
+Gen Digital	no street address for the target US cities found on the homepage, locations or contact pages read
+Zoom	no street address for the target US cities found on the homepage, locations or contact pages read
+Zipline	no street address for the target US cities found on the homepage, locations or contact pages read
+Jump Trading	site robots.txt bars our crawler; left out
+Iridium	no street address for the target US cities found on the homepage, locations or contact pages read
+Ovzon	site robots.txt bars our crawler; left out
+Virgin Galactic	no street address for the target US cities found on the homepage, locations or contact pages read
+Acconeer	no street address for the target US cities found on the homepage, locations or contact pages read
+Arqit	no street address for the target US cities found on the homepage, locations or contact pages read
+Chewy	no street address for the target US cities found on the homepage, locations or contact pages read
+Chime	no street address for the target US cities found on the homepage, locations or contact pages read
+Roblox	no street address for the target US cities found on the homepage, locations or contact pages read
+HappyRobot	no street address for the target US cities found on the homepage, locations or contact pages read
+The Exploration Company	no street address for the target US cities found on the homepage, locations or contact pages read
+CesiumAstro	no street address for the target US cities found on the homepage, locations or contact pages read
+Affirm	no street address for the target US cities found on the homepage, locations or contact pages read
+Mercury	no street address for the target US cities found on the homepage, locations or contact pages read
+CADDi	no street address for the target US cities found on the homepage, locations or contact pages read
+Multiverse Computing	no street address for the target US cities found on the homepage, locations or contact pages read
+Pendo	no street address for the target US cities found on the homepage, locations or contact pages read
+Vast	no street address for the target US cities found on the homepage, locations or contact pages read
+ARB Trading Group	no street address for the target US cities found on the homepage, locations or contact pages read
+HawkEye 360	no street address for the target US cities found on the homepage, locations or contact pages read
+Aehr Test Systems	no street address for the target US cities found on the homepage, locations or contact pages read
+Atomera	no street address for the target US cities found on the homepage, locations or contact pages read
+Impinj	site robots.txt bars our crawler; left out
+Pixelworks	site robots.txt bars our crawler; left out
+ADP	no street address for the target US cities found on the homepage, locations or contact pages read
+Akamai	no street address for the target US cities found on the homepage, locations or contact pages read
+Insilico Medicine	site robots.txt bars our crawler; left out
+BHFT	site robots.txt bars our crawler; left out
+Volta Infrastructure	site robots.txt bars our crawler; left out
+Simile	site robots.txt bars our crawler; left out
+All Purpose	site robots.txt bars our crawler; left out
+Heaviside Industries	site robots.txt bars our crawler; left out
+Singularity	site robots.txt bars our crawler; left out
+Celero Communications	site robots.txt bars our crawler; left out
+Fragment	site robots.txt bars our crawler; left out
+Witter & Lester	site robots.txt bars our crawler; left out
+Aethon Fund	site robots.txt bars our crawler; left out
+Clear Market View	site robots.txt bars our crawler; left out
+Covenant Capital Management	site robots.txt bars our crawler; left out
+E.M. Combs	site robots.txt bars our crawler; left out
+Eagle Market Makers	site robots.txt bars our crawler; left out
+Grace Hall Trading	site robots.txt bars our crawler; left out
+AIM	site robots.txt bars our crawler; left out
+ASI	site robots.txt bars our crawler; left out
+Astrocade	site robots.txt bars our crawler; left out
+Brahma AI	site robots.txt bars our crawler; left out
+Casap	site robots.txt bars our crawler; left out
+Fundamental	site robots.txt bars our crawler; left out
+General Intuition	site robots.txt bars our crawler; left out
+Humble Robotics	site robots.txt bars our crawler; left out
+Ivo	site robots.txt bars our crawler; left out
+Nevis	site robots.txt bars our crawler; left out
+Rillet	site robots.txt bars our crawler; left out
+Ceres	site robots.txt bars our crawler; left out
+Halo Industries	site robots.txt bars our crawler; left out
+Nuvacore	site robots.txt bars our crawler; left out
+Polaris Electro-Optics	site robots.txt bars our crawler; left out
+Cisco Quantum Labs	no street address for the target US cities found on the homepage, locations or contact pages read

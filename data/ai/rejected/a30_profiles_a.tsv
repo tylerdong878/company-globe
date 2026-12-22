@@ -1,0 +1,32 @@
+name	reason
+Inception Labs	homepage "Max Brunsfeld, Co-founder" is a customer quote (Zed), not an Inception founder; no founders named
+Factory	co-founder names on factory.com and /company are customers and investors; product paths (Desktop, Connectors, Workstreams) are generic labels
+Ema	"Anshu Sharma, Co-Founder and CEO, Skyflow" on the about page is a board member, not an Ema founder
+Giga	"Andy Fang, Co-Founder, DoorDash" on giga.ai is a customer quote; no founders named
+Eridu	founder names on eridu.ai are investor and analyst quotes (Fusion Fund, SemiAnalysis); no founders or year named
+Arda Industries	"Matt Grimm, co-Founder & COO" on arda.ai sits in a customer testimonial, not named as Arda's founder; no year found
+Runlayer	about page says Andy Berman co-founded Nanit; the extract does not call him a Runlayer founder
+Goodfire	site says only "founded by researchers who helped..."; no names, no year
+Luminance	site says only "Founded by researchers from the University of Cambridge"; no names
+Kalepa	site says "founded in 2018 by technology veterans"; no names
+Verda	models on the homepage (GLM-5.4, Kimi K3.1 Pro, DeepSeek V4.1 Flash) are third-party models it serves, not its own products
+Orbital	platform module labels (Deal Coordination, Asset Intelligence, ...) are generic phrases, not product names
+Resolve AI	product pages are labelled AI SRE, On-call, Incidents: generic, not product names
+Tier IV	products page headings are descriptions, not product names
+Momenta	Wikipedia infobox Products row is "Deep learning software" (generic); founders already present
+Synthesia	Wikipedia infobox Products row is generic (synthetic media, video editing software); founders already present
+Safe Superintelligence	Wikipedia infobox has no Products row; homepage gave none
+StepFun	Wikipedia infobox has no Products row; homepage gave none
+ModelBest	Wikipedia infobox names no founders
+Samsung Research	Wikipedia title resolved to the Samsung group page (founded 1938), not the research unit; division, so no founders
+Tencent Hunyuan	division of Tencent; Wikipedia infobox has no founded or products row
+Xiaomi MiMo	division of Xiaomi; Wikipedia infobox has no founded or products row
+Lightblue	JSON-LD gives foundingDate 2018-01 and numberOfEmployees 38 (undated, same as ours); no founders named
+Dyna Robotics	JSON-LD foundingDate 2024 (same as ours); no founders named in the scanned pages
+Moonvalley	its own site names one product (Marey, https://www.moonvalley.com/marey); task asks for 2-8, so left for a human
+Stack AV	about page says its leaders co-founded Argo AI; it does not name Stack AV founders or a year
+Remedy Robotics	about timeline: "2021 Remedy is founded by a doctor and surgical r..." with no names
+ZeroEyes	about page: "Founded in 2018 by a team of Navy..." with no names
+RoboForce	homepage: "Founded in 2023 by experts from CMU..." with no names
+OrionStar	about page gives "founded in September 2016 under Cheetah Mobile" but names no founders
+Oxa	Wikipedia infobox Products row is "SaaS" (generic)

@@ -1,0 +1,20 @@
+name	reason
+Toloka	agrees: toloka.ai/about (2026-12-20) 'Our global headquarters is located in Amsterdam.' (JSON-LD street address Schiphol Boulevard 165, Luchthaven Schiphol)
+Eutelsat	agrees: eutelsat.com/group/about-eutelsat (2026-12-20) 'Headquartered in Paris and present in more than 50 countries' (JSON-LD address 32 boulevard Gallieni, Issy-les-Moulineaux)
+Starship Technologies	agrees: starship.xyz/about (2026-12-20) 'Starship's business and engineering headquarters are in Estonia, with R&D in Helsinki' (no city named)
+Tata Advanced Systems	agrees: tataadvancedsystems.com/contact (2026-12-20) 'Registered Office Hardware Park, Plot No 21 ... Maheshwaram Mandal Hyderabad'; also lists 'Corporate Office Dr.Gopaldas Bhawan, 14th Floor 28 Barakhamba Road, New Delhi - 110001'
+Suno	ambiguous: suno.com/terms (2026-12-20) 'Suno is headquartered in the United States'; notice/DMCA address '17 Dunster Street, Floor 4, Cambridge, MA 02138'; homepage JSON-LD addressLocality Cambridge MA; no page names an HQ city
+Runpod	ambiguous: runpod.io/contact JSON-LD address '329 Bryant St #4D San Francisco, CA 94107'; terms (2026-12-20) 'our offices located at Runpod, Inc., 1351 Fairview Blvd Ste A 1134, Delran, NJ 08075 (Notice Address)'; privacy only 'headquartered in the United States'
+Wing	ambiguous: wing.com/terms-global (2026-12-20) 'Wing Aviation LLC, located at 3400 Hillview Avenue, Palo Alto, California 94304, USA' (contracting entity address, not called HQ); contact/about name no HQ
+Recursive Superintelligence	ambiguous: recursive.com/legal/privacy-policy (2026-12-20) 'write to us at: Recursive Superintelligence, Inc. 1700 Montgomery Street, Suite 210 San Francisco, CA 94111' (mailing address, not called HQ)
+QCraft	ambiguous: qcraft.ai/en/privacy (2026-12-20) contact 'Address: Bldg 16, Guanghua Pioneer Park, 18 Anningzhuang East Rd, Haidian, Beijing'; about page '2019.03 Founded in Silicon Valley', 'Germany European HQ operational'; no global HQ named
+Oura	ambiguous: ouraring.com/impressum (2026-12-20) 'Business Name: Oura Health Oy Address: Elektroniikkatie 10, 90590 Oulu'; contact 'Oura has offices in San Francisco, San Diego, Helsinki, and Oulu'; no HQ named
+Hub Labs	ambiguous: hub.xyz homepage JSON-LD gives two PostalAddresses ('1950 University Avenue, Suite 578, East Palo Alto, CA 94303' and 'Av. Brigadeiro Faria Lima 1811, Sao Paulo'), neither called HQ; privacy policy (2026-12-20) mailing address is a Wilmington, Delaware registered-agent address
+GC AI	ambiguous: gc.ai homepage JSON-LD address '20 N San Mateo Dr, San Mateo, CA 94401'; gc.ai/privacy (2026-12-20) 'By US mail: General Counsel AI, Inc., 2261 Market Street STE 10388, San Francisco, CA 94114'; neither called HQ
+Wordsmith	ambiguous: wordsmith.ai homepage JSON-LD address '3rd Floor, 86-90 Paul Street, London EC2A 4NE'; contact/company pages name no HQ
+Centific	agrees/ambiguous: centific.com/company/locations (2026-12-20) 'Headquarters Seattle USA 14980 NE 31st Way St.120 Redmond, WA 98052' (labelled Seattle, street address is in Redmond)
+Regard	no HQ city: regard.com/privacy-policy (2026-12-20) 'Regard is based in the United States'; contact-us and about-us name no HQ
+Inception Labs	ambiguous: inceptionlabs.ai/docs/terms-of-use (2026-12-20) 'Address: 2317 Broadway Ave, 2nd Floor. Redwood City, CA 94063' (contact address for INCEPTION AI, INC., not called HQ)
+CHAOS Industries	no HQ city: chaosinc.com/privacy-policy (2026-12-20) 'CHAOS is headquartered in the United States'; /company 'Eight offices. Five countries.' (map codes SFO LAX SAN WAS LON AMM)
+Exotrail	ambiguous: exotrail.com/legal-notice (2026-12-20) 'The website https://www.exotrail.com is edited by Exotrail, 3 Rue Galvani, 91300 Massy' (publisher address, not called HQ or registered office; Massy already an office of ours)
+Meshy	site unreachable: every www.meshy.ai page returned HTTP 403 (2026-12-20); not robots-barred, not retried

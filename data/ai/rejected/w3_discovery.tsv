@@ -1,0 +1,11 @@
+name	reason
+Character.ai	Confirmed: filed for Chapter 11 in October 2026 (Axios 2026-10-13 "Character.AI files for bankruptcy"; Wikipedia gives 2026-10-12). Disney is the stalking-horse bidder for an IP licence (~$20M) and is hiring most staff; Fortune (2026-12-01) calls it "the bankrupt chatbot company" auctioning its platform. The app still runs during the case, but the firm is being wound up/sold, so not listed. Recheck after the auction.
+; MiMo-V2.5-Pro; MiMo-V2.5; MiMo-V2-Pro	Epoch parsing artefact (Xiaomi MiMo models, China segment)
+Indraprastha Institute of Information Technology	University
+Salesforce Research	Already listed as Salesforce AI Research
+Inc	Epoch parsing artefact (SambaLingo models: SambaNova, already listed)
+Ltd. (APUS)	Epoch parsing artefact; APUS is a Chinese firm (china segment)
+Ltd. (Hikvision)	Epoch parsing artefact; Hikvision/EZVIZ is Chinese (china segment), and a camera maker rather than AI-native
+Ltd. (Bilibili)	Epoch parsing artefact; Bilibili is a Chinese video platform (china segment), not AI-native
+Cylingo Group	Chinese organisation (Xinyuan model), china segment
+BigCode	Open scientific collaboration (Hugging Face and ServiceNow), not a firm

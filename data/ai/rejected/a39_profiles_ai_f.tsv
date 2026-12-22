@@ -1,0 +1,38 @@
+name	reason
+Bria	needs founded: bria.ai homepage and /about-bria (leadership list) state no year; /about-us, /press, /news 404; en Wikipedia Bria_AI 404
+Weaviate	needs founded: weaviate.io home, /company/about-us, /company/careers state no year; web search named blocksandfiles.com and dutchstartup.ai (2019), but both robots.txt files bar us, so not written
+Neurophos	needs founded: neurophos.com home, /news and /neurophos-press-release state no year; en Wikipedia 404
+PrismML	needs founded: prismml.com/about and news releases say only "emerged from a team of Caltech researchers"; no year
+Monaco	needs founded: monaco.com/company names co-founders but no year; careers page "Feb 2026 launched publicly" is a launch date, not founding
+Armadin	needs founded: armadin.com home JSON-LD, /company and team pages name four founders but no year
+Gimlet Labs	needs founded: gimletlabs.ai/about_us and Series B post (2026-09-04) state no year
+Instinct	needs founded: instinct.com pages are a JS shell (about 1.7 KB of text), no year
+Listen Labs	needs founded: listenlabs.com home, blog and Series B post (2026-01-14) state no year
+Brain Co.	needs founders and founded: brain.co home, /careers, /news and Series B post (2026-12-08) give neither in served HTML; secondary pages found by web search (fintech.global, vcaonline) give no founder text; romania-insider answered 429
+Field AI	needs founded (founders written): fieldai.com news releases and /team state no year
+Core42	needs founded: core42.ai/about and news pages state no year; en Wikipedia Core42 404 (G42 unit: no founders)
+Alibaba DAMO Academy	needs founded: en Wikipedia DAMO_Academy and zh 阿里巴巴达摩院 404 this wave too
+PaXini	needs founders: paxini.com/en/about says founding members came from Waseda University's robotics lab but names nobody
+LiblibAI	needs founders: liblib.art is a JS shell (/about, /aboutUs 404); zh Wikipedia LiblibAI 404; TechNode search has no founder text
+Lingxin AI	needs founders: lingxinai.com pages give no founder text; zh Wikipedia 聆心智能 404; TechNode search finds only other firms
+PharMolix	needs founders: pharmolix.com redirects every path to /en (JS shell); zh Wikipedia 水木分子 404; TechNode search empty
+EFFYIC	needs founders: effyic.com and /en give no founder text (names only its 一叶轻舟 model and 轻舟 AIP); TechNode search empty
+West Lake Xinchen	xinchenai.com robots.txt gave no answer (stay away); zh Wikipedia 西湖心辰 404
+Moffett AI	no website in our data; moffettai.com robots.txt gave no answer (stay away); TechNode 2026-11-03 names only an upcoming SP200 card, no founders or year; zh Wikipedia 墨芯人工智能 404
+Gatik	needs products: gatik.ai homepage shows news and live trips only; /technology, /products, /solutions 404
+Veeda AI	needs products: veeda.ai describes world models and mission, no named product
+Salesforce AI Research	needs founded: salesforce.com/ai-research states no year (division: no founders)
+Fractile	no website in our data; fractile.ai robots.txt disallows us
+Ivo	no website in our data; ivo.ai robots.txt disallows us
+Nevis	no website in our data; nevis.ai robots.txt gave no answer and the domain is unconfirmed
+Casap	no website in our data; casap.co serves an empty JS shell, identity not confirmed
+Humble Robotics	no website in our data; humblerobotics.com serves an empty JS shell, identity not confirmed
+Brahma AI	no website in our data; brahma.ai ("Timeless Characters, Endless Stories") not confirmed as our Los Angeles firm; no founder or product text
+Encord	needs products: encord.com home and /annotate name no products (only the "Encord Data Labs" research division)
+Nabla	needs products: nabla.com names only Nabla Connect (embedding option); under the 2-product minimum
+Ambience Healthcare	needs products: homepage names only "The Ambience Standard" and the platform
+Cradle	needs products: cradle.bio/platform names only the web application and API
+Starship Technologies	needs products: starship.xyz/our-robots names no product line
+Endra	needs products: endra.ai product menu is by discipline (Mechanical, Electrical, Plumbing), generic; Epoch is an event
+Latent Health	needs products: latenthealth.com/platform names only the pharmacy intelligence platform; Cipher is a research post
+Physical Intelligence	needs products: pi.website (its current site) answered HTTP 429 on / and /blog; not retried

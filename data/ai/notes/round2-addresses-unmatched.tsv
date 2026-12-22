@@ -1,0 +1,13 @@
+name	city	address	sources	census_result	inferred
+Agility Robotics	Salem	4698 Truax Drive SE, Salem, OR 97317	https://data.sec.gov/submissions/CIK0002074973.json https://www.sec.gov/Archives/edgar/data/2074973/000121390026122772/	['No_Match']	0
+CoreWeave	Sunnyvale	100 Mathilda Pl, Suite 400, Sunnyvale, CA	https://www.coreweave.com/coreweave-company-culture	snapped to 100 MATHILDA AVE (wrong street)	0
+Deep Genomics	Cambridge	1 Canal Park, Suite 300, Cambridge, MA 02141	https://www.deepgenomics.com	['No_Match']	0
+FuriosaAI	Santa Clara	5201 Great America Parkway, Santa Clara, CA 95054	https://furiosa.ai/contact	['No_Match']	0
+Graphcore	Milpitas	727 Gibraltar Drive, Milpitas, CA 95035	https://www.graphcore.ai/contact	['No_Match']	0
+Tenstorrent	Santa Clara	2600 Great America Way, Suite 501, Santa Clara, CA 95054	https://tenstorrent.com/terms	['No_Match']	0
+Uniphore	Palo Alto	1001 Page Mill Road, Building 2, Palo Alto, CA 94304	https://www.uniphore.com	['No_Match']	0
+Writer	New York	1 Pennsylvania Plaza, Suite 1820, New York, NY 10119	https://writer.com/company/contact/	['No_Match']	0
+d-Matrix	Santa Clara	5201 Great America Pkwy, Ste 300, Santa Clara, CA 95054	https://www.d-matrix.ai/contact/	['No_Match']	0
+Apple Machine Learning Research	Cupertino	One Apple Park Way, Cupertino, CA 95014	https://www.apple.com/contact/	['No_Match']	1
+Meta Superintelligence Labs	Menlo Park	1 Meta Way, Menlo Park, CA 94025	https://data.sec.gov/submissions/CIK0001326801.json	['No_Match']	1
+Microsoft AI	Redmond	One Microsoft Way, Redmond, WA 98052	https://www.microsoft.com/en-us/privacy/privacystatement https://data.sec.gov/submissions/CIK0000789019.json	['No_Match']	1

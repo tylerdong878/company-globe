@@ -1,0 +1,10 @@
+name	reason
+Causaly	Companies House 11368328: newest iXBRL accounts found give average 37 employees for year ended 31 December 2022; too old to use, newer accounts not in xhtml
+Xelix	Companies House XELIX LIMITED 04603940: newest iXBRL accounts are for year ended 31 March 2018 (average 2); too old
+Metaview	Companies House METAVIEW LTD 13747766: only micro-entity accounts for period ended 30 November 2022 (average 1); too old
+Runware	Companies House RUNWARE LTD 14908339: accounts say average 6 employees for the year with comparative labelled '2025: 4'; period unclear and UK entity may not hold the staff; left out
+Ultromics	Companies House ULTROMICS LIMITED 10684811: no iXBRL (xhtml) accounts in filing history
+Nscale	Companies House NSCALE PLC/NSCALE LTD: no iXBRL accounts on the first search hit; not resolved in time
+Granola	Companies House search for 'granola' returned unrelated firms; UK entity not identified
+Orca AI	Companies House search found no matching UK company (ORCAAI LIMITED 14562304 not checked; Orca AI is Israeli-founded)
+InstaDeep	Companies House INSTADEEP LTD 09816291 accounts FY2025 (scanned PDF p22, note 8): average 106 persons employed by the UK company incl. directors (104 in 2024); InstaDeep staff sit mostly in other countries (Tunis, Paris etc.), so the UK figure is not the firm headcount; left out

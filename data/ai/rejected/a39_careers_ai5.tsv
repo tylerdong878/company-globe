@@ -1,0 +1,24 @@
+name	reason
+Synthflow	careers link goes to a Deel job board (https://jobs.deel.com/synthflow-ai); its page carries no job links or public count API
+Albert Invent	careers page https://www.albertinvent.com/careers loads a Rippling job-board script (ripplingcdn.com/ats/embeds/job-board.v1.js) with no board slug in the HTML; no count read
+Prewave	firm site robots.txt bars our agents (https://www.prewave.com)
+Reactor	firm site robots.txt bars our agents (https://reactor.inc)
+rinna	firm site robots.txt bars our agents (https://rinna.co.jp)
+Saama	careers page https://www.saama.com/about/company/careers/ embeds a Jobvite iframe with no company slug in the HTML; no count read
+Nixtla	unlinked Workable account nixtla (named Nixtla, 62 postings in a first read) could not be verified at 60% naming: Workable then answered 429, not retried this wave; www.nixtla.io/careers is 404
+PharMolix	no readable public job board linked from https://www.pharmolix.com (status 200); no ATS link in page HTML
+SUNMMIO	no readable public job board linked from https://www.sunmmio.com (status 200); no ATS link in page HTML
+ShengShu Technology	no readable public job board linked from n/a (status n/a); no ATS link in page HTML
+West Lake Xinchen	firm site robots.txt bars our agents (https://www.xinchenai.com)
+Resistant AI	no readable public job board linked from https://resistant.ai (status 200); no ATS link in page HTML
+Trax	careers page https://traxretail.com/careers/ embeds a Comeet widget showing only 2 positions in the HTML; widget data not read (a count of 2 is likely partial)
+World Labs	no readable public job board linked from n/a (status n/a); no ATS link in page HTML
+SkillCorner	careers page links Welcome to the Jungle (welcometothejungle.com/en/companies/skillcorner); not fetched
+Yellow.ai	no readable public job board linked from https://yellow.ai (status 200); no ATS link in page HTML
+SoundAI	no readable public job board linked from https://www.soundai.com/joinus (status 200); no ATS link in page HTML
+Straiker	no readable public job board linked from https://www.straiker.ai/careers (status 200); no ATS link in page HTML
+Taalas	no readable public job board linked from https://taalas.com/position/ (status 200); no ATS link in page HTML
+Ultromics	no readable public job board linked from https://www.ultromics.com/about/careers (status 200); no ATS link in page HTML
+X Square Robot	firm site robots.txt bars our agents (https://x2robot.com/join)
+Draftwise	no readable public job board linked from https://www.draftwise.com/careers (status 200); ATS links seen: [['other', 'jobs.dover.com/Draftwise/2c8784e9-ceb4-490c-9671-0543724c8647'], ['other', 'jobs.dover.com/Draftwise/3b5a5049-970b-4d05-80ae-955fc0c4d318'], ['other', 'jobs.dover.com/Draftwise/a1c41e95-bb97-4d72-87c4-ae80972057d4']]
+Sola Security	unlinked slug-guess ashby board sola has 10 postings, none names the firm (same-name trap); not written

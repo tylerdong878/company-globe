@@ -1,0 +1,82 @@
+name	reason
+QumulusAI	Not notable on the evidence: its FinSMEs posts are a $500M non-recourse financing facility (2025-10-10) and a $45M convertible note facility (2026-04-27), both debt; no equity total or firm-stated headcount found
+Celestial AI	Acquired by Marvell (SiliconANGLE 2026-03-31, https://siliconangle.com/2026/03/31/nvidia-invests-2b-marvell-part-new-interconnect-partnership/); list under Marvell if at all
+Graphite	Acquired by Cursor (SiliconANGLE 2025-12-19, https://siliconangle.com/2025/12/19/cursor-acquires-ai-code-review-startup-graphite/); Cursor itself is in rejected_before (acquired by SpaceXAI)
+Anysphere	Cursor's legal name; Cursor is in rejected_before (acquired by SpaceXAI, now Grok Build)
+Caresyntax	Out of scope and unreadable: SiliconANGLE (2024-08-15) calls it a surgical data management platform; caresyntax.com now redirects to truspera.com, whose robots.txt bars us
+Robin AI	Not verified active: robinai.com gave no robots.txt answer (stayed away); last FinSMEs round $25M (2024-11-13), under the bar
+Cast AI	Scope: Kubernetes and cloud-resource optimisation (cast.ai), not infrastructure built specifically for AI; Miami address is a #1041 suite
+Shop Circle	Scope: e-commerce software group; "$100M" combines $60M equity with strategic financing (FinSMEs 2025-09-16)
+9fin	Scope: debt-market news, data and analytics platform with AI branding (9fin.com, "AI-native platform for modern credit teams"); its core is journalism and data, not AI it builds. A human may want it in on the Quantexa precedent ($170M Series C, FinSMEs 2026-03-31; 650+ staff per 9fin.com)
+Huma	Scope: digital-health platform (remote monitoring, regulated-industry software) rebranded as "operating system for AI"; ~500 employees and $250m raised per huma.com (2026-12-07). A human may decide otherwise
+Sweet Security	Scope: runtime cloud security (CNAPP) with AI features (FinSMEs 2025-11-12), not AI it builds
+Lasso Security	Not notable: $30M (FinSMEs 2026-09-02); no stated total of $50M+ or headcount
+Geordie	Not notable: $30M Series A (FinSMEs 2026-05-28) plus $6.5M seed; no stated total of $50M+
+NexGen Cloud	Not notable on the evidence: equity is the $45M Series A (FinSMEs 2025-04-08); the $106M (2026-10-30) is a term loan; no staff count on nexgencloud.com. HQ London, 13 St Andrew St; second office Marbella
+Numeric	Scope: finance data and close-management platform (numeric.io: "The Data Platform for Finance"); $51M Series B (FinSMEs 2025-11-19). A human may include it on the Rillet precedent
+StackBlitz	Scope: stackblitz.com presents a browser IDE ("Instant Dev Environments"); Bolt.new is its AI product. No funding source found (SiliconANGLE search, FinSMEs 2024-2026)
+Titan	Excluded: IT services firm with an AI platform (FinSMEs 2025-08-14)
+SAFE	Scope: cyber risk quantification and third-party risk software (FinSMEs 2025-07-31)
+Sardine AI	Scope: fraud, compliance and credit-risk fintech with AI branding (FinSMEs 2025-02-11)
+HexaVentures	Scope: fintech; the $100M is a valuation (FinSMEs 2025-08-20)
+Nothreat	Not notable: undisclosed seed at a £40M valuation (FinSMEs 2025-02-25)
+Proscia	Scope: digital pathology software platform; AI is one part (FinSMEs 2025-03-19)
+BinSentry	Scope: sensors and monitoring for agricultural feed bins (FinSMEs 2025-08-11)
+Beewise	Scope: robotic beehive maker (FinSMEs 2025-06-09); not a learned-model robotics firm
+Clay	Scope: GTM data-enrichment and workflow software with AI agents (FinSMEs 2025-08-06); established software adding AI. Human may decide otherwise
+LegalOn	Left to cov_asia: LegalOn Technologies is a Tokyo-founded firm; FinSMEs (2025-07-24) names its San Francisco unit
+Capacity	Not profiled: support-automation platform (FinSMEs 2025-08-07); scope not checked
+Utilidata	Not profiled: edge AI for the power grid (FinSMEs 2025-04-29); scope call not reached
+Heartflow	Not profiled: AI for coronary artery disease; $98M convertible notes (FinSMEs 2025-03-27); now listed, needs a listing source and headcount
+Decade	Scope: wealth-management firm that combines AI with human advisers (FinSMEs 2026-08-04, $85M seed); financial services with AI branding. A human may decide otherwise
+Aries Global	Excluded: buys and holds B2B software businesses (FinSMEs 2026-12-01: "Aries acquires mission-critical B2B technology businesses"); a holding company, not AI-native
+Project 3 Mobility	HOLD (unchanged from round 7): p3m.com and verne.hr not re-tried; no FinSMEs post 2024-01 to 2026-12; rename to Verne still unsourced
+Browserbase	HOLD: notable-looking but no funding or headcount source: no FinSMEs post 2024-02 to 2026-12, SiliconANGLE search found only passing mentions, browserbase.com/blog index has no funding post. Site: 1 Post Street, Floor 15, San Francisco (JSON-LD); Greenhouse browserbaseinc all San Francisco
+micro1	HOLD: no funding or headcount source (no FinSMEs post 2024-02 to 2026-12; SiliconANGLE only reports a $12.5M data bid, 2026-08-20). Site: 655 Montgomery St, Suite 1705, San Francisco
+Helm.ai	HOLD: last sourced round is 2022 ($31M, total $78M; SiliconANGLE 2022-12-19); no round since 2023 found; helm.ai is JavaScript-only
+Boston Dynamics	HOLD: Wikipedia infobox gives 1,000 employees with no citation; bostondynamics.com about, careers and history pages state no headcount. Hyundai Motor Group subsidiary, Waltham MA
+Torc Robotics	HOLD: torc.ai about and careers pages state no headcount; no funding post. Greenhouse torcrobotics: Ann Arbor, Fort Worth, Montreal
+Serve Robotics	HOLD: Nasdaq SERV; serverobotics.com gives no headcount and its Ashby board is remote-only; the only FinSMEs post is its Vebu acquisition (2024-11-08)
+Blaize	HOLD: Nasdaq-listed; blaize.com gives no headcount. Offices for when it qualifies: El Dorado Hills HQ (4659 Golden Foothill Pkwy, Suite 206), San Jose (2890 Zanker Rd, Suite 107), Hyderabad (DLF Cybercity), Abu Dhabi (Makeen Tower), Kings Langley and Leeds
+Absci	HOLD: Nasdaq ABSI; absci.com gives no headcount. Offices: Vancouver WA HQ (18105 SE Mill Plain Blvd), New York (152 W 57th St, 21st Floor)
+Notable Health	HOLD: no funding since 2023 or headcount source found. Site: 101 S Ellsworth Ave, San Mateo; founder Pranay Kapadia (JSON-LD); Ashby notable: San Mateo, New York
+5C Group	Scope: AI data-centre developer formed when Hypertec Cloud bought 5C Data Centers ($835M, FinSMEs 2025-07-23); excluded as a data-centre landlord. A human may decide otherwise
+Prepared	Not profiled: AI for 911 centres ($80M Series C, FinSMEs 2025-06-02); check whether it is still independent before adding
+Databricks	Scope: data and analytics platform (FinSMEs 2024-12-17); its Mosaic AI research could be a division record for a human to decide
+Switch	Excluded: data-centre operator; the $4.25B is a borrowing facility (FinSMEs 2024-09-16)
+Rivos	Not profiled: RISC-V accelerated platform ($250M+, FinSMEs 2024-04-16); check whether it is still independent
+Vecna Robotics	Scope: warehouse material-handling robots (FinSMEs 2024-06-20); rejected on round 7's Mytra precedent
+Weka	Scope: data-storage software (FinSMEs 2024-05-15)
+Zip	Scope: procurement software with AI features (FinSMEs 2024-10-21)
+Zest AI	Scope: lending-technology fintech (FinSMEs 2024-12-13)
+PayZen	Scope: healthcare-payments fintech (FinSMEs 2024-08-13)
+Element451	Scope: student-engagement CRM (FinSMEs 2024-12-09)
+IntelePeer	Scope: communications automation provider (FinSMEs 2024-07-25)
+Akur8	Scope: insurance pricing software (FinSMEs 2024-09-16)
+Atlan	Scope: data governance software (FinSMEs 2024-05-08)
+Brandtech Group	Excluded: marketing group; services, not AI it builds (FinSMEs 2024-03-29)
+Capstan Medical	Scope: surgical robotics without learned-model autonomy stated (FinSMEs 2024-12-12)
+ZAP Surgical Systems	Scope: radiosurgery systems (FinSMEs 2024-11-11)
+Mendaera	Scope: handheld interventional robot (FinSMEs 2024-09-26)
+Ujet	Scope: cloud contact-centre software (FinSMEs 2024-09-25)
+Torq	Scope: security automation software with AI branding (FinSMEs 2024-09-24)
+Prewave	Scope: supply-chain risk software (FinSMEs 2024-06-25)
+ChapsVision	Scope: data-processing software group (FinSMEs 2024-11-18)
+Pyramid Analytics	Scope: business-intelligence software (FinSMEs 2024-11-26)
+Quantum Source	Excluded: photonic quantum computers, not AI (FinSMEs 2024-09-10)
+finally	Scope: finance and HR software (FinSMEs 2024-09-10)
+Seeq	Scope: industrial analytics software (FinSMEs 2024-08-06)
+Outpace Bio	Not profiled: cell-therapy biotech using AI protein design (FinSMEs 2024-08-01); scope call
+Superluminal Medicines	Not profiled: drug discovery with generative biology and ML (FinSMEs 2024-09-09); scope call
+Brenig Therapeutics	Scope: neurology drug developer using an AI/ML platform (FinSMEs 2024-07-23)
+Enfabrica	Not profiled: AI networking silicon ($115M, FinSMEs 2024-11-19); check current status
+Cognigy	Not profiled: customer-service AI, Düsseldorf ($100M, FinSMEs 2024-06-11); check whether it is still independent
+Protect AI	Not profiled: AI/ML security ($60M, FinSMEs 2024-08-01); check whether it is still independent
+Sana	Not profiled: enterprise-knowledge AI, Stockholm ($55M, FinSMEs 2024-10-30); check whether it is still independent
+SmarterDx	Not profiled: clinical AI for revenue integrity ($50M, FinSMEs 2024-05-14); check current status
+Standard Bots	Not profiled: robot arms ($63M, FinSMEs 2024-07-15); scope call
+AiDash	Not profiled: satellite and AI software for utilities ($58M, FinSMEs 2024-04-30); scope call
+Gradient AI	Not profiled: AI for insurers ($56.1M, FinSMEs 2024-07-30); scope call
+HPC-AI Tech	Left to cov_asia: Colossal-AI maker; FinSMEs (2024-09-30) says San Francisco but the firm is usually placed in Singapore; check HQ
+Daydream	Not profiled: AI shopping search ($50M seed, FinSMEs 2024-06-23); the post gives no city
+Teramount	Acquired: teramount.com redirects to Molex's optical products page (checked 2026-12-07), so it no longer operates as a distinct brand.

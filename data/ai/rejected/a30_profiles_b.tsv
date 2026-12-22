@@ -1,0 +1,36 @@
+name	reason
+Prometheus	en.wikipedia "Prometheus (company)" infobox has founders (already in our data) but no products row and no website to confirm the match; no website of ours to read
+Zoox	only missing field is products; Wikipedia infobox says "Self-driving cars" (generic) and zoox.com homepage gave no named products to a plain fetch
+AMI Labs	only missing field is products; founded Dec 2025 (Wikipedia) and no named products found
+Reka AI	reka.ai homepage text names no models to a plain fetch ("Reka Latest" only); /models is 404
+HappyRobot	product pages use generic names (Platform Overview, Agents, Workflows); no named products
+PhysicsX	platform page names only "Large Physics Models" and "PhysicsX Forward"; not clear product names
+Assort Health	homepage names only generic features (Self-Service, Payments, After-Hours Coverage)
+Eudia	platform pages use generic names (Assistant, Agents, Knowledge, Contracting)
+UVeye	homepage and /products name no products to a plain fetch
+Lovable	lovable.dev answered 403 (bot challenge); Wikipedia infobox has founders/founded already but no products
+Wayve	wayve.ai answered 202 (bot challenge); Wikipedia infobox products row says only "SaaS"
+Enflame	enflame-tech.com answered 403; Wikipedia infobox has no products row
+MetaX	metax-tech.com gave no answer; Wikipedia infobox has founders (already in our data) but no products row
+LG AI Research	lgresearch.ai names only the EXAONE family; one product line is under the 2-item minimum; division of LG so no founders
+Microsoft Research	division of Microsoft: no founders by rule (Wikipedia infobox lists Rashid, Gates, Myhrvold); no products row
+Google Research	division of Alphabet: no founders by rule; infobox "Founder: Google"
+Kore.ai	only founded missing; about page names founder Raj Koneru (already in our data) but gives no year; no en.wikipedia page
+Modal	only founded missing; modal.com/company gives no year; en.wikipedia "Modal (company)" is a different firm (modalup.com, 2015): same-name trap
+Xiao-i	Wikipedia infobox has no founders or products rows
+Mythic	mythic.ai/company calls only Laura Fick a co-founder; the other "co-founder" mentions there are advisers' other firms; not enough for a founder list
+Intenseye	about page says founded 2018 (already ours) but names no founders; products not named
+Nebius	only founded missing; Nebius Group's founding year is ambiguous (former Yandex N.V.); left out
+Lightning AI	only founded missing; lightning.ai/about says "Founded in 2023 and backed by the Navigation Fund" but that sentence appears to describe a partner, not Lightning AI: same-name trap, left out
+Inceptive	homepage says "Founded by AI and biochemistry pioneers in 2021" without names; no products named
+Viktor	about page names no founders (JSON-LD foundingDate 2023 matches ours)
+Cohere Health	homepage JSON-LD foundingDate 2019 (matches ours); our-story page names no founders
+Wenge AI	wenge.com names only the YaYi (雅意) model family; under the 2-product minimum
+Baichuan AI	baichuan-ai.com names only "百川大模型"; no list of products to a plain fetch
+SB Intuitions	sbintuitions.co.jp (ja and en homepages) names no models to a plain fetch; division of SoftBank Corp. so no founders
+Minieye	minieye.cc robots.txt denies our agent; not fetched
+Pano AI	founders already ours; about page gives no founding year
+Overland AI	founders already ours; company page gives no founding year
+Encord	homepage gives no clear product names to a plain fetch ("Encord Data" only)
+Qodo	homepage names no clear product lines to a plain fetch
+Runpod	only founders missing; JSON-LD on runpod.io gives foundingDate 2022-10-31 (matches ours) but no founder

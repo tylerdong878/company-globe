@@ -1,0 +1,27 @@
+name	candidate	reason
+Acrab	acrab.com	Same-name trap: art brand of a painter (gemstone objects); the firm is acrab.ai
+AMI Labs	amilabs.ai	Same-name trap: unrelated "launching soon" page; the firm is amilabs.xyz
+Engram	engram.so	Same-name trap: open-source context database for agents, not the $98m Engram (engram.com)
+Fundamental	fundamental.ai	Same-name trap: different firm (co-founders "Bertrand" and "Greg", placeholder addresses such as 123 Innovation Drive and a 555 phone number)
+Fundamental	fundamental.tech	Not verified: robots.txt disallows our crawler, and no fetched source names it
+Humble Robotics	humble.ai	Same-name trap: domain-for-sale page (Atom)
+Humble Robotics	humblerobotics.com	Not verified: robots.txt request timed out
+Inherent	inherent.com	Same-name trap: law-firm web design and SEO agency; the firm is inherentlabs.ai
+Marlowe	marlowe.com	Same-name trap: Italian womenswear label; the firm is marlowe.ai
+NC AI	ncai.ai	Same-name trap: domain-for-sale page (Atom); ncai.com does not resolve
+Pragmatik Labs	pragmatik.ai	Same-name trap: marketing-data attribution platform, not the ex-Qwen agent lab; pragmatiklabs.com serves an empty page
+Sail Research	sail-research.com	Same-name trap: VinUniversity's Security and AI Lab (SAIL), although SiliconANGLE 2026-12-03 links it; the firm is sailresearch.com
+Sail Research	sail.ai	Same-name trap: seafarers' information locator
+Tala Health	tala.health	Same-name trap: domain-for-sale page
+Volta Infrastructure	voltainfra.com	Same-name trap: Volta AI Infra Holdings Pte. Ltd., a Singapore sovereign-compute developer for emerging markets starting with India; no mention of our London firm's founders, NVIDIA or Norway
+Volta Infrastructure	volta.ai	Same-name trap: robotic lawn-mower subscription
+ASI	asi.ai	Same-name trap: domain sold (Efty page)
+ASI	asi.inc	Same-name trap: placeholder site "Wringing the Sponge"
+ASI	airspaceintelligence.com	Not verified: homepage returned 429 (search results say ASI was formerly Air Space Intelligence)
+China Mobile Jiutian	jiutian.10086.cn	Not usable: serves the nginx default page
+TeleAI	teleai.com.cn	Unclear: the 天翼AI open platform of China Telecom AI Technology Co. (Xingchen models); may not be the TeleAI research institute's own site
+vivo AI lab	vivo.com.cn	Not usable: parent's consumer phone site, no lab page found
+Hello Robotaxi	hellorobotaxi.com	Not verified: JavaScript shell whose only visible name is "Robotaxi"
+Brahma AI	brahma.io	Not verified: robots.txt disallows our crawler (domain seen only in a search-result URL for its press release); brahma.ai does not resolve
+Dulo	dulo.ai	Not usable: empty page; the firm is dulo.com
+Olix	olix.ai	Not usable: empty page; the firm is olix.com

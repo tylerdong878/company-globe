@@ -1,0 +1,48 @@
+name	reason
+Relativity Space	Rocket maker; machine learning is a tool, not the product.
+Akido Labs	AI-enabled care provider (a medical group); borderline. Its site was unreachable (robots.txt fetch failed), so it was not checked further.
+Podium	Messaging and lead-generation SaaS for local businesses; AI added to established software.
+Athelas	Health-system revenue-cycle and remote-monitoring software; AI is a feature.
+Tractian	Industrial IoT sensors and predictive-maintenance SaaS; hardware plus software, not AI-native.
+Magic	getmagic.com is a human remote-assistant service, not AI-native. It is not the magic.dev lab on labs_names.txt.
+Plivo	Communications API firm founded 2012; voice AI agents added later.
+Sendbird	Chat API company; an AI agent added to an established product.
+People.ai	Revenue-intelligence SaaS; AI is a feature of sales activity analytics.
+Humand	Internal-communications and HR app; not AI-native.
+Hightouch	Composable customer data platform; AI decisioning added to data software.
+Fieldguide	Audit and advisory workflow software (2020) repositioned as "agentic AI"; borderline, treated as software that added AI.
+Cyble	Threat-intelligence and cybersecurity vendor; the AI-native claim is marketing.
+Campfire	Accounting/ERP software. Its 2024 seed announcement described "a modern accounting platform", and the AI-native ERP positioning came later; borderline.
+RADAR	RFID retail inventory technology; not AI-native.
+Short Story	E-commerce brand; not AI.
+Pylon	B2B support platform with agentic features added; borderline.
+Community Phone Company	Landline phone service; not AI.
+PicnicAI	Medical-records company (formerly PicnicHealth); borderline, not checked in depth.
+Nuvocargo	Freight forwarder; not AI-native.
+Eden	edenmed.com sells PACS and teleradiology with AI features; borderline. The YC slug "eden" returns a different company (Eden Workplace), so the seed's YC evidence could not be confirmed.
+Ridecell	Fleet-management SaaS; not AI-native.
+Fondo	Bookkeeping and tax services; not AI-native.
+Promise	Government payments; not AI-native.
+Weekend (fmr. Volley)	Voice-game studio for TVs; AI is a feature of the games; borderline.
+Rinsed	Car-wash subscription software; not AI.
+PermitFlow	Construction-permitting software; AI is a feature.
+Hadrius	Securities-compliance automation software; borderline.
+Warp	Payroll and HR software; not AI-native.
+OneChronos	Trading venue (ATS); not AI.
+Wonderly	Business software for service businesses (leads, CRM, projects) with AI features. Its YC founding year of 2025 points to a pivot; borderline.
+Pump.co	Cloud cost-savings service; not AI.
+VergeSense	Occupancy sensors and analytics (IoT proptech).
+Popl	Digital business cards and event GTM software; not AI-native.
+BeGo	Digital freight brokerage; not AI.
+Confido	CPG finance software; not AI-native.
+Heron	Underwriting document automation for small-business lenders; borderline.
+Cambio	Commercial real-estate operations software; borderline.
+Flagright	AML compliance SaaS; AI is a feature.
+BIK	E-commerce CRM with agentic features (an established category).
+Glimpse	CPG retail-operations software; not AI-native.
+LiveFlow	FP&A/ERP software with AI added.
+LeadGenius	Lead-generation services; not AI-native.
+Recurrency	ERP for distributors; not AI-native.
+Agave	Construction data-integration API; not AI-native.
+Fetii	Group rideshare service; not AI.
+Replit	Cloud IDE founded in 2016 that pivoted to its AI Agent; borderline under "established software that added AI". Data gathered for a human decision is in NOTES.md.

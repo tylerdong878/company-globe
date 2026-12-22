@@ -1,0 +1,58 @@
+name	reason
+Scout AI	scoutco.ai names one product only (Fury, a foundation model for multi-domain defense); task asks for 2-8 named products
+DatologyAI	datologyai.com/product names one product only (Datology Curation Studio)
+Tenzai	products: tenzai.com/product names no product beyond the Tenzai platform (founders already stored)
+Charta Health	products: site lists generic solution areas only (Autonomous coding, Revenue discovery, Payer compliance...)
+Regard	products: site lists generic solution areas only (Clinical Notes, Mid-Revenue Cycle, HCC Capture, Screening)
+Corma	products: homepage names no product (AI Workforce, foundation models)
+DeepInfra	products: site lists hosted third-party model categories, no own named products
+OpenScale	products: site lists hosted third-party models (DeepSeek, GLM, Qwen, Kimi), no own named products
+Periodic Labs	homepage JS-rendered, no text
+Anthrogen	homepage names no product
+Aurascape	/platform page JS-rendered, no product names
+Volantis	/product page names no product
+Marlowe	homepage names no product (multi-silicon AI factory)
+Neolix	homepage JS-rendered, no text
+Outrider	homepage returned HTTP 202 with no body
+Lexroom	lexroom.ai robots.txt denies us
+Salience Labs	/product/ describes an all-optical switch without a product name
+Bretton AI	products: site names only the Bretton AI platform
+Blitzy	products: site names only the Blitzy platform
+Qualified Health	products: site names only the Qualified Health platform
+Siro	products: site names only the Siro platform
+Numerion Labs	products: only a generic drug-hunting platform
+Elorian	elevorian.ai/models names one model only (Glimpse)
+ForSight Robotics	forsightrobotics.com names one product only (JASPER robotic surgery platform)
+TypeSafe AI	typesafe.ai names one model only (Jev, a System One Model)
+Kai	products: kai.security names only the Kai platform and generic solution areas (CTEM, EASM, CAASM)
+Gambit Security	products: gambit.security names only the Gambit platform
+General Compute	products: site names third-party chips (Cerebras CS-3), no own product names
+Noeri	products: noeri.ai homepage names no product
+Tacta Systems	products: homepage names no product
+Vahan	products: homepage names no product
+Bunkerhill Health	products: homepage names no product
+depthfirst	depthfirst.com robots.txt denies us
+HiDream.ai	homepage JS-rendered, no text
+Theker	homepage names no product
+Enter	products: getenter.ai homepage names no product
+Discovery Loop	products: homepage names no product
+Reve	reve.com/about redirects to the app, no text
+Reactor	reactor.inc robots.txt denies us
+Lyte	lyte.ai homepage names no founders
+Embo	embo.com homepage names no founders
+Inherent	inherentlabs.ai homepage names no founders
+Accrual	accrual.com homepage names no founders
+Walden Robotics	waldenrobotics.com names only an investor quote; /about 404
+Parallel Systems	moveparallel.com/about 404
+rinna	rinna.co.jp robots.txt denies us
+Ambience Healthcare	ambiencehealthcare.com/products names no product beyond the Ambience platform in served HTML
+Megvii	megvii.com/en served no product names
+Taalas	taalas.com names only Taalas Foundry (platform); 2-8 needed
+XBOW	xbow.com names only the XBOW platform
+Labelbox	labelbox.com names only Alignerr; 2-8 needed
+SiliconFlow	siliconflow.cn/about gives founding year 2023 (already stored) but no founder names
+SoundAI	soundai.com/about served no founder names
+PharMolix	pharmolix.com served no founder names
+West Lake Xinchen	xinchenai.com robots.txt denies us
+Lingxin AI	lingxinai.com served no founder names
+Infinigence AI	infini-ai.com homepage names no product

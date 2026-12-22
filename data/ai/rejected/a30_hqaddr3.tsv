@@ -1,0 +1,59 @@
+name	reason
+Invisible Technologies	privacy page gives 548 Market St #85820, San Francisco (mail drop, and a different city from our New York HQ); our stored "410 Townsend St, New York" mixes an SF street with NY
+Tenstorrent	stored address 2600 Great America Way not found on home/contact/privacy/legal/about pages (fetched 2026-12-20)
+RBC Borealis	stored address 777 Bay Street not found on the firm pages fetched
+Mythic	stored address not found on the firm pages fetched
+Agility Robotics	stored address not found on the firm pages fetched
+Spellbook	stored address not found on the firm pages fetched
+Ideogram	stored address not found on the firm pages fetched
+MatX	stored address not found on the firm pages fetched
+Dexory	stored address 110 Southwark Street not found on the firm pages fetched
+Decagon	privacy JSON-LD gives 2261 Market Street STE 5378 (virtual mailbox)
+Tavus	2261 Market Street STE 86391 (virtual mailbox)
+Domu	2261 Market Street STE 86157 (virtual mailbox)
+Gamma	2261 Market Street #4544 (virtual mailbox)
+Prime Intellect	1111B S Governors Ave, Dover DE (registered agent)
+Kernel	2093 Philadelphia Pike #8213, Claymont DE (registered agent)
+AssemblyAI	terms give 169 Madison Ave STE 38365 (virtual mailbox)
+EvenUp	548 Market St PMB 69706 (mail drop)
+Doppel	JSON-LD gives 440 N Barranca Ave #5110, Covina CA (mailbox, different city)
+Sublime Security	712 H St NE PMB 14 (mail drop)
+Cohere Health	JSON-LD gives a PO Box in Portsmouth NH
+Ineffable Intelligence	registered office in Altrincham (agent), not the London office
+Runware	accountant address in Harrow
+Mindee	CS/Cedex postal address
+Sesame	terms give a notice address in Woodbury NY, not the SF HQ
+Firmus	only the regulator (OAIC) address on the privacy page
+Recraft	only the ICO address on the privacy page
+Arcee AI	only a California agency address on the privacy page
+Isomorphic Labs	privacy notice gives the registered office 280 Bishopsgate EC2M 4AG, not clearly the working office
+Leonardo.Ai	privacy policy gives the registered address Suite 1007, 120 High St, North Sydney (registered address only)
+Town	robots.txt disallows us
+Unconventional AI	robots.txt disallows us
+Verge Genomics	robots.txt disallows us
+Arena	redirect to a host whose robots.txt disallows us
+depthfirst	robots.txt disallows us
+Laurel	robots.txt disallows us
+Reactor	robots.txt disallows us
+Wabi	robots.txt disallows us
+Telexistence	robots.txt gave no answer: stayed away
+rinna	robots.txt gave no answer: stayed away
+Artisan	terms give 2261 Market Street STE 62890 (virtual mailbox)
+Tensordyne	only the hosting provider's (Webflow) address on the privacy page
+Firecrawl	only a California agency address on the terms page
+Scaled Cognition	PMB in Boston (mail drop, different city)
+Arintra	5900 Balcones Drive STE 4253, Austin (mailbox, different city)
+Arize AI	notice address 3527 Mt Diablo Blvd #362, Lafayette (mailbox)
+Pangram	opt-out address is an apartment in Brooklyn (private residence; not used)
+Inception Labs	terms give 2317 Broadway Ave, Redwood City (our HQ Palo Alto; different city, not moved)
+GC AI	JSON-LD gives 20 N San Mateo Dr, San Mateo (our HQ San Francisco; different city, not moved)
+Runpod	JSON-LD gives 329 Bryant St #4D, San Francisco (our HQ Newark; different city, not moved)
+Meshy	JSON-LD gives 2445 Augustine Dr Suite 150, Santa Clara (our HQ Sunnyvale; different city, not moved)
+Centific	privacy DPO mail address 14980 NE 31st Way, Redmond (our HQ Seattle; different city, not moved)
+ZeroEyes	JSON-LD gives 555 E North Lane, Conshohocken PA (our HQ Philadelphia; different city, not moved)
+Hub Labs	JSON-LD gives 1950 University Avenue Suite 578, East Palo Alto (our HQ San Francisco; different city, likely mailbox)
+Regard	privacy gives 432 Park Avenue South, New York (our HQ Los Angeles; different city, not moved)
+Suno	copyright agent address 17 Dunster Street, Cambridge MA (our HQ Boston; different city, not moved)
+EdgeCortix	home page gives Kosugi Bldg 10F, Shin-Maruko Higashi, Kawasaki (our HQ Tokyo; different city, not moved)
+Gleamer	registered office Saint-Mandé (our HQ Paris; different city, not moved)
+Wordsmith	JSON-LD gives 86-90 Paul Street, London EC2A 4NE (our HQ Edinburgh; different city, not moved)

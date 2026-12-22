@@ -1,0 +1,78 @@
+name	reason
+IBM	Established IT company (Granite models); not AI-native. Big-company AI units are the labs agent's scope
+Booz Allen Hamilton	Consultancy
+IBM Research	Corporate research division of IBM; big-company divisions are the labs agent's scope
+Microsoft Research AI for Science	Microsoft Research division; covered by the labs agent (Microsoft Research is in labs_names)
+Voyage AI	Acquired by MongoDB (2025); voyageai.com now redirects. Listed under its acquirer, which is not AI-native. Borderline: still a product brand
+Adept	Core team and technology went to Amazon in 2024; its agent product would be applied_ai (us_apps). Not checked further
+All Hands AI	Coding-agent app (OpenHands): applied_ai, us_apps agent
+Stanford University	University
+Ginkgo Bioworks	Established synthetic-biology company; AI is not its core product
+Harvard University	University
+Massachusetts Institute of Technology (MIT)	University
+Equall.ai	Legal AI app: applied_ai, us_apps agent (HQ not verified)
+Abacus AI	AI assistant / enterprise app platform: applied_ai, us_apps agent (borderline)
+Prescient Design	AI unit of Genentech (Roche): big-company division, the labs agent's scope
+Neural Magic	Acquired by Red Hat (2025) and absorbed; not a distinct AI-native firm
+Northwestern Medicine	Academic medical centre
+MosaicML	Acquired by Databricks (2023); Databricks is in labs_names
+Particle	AI news-reading app: applied_ai, us_apps agent
+Canva	Established design software company (Australia) that added AI
+Reflection	Reflection AI is in labs_names
+Zero Gravity Labs (0g AI)	Crypto "AI" network (0G); excluded
+Cisco	Established networking company; its AI unit is a big-company division (the labs agent's scope)
+Retro Biosciences	Longevity biotech; GPT-4b micro was built with OpenAI. Not AI-native
+Poolside	In labs_names
+Regeneron	Established pharma company
+Visterra Inc	Biotech; AI is not its product
+YDS Pharmatech	Small pharma; AI is not its product
+Shape Therapeutics	RNA biotech; AI is not its product
+JURA Bio	Biotech developing therapies; ML is a tool, not the product
+University of Pennsylvania	University
+Chinese University of Hong Kong (CUHK)	University
+Verily Research	Alphabet health subsidiary; not AI-native
+Factory	Coding-agent app: applied_ai, us_apps agent
+Indiana State University	University
+Genentech	Pharma company
+Snowflake	Established data software company that added AI
+Covariant	Amazon "reverse acquihire" (2024) took its core technology and key staff per Wikipedia; no longer a distinct product firm. Borderline
+U. S. Naval Research Laboratory	Government research lab
+Wolfram Research	Established software company
+Intel	Established chipmaker; Intel Labs is in labs_names
+Shutterstock	Stock-media company
+NEC Laboratories	Corporate research lab of NEC
+Pinterest	Social media company
+Samsung Research America	Samsung Research is in labs_names
+Baidu Research - Silicon Valley AI Lab	Baidu division (big-company division)
+Boston Consulting Group X	Consultancy
+Google Brain	Merged into Google DeepMind (labs_names)
+Carnegie Mellon University (CMU)	University
+Flock Safety	Public-safety cameras and software; AI is a feature. Not infra or embodied AI (borderline applied_ai for us_apps)
+Checkr	Background-check SaaS
+Corgi	Insurance / fintech
+TRM Labs	Blockchain intelligence
+Opentrons	Lab-automation robots not driven by learned models
+Gecko Robotics	Inspection robots plus data software; not learned-model robotics (borderline)
+Matterport	3D-capture software company; not AI-native
+Zeitview	Drone inspection software
+MarqVision	Brand-protection SaaS; at most applied_ai (us_apps)
+Focal Systems	Retail computer-vision app: applied_ai (us_apps)
+Tempo	Home fitness hardware
+Mashgin	Self-checkout kiosks; at most applied_ai (us_apps)
+Ambient.ai	AI physical-security app: applied_ai (us_apps)
+Gigs	Embedded telecom platform
+Daily	Real-time video/voice API (WebRTC) that added open-source voice-AI tooling; not AI-native (borderline)
+NanoNets	Document data-extraction app: applied_ai (us_apps)
+Airbyte	Data-integration software
+Shinkei Systems	Fish-processing robots (food tech); not learned-model robotics as described (borderline)
+Lucid Bots	Cleaning drones; not learned-model robotics
+Ready	Broadband / telecom software
+Rootly	Incident-response SaaS
+Veryfi, Inc.	OCR / document API: at most applied_ai (us_apps)
+Atomic	Investment-account API (fintech)
+Atomic Industries	Plastics manufacturing
+IoTFlows Inc	IoT monitoring
+Trellis AI	Healthcare AI app: applied_ai (us_apps)
+Volta Labs, Inc.	Genomics lab automation
+Hedgehog	Robotic mushroom farms (agriculture)
+Cerebras Systems	Discovery list: in labs_names

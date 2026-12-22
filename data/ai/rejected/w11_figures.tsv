@@ -1,0 +1,34 @@
+name	reason
+Olix	Companies House OLIX COMPUTING LIMITED (15585099, director James Dacombe): average 13 employees is the first-period average (2024-03-22 to 2025-08-31) of a new entity, accounts filed 2026-03-21; brief bars first-period averages
+Boltz	Companies House Boltz Ltd (15923954, director Saro Passaro): average 7 employees is a first-period average (2024-08-28 to 2025-12-31); the accounts name Boltz PBC Inc (US) as parent, so the UK company is a subsidiary, not the whole firm
+Callosum	Companies House Callosum Ltd (16076949, directors Achterberg and Akarca): micro accounts give average 5 employees for the first period (2024-11-13 to 2025-12-31); first-period average, left out
+Metaview	Companies House METAVIEW GLOBAL LTD (11313397): average 9 employees in year to 2025-04-30 (filed 2026-04-17); UK company only and far below firm size (as round 10)
+Runware	Companies House Runware Ltd (14908339): average 6 employees for 2025-07-01 to 2025-12-31 (abridged accounts filed 2026-09-30); UK company only and far below firm size (as round 10)
+Isomorphic Labs	Companies House 13223825: latest full accounts (to 2025-12-31, filed 2026-10-02) have no xhtml version; PDF is image-only (round 10)
+InstaDeep	Companies House 09816291: medium-company accounts to 2025-12-31 (filed 2026-11-13) have no xhtml version
+PolyAI	Companies House 11048129: group accounts to 2026-01-31 (filed 2026-06-07) have no xhtml version
+Orbital	Companies House ORBITAL WITNESS LIMITED 10732703: group accounts to 2026-04-30 (filed 2026-09-22) have no xhtml version
+Ultromics	Companies House 10684811: group accounts (filed 2026-08-07) have no xhtml version
+Nscale	Companies House NSCALE GLOBAL HOLDINGS LIMITED 15749408 (inc. 2024-05-29): no accounts listed; Nscale PLC incorporated 2025-12-22
+Ineffable Intelligence	Companies House INEFFABLE INTELLIGENCE LTD 16865241 incorporated 2025-11-19: no accounts due yet
+Recursive Superintelligence	Companies House 16937077 incorporated 2025-12-31: no accounts due yet
+Volta Infrastructure	Companies House VOLTA INFRASTRUCTURE HOLDINGS LIMITED 16953078 incorporated 2026-01-09: no accounts yet; founded not set from it (holding company, operating firm may be older)
+SolveAI	Companies House SOLVEAI UK LTD 16647686 incorporated 2025-08-13: no accounts due yet
+Luma AI	Site JSON-LD numberOfEmployees is a range (251-500), not a headcount
+EvenUp	Site JSON-LD numberOfEmployees is a range (501-1000)
+Eve	Site JSON-LD numberOfEmployees is a range (100-250)
+Chai AI	company-facts page gives "Employees 15-20 As of 1 October 2026", a range
+Neysa	Careers page says "close to 100 passionate team members": approximate and below 100, not recorded
+Physical Superintelligence	Homepage "Team 25+ researchers and engineers" counts only research staff, not total headcount
+Dataminr	"team of 150+ AI experts" is a subset of staff
+Ema	About-page timeline shows "50 Employees", "150 Employees" milestones without clear dates; founded set, employees not
+Playground	YC profile lists team 3 and status Inactive; not used
+Nebius	Listed (NBIS): investor-hub page links no annual report in HTML; 20-F is SEC-only; search showed only third-party aggregators (not used)
+Appier	Listed (TSE 4180): IR page holds only a FISCO research report (2026-03-30) with no headcount; securities report not found
+Sublime Security	Site JSON-LD numberOfEmployees is a range (201-500)
+Remedy Robotics	Our-story page mentions "a team of over 100 full-time annotators", not total headcount
+Snowflake AI Research	Division: the only figure is the parent Snowflake (10,000+)
+Microsoft Research	Division: only a sub-lab figure (MSR Asia 300+ scientists and engineers)
+Xiaoduo AI	About page gives only R&D staff ("目前研发人员近200人", nearly 200 R&D staff), not total headcount
+Langboat	Only headcount on the about page is a founder bio ("超过 500 人的团队管理经验")
+HiDream.ai	TechNode (2026-09-18): "fewer than 50 employees in early 2025 and roughly 200 to 300 by May 2026", a range

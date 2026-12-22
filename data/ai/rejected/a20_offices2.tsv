@@ -1,0 +1,12 @@
+name	reason
+Essential AI	Greenhouse 'essential' is an anesthesia staffing board (postings do not name Essential AI): same-name trap, not used.
+Turing	Greenhouse 'turing' belongs to Turing (turing.com, Palo Alto), not our Turing (tur.ing, Tokyo autonomous driving): same-name trap, not used.
+Sea AI Lab	Ashby 'sail' postings do not name Sea AI Lab (another firm called Sail): not used.
+Sanctuary AI	Ashby 'sanctuary' postings do not name Sanctuary AI: not used.
+Snowflake AI Research	Ashby 'snowflake' is the whole Snowflake board (parent's offices, sales roles); the division's own sites are not separable: not used.
+Outrider	Board (linked from site) lists Waco TX (autonomous vehicle operator roles, likely customer yards) and Henderson (vehicle assembly roles; state not given, possibly Henderson CO next to the Brighton HQ): left out for a human to check.
+Alembic	Dunwoody GA: 2 on-site SRE/network roles, possibly a compute site rather than an office: left out.
+Triomics	3 on-site India postings give only a street fragment ('#1 145 5ht main road'), no city: left out.
+Blitzy	2 on-site India postings give 'Kirtane Baugh' (a locality, likely Pune) without a city: left out for a human to check.
+Meshy	On-site postings are at 'Sunnycale' (Sunnyvale, the HQ already held): nothing new.
+Zipline	Only Ann Arbor (autonomy engineering), Kigali, Abidjan and Lagos (country/regional roles) taken from Greenhouse flyzipline; US metro postings (Dallas-Fort Worth, Phoenix, Atlanta, Houston, Austin, Tampa, Chicago, LA, San Diego, Seattle, San Antonio, Las Vegas) are construction, flight-ops and charging-site roles (delivery hubs = fulfilment sites) and Esparto/Half Moon Bay/Amarillo are flight-test sites: left out.

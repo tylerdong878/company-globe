@@ -1,0 +1,67 @@
+name	reason
+Personetics	No street address found on personetics.com home/contact/about/company/privacy/legal/terms/imprint pages or sitemap legal/contact pages (read 2026-12-21).
+Fathom	Only address on the firm's privacy and terms pages is Fathom Video Inc., 2261 Market Street #4156, San Francisco, CA 94114, a numbered mailbox at an address earlier rounds found used as a virtual mailbox; not used.
+/dev/agents	No street address found on sdsa.ai served pages or sitemap pages (read 2026-12-21).
+Daydream	No street address found on daydream.ing served pages or sitemap pages (read 2026-12-21).
+Deep Cogito	No street address found on deepcogito.com served pages or sitemap pages (read 2026-12-21).
+Distyl AI	About page lists offices (New York, San Francisco, London) without street addresses; no street address on other served pages (read 2026-12-21).
+Dropzone AI	No street address found on dropzone.ai served pages or sitemap pages (read 2026-12-21).
+Emerald AI	No street address found on emeraldai.co served pages or sitemap pages (read 2026-12-21).
+Nym	Company facts page says HQ New York City (additional office Tel Aviv) but gives no street address (nym.health/company-facts, read 2026-12-21).
+Orbital Industries	Privacy policy gives the UK registered office and UK postal address 10 John Street, London WC1N 2EB (Orbital Materials Ltd) and a US office in El Segundo; not clear the London address is a working office, so left for a human (see NOTES).
+Apollo Go	No street address found on apollogo.com served pages (read 2026-12-21).
+Monumental	No street address found on monumental.co served pages or sitemap pages (read 2026-12-21).
+Prewave	prewave.com robots.txt answered 503: stayed away.
+Yalo	No street address found on yalo.ai served pages or sitemap pages (read 2026-12-21).
+G42	robots.txt check failed (ROBOTS_DENY(0)) for https://www.g42.ai: stayed away.
+Xiao-i	robots.txt check failed (ROBOTS_DENY(0)) for https://www.xiaoi.com/en: stayed away.
+Silicon Intelligence	robots.txt check failed (ROBOTS_DENY(0)) for https://www.guiji.cn: stayed away.
+01.AI	Contact page gives only the HQ city (Beijing) and ICP numbers, no street address (01.ai/contact, read 2026-12-21).
+Pony.ai	No street address on pony.ai home/contact/about/privacy pages (read 2026-12-21).
+ModelBest	No street address on modelbest.cn served pages (read 2026-12-21).
+CloudWalk Technology	robots.txt check failed (ROBOTS_DENY(0)) for https://www.cloudwalk.cn: stayed away.
+Tabnine	tabnine.com robots.txt answered 502: stayed away.
+Pangram	No street address on pangram.com served pages (terms name New York law only; read 2026-12-21).
+ShengShu Technology	robots.txt check failed (ROBOTS_DENY(200)) for https://www.vidu.com: stayed away.
+Inception (G42)	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages: no street address found.
+ServiceNow AI Research	servicenow.com answered 403 to every page tried (locations, research, company); its own site refuses us, so stopped.
+OpenScale	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages: no street address found.
+Mecka AI	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages: no street address found.
+LawZero	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages: no street address found.
+Veeda AI	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages: no street address found.
+Coco Robotics	Only address on the site is the Santa Monica one earlier rounds found (different city from our Los Angeles HQ); not moved.
+Tensordyne	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages: no street address found.
+Google DeepMind	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages: no street address found.
+Adalat AI	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages: no street address found.
+SolveAI	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages: no street address found.
+SkillCorner	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages: no street address found.
+Humain	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages: no street address found.
+Waabi	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages: no street address found.
+Deemos	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages and an address-label scan: no street address found.
+PixVerse	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages and an address-label scan: no street address found.
+Enflame	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages and an address-label scan: no street address found.
+LiblibAI	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages and an address-label scan: no street address found.
+Megvii	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages and an address-label scan: no street address found.
+Tenzai	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages: no street address found.
+Cambricon Technologies	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages and an address-label scan: no street address found.
+Trillion Labs	No street address on trillionlabs.co home/contact/about/privacy pages or sitemap pages, nor after an address-label scan (read 2026-12-21).
+Baidu ERNIE	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages and an address-label scan: no street address found.
+DeepRoute.ai	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages and an address-label scan: no street address found.
+Alibaba DAMO Academy	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages and an address-label scan: no street address found.
+Kling AI	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages and an address-label scan: no street address found.
+AgiBot	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages and an address-label scan: no street address found.
+Video Rebirth	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages: no street address found.
+Xiaomi MiMo	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages and an address-label scan: no street address found.
+StepFun	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages and an address-label scan: no street address found.
+Spirit AI	Retry 2026-12-21 with wider paths (home, contact, about, privacy, legal, terms, imprint) plus sitemap legal/contact pages and an address-label scan: no street address found.
+Tavus	Privacy policy gives only 2261 Market Street STE 86391, San Francisco (virtual mailbox), as earlier rounds found; not used.
+AssemblyAI	Terms give only 169 Madison Ave STE 38365, New York (virtual mailbox); not used.
+Artisan	Privacy policy gives only 2261 Market Street STE 62890, San Francisco (virtual mailbox); not used.
+Brain Co.	Privacy notice gives only 2261 Market Street #75563, San Francisco 94114 (numbered mailbox at a virtual-mailbox address); not used.
+EvenUp	Site footer gives only 548 Market St, PMB 69706, San Francisco (private mailbox); not used.
+HiddenLayer	Privacy page gives 14900 Avery Ranch Blvd Box 201 Suite C200, Austin TX (mailbox); not used.
+Sublime Security	Privacy page gives only 712 H St NE, PMB 14, Washington DC (private mailbox); not used.
+Perplexity	perplexity.ai legal pages answered 403: stopped.
+DevRev	devrev.ai answered 429: not retried.
+rinna	rinna.co.jp robots.txt gave no answer again (2026-12-21): stayed away.
+Telexistence	telexistence.com robots.txt gave no answer again (2026-12-21): stayed away.

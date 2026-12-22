@@ -1,0 +1,12 @@
+name	reason
+Meshy	JSON-LD numberOfEmployees on own site is a range or not a number ({"@type": "QuantitativeValue", "minValue": 50, "maxValue": 100}), not a headcount
+Nooks	JSON-LD numberOfEmployees on own site is a range or not a number ({"@type": "QuantitativeValue", "minValue": 200}), not a headcount
+Qualified Health	JSON-LD numberOfEmployees on own site is a range or not a number ({"@type": "QuantitativeValue", "value": "Small, Exceptionally High-Performing Team"}), not a headcount
+Traversal	JSON-LD numberOfEmployees on own site is a range or not a number ({"@type": "QuantitativeValue", "maxValue": 50, "minValue": 11, "unitText": "Person"}), not a headcount
+Safe Superintelligence	Wikipedia infobox employees 50 (July 2025) has no citation in the infobox (en.wikipedia.org/wiki/Safe_Superintelligence_Inc., read 2026-12-19)
+Multiverse Computing	Wikipedia infobox employees 480 (2026) has no citation in the infobox (en.wikipedia.org/wiki/Multiverse_Computing, read 2026-12-19)
+Baichuan	Wikipedia infobox employees 170 (2023) has no citation in the infobox (en.wikipedia.org/wiki/Baichuan_AI, read 2026-12-19)
+Runway	Wikipedia infobox employees 265 has no date and no citation (en.wikipedia.org/wiki/Runway_(company), read 2026-12-19)
+Sakana AI	Wikipedia infobox employees 20 (2024) cites a Bloomberg article (2024-09-17, paywalled) and sakana.ai/seed-round; quote not verified in time
+Nscale	own-site '500 employees' snippet is a founder bio about another company, not Nscale's headcount
+Qualified Health	own-site '2,500 employees' snippet describes a founder's earlier company; JSON-LD numberOfEmployees is text, not a number

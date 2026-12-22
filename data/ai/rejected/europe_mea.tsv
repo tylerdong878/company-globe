@@ -1,0 +1,56 @@
+name	reason
+Sber	Diversified state bank; GigaChat/Kandinsky come from an in-house unit (division-type, labs scope per SCHEMA) - not covered here, flagged in NOTES
+Delhi	Not a firm: Epoch affiliation artefact on EleutherAI's Pythia models
+Yandex	Diversified tech company; Alice AI (YandexGPT) is a division-type unit (labs scope) - flagged in NOTES
+PleIAs	Not researched: pleias.fr redirects to pleias.ai, whose robots.txt disallows ClaudeBot, anthropic-ai and Claude-Web
+T-Bank	Bank; T-Pro models come from an in-house unit (division-type, labs scope) - flagged in NOTES
+Deci AI	Acquired by Nvidia (2024); no longer a distinct brand
+Swisscom	Telecom operator, not AI-native; Apertus models are from the Swiss AI Initiative (EPFL/ETH/CSCS, academic)
+AstraZeneca	Pharma company, not AI-native; REINVENT comes from an internal research group
+Peptone	Borderline: site now presents a drug-discovery biotech measuring disordered proteins; AI is not stated as the product; last round $40m (2022)
+Taptap	Game platform; HGRN2 is an academic collaboration; not an AI-native European firm
+TW3 Partners	Consultancy (excluded category); models are community merges
+Veed	Borderline: video-editing SaaS since 2018 that added AI (Fabric 1.0 model); excluded as established software adding AI features
+Intelligent Internet	No HQ city, headcount or funding found in sources reached; revisit
+Papla Media	Site unreachable (robots.txt fetch timed out); nothing verified
+Ruliad	Small independent lab; no location, headcount or funding found; revisit
+Haiper	$13.8m seed (tech.eu, 2024-03); HQ city and current status not confirmed in sources read; revisit (Epoch-credited)
+Oristruct Biotech Company	No public source found; Epoch's UK attribution unverified
+University of Oxford	University (excluded)
+Illuin Technology	Borderline: AI consultancy building bespoke solutions (excluded IT-services category); ColPali is a research release
+Ligand Pro	Not researched within budget; small Russian AI-biotech
+Novartis	Pharma company, not AI-native
+Argilla	Acquired by Hugging Face (2024); list under acquirer (labs)
+Silo AI	Acquired by AMD (2024, tech.eu); now an AMD unit - division-type, labs scope
+MTS	Telecom operator; MTS AI is a division-type unit (labs scope)
+Daresbury Laboratory	Government research lab (excluded)
+University of California Los Angeles (UCLA)	University (excluded)
+ASC27	Not researched within budget; small Italian AI firm
+Refact AI	Operator Small Magellanic Cloud Ai Ltd; HQ location and size not found; revisit
+Veriff	Borderline: identity-verification SaaS where AI is a feature of the product, not the product
+ShipBlu	Logistics company, not AI-native
+Aerones	Wind-turbine maintenance robots; no evidence they are driven by learned models
+inFeedo AI	HR-engagement SaaS (since 2013) with an AI chatbot; HQ ambiguous (India/Dubai/New York)
+Taktile	Borderline: decision-engine SaaS for credit and insurance; AI is a component
+Kunduz	Homework Q&A marketplace, AI features only
+Oneleet	Security-compliance SaaS, not AI-native
+TENDERD	Fleet and operations SaaS, not AI-native
+CircuitHub	Electronics manufacturing, not AI-native
+throxy	Outbound sales service run by human SDRs with in-house tooling; not an AI product
+Fluidstack	Out of segment: HQ moved from London to New York in Dec 2025 (Dealroom, Forbes) - for us_infra
+Tractable	HQ conflict (London per tech.eu 2023, New York per Wikipedia; job board lists only US roles) - left for a human
+Speechmatics	Notability not shown by allowed sources (headcount only on Wikipedia, 100-250; last stated round 2019); offices known: Cambridge, London, Belgrade, Brno, Chennai, Boston, Denver
+deepset	Notability not shown (Series B $30m 2023; >70 staff only per Wikipedia); HQ Zinnowitzer Str. 1, Berlin and 165 Broadway, New York per its site
+AutogenAI	Notability not shown (only a $22.3m 2023 round found)
+Nomagic	Total funding not stated ($44m Series B 2025; $22m 2022 - not summed); HQ city not confirmed
+Wandercraft	Borderline embodied (self-balancing exoskeletons, humanoid); $75m 2025 (tech.eu); HQ city not confirmed in sources read
+Flexion	Zurich robotics foundation-model start-up; no funding or headcount source found
+D-ID	No qualifying funding or headcount source found
+NeuReality	Site behind a bot challenge; nothing verified
+Kandou AI	$225m Series A (tech.eu weekly roundup, 2026-03) but HQ city not stated
+BeyondMath	London physics-AI; only an $18.5m seed confirmed; the $185m 2026 round was not read
+Plumerai	Not notable: $8.7m Series A, about $17m total (tech.eu)
+Antiverse	Not notable: $9.3m Series A (tech.eu)
+Ethos	Consultancy-cum-recruitment firm, $3.25m (tech.eu)
+n8n	Borderline: workflow-automation platform that added AI agents; not researched further
+Lelapa AI	South African language AI; no qualifying funding or headcount found

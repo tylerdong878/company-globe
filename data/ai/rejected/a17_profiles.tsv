@@ -1,0 +1,24 @@
+name	reason
+Google DeepMind	founders (Hassabis, Legg, Suleyman per Wikipedia infobox) held back: record has parent Alphabet and check.py flags founders on any record with a parent; products were set
+Zoox	founders (Tim Kentley-Klay, Jesse Levinson per Wikipedia infobox) held back: parent Amazon, checker flags founders on records with a parent; no named products on zoox.com
+SpaceX Super Intelligence	founders (Elon Musk, Kyle Kosic, and others per Wikipedia) held back: parent SpaceX, checker rule
+Graphcore	founders (Nigel Toon, Simon Knowles per Wikipedia infobox) held back: parent SoftBank Group, checker rule
+Mobileye	founders (Amnon Shashua, Norio Ichihashi, Ziv Aviram per Wikipedia infobox) held back: parent Intel, checker rule
+DeepSeek	founder Liang Wenfeng (Wikipedia infobox) held back: parent High-Flyer, checker rule
+Waymo	only one named product on waymo.com (Waymo Driver); Wikipedia infobox lists none
+Recursive Superintelligence	only one named product (Recursive Flint)
+LG AI Research	only one named product (EXAONE)
+Moonvalley	only one named product (Marey)
+Hippocratic AI	only one named product (Polaris 6.0)
+Flapping Airplanes	robots.txt disallows us
+Inception (G42)	site answered 403
+Wayve	site answered 202 bot wall; Wikipedia products field says only SaaS
+Fluidstack	site answered 429
+Synthesia	Wikipedia products are generic (synthetic media, video editing software); site menu lists generic feature names only
+Ema	site names the founder by first name only (Surojit)
+Darktrace	Wikipedia says founded by mathematicians and cyber defence experts at Invoke Capital, no names
+Xiao-i	Wikipedia infobox has no founders
+ModelBest	Wikipedia infobox has no founders
+MetaX	product names on its site are Chinese-only series names; not translated
+StepFun	homepage is script-rendered, no readable text
+Baichuan AI	homepage is script-rendered, no readable text

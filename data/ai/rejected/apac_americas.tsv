@@ -1,0 +1,49 @@
+name	reason
+Hailuo AI	Product of MiniMax, which has its HQ in Shanghai: china segment
+Samsung	Samsung Research is covered by the labs agent (labs_names.txt)
+Samsung SAIT AI Lab	Samsung division: labs agent (Samsung Research in labs_names.txt)
+NCSOFT	Its AI unit NC AI is in labs_names.txt
+Preferred Networks Inc	In labs_names.txt (Preferred Networks)
+Kakao	In labs_names.txt
+Naver AI Lab	NAVER is in labs_names.txt
+CyberAgent	Established internet and advertising company, not AI-native; a CyberAgent AI Lab division would be labs scope
+Fujitsu	Diversified IT company; its models (Takane, Fugaku-LLM) are product work, not a distinct named AI lab
+NTT Communication Science Laboratories	General corporate research lab of NTT, not an AI-native firm; any NTT AI division would be labs scope
+NEC Corporation	Diversified IT and electronics company; cotomi is a product line, not a distinct AI lab
+Softbank	Telecom and investment group; its LLM subsidiary SB Intuitions is included separately as a division
+LINE Corporation	Established internet company (now LY Corp.), not AI-native
+Trend Micro	Established security-software company that added AI
+Honda	Automaker
+Foxconn	Electronics manufacturer
+KT	Telecom operator; Mi:dm is a telco product, not an AI-native firm
+Indosat	Telecom operator
+Tech Mahindra	IT services company
+FPT Software AI Center	AI centre of an IT services company
+Apollo Radiology International	Teleradiology services provider; its models were co-developed with Google
+Mila - Quebec AI (originally Montreal Institute for Learning Algorithms)	Academic research institute
+Asia university	University
+Nagoya University	University
+Sanskriti School	School
+Skywork AI	Subsidiary of Kunlun Tech (Beijing) despite its Singapore entity: china segment
+Valence Labs	AI research unit of Recursion, an AI drug-discovery company with its HQ in the US: list under Recursion (US segment)
+Dreamfold	Own site footer gives Stanford Research Park, Palo Alto, so HQ appears to be in the US (out of segment); small team
+Superside	Creative agency (services), not AI-native
+Helloverify	Background-screening service, not AI-native
+Miso	Home-services marketplace
+Fountain	Hiring software; HQ in the US
+Baubap	Micro-lending fintech
+GoJom	Real-estate services
+Clau	Real-estate app
+Treinta	SMB bookkeeping software that added AI tools
+Swipe	Invoicing and billing SaaS with an AI assistant
+MedPiper Technologies, Inc	Insurance infrastructure
+Peoplebox.ai	HR and performance-management SaaS that added AI
+QueryPie AI	Data-access and security platform repositioned as an agent platform; established software with AI added (borderline)
+Morphle Labs	Digital-pathology scanning hardware, not robots driven by learned models
+Verihubs	Identity-verification (eKYC) API where AI is one component (borderline; deepfake detection is its current pitch)
+UrbanKisaan	Vertical-farming company; its foundation-model pivot is unverified
+Untether AI	Inactive: AMD hired its whole engineering team in June 2025 and its products were discontinued (Tom's Hardware, HPCwire)
+Twelve Labs	Out of segment: its site lists San Francisco first among its offices (SF, Seoul, New York, London, Pangyo); hand to a US agent
+Uniphore	Out of segment: Wikipedia gives its HQ as Palo Alto, California
+Tractian	Out of segment: its site footer gives 756 W Peachtree St NW, Atlanta, GA
+Glance	Consumer lock-screen content platform (InMobi), not AI-native

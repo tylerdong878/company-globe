@@ -1,0 +1,68 @@
+name	reason
+Cartesia	needs founded only; cartesia.ai homepage and JSON-LD give founders (already stored) but no founding year
+Firecrawl	firecrawl.dev homepage names API endpoints (/scrape, /search, /agent, /crawl), not product names
+Suki	suki.ai/solutions gives no clear product names (only fragments such as Suki Log)
+Nabla	nabla.com homepage gives no product names
+Einride	einride.tech names only one product (Saga, its freight operating system); 2-8 needed
+Starship Technologies	en.wikipedia infobox Products is the generic "Delivery robots"; homepage gives no product names
+TensorWave	product pages list AMD Instinct accelerators (AMD products) and generic services (Bare Metal, Managed Kubernetes)
+Horizon3.ai	horizon3.ai answers 403 (bot challenge)
+Mythic	mythic.ai/company names only Laura Fick as co-founder; no matching en.wikipedia page; founded not stated
+Noxtua	noxtua.com/about answers 404
+Reliable Robotics	reliable.co/company has no founder or founding-year text; no en.wikipedia infobox match
+Valkai	valkai.com homepage has no founder or founding-year text
+Acrab	acrab.ai homepage has no founder text or product names
+Magic	magic.dev homepage has no founder or founding-year text
+Normal Computing	normalcomputing.com/about has no founder text in the served HTML
+Genesis AI	genesis.ai homepage has no founder text
+XCENA	xcena.com gives Founded 2022 (stored) but no founder names; products MX1/MX1P already stored
+Viktor	viktor.com JSON-LD foundingDate 2023 (stored); no founder names
+Inceptive	inceptive.com says "Founded by AI and biochemistry pioneers in 2021" without names
+Pano AI	pano.ai homepage names only Pano Stations; no founding year stated
+Intenseye	intenseye.com homepage gives no clear product names
+Qodo	qodo.ai homepage product names unclear (JS-rendered); wrote employees only
+Cradle	cradle.bio homepage names only "Cradle Platform"
+Lawhive	lawhive.co.uk homepage gives no product names
+WisdomAI	wisdom.ai homepage lists generic agent types (Report Agent, Analytics Agent); founded not stated
+Luminai	luminai.com homepage gives no clear product names
+Rox	rox.com homepage fragments (Rox Browser, Rox Data) not clearly product names; founded not stated
+Hume AI	hume.ai and hume.ai/about are JS-rendered; no product or founder names in served HTML
+Sanctuary AI	sanctuary.ai homepage gives no product names in served HTML
+Labelbox	labelbox.com homepage names only Alignerr; 2-8 needed
+Megvii	en.wikipedia employees 2,349 is a 2019 figure (stale); no product names extracted
+Midjourney	en.wikipedia infobox gives one product version (Midjourney V8.2); 2-8 needed
+OpenRouter	en.wikipedia infobox Founded 2023 (stored); no founders; infobox Owner Stripe, Inc. not acted on (see NOTES)
+Nous Research	needs founders; nousresearch.com homepage names none
+Zyphra	zyphra.com/about has no founder text
+Runpod	runpod.io JSON-LD foundingDate 2022-10-31 (stored); no founder names on homepage, /about or /company
+Krea	krea.ai has no founder text; /about 404
+Galbot	galbot.com homepage links a founder page but names no founders in served HTML
+Astribot	astribot.com homepage has no founder text
+RadixArk	radixark.com homepage has no founder text
+GenRobot AI	genrobot.ai homepage has no founder text
+KARAKURI	karakuri.ai/company answers 404
+Bear Robotics	bearrobotics.ai/company answers 404
+Nixtla	nixtla.io/company has no founder text in served HTML
+Chai Discovery	chaidiscovery.com homepage has no model or product names in served HTML
+Taalas	taalas.com homepage gives no clear product names
+Ambience Healthcare	ambiencehealthcare.com homepage gives no clear product names
+Mindee	mindee.com homepage gives only generic API names
+Enveda	enveda.com homepage gives no product names
+Zenity	zenity.io homepage names only "Zenity Platform" and "Zenity Labs" (research unit)
+Daytona	daytona.io homepage fragments (Sandboxes, Secrets) are features, not product names
+XBOW	xbow.com homepage gives no product names
+K Health	khealth.com homepage gives no product names; en.wikipedia founders match stored record
+Arcade	arcade.dev names Arcade Registry and Arcade Runtime; unclear whether these are products or features, left out
+Physical Intelligence	physicalintelligence.company answered 429
+World Labs	en.wikipedia "World Labs" serves the Fei-Fei Li article; not used (founders taken from worldlabs.ai/about)
+Avicena	avicena.tech names only one product (LightBundle)
+Fourier	fftai.com homepage gives no product names in served HTML
+GMI Cloud	gmicloud.ai homepage gives no named products beyond the company name
+Leju Robotics	lejurobot.com robots.txt denies us
+Robotera	robotera.com homepage is JS-rendered; no product or founding text in served HTML
+Aescape	aescape.com homepage gives no product names or founder text
+SkillCorner	skillcorner.com lists data products by generic type (Physical Data, Tracking Data, Event Data, Game Intelligence); left out
+Neolix	neolix.ai homepage gives no product names in served HTML
+Siro	siro.ai homepage gives no product names
+Outrider	outrider.ai answers 202 (bot challenge)
+Playground	en.wikipedia "Playground (company)" is a different firm (personal lubricants, 2022); same-name trap, not used

@@ -1,0 +1,30 @@
+name	reason
+SmartRecruiters (all 232 guessed firms)	api.smartrecruiters.com robots.txt disallows * (allows only LinkedInBot); no SmartRecruiters requests made beyond robots.txt
+Moonshot AI	guessed greenhouse:moonshot (27 postings, Lewisville/Denton TX) and ashby:moonshot (1, New York) are another Moonshot; Kimi/Moonshot AI is Beijing-based
+Essential AI	guessed greenhouse:essential is Essential Anesthesia Management (same-name trap, as round 11 found)
+Preferred Networks	careers page links Talentio (open.talentio.com/r/1/c/preferred), which answered 403 in round 11; no count
+NEURA Robotics	jobs.neura-robotics.com is a job-shop (talentsconnect) Nuxt app with no job links or JobPosting data in the HTML; no public API used
+Einride	careers.einride.tech embeds Jobylon (cdn.jobylon.com/embedder.js); no public count API known, not counted
+Rebellions	careers page links rebellions.career.greetinghr.com (greetinghr is a dead-end host from earlier rounds)
+Sakana AI	careers page links only a Google Form (forms.gle); no board
+Moonvalley	careers page still links jobs.ashbyhq.com/moonvalley-ai, which answered 404 in round 11; not refetched
+EvenUp	careers page links jobs.ashbyhq.com/evenup, which answered 404 in round 11; not refetched
+Surge AI	guessed ashby:surge-ai (36 postings, 35 US-remote) kept out as in round 11: postings name 'Surge' but never surgehq.ai; same-name risk
+Pathos AI (ashby:pathos)	guessed ashby:pathos (3 SF postings) names no Pathos AI in 0 of 3; the careers page links Rippling 'pathos', which was used instead
+Reality Defender	careers page shows Rippling but no slug in HTML; guessed rippling:realitydefender is 404; guessed ashby:realitydefender has 1 'Global Remote' posting (likely legacy); no count
+Lightricks	careers.lightricks.com front end reads greenhouse:lightricks, whose departments tree lists 0 jobs (2026-12-16); no count
+Noxtua	careers page links noxtua.jobs.personio.de postings, but the Personio XML feed answered 404; no count
+Superhuman	careers page links job-boards.greenhouse.io/grammarly, which answered 404 in round 11; not refetched
+Spirit AI	careers page links a Feishu board (Chinese job host, no public count API)
+MetaX	careers page links recruitment.metax-tech.com (Chinese job host, not used)
+Orca AI	careers link is a TeamMe page (orcaai.teamme.link); no public count API known
+Rylo	careers page has only a Comeet apply-by-email address, no company UID/token; no count
+NestAI	careers page mentions Teamtailor but links no Teamtailor host; no count
+Skywork AI	careers page mentions Breezy, Greenhouse and Pinpoint in scripts but links no board; no count
+Essential AI	careers page still links jobs.ashbyhq.com/essentialai (404 in round 11); not refetched
+SpaceX Super Intelligence	careers page links SpaceX's own Greenhouse postings (parent board); counts left null as in round 11
+RBC Borealis	careers page links jobs.rbc.com (RBC-wide Phenom site, filtered page); no Borealis-only count read
+Draftwise	Dover link; round 11 found the Dover JSON unusable; not retried
+Nebius office candidates	Greenhouse cities not added: Independence (Kansas City data centre), Lappeenranta and Mantsala (Finland data centres), New Jersey, Oklahoma, Minnesota (sites), Bethune (data centre); Chennai and Hyderabad (4 each) and Palo Alto (4) need a human (Greenhouse gives no workplace type; Indian roles may be group companies)
+UVeye office candidates	Comeet field-service and area-sales postings (one each in Minneapolis, Austin, San Antonio, Chicago, Indianapolis, Las Vegas) are single field roles, not offices
+PhaseV	Cambridge, MA office (One Broadway, 5 postings) left out at merge: likely the same office as the Boston HQ we hold (wave 10)

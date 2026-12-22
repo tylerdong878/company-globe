@@ -1,0 +1,81 @@
+name	reason
+WeRide	Board lead 'China (2)' is a country label. Homepage city list (Riyadh, Shenzhen, Shijiazhuang, Nagoya, Leuven...) is its robotaxi/robobus operating footprint, not offices.
+LG AI Research	Gangseo-gu (31 postings, 'LG AI Research Magok') is a district of held Seoul.
+Reka AI	Board lead 'US (2)' is a country label; JSON-LD address 530 Lawrence Expressway is already held at address precision.
+River AI	'San Francisco Bay Area' (3) is a metro label; postings are data-centre site ops.
+Hugging Face	Workable leads 'France (3)', 'United States (2)' are country labels; no new city with 2+ non-remote postings.
+fal	'Turkey (4)' lead is a country label; no new city. (SF address set via set_coords.)
+Path Robotics	San Francisco: both postings say 'Columbus, OH / San Francisco, CA' (multi-city). About-page city list (Toronto, SF, Palo Alto, New York) sits under 'Key Investors' and gives investor locations.
+Stability AI	EU Greenhouse host boards-api.eu.greenhouse.io: robots.txt gave no answer, so not read; lead 'United States (2)' is a country label anyway.
+PolyAI	EU Greenhouse host robots.txt gave no answer, so not read; leads are country labels.
+TensorWave	Tucson, Miami, New Kensington (100 Technical Lane): on-site data-centre technician postings, data-centre sites, not offices.
+voize	Dortmund, Frankfurt, Munich, Cologne, Hamburg, Hannover, Göttingen, Karlsruhe, Nuremberg: multi-city postings, mostly remote (3 or fewer hybrid each, all multi-city).
+Black Forest Labs	Berlin, Frankfurt, Munich, Zurich, London, Paris, Amsterdam, Los Angeles: multi-city postings ('office-based in Freiburg or remote-first'); Freiburg and San Francisco are held.
+Hippocratic AI	Seattle, Columbus, Pittsburgh, Charlotte: postings are on-site at client health systems ('five days a week' at the client).
+Qdrant	Leads are country labels (Germany, Spain, France, Netherlands).
+Aidoc	Lead 'US (7)' is a country label; no new city.
+Weaviate	Lead 'United States (2)' is a country label; JSON-LD address Prinsengracht 769A is the held Amsterdam office (no official NL geocoder allowed, so no set_coords).
+Human Archive	'India (12)', 'China (5)' leads are country labels; only Gurgaon (3 on-site) was added.
+Basecamp Research	Boston (5 on-site, 'offices in Boston and London'): its Boston lab is LabCentral, 238 Main St, Cambridge MA, which we hold as Cambridge (round 7).
+OpenRouter	'San Francisco Bay Area, California' (4 hybrid) is a metro label.
+Retell AI	'San Francisco Bay Area' (11 on-site) is a metro label; we hold Redwood City (JSON-LD 540 Price Ave).
+Luminai	'SF Bay Area' (11) is a metro label; San Francisco is held.
+Triomics	Lead 'India (5)' is a country label; no city with 2+ non-remote postings.
+Profluent	'Hybrid (2-3 days on-site)' is a workplace label for held Emeryville.
+EnCharge AI	Leads 'India (6)', 'U.S. (2)' are country labels; Bengaluru and Santa Clara are held.
+Eleos Health	Leads 'US (9)', 'Tel Aviv District (2)' are a country and a district label; Tel Aviv is held.
+LanceDB	'San Francisco Bay Area' (2) is a metro label; Canada/US leads are country labels.
+Read AI	'Read AI - Seattle HQ' is the held Seattle office.
+11x	Lead 'United States (4)' is a country label.
+Kernel	Cincinnati (8) and Seattle (5): every posting lists San Francisco, New York, Seattle and Cincinnati together (multi-city); contact-page Claymont DE address is a mailing address.
+Salience Labs	Lead 'Bay (4)' is a metro label.
+ai&	Tokyo (20): every posting says 'Yokohama; Tokyo' (multi-city with held Yokohama).
+Armadin	Lead 'United Kingdom (2)' is a country label.
+Avride	Charlotte, Towson, Corvallis: part-time robot service technician roles (delivery-robot service sites).
+Blitzy	Leads India, London, Washington DC, Miami: the current board has no city with 2+ non-remote postings.
+Blue J	'Toronto, Canada (11)' is held Toronto.
+Cartesia	'*HQ - San Francisco' is held San Francisco.
+ChipAgents	Tokyo/Seoul: a country manager role plus a multi-city posting ('San Jose, CA / Tel Aviv / Tokyo / Hsinchu / Seoul').
+Eka Robotics	'Boston Area' (13 on-site) is a metro label; Cambridge is held.
+Firecrawl	'Toronto Hub' is held Toronto.
+GC AI	NYC and Chicago: 2 hybrid each, one multi-city; postings say it 'plans to establish permanent offices in more hub cities'; careers filter list only.
+Generalist AI	'San Francisco Bay Area (San Mateo)' and 'Boston (Somerville)' are the held San Mateo and Somerville offices.
+Gimlet Labs	South Carolina and Santa Clara: data-centre site-lead postings.
+HiddenLayer	Lisbon (3): Greenhouse office entry 'Remote' on all three, though one says 'In person' for a new R&D team (for a human).
+Higgsfield	'San Francisco Bay Area' (held SF), New York (6 non-remote) and Los Angeles (3): postings say the San Francisco office is required for meetings; no NY or LA office named.
+Hume AI	'Hume AI HQ' names no city.
+Inworld AI	Country leads; careers FAQ says roles are in Mountain View 'with others in Switzerland, Germany, Serbia, the UK and Vancouver' (roles, not offices).
+Labelbox	'San Francisco Bay Area' (11) is a metro label; SF is held.
+MatX	'Mountain View (HQ) or Remote' is held; 'Israel (2)' is a country label.
+Mind Robotics	Normal IL: 100 Rivian Motorway, on-site at a customer (Rivian plant).
+Mirage	'Union Square, New York City' is a district of held New York.
+Nooks	'Ireland (6)' is a country label; 'United States (Any Time Zone)' is remote.
+Toloka	Leads are 'European Union', 'Contractors', 'Staff' labels; JSON-LD Schiphol Boulevard 165 is probably the held Amsterdam office (Haarlemmermeer).
+Unconventional AI	Caesarea: every posting says 'Tel Aviv; Caesarea Israel' (offered with held Tel Aviv).
+WitnessAI	'Bay Area (3)' is a metro label.
+XBOW	'US East Coast (4)' is a region label.
+Dyna Robotics	Austin: 2 on-site postings that list Redwood City and Austin (US manufacturing, contract manufacturers); 'Customer Site' label.
+Tennr	'Northeast Region' is a sales territory.
+Midjourney	'San Francisco Bay Area Hybrid' is held SF.
+NestAI	Careers location filter (Turku, Tampere, Tallinn, Stockholm, Oulu, Jyväskylä) with 0 counts; postings say 'Helsinki, Tampere, Turku, Oulu, Jyväskylä · Hybrid' (multi-city).
+Tavus	Careers: 'Our HQ is in San Francisco, with teams in London and Munich' (teams, not offices).
+Formation Bio	Careers: hybrid 'hubs' in the San Francisco Bay Area and North Carolina's Research Triangle are metro labels; New York and Boston are held.
+EFFYIC	About page: an independent AI lab in 硅谷 (Silicon Valley), no city.
+Zhuiyi Technology	About page says it has professional service teams (服务团队) in Shenzhen, Shanghai, Beijing, Chengdu; service teams, not offices.
+Zenity	Careers location filter (Comeet) labels only; no board API used.
+Norm Ai	Careers location filter (London, New York City, Washington D.C.) only; no board read.
+Straiker	Homepage JSON-LD gives 157 S Murphy Ave, Sunnyvale while we hold 321 Castro Street, Mountain View; one of them may be outdated (for a human).
+ZeroEyes	JSON-LD 555 E North Lane, Suite 5050, Conshohocken PA vs held Philadelphia: probably the same HQ (for a human).
+Mindee	'1840 Ocean Ave, Santa Monica' on the homepage is a sample driver's licence in an OCR demo.
+Coco Robotics	'our new Venice Beach HQ' is a neighbourhood of held Los Angeles.
+UBTech Robotics	Homepage 'Singapore' appears alone (region selector), no office wording.
+Oxa	Dubai appears in news items only.
+Turing	Nagoya, Osaka, Hiroshima, Fukuoka are autonomous-driving test cities.
+Snowflake AI Research	Dubai is on Snowflake's company-wide contact page; a division lists only its own offices.
+Kling AI	'Cannes' is a film-award mention.
+Hedra	JSON-LD 2261 Market Street STE 5341 is a mailbox address.
+LiveKit	JSON-LD 455 Market St, PMB 195903 is a mailbox address.
+Rylo	JSON-LD 228 Park Avenue S, PMB 58177 is a mailbox address.
+Sublime Security	JSON-LD 712 H St NE, PMB 14 is a mailbox address.
+Bay	JSON-LD Wilmington DE address (108 W. 13th Street) is a registered-agent address.
+Cohere Health	JSON-LD PO Box 1290, Portsmouth NH is a mailing address.

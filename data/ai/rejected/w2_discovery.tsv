@@ -1,0 +1,41 @@
+name	reason
+Otter.ai	No new notability evidence: Wikipedia lists only rounds to 2020 and gives no headcount; Greenhouse board (otterai) shows Mountain View HQ and San Francisco
+Fireflies.ai	No job board found on Greenhouse, Lever or Ashby and no funding total or headcount from an allowed source
+ASAPP	No board found and no round since 2023 or headcount found (as in round 1)
+Forethought	No board found; last known round 2021 (round 1); no new evidence
+PathAI	No round since 2023 or stated headcount found; Greenhouse board: Boston (1325 Boylston St), New York, Memphis
+Viz.ai	No new evidence; Ashby board (viz.ai) lists only US-remote and Tel Aviv postings
+BenchSci	No board found on Greenhouse, Lever or Ashby; no funding source reached
+D-ID	No new evidence (round 1 rejected; no board found)
+NeuReality	No new evidence (no board found; site behind a bot challenge in round 1)
+NetEase Fuxi	Epoch credits NetEase only with Zi Yue (2023-07), an education model from NetEase Youdao, not Fuxi; no Fuxi model or unit page found
+Windsurf (Codeium)	Not a separate firm: its product went to Cognition in the 2025 acquisition (widely reported; not re-verified here). Suggest adding Windsurf and Codeium as aliases on the Cognition record
+Sourcegraph / Amp	Sourcegraph is established code-search software that added AI (Cody); its Greenhouse board (sourcegraph91) is remote-only. No board or source found for a separate Amp company
+Replit	Not re-added: round-1 borderline (established cloud IDE that pivoted to its Agent); no new evidence. Data for a human decision is in round1-us_apps.md
+Elicit	No qualifying funding or headcount found; Ashby board lists Oakland CA and New York
+insitro	Firm job posts say it has 'raised over $700 million' since 2018 (HQ 279 East Grand Ave, South San Francisco), but no round since 2023 or stated headcount was found
+Iambic Therapeutics	Now public (Nasdaq: IAM, per its job posts), HQ San Diego; no funding figure or headcount captured
+Apollo Research	Became a for-profit PBC on 2026-01-20 with an undisclosed seed (its blog); job posts say it 'more than doubled in 2026' and plans to reach 95 people by end-2027, so no stated 50+ headcount. Offices London and San Francisco. Borderline: recheck when a headcount or amount is public
+METR	Non-profit evaluator with no product; not a company under the inclusion rule (not checked further)
+Haize Labs	Small Greenhouse board (New York); no qualifying funding or headcount found
+Galileo	Greenhouse slug 'galileo' belongs to a different firm (Starbase, Texas); Galileo AI not verified
+Anyscale	No round since 2023 and no stated headcount found; Ashby board lists San Francisco, Bengaluru, Palo Alto
+Unstructured	Ashby board is remote-only (no office); funding not checked
+Adaption Labs	Ashby slug 'adaption' is remote-only across many countries; identity and funding not verified
+Project Prometheus	Ashby slug 'prometheus' (San Francisco, Zurich, London) never names the firm in its postings; identity not verified and no allowed source read
+Edison Scientific	Greenhouse slug 'edison' is a different firm; FutureHouse (its parent) is a non-profit
+Genesis AI (Polychain board)	Note only: Greenhouse slug 'genesis' is Polychain Genesis; the Ashby 'genesis' board was used for the Genesis AI record
+Qualcomm AI Research	No Epoch credit to Qualcomm since 2023 in Epoch's all-models CSV; unit offices not sourced
+Snowflake (whole company)	Still rejected as a company; only its AI research unit is added as a division
+Kakao	Epoch credits Kakao only with ProteinINR (2024-01); no distinct AI unit checked
+WeChat AI	Epoch credits WeLM (2023-05); Tencent's AI is already covered by Tencent Hunyuan
+China Unicom	Epoch credits Unichat and Yuanjing (to 2025-01) but no named AI unit was found
+BeyondMath	Read the tech.eu article: the 2026-02 round is a $10M seed extension ('$18.5M' headline), not $185M. Not notable
+Interloom	tech.eu 2026-03-23: $16.5M, not $165M. Not notable
+Adaptronics	tech.eu 2025-11-05: EUR 3.15M (electro-adhesive grippers), not EUR 315M. Not notable
+Deepslate	tech.eu 2026-10-01: EUR 7.7M seed (Berlin voice AI), not EUR 77M. Not notable
+Edra	tech.eu 2026-03-19: $30M Series A (Sequoia), not $309M. Not notable
+Marble	tech.eu's Marble is Marble Imaging (satellite Earth observation, EUR 6M), not an AI company
+Sunrise Robotics	Slovenia industrial robotics: $8.5M (2025-06) plus a $40M Series A (2026-12-01) on tech.eu; no stated total of $50M or more
+Energy Robotics	tech.eu 2025-10-07: $13.5M Series A, not $135M. Not notable
+HN Who is hiring (2026-12)	Scanned 122 top-level posts through the HN Algolia API; no notable AI lab missing from our list surfaced

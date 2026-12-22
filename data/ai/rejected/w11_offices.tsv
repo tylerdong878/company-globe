@@ -1,0 +1,47 @@
+name	reason
+Inflection AI	San Francisco: terms give 455 Market St Ste 1940 PMB 417705, a private mailbox, not an office
+Reka AI	Sunnyvale address in terms is a PMB (530 Lawrence Expy PMB 9004); Sunnyvale already held
+Scaled Cognition	Boston: terms notice address is 7 Whittier Place STE 108 PMB 378, a private mailbox
+Toloka	Wilmington DE: registered address and PMB mailing address only
+Bay	Wilmington DE address in terms (registered-agent style), not an office
+Bretton AI	Wilmington DE: 251 Little Falls Drive is a registered-agent address
+Fish Audio	Dover DE: 1111B S Governors Ave STE 48109 is a registered-agent mailbox
+Arintra	Austin: 5900 Balcones Drive STE 4253 is a mailbox-style suite in a legal notice, not a stated office
+Ultromics	Atlanta: page says Office address 3343 Peachtree Rd NE Ste 145-1626, a mailbox-style suite; left for a human
+Qualified Health	San Carlos: 1180 San Carlos Ave #311 in legal page, mailbox-style; not labelled as an office
+Vahan	New Delhi: incorporation/postal address (C-625 New Friends Colony) only, not labelled an office
+Kling AI	Singapore: terms give a mail address for the KlingAI Team (1 Raffles Place #36-01); not stated to be an office; for a human
+Inception Labs	Redwood City CA 94063 appears as an unlabelled notice address in terms; not added
+Generate Biomedicines	Cambridge MA: 55 Cambridge Parkway appears unlabelled on the terms page; the operator is at 101 South Street, Somerville (held)
+Maven AGI	Burlington MA: 67 South Bedford St address on a legal page not confirmed as an office in context
+Playground	Los Angeles CA 90024 is the copyright-agent notice address in terms
+Snorkel AI	Palo Alto 94301 is a notice address in terms (older address); not added
+Preferred Networks	Dublin: 12 Northbrook Road line in the privacy page, likely an EU representative; not an office
+Tier IV	Munich and London: Enobyte GmbH EU/UK GDPR representatives, not offices
+Kernel	Hamburg and London: DP-Dock and DP Data Protection Services GDPR representatives
+Artisan	Brighton: GDPR Local representative address
+Nooks	Brighton: GDPR Local representative address
+Reality Defender	Brighton: GDPR representative address; guessed Ashby board has 1 remote posting
+Alembic	Brighton: GDPR representative address
+Spellbook	London: The DPO Centre (data protection officer service)
+Tavus	Berlin: heyData GmbH is its data protection officer, not an office
+Instinct	London SE1 7TL: VeraSafe representative
+Snowflake AI Research	Seoul: Snowflake Korea domestic agent for the parent, not the research division
+Noxtua	Amsterdam, San Francisco, Munich, Dublin lines name third-party processors (Framer, Webflow, Salesforce, Google)
+Tensordyne	Sunnyvale, Dublin, San Francisco lines name third-party processors
+Pudu Robotics	Beijing and Zhuhai lines name third-party SDK operators
+Z.ai	Hong Kong: stock-exchange listing, not an office
+Oxa	Dubai: joint venture with Dubai Future Foundation (2026-08-03), not an Oxa office
+Apollo Go	Dubai: MoU with RTA to deploy vehicles, not an office
+Deep Origin	Cincinnati: MIDO LLC is another company
+ChipAgents	Goleta: 110 Castilian Drive Suite 102 is next to our Santa Barbara pin; likely the same site, not a new city
+Nabla	Brooklyn NY 11249 address lies inside held New York
+Centific	Redmond: mail address 14980 NE 31st Way Suite 100; may be its HQ rather than a second office; for a human
+Coco Robotics	Venice Beach HQ already noted by round 10 (may replace the Los Angeles pin)
+Mindee	Santa Monica address is a sample licence in an OCR demo (round 10)
+EvenUp	New San Francisco HQ (2025-07-11): San Francisco already held
+Neurophos	Silicon Valley office post: Sunnyvale already held
+Surge AI	Guessed Ashby board surge-ai: 35 remote postings and 1 in San Diego; no office
+Luminary	Guessed Ashby board: postings say New York or San Francisco (multi-city) or remote/hybrid
+World Labs	Guessed Ashby board: 8 postings, all San Francisco (held)
+Arcade	Guessed Ashby board: 2 remote postings

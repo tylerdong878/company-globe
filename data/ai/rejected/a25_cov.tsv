@@ -1,0 +1,5 @@
+name	reason
+Basis	Left out: the firm's own site www.getbasis.ai bars our crawler in robots.txt (t.get ROBOTS_DENY, 2026-12-19).
+Monaco	Recheck: several outlets report a $50M Series B led by Benchmark (2026-05-12) bringing total funding to over $85M (todaysstartupnews.com, debriefing.io, dealroom news feed, martechcube; martechcube bars us in robots.txt). The fetched todaysstartupnews page confirmed the round and founder Sam Blond but its total line was not read before the deadline moved; would clear the bar if confirmed. HQ not read.
+Mytra	Not reached: mytra.ai home and about pages read (200, robots allowed) but gave no founding, headcount or funding facts (page text is script-rendered); its Ashby board (slug mytra) lists 0 jobs. Also a scope question (warehouse storage robotics; learned models not shown).
+Clay	Not reached, and a scope question: clay.com (read 2026-12-19) is a go-to-market data enrichment platform with AI research agents (Claygents); may count as established software with AI features. No Ashby/Greenhouse board under slug clay.

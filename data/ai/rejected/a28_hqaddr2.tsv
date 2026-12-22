@@ -1,0 +1,20 @@
+name	reason
+Ineffable Intelligence	only address on site is the registered office in Altrincham (WA14 2DT), not London; looks like an agent address
+Olix	only address on site is the registered office in St Albans (AL3 4PQ), not London; looks like an agent address
+Runware	Dns House, 382 Kenton Road, Harrow is an accountant registered-office address (wave 22)
+Recursive Superintelligence	site gives Recursive, Inc. at 1700 Montgomery St, San Francisco, not the London HQ; different city
+Wordsmith	JSON-LD gives 86-90 Paul Street, London EC2A 4NE; our HQ is Edinburgh; different city, not moved
+Gleamer	privacy page gives 14 (and 5) avenue du Général de Gaulle, 94160 Saint-Mandé; our HQ is Paris; different city, not moved
+Toloka	JSON-LD gives Schiphol Boulevard 165, 1118 BG Luchthaven Schiphol; our HQ is Amsterdam; different municipality, not moved
+QCraft	privacy page gives Bldg 16, Guanghua Pioneer Park, 18 Anningzhuang East Rd, Haidian, Beijing; our HQ is Hong Kong; different city
+Starship Technologies	terms give 535 Mission St 17th FL, San Francisco (US entity); our HQ is Tallinn; different city
+ForSight Robotics	site gives Tarshish Industrial Park St 25, Caesarea; our HQ is Yokneam Illit; different city, not moved
+Mindee	legal page gives 14 rue Charles V - CS 26154 - 75181 Paris Cedex (CS/Cedex postal routing); left out as a mail address
+Viktor	only address is 2810 N Church St PMB 20589, Wilmington DE (mail drop)
+Rylo	JSON-LD gives 228 Park Avenue S PMB 58177, New York (mail drop)
+VAST	only address found is its EU GDPR representative in Dublin
+Firmus	only address found is the Singapore PDPC regulator address
+Wonderful	JSON-LD gives Amsterdam locality with no street; our HQ is Tel Aviv
+Decart	JSON-LD gives localities only (San Francisco, Tel Aviv), no street
+Rinna	rinna.co.jp robots.txt gave no answer (status 0): stayed away
+Telexistence	telexistence.com robots.txt gave no answer (status 0): stayed away

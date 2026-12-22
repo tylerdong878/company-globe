@@ -1,0 +1,63 @@
+name	reason
+Darwinbox	Established HR software (founded 2015 per lsvp.com/companies/darwinbox.md) that now markets itself as "AI-Native HCM" (darwinbox.com/en-us, read 2026-12-21); software with AI added, excluded per SCHEMA_ai
+Bloomreach	Established e-commerce personalization software (founded 2009 per lsvp.com/companies/bloomreach.md); bloomreach.com/en/about answered HTTP 403, not retried; excluded as software with AI added
+Oligo	Not AI-native: runtime application-security vendor (Cyber, seed 2022 per lsvp.com/companies/oligo.md, read 2026-12-21)
+P0 Security	Security vendor (access control for users, machines and AI agents, p0.dev read 2026-12-21); seed stage per lsvp.com/companies/p0-security.md; bar not shown
+ProjectDiscovery	Not AI-native: offensive-security and open-source vulnerability-scanning tools (Nuclei) with added AI pentesting (projectdiscovery.io/about-us, read 2026-12-21); no Lightspeed .md page (404)
+Ocean Security	Bar not met: about $28M in total ($8M seed 2024 plus $20M Series A led by Lightspeed, May 2026) per one web search (startupfortune.com "Ocean raises $28 million to blunt AI phishing attacks", aicerts.ai); AI email-security agents, founded 2024 by Shay Shwartz and Oran Moyal (lsvp.com/companies/ocean-security.md)
+Delphina	Bar not met: "We've raised $15M to date" (delphina.ai home, read 2026-12-21); LLM copilot for data science, Radical Ventures portfolio
+Mantic	Bar not met: "To date, we've raised $29m" (mantic.com, read 2026-12-21); AI forecasting lab founded in London in 2024 by Toby Shevlane and Ben Day
+Artificial Agency	Bar not met as shown: launched with $16M (artificial.agency/news press release 2024-07-18); no later total stated
+Spara	Bar not met: $15M raised (spara.com/press, 2025-09/10); AI sales agents
+General Magic	Bar not met: $7.2M seed (generalmagic.inc/press); AI insurance-brokerage agents, Toronto
+OffDeal	Bar not met: $12M Series A led by Radical Ventures plus earlier $4.7M (offdeal.io/about-us, read 2026-12-21); AI-native SMB investment bank
+CentML	Acquired by Nvidia in 2025 (radical.vc/portfolio/centml, read 2026-12-21); list under acquirer
+Solver	Marked "Acquired" on radical.vc/portfolio/solver (read 2026-12-21); not active as a distinct firm
+Ribbon	Marked "Acquired" on radical.vc/portfolio/ribbon (read 2026-12-21); AI recruiting interviewer
+Untether AI	Marked "Acquired" on radical.vc/portfolio/untether-ai (read 2026-12-21); AI inference chips (semi dataset if ever revived)
+Synex	Not AI-native: magnetic-resonance metabolic monitoring device (radical.vc/portfolio/synex)
+Aspect Biosystems	Not AI-native: 3D bioprinting of tissue therapeutics (radical.vc/portfolio/aspect-biosystems)
+Pocket Health	Not AI-native: patient medical-imaging access and sharing (radical.vc/portfolio/pocket-health)
+Automata	Not AI-native: lab-automation robotics and orchestration software (automata.tech/about-us; news: $50M Series B 2022, $40M 2023, $45M Series C 2026-01-29), not AI it builds as the core product
+Duvo	Bar not shown: $32M Series A led by Balderton (duvo.ai/blog/duvo-raises-32-million-series-a-balderton-capital, 2026-10-14), no stated total; duvo.ai/company says "~50 people across Europe & the US" (approximate, not a stated 50+)
+ArthurAI	Bar not met as shown: $15M Series A and $42M Series B (arthur.ai/newsroom), no round since 2023 or stated total found
+DeepScribe	Bar not shown: deepscribe.ai home and /about state no funding total or headcount (read 2026-12-21)
+Vooma	Bar not shown: vooma.com home, /about-us and /newsroom state no funding total or headcount (read 2026-12-21)
+Behavox	Established compliance-surveillance software (Index portfolio) with added AI agents (behavox.com, read 2026-12-21); excluded per SCHEMA_ai
+EthonAI	ethon.ai robots.txt bars us (2026-12-21)
+Natoma	natoma.id robots.txt bars us or gave no answer (2026-12-21)
+nexos.ai	nexos.ai answered HTTP 403 (2026-12-21); not retried
+LabGenius	labgenius.com robots.txt gave no usable answer (treated as barred, 2026-12-21)
+Town.com	town.com robots.txt bars us (2026-12-21)
+Anagenex	anagenex.com answered HTTP 403 (2026-12-21); not retried
+Andesite	Bar not shown: andesite.ai home, /company and /press state no funding total or headcount (read 2026-12-21); AI security-operations platform
+Jack & Jill	Bar not shown: jackandjill.ai home and /about-us state no funding total or headcount (read 2026-12-21); AI recruiting agents, London
+Nabla Bio	Bar not shown: nabla.bio home and /news state no funding total or headcount (read 2026-12-21); generative-AI antibody design
+Firsthand	Bar not shown: firsthand.ai home, /about and /news state no funding total or headcount (read 2026-12-21); AI brand agents for publishers
+Attuned Intelligence	Bar not shown: attuned-intelligence.com home and /about state no funding or headcount (read 2026-12-21); healthcare voice AI, Radical 2025 investment
+Intrepid Labs	Bar not shown: intrepidlabs.tech states no funding or headcount (read 2026-12-21); University of Toronto spinout, AI-driven robotic drug-formulation platform
+Signal 1	Bar not shown: signal1.ai home and /about-us state no funding total or headcount (read 2026-12-21); the "$80 Million" on its home page is a customer-impact case study, not funding
+Mosaic	Bar not shown: mosaic.pe states no funding or headcount (read 2026-12-21); AI deal-modeling for private equity
+Valar Labs	Bar not met as shown: "$22 Million Series A" co-led by DCVC and a16z (valarlabs.com, read 2026-12-21); no stated total
+Backflip AI	Bar not shown: backflip.ai home states no funding total or headcount (read 2026-12-21)
+Catena Labs	Bar not shown: catenalabs.com (now catena.com) home states no funding total or headcount (read 2026-12-21)
+Thread AI	Bar not shown: threadai.com home states no funding total or headcount (read 2026-12-21); domain not matched to the Index entry beyond the name
+Tofu	Bar not shown: tofuhq.com home states no funding total or headcount (read 2026-12-21)
+Limbic	Bar not shown: limbic.ai home states no funding total or headcount (read 2026-12-21); Khosla portfolio, AI for mental-health care
+Curai	Bar not shown: curai.com (now curaihealth.com) home states no funding total or headcount (read 2026-12-21)
+Delian AI	Bar not shown: delian.ai home states no funding total or headcount (read 2026-12-21); Air Street portfolio
+Vivodyne	Bar not shown: vivodyne.com home states no funding total or headcount (read 2026-12-21); Khosla portfolio, lab-grown human tissue with AI
+WindBorne Systems	Re-checked 2026-12-21: windbornesystems.com lists contracts and grants ($48.7M contract ceiling, $4.51M grant), not funding; no funding total or headcount (already rejected in wave 28)
+Cellular Intelligence	Bar not shown: formerly Somite (somite.ai redirects to cellularintelligence.com); "raised over $47M in Series A funding led by Khosla Ventures" (cellularintelligence.com/news, 2025-05-13) plus a later AMD Ventures strategic investment of undisclosed size; no stated total of $50M+
+Radical Health	Bar not met: "$5 Million Pre-Seed Funding" (radicalhealth.ai, read 2026-12-21); AI oncology second opinions, Khosla seed
+Coactive	Bar not met: "$44M Funding raised", "30+ Size of team", founded 2021 (coactive.ai/company, read 2026-12-21); multimodal AI platform, a16z portfolio
+Rabbit	Bar not shown: rabbit.tech/newsroom lists $20M (2023-10-04) and an additional $10M (2023-12-21), no stated total of $50M+ or headcount (read 2026-12-21)
+AKASA	Bar not shown: akasa.com home, /about-us and /newsroom state no funding total or headcount (read 2026-12-21); generative-AI revenue-cycle platform, a16z portfolio
+Rasa	Bar not shown: rasa.com/about (founded 2016, agent-building platform) states no funding total or headcount (read 2026-12-21)
+FurtherAI	Bar not met as shown: "$25M Series A from Andreessen Horowitz" (furtherai.com, read 2026-12-21); no stated total; AI for insurance
+Counsel Health	counselhealth.com robots.txt bars us (2026-12-21)
+Cluely	Bar not shown: cluely.com home states no funding total or headcount (read 2026-12-21)
+Promptfoo	Bar not shown: promptfoo.dev home states no funding total or headcount (read 2026-12-21)
+Deepcell	Bar not shown: deepcell.com home states no funding total or headcount (read 2026-12-21)
+Bayesian Health	Bar not shown: bayesianhealth.com home states no funding total or headcount (read 2026-12-21)
+Otter.ai	Bar not shown: en.wikipedia.org/wiki/Otter.ai (founded 2016 as AISense by Sam Liang and Yun Fu, Mountain View) and otter.ai/careers give no cited headcount or a round since 2023 (read 2026-12-21)

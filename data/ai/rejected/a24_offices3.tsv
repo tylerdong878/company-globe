@@ -1,0 +1,27 @@
+name	reason
+Ubie	Own about page (ubie.life/about_ubie, 2026-12-19) gives offices only as 'Japan and USA' and the Tokyo head office; no US city stated: nothing added.
+Rad AI	Own about page names only its San Francisco office (HQ already held): nothing new.
+ABEJA	Own company page gives only the Tokyo (Minato) head office: nothing new.
+PKSHA Technology	Own homepage/company/office pages scanned: no city other than Tokyo found in static HTML.
+Saltlux	Vietnam subsidiary (Saltlux Technology JSC), US subsidiary (Goover, formerly DeepSignal LLC) and Gwangju subsidiary (Gwangju AI Center) appear on the history page without a city or as separate companies: only the Ulsan branch added.
+Tennr	About page lists executives only, no office cities: nothing added.
+Qventus	Team/working pages give no office city: nothing added.
+Konan Technology	Company overview page names no other office: nothing added.
+AI inside	Pages scanned give only the Minato, Tokyo HQ: nothing added.
+Qdrant	JSON-LD gives only the Berlin HQ: nothing added.
+Weaviate	JSON-LD gives only the Amsterdam entity; careers page describes remote work: nothing added.
+Spellbook	Homepage and linked pages gave no office text: nothing added.
+Gleamer	Homepage and linked pages gave no office text: nothing added.
+Krutrim	Homepage and linked pages gave no office text (likely JS-rendered): nothing added.
+Moore Threads	Homepage gave no answer (status 0) within the time limit: not reached.
+Enflame	Homepage answered 403: not used.
+iMotion	Own robots.txt bars our agents: left out.
+CloudWalk Technology	Own robots.txt bars our agents: left out.
+Joinsilicon	Own robots.txt bars our agents: left out.
+Inception (G42)	Homepage answered 403: not used.
+Standard AI	Homepage answered 202 with no content: not used.
+Zhuiyi Technology	Homepage gives only the Shenzhen (Nanshan) address: nothing new.
+NestAI	Homepage and linked pages gave no office text: nothing added.
+YTL AI Labs	Homepage and linked pages gave no office text: nothing added.
+NAVER Cloud	Homepage gave no office text: nothing added.
+Pibit.ai	About page JSON-LD scanned; no office beyond the South San Francisco HQ found: nothing added.

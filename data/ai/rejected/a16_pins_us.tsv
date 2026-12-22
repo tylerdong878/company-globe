@@ -1,0 +1,140 @@
+name	reason
+Cubist Systematic Strategies	quant San Francisco "4 Embarcadero Center, Suite 800, San Francisco, CA 94111": Census matched a different street "4 THE EMBARCADERO, SAN FRANCISCO, CA, 94111"
+Trexquant Investment	quant Stamford "300 First Stamford Place, Fifth Floor West, Suite 510, Stamford, CT 06902": Census matched a different street "300 STAMFORD AVE, STAMFORD, CT, 06902"
+Chemring	aero Salem "1 Northeastern Blvd, Salem, NH 03079": Census matched a different street "1 NORTHWESTERN DR, SALEM, NH, 03079"
+Hexcel	aero Stamford "Two Stamford Plaza, Stamford, CT 06901": Census matched a different street "2 STAMFORD AVE, STAMFORD, CT, 06902"
+Stoke Space	aero Kent "21009 59th Pl S, Kent, WA 98032": Census matched a different street "21009 59TH AVE S, KENT, WA, 98032"
+Lynred	semi Fairfield "373 US Highway 46W, Fairfield, NJ 07004, USA": Census matched a different street "373 US HWY 46, FAIRFIELD, NJ, 07004"
+proteanTecs	semi Bridgewater "1200 Route 22 East, Bridgewater, NJ 08807": Census matched a different street "1200 US HWY 22, BRIDGEWATER, NJ, 08807"
+EPB Quantum	quantum Chattanooga "10 W M.L.K. Blvd, Chattanooga, TN 37402": Census matched a different street "10 E M L KING BLVD, CHATTANOOGA, TN, 37402"
+IBM	tech Armonk "1 Orchard Road, Armonk, NY": Census matched a different street "1 ORCHARD DR, ARMONK, NY, 10504"
+Odoo	tech Buffalo "40 Fountain Plaza Suite 1200, Buffalo, NY 14202": Census matched a different street "40 FOUNTAIN PARK, BUFFALO, NY, 14223"
+Samsung Electronics	tech Newberry "284 Mawsons Way, Newberry, SC": Census matched a different street "284 MAWSON WAY, NEWBERRY, SC, 29108"
+Autodesk	tech San Francisco "One Market Plaza, San Francisco, CA": Census matched a different street "1 MARKET ST, SAN FRANCISCO, CA, 94108"
+Ibiden	semi Ipswich "33 Turnpike Rd Ipswich, MA, 01938, United States": Census matched a different street "33 TURNPIKE RD, IPSWICH, MA, 01938"
+Wayfair	tech Boston "4 Copley Place, Boston": Census matched a different street "4 COPLEY ST, BOSTON, MA, 02119"
+Tyler Technologies	tech Troy "840 W. Long Lake Road, Troy, MI 48098": Census match "840 W LONG LAKE RD, TROY, MI, 48098" is 1225 km from the current pin
+iCapital	tech New York "One Grand Central Place, New York": Census match "1 GRAND CENTRAL AVE, AMITYVILLE, NY, 11701" is 50 km from the current pin
+Ellington Management Group	quant Torrance "Torrance, CA 90503": no street number in address
+Purple Valley Capital	quant Jacksonville "Jacksonville, FL 32205": no street number in address
+SQS Trading	quant New York "Hudson Square, Manhattan, New York, NY": no street number in address
+Model ML	ai New York "West 41st St, New York": no street number in address
+Model ML	ai San Francisco "Market St, San Francisco": no street number in address
+Air Industries Group	aero Barkhamsted "Barkhamsted, CT 06063": no street number in address
+Beyond Gravity	aero Titusville "Titusville, FL 32780": no street number in address
+Figeac Aéro	aero Wichita "Wichita, KS 67226": no street number in address
+FN Herstal	aero McLean "McLean, VA 22102": no street number in address
+Panasonic Avionics	aero Lake Forest "Lake Forest, CA 92630": no street number in address
+Paramount Group	aero Fort Worth "Alliance Field, Fort Worth, TX 76177": no street number in address
+Camtek	semi Beaverton "Suite 1080, Beaverton, Oregon 97006": no street number in address
+Parade Technologies	semi San Jose "San Jose, CA 95134": no street number in address
+Tokyo Electron	semi Austin "Tokyo Electron America": no street number in address
+Diraq	quantum Palo Alto "U.S. head office": no street number in address
+Diraq	quantum Los Angeles "Technology hub": no street number in address
+Diraq	quantum Chicago "Cryo-test facility": no street number in address
+Diraq	quantum Albuquerque "Cryo-test facility": no street number in address
+Monarch Quantum	quantum Mountain View "Monarch Quantum – Advanced Robotics & Packaging": no street number in address
+Monarch Quantum	quantum Boston "Monarch Quantum – PIC Center of Excellence": no street number in address
+Quantum Computing Inc.	quantum Tempe "Thin-film lithium niobate (TFLN) chip foundry": no street number in address
+Riverlane	quantum College Park "Discovery District": no street number in address
+Apple	tech Cupertino "Apple Park, Cupertino, CA": no street number in address
+Broadridge Financial Solutions	tech Boston "99 High Street": tie: 9 candidates
+Corpay	tech Atlanta "Terminus 100, Atlanta, Georgia": no street number in address
+F5	tech Seattle "F5 Tower, Seattle": no street number in address
+Motorola Solutions	tech Chicago "Heller International Building, Chicago": no street number in address
+Salesforce	tech San Francisco "Salesforce Tower, San Francisco, CA": no street number in address
+Cradle	ai Cambridge "Cambridge Innovation Center, 1 Broadway, Cambridge, MA": tie: 2 candidates
+Humanoid	ai Cambridge "1 Broadway, Cambridge, MA 02142": tie: 2 candidates
+DroneShield	aero Warrenton "7140-B Farm Station Rd., Warrenton, VA 20187": no street number in address
+Riverlane	quantum Cambridge "1 Broadway, Suite 14, Cambridge, MA": tie: 2 candidates
+Okta	tech San Francisco "100 First Plaza, San Francisco, CA": tie: 2 candidates
+Global Communication Semiconductors	semi Torrance "23155 Kashiwa CourtTorrance, California, USA": no Census match (Current, ACS2026, Census2020)
+Nearfield Instruments	semi Hillsboro "3485 NE John Olsen Avenue, Hillsboro, Oregon 97124": no Census match (Current, ACS2026, Census2020)
+PSK	semi Hillsboro "6199 NE Casper Ct, Hillsboro, OR, USA 97124": no Census match (Current, ACS2026, Census2020)
+ViTrox	semi Hutto "2535 FM 685, Suite 500, Hutto, TX 78634 (ViTrox Americas Inc.)": no Census match (Current, ACS2026, Census2020)
+Arctic Wolf	tech San Antonio "211 North Loop 1604 East Suite 130": no Census match (Current, ACS2026, Census2020)
+Arctic Wolf	tech Pleasant Grove "1221 S. Valley Grove Way Suite 200": no Census match (Current, ACS2026, Census2020)
+CyberAgent	tech San Francisco "466 Geary St": no Census match (Current, ACS2026, Census2020)
+Icertis	tech San Jose "101 Metro Drive, Suite 350": no Census match (Current, ACS2026, Census2020)
+Icertis	tech San Francisco "1540 Market Street": no Census match (Current, ACS2026, Census2020)
+Icertis	tech Reston "12100 Sunset Hills Road, Suite 201": no Census match (Current, ACS2026, Census2020)
+Kaseya	tech Orlando "8427 Southpark Circle Suite 350, Orlando FL 32819": no Census match (Current, ACS2026, Census2020)
+Kaseya	tech Norwalk "501 Merritt 7 Corporate Park (Datto)": no Census match (Current, ACS2026, Census2020)
+Kaseya	tech Rochester "1 South Clinton Avenue Suite 1300 (Datto)": no Census match (Current, ACS2026, Census2020)
+Kaseya	tech Portland "100 SW Main Street Suite 1300": no Census match (Current, ACS2026, Census2020)
+Konami	tech New York "53 West 23rd Street": no Census match (Current, ACS2026, Census2020)
+Pro Medicus	tech San Diego "12625 High Bluff Drive, Suite 205": no Census match (Current, ACS2026, Census2020)
+SS&C Technologies	tech Boston "One Post Office Square": no Census match (Current, ACS2026, Census2020)
+SS&C Technologies	tech Waltham "10 CityPoint": no Census match (Current, ACS2026, Census2020)
+Trend Micro	tech Irving "225 East John Carpenter Freeway": no Census match (Current, ACS2026, Census2020)
+Xero	tech San Mateo "1875 South Grant Street": no Census match (Current, ACS2026, Census2020)
+Xero	tech Denver "1615 Platte St, Suite 200": no Census match (Current, ACS2026, Census2020)
+Epoch Capital	quant New York "One World Trade Center, New York, NY 10007": no Census match (Current, ACS2026, Census2020)
+Mesh Capital	quant Jersey City "One Evertrust Plaza, Suite 302, Jersey City, NJ 07302": no Census match (Current, ACS2026, Census2020)
+Agility Robotics	ai Salem "4698 Truax Drive SE, Salem, OR 97317": no Census match (Current, ACS2026, Census2020)
+Blitzy	ai Cambridge "1 Kendall Square, Suite 200, Cambridge, MA 02139": no Census match (Current, ACS2026, Census2020)
+BrightAI	ai Palo Alto "1001 Page Mill Road, Building 3, Palo Alto, CA 94304": no Census match (Current, ACS2026, Census2020)
+C3.ai	ai Huntsville "Office #160, 4100 Market Street, Huntsville, AL 35808": no Census match (Current, ACS2026, Census2020)
+Carbon Robotics	ai Richland "2570 Schaeffer Way, Richland, WA": no Census match (Current, ACS2026, Census2020)
+ChipAgents	ai San Jose "6280 America Center Drive, Suite 200, San Jose, CA 95002": no Census match (Current, ACS2026, Census2020)
+d-Matrix	ai Santa Clara "5201 Great America Parkway, Santa Clara, CA 95054": no Census match (Current, ACS2026, Census2020)
+Databricks	ai New York "5 Bryant Park, 9th Floor, New York, NY 10018": no Census match (Current, ACS2026, Census2020)
+Forterra	ai Clarksburg "22521 Gateway Center Drive, Clarksburg, MD 20871": no Census match (Current, ACS2026, Census2020)
+FuriosaAI	ai Santa Clara "5201 Great America Parkway, Santa Clara, CA 95054": no Census match (Current, ACS2026, Census2020)
+iPronics	ai Santa Clara "5201 Great America Parkway, Suite 519, Santa Clara, CA": no Census match (Current, ACS2026, Census2020)
+Kodiak AI	ai Lancaster "3901 Corporate Drive, #300, Lancaster, TX": no Census match (Current, ACS2026, Census2020)
+Kodiak AI	ai Odessa "16530 W. Basin Street, Odessa, TX 79763": no Census match (Current, ACS2026, Census2020)
+LG AI Research	ai Ann Arbor "24 Frank Lloyd Wright Dr., Suite A3400, Ann Arbor, MI 48105-9484": no Census match (Current, ACS2026, Census2020)
+Luminance	ai Dallas "3090 Nowitzki Way, Dallas, TX 75219": no Census match (Current, ACS2026, Census2020)
+MatX	ai Mountain View "490 E. Middlefield Road, Mountain View, CA 94043": no Census match (Current, ACS2026, Census2020)
+Mythic	ai Austin "3200 Gracie Kiltz Ln, Ste 500, Austin, TX 78758": no Census match (Current, ACS2026, Census2020)
+Qure.ai	ai New York "200 Vesey Street, 24th Floor, New York, NY 10281": no Census match (Current, ACS2026, Census2020)
+Recursion	ai New York "66 Hudson Blvd E, New York, NY 10001": no Census match (Current, ACS2026, Census2020)
+SoundHound AI	ai New York "250 Vesey Street, New York, NY 10281": no Census match (Current, ACS2026, Census2020)
+Tenstorrent	ai Santa Clara "2600 Great America Way #501, Santa Clara, CA 95054": no Census match (Current, ACS2026, Census2020)
+Uniphore	ai Palo Alto "1001 Page Mill Road, Building 2, Palo Alto, CA 94304": no Census match (Current, ACS2026, Census2020)
+Writer	ai New York "1 Pennsylvania Plaza, Suite 1820, New York, NY 10119": no Census match (Current, ACS2026, Census2020)
+Astra	aero Alameda "1900 Skyhawk Street, Alameda, CA 94501": no Census match (Current, ACS2026, Census2020)
+Boeing	aero Arlington "929 Long Bridge Drive, Arlington, VA": no Census match (Current, ACS2026, Census2020)
+Chemring	aero Toone "155 Kilgore Drive, Toone, TN 38381": no Census match (Current, ACS2026, Census2020)
+Electro Optic Systems	aero Huntsville "2865 Wall Triana Hwy SW, Huntsville, AL 35824": no Census match (Current, ACS2026, Census2020)
+Firefly Aerospace	aero Leander "2203 Scottsdale Dr, Leander, TX 78641": no Census match (Current, ACS2026, Census2020)
+Forterra	aero Clarksburg "22521 Gateway Center Drive, Clarksburg, MD 20871": no Census match (Current, ACS2026, Census2020)
+HII	aero Pascagoula "1000 Jerry St. Pe' Highway, Pascagoula, MS": no Census match (Current, ACS2026, Census2020)
+HII	aero McLean "8350 Broad Street, Suite 1400, McLean, VA 22102": no Census match (Current, ACS2026, Census2020)
+Kaman	aero Colorado Springs "1350 Bellprat View, Colorado Springs, CO 80921": no Census match (Current, ACS2026, Census2020)
+Kaman	aero Bennington "25 Performance Drive, Bennington, VT 05201": no Census match (Current, ACS2026, Census2020)
+L3Harris Technologies	aero Melbourne "1025 W NASA Boulevard, Melbourne, FL 32919": no Census match (Current, ACS2026, Census2020)
+Leonardo DRS	aero Bridgeton "4201 Innovation Way, Bridgeton, MO 63044": no Census match (Current, ACS2026, Census2020)
+Leonardo DRS	aero Germantown "20511 Seneca Meadows Parkway, Germantown, MD 20876": no Census match (Current, ACS2026, Census2020)
+Leonardo DRS	aero Huntsville "7200 Redstone Gateway SW, Huntsville, AL 35808": no Census match (Current, ACS2026, Census2020)
+Loar Group	aero Fenwick "93 Nettie Fenwick Road, Fenwick, WV 26202": no Census match (Current, ACS2026, Census2020)
+Nammo	aero Perry "10625 Puckett Road, Perry, FL 32348": no Census match (Current, ACS2026, Census2020)
+Parry Labs	aero Plano "3033 W President George Bush Hwy #125, Plano, TX 75075": no Census match (Current, ACS2026, Census2020)
+SpinLaunch	aero Long Beach "3816 Stineman Court, Long Beach, CA 90808": no Census match (Current, ACS2026, Census2020)
+SSC Space	aero Lower Gwynedd "SSC Space US Inc., Spring House Innovation Park, 727 Norristown Rd, Building 8, Suite 310, Lower Gwynedd, PA 19002": no Census match (Current, ACS2026, Census2020)
+Stratolaunch	aero Mojave "555 Riccomini Ave, Mojave, CA 93501": no Census match (Current, ACS2026, Census2020)
+Unseenlabs	aero Pittsboro "120 Mosaic Blvd, Suite 200-24, Pittsboro, NC 27312": no Census match (Current, ACS2026, Census2020)
+Amtech Systems	semi Tempe "58 S. River Drive, Tempe, AZ 85288": no Census match (Current, ACS2026, Census2020)
+d-Matrix	semi Santa Clara "5201 Great America Parkway, Santa Clara, CA 95054": no Census match (Current, ACS2026, Census2020)
+Innoscience	semi Santa Clara "5451 Great America Pkwy, Santa Clara, CA 95054, USA": no Census match (Current, ACS2026, Census2020)
+iPronics	semi Santa Clara "5201 Great America Parkway, Suite 519, Santa Clara, CA": no Census match (Current, ACS2026, Census2020)
+LX Semicon	semi Santa Clara "5201 Great America Parkway, Suite 460, Santa Clara, CA 95054, USA": no Census match (Current, ACS2026, Census2020)
+MatX	semi Mountain View "490 E. Middlefield Road, Mountain View, CA 94043": no Census match (Current, ACS2026, Census2020)
+Mythic	semi Austin "3200 Gracie Kiltz Ln, Ste 500, Austin, TX 78758": no Census match (Current, ACS2026, Census2020)
+Rambus	semi Morrisville "4000 Paramount Pkwy, Suite 220, Morrisville, NC 27560": no Census match (Current, ACS2026, Census2020)
+Rambus	semi Hillsboro "8900 NE Walker Road, Suite 125, Hillsboro, OR 97006": no Census match (Current, ACS2026, Census2020)
+SUSS MicroTec	semi Corona "2520 Palisades Drive, Corona, CA 92882": no Census match (Current, ACS2026, Census2020)
+Tenstorrent	semi Santa Clara "2600 Great America Way #501, Santa Clara, CA 95054": no Census match (Current, ACS2026, Census2020)
+Teradyne	semi Deer Park "21440 West Lake Cook Road, 6th Fl, Deer Park, IL 60010": no Census match (Current, ACS2026, Census2020)
+Tokyo Ohka Kogyo	semi Hillsboro "4600 NE Brookwood Parkway, Hillsboro, OR 97124, USA": no Census match (Current, ACS2026, Census2020)
+Veeco	semi Waltham "130 Turner Street, Building 2, Waltham, MA 02453": no Census match (Current, ACS2026, Census2020)
+IonQ	quantum College Park "4505 Campus Drive, College Park, MD 20740": no Census match (Current, ACS2026, Census2020)
+Quantum Computing Inc.	quantum Hoboken "5 Marine View Plaza, Suite 214, Hoboken, NJ 07030": no Census match (Current, ACS2026, Census2020)
+Konami	tech Hawthorne "1 Konami Way, Hawthorne, CA 90250": no Census match (Current, ACS2026, Census2020)
+NetEase	tech Irvine "300 Spectrum Center Drive, Suite 400, Irvine, CA 92618": no Census match (Current, ACS2026, Census2020)
+Odoo	tech Brisbane "8000 Marina Blvd Suite 300, Brisbane, CA 94005": no Census match (Current, ACS2026, Census2020)
+Samsung Electronics	tech Taylor "1530 FM 973, Taylor, TX": no Census match (Current, ACS2026, Census2020)
+Samsung Electronics	tech Austin "12100 Samsung Blvd, Austin, TX": no Census match (Current, ACS2026, Census2020)
+Samsung Electronics	tech Plano "6625 Excellence Way, Plano, TX": no Census match (Current, ACS2026, Census2020)
+Tyler Technologies	tech Yarmouth "One Tyler Drive, Yarmouth, ME 04096": no Census match (Current, ACS2026, Census2020)

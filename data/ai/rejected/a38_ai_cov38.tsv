@@ -1,0 +1,18 @@
+name	reason
+Natoma	natoma.id robots.txt denies our crawler (2026-12-20); left out
+Glow	glow.io (2026-12-20): endpoint security software for security teams; security software, not AI-native; out of scope
+Duna	duna.com/about (2026-12-20): business identity network, Amsterdam, founded 2023; "Duna raises €30 million from CapitalG and Index Ventures"; not AI-native and below the funding bar
+Tessl	indexventures.com slug tesslio (2026-12-20): already in known_ai.tsv as Tessl; not repeated
+Tofu	tofuhq.com (2026-12-20): AI personalisation of B2B marketing content, founded 2023 (JSON-LD), founders EJ Cho, Elaine Zelby and others; no funding total or headcount on the pages read; bar not shown
+Class Companion	classcompanion.com (2026-12-20): AI feedback tool for teachers; no funding or headcount figures on home, about or careers pages; bar not shown
+Kayrros	indexventures.com/companies/kayrros (2026-12-20): environmental and energy analytics combining machine learning with satellite and market data; analytics provider, not AI-native per schema; not probed further
+Footprint	onefootprint.com (2026-12-20): identity and compliance platform for risk teams (now pitched as "agentic"); started as identity vaulting/KYC; not AI-native; no funding total read
+Deepnote	indexventures.com/companies/deepnote (2026-12-20): collaborative data-science notebook; established software, not AI-native
+Mito AI	lsvp.com/companies/mito-ai.md (founded 2025) and mito.ai home page (2026-12-20): no funding or headcount figures; bar not shown
+Neoflo.ai	lsvp.com/companies/neoflo-ai.md (founded 2025) and neoflo.ai (2026-12-20): AI finance-operations platform; no funding total or headcount stated; bar not shown
+NextBillion.ai	nextbillion.ai (2026-12-20): "founded in 2020 by veterans in location intelligence" and "recently closed our series B"; maps/routing APIs, not AI-native; no total stated
+punctua	punctua.com robots.txt denies our crawler (2026-12-20); left out
+DeepScribe	deepscribe.ai (wave 32) and one web search (2026-12-20): only aggregator figures (Tracxn/Forge/TipRanks-type pages, not used) for a ~$24M Series B in 2023-24 and totals of $37M-$64M; no solid news total; bar not shown
+Behavox	behavox.com/about (2026-12-20): AI compliance/surveillance platform for financial firms, founded 2014, London HQ, offices London, New York, Washington, Montreal, Toronto, Tokyo; "profitable since 2025, funded from operating cash flow"; no stated headcount on site; Companies House 09066452 group accounts (31 Dec 2025) are a scanned PDF with no text layer, so headcount not read; bar not shown
+Arca	arcawealth.com (2026-12-20): fee-only fiduciary wealth-management firm ("Over $1B assets under management") pairing advisors with AI; a financial adviser, not an AI product company; out of scope
+Ora (ora.ai)	ora.ai/blog/we-raised-75m (Dec 2 2026): "Ora raised $75M across a seed round led by Sequoia and Index Ventures and a Series A led by Bessemer Venture Partners"; founders Assaf Elovic and Liad Yosef (ora.ai home and /about); products Front, Evals, Ranker, API; meets the bar but no HQ city found on home, about, careers, privacy, terms, llms.txt or the Index page; held back for an HQ source (strong lead)

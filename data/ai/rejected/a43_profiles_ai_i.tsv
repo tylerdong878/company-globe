@@ -1,0 +1,60 @@
+name	reason
+Nous Research	needs founders: nousresearch.com/a-note-on-our-fundraise says "We formed Nous in 2023" (year already stored) but names no founders
+Normal Computing	needs founders: normalcomputing.com/about and homepage (plain fetch and raw source) name no founders
+Zyphra	needs founded and founders: zyphra.com/about, /press and homepage name neither; sitemap press posts give no year
+Hume AI	needs founded and founders: hume.ai/about and homepage name neither; 14 sitemap press/news posts give no year
+Nixtla	needs founded and founders: nixtla.io/company.md and /company carry no founder or year text (homepage co-founder hits are customer quotes)
+Lyte	needs founded, founders, products: lyte.ai/about-v2 and /news/series-c give no text to a plain fetch
+Accrual	needs founded, founders, products: accrual.com/about mentions unnamed co-founders; /insights/introducing-accrual (Feb 2026) gives no year or names
+GMI Cloud	needs founded: gmicloud.ai/en/company/about and mission page JS-rendered, no year; 15 press posts give no year
+Numerion Labs	needs founded: numerionlabs.ai/team and homepage give no year
+Monaco	needs founded: monaco.com/company.md names four co-founders (already stored) but no year
+Gambit Security	needs founded: about-us page and 6 press posts give no year
+Kai	needs founded: kai.security/about JSON-LD has founders but no foundingDate; press posts give no year
+Arcade	needs founded: arcade.dev/about names co-founders (stored) but no year; press posts give no year
+Regard	needs founded: about-us names founders (stored); regard.com press release says "Since 2020, Regard has successfully launched in more than 150 hospitals" (a rollout date, not a founding year); left out
+Neurophos	needs founded: neurophos.com/team and Silicon Valley office post give no year
+Cartesia	needs founded: cartesia.ai/company names founders (stored) but no year; 5 press posts give no year
+World Labs	needs founded: worldlabs.ai/about names founders (stored) but no year
+Suki	needs founded: suki.ai/about names Punit Soni as Founder & CEO (stored) but no year; 42 sitemap press URLs scanned (first 14) give no year
+Xaira Therapeutics	needs founded: homepage and 8 press posts give no year; /about 404
+Periodic Labs	needs founded and products: homepage JS-rendered; /about 404
+Alembic	needs founded: alembic.com and /company give no year
+Dream Labs	needs founded: dreamlabs.ai and /team give no year
+DatologyAI	needs founded: /about names co-founders (stored) but no year; products page names only Curation Studio
+Scout AI	needs founded: scoutco.ai/company names co-founders (stored) but no year
+ForSight Robotics	needs founded: about-us names co-founders (stored) but no year
+Tacta Systems	needs founded and products: /team JSON-LD lists co-founders (stored) but no year; no product names
+AttoTude	needs founded and products: about-us gives Dave Welch as founder and CEO; the only year is his Infinera co-founding (2001); no product names
+Galbot	needs founded and founders: galbot.com and /about give no text to a plain fetch
+GenRobot AI	needs founded and founders: genrobot.ai homepage gives neither
+Magic	needs founded, founders, products: magic.dev and /about give no founder, year or product text
+Embo	needs founded, founders, products: embo.com and /company give no text to a plain fetch
+Cohere Health	needs founders: coherehealth.com homepage JSON-LD has foundingDate 2019 (already stored) but no founder; /our-story and /about-us name none
+Noeri	needs founded and products: homepage bio says its founder co-founded Turi (acquired 2016); no Noeri year or products
+General Compute	needs founded and products: homepage co-founder hits are investor quotes (Cerebras, Upper90)
+Valkai	needs founded and products: valkai.com has no sitemap and no year text
+Discovery Loop	needs founded and products: homepage gives neither
+Instinct	needs founded: instinct.com and /about give no year
+Gimlet Labs	needs founded: homepage gives no year; /about 404
+Listen Labs	needs founded: homepage and press posts give no year; /about 404
+Brain Co.	needs founded: brain.co and /about give no year
+Modal	needs founded: modal.com/company and 8 press posts give no year
+Pano AI	needs founded: pano.ai and /about give no year
+Field AI	needs founded: fieldai.com news page tripped our bot-check filter (the word captcha in the served page); host left alone
+Parallel Systems	needs founded: moveparallel.com news page tripped our bot-check filter; host left alone
+PixVerse	needs founders: pixverse.ai homepage gives no founder text; /about 404
+ShengShu Technology	needs founders: vidu.com and shengshu.com homepages give no founder text
+Sony AI	needs founders: ai.sony/about says "Sony AI was established in April 2020"; a Sony unit, so no founders are recorded
+G42	g42.ai/about answered 403: refusal, not contacted again
+Stockmark	stockmark.co.jp robots.txt answered 503: stayed away
+Acrab	needs founders and products: acrab.ai homepage names neither; /about 404
+Genesis AI	needs founders: genesis.ai homepage names none; /about 404
+OpenRouter	needs founders and products: openrouter.ai/about gives no founder text to a plain fetch
+Robotera	needs founders: robotera.com/en gives no founder text to a plain fetch
+EFFYIC	needs founders: effyic.com homepage names none
+Enflame	enflame-tech.com/sitemap.xml answered 403 (the host had refused an earlier wave too); not contacted again
+Fourier	needs products: fftai.com/sitemap.xml lists no URLs
+inclusionAI	needs founded and founders: inclusion-ai.org says "inclusionAI (IAI) is founded by Ant Group" (a unit of Ant Group, so no founders) and gives no year
+Skywork AI	needs products: skywork.ai nav lists Skywork Design, Skywork Video, Skypage plus generic tools (Slides, Documents, Images, Sheets); judged borderline and left out for a human
+Mirendil	needs founded: mirendil.com homepage gives no year (products written)

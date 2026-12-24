@@ -1,0 +1,47 @@
+name	reason
+Pelico	pelico.ai /about (2026-12-22): manufacturing orchestration SaaS, founded 2019, HQs Paris (9 Boulevard Jules Ferry) and Miami (801 Brickell Ave); FinSMEs REST excerpts: $18.5M (Nov 2022) and an undisclosed AE Ventures strategic investment (Jul 2026); no stated total of USD 50m+ or firm-stated headcount; also an operations software vendor rather than an AI-native product
+Pallet	pallet.com and /company (2026-12-22): AI systems for supply chain and logistics, "Offices in SF and NY"; no funding or headcount figures on its site; FinSMEs REST search found nothing; bar not shown
+Paradigm	paradigmai.com and /careers (2026-12-22): knowledge layer for AI agents at financial firms, team in San Francisco; no funding or headcount figures; FinSMEs REST search found nothing; bar not shown
+Octane AI	octaneai.com (2026-12-22): AI quiz maker for Shopify brands (Octane AI, Inc.); no funding or headcount figures; FinSMEs hits were other firms named Octane (NYC fintech; SF cybersecurity seed); bar not shown
+Tsuga	tsuga.com and /resources/join-us (2026-12-22): bring-your-own-cloud observability platform (Paris offices); general observability software rather than AI-native; no funding or headcount figures; bar not shown
+The Interaction Company of California	interaction.co (2026-12-22): builds Poke (poke.com); site gives no funding or headcount figures; FinSMEs REST search found nothing; bar not shown
+Strawberry	strawberrybrowser.com (2026-12-22): AI browser companions; no funding or headcount figures on site; FinSMEs REST search found nothing relevant; bar not shown
+Story Health	storyhealth.ai redirects to storyhealth.com (2026-12-22): home page gave no funding or headcount figures; /about and /careers 404; bar not shown
+Tiyaro	tiyaro.ai home, /about, /careers (2026-12-22): AI agents for enterprise work; no funding or headcount figures; bar not shown
+Transfyr	transfyr.ai (2026-12-22): "Transfyr launches with $25 million seed round led by General Catalyst" (FinSMEs REST excerpt Aug 26, 2026: Transfyr Bio, Cambridge MA, $25M seed); below USD 50m; no headcount; bar not met
+Stilla	stilla.ai/about (2026-12-22): AI teammate app, headquartered in Stockholm; no funding or headcount figures; bar not shown
+Manas AI	manasai.co/news (2026-12-22): AI-native drug discovery (New York; co-founders Siddhartha Mukherjee, Reid Hoffman, Ujjwal Singh); $24.6M seed (Jan 27, 2025) and $26M seed extension (Sep 23, 2025); no source fetched states a total of USD 50m+ (the two rounds may not be added) and no firm-stated headcount; bar not shown (human: borderline)
+Different	different.ai and /company (2026-12-22): AI marketing system; "$48 million seed round" (Oct 20, 2026), below USD 50m; offices SF and Bangalore; no headcount; bar not met
+Dryft	dryft.ai (2026-12-22): manufacturing operations AI; "$5M round led by General Catalyst"; bar not met
+Endo Health	endohealth.ai: robots.txt bars our crawler (2026-12-22); left out
+Genios AI	geniosai.co and /careers (2026-12-22): AI analysts for finance teams, remote-first; no funding or headcount figures; bar not shown
+Graylark	graylark.com (2026-12-22): "Graylark raises $10.7M to build Raven"; below USD 50m; bar not met
+Highlight	highlightai.com/about (2026-12-22): "With $40M in Series A funding"; "a small team"; below USD 50m; /careers looked like a bot-check page, not retried; bar not met
+Human Behavior	humanbehavior.co /careers (2026-12-22): "Backed by $5M from General Catalyst, Paul Graham, Vercel, and Y Combinator"; bar not met
+Hyde	hyde.ai (2026-12-22): model training platform (Campfire) for institutions; no funding or headcount figures; bar not shown
+Inner Logic	innerlogic.io (2026-12-22): founders Tito Porras and Mathias Unberath; no funding or headcount figures; bar not shown
+Lanesurf	lanesurf.com (2026-12-22): freight carrier sourcing AI; no funding or headcount figures; bar not shown
+Latent Space	latentspace.co redirects to x.com, whose robots.txt bars our crawler (2026-12-22); left out
+Loci	loci.ai: robots.txt gave no answer (2026-12-22), so not fetched; left out
+Lume	lume.ai: robots.txt gave no answer (2026-12-22), so not fetched; left out
+Mandl	mandl.ai (JSON-LD and /about, 2026-12-22): Mandl, Inc., 201 Spear Street Suite 220, San Francisco; founder Rushil Goel; operating companies Nirvana ("an AI-native insurer"), Vega (AI claims administrator) and Cooper (AI operations platform for agencies); Nirvana's blog (Dec 18, 2025) gives a $100M Series D led by Valor. Left out as an insurance operator rather than an AI product (precedent: Gyde rejected in wave 31); human: scope call
+Mostik	mostik.ai (2026-12-22): one-page site (channel for AI models to exchange computation); no figures; bar not shown
+NewDays	newdays.ai and /about (2026-12-22): cognitive health; no funding or headcount figures; bar not shown
+Nexus	agent.nexus (2026-12-22): builds personalised software for companies' departments; no funding or headcount figures; FinSMEs Nexus hit was Nexus Additive (another firm); bar not shown
+Numos	numos.ai (2026-12-22): AI platform for enterprise finance teams; FinSMEs REST excerpt (Apr 3, 2026): $4.25M seed; bar not met
+Nurix	nurix.ai redirects to nuplay.ai (2026-12-22): renamed NuPlay AI (HQ Mountain View, founder Mukesh Bansal; acquired Verloop.io Jul 2026); news list on nuplay.ai/company cites a $27.5M Series A (Aug 2025) and "about 20 people"; no stated total of USD 50m+ or firm-stated 50+ staff; Axon model family (Dec 2026) not checked against Epoch; bar not shown
+Please	please.ai (2026-12-22): AI to-do app; no funding or headcount figures; careers link goes to LinkedIn (barred); bar not shown
+RamAIn	ramain.ai (2026-12-22): AI employees for business processes; no funding or headcount figures; bar not shown
+Ranger	ranger.net (2026-12-22): no funding or headcount figures on home page; careers redirects to jobs.lever.co (robots bars our crawler); bar not shown
+Rezonant	rezonant.app and /about (2026-12-22): product-intent tool for agents and code; no funding or headcount figures; bar not shown
+Safari AI	getsafari.ai/about (2026-12-22): vision-AI operational analytics for theme parks, stadiums and retail; no funding or headcount figures; bar not shown
+Spiral	spiraldb.com (2026-12-22): lakehouse/data platform (general data infrastructure, out of scope); /careers looked like a bot-check page, not retried; FinSMEs Spiral hit was Spiral Therapeutics (another firm)
+AgentMail	FinSMEs REST excerpt (Mar 11, 2026): $6M seed; bar not met
+Arga Labs	FinSMEs REST excerpt (Aug 27, 2026): $10M seed; bar not met
+Accordance	accordance.com home and /press (2026-12-22): AI for accounting and tax work, 505 Montgomery Street, San Francisco, "Founded by researchers from Stanford AI Lab and finance professionals"; no funding or headcount figures on its site; FinSMEs REST search found nothing; bar not shown
+Aries	generalcatalyst.com/companies/aries (2026-12-22): "Frontier technology to empower the businesses the world runs on", backed since 2026, Europe; no website or figures found; bar not shown
+Bridge Neurotech	generalcatalyst.com/companies/bridge-neurotech (2026-12-22): "The interface for the mind", backed since 2026; no website or figures found; FinSMEs REST search found nothing; bar not shown
+Autoscience	FinSMEs REST excerpt (Mar 19, 2026): San Mateo ML research company, $14M seed; bar not met (also rejected in wave 34)
+Bindwell	bindwell.com (2026-12-22): AI for pesticide/molecular discovery, "Bindwell raises $6M" (FinSMEs REST excerpt Nov 13, 2025: $6M seed); bar not met
+Bolna	FinSMEs REST search (2026-12-22) found no funding item; rejected in wave 34 (no figures on bolna.ai); bar still not shown
+1001 AI	1001.ai home, /about and careers.1001.ai (2026-12-22): AI for physical-world operations (London roles); no funding or headcount figures; FinSMEs REST search found nothing; bar not shown

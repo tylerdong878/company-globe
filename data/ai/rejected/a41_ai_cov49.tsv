@@ -1,0 +1,19 @@
+name	reason
+Collate	collate.com robots.txt bars our crawler (ROBOTS_DENY, 2026-12-22); left out
+Anumana	anumana.ai robots.txt bars our crawler (ROBOTS_DENY, 2026-12-22); left out
+Coreline Soft	corelinesoft.com robots.txt bars our crawler (ROBOTS_DENY, 2026-12-22); left out
+CyberCube	Own site (cybcube.com/careers, read 2026-12-22): "employs more than 120 people", "raised over $100m", offices SF/NY/Chicago/London/Tallinn; but it describes itself as cyber-risk data and analytics that leverages AI "where appropriate": analytics firm, out by project decision
+Truveta	Health data company (EHR data platform; Series A $95M, 100 employees per own blog, older); AI as a layer on a data business, out by project decision
+Cytovale	Sepsis diagnostic instrument maker (IntelliSep test; Series C $84M, Series D $100M per own site): a diagnostics device company, not AI-native
+VieCure	Own release (Denver, January 12 2026): raised $43M for "intelligent software platforms for oncology care"; earlier $25M Series A and $45M financing; no stated total, and it is an oncology care software platform with AI features rather than AI-native
+Brellium	Own about page (read 2026-12-22) lists Axios "Brellium raises $16.7M Series A" (Apr 2025) as its latest round; no stated $50M+ total or 50+ headcount found
+Accordance	accordance.com/company (read 2026-12-22): "Year Founded 2024, Raised $13M, Located San Francisco, CA"; below the funding bar
+AITRICS	Own history page (aitrics.com/en, read 2026-12-22): Series B KRW 27.1bn (Mar 2024) and Series C KRW 35bn (Nov 2025); no stated total of USD 50M+ or stated headcount found
+Arga Labs	General Catalyst page only ("Real world sandboxes for testing and training AI agents", backed 2026); no site, funding total or headcount found
+Thesis Care	thesiscare.com announces a Series A with no amount on pages read; co-founders Niren Gandra and Aditya Pandyaram; no stated $50M+ total or headcount
+DeepScribe	Own pages: founded 2017, San Francisco; no funding total or round since 2023 or headcount found (earlier rejection stands)
+Videa	Own releases: $40M Series B (Boston, January 28 2025) and $20M Series A (2022), "Headquartered in Boston"; no stated total of $50M+ or stated headcount found (latest release boilerplate, Oct 2026, gives none)
+QuantHealth	Own about page: founded 2020, co-founders Orr Inbar and Arnon Horev; sitemap lists a "$45 Million Series B led by Qumra Capital" release but the page answers 404; no stated $50M+ total or headcount found
+Thread AI	Own pages: HQ 666 Broadway Floor 5, New York (JSON-LD), "Founded by former Palantir AI leaders", 18 open roles; no funding total or headcount found
+ChemLex	chemlex.com home page has almost no text (read 2026-12-22); no figures found
+Soley Therapeutics	soleytx.com serves an empty page and empty sitemap to our fetcher; no figures found

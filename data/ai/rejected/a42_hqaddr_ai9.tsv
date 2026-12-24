@@ -1,0 +1,60 @@
+name	reason
+Arintra	privacy/terms say "Headquartered in San Francisco" but give 5900 Balcones Drive STE 4253, Austin, TX (different city, suite number looks like a mailbox); not written
+Artera	only street address on its site is a copyright-agent mailing address (108 1st St, Los Altos); not usable
+Inception Labs	terms give 2317 Broadway Ave, 2nd Floor, Redwood City, CA (we have Palo Alto); different city, not moved
+Ineffable Intelligence	only a registered office in Altrincham (3rd Floor 1 Ashley Road) while we have London; likely an accountant's registered office
+Arize AI	terms notice address "3527 Mt Diablo Blvd # 362, Lafayette, CA" is a mailbox-style address in another city
+HiddenLayer	privacy address "14900 Avery Ranch Blvd Box 201 Suite C200, Austin" is a mailbox
+Qualified Health	privacy office "1180 San Carlos Ave, #311, San Carlos" is a mailbox-style address in another city (we have Palo Alto)
+Coco Robotics	merchant terms give 1746B Berkeley St, Santa Monica (we have Los Angeles); different city, not moved
+Olix	only a registered office in St Albans (Arquen House) while we have London; likely an agent address
+Runpod	terms give 1351 Fairview Blvd Ste A 1134, Delran, NJ (mailbox-style) and a footer 329 Bryant St #4D, San Francisco; neither is Newark
+Tensordyne	cookie policy gives 1195 Bordeaux Dr, Sunnyvale (we have San Jose); different city, not moved
+Regard	privacy gives 432 Park Avenue South, New York (we have Los Angeles); different city, not moved
+Endra	JSON-LD address cut off in the crawl extract; no allowed Swedish geocoder
+Runware	Dns House, 382 Kenton Road, Harrow is an accountancy registered office, not an office
+Monumental	contact page says HQ Amsterdam with no street address
+Pangram	terms give an apartment (333 Schermerhorn St, Apt 49F, Brooklyn): a residence, not pinned
+Typhoon (SCB 10X)	privacy gives SCB DataX Co.'s head office (18 Rutchadapisek Road); a sister/parent entity, not the unit's own office
+Core42	terms name only the emirate, no street
+Spot AI	reseller agreement principal place of business 23785 Cabot Blvd Suite 323, Hayward (we have San Francisco); different city, not moved
+Video Rebirth	data controller 112 Robinson Road #03-01, Singapore is a common corporate-secretary address; not written (and no allowed SG geocoder)
+Firmus	only the regulator's (OAIC) GPO box appears on its privacy page
+AI21 Labs	privacy names only "Tel Aviv, Israel", no street
+Viktor	only an EU GDPR representative address (ul. Towarowa 28, Warsaw), not the firm's office
+WisdomAI	contact page "HQ Address 1875 South Grant Street, Suite 600, San Mateo" (we have San Francisco); different city, not moved
+Prodigal	privacy gives 655 Castro Street Suite 2, Mountain View (we have San Francisco); different city, not moved
+Centific	locations page labels "Headquarters Seattle" but the street is 14980 NE 31st Way St.120, Redmond, WA; different city, not moved
+SuperDial	already noted by wave 37 (Burlingame/New York offices); nothing new
+Isomorphic Labs	already written by wave 22; privacy gives registered office 280 Bishopsgate (EC2M 4AG vs 4RB on other pages), not rewritten
+Pony.ai	Chinese about page names only Guangzhou and Shenzhen city-centre areas, no street
+Deep Robotics	about page match is an award title, not an address
+Iluvatar CoreX	about page match is an award title, not an address
+ModelBest	home page match is an award title, not an address
+Verge Genomics	robots.txt bars us (wave 38 recrawl)
+Laurel	robots.txt bars us (wave 38 recrawl)
+Town	robots.txt bars us (wave 38 recrawl)
+Unconventional AI	robots.txt bars us (wave 38 recrawl)
+Tabnine	robots.txt answered 502: stayed away
+Horizon3.ai	site answered 403: refusal
+Ayar Labs	site answered 403: refusal
+Gamma	site answered 403: refusal
+G42	site answered 403: refusal
+Leonardo.Ai	site answered 403: refusal
+Perplexity	legal pages answered 403: refusal
+Fluidstack	site answered 429: refusal
+DevRev	site answered 429 after the first pages: refusal
+Outrider	every page answered 202 (likely a bot-check page): treated as a refusal
+Standard AI	every page answered 202 (likely a bot-check page): treated as a refusal
+Daylight	home, contact, privacy, terms and sitemap legal pages: no street address
+SuperAnnotate	home, contact, privacy, terms and sitemap legal pages: no street address
+Method Security	home, contact, privacy, terms and sitemap legal pages: no street address
+Prime Intellect	home, contact, privacy, terms and sitemap legal pages: no street address
+Healthee	home, contact, privacy, terms and sitemap legal pages: no street address
+Arena	no street address on fetched pages; help.arena.ai bars us in robots.txt
+Prescient Design	a Genentech unit whose site is gene.com: not pinned at the parent's address
+ServiceNow AI Research	a ServiceNow unit: not pinned at the parent's address
+Mithril	only street address on its site is its copyright designated agent address (101 University Ave. #101, Palo Alto); not used
+Mind Robotics	the only Ashby street field (2 postings) is 100 Rivian Motorway, Normal, IL (Rivian plant), not its Palo Alto HQ; not used
+Biren Technology	Chinese recrawl matched only its ICP licence number
+Cambricon Technologies	Chinese recrawl matched only a menu label

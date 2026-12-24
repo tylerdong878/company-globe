@@ -1,0 +1,38 @@
+name	reason
+Unbabel	unbabel.com/about (2026-12-22): 'part of the TransPerfect group' (a language-services firm); no Unbabel headcount or funding stated (the 'over 350 employees' line is about a TransPerfect executive's remit): bar not shown
+EvolutionaryScale	evolutionaryscale.ai (2026-12-22): 'EvolutionaryScale is now part of Biohub' (a non-profit research institute); FinSMEs REST: $142M seed 2024-06-28; acquired, no longer a distinct firm
+Tempus AI	tempus.com/about-us answered HTTP 429 (2026-12-22): refusal, not retried
+Ada	ada.cx/about answered HTTP 403 (2026-12-22): refusal, not retried
+PathAI	pathai.com/about-us (2026-12-22): founded 2016, no headcount or funding stated; FinSMEs REST: last round found $75M Series B 2019: no round since 2023 shown
+Speechmatics	speechmatics.com/company/about-speechmatics (2026-12-22): no headcount or funding total; FinSMEs REST: last round $62M Series B 2022-06-28: no round since 2023 shown
+ASAPP	asapp.com/company (2026-12-22) states no figures; FinSMEs REST: last round $120M Series C 2021-05-19: no round since 2023 shown
+D-ID	d-id.com/about-us (2026-12-22): Tel Aviv team, 180M+ avatar videos, but no headcount or funding stated; FinSMEs REST had no D-ID round: bar not shown
+Torq	FinSMEs REST 2026-01-12: NYC-based 'agentic AI security operations provider', $140M Series D; scope question (security automation platform founded before its AI pivot): held for a human, not written
+Gnani.ai	FinSMEs REST had no Gnani round; site not read: bar not shown
+Syntiant	FinSMEs REST: Irvine edge-AI chip firm, last round $55M 2022-03-31; syntiant.com/about answered 202 with an empty page: no round since 2023 or headcount shown
+Boost.ai	boost.ai/about-us 404; FinSMEs REST: only a $5M round (2018): bar not shown
+Botpress	botpress.com/company/about (2026-12-22) states no figures; FinSMEs REST: $25M Series B 2025-06-23 (Montreal), no total stated: bar not shown
+Voiceflow	voiceflow.com/about (2026-12-22): no headcount or funding total; FinSMEs REST: $15M round 2023-08-15 (Toronto), $3.5M seed 2019: under USD 50m
+Replicant	replicant.com/about (2026-12-22): founded 2017 by Gadi Shamia and Benjamin Gleitzman, no figures; FinSMEs REST: last round $78M Series B 2022-04-27 (San Francisco): no round since 2023 shown
+Druid AI	druidai.com/about-us (2026-12-22): founded 2018, no figures; FinSMEs REST: $30M Series B 2023-09-12 (Bucharest) and $31M Series C 2025-09-17 (NYC); no source states a total and rounds are not added: bar not shown, held for a human
+Innatera	innatera.com/about 404 (2026-12-22); FinSMEs REST: $21M Series A 2024-06-27 (Delft): under USD 50m, no headcount read
+Diffblue	diffblue.com/about-us (2026-12-22): Oxford spin-out 2016, £6.7m round 2022; no total or headcount: bar not shown
+42AI	already in known_ai.tsv
+Zilliz	HELD (unchanged from wave 37): FinSMEs REST (2026-12-22) still shows the last round as $60M Series B extension 2022-08-24; no headcount read: bar not shown
+Unstructured	HELD (unchanged from wave 37): FinSMEs REST (2026-12-22) had no Unstructured round; HQ city and a dated round since 2023 still unconfirmed
+Defined.ai	HELD (unchanged from wave 37): FinSMEs REST (2026-12-22) returned nothing for Defined.ai; no round since 2023 or headcount read
+Terray Therapeutics	HELD: FinSMEs REST 2026-12-16: Pasadena-based 'agentic AI-empowered small molecule drug discovery platform', $157M Series C (bar met by that round); terraytx.com redirected to terraytx.ai, which answered HTTP 202 with an empty body (treated as a bot check, not retried), so founders, founding year and scope (chemistry platform plus AI) not confirmed
+Absci	FinSMEs REST: Vancouver, Wash. synthetic-biology firm, last private round 2021; Nasdaq-listed; no firm-stated headcount read and scope (biologics platform) not checked: not written
+Cellarity	FinSMEs REST: Somerville, MA life-sciences firm, last round $121M Series C 2022-10-04: no round since 2023 shown; site not read
+Atomwise	FinSMEs REST: San Francisco AI drug discovery, last round $123M Series B 2020-08-11: no round since 2023 shown; site not read
+Liner	FinSMEs REST 2026-08-25: San Francisco AI research-agent startup, $36.1M Series C; no total stated, no headcount read: bar not shown
+BenevolentAI	FinSMEs REST: last round $115M 2018 (London); current status (delisting, 2025) not checked: not written
+Valo Health	FinSMEs REST search returned no Valo Health post: bar not shown
+Exscientia	Not written: merged into Recursion (known_ai.tsv) in 2024, per prior knowledge; not re-checked
+Moloco	FinSMEs REST: Redwood City ML ad-growth firm, last round $150M Series C 2021-08-17: no round since 2023 shown; scope (ad tech) also borderline
+Riiid	FinSMEs REST: Seoul AI education firm, last round found $41.8M 2020-07-24: no round since 2023 shown
+Tonic.ai	FinSMEs REST: San Francisco synthetic-data platform, only an acquisition post (2025-04-22), no round since 2023 or headcount: bar not shown
+Vuno	FinSMEs REST returned no Vuno post; site not read: bar not shown
+Mostly AI	FinSMEs REST returned no Mostly AI round; site not read: bar not shown
+Synthesis AI	FinSMEs REST returned no Synthesis AI round; site not read: bar not shown
+Interactions	FinSMEs REST returned no Interactions LLC round; site not read: bar not shown

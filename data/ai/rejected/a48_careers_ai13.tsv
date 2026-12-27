@@ -1,0 +1,23 @@
+name	reason
+Konan Technology	wave44: GreetingHR board konantec.career.greetinghr.com (linked from https://www.konantech.com/company/careers) is disallowed for our agents by that host's robots.txt (HTTP 200, 2026-12-25); no count
+Google DeepMind	wave44: https://deepmind.google/careers/ (HTTP 200, 2026-12-25) links only Google's careers search on www.google.com (barred); no count
+Google Research	wave44: https://research.google/careers/ (HTTP 200, 2026-12-25) links only Google's careers search on www.google.com (barred); no count
+Meta Superintelligence Labs	wave44: https://ai.meta.com/join-us/ (HTTP 200, 2026-12-25) links only metacareers.com (parent board); no count
+MiniMax	wave44: careers page names a Feishu board (vrfi1sk8a0.jobs.feishu.cn), out of scope; no count
+01.AI	wave44: careers page names a Feishu board (01ai.jobs.feishu.cn), out of scope; no count
+EngineAI	wave44: careers page names a Feishu board; www.engineai.com.cn then served a JS file matching the bot-check test and was treated as a refusal; no count
+Unisound	wave44: careers page links unisound.zhiye.com (Zhiye, out of scope); no count
+Moore Threads	wave44: careers page links mthreads.zhiye.com (Zhiye, out of scope); no count
+Biren Technology	wave44: careers page links app.mokahr.com (Moka, out of scope); no count
+XtalPi	wave44: careers page links app.mokahr.com (Moka, out of scope); no count
+4Paradigm	wave44: careers page links app.mokahr.com (Moka, out of scope); no count
+UISEE Technologies	wave44: careers page links app.mokahr.com (Moka, out of scope); no count
+Astribot	wave44: careers page links app.mokahr.com (Moka, out of scope); no count
+DentalMonitoring	wave44: careers page links a Deel board (jobs.deel.com/dentalmonitoring, HTTP 200, 2026-12-25) that renders postings by script only; no count
+BenchSci	wave44: careers page links ashby benchsci, 0 postings via api.ashbyhq.com on 2026-12-25; no count
+Healx	wave44: careers page links lever healx, 0 postings via api.lever.co on 2026-12-25; no count
+Tecorigin	wave44: www.tecorigin.com sets a crawl delay over 10 s; not fetched
+Infinigence AI	wave44: www.infinigence-ai.com robots.txt gave no answer (status 0); not fetched
+DeepSeek	wave44: https://talent.deepseek.com/ is a 580-byte script shell with no board named; no count
+Kling AI	wave44: https://kling.ai/careers (HTTP 200) names no job board and lists no postings in its HTML; no count
+Neurotechnology	wave44: careers page lists only 1 posting link (the rest are staff stories); not counted

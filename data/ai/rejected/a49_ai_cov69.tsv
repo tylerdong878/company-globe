@@ -1,0 +1,28 @@
+name	reason
+Auditoria.AI	rechecked 2026-12-26: own news pages (record fiscal year, Series B momentum, UK/Europe expansion), /company and /careers state no total funding and no staff count; only the $38M Series B (auditoria.ai/news-and-press, 2025-02-24); notability not shown
+Regie.ai	rechecked 2026-12-26: own sitemap has only the 2021 $10M post and the A-round post ('additional 6 million ... totaling 20.8 million', i.e. the A round); /about and /careers state no total and no staff count; the 2025 $30M Series B has no post on regie.ai; rounds not added; notability not shown
+Freed	rechecked 2026-12-26: own press release (getfreed.ai/press/freed-secures-30m-series-a-led-by-sequoia-capital...) says the Series A 'brings Freed's total funding to $34 million', under USD 50m; no staff count on /careers/company; notability not shown
+Earth AI	Q1 2025 non-'Raises' title (FinSMEs REST 2025-01-28, 'Raising $20M in Series B'): San Mateo predictive explorer for clean-energy metals; mineral exploration business using AI (like VerAI Discoveries); $20M under USD 50m
+Frontier Direct Care	Q1 2025 non-'Raises' title (FinSMEs REST 2025-01-08): Harlingen TX employer-funded healthcare provider; not AI-native
+CryptoAutos	Q1 2025 non-'Raises' title (FinSMEs REST 2025-02-18): Dubai crypto car-rental fleet purchase, not a funding round; not AI
+Insider	Q4 2024 (FinSMEs REST 2024-11-01, $500M Series E): NYC omnichannel customer-engagement and marketing platform; established marketing software that markets itself as AI-native, not AI-native by the schema (established software that added AI)
+Zip	Q4 2024 (FinSMEs REST 2024-10-21, $190M Series D): San Francisco procurement orchestration platform, AI-powered; procurement software with AI added
+Element451	Q4 2024 (FinSMEs REST 2024-12-09, $175M from PSG): Raleigh student-engagement CRM, 'AI-first'; established CRM software with AI added
+Socure	Q4 2024 (FinSMEs REST 2024-10-24, acquisition of Effectiv): robots-barred per the wave-34 brief; no data written
+Enfabrica	Q4 2024 (FinSMEs REST 2024-11-19, $115M Series C): Mountain View networking silicon for AI and accelerated computing; belongs to the semiconductor dataset, not written here
+Capstan Medical	Q4 2024 (FinSMEs REST 2024-12-12, $110M Series C): robotic heart-valve medical devices; medtech hardware, not AI-native
+Precision Neuroscience	Q4 2024 (FinSMEs REST 2024-12-16, $102M Series C): brain-computer interface medical devices; not AI-native
+ChapsVision	Q4 2024 (FinSMEs REST 2024-11-18, US$90M): Suresnes 'AI-enriched data processing' company; data business with AI added (project decision)
+ZAP Surgical Systems	Q4 2024 (FinSMEs REST 2024-11-11, $78M Series E): robotic radiosurgery devices; medtech hardware, not AI-native
+Sana	Q4 2024 (FinSMEs REST 2024-10-30, $55M): Stockholm enterprise-knowledge AI; sana.ai's robots.txt bars us (ROBOTS_DENY on / and /about, 2026-12-26), so no data written
+Pyramid Analytics	Q4 2024 (FinSMEs REST 2024-11-26, $50M from BlackRock): Amsterdam analytics and decision-intelligence software; analytics business with AI added (project decision)
+INBRAIN Neuroelectronics	Q4 2024 (FinSMEs REST 2024-10-29, $50M Series B): Barcelona brain-computer-interface therapeutics devices; not AI-native
+Remodel Health	Q4 2024 (FinSMEs REST 2024-12-19, over $100M): Indianapolis ICHRA health-benefits provider; not AI
+Legion Technologies	Q4 2024 (FinSMEs REST 2024-12-12, $50M financing from Silicon Valley Bank): Santa Clara workforce-management software; established software with AI added; lender financing, not equity
+Galileo	Q4 2024 (FinSMEs REST 2024-10-15, $45M Series B): galileo.ai/about answered HTTP 403 on 2026-12-26 (refusal; domain sent nothing more); no data written
+Yurts	Q4 2024 (FinSMEs REST 2024-12-03, $40M): yurts.ai now serves Legion Intelligence pages (JSON-LD founders link legionintel.com); identity unresolved, no stated total or staff figure read; not written
+Wordware	Q4 2024 (FinSMEs REST 2024-11-22, $30M seed, under USD 50m): wordware.ai/about says 'Team: 14 people in San Francisco'; notability not shown
+Aignostics	Q4 2024 (FinSMEs REST 2024-10-29, $34M Series B): Berlin pathology AI with RudolfV foundation model; Series B release (aignostics.com/news/...series-b...) states no total; no Aignostics model in Epoch all_ai_models.csv (read 2026-12-26); no staff figure read; notability not shown
+Liner	Q4 2024 (FinSMEs REST 2024-10-11, $29M Series B): getliner.com answered HTTP 410 on home and about pages; no own-site facts; not written
+Justt	Q4 2024 (FinSMEs REST 2024-12-20, $30M Series C): Tel Aviv chargeback management (justt.ai JSON-LD: co-founders Ofir Tahor and Roenen Ben-Ami); home, about and careers pages state no total and no staff count; notability not shown
+Numa	Q4 2024 (FinSMEs REST 2024-10-01, $32M Series B): AI platform for car dealerships (numa.com/about: Tasso Roumeliotis co-founder and CEO); no funding page in its sitemap, no total or staff count read; notability not shown

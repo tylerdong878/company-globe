@@ -1,0 +1,42 @@
+name	reason
+Rylo	Already in our data: known_ai.tsv lists Rylo (alias Nagish, Tel Aviv). Not written again.
+Netic	netic.ai/company (read 2026-12-26) names the firm and its mission but states no funding total or headcount; FinSMEs REST has no Netic item. Bar not shown.
+Fortell	fortell.com (read 2026-12-26): AI hearing aids, Fortell Research Inc., New York; site states no funding total or headcount; FinSMEs REST has no item. Bar not shown.
+Ello	ello.com/about (Ello Technology, Inc.; read 2026-12-26; helloello.com redirects there): AI reading tutor for children; team bios listed but no stated headcount or funding total. Bar not shown.
+Undermind	undermind.ai home (read 2026-12-26): AI literature-search assistant; no funding total, headcount or HQ stated; FinSMEs REST has no item. Bar not shown.
+Handshake AI	joinhandshake.com/ai/ (read 2026-12-26): the AI training-data fellowship program of Handshake, a careers network; a unit of an established platform, not a large diversified company's named AI lab, and no unit-level figures stated. Held for human (could be argued ai_infra division).
+Knowunity	knowunity.com (read 2026-12-26) states no headcount or funding total; FinSMEs REST 2025-06-13 EUR 27M Series B is its only stated round. Bar not shown.
+Pallet	pallet.com (read 2026-12-26) states no headcount or funding total; FinSMEs REST 2025-05-27 $27M Series B. Bar not shown.
+Conveyor	conveyor.com (read 2026-12-26) states no headcount or funding total; FinSMEs REST 2025-06-13 $20M Series B and 2023-10-11 $12.5M Series A (rounds not added). Bar not shown.
+Glass Imaging	glass-imaging.com (read 2026-12-26) states no headcount or funding total; FinSMEs REST 2025-05-12 $20M Series A. Bar not shown.
+Blumind	blumind.ai (read 2026-12-26; Ottawa analog AI chips) states no headcount or funding total; FinSMEs REST 2025-04-08 CAD 20M Series A. Bar not shown.
+Sweep	sweep.io/about (read 2026-12-26): visual workspace for Salesforce, founded 2021; no headcount or funding total stated; FinSMEs REST 2025-05-20 $22.5M Series B. Bar not shown; Salesforce tooling with AI added.
+Arine	arine.io/about (read 2026-12-26) lists an $11M Series A (2021) and $29M Series B (2022); FinSMEs REST 2025-06-24 $30M Series C; no stated total (rounds not added) and no headcount. Bar not shown.
+Clarium	clariumhealth.com (read 2026-12-26) states no headcount or funding total; FinSMEs REST $10.5M (2024-08-20) and $27M Series A (2025-05-09), no stated total. Bar not shown.
+Maze	mazehq.com (read 2026-12-26; London, founded 2023-10-11 per JSON-LD): AI agents for cloud security; no headcount or funding total stated; FinSMEs REST 2025-06-10 $25M Series A. Bar not shown.
+Tomorro	tomorro.com (read 2026-12-26; Paris): AI contract management; no headcount or funding total stated; FinSMEs REST 2025-04-01 EUR 25M. Bar not shown.
+Jaan Health	phamily.com (jaanhealth.com redirects there; read 2026-12-26): AI care-management platform Phamily; no headcount or funding total stated; FinSMEs REST 2025-06-24 $25M. Bar not shown; care-management services with AI.
+Ciroos	ciroos.ai (read 2026-12-26; AI SRE) states no headcount or funding total; FinSMEs REST 2025-06-03 $21M. Bar not shown.
+Obvio	obvio.ai (read 2026-12-26; AI traffic-safety cameras, San Carlos) states no headcount or funding total; FinSMEs REST 2025-06-04 $22M Series A. Bar not shown.
+Actively AI	actively.ai (read 2026-12-26; New York, founded 2022 per JSON-LD, founders Mihir Garimella and Anshul Gupta) states no headcount or funding total; FinSMEs REST 2025-04-02 says $22.5M to date. Under bar.
+Gruve.ai	FinSMEs REST 2025-05-02 ($20M Series A, Redwood City): AI solutions and services for businesses; IT services with AI, and under bar. Own site not read.
+WorkWhile	FinSMEs REST 2025-06-16 ($23M Series B): hourly-labor marketplace with AI matching; staffing marketplace with AI added, under bar. Own site not read.
+Outcomes4Me	FinSMEs REST 2025-05-30 ($21M): direct-to-patient cancer-care app; patient platform with AI added, under bar. Own site not read.
+Sett	FinSMEs REST 2025-05-08 (Tel Aviv, $15M Series A despite a $27M headline): agentic AI for mobile game studios; under bar. Own site not read.
+Augment Technologies	Already in our data (known_ai.tsv: Augment Technologies, goaugment.com). Found again in the Q3 2025 FinSMEs screen ($85M Series A, 2025-09-05); not written again.
+Splash Financial	FinSMEs REST excerpt 2025-09-17 ($70M+ Series C): AI-enabled lending marketplace; fintech with AI added, out of scope.
+Kapital Bank	FinSMEs REST excerpt 2025-09-02 (up to $100M): bank and financial platform for SMBs; out of scope.
+Attio	FinSMEs REST excerpt 2025-08-26 ($52M Series B): CRM software (London); established software category with AI added, out of scope.
+Ronovo Surgical	FinSMEs REST excerpt 2025-09-08 ($67M Series D): surgical-robotics device maker (Shanghai); medical devices, not AI-native.
+KnowledgeLake	FinSMEs REST excerpt 2025-08-20 ($65M growth investment): enterprise workflow and document automation vendor; existing software with AI added.
+HexaVentures	FinSMEs REST excerpt 2025-08-20: a valuation announcement for a Delaware fintech; no round of $50M+ and no product shown to be AI-native.
+Anaconda	FinSMEs REST excerpt 2025-07-31 ($150M+ Series C): Python data-science distribution and platform; data software, not AI-native.
+Saphyre	FinSMEs REST excerpt 2025-07-31 ($70M growth): finance-operations and trading workflow software with AI added.
+Wallarm	FinSMEs REST excerpt 2025-07-31 ($55M): API security vendor; security software with AI added.
+Teramount	FinSMEs REST excerpt 2025-07-29 ($50M): fiber-to-chip optical interconnects; photonics component maker for the semiconductor dataset, not AI hardware as such.
+BlinkOps	www.blinkops.com is on the wave-43 refusal list (no contact); FinSMEs REST excerpt 2025-07-28 ($50M Series B, security micro-agents). Not written.
+5C Group	FinSMEs REST excerpt 2025-07-23 ($835M): AI data-centre infrastructure provider; data-centre landlord category, excluded unless shown to be a GPU cloud. Held for human.
+Swift Navigation	FinSMEs REST excerpt 2025-07-23 ($50M): GNSS precise-positioning provider; not AI-native.
+Gupshup	FinSMEs REST excerpt 2025-07-23 ($60M+): messaging and conversational-engagement platform founded before the AI wave; existing software with AI added.
+BinSentry	FinSMEs REST excerpt 2025-08-11 ($50M): feed-bin sensors for agriculture; agtech hardware with AI added.
+Aiper	FinSMEs REST excerpt 2025-04-10 ($100M): robotic pool-cleaner maker; consumer appliances, not learned-model robots.

@@ -1,0 +1,18 @@
+name	reason
+Airia	wave43 homepage scan https://airia.com (HTTP 200, 2026-12-25): no careers link or job board in its HTML (no line)
+Flagler Health	wave43 scan of https://www.flagler.com and /careers (HTTP 200, 2026-12-25): no job-board link in the HTML (no line)
+Motion	wave43 scan of https://www.usemotion.com and /careers (HTTP 200, 2026-12-25): no job-board link in the HTML (no line)
+OnCorps AI	wave43 homepage scan https://oncorps.ai (HTTP 200, 2026-12-25): no careers link or job board in its HTML (no line)
+Partly	wave43 scan of https://www.partly.com/us/careers and /us/careers/open-roles (HTTP 200, 2026-12-25): roles are script-rendered; no job-board link in the HTML (no line)
+Saltlux	wave43 homepage scan https://www.saltlux.com (HTTP 200, 2026-12-25): no careers link or job board in its HTML (no line)
+Telexistence	wave43: robots.txt of telexistence.com gave no usable answer (ROBOTS_DENY(0)); nothing fetched (no line)
+DEEPX	wave43: robots.txt of deepx.career.greetinghr.com disallows us (ROBOTS_DENY(200)); no count
+Konan Technology	wave43: careers page links the GreetingHR board konantec.career.greetinghr.com; GreetingHR robots.txt disallowed us on DEEPX's host, and the board was not read before wrap-up; no count
+Lightblue	wave43 scan of https://recruit.lightblue-tech.com/careers.html (HTTP 200, 2026-12-25): no job-board link or list in the HTML; no count
+Preferred Networks	wave43: careers page links Talentio (open.talentio.com/r/1/c/preferred/homes/4618); the Talentio page lists no postings in its HTML (script-rendered); no count
+SB Intuitions	wave43: recruit page links Talentio (open.talentio.com/r/1/c/sbintuitions/homes/4413); no postings in its HTML (script-rendered); no count
+TwelveLabs	wave43 scan of https://www.twelvelabs.io/careers and /ko/careers (HTTP 200, 2026-12-25): no job-board link in the HTML; no count
+Wrtn Technologies	wave43 scan of https://wrtn.io/careers/ (KR, EN, JP pages; HTTP 200, 2026-12-25): no job-board link in the HTML; no count
+NAVER Cloud	wave43: recruit.navercloudcorp.com/rcrt/list.do (HTTP 200, 2026-12-25) loads its list through a paged script call (loadJobList.do, page size 10); no total in the HTML; no count
+NAVER LABS	wave43: recruit.naverlabs.com/rcrt/list.do (HTTP 200, 2026-12-25) loads its list through a paged script call (loadJobList.do); no total in the HTML; no count
+X Square Robot	wave43: https://x2robot.com/join gave no answer (status 0, 2026-12-25); no count

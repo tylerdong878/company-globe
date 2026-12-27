@@ -1,0 +1,28 @@
+name	reason
+Ubie	founders: ubie.life JSON-LD names founders only in Japanese script (no Latin form given); products: none named on homepage
+Turing	founders: tur.ing JSON-LD founder name in Japanese script only; products not named on homepage
+Dropzone AI	founded: dropzone.ai/company timeline puts "Dropzone AI is founded three months later" (after ChatGPT's Nov 2022 beta) under 2022; year ambiguous (2022 or 2023), held
+ForSight Robotics	products: only one named product (JASPER platform); /oryom-platform redirects to it
+Biorce	products: only one named product (Aika)
+Basecamp Research	products: only one named model (EDEN) on /ai-models
+Verda	products: models on its homepage are third-party (GLM, Kimi, DeepSeek), not Verda's own
+OpenScale	products: models listed are mostly third-party (DeepSeek, GLM, Qwen, Kimi)
+TensorWave	products: listed accelerators are AMD's products
+Synthesia	products: homepage and /api list tools and use cases, no clear product names
+Orbital	products: /platform links are feature labels (Deal Coordination, Asset Intelligence), not product names
+Wordsmith	products: /products links are module labels (Contract Review, Drafting, Reports)
+Broccoli AI	products: /products links are menu labels (Inbound, Outbound, Speed to Lead)
+Arda Industries	founders: the co-founder names on arda.ai are customer testimonials and an Adept bio, not Arda's founders
+Ema	founders: the co-founder on ema.ai/about-us is a board member (Skyflow co-founder), not Ema's
+Trajectory	founders: "Gabe Pereyra, President & Co-Founder" on trajectory.ai is a testimonial from another firm
+Inception Labs	founders: "Max Brunsfeld, Co-founder" on inceptionlabs.ai is a customer testimonial
+Nixtla	founders: "Alex Colucci, Co-founder" on nixtla.io is a customer testimonial
+Stack AV	founders/founded: about-page years refer to Argo AI, not Stack AV
+Wayve	403 on homepage (refusal recorded)
+Harrison.ai	403 bot check on harrison.ai/us/ (refusal recorded)
+Megvii	bot-check page (refusal recorded)
+Meshy	403 bot check (refusal recorded)
+Manus	bot-check page (refusal recorded)
+Baichuan AI	bot-check page (refusal recorded)
+LiblibAI	bot-check page (refusal recorded)
+Physical Intelligence	429 (refusal recorded)

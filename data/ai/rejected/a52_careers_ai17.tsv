@@ -1,0 +1,2 @@
+name	reason
+Superhuman	careers page https://superhuman.com/company/careers (HTTP 200, 2026-12-26) now links "View open roles" to https://superhuman.com/company/careers/jobs (HTTP 200), which loads its list client-side with no board link in its HTML; the page still carries 6 greenhouse.io/grammarly strings (that board answered 404 in wave 47); wrap-up came before the JS bundle scan finished; no count

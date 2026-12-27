@@ -1,0 +1,61 @@
+name	reason
+Resemble AI	Dover careers API https://app.dover.com/api/v1/careers-page/64b57c81-.../jobs is disallowed by app.dover.com's robots.txt (2026-12-25); no count
+Primer	HiBob board https://primertechnology.careers.hibob.com/ (HTTP 200, 2026-12-25) is a script-only app shell with no postings in its HTML; no public JSON feed read; no count
+AIQ	https://aiq.ae/join-us/ (HTTP 200, 2026-12-25) names no Phenom or other board host in its HTML; no count
+Core42	SuccessFactors search page https://careers.core42.ai/search/?q=&startrow=0 (HTTP 200, 2026-12-25) renders results by script only (no job rows or result count in its HTML); no count
+Superhuman	https://superhuman.com/company/careers/jobs (HTTP 200, 2026-12-25) holds an Ashby embed with no board slug in its HTML; greenhouse 'grammarly' answers 404 and Ashby 'superhuman' has no public board; no count
+Moonvalley	careers page https://www.moonvalley.com/careers (HTTP 200, 2026-12-25) links jobs.ashbyhq.com/moonvalley-ai, but https://api.ashbyhq.com/posting-api/job-board/moonvalley-ai answers 404; no count
+Essential AI	careers page https://essential.ai/careers (HTTP 200, 2026-12-25) links jobs.ashbyhq.com/essentialai, but https://api.ashbyhq.com/posting-api/job-board/essentialai answers 404; no count
+Definely	wave42 re-read of board ashby:definelycareers (linked from https://www.definely.com/join-us, HTTP 200): 0 postings via https://api.ashbyhq.com/posting-api/job-board/definelycareers on 2026-12-25; line left unchanged
+Jasper	wave42 re-read of board ashby:Jasper AI (linked from https://www.jasper.ai/careers, HTTP 200): 0 postings via https://api.ashbyhq.com/posting-api/job-board/Jasper AI on 2026-12-25; line left unchanged
+Fathom	wave42 re-read of board ashby:fathom.video (linked from https://www.fathom.ai/, HTTP 200): 0 postings via https://api.ashbyhq.com/posting-api/job-board/fathom.video on 2026-12-25; line left unchanged
+Daydream	wave42 re-read of board ashby:daydream-ai (linked from https://daydream.ing/, HTTP 200): 0 postings via https://api.ashbyhq.com/posting-api/job-board/daydream-ai on 2026-12-25; line left unchanged
+Fiddler AI	wave42 re-read of board ashby:fiddler-ai (linked from https://www.fiddler.ai/careers, HTTP 200): 0 postings via https://api.ashbyhq.com/posting-api/job-board/fiddler-ai on 2026-12-25; line left unchanged
+Deep Genomics	wave42 re-read of board lever:deepgenomics (linked from https://www.deepgenomics.com/careers, HTTP 200): 0 postings via https://api.lever.co/v0/postings/deepgenomics?mode=json on 2026-12-25; line left unchanged
+OpenHands	wave42 re-read of board ashby:OpenHands (linked from https://www.openhands.dev/, HTTP 200): 0 postings via https://api.ashbyhq.com/posting-api/job-board/OpenHands on 2026-12-25; line left unchanged
+Adaption Labs	wave42 scan of https://adaptionlabs.ai (HTTP 200), https://adaptionlabs.ai/learn-more (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Tolan	wave42 re-read of board ashby:tolan (linked from https://www.tolans.com/careers, HTTP 200): 0 postings via https://api.ashbyhq.com/posting-api/job-board/tolan on 2026-12-25; line left unchanged
+Code Metal	wave42 scan of https://codemetal.ai (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Forus	wave42 scan of https://forus.com (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Safe Superintelligence	wave42 re-read of board ashby:ssi (linked from https://ssi.inc/, HTTP 200): 0 postings via https://api.ashbyhq.com/posting-api/job-board/ssi on 2026-12-25; line left unchanged
+Omilia	wave42 scan of https://omilia.com (HTTP 200), https://omilia.com/careers/ (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+SenseTime	wave42 scan of https://www.sensetime.com/en/careers (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+NEURA Robotics	wave42 scan of https://jobs.neura-robotics.com/ (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Coveo	wave42 scan of https://www.coveo.com/en/company/careers (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+SoundHound AI	wave42 scan of https://www.soundhound.com/careers (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Lightricks	wave42 scan of https://careers.lightricks.com/ (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Unitree Robotics	wave42 scan of https://www.unitree.com/position/ (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Axera	wave42 scan of https://www.axera-tech.com/zh-hans/join (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Huma	wave42 scan of https://www.huma.com/careers (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Buildots	wave42 scan of https://buildots.com/careers/ (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Personetics	wave42 scan of https://personetics.com/careers/ (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Moonshot AI	wave42 scan of https://careers.kimi.ai/ (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Instabase	wave42 scan of https://www.instabase.com/careers (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Deepexi	wave42 scan of https://www.deepexi.com/join-us (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Pibit.ai	wave42 scan of https://pibit.ai/career (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Zhuiyi Technology	wave42 scan of https://www.zhuiyi.ai/careers (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Domyn	wave42 scan of https://www.domyn.com/careers (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Konan Technology	wave42 scan of https://www.konantech.com/company/careers (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+AI inside	wave42 scan of https://inside.ai/career/ (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Mobvoi	wave42 scan of https://www.mobvoi.com/jobs (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Airdoc	wave42 scan of https://www.airdoc.com/career (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Collaborative Robotics	wave42 scan of https://www.co.bot/jobs (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Gleamer	wave42 scan of https://www.gleamer.ai/jobs (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Qodo	wave42 scan of https://www.qodo.ai/careers/ (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Adalat AI	wave42 scan of https://www.adalat.ai/careers (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Neurotechnology	wave42 scan of https://www.neurotechnology.com/career/index.html (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Vahan	wave42 scan of https://www.vahan.ai/careers/ (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Subtle Medical	wave42 scan of https://subtlemedical.com/careers (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Arintra	wave42 scan of https://www.arintra.com/careers (HTTP 404) (2026-12-25): no job-board link in the HTML; no count
+Flux Auto	wave42 scan of https://fluxauto.ai/careers.html (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Spott	wave42 scan of https://spott.io/careers (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Abacus.AI	wave42 scan of https://abacus.ai/jobs (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+FASHN AI	wave42 scan of https://fashn.ai/careers (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Hub Labs	wave42 scan of https://hub.xyz/careers (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Accrual	wave42 scan of https://accrual.com/about#careers (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Arcade	wave42 scan of https://www.arcade.dev/careers/ (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Augment Code	wave42 scan of https://www.augmentcode.com/careers (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Albert Invent	wave42 scan of https://www.albertinvent.com/careers/ (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Bria	wave42 scan of https://bria.ai/careers (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Biorce	wave42 scan of https://www.biorce.com/about-us#career (HTTP 200) (2026-12-25): no job-board link in the HTML; no count
+Acrab	wave42 scan of https://www.acrab.ai/company/join-us (HTTP 200) (2026-12-25): no job-board link in the HTML; no count

@@ -1,0 +1,50 @@
+name	reason
+Moonvalley	careers page https://www.moonvalley.com/careers (HTTP 200, 2026-12-26) links jobs.ashbyhq.com/moonvalley-ai twice (text "our careers page"), but api.ashbyhq.com/posting-api/job-board/moonvalley-ai answers HTTP 404 "Not Found" on 2026-12-26 (also 404/no board for moonvalley and Moonvalley); no readable board, no line
+HPC-AI Tech	homepage https://hpc-ai.com (HTTP 200, 2026-12-26): no careers link or job board in its HTML (the only 'Jobs' link is the product page https://hpc-ai.com/fine-tuning, 'Fine-tuning Jobs'); no line
+Preferred Networks	careers page https://www.preferred.jp/ja/careers (HTTP 200, 2026-12-26): its inline /careers/ links are staff-interview articles and section pages, not postings; no job board or HRMOS link in the HTML; no count
+Essential AI	careers page https://essential.ai/careers (HTTP 200, 2026-12-26) links ashby board 'essentialai', but https://api.ashbyhq.com/posting-api/job-board/essentialai answers HTTP 404 'Not Found' on 2026-12-26; no readable board, no count
+Aurascape	careers page https://aurascape.ai/join-our-team/ (HTTP 200, 711 KB, 2026-12-26): no job-board link (Greenhouse, Lever, Ashby, Recruitee, BambooHR, SmartRecruiters, Workday, Workable, Personio, Teamtailor, Rippling, Dover, Wellfound) and no job links in its HTML; no count
+RBC Borealis	careers page https://rbcborealis.com/careers/ (HTTP 200, 2026-12-26) links RBC's own jobs site https://jobs.rbc.com/ca/en/rbc-borealis (HTTP 200): its listing shows 12 hits, but most are RBC Commercial Banking student roles, not Borealis roles, and the postings sit on RBC's Workday boards (parent's board); no count
+Acrab	host barred by BRIEF.md or no answer in wave 49 (acrab.ai, avicena.tech: curl hung past --max-time); careers URL https://www.acrab.ai/company/join-us not fetched; no count
+Augment Code	careers page https://www.augmentcode.com/careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Avicena	host barred by BRIEF.md or no answer in wave 49 (acrab.ai, avicena.tech: curl hung past --max-time); careers URL https://avicena.tech/careers/ not fetched; no count
+Biorce	careers page https://www.biorce.com/about-us#career (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Bria	careers page https://bria.ai/careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Chai AI	careers page https://www.chai-research.com/careers/ (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Contextual AI	careers page https://contextual.ai/careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Corma	careers page https://www.corma.ai/join (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Daytona	careers page https://www.daytona.io/careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Deep Robotics	careers page https://www.deeprobotics.cn/join_us.html (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Dream Labs	careers page https://dreamlabs.ai/careers/ (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+EFFYIC	careers page https://www.effyic.com/careers.html (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Einride	careers page https://careers.einride.tech (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Euclyd	careers page https://careers.euclyd.ai/ (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Forterra	careers page https://www.forterra.com/careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; other job hosts named: rippling.com/embed/ (not read: barred, form or parent host); no count
+Galaxea AI	careers page https://www.galaxea-ai.com/zh/jobs (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Gatik	careers page https://archive.gatik.ai/careers/ (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+HiDream.ai	host barred by BRIEF.md or no answer in wave 49 (acrab.ai, avicena.tech: curl hung past --max-time); careers URL https://www.hidreamai.com/careers not fetched; no count
+Instinct	careers page https://instinct.com/careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Langboat	careers page https://www.langboat.com/en/about?module=join (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+LimX Dynamics	careers page https://career.limxdynamics.com/index (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Manus	host barred by BRIEF.md or no answer in wave 49 (acrab.ai, avicena.tech: curl hung past --max-time); careers URL https://careers.manus.im/en not fetched; no count
+PaXini	careers page https://www.paxini.com/careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; other job hosts named: feishu.cn/share/base/form/shrcnEwMDV9iv8oYl0o62EpX, feishu.cn/share/base/form/shrcneTQRR3Kcy1qmW6xJOij, zhiye.com (not read: barred, form or parent host); no count
+PixVerse	careers page https://pixverse.ai/en/careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+QCraft	careers page https://www.qcraft.ai/en/careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; other job hosts named: feishu.cn/share/base/form/shrcn0jqK2FnLDabB18u8ITx (not read: barred, form or parent host); no count
+Robovision	careers page https://robovision.ai/about-us/careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Safe Superintelligence	host barred by BRIEF.md or no answer in wave 49 (acrab.ai, avicena.tech: curl hung past --max-time); careers URL https://jobs.ashbyhq.com/ssi/b91659e4-9352-46fa-b3c5-4fb28827eb2e not fetched; no count
+Scintil Photonics	careers page https://www.scintil-photonics.com/hiring (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+SiMa.ai	careers page https://sima.ai/careers/ (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+SkillCorner	careers page https://skillcorner.com/careers (HTTP 200) links only a Welcome to the Jungle spontaneous-application page (WTTJ boards not read); no count
+Skywork AI	careers page https://skywork.ai/careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+SolveAI	careers page https://solve.ai/careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+SoundAI	careers page https://www.soundai.com/joinus (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Stockmark	host barred by BRIEF.md or no answer in wave 49 (acrab.ai, avicena.tech: curl hung past --max-time); careers URL https://stockmark.co.jp/recruit/ not fetched; no count
+Straiker	careers page https://www.straiker.ai/careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Sublime Security	careers page https://sublime.security/about/ (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Taalas	careers page https://taalas.com/position/ (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Tala Health	careers page https://www.talahealth.com/careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Ultromics	careers page https://www.ultromics.com/about/careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Video Rebirth	careers page https://www.videorebirth.com/jobs (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Wrtn Technologies	careers page https://wrtn.io/careers/ (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+XCENA	careers page https://xcena.com/#careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count
+Zipline	careers page https://www.zipline.com/careers (HTTP 200, 2026-12-26): no readable job board in its HTML or the linked open-roles pages; no count

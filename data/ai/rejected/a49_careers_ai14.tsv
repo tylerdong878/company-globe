@@ -1,0 +1,10 @@
+name	reason
+Instabase	wave45 (2026-12-26): https://www.instabase.com/careers/jobs (HTTP 200) shows 2 Greenhouse posting links (job-boards.greenhouse.io/instabase) and a script template; https://boards-api.greenhouse.io/v1/boards/instabase/jobs gave no postings list; no count
+Reality Defender	wave45 (2026-12-26): https://www.realitydefender.com/careers/open-roles (HTTP 200) holds no posting links or job-board name in its HTML; no count
+Hailo	wave45: careers page posting links look like Comeet ids; Comeet's API needs a token embedded in the page (barred); not read
+Pibit.ai	script-rendered list (TASK: out of scope); not read
+Coveo	script-rendered job search (TASK: out of scope); not read
+Veritone	wave45 (2026-12-26): https://www.veritone.com/careers/ (listed in its sitemap) redirects to https://veritone.wd1.myworkdayjobs.com/Veritone_Career_Site, whose robots.txt disallows us; no line
+Anakin	wave45: the only sitemap URL with 'jobs' is a product-catalogue page (Jobs APIs), not careers; no line
+AMD Silo AI	big-parent division: its sitemap points to AMD's corporate careers; no line
+Alibaba DAMO Academy	wave45: damo.alibaba.com/sitemap.xml answered with a bot-check-like page; host treated as refusing; no line

@@ -15,6 +15,9 @@ dev-agents,/dev/agents,ai_infra,https://sdsa.ai,San Francisco,CA,United States,U
 4paradigm,4Paradigm,applied_ai,https://www.4paradigm.com,Shenzhen,Guangdong,China,CN,深圳市龙华区民塘路328号数字创新中心A座42层,22.5467,114.0544,city,False,high
 4paradigm,4Paradigm,applied_ai,https://www.4paradigm.com,Singapore,,Singapore,SG,"Fourth Paradigm Southeast Asia PTE LTD., 1 Fusionopolis, #03-20 Galaxis (West Lobby), Singapore 138522",1.283,103.833,city,False,high
 7ai,7AI,applied_ai,https://7ai.com,Boston,MA,United States,US,"200 Clarendon Street, Boston, MA 02116",42.3499,-71.0749,address,True,high
+8090,8090,applied_ai,https://www.8090.ai,Menlo Park,CA,United States,US,,37.4528,-122.1833,city,True,medium
+8090,8090,applied_ai,https://www.8090.ai,Redwood City,California,United States,US,,37.4828,-122.2361,city,False,medium
+8090,8090,applied_ai,https://www.8090.ai,Toronto,Ontario,Canada,CA,,43.6525,-79.3817,city,False,medium
 aaru,Aaru,applied_ai,https://aaru.com,New York,NY,United States,US,"10 Harrison St, New York, NY 10013",40.718765086572,-74.009478522995,address,True,medium
 aaru,Aaru,applied_ai,https://aaru.com,San Francisco,CA,United States,US,,37.7749,-122.4194,city,False,medium
 aaru,Aaru,applied_ai,https://aaru.com,London,England,United Kingdom,GB,,51.5074,-0.1278,city,False,medium
@@ -31,6 +34,7 @@ accrual,Accrual,applied_ai,https://accrual.com,San Francisco,CA,United States,US
 acrab,Acrab,ai_hardware,https://www.acrab.ai,Singapore,,Singapore,SG,"80 Pasir Panjang Road, #15-84, Mapletree Business City, Singapore 117372",1.283,103.833,city,True,medium
 acrab,Acrab,ai_hardware,https://www.acrab.ai,Beijing,Beijing,China,CN,,39.90667,116.3975,city,False,medium
 adalat-ai,Adalat AI,applied_ai,https://www.adalat.ai,Bengaluru,Karnataka,India,IN,,12.9789,77.5917,city,True,medium
+adaption-labs,Adaption Labs,model_builder,https://adaptionlabs.ai,San Francisco,CA,United States,US,,37.7749,-122.4194,city,True,medium
 adaptive-security,Adaptive Security,applied_ai,https://www.adaptivesecurity.com,New York,New York,United States,US,"120 Broadway, 12th Floor, New York, NY 10271",40.708446,-74.011043,address,True,high
 adaptive-security,Adaptive Security,applied_ai,https://www.adaptivesecurity.com,Beverly Hills,California,United States,US,"9800 Wilshire Blvd Suite 207, Beverly Hills, CA 90212",34.067015,-118.408957,address,False,high
 adaptive-security,Adaptive Security,applied_ai,https://www.adaptivesecurity.com,San Francisco,California,United States,US,"2 Embarcadero Center, Floor 7, San Francisco, CA 94111",37.7749,-122.4194,city,False,high
@@ -63,17 +67,28 @@ aim,AIM,embodied_ai,,Redmond,WA,United States,US,,47.6761,-122.1169,city,True,me
 aiq,AIQ,applied_ai,https://aiq.ae,Abu Dhabi,Abu Dhabi,United Arab Emirates,AE,"ADNOC HQ Plaza (6th Floor, ADNOC Old HQ), Corniche Street, Al Bateen, W42, Abu Dhabi",24.4667,54.3667,city,True,medium
 airdoc,Airdoc,applied_ai,https://www.airdoc.com,Beijing,Beijing,China,CN,"Room 21, 4th Floor, Building 2, A2 Yard, West Third Ring North Road, Haidian District, Beijing",39.9067,116.3975,city,True,medium
 airdoc,Airdoc,applied_ai,https://www.airdoc.com,Changsha,Hunan,China,CN,,28.228,112.939,city,False,medium
+airia,Airia,ai_infra,https://airia.com,Atlanta,GA,United States,US,,33.7489,-84.39,city,True,medium
+airia,Airia,ai_infra,https://airia.com,Miami,FL,United States,US,,25.7617,-80.1918,city,False,medium
+airia,Airia,ai_infra,https://airia.com,London,England,United Kingdom,GB,,51.5074,-0.1278,city,False,medium
+airia,Airia,ai_infra,https://airia.com,Sofia,Sofia City Province,Bulgaria,BG,,42.7,23.33,city,False,medium
+airia,Airia,ai_infra,https://airia.com,Bengaluru,Karnataka,India,IN,,12.9716,77.5946,city,False,medium
+airia,Airia,ai_infra,https://airia.com,Melbourne,Victoria,Australia,AU,,-37.8136,144.9631,city,False,medium
+airia,Airia,ai_infra,https://airia.com,Singapore,Singapore,Singapore,SG,,1.283,103.833,city,False,medium
 aiuc,AIUC,ai_infra,https://www.aiuc.com,San Francisco,California,United States,US,,37.7749,-122.4194,city,True,medium
 aiuc,AIUC,ai_infra,https://www.aiuc.com,New York,New York,United States,US,,40.7128,-74.006,city,False,medium
 aiuc,AIUC,ai_infra,https://www.aiuc.com,London,England,United Kingdom,GB,,51.5074,-0.1278,city,False,medium
 alaffia-health,Alaffia Health,applied_ai,https://alaffiahealth.com,New York,New York,United States,US,,40.7128,-74.006,city,True,medium
 albert-invent,Albert Invent,applied_ai,https://albertinvent.com,Oakland,CA,United States,US,"492 9th St, Suite 260, Oakland, CA 94607",37.801378,-122.274447,address,True,medium
 alembic,Alembic,applied_ai,https://alembic.com,San Francisco,CA,United States,US,"123 Townsend St, Suite 500, San Francisco, CA 94107",37.7802,-122.391,address,True,medium
+alembic,Alembic,applied_ai,https://alembic.com,Atlanta,GA,United States,US,,33.7489,-84.39,city,False,medium
 aleph-alpha,Aleph Alpha,frontier_lab,https://aleph-alpha.com,Heidelberg,,Germany,DE,"Speyerer Straße 14, 69115 Heidelberg",49.4167,8.7167,city,True,high
 aleph-alpha,Aleph Alpha,frontier_lab,https://aleph-alpha.com,Berlin,,Germany,DE,"Wallstraße 16, 10179 Berlin",52.52,13.405,city,False,high
 aleph-alpha,Aleph Alpha,frontier_lab,https://aleph-alpha.com,Bayreuth,,Germany,DE,"Weiherstraße 26, 95448 Bayreuth",49.9481,11.5783,city,False,high
 aleph-alpha,Aleph Alpha,frontier_lab,https://aleph-alpha.com,Munich,,Germany,DE,"Einsteinstraße 174, 81677 München",48.1375,11.575,city,False,high
 alibaba-damo-academy,Alibaba DAMO Academy,model_builder,https://damo.alibaba.com,Hangzhou,Zhejiang,China,CN,,30.267,120.153,city,True,medium
+alice,Alice,ai_infra,https://alice.io,New York,NY,United States,US,,40.7128,-74.006,city,True,medium
+alice,Alice,ai_infra,https://alice.io,Ramat Gan,Tel Aviv District,Israel,IL,,32.07,34.8236,city,False,medium
+alice,Alice,ai_infra,https://alice.io,London,England,United Kingdom,GB,,51.5074,-0.1278,city,False,medium
 all-purpose,All Purpose,applied_ai,,San Francisco,CA,United States,US,,37.7775,-122.41639,city,True,low
 all-purpose,All Purpose,applied_ai,,New York,NY,United States,US,,40.7128,-74.0061,city,False,low
 allen-institute-for-ai,Allen Institute for AI,frontier_lab,https://allenai.org,Seattle,WA,United States,US,"3800 Latona Ave NE, Suite 300, Seattle, WA 98105",47.6538,-122.3256,address,True,medium
@@ -198,6 +213,8 @@ appzen,AppZen,applied_ai,https://www.appzen.com,London,England,United Kingdom,GB
 appzen,AppZen,applied_ai,https://www.appzen.com,Pune,Maharashtra,India,IN,"1st floor, P. V. House, Damle Path, Off Law College Road, Pune 411038",18.52028,73.85667,city,False,high
 aqemia,Aqemia,applied_ai,https://www.aqemia.com,Paris,Île-de-France,France,FR,"1 Boulevard Pasteur, Paris",48.8566,2.3522,city,True,medium
 aqemia,Aqemia,applied_ai,https://www.aqemia.com,London,England,United Kingdom,GB,"29-31 Euston Road, London NW1 2SD",51.5074,-0.1278,city,False,medium
+arbiter,Arbiter,applied_ai,https://www.arbiter.ai,New York,NY,United States,US,,40.7128,-74.006,city,True,medium
+arbiter,Arbiter,applied_ai,https://www.arbiter.ai,Boca Raton,FL,United States,US,,26.3778,-80.1139,city,False,medium
 arcade,Arcade,ai_infra,https://www.arcade.dev,San Francisco,CA,United States,US,,37.7775,-122.4164,city,True,medium
 arcee-ai,Arcee AI,model_builder,https://www.arcee.ai,San Francisco,CA,United States,US,,37.7775,-122.4164,city,True,medium
 arda-industries,Arda Industries,applied_ai,https://arda.ai,San Francisco,CA,United States,US,,37.7775,-122.41639,city,True,medium
@@ -205,6 +222,7 @@ arena,Arena,ai_infra,https://arena.ai,San Francisco,CA,United States,US,,37.7775
 arintra,Arintra,applied_ai,https://www.arintra.com,San Francisco,CA,United States,US,,37.7775,-122.4164,city,True,high
 arize-ai,Arize AI,ai_infra,https://arize.com,San Francisco,CA,United States,US,,37.7775,-122.4164,city,True,medium
 armadin,Armadin,applied_ai,https://www.armadin.com,Palo Alto,CA,United States,US,,37.4444,-122.16,city,True,medium
+armadin,Armadin,applied_ai,https://www.armadin.com,Washington,District of Columbia,United States,US,,38.9072,-77.0369,city,False,medium
 artera,Artera,applied_ai,https://artera.ai,San Francisco,California,United States,US,,37.7749,-122.4194,city,True,medium
 artera,Artera,applied_ai,https://artera.ai,Jacksonville,Florida,United States,US,,30.3322,-81.6557,city,False,medium
 artisan,Artisan,applied_ai,https://www.artisan.co,San Francisco,CA,United States,US,,37.7775,-122.4164,city,True,high
@@ -218,10 +236,16 @@ assort-health,Assort Health,applied_ai,https://www.assorthealth.com,San Francisc
 assort-health,Assort Health,applied_ai,https://www.assorthealth.com,New York,NY,United States,US,,40.7128,-74.0061,city,False,medium
 astribot,Astribot,embodied_ai,https://www.astribot.com,Shenzhen,Guangdong,China,CN,深圳市南山区粤海街道高新区社区科苑南路3156号深圳湾创新科技中心,22.5467,114.0544,city,True,medium
 astrocade,Astrocade,applied_ai,,Palo Alto,CA,United States,US,,37.44444,-122.16,city,True,low
+atomicwork,Atomicwork,applied_ai,https://www.atomicwork.com,Palo Alto,CA,United States,US,"720 University Ave, Suite 204, Palo Alto, CA 94301",37.45124,-122.156177,address,True,medium
+atomicwork,Atomicwork,applied_ai,https://www.atomicwork.com,Bengaluru,Karnataka,India,IN,"1st Floor, Campus 3B, Ecospace, Outer Ring Road, Bellandur, Bengaluru, Karnataka 560103",12.9716,77.5946,city,False,medium
+atomicwork,Atomicwork,applied_ai,https://www.atomicwork.com,Sydney,New South Wales,Australia,AU,"Level 36, Gateway Tower, 1 Macquarie Place, Sydney 2000",-33.8678,151.21,city,False,medium
 attotude,AttoTude,ai_hardware,https://www.attotude.com,Menlo Park,CA,United States,US,"70 Willow Rd, Suite 100, Menlo Park, CA 94025",37.452904,-122.165979,address,True,medium
 attotude,AttoTude,ai_hardware,https://www.attotude.com,Ottawa,ON,Canada,CA,"340 Terry Fox Dr, Suite 310, Ottawa, Ontario K2K 3A2",45.352728,-75.914587,address,False,medium
 attotude,AttoTude,ai_hardware,https://www.attotude.com,Nuremberg,,Germany,DE,,49.4539,11.0775,city,False,medium
 augment-code,Augment Code,applied_ai,https://www.augmentcode.com,Palo Alto,CA,United States,US,"395 Page Mill Road, Suite 100, Palo Alto, CA 94306",37.425052,-122.140147,address,True,medium
+augment-technologies,Augment Technologies,applied_ai,https://www.goaugment.com,San Francisco,CA,United States,US,,37.7749,-122.4194,city,True,medium
+augment-technologies,Augment Technologies,applied_ai,https://www.goaugment.com,Chicago,IL,United States,US,"167 North Green Street, 4th Floor, Chicago, IL 60607",41.883881,-87.648512,address,False,medium
+augment-technologies,Augment Technologies,applied_ai,https://www.goaugment.com,Toronto,ON,Canada,CA,"357 Bay St., Toronto, ON M5H 2T7",43.6525,-79.3817,city,False,medium
 augury,Augury,applied_ai,https://www.augury.com,New York,NY,United States,US,"1178 Broadway, 3rd Floor #169, New York, NY 10001",40.745482,-73.988617,address,True,medium
 augury,Augury,applied_ai,https://www.augury.com,Haifa,Haifa District,Israel,IL,"39 Haatzmaut Street, 1st Floor, Haifa, Israel",32.8192,34.9992,city,False,medium
 augury,Augury,applied_ai,https://www.augury.com,Tel Aviv,Tel Aviv District,Israel,IL,,32.0853,34.7818,city,False,medium
@@ -359,6 +383,7 @@ cambricon-technologies,Cambricon Technologies,ai_hardware,https://www.cambricon.
 campfire,Campfire,applied_ai,https://campfire.ai,San Francisco,CA,United States,US,"300 Montgomery St., Suite 500, San Francisco, CA 94104",37.791965,-122.402511,address,True,medium
 campfire,Campfire,applied_ai,https://campfire.ai,New York,NY,United States,US,,40.7128,-74.006,city,False,medium
 campfire,Campfire,applied_ai,https://campfire.ai,London,England,United Kingdom,GB,,51.507222,-0.1275,city,False,medium
+capacity,Capacity,applied_ai,https://capacity.com,St. Louis,MO,United States,US,"6665 Delmar Blvd., Suite 300, St. Louis, MO 63130",38.656291,-90.307705,address,True,medium
 carbon-robotics,Carbon Robotics,embodied_ai,https://carbonrobotics.com,Seattle,WA,United States,US,"807 Aurora Ave N, Seattle, WA 98109",47.626372,-122.343764,address,True,high
 carbon-robotics,Carbon Robotics,embodied_ai,https://carbonrobotics.com,Richland,WA,United States,US,"2570 Schaeffer Way, Richland, WA",46.2803,-119.2753,city,False,high
 cartesia,Cartesia,model_builder,https://cartesia.ai,San Francisco,CA,United States,US,"555 De Haro Street, Suite 300, San Francisco, CA 94107",37.7629,-122.4013,address,True,high
@@ -369,6 +394,11 @@ cassetteai,CassetteAI,model_builder,https://cassetteai.com,Salt Lake City,UT,Uni
 causaly,Causaly,applied_ai,https://www.causaly.com,London,England,United Kingdom,GB,"10-16 Elm Street, London WC1X 0BJ",51.52301,-0.113595,address,True,medium
 causaly,Causaly,applied_ai,https://www.causaly.com,New York,NY,United States,US,,40.7128,-74.0061,city,False,medium
 centific,Centific,ai_infra,https://www.centific.com,Seattle,WA,United States,US,,47.6039,-122.33,city,True,medium
+centific,Centific,ai_infra,https://www.centific.com,Singapore,Singapore,Singapore,SG,"438B Alexandra Road, #01-08, Alexandra Technopark, Singapore 119968",1.283,103.833,city,False,medium
+centific,Centific,ai_infra,https://www.centific.com,Taipei,Taiwan,Taiwan,TW,"10F-12, No. 51 Hengyang Road, Zhongzheng District, Taipei",25.0375,121.5625,city,False,medium
+centific,Centific,ai_infra,https://www.centific.com,Suzhou,Jiangsu,China,CN,"Room 805, Block B, Tongcheng Building, 188 Yuxin Road, Suzhou Industrial Park, Suzhou, Jiangsu",31.3,120.6194,city,False,medium
+centific,Centific,ai_infra,https://www.centific.com,Shenzhen,Guangdong,China,CN,"Unit 1302, Fl. 13, IMT Mansion, No. 1 Gaoxin South 7th Road, Nanshan District, Shenzhen, Guangdong",22.5431,114.0579,city,False,medium
+centific,Centific,ai_infra,https://www.centific.com,Beijing,Beijing,China,CN,"Room 406, 4F, Building 23, No. 8 Xibeiwang East Road, Haidian District, Beijing",39.9042,116.4074,city,False,medium
 cerebras-systems,Cerebras Systems,ai_hardware,https://www.cerebras.ai,Sunnyvale,CA,United States,US,"1237 E. Arques Ave, Sunnyvale, CA 94085",37.3806,-121.9976,address,True,high
 cerebras-systems,Cerebras Systems,ai_hardware,https://www.cerebras.ai,Toronto,ON,Canada,CA,"67 Richmond St W, Toronto",43.6511,-79.3818,address,False,high
 cerebras-systems,Cerebras Systems,ai_hardware,https://www.cerebras.ai,Bengaluru,,India,IN,,12.9789,77.5917,city,False,high
@@ -397,6 +427,9 @@ cleerly,Cleerly,applied_ai,https://cleerly.com,Lisbon,Lisbon,Portugal,PT,,38.725
 cloudwalk-technology,CloudWalk Technology,applied_ai,https://www.cloudwalk.cn,Guangzhou,Guangdong,China,CN,,23.13,113.26,city,True,medium
 coco-robotics,Coco Robotics,embodied_ai,https://www.cocodelivery.com,Los Angeles,CA,United States,US,,34.05,-118.25,city,True,medium
 codametrix,CodaMetrix,applied_ai,https://www.codametrix.com,Boston,Massachusetts,United States,US,"399 Boylston St, Suite 700, Boston, MA 02116",42.35166874557,-71.071749431283,address,True,medium
+code-metal,Code Metal,applied_ai,https://codemetal.ai,Boston,MA,United States,US,"201 Washington St, Suite 1700, Boston, MA 02108",42.358182,-71.057912,address,True,high
+code-metal,Code Metal,applied_ai,https://codemetal.ai,San Francisco,California,United States,US,,37.7749,-122.4194,city,False,high
+code-metal,Code Metal,applied_ai,https://codemetal.ai,Washington,District of Columbia,United States,US,,38.9072,-77.0369,city,False,high
 coderabbit,CodeRabbit,applied_ai,https://www.coderabbit.ai,San Francisco,CA,United States,US,"201 Spear Street, 12th Floor, San Francisco, CA 94105",37.791311,-122.392422,address,True,medium
 coderabbit,CodeRabbit,applied_ai,https://www.coderabbit.ai,Boston,MA,United States,US,,42.3603,-71.0578,city,False,medium
 coderabbit,CodeRabbit,applied_ai,https://www.coderabbit.ai,Bengaluru,,India,IN,,12.9789,77.5917,city,False,medium
@@ -560,6 +593,7 @@ darktrace,Darktrace,applied_ai,https://www.darktrace.com,Dubai,,United Arab Emir
 darktrace,Darktrace,applied_ai,https://www.darktrace.com,Johannesburg,Gauteng,South Africa,ZA,"DP World Wanderers Stadium, Corlett Drive, Illovo, Johannesburg 2196",-26.205,28.0497,city,False,high
 darktrace,Darktrace,applied_ai,https://www.darktrace.com,Riyadh,,Saudi Arabia,SA,"Level 12, Kingdom Centre, Al Urubah Road, Al Olaya district, Riyadh",24.6383,46.715,city,False,high
 darrow,Darrow,applied_ai,https://darrow.ai,New York,New York,United States,US,"276 5th Avenue, New York, NY 10001",40.745509,-73.986781,address,True,medium
+darrow,Darrow,applied_ai,https://darrow.ai,Tel Aviv,Tel Aviv District,Israel,IL,"121 Menachem Begin Road, Tel Aviv",32.0853,34.7818,city,False,medium
 databricks,Databricks,ai_infra,https://www.databricks.com,San Francisco,CA,United States,US,"1 Sansome St., Suite 2900, San Francisco, CA 94104",37.7903,-122.4006,address,True,high
 databricks,Databricks,ai_infra,https://www.databricks.com,Mountain View,CA,United States,US,"351 E Evelyn Ave, Mountain View, CA 94041",37.3884,-122.0613,address,False,high
 databricks,Databricks,ai_infra,https://www.databricks.com,Seattle,WA,United States,US,"2001 8th Ave, Suite 600, Seattle, WA 98121",47.6157,-122.3367,address,False,high
@@ -610,6 +644,13 @@ dataiku,Dataiku,ai_infra,https://www.dataiku.com,Chicago,IL,United States,US,,41
 dataiku,Dataiku,ai_infra,https://www.dataiku.com,Denver,CO,United States,US,,39.7392,-104.9903,city,False,medium
 dataiku,Dataiku,ai_infra,https://www.dataiku.com,San Francisco,CA,United States,US,,37.7749,-122.4194,city,False,medium
 dataminr,Dataminr,applied_ai,https://www.dataminr.com,New York,NY,United States,US,"6 E 32nd St, 6th Floor, New York, NY 10016",40.746962,-73.9852,address,True,medium
+dataminr,Dataminr,applied_ai,https://www.dataminr.com,Washington,PA,United States,US,,40.175,-80.25056,city,False,medium
+dataminr,Dataminr,applied_ai,https://www.dataminr.com,Denver,Colorado,United States,US,,39.74,-104.99,city,False,medium
+dataminr,Dataminr,applied_ai,https://www.dataminr.com,London,England,United Kingdom,GB,,51.5074,-0.1278,city,False,medium
+dataminr,Dataminr,applied_ai,https://www.dataminr.com,Dublin,Leinster,Ireland,IE,,53.35,-6.2603,city,False,medium
+dataminr,Dataminr,applied_ai,https://www.dataminr.com,Melbourne,Victoria,Australia,AU,,-37.8136,144.9631,city,False,medium
+dataminr,Dataminr,applied_ai,https://www.dataminr.com,Ottawa,Ontario,Canada,CA,,45.42472,-75.695,city,False,medium
+dataminr,Dataminr,applied_ai,https://www.dataminr.com,Copenhagen,Capital Region of Denmark,Denmark,DK,,55.6761,12.5683,city,False,medium
 datasaur,Datasaur,ai_infra,https://datasaur.ai,San Francisco,CA,United States,US,,37.7775,-122.4164,city,True,medium
 datasnipper,DataSnipper,applied_ai,https://www.datasnipper.com,Amsterdam,,Netherlands,NL,"Weesperzijde 143, 1091 ET Amsterdam",52.3728,4.8936,city,True,high
 datasnipper,DataSnipper,applied_ai,https://www.datasnipper.com,New York,NY,United States,US,"229 W 28th Street, Floor 8, New York, NY 10001",40.7476,-73.9942,address,False,high
@@ -706,6 +747,7 @@ doppel,Doppel,applied_ai,https://www.doppel.com,New York,NY,United States,US,,40
 doppel,Doppel,applied_ai,https://www.doppel.com,Toronto,ON,Canada,CA,,43.6525,-79.3817,city,False,medium
 doubleai,doubleAI,model_builder,https://www.doubleai.com,Ramat Gan,Tel Aviv District,Israel,IL,"Rogovin Acro One Tower, 6th Floor, 21 Abba Hillel Silver Road, Ramat Gan 5252213, Israel",32.07,34.8236,city,True,medium
 dp-technology,DP Technology,model_builder,https://www.dp.tech,Beijing,Beijing,China,CN,北京市海淀区中关村大街3号鼎好大厦,39.9067,116.3975,city,True,medium
+dp-technology,DP Technology,model_builder,https://www.dp.tech,Shanghai,Shanghai,China,CN,上海市徐汇区桂林路406号华鑫中心5号楼 (邮编 200030),31.2304,121.4737,city,False,medium
 draftwise,Draftwise,applied_ai,https://www.draftwise.com,New York,NY,United States,US,"25 Kent Avenue, Brooklyn, NY 11249",40.723559,-73.958141,address,True,high
 dream,Dream,applied_ai,https://dreamgroup.com,Tel Aviv,Tel Aviv District,Israel,IL,"152A Menachem Begin St, Tel Aviv",32.0853,34.7818,city,True,high
 dream,Dream,applied_ai,https://dreamgroup.com,Vienna,Vienna,Austria,AT,"Fichtegasse 9, 4th floor, 1010 Vienna",48.2083,16.3725,city,False,high
@@ -755,6 +797,7 @@ eliseai,EliseAI,applied_ai,https://eliseai.com,Austin,TX,United States,US,,30.26
 eliseai,EliseAI,applied_ai,https://eliseai.com,Boston,MA,United States,US,"10 St James Ave, Boston, MA 02116",42.350937,-71.070519,address,False,medium
 eliseai,EliseAI,applied_ai,https://eliseai.com,Chicago,IL,United States,US,"330 N Wabash Ave, Chicago, IL 60611",41.888444,-87.62729,address,False,medium
 ellipsis-health,Ellipsis Health,applied_ai,https://ellipsishealth.com,San Francisco,CA,United States,US,"114 Sansome Street, San Francisco, CA 94104",37.791359490521,-122.400707628059,address,True,medium
+ellipsis-health,Ellipsis Health,applied_ai,https://ellipsishealth.com,New York,New York,United States,US,,40.7128,-74.006,city,False,medium
 elorian,Elorian,model_builder,https://elorian.ai,Palo Alto,CA,United States,US,"654 High St, Floor 2, Palo Alto, CA 94301",37.442813,-122.161479,address,True,medium
 elucid,Elucid,applied_ai,https://elucid.com,Boston,MA,United States,US,"399 Boylston Street, Suite 400, Boston, MA 02116",42.351669,-71.071749,address,True,high
 elyza,ELYZA,model_builder,https://elyza.ai,Tokyo,Tokyo,Japan,JP,東京都文京区本郷3-15-9 SWTビル5・6F,35.7049,139.762,address,True,high
@@ -767,6 +810,7 @@ emerald-ai,Emerald AI,ai_infra,https://www.emeraldai.co,Washington,DC,United Sta
 emerald-ai,Emerald AI,ai_infra,https://www.emeraldai.co,Boston,MA,United States,US,,42.3601,-71.0589,city,False,medium
 emerald-ai,Emerald AI,ai_infra,https://www.emeraldai.co,Gurugram,Haryana,India,IN,,28.4595,77.0266,city,False,medium
 emergent,Emergent,applied_ai,https://emergent.sh,San Francisco,CA,United States,US,"255 California Street, Suite 550, San Francisco, CA 94111",37.7932,-122.3994,address,True,medium
+emergent,Emergent,applied_ai,https://emergent.sh,Bengaluru,Karnataka,India,IN,,12.9716,77.5946,city,False,medium
 encharge-ai,EnCharge AI,ai_hardware,https://www.enchargeai.com,Santa Clara,CA,United States,US,"4500 Great America Pkwy, Ste 230, Santa Clara, CA 95054",37.394314,-121.977636,address,True,medium
 encharge-ai,EnCharge AI,ai_hardware,https://www.enchargeai.com,Bengaluru,,India,IN,"The Hive, Level 5, VR Bengaluru, Whitefield Main Road, Devasandra Industrial Area, Bengaluru",12.9789,77.5917,city,False,medium
 encord,Encord,ai_infra,https://encord.com,London,England,United Kingdom,GB,"12 Macklin Street, London WC2B 5NF",51.5158,-0.1225,address,True,medium
@@ -781,6 +825,7 @@ endra,Endra,applied_ai,https://www.endra.ai,San Francisco,CA,United States,US,,3
 enflame,Enflame,ai_hardware,https://www.enflame-tech.com,Shanghai,Shanghai,China,CN,,31.2325,121.4692,city,True,medium
 engineai,EngineAI,embodied_ai,https://www.engineai.com.cn,Shenzhen,Guangdong,China,CN,广东省深圳市南山区深圳湾创新科技中心T1栋69楼,22.5467,114.0544,city,True,medium
 engram,Engram,ai_infra,https://engram.com,San Francisco,CA,United States,US,,37.7775,-122.4164,city,True,medium
+enigma,Enigma,embodied_ai,https://www.enigma.inc,San Francisco,CA,United States,US,,37.7749,-122.4194,city,True,medium
 enter,Enter,applied_ai,https://www.getenter.ai,São Paulo,,Brazil,BR,"Rua Cardeal Arcoverde nº 440, 5º a 7º Andar, Pinheiros, São Paulo/SP",-23.55,-46.6333,city,True,high
 enveda,Enveda,model_builder,https://enveda.com,Boulder,CO,United States,US,"5700 Flatiron Parkway, Boulder, CO 80301",40.022949,-105.22132,address,True,high
 enveda,Enveda,model_builder,https://enveda.com,Hyderabad,,India,IN,"3rd Floor, Building 3600 - Synergy Square-3, Hyderabad – 500101",17.3617,78.4747,city,False,high
@@ -798,9 +843,9 @@ eudia,Eudia,applied_ai,https://eudia.com,New York,NY,United States,US,,40.7128,-
 eudia,Eudia,applied_ai,https://eudia.com,Irvine,CA,United States,US,,33.66944,-117.82306,city,False,medium
 eudia,Eudia,applied_ai,https://eudia.com,Bengaluru,Karnataka,India,IN,,12.97889,77.59167,city,False,medium
 eudia,Eudia,applied_ai,https://eudia.com,Dublin,,Ireland,IE,,53.35,-6.26028,city,False,medium
-eve,Eve,applied_ai,https://www.eve.legal,San Mateo,CA,United States,US,"71 East 3rd Avenue, San Mateo, CA 94401",37.563947,-122.324751,address,True,medium
-eve,Eve,applied_ai,https://www.eve.legal,San Francisco,CA,United States,US,,37.7775,-122.4164,city,False,medium
-eve,Eve,applied_ai,https://www.eve.legal,Austin,TX,United States,US,,30.2672,-97.7431,city,False,medium
+eve-legal,Eve Legal,applied_ai,https://www.eve.legal,San Francisco,CA,United States,US,,37.7749,-122.4194,city,True,medium
+eve-legal,Eve Legal,applied_ai,https://www.eve.legal,San Mateo,CA,United States,US,"71 East 3rd Avenue, San Mateo, CA 94401",37.563947,-122.324751,address,False,medium
+eve-legal,Eve Legal,applied_ai,https://www.eve.legal,Austin,TX,United States,US,,30.2672,-97.7431,city,False,medium
 evenup,EvenUp,applied_ai,https://www.evenuplaw.com,San Francisco,CA,United States,US,,37.7775,-122.4164,city,True,medium
 evenup,EvenUp,applied_ai,https://www.evenuplaw.com,Toronto,,Canada,CA,,43.6525,-79.3817,city,False,medium
 exa,Exa,ai_infra,https://exa.ai,San Francisco,CA,United States,US,"430 Shotwell Street, San Francisco, CA 94110",37.7615,-122.4161,address,True,high
@@ -810,16 +855,29 @@ exa,Exa,ai_infra,https://exa.ai,Zurich,,Switzerland,CH,,47.3744,8.5411,city,Fals
 exa,Exa,ai_infra,https://exa.ai,Sydney,,Australia,AU,,-33.8678,151.21,city,False,high
 exa,Exa,ai_infra,https://exa.ai,Singapore,,Singapore,SG,,1.283,103.833,city,False,high
 exaforce,Exaforce,applied_ai,https://www.exaforce.com,San Jose,CA,United States,US,"2570 N First St, Suite 300, San Jose, CA 95131",37.3851,-121.927,address,True,high
+exaforce,Exaforce,applied_ai,https://www.exaforce.com,Bengaluru,Karnataka,India,IN,,12.9716,77.5946,city,False,high
 exawizards,ExaWizards,applied_ai,https://exawizards.com,Tokyo,Tokyo,Japan,JP,"5F, Sumitomo Fudosan Mita First Building, 4-2-8 Shibaura, Minato-ku, Tokyo 108-0023",35.6762,139.6503,city,True,medium
+exawizards,ExaWizards,applied_ai,https://exawizards.com,Hamamatsu,Shizuoka,Japan,JP,〒430-0927 静岡県浜松市中央区旭町11-1 プレスタワー8階,34.7108,137.7275,city,False,medium
+exawizards,ExaWizards,applied_ai,https://exawizards.com,Nagoya,Aichi,Japan,JP,〒466-0064 愛知県名古屋市昭和区鶴舞1丁目2番32号 STATION Ai内,35.152573,136.918533,address,False,medium
+exawizards,ExaWizards,applied_ai,https://exawizards.com,Osaka,Osaka,Japan,JP,〒530-0001 大阪府大阪市北区梅田3-3-45 マルイト西梅田ビル5階,34.699718,135.491852,address,False,medium
+exawizards,ExaWizards,applied_ai,https://exawizards.com,Fukuoka,Fukuoka,Japan,JP,〒812-0012 福岡県福岡市博多区博多駅中央街2-1 博多バスターミナル9階,33.59127,130.419083,address,False,medium
 factory,Factory,applied_ai,https://factory.com,San Francisco,CA,United States,US,"475 Brannan Street, Suite 410, San Francisco, CA 94107",37.7789,-122.3957,address,True,high
 factory,Factory,applied_ai,https://factory.com,New York,NY,United States,US,,40.7128,-74.0061,city,False,high
 factory,Factory,applied_ai,https://factory.com,London,,United Kingdom,GB,,51.5072,-0.1275,city,False,high
 fal,fal,ai_infra,https://fal.ai,San Francisco,CA,United States,US,"300 Mission St, San Francisco, CA 94105",37.791153,-122.395916,address,True,high
 fashn-ai,FASHN AI,model_builder,https://fashn.ai,London,England,United Kingdom,GB,"71-75 Shelton Street, Covent Garden, London WC2H 9JQ",51.514897,-0.123615,address,True,medium
 fathom,Fathom,applied_ai,https://www.fathom.ai,San Francisco,California,United States,US,,37.7749,-122.4194,city,True,medium
+federato,Federato,applied_ai,https://www.federato.ai,San Francisco,CA,United States,US,,37.7749,-122.4194,city,True,medium
 feedzai,Feedzai,applied_ai,https://www.feedzai.com,Coimbra,Coimbra District,Portugal,PT,,40.20278,-8.41389,city,True,medium
 feedzai,Feedzai,applied_ai,https://www.feedzai.com,Lisbon,Lisbon,Portugal,PT,,38.7253,-9.15,city,False,medium
 feedzai,Feedzai,applied_ai,https://www.feedzai.com,San Mateo,CA,United States,US,,37.5542,-122.3131,city,False,medium
+fetcherr,Fetcherr,applied_ai,https://www.fetcherr.io,Netanya,Central District,Israel,IL,"Ha-Gavish St 4, Netanya",32.3286,34.8567,city,True,medium
+fetcherr,Fetcherr,applied_ai,https://www.fetcherr.io,Tel Aviv,Tel Aviv District,Israel,IL,"Yigal Alon St 114, Tel Aviv",32.0853,34.7818,city,False,medium
+fetcherr,Fetcherr,applied_ai,https://www.fetcherr.io,Miami,FL,United States,US,"175 SW 7th St, Suite 2412, Miami, FL 33130",25.767328,-80.197073,address,False,medium
+fetcherr,Fetcherr,applied_ai,https://www.fetcherr.io,Chicago,IL,United States,US,"330 N Wabash Ave, Chicago, IL 60611",41.888444,-87.62729,address,False,medium
+fetcherr,Fetcherr,applied_ai,https://www.fetcherr.io,Wroclaw,Lower Silesian Voivodeship,Poland,PL,"Infinity Wroclaw, Legnicka 16, 3rd floor, Wroclaw",51.1079,17.0385,city,False,medium
+fetcherr,Fetcherr,applied_ai,https://www.fetcherr.io,Warsaw,Masovian Voivodeship,Poland,PL,"Kazimierza Brokla 2, Warsaw",52.23,21.01111,city,False,medium
+fetcherr,Fetcherr,applied_ai,https://www.fetcherr.io,Krakow,Lesser Poland,Poland,PL,"Regus Equal Park, Wielicka 28, 30-552 Krakow",50.0614,19.9372,city,False,medium
 fiddler-ai,Fiddler AI,ai_infra,https://www.fiddler.ai,Palo Alto,CA,United States,US,"550 California Ave, Suite 200, Palo Alto, CA 94306",37.424595,-122.1463,address,True,high
 field-ai,Field AI,embodied_ai,https://www.fieldai.com,Irvine,CA,United States,US,,33.6694,-117.8231,city,True,high
 field-ai,Field AI,embodied_ai,https://www.fieldai.com,Boston,MA,United States,US,,42.3603,-71.0578,city,False,high
@@ -844,6 +902,8 @@ firmus,Firmus,ai_infra,https://firmus.co,Singapore,,Singapore,SG,,1.283,103.833,
 firmus,Firmus,ai_infra,https://firmus.co,Melbourne,VIC,Australia,AU,,-37.8142,144.9631,city,False,medium
 firmus,Firmus,ai_infra,https://firmus.co,San Francisco,CA,United States,US,,37.7775,-122.4164,city,False,medium
 fish-audio,Fish Audio,model_builder,https://fish.audio,Redwood City,CA,United States,US,"303 Twin Dolphin Dr, Redwood City, CA 94065",37.5225,-122.2606,address,True,high
+flagler-health,Flagler Health,applied_ai,https://www.flagler.com,New York,NY,United States,US,,40.7128,-74.006,city,True,medium
+flagler-health,Flagler Health,applied_ai,https://www.flagler.com,Vancouver,British Columbia,Canada,CA,,49.2608,-123.1139,city,False,medium
 flapping-airplanes,Flapping Airplanes,frontier_lab,https://flappingairplanes.com,San Francisco,CA,United States,US,"350 California St, Suite 1550, San Francisco, CA 94104",37.7932,-122.4006,address,True,medium
 flexion-robotics,Flexion Robotics,embodied_ai,https://www.flexion.ai,Zurich,Zurich,Switzerland,CH,"Flüelastrasse 30, 8047 Zurich",47.3744,8.5411,city,True,medium
 flexion-robotics,Flexion Robotics,embodied_ai,https://www.flexion.ai,San Francisco,CA,United States,US,"1004 Treat Avenue, San Francisco, CA 94110",37.7749,-122.4194,city,False,medium
@@ -859,6 +919,7 @@ formation-bio,Formation Bio,applied_ai,https://www.formation.bio,Boston,MA,Unite
 forsight-robotics,ForSight Robotics,embodied_ai,https://www.forsightrobotics.com,Yokneam Illit,,Israel,IL,,32.6594,35.11,city,False,medium
 forsight-robotics,ForSight Robotics,embodied_ai,https://www.forsightrobotics.com,Caesarea,Haifa District,Israel,IL,"Tarshish Industrial Park, Street 25, Train Campus, Building A, Caesarea 3079566",32.50278,34.90556,city,True,medium
 forterra,Forterra,embodied_ai,https://www.forterra.com,Clarksburg,MD,United States,US,"22521 Gateway Center Drive, Clarksburg, MD 20871",39.2417,-77.2514,city,True,medium
+forus,Forus,applied_ai,https://forus.com,New York,NY,United States,US,"73 Spring St., #3A, New York, NY 10012",40.722597,-73.99767,address,True,medium
 fourier,Fourier,embodied_ai,https://www.fftai.com,Shanghai,Shanghai,China,CN,"Room 101, 1st Floor and 2nd Floor, Building 12, No. 2388 Xiupu Road, Pudong New Area, Shanghai",31.2325,121.4692,city,True,medium
 fractile,Fractile,ai_hardware,,London,England,United Kingdom,GB,"5th Floor, The JJ Mack Building, 33 Charterhouse Street, London EC1M 6HA",51.5193,-0.1037,address,True,medium
 fractile,Fractile,ai_hardware,,Bristol,England,United Kingdom,GB,"3rd Floor, Crescent, Temple Back, Redcliffe, Bristol BS1 6EZ",51.4523,-2.5856,address,False,medium
@@ -909,6 +970,7 @@ genspark,Genspark,applied_ai,https://www.genspark.ai,Tokyo,,Japan,JP,,35.6897,13
 giga,Giga,applied_ai,https://giga.ai,San Francisco,CA,United States,US,"555 19th Street, San Francisco, CA 94107",37.761746,-122.388156,address,True,medium
 giga,Giga,applied_ai,https://giga.ai,New York,NY,United States,US,,40.7128,-74.0061,city,False,medium
 gimlet-labs,Gimlet Labs,ai_infra,https://gimletlabs.ai,San Francisco,CA,United States,US,"255 Potrero Ave, San Francisco, CA 94103",37.766377,-122.40753,address,True,medium
+gimlet-labs,Gimlet Labs,ai_infra,https://gimletlabs.ai,Santa Clara,California,United States,US,,37.35444,-121.96917,city,False,medium
 gleamer,Gleamer,applied_ai,https://www.gleamer.ai,Paris,,France,FR,,48.8567,2.3522,city,False,high
 gleamer,Gleamer,applied_ai,https://www.gleamer.ai,Saint-Mandé,Île-de-France,France,FR,"14 avenue du Général de Gaulle, 94160 Saint-Mandé",48.845187,2.417459,address,True,high
 glean,Glean,applied_ai,https://www.glean.com,Palo Alto,CA,United States,US,"260 Sheridan Ave, Suite 300, Palo Alto, CA 94306",37.42632,-122.140733,address,False,high
@@ -959,6 +1021,8 @@ google-research,Google Research,model_builder,https://research.google,Sydney,,Au
 google-research,Google Research,model_builder,https://research.google,Haifa,,Israel,IL,,32.8192,34.9992,city,False,high
 govdash,GovDash,applied_ai,https://www.govdash.com,New York,NY,United States,US,"920 Broadway, 16th Floor, New York, NY 10010",40.7398,-73.9895,address,True,high
 govdash,GovDash,applied_ai,https://www.govdash.com,Arlington,VA,United States,US,,38.8803,-77.1083,city,False,high
+gradial,Gradial,applied_ai,https://www.gradial.com,Seattle,WA,United States,US,,47.6062,-122.3321,city,True,low
+gradient-ai,Gradient AI,applied_ai,https://www.gradientai.com,Boston,MA,United States,US,"One Marina Park Drive, Suite 305, Boston, MA 02210",42.3601,-71.0589,city,True,medium
 gradium,Gradium,model_builder,https://gradium.ai,Paris,Île-de-France,France,FR,"151bis rue Saint-Honoré, 75001 Paris",48.862336,2.338347,address,True,medium
 gradium,Gradium,model_builder,https://gradium.ai,San Francisco,CA,United States,US,,37.7775,-122.4164,city,False,medium
 granola,Granola,applied_ai,https://www.granola.ai,London,England,United Kingdom,GB,"Old Street, London",51.5072,-0.1275,city,True,high
@@ -1089,6 +1153,7 @@ horizon-robotics,Horizon Robotics,ai_hardware,https://www.horizon.auto,Hong Kong
 horizon3-ai,Horizon3.ai,applied_ai,https://horizon3.ai,San Francisco,CA,United States,US,,37.7775,-122.4164,city,True,medium
 horizon3-ai,Horizon3.ai,applied_ai,https://horizon3.ai,Washington,DC,United States,US,,38.9047,-77.0164,city,False,medium
 horizon3-ai,Horizon3.ai,applied_ai,https://horizon3.ai,Chicago,IL,United States,US,,41.8819,-87.6278,city,False,medium
+hpc-ai-tech,HPC-AI Tech,ai_infra,https://hpc-ai.com,Singapore,Singapore,Singapore,SG,,1.283,103.833,city,True,medium
 huawei-noah-s-ark-lab,Huawei Noah's Ark Lab,frontier_lab,https://www.noahlab.com.hk,Shenzhen,Guangdong,China,CN,,22.5467,114.0544,city,True,medium
 huawei-noah-s-ark-lab,Huawei Noah's Ark Lab,frontier_lab,https://www.noahlab.com.hk,Hong Kong,,Hong Kong,HK,,22.3,114.2,city,False,medium
 huawei-noah-s-ark-lab,Huawei Noah's Ark Lab,frontier_lab,https://www.noahlab.com.hk,Beijing,Beijing,China,CN,,39.9067,116.3975,city,False,medium
@@ -1117,7 +1182,9 @@ humans,humans&,frontier_lab,https://humansand.ai,San Francisco,CA,United States,
 humble-robotics,Humble Robotics,embodied_ai,,San Francisco,CA,United States,US,,37.7775,-122.4164,city,True,medium
 hume-ai,Hume AI,model_builder,https://www.hume.ai,New York,NY,United States,US,"51 Madison Ave, New York, NY 10010",40.743,-73.9864,address,True,high
 hume-ai,Hume AI,model_builder,https://www.hume.ai,San Jose,CA,United States,US,,37.3361,-121.8906,city,False,high
+hypha,Hypha,applied_ai,https://www.hypha.co,New York,NY,United States,US,,40.7128,-74.006,city,True,medium
 hyro,Hyro,applied_ai,https://www.hyro.ai,New York,NY,United States,US,"149 5th Avenue, 9th Floor, New York, NY 10010, USA",40.740285,-73.990415,address,True,high
+hyro,Hyro,applied_ai,https://www.hyro.ai,Tel Aviv,Tel Aviv District,Israel,IL,,32.0853,34.7818,city,False,high
 iambic-therapeutics,Iambic Therapeutics,model_builder,https://www.iambic.ai,San Diego,CA,United States,US,,32.715,-117.1625,city,True,medium
 ibm-research,IBM Research,model_builder,https://research.ibm.com,Yorktown Heights,NY,United States,US,,41.2772,-73.7814,city,True,medium
 ibm-research,IBM Research,model_builder,https://research.ibm.com,San Jose,CA,United States,US,,37.3361,-121.8906,city,False,medium
@@ -1167,6 +1234,10 @@ instadeep,InstaDeep,model_builder,https://instadeep.com,Kigali,,Rwanda,RW,,-1.95
 instadeep,InstaDeep,model_builder,https://instadeep.com,Cape Town,,South Africa,ZA,,-33.9253,18.4239,city,False,medium
 instadeep,InstaDeep,model_builder,https://instadeep.com,New York,NY,United States,US,,40.7128,-74.0061,city,False,medium
 instadeep,InstaDeep,model_builder,https://instadeep.com,San Francisco,CA,United States,US,,37.7775,-122.4164,city,False,medium
+instalily,InstaLILY,applied_ai,https://instalily.ai,New York,NY,United States,US,"455 Broadway, 5th Floor, New York, NY 10013",40.720672,-74.000893,address,True,medium
+instalily,InstaLILY,applied_ai,https://instalily.ai,San Francisco,CA,United States,US,"365 Toni Stone Crossing, San Francisco, CA 94158",37.7749,-122.4194,city,False,medium
+instalily,InstaLILY,applied_ai,https://instalily.ai,London,England,United Kingdom,GB,"140 Goswell Rd., London EC1V 7DY",51.5074,-0.1278,city,False,medium
+instalily,InstaLILY,applied_ai,https://instalily.ai,Toronto,Ontario,Canada,CA,,43.6525,-79.3817,city,False,medium
 instinct,Instinct,applied_ai,https://instinct.com,San Francisco,CA,United States,US,"2261 Market Street, STE 27466, San Francisco, CA 94114",37.764729,-122.432212,address,True,high
 intenseye,Intenseye,applied_ai,https://www.intenseye.com,New York,NY,United States,US,"220 W 19th St, Floor 4, New York, NY 10011",40.741853,-73.99809,address,True,high
 intenseye,Intenseye,applied_ai,https://www.intenseye.com,Istanbul,,Turkey,TR,"Caferağa, Şifa Sk. No: 19, 34710 Kadıköy, İstanbul",41.013611,28.955,city,False,high
@@ -1202,6 +1273,7 @@ juicebox,Juicebox,applied_ai,https://juicebox.ai,London,,United Kingdom,GB,,51.5
 juicebox,Juicebox,applied_ai,https://juicebox.ai,New York,NY,United States,US,,40.7128,-74.0061,city,False,high
 jump,Jump,applied_ai,https://jump.ai,Salt Lake City,UT,United States,US,,40.7608,-111.8911,city,True,medium
 k-health,K Health,applied_ai,https://khealth.com,New York,NY,United States,US,"387 Park Avenue South, 9th Floor, New York, NY 10016",40.74273,-73.984426,address,True,medium
+k-health,K Health,applied_ai,https://khealth.com,Tel Aviv,Tel Aviv District,Israel,IL,,32.0853,34.7818,city,False,medium
 kai,Kai,applied_ai,https://www.kai.security,San Jose,CA,United States,US,"90 Skyport Drive, Suite 200, San Jose, CA 95110",37.366191,-121.915099,address,True,medium
 kai,Kai,applied_ai,https://www.kai.security,New York,NY,United States,US,,40.7128,-74.0061,city,False,medium
 kalepa,Kalepa,applied_ai,https://kalepa.com,New York,NY,United States,US,"920 Broadway, Floor 15, New York, NY 10010",40.739798,-73.989523,address,True,medium
@@ -1219,6 +1291,8 @@ kodiak-ai,Kodiak AI,embodied_ai,https://kodiak.ai,Lancaster,TX,United States,US,
 kodiak-ai,Kodiak AI,embodied_ai,https://kodiak.ai,Kermit,TX,United States,US,,31.8539,-103.0922,city,False,medium
 kodiak-ai,Kodiak AI,embodied_ai,https://kodiak.ai,Odessa,TX,United States,US,"16530 W. Basin Street, Odessa, TX 79763",31.8633,-102.3656,city,False,medium
 kognic,Kognic,ai_infra,https://www.kognic.com,Gothenburg,Västra Götaland,Sweden,SE,"Lindholmspiren 7, 417 56 Gothenburg",57.7075,11.9675,city,True,medium
+kognic,Kognic,ai_infra,https://www.kognic.com,Shanghai,Shanghai,China,CN,,31.2304,121.4737,city,False,medium
+kognic,Kognic,ai_infra,https://www.kognic.com,Munich,Bavaria,Germany,DE,,48.1371,11.5754,city,False,medium
 konan-technology,Konan Technology,applied_ai,https://www.konantech.com,Seoul,Seoul,South Korea,KR,서울특별시 서초구 강남대로 327 대륭서초타워 6F 7F,37.56,126.99,city,True,medium
 kore-ai,Kore.ai,applied_ai,https://www.kore.ai,Orlando,FL,United States,US,"7380 West Sand Lake Road, Suite 390, Orlando, FL 32819",28.449897,-81.482502,address,True,medium
 kore-ai,Kore.ai,applied_ai,https://www.kore.ai,San Francisco,CA,United States,US,,37.7775,-122.41639,city,False,medium
@@ -1263,6 +1337,7 @@ lawhive,Lawhive,applied_ai,https://lawhive.co.uk,Austin,TX,United States,US,,30.
 lawhive,Lawhive,applied_ai,https://lawhive.co.uk,New York,NY,United States,US,,40.7128,-74.0061,city,False,high
 lawzero,LawZero,frontier_lab,https://lawzero.org,Montreal,QC,Canada,CA,,45.5089,-73.5542,city,True,high
 lawzero,LawZero,frontier_lab,https://lawzero.org,Berlin,,Germany,DE,,52.52,13.405,city,False,high
+learn-vector,Learn Vector,applied_ai,https://learnvector.ai,Mountain View,CA,United States,US,,37.3861,-122.0839,city,True,medium
 leena-ai,Leena AI,applied_ai,https://leena.ai,New York,NY,United States,US,"132 West 31st Street, Suite 1006, New York, NY 10001",40.74835,-73.990395,address,True,high
 leena-ai,Leena AI,applied_ai,https://leena.ai,New Delhi,,India,IN,,28.6139,77.2089,city,False,high
 leena-ai,Leena AI,applied_ai,https://leena.ai,San Francisco,CA,United States,US,"355 Bryant Street, Suite 403, San Francisco, CA 94107",37.78377,-122.39262,address,False,high
@@ -1366,6 +1441,7 @@ lunit,Lunit,applied_ai,https://www.lunit.io,New York,NY,United States,US,"224 W 
 lunit,Lunit,applied_ai,https://www.lunit.io,Eschborn,,Germany,DE,"Ludwig-Erhard-Str. 30–34, 65760 Eschborn",50.1436,8.57,city,False,high
 lunit,Lunit,applied_ai,https://www.lunit.io,Tokyo,,Japan,JP,"Hibiya Park Front 19F, 2-1-6 Uchisaiwaicho, Chiyoda-ku, Tokyo 100-0011",35.671448,139.753799,address,False,high
 lyte,Lyte,embodied_ai,https://lyte.ai,Sunnyvale,CA,United States,US,,37.3711,-122.0375,city,True,medium
+lyte,Lyte,embodied_ai,https://lyte.ai,Bucharest,Bucharest,Romania,RO,,44.4325,26.1039,city,False,medium
 magic,Magic,model_builder,https://magic.dev,San Francisco,CA,United States,US,"1000 Sansome Street, Suite 200, San Francisco, CA 94111",37.7994,-122.4024,address,True,low
 majestic-labs,Majestic Labs,ai_hardware,https://www.majestic-labs.ai,Los Altos,California,United States,US,"175 S. San Antonio Road, Suite 200, Los Altos, CA 94022",37.379428,-122.113971,address,True,medium
 majestic-labs,Majestic Labs,ai_hardware,https://www.majestic-labs.ai,Ra'anana,Central District,Israel,IL,"HaPnina 7, Building C, 2nd Floor, Ra'anana 4321547",32.183,34.867,city,False,medium
@@ -1518,6 +1594,7 @@ moonvalley,Moonvalley,model_builder,https://www.moonvalley.com,Toronto,ON,Canada
 moonvalley,Moonvalley,model_builder,https://www.moonvalley.com,London,England,United Kingdom,GB,,51.5072,-0.1275,city,False,medium
 moore-threads,Moore Threads,ai_hardware,https://www.mthreads.com,Beijing,Beijing,China,CN,,39.9067,116.3975,city,True,high
 motif-technologies,Motif Technologies,frontier_lab,https://huggingface.co/Motif-Technologies,Seoul,,South Korea,KR,,37.56,126.99,city,True,low
+motion,Motion,applied_ai,https://www.usemotion.com,San Francisco,CA,United States,US,,37.7749,-122.4194,city,True,medium
 motional,Motional,embodied_ai,https://motional.com,Boston,MA,United States,US,"100 Northern Avenue, Boston, MA 02210",42.351,-71.0438,address,True,high
 motional,Motional,embodied_ai,https://motional.com,Pittsburgh,PA,United States,US,,40.4397,-79.9764,city,False,high
 motional,Motional,embodied_ai,https://motional.com,Las Vegas,NV,United States,US,,36.1692,-115.1406,city,False,high
@@ -1599,6 +1676,7 @@ neural-concept,Neural Concept,applied_ai,https://www.neuralconcept.com,Tokyo,,Ja
 neurophos,Neurophos,ai_hardware,https://neurophos.com,Austin,TX,United States,US,"7600 N Capital of Texas Hwy, Bldg B, Suite 300, Austin, TX 78731",30.374482,-97.782601,address,True,medium
 neurophos,Neurophos,ai_hardware,https://neurophos.com,Sunnyvale,CA,United States,US,,37.37111,-122.0375,city,False,medium
 neurotechnology,Neurotechnology,applied_ai,https://www.neurotechnology.com,Vilnius,,Lithuania,LT,"Laisvės pr. 125A, LT-06118 Vilnius, Lithuania",54.68722,25.28,city,True,medium
+neurotechnology,Neurotechnology,applied_ai,https://www.neurotechnology.com,Gurugram,Haryana,India,IN,"Unit No. 305, 3rd Floor, Good Earth Business Bay 1, Sector 58, Gurugram, Haryana 122102, India",28.4595,77.0266,city,False,medium
 nevis,Nevis,applied_ai,,New York,NY,United States,US,,40.7128,-74.0061,city,True,low
 new-lantern,New Lantern,applied_ai,https://www.newlantern.ai,San Francisco,CA,United States,US,,37.7749,-122.4194,city,True,medium
 nexthop-ai,Nexthop AI,ai_hardware,https://nexthop.ai,Santa Clara,CA,United States,US,,37.3544,-121.9692,city,True,medium
@@ -1616,6 +1694,9 @@ niantic-spatial,Niantic Spatial,model_builder,https://www.nianticspatial.com,Bel
 niantic-spatial,Niantic Spatial,model_builder,https://www.nianticspatial.com,London,England,United Kingdom,GB,,51.50722,-0.1275,city,False,medium
 niantic-spatial,Niantic Spatial,model_builder,https://www.nianticspatial.com,Tokyo,Tokyo,Japan,JP,,35.68972,139.69222,city,False,medium
 nimble,Nimble,embodied_ai,https://nimble.ai,San Francisco,CA,United States,US,,37.7775,-122.4164,city,True,medium
+nimble,Nimble,embodied_ai,https://nimble.ai,Haslet,Texas,United States,US,,32.95972,-97.34,city,False,medium
+nimble,Nimble,embodied_ai,https://nimble.ai,South San Francisco,California,United States,US,,37.6551,-122.3762,city,False,medium
+nimble,Nimble,embodied_ai,https://nimble.ai,Cypress,Texas,United States,US,,29.97083,-95.69722,city,False,medium
 nixtla,Nixtla,model_builder,https://www.nixtla.io,San Francisco,CA,United States,US,"30 Otis Street, Suite 1101, San Francisco, CA 94103",37.7726,-122.4194,address,True,high
 noeri,Noeri,model_builder,https://noeri.ai,Palo Alto,CA,United States,US,"164 Hamilton Ave, Suite 300, Palo Alto, CA 94301",37.443458,-122.161897,address,True,high
 noeri,Noeri,model_builder,https://noeri.ai,Zurich,Zurich,Switzerland,CH,,47.3744,8.5411,city,False,high
@@ -1634,7 +1715,15 @@ novee,Novee,applied_ai,https://novee.security,London,England,United Kingdom,GB,,
 noxtua,Noxtua,applied_ai,https://noxtua.com,Berlin,Berlin,Germany,DE,"Noxtua SE Große Hamburger Str. 17, 10115 Berlin, Germany",52.52,13.405,city,True,medium
 noxtua,Noxtua,applied_ai,https://noxtua.com,Warsaw,Masovia,Poland,PL,"ul. Bonifraterska 17 (North Gate), Warsaw",52.23,21.0111,city,False,medium
 nscale,Nscale,ai_infra,https://www.nscale.com,London,England,United Kingdom,GB,"Level 5, 16 New Burlington Place, London W1S 2HX",51.5124,-0.141,address,True,high
+nscale,Nscale,ai_infra,https://www.nscale.com,Seattle,Washington,United States,US,,47.6062,-122.3321,city,False,high
+nscale,Nscale,ai_infra,https://www.nscale.com,New York,New York,United States,US,,40.7128,-74.006,city,False,high
+nscale,Nscale,ai_infra,https://www.nscale.com,Houston,Texas,United States,US,,29.7604,-95.3698,city,False,high
+nscale,Nscale,ai_infra,https://www.nscale.com,San Francisco,California,United States,US,,37.7749,-122.4194,city,False,high
+nscale,Nscale,ai_infra,https://www.nscale.com,Singapore,Singapore,Singapore,SG,,1.283,103.833,city,False,high
 nuance-labs,Nuance Labs,model_builder,https://www.nuancelabs.ai,Seattle,WA,United States,US,,47.6062,-122.3321,city,True,high
+numeric,Numeric,applied_ai,https://www.numeric.io,San Francisco,CA,United States,US,,37.7749,-122.4194,city,True,medium
+numeric,Numeric,applied_ai,https://www.numeric.io,New York,NY,United States,US,,40.7128,-74.006,city,False,medium
+numeric,Numeric,applied_ai,https://www.numeric.io,London,England,United Kingdom,GB,,51.5074,-0.1278,city,False,medium
 numerion-labs,Numerion Labs,model_builder,https://numerionlabs.ai,San Francisco,CA,United States,US,"250 Sutter Street, Suite 650, San Francisco, CA 94108",37.7898,-122.4047,address,True,high
 nuro,Nuro,embodied_ai,https://www.nuro.ai,Mountain View,CA,United States,US,"1290 Terra Bella Ave, Mountain View, CA 94043",37.409618,-122.080266,address,True,high
 nuro,Nuro,embodied_ai,https://www.nuro.ai,Los Angeles,CA,United States,US,,34.05,-118.25,city,False,high
@@ -1719,6 +1808,9 @@ olix,Olix,ai_hardware,https://olix.com,Bristol,England,United Kingdom,GB,,51.453
 olix,Olix,ai_hardware,https://olix.com,Toronto,ON,Canada,CA,,43.6525,-79.3817,city,False,medium
 olix,Olix,ai_hardware,https://olix.com,San Francisco,CA,United States,US,,37.7775,-122.41639,city,False,medium
 ollama,Ollama,ai_infra,https://ollama.com,Palo Alto,CA,United States,US,,37.4444,-122.16,city,True,high
+omilia,Omilia,applied_ai,https://omilia.com,Larnaca,Larnaca District,Cyprus,CY,"Inomenon Ethnon 50, Thekla Konteatis Court, Off. 41, 6042 Larnaca",34.917,33.633,city,True,medium
+omilia,Omilia,applied_ai,https://omilia.com,Marousi,Attica,Greece,GR,"Efkalipton 2, Marousi, Athens 15126",38.05,23.8,city,False,medium
+oncorps-ai,OnCorps AI,applied_ai,https://oncorps.ai,Boston,MA,United States,US,,42.3601,-71.0589,city,True,medium
 onyx-security,Onyx Security,ai_infra,https://www.onyx.security,Tel Aviv,Tel Aviv District,Israel,IL,"HaArba'a St 28, Tel Aviv-Yafo",32.0853,34.7818,city,True,medium
 onyx-security,Onyx Security,ai_infra,https://www.onyx.security,New York,NY,United States,US,"1460 Broadway, New York, NY 10036",40.755192,-73.986512,address,False,medium
 openai,OpenAI,frontier_lab,https://openai.com,San Francisco,CA,United States,US,"1455 Third Street, San Francisco, CA 94158",37.7715,-122.3895,address,True,high
@@ -1761,6 +1853,7 @@ orbital-industries,Orbital Industries,model_builder,https://www.orbitalindustrie
 orca-ai,Orca AI,applied_ai,https://www.orca-ai.io,London,England,United Kingdom,GB,"8 Warner Yard, London EC1R 5EY",51.523015,-0.111144,address,True,medium
 orca-ai,Orca AI,applied_ai,https://www.orca-ai.io,Tel Aviv,,Israel,IL,"HaMasger 35, Tel Aviv",32.08,34.78,city,False,medium
 orionstar,OrionStar,embodied_ai,https://en.orionstar.com,Beijing,Beijing,China,CN,北京市朝阳区三间房南里7号万东科技文创园11号楼,39.9067,116.3975,city,True,medium
+ortet,Ortet,model_builder,https://ortet.ai,New York,NY,United States,US,,40.7128,-74.006,city,True,medium
 osmo,Osmo,model_builder,https://www.osmo.ai,Elizabeth,NJ,United States,US,,40.663,-74.214,city,True,medium
 osmo,Osmo,model_builder,https://www.osmo.ai,Boston,MA,United States,US,,42.3601,-71.0589,city,False,medium
 outmarket-ai,Outmarket AI,applied_ai,https://www.outmarket.ai,San Francisco,California,United States,US,,37.7749,-122.4194,city,True,medium
@@ -1801,6 +1894,11 @@ parloa,Parloa,applied_ai,https://www.parloa.com,San Francisco,CA,United States,U
 parloa,Parloa,applied_ai,https://www.parloa.com,Paris,Île-de-France,France,FR,"Coeur Marais, 64-66 Rue des Archives, 75003 Paris",48.8616,2.3588,address,False,high
 parloa,Parloa,applied_ai,https://www.parloa.com,Madrid,,Spain,ES,"Paseo de la Castellana, 43, 28046 Madrid",40.4356,-3.6896,address,False,high
 parloa,Parloa,applied_ai,https://www.parloa.com,Milan,,Italy,IT,"WeWork Italy S.R.L., 21 Via San Marco, Milan, 20121",45.4669,9.19,city,False,high
+partly,Partly,applied_ai,https://www.partly.com,Austin,TX,United States,US,,30.2672,-97.7431,city,True,medium
+partly,Partly,applied_ai,https://www.partly.com,San Francisco,CA,United States,US,,37.7749,-122.4194,city,False,medium
+partly,Partly,applied_ai,https://www.partly.com,London,England,United Kingdom,GB,,51.5074,-0.1278,city,False,medium
+partly,Partly,applied_ai,https://www.partly.com,Christchurch,Canterbury,New Zealand,NZ,,-43.5311,172.6361,city,False,medium
+partly,Partly,applied_ai,https://www.partly.com,Auckland,Auckland,New Zealand,NZ,,-36.8492,174.7653,city,False,medium
 path-robotics,Path Robotics,embodied_ai,https://www.path-robotics.com,Columbus,OH,United States,US,"3950 Business Park Dr, Columbus, OH 43204",39.977618,-83.109424,address,True,high
 path-robotics,Path Robotics,embodied_ai,https://www.path-robotics.com,San Francisco,CA,United States,US,,37.7749,-122.4194,city,False,high
 pathos-ai,Pathos AI,model_builder,https://www.pathos.com,New York,NY,United States,US,,40.7128,-74.0061,city,False,medium
@@ -1820,6 +1918,7 @@ pearl,Pearl,applied_ai,https://hellopearl.com,Lehi,UT,United States,US,,40.38778
 pearl,Pearl,applied_ai,https://hellopearl.com,London,,United Kingdom,GB,,51.50722,-0.1275,city,False,medium
 periodic-labs,Periodic Labs,model_builder,https://periodic.com,Menlo Park,CA,United States,US,,37.4528,-122.1833,city,True,medium
 periodic-labs,Periodic Labs,model_builder,https://periodic.com,Montreal,,Canada,CA,,45.5089,-73.5542,city,False,medium
+permitflow,PermitFlow,applied_ai,https://www.permitflow.com,New York,NY,United States,US,,40.7128,-74.006,city,True,medium
 perplexity,Perplexity,applied_ai,https://www.perplexity.ai,San Francisco,CA,United States,US,,37.7775,-122.4164,city,True,high
 perplexity,Perplexity,applied_ai,https://www.perplexity.ai,Palo Alto,CA,United States,US,,37.4444,-122.16,city,False,high
 perplexity,Perplexity,applied_ai,https://www.perplexity.ai,New York,NY,United States,US,,40.7128,-74.0061,city,False,high
@@ -1915,6 +2014,8 @@ prosper-ai,Prosper AI,applied_ai,https://www.getprosper.ai,Barcelona,,Spain,ES,,
 prosper-ai,Prosper AI,applied_ai,https://www.getprosper.ai,Madrid,,Spain,ES,"Calle María de Molina 39, 28043 Madrid",40.437668,-3.679819,address,False,high
 protege,Protege,ai_infra,https://withprotege.ai,New York,NY,United States,US,"169 Madison Ave STE 38206, New York, NY 10016",40.7128,-74.006,city,True,medium
 proxima,Proxima,model_builder,https://www.proximabio.com,New York,NY,United States,US,"116 East 16th Street, 12th Floor, New York, NY 10003",40.735398,-73.988221,address,True,medium
+proxima,Proxima,model_builder,https://www.proximabio.com,Boston,Massachusetts,United States,US,,42.3603,-71.0578,city,False,medium
+proxima,Proxima,model_builder,https://www.proximabio.com,Zurich,Zurich,Switzerland,CH,,47.3744,8.5411,city,False,medium
 pudu-robotics,Pudu Robotics,embodied_ai,https://www.pudurobotics.com,Shenzhen,Guangdong,China,CN,"Room 1101, Building 3, Shenzhen International Innovation Valley, Dashi 1st Road, Xili Subdistrict, Nanshan District, Shenzhen",22.5467,114.0544,city,True,medium
 pylon,Pylon,applied_ai,https://www.usepylon.com,San Francisco,CA,United States,US,"144 Townsend Street, San Francisco, CA 94107",37.779661618104,-122.391826526813,address,True,medium
 pylon,Pylon,applied_ai,https://www.usepylon.com,New York,NY,United States,US,,40.7128,-74.006,city,False,medium
@@ -1968,6 +2069,7 @@ rbc-borealis,RBC Borealis,applied_ai,https://rbcborealis.com,Waterloo,ON,Canada,
 rbc-borealis,RBC Borealis,applied_ai,https://rbcborealis.com,Vancouver,BC,Canada,CA,"401 West Georgia Street, Floor 22, Vancouver, BC V6B 5A1",49.26083,-123.11389,city,False,medium
 rbc-borealis,RBC Borealis,applied_ai,https://rbcborealis.com,Calgary,AB,Canada,CA,"335 8 Ave SW, Floor 4, Calgary, AB T2P 5C5",51.0457,-114.0701,address,False,medium
 reach-security,Reach Security,applied_ai,https://www.reach.security,Sunnyvale,CA,United States,US,"100 South Murphy Avenue, Sunnyvale, CA",37.37753,-122.029789,address,True,medium
+reach-security,Reach Security,applied_ai,https://www.reach.security,Palo Alto,CA,United States,US,"445 Sherman Ave Suite 110, Palo Alto, CA 94306",37.425333,-122.144089,address,False,medium
 reactor,Reactor,model_builder,https://reactor.inc,San Francisco,CA,United States,US,"539 Bryant St, San Francisco, CA 94107",37.780417622877,-122.396881831665,address,True,medium
 read-ai,Read AI,applied_ai,https://www.read.ai,Seattle,WA,United States,US,"999 Third Ave, Suite 3300, Seattle, WA 98104",47.6055,-122.334,address,True,medium
 reality-defender,Reality Defender,applied_ai,https://www.realitydefender.com,New York,NY,United States,US,"225 Broadway, Suite 3100, New York, NY 10007",40.711825,-74.00833,address,True,high
@@ -2099,6 +2201,7 @@ sanctuary-ai,Sanctuary AI,embodied_ai,https://sanctuary.ai,Vancouver,BC,Canada,C
 sapient-intelligence,Sapient Intelligence,model_builder,https://sapient.inc,Singapore,,Singapore,SG,"105 Cecil Street, #22-24 The Octagon, Singapore 069534",1.283,103.833,city,True,high
 sapient-intelligence,Sapient Intelligence,model_builder,https://sapient.inc,Palo Alto,CA,United States,US,,37.4444,-122.16,city,False,high
 sapient-intelligence,Sapient Intelligence,model_builder,https://sapient.inc,Beijing,Beijing,China,CN,,39.9067,116.3975,city,False,high
+sardine,Sardine,applied_ai,https://www.sardine.ai,San Francisco,CA,United States,US,,37.7749,-122.4194,city,True,medium
 saronic,Saronic,embodied_ai,https://www.saronic.com,Austin,TX,United States,US,"400 Industrial Blvd, Austin, TX 78745",30.2182,-97.761,address,True,high
 saronic,Saronic,embodied_ai,https://www.saronic.com,Franklin,LA,United States,US,,29.7961,-91.5014,city,False,high
 saronic,Saronic,embodied_ai,https://www.saronic.com,Brownsville,TX,United States,US,,25.9303,-97.4844,city,False,high
@@ -2133,6 +2236,8 @@ scaled-cognition,Scaled Cognition,model_builder,https://www.scaledcognition.com,
 scintil-photonics,Scintil Photonics,ai_hardware,http://www.scintil-photonics.com,Grenoble,,France,FR,"69 rue Félix Esclangon, 38000 Grenoble",45.197,5.71,address,True,medium
 scout-ai,Scout AI,embodied_ai,https://scoutco.ai,Sunnyvale,CA,United States,US,,37.3711,-122.0375,city,True,high
 sea-ai-lab,Sea AI Lab,model_builder,https://sail.sea.com,Singapore,,Singapore,SG,"1 Fusionopolis Place, #17-10, Galaxis, Singapore 138522",1.283,103.833,city,True,medium
+sema4-ai,Sema4.ai,ai_infra,https://sema4.ai,Atlanta,GA,United States,US,"3340 Peachtree Rd NE, Suite 2200, Atlanta, GA 30326",33.849001,-84.365778,address,True,medium
+sema4-ai,Sema4.ai,ai_infra,https://sema4.ai,Helsinki,Uusimaa,Finland,FI,"Urho Kekkosen katu 5 B, 00100 Helsinki, Finland",60.1708,24.9375,city,False,medium
 sensetime,SenseTime,frontier_lab,https://www.sensetime.com,Hong Kong,,Hong Kong,HK,"Hong Kong Science Park, Shatin",22.3,114.2,city,True,high
 sensetime,SenseTime,frontier_lab,https://www.sensetime.com,Shanghai,Shanghai,China,CN,"No. 1900 Hongmei Road, Xuhui District, Shanghai",31.2325,121.4692,city,False,high
 sensetime,SenseTime,frontier_lab,https://www.sensetime.com,Beijing,Beijing,China,CN,Haidian District,39.9067,116.3975,city,False,high
@@ -2144,6 +2249,7 @@ sensetime,SenseTime,frontier_lab,https://www.sensetime.com,Dubai,,United Arab Em
 sensetime,SenseTime,frontier_lab,https://www.sensetime.com,Abu Dhabi,,United Arab Emirates,AE,Abu Dhabi Global Market,24.467,54.367,city,False,high
 sensetime,SenseTime,frontier_lab,https://www.sensetime.com,Riyadh,,Saudi Arabia,SA,King Abdullah Financial District,24.6383,46.715,city,False,high
 sensi-ai,Sensi.AI,applied_ai,https://www.sensi.ai,Austin,Texas,United States,US,"701 Brazos Street, Austin, TX 78701",30.268641,-97.741027,address,True,medium
+sensi-ai,Sensi.AI,applied_ai,https://www.sensi.ai,Tel Aviv,Tel Aviv District,Israel,IL,,32.0853,34.7818,city,False,medium
 sereact,Sereact,embodied_ai,https://sereact.ai,Stuttgart,Baden-Württemberg,Germany,DE,"Schockenriedstraße 17, 70565 Stuttgart, Germany",48.7775,9.18,city,True,medium
 sereact,Sereact,embodied_ai,https://sereact.ai,Boston,MA,United States,US,,42.3603,-71.0578,city,False,medium
 sereact,Sereact,embodied_ai,https://sereact.ai,Zurich,Zurich,Switzerland,CH,,47.3744,8.5411,city,False,medium
@@ -2311,8 +2417,13 @@ superhuman,Superhuman,applied_ai,https://www.grammarly.com,New York,NY,United St
 superhuman,Superhuman,applied_ai,https://www.grammarly.com,Vancouver,BC,Canada,CA,"353 Water Street, Vancouver, BC V6B 1B8",49.2608,-123.1139,city,False,medium
 superhuman,Superhuman,applied_ai,https://www.grammarly.com,Warsaw,,Poland,PL,"Warsaw Financial Centre, Warsaw",52.232,21.0067,city,False,medium
 superhuman,Superhuman,applied_ai,https://www.grammarly.com,Mountain View,CA,United States,US,"888 Villa Street, Mountain View, CA",37.3942,-122.0799,address,False,medium
+superhuman,Superhuman,applied_ai,https://www.grammarly.com,Seattle,Washington,United States,US,,47.6062,-122.3321,city,False,medium
+superhuman,Superhuman,applied_ai,https://www.grammarly.com,Berlin,Berlin,Germany,DE,,52.52,13.405,city,False,medium
+superhuman,Superhuman,applied_ai,https://www.grammarly.com,Porto,Porto District,Portugal,PT,,41.15,-8.6108,city,False,medium
 supio,Supio,applied_ai,https://www.supio.com,Seattle,WA,United States,US,,47.6039,-122.33,city,True,medium
 supio,Supio,applied_ai,https://www.supio.com,San Francisco,CA,United States,US,,37.7775,-122.41639,city,False,medium
+surf-ai,Surf AI,applied_ai,https://www.surf.ai,New York,NY,United States,US,,40.7128,-74.006,city,True,medium
+surf-ai,Surf AI,applied_ai,https://www.surf.ai,Tel Aviv,Tel Aviv District,Israel,IL,,32.0853,34.7818,city,False,medium
 surge-ai,Surge AI,ai_infra,https://www.surgehq.ai,San Francisco,CA,United States,US,"535 Mission Street, Suite 2700, San Francisco, CA 94105",37.789067,-122.398352,address,True,high
 sycamore,Sycamore,ai_infra,https://sycamore.so,Palo Alto,CA,United States,US,"1881 Page Mill Road, Palo Alto, CA 94304, USA",37.406728,-122.155565,address,True,medium
 sycamore,Sycamore,ai_infra,https://sycamore.so,New York,NY,United States,US,,40.7128,-74.006,city,False,medium
@@ -2387,6 +2498,10 @@ tenstorrent,Tenstorrent,ai_hardware,https://tenstorrent.com,Gdańsk,,Poland,PL,,
 tenstorrent,Tenstorrent,ai_hardware,https://tenstorrent.com,Warsaw,,Poland,PL,,52.23,21.0111,city,False,high
 tenstorrent,Tenstorrent,ai_hardware,https://tenstorrent.com,New Taipei City,,Taiwan,TW,,25.0125,121.465,city,False,high
 tenzai,Tenzai,applied_ai,https://www.tenzai.com,Tel Aviv,Tel Aviv District,Israel,IL,,32.0853,34.7818,city,True,high
+tenzai,Tenzai,applied_ai,https://www.tenzai.com,Boston,Massachusetts,United States,US,,42.3603,-71.0578,city,False,high
+tessera-labs,Tessera Labs,applied_ai,https://tesseralabs.ai,San Jose,CA,United States,US,,37.3361,-121.8906,city,True,medium
+tessera-labs,Tessera Labs,applied_ai,https://tesseralabs.ai,New York,New York,United States,US,,40.7128,-74.006,city,False,medium
+tessera-labs,Tessera Labs,applied_ai,https://tesseralabs.ai,San Francisco,California,United States,US,,37.7749,-122.4194,city,False,medium
 tessl,Tessl,applied_ai,https://tessl.io,London,England,United Kingdom,GB,"210 Pentonville Road, London N1 9JY",51.5312,-0.1201,address,True,high
 the-bot-company,The Bot Company,embodied_ai,https://bot.co,San Francisco,CA,United States,US,,37.7775,-122.4164,city,True,medium
 theker,Theker,embodied_ai,https://theker.ai,Barcelona,,Spain,ES,"Carrer de la Llacuna 162, 2nd floor, 08018 Barcelona",41.406266,2.19231,address,True,medium
@@ -2419,6 +2534,7 @@ tractable,Tractable,applied_ai,https://tractable.ai,Warsaw,Masovian Voivodeship,
 tractable,Tractable,applied_ai,https://tractable.ai,Bangkok,Bangkok,Thailand,TH,,13.7525,100.4942,city,False,medium
 tractian,Tractian,applied_ai,https://tractian.com,Atlanta,GA,United States,US,"756 W Peachtree St NW, Atlanta, GA 30308",33.775208,-84.38739,address,True,medium
 tractian,Tractian,applied_ai,https://tractian.com,São Paulo,São Paulo,Brazil,BR,"R. Amaro Guerra, 415, Chácara Santo Antônio, São Paulo - SP, 04711-020",-23.55,-46.633,city,False,medium
+tractian,Tractian,applied_ai,https://tractian.com,Monterrey,Nuevo León,Mexico,MX,,25.6844,-100.3181,city,False,medium
 trajectory,Trajectory,ai_infra,https://www.trajectory.ai,San Francisco,CA,United States,US,,37.7749,-122.4194,city,True,medium
 traversal,Traversal,applied_ai,https://www.traversal.com,New York,NY,United States,US,"151 West 26th Street, 12th Floor, New York, NY 10001",40.745465,-73.992831,address,True,medium
 trax,Trax,applied_ai,https://traxretail.com,Singapore,Singapore,Singapore,SG,"135 Cecil Street, #10-01, Singapore 069536",1.283,103.833,city,True,medium
@@ -2431,6 +2547,7 @@ trax,Trax,applied_ai,https://traxretail.com,Paris,Île-de-France,France,FR,"CVDM
 trax,Trax,applied_ai,https://traxretail.com,Tokyo,Tokyo,Japan,JP,"10F, 1-10-5 Toranomon, Minato City, Tokyo 105-0001",35.6897,139.6922,city,False,medium
 trillion-labs,Trillion Labs,applied_ai,https://trillionlabs.co,Seoul,Seoul,South Korea,KR,,37.56,126.99,city,True,high
 triomics,Triomics,applied_ai,https://triomics.com,New York,NY,United States,US,"599 Broadway, 9th Floor, New York, NY 10012",40.7254,-73.9969,address,True,high
+triomics,Triomics,applied_ai,https://triomics.com,Bengaluru,Karnataka,India,IN,"#1 145, 5th Main Road, Sector 6, HSR Layout, Bengaluru",12.9716,77.5946,city,False,high
 trunk-tools,Trunk Tools,applied_ai,https://trunktools.com,New York,NY,United States,US,,40.7128,-74.0061,city,True,high
 turing,Turing,embodied_ai,https://tur.ing,Tokyo,Tokyo,Japan,JP,東京都大田区平和島6丁目1-1,35.581,139.7483,address,True,high
 turing-com,Turing.com,ai_infra,https://www.turing.com,Palo Alto,CA,United States,US,,37.4444,-122.16,city,True,high
@@ -2471,6 +2588,7 @@ uisee-technologies,UISEE Technologies,embodied_ai,https://www.uisee.com,Chongqin
 uisee-technologies,UISEE Technologies,embodied_ai,https://www.uisee.com,Shenzhen,,China,CN,,22.5431,114.0579,city,False,high
 uisee-technologies,UISEE Technologies,embodied_ai,https://www.uisee.com,Wuhan,,China,CN,,30.595,114.2975,city,False,high
 uisee-technologies,UISEE Technologies,embodied_ai,https://www.uisee.com,Jiashan,,China,CN,,30.831,120.926,city,False,high
+ultra-robotics,Ultra Robotics,embodied_ai,https://ultra.tech,New York,NY,United States,US,"68 35th St., Suite B622, Brooklyn, NY 11232",40.656852,-74.007222,address,True,medium
 ultralytics,Ultralytics,model_builder,https://www.ultralytics.com,Frederick,MD,United States,US,"5001 Judicial Way, Frederick, MD 21703",39.3703,-77.4206,address,True,high
 ultralytics,Ultralytics,model_builder,https://www.ultralytics.com,London,,United Kingdom,GB,"50 York Way, London N1 9AB",51.5327,-0.1222,address,False,high
 ultralytics,Ultralytics,model_builder,https://www.ultralytics.com,Madrid,,Spain,ES,"Calle de las Huertas 11, 28012 Madrid",40.41404,-3.700696,address,False,high
@@ -2488,6 +2606,12 @@ uniphore,Uniphore,applied_ai,https://www.uniphore.com,Palo Alto,CA,United States
 uniphore,Uniphore,applied_ai,https://www.uniphore.com,New York,NY,United States,US,"575 Fifth Ave, Suite 08-157, New York, NY 10017",40.7566,-73.9785,address,False,high
 uniphore,Uniphore,applied_ai,https://www.uniphore.com,London,,United Kingdom,GB,"Suite 01-105, 71-91 Aldwych, London WC2B 4HN",51.5137,-0.116,address,False,high
 uniphore,Uniphore,applied_ai,https://www.uniphore.com,Bengaluru,,India,IN,"St. Andrew’s building, 1st Floor, Embassy Golf Links Business Park, Challaghatta, Bengaluru, Karnataka 560071",12.9789,77.5917,city,False,high
+unique,Unique,applied_ai,https://www.unique.ai,Zurich,Zurich,Switzerland,CH,"Stockerstrasse 34, 8002 Zurich",47.367035,8.535231,address,True,high
+unique,Unique,applied_ai,https://www.unique.ai,New York,NY,United States,US,"c/o Industrious, 776A 6th Avenue, New York, NY 10001",40.744963,-73.991215,address,False,high
+unique,Unique,applied_ai,https://www.unique.ai,London,England,United Kingdom,GB,,51.5074,-0.1278,city,False,high
+unique,Unique,applied_ai,https://www.unique.ai,Berlin,Berlin,Germany,DE,,52.52,13.405,city,False,high
+unique,Unique,applied_ai,https://www.unique.ai,Milan,Lombardy,Italy,IT,,45.4669,9.19,city,False,high
+unique,Unique,applied_ai,https://www.unique.ai,Singapore,Singapore,Singapore,SG,,1.283,103.833,city,False,high
 unisound,Unisound,applied_ai,https://www.unisound.com,Beijing,Beijing,China,CN,北京市海淀区建材城中路27号金隅智造工场N6号楼一层101-124,39.9067,116.3975,city,True,high
 unisound,Unisound,applied_ai,https://www.unisound.com,Shanghai,Shanghai,China,CN,上海市闵行区宜山路1618号新意城B栋2楼,31.2325,121.4692,city,False,high
 unisound,Unisound,applied_ai,https://www.unisound.com,Shenzhen,Guangdong,China,CN,广东省深圳市南山区西丽街道朗山路11号同方科兴科学园C栋6A,22.5467,114.0544,city,False,high
@@ -2528,6 +2652,8 @@ veeda-ai,Veeda AI,model_builder,https://veeda.ai,Toronto,ON,Canada,CA,,43.6525,-
 veeda-ai,Veeda AI,model_builder,https://veeda.ai,Zurich,,Switzerland,CH,,47.3744,8.5411,city,False,medium
 veeda-ai,Veeda AI,model_builder,https://veeda.ai,Singapore,,Singapore,SG,,1.283,103.833,city,False,medium
 veeda-ai,Veeda AI,model_builder,https://veeda.ai,Mountain View,CA,United States,US,,37.3861,-122.0839,city,False,medium
+veesion,Veesion,applied_ai,https://veesion.io,Paris,Île-de-France,France,FR,,48.8567,2.3522,city,True,low
+veesion,Veesion,applied_ai,https://veesion.io,New York,NY,United States,US,,40.7128,-74.006,city,False,low
 verda,Verda,ai_infra,https://verda.com,Helsinki,Uusimaa,Finland,FI,"Sanomatalo, Töölönlahdenkatu 2, 00100 Helsinki",60.1708,24.9375,city,True,high
 verda,Verda,ai_infra,https://verda.com,London,,United Kingdom,GB,"Mainframe, 6th Floor, 24 Eversholt Street, London NW1 1DB",51.5286,-0.1317,address,False,high
 verda,Verda,ai_infra,https://verda.com,San Francisco,CA,United States,US,,37.7775,-122.4164,city,False,high

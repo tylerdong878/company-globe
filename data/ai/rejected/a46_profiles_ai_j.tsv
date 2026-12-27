@@ -1,0 +1,20 @@
+name	reason
+Definely	needs founded and products: definely.com/about names founders Feargus MacDaeid and Nnamdi Emelifeonwu (already stored) and 120 employees (already stored) but no year was seen in the extract; homepage product scan not run (wrap-up)
+Fireworks AI	needs founded: fireworks.ai/about lists co-founders (already stored) but gives no year; no Wikipedia page (404)
+Deep Origin	needs founded: deeporigin.com/about names co-founders Michael Antonov and Garegin Papoian (stored) and "100+ Team Members" (a floor) but no year; no Wikipedia page
+Gray Swan AI	needs founded: grayswan.ai/about names co-founders Matt Fredrikson and Zico Kolter (stored) but no year; en.wikipedia Gray_Swan_AI page did not match the firm's site
+Infermedica	needs founders: infermedica.com/about JSON-LD gives foundingDate 2012-06-01 (year already stored) but names no founder; no Wikipedia page
+G42	needs founders and products: en.wikipedia G42_(company) infobox gives Founded 2018 (stored) but no founders; g42.ai is a refusing host and was not contacted
+Xiao-i	needs founders and products: en.wikipedia Xiao-i infobox gives Founded 2001 (stored) but no founder field; xiaoi.com bars us
+Neurotechnology	needs founders and products: en.wikipedia Neurotechnology_(company) infobox gives Founded 1990 (stored) and no founder field; neurotechnology.com/about 404
+Nebius	needs founded: en.wikipedia Nebius_Group infobox scan found no Founded line
+Luminance	needs founders: luminance.com/company/about answered 200 but no founder or co-founder text in the extract; no Wikipedia page
+Tutor Intelligence	needs founded: tutorintelligence.com/about gave no year text; no Wikipedia page
+Collaborative Robotics	needs founded, founders, products: co.bot/about gave no founder or year text; no Wikipedia page
+Spellbook	needs founders and products: spellbook.com/about gave no founder text; no Wikipedia page
+OpusClip	needs founded and founders: opus.pro/about gave no founder or year text; no Wikipedia page
+Aiforia	needs founders and products: aiforia.com/about-us gave no founder text; no Wikipedia page
+Airdoc	needs founders: airdoc.com/about gave no founder text in the extract; no Wikipedia page
+AI inside	needs founders: inside.ai/about/ gave no Latin-script founder text in the extract; no Wikipedia page
+Recall.ai	needs founded: recall.ai/about JSON-LD carries no foundingDate; no Wikipedia page
+Lightblue	needs founders and products: lightblue-tech.com/about JSON-LD has a foundingDate (year 2018 already stored) and Japanese product text only; en.wikipedia Lightblue is another subject

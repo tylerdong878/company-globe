@@ -1,0 +1,16 @@
+name	reason
+Veritone	wave41 homepage scan https://www.veritone.com (HTTP 200, 2026-12-24): no careers link (only a marketing 'join forces' link) and no job board in its HTML
+ExaWizards	wave41 homepage scan https://exawizards.com (HTTP 200, 2026-12-24): no careers link or job board in its HTML
+BioMap	wave41 homepage scan https://www.biomap.com (HTTP 200, 1,269-byte app shell, 2026-12-24): no careers link or job board
+CytoReason	wave41 homepage scan https://www.cytoreason.com (HTTP 200, 276-byte page, 2026-12-24): no careers link or job board
+BioGeometry	wave41 homepage scan https://www.biogeom.com (HTTP 200, 2026-12-24): no careers link or job board in its HTML
+Dreamfold	wave41 homepage scan https://www.dreamfold.ai (HTTP 200, 2026-12-24): no careers link or job board in its HTML
+Elucid	wave41 homepage scan https://elucid.com (HTTP 200, 2026-12-24): no careers link or job board; name-guessed greenhouse/ashby/lever 'elucid': no postings
+Noxtua	wave41 name-guessed greenhouse/ashby/lever 'noxtua': no postings (2026-12-24); its Personio board is unreadable (feeds barred)
+AIQ	wave41 name-guessed greenhouse/ashby/lever 'aiq': no postings (2026-12-24); division of ADNOC with a Phenom board
+Core42	wave41 name-guessed greenhouse/ashby/lever 'core42': no postings (2026-12-24); SuccessFactors board not read
+Hailo	wave41 name-guessed greenhouse/ashby/lever 'hailo': no postings (2026-12-24)
+InstaDeep	wave41 name-guessed greenhouse/ashby/lever 'instadeep': no postings (2026-12-24)
+Weights & Biases	wave41 name-guessed greenhouse/ashby/lever 'wandb'/'weightsbiases'/'weights-biases': no postings (2026-12-24)
+SiMa.ai	wave41: https://jobs.jobvite.com/simaai/jobs redirects to https://sima.ai/careers/?jobviteiframe=jobs (HTTP 200, 2026-12-24) with no listed postings in its HTML; no count
+Lyte	wave41: https://lyte.ai/Careers (HTTP 200, 2026-12-24) names no Rippling board URL in its HTML; no count

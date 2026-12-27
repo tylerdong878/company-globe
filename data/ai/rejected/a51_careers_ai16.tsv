@@ -1,0 +1,31 @@
+name	reason
+Unisound	careers page https://www.unisound.com/careers (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+UISEE Technologies	careers page https://www.uisee.com/joinus.html (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+01.AI	careers page https://www.01.ai/careers (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+Astribot	careers page https://www.astribot.com/careers/ (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+SpaceX Super Intelligence	careers page https://spacexsi.com/careers (HTTP 200, 2026-12-26) links Greenhouse board 'spacex' (3,636 postings), which is the parent SpaceX's whole board, not the unit's; partial/parent board left uncounted, needs a human decision
+Tecorigin	not fetched: host on the BRIEF barred/refused list (https://www.tecorigin.com/cn/JoinUs.html); no data used
+iMotion	not fetched: host on the BRIEF barred/refused list (https://www.imotion.ai/joinus.html); no data used
+Unitree Robotics	careers page https://www.unitree.com/position/ (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link (27 inline job links, not counted: no board API); no count
+Preferred Networks	careers page https://www.preferred.jp/ja/careers (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link (8 inline job links, not counted: no board API); no count
+Moonshot AI	careers page https://careers.kimi.ai/ (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+Zhuiyi Technology	careers page https://www.zhuiyi.ai/careers (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+Instabase	careers page https://www.instabase.com/careers (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+Model ML	careers page https://modelml.com/careers (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+Airdoc	careers page https://www.airdoc.com/career (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+Mobvoi	careers page https://www.mobvoi.com/jobs (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+Collaborative Robotics	careers page https://www.co.bot/jobs (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+Definely	careers page https://www.definely.com/join-us (HTTP 200, 2026-12-26) has 1 JSON-LD JobPosting while ashby board 'definelycareers' API shows 0 postings; conflict, no line written, needs a human recheck
+Gleamer	careers page https://www.gleamer.ai/jobs (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+Deep Genomics	lever board 'deepgenomics' API shows 0 postings on 2026-12-26 (careers page https://www.deepgenomics.com/careers HTTP 200); current line already has jobs_total 0, so no new line
+Moonvalley	careers page https://www.moonvalley.com/careers (HTTP 200, 2026-12-26) names ashby board 'moonvalley-ai', but the posting API gave no readable reply; no count, needs a recheck
+Qodo	careers page https://www.qodo.ai/careers/ (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+Fathom	not fetched: host on the BRIEF barred/refused list (https://jobs.ashbyhq.com/fathom.video); no data used
+Adalat AI	careers page https://www.adalat.ai/careers (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+Flux Auto	careers page https://fluxauto.ai/careers.html (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+WhiteLab Genomics	careers page https://whitelabgx.com/careers (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+Arintra	careers page https://www.arintra.com/careers (HTTP 404, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+Lightblue	careers page https://recruit.lightblue-tech.com/careers.html (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+FASHN AI	careers page https://fashn.ai/careers (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+Accrual	careers page https://accrual.com/about#careers (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link; no count
+Superhuman	careers page https://superhuman.com/company/careers (HTTP 200, 2026-12-26) links "View open roles" -> https://job-boards.greenhouse.io/grammarly, which answers 404 "Page not found"; boards-api.greenhouse.io/v1/boards/grammarly/jobs answers 404 "Job not found"; dead board link, no count

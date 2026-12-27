@@ -1,0 +1,13 @@
+name	reason
+SenseTime	careers page https://www.sensetime.com/en/careers (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link and no inline job links; no count
+Superhuman	careers page https://superhuman.com/company/careers (HTTP 200, 2026-12-26) links Greenhouse board grammarly, but its API gave no readable postings list; no count written, needs a human recheck
+NEURA Robotics	careers page https://jobs.neura-robotics.com/ (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link and no inline job links; no count
+Moore Threads	careers page https://www.mthreads.com/jobs (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link and no inline job links; no count
+XtalPi	careers page https://www.xtalpi.com/career/ (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link and no inline job links; no count
+MetaX	not fetched: metax-tech.com is on the BRIEF barred list (wave 37); no data used
+Biren Technology	careers page https://www.birentech.com/join/ (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link and no inline job links; no count
+SoundHound AI	careers page https://www.soundhound.com/careers (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link and no inline job links; no count
+Axera	careers page https://www.axera-tech.com/zh-hans/join (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link and no inline job links; no count
+4Paradigm	careers page https://www.4paradigm.com/about/hr.html (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link and no inline job links; no count
+Lightricks	careers page https://careers.lightricks.com/ (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link and no inline job links; no count
+MiniMax	careers page https://www.minimax.io/careers (HTTP 200, 2026-12-26) has no JSON-LD JobPosting, no gh_jid/ashby_jid links, no readable job-board link and no inline job links; no count

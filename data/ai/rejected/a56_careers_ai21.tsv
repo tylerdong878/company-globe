@@ -1,0 +1,114 @@
+name	reason
+Sola Security	ashby board 'sola' (guessed) belongs to Sola, a workflow-automation AI-agent startup (0 of 10 postings name Sola Security or sola.security); no board linked from sola.security
+Fourier	ashby board 'fourier' (guessed) is a hydrogen electrolyser company, not Fourier (fftai.com) robotics
+Gather AI	ashby board 'gather' (guessed) is another Gather (offices SF/Toronto); not used - the firm's site links greenhouse 'gatherai' instead (line written from that)
+Standard Intelligence	greenhouse board 'si' (guessed) is an employee-benefits firm (0 of 8 postings name the firm); no board link on si.inc's homepage
+Ultra Robotics	ashby board 'ultra' (guessed) is Ultra, a nicotine-free pouch brand (0 of 4 postings mention Ultra Robotics/ultra.tech/robots); ultra.tech/careers (HTTP 200) names no job board in its HTML
+Letter AI	careers link goes to jobs.gem.com (robots.txt answered 503: stay away); ashby 'letterai' (guessed) answers 200 with 0 postings but is not linked from the site, so ownership is unverified
+Arda Industries	ashby 'arda' (guessed) answers 200 with 0 postings, not linked from arda.ai; ownership unverified
+Prewave	careers page https://www.prewave.com/company/careers links a Personio board (prewave.jobs.personio.com), which is on the never-contact list; not read
+Motif Technologies	website is a huggingface.co page; huggingface.co answered HTTP 202 (refusal) - not contacted again
+Nanbeige LLM Lab	website is a huggingface.co page; huggingface.co answered HTTP 202 (refusal) - not contacted again
+Slang AI	careers page links ats.rippling.com/slangai; ats.rippling.com is on the never-contact list
+Laurel	firm barred (laurel.ai, wave 45 list): guessed ashby board 'laurel' answered but no line written
+Boltz	firm barred (boltz.com, wave 45 list): guessed ashby board 'boltz' answered but no line written
+depthfirst	firm barred (depthfirst.com, wave 37 list): guessed ashby board answered but no line written
+DevRev	firm barred by name (wave 40 list): guessed greenhouse board answered but no line written
+Hark	firm barred (hark.com): guessed greenhouse board 'hark' answered but no line written
+Reactor	firm barred (reactor.inc, wave 40 list): guessed ashby board answered but no line written
+OpenEvidence	firm barred (openevidence.com, wave 47 list): guessed ashby board answered (0 postings) but no line written
+Odyssey	firm barred (odyssey.ml): guessed ashby board answered but no line written
+Slang AI	lever board slangai (guessed, not linked; the site links ats.rippling.com, never-contact) has 4 postings, all first published over a year ago (2024-12 to 2025-09): stale, not counted
+G42	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Enflame	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Freetech	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Xiao-i	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Synyi	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Saltlux	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Joinsilicon	website on the never-contact list (barred_hosts.txt): not contacted, no line
+CloudWalk Technology	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Insilico Medicine	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Tage iDriver	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Standard AI	website on the never-contact list (barred_hosts.txt): not contacted, no line
+SiliconFlow	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Silicon Intelligence	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Datasaur	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+OpenScale	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Verge Genomics	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Decart	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+CiDi	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Anakin	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Fish Audio	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Denglin Technology	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+/dev/agents	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Alibaba DAMO Academy	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Synthflow	homepage and careers page (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+42AI	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+DataCanvas	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Ayar Labs	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Baichuan AI	website on the never-contact list (barred_hosts.txt): not contacted, no line
+LightOn	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+UBTech Robotics	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Airia	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+AgiBot	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Deemos	website on the never-contact list (barred_hosts.txt): not contacted, no line
+AMD Silo AI	homepage and careers page (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+CassetteAI	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Numerion Labs	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+CytoReason	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+BioMap	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Dreamfold	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Flapping Airplanes	website on the never-contact list (barred_hosts.txt): not contacted, no line
+D-Robotics	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+DeepRoute.ai	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Dulo	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Enigma	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Elucid	homepage and careers page (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Harrison.ai	website on the never-contact list (barred_hosts.txt): not contacted, no line
+BioGeometry	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Fetcherr	homepage and careers page (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Gensmo	homepage and careers page (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+humans&	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Inception (G42)	website on the never-contact list (barred_hosts.txt): not contacted, no line
+GenRobot AI	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Humain	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Leju Robotics	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Leonardo.Ai	website on the never-contact list (barred_hosts.txt): not contacted, no line
+LiblibAI	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Inception Labs	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Huawei Noah's Ark Lab	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Megvii	website on the never-contact list (barred_hosts.txt): not contacted, no line
+inclusionAI	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+KARAKURI	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Krutrim	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+HPC-AI Tech	homepage and careers page (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Marlowe	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Learn Vector	homepage and careers page (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Nixtla	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+OnCorps AI	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+ModelBest	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Pudu Robotics	website on the never-contact list (barred_hosts.txt): not contacted, no line
+PaleBlueDot AI	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+OrionStar	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Lingxin AI	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+rinna	homepage robots.txt denies us (ROBOTS_DENY(0)): no line
+Apollo Go	homepage answered 0; guessed slugs on Greenhouse, Ashby and Lever found no board
+Tabnine	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Telexistence	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Qwen (Tongyi Lab)	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+PharMolix	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Upstage	website on the never-contact list (barred_hosts.txt): not contacted, no line
+West Lake Xinchen	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Xiaoduo AI	website on the never-contact list (barred_hosts.txt): not contacted, no line
+Tacta Systems	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Robotera	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Reve	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Typhoon (SCB 10X)	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Veritone	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Tencent Hunyuan	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Yalo	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+SUNMMIO	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+YTL AI Labs	homepage and careers page (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Prescient Design	homepage and careers page (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+Zhuoyu Technology	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board
+XVERSE Technology	homepage (HTTP 200) names no Greenhouse/Lever/Ashby/Workday board in its HTML; guessed slugs on Greenhouse, Ashby and Lever found no board

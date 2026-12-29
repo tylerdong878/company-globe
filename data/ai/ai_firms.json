@@ -1,6 +1,71 @@
 {
  "firms": [
   {
+   "name": "&Truth",
+   "aliases": [
+    "andTruth"
+   ],
+   "native_name": null,
+   "website": "https://andtruth.com",
+   "category": "applied_ai",
+   "tags": [
+    "formal_verification",
+    "code",
+    "safety_research"
+   ],
+   "founded": 2026,
+   "hq_city": "Palo Alto",
+   "hq_country": "United States",
+   "description": "Public benefit corporation building AI-assisted formal verification technology that reads code in any language and mathematically proves it safe, secure and correct, with independently checkable proofs.",
+   "parent": null,
+   "funding_usd_bn": 0.07,
+   "funding_note": "Funded with 0 million of seed capital, announced November 2026.",
+   "employees": null,
+   "founders": [
+    "Chris Hsu",
+    "Clark Barrett",
+    "Ilya Sergey"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Palo Alto",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.4419,
+     "lng": -122.143,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": null,
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://andtruth.com/mission/",
+    "https://andtruth.com/team/",
+    "https://andtruth.com/press/",
+    "https://andtruth.com/",
+    "https://www.finsmes.com/wp-json/wp/v2/posts?search=AI&after=2026-10-01T00:00:00&before=2027-01-01T00:00:00&per_page=100&_fields=title,date,excerpt"
+   ],
+   "confidence": "medium",
+   "id": "truth",
+   "segments": [
+    "a54_ai_cov76"
+   ]
+  },
+  {
    "name": "/dev/agents",
    "aliases": [
     "dev/agents",
@@ -975,7 +1040,7 @@
     "finance",
     "accounting"
    ],
-   "founded": null,
+   "founded": 2024,
    "hq_city": "San Francisco",
    "hq_country": "United States",
    "description": "Accrual provides an AI-native accounting platform.",
@@ -984,7 +1049,11 @@
    "funding_note": "$75M (FinSMEs, 2026-02-05)",
    "employees": null,
    "notable_models": [],
-   "founders": [],
+   "founders": [
+    "Cosmin Nicolaescu",
+    "Siddarth Chandrasekaran",
+    "and others"
+   ],
    "products": [],
    "offices": [
     {
@@ -1002,7 +1071,8 @@
    "sources": [
     "https://www.finsmes.com/2026/02/accrual-raises-75m-in-funding.html",
     "https://accrual.com/",
-    "https://accrual.com/about"
+    "https://accrual.com/about",
+    "https://accrual.com/llms.txt"
    ],
    "confidence": "medium",
    "id": "accrual",
@@ -1148,7 +1218,9 @@
     "Sara Hooker",
     "Sudip Roy"
    ],
-   "products": [],
+   "products": [
+    "AutoScientist"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -1165,7 +1237,8 @@
    ],
    "sources": [
     "https://adaptionlabs.ai/",
-    "https://www.finsmes.com/wp-json/wp/v2/posts?search=funding&after=2026-01-01T00:00:00&before=2026-06-01T00:00:00&per_page=100&_fields=title,date,excerpt"
+    "https://www.finsmes.com/wp-json/wp/v2/posts?search=funding&after=2026-01-01T00:00:00&before=2026-06-01T00:00:00&per_page=100&_fields=title,date,excerpt",
+    "https://adaptionlabs.ai/llms.txt"
    ],
    "confidence": "medium",
    "id": "adaption-labs",
@@ -4853,6 +4926,17 @@
      "lng": -117.0386,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Irvine",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 33.6694,
+     "lng": -117.8231,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -4865,7 +4949,8 @@
     "https://www.appliedintuition.com/about",
     "https://en.wikipedia.org/wiki/Poway,_California",
     "https://www.appliedintuition.com/ja/privacy-policy",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%A4%A7%E6%89%8B%E7%94%BA1-6-1"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%A4%A7%E6%89%8B%E7%94%BA1-6-1",
+    "https://www.appliedintuition.com/careers"
    ],
    "confidence": "high",
    "products": [
@@ -5295,7 +5380,12 @@
    "funding_usd_bn": 0.232,
    "funding_note": "Raised $232 million, including a $160 million Series A at a $1.5 billion valuation and a $72 million seed round (October 2026).",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Bob McGrew",
+    "Augustus Odena",
+    "Alex Mark",
+    "Jakob Frick"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -7361,6 +7451,17 @@
      "lng": -71.08454,
      "precision": "address",
      "is_hq": false
+    },
+    {
+     "city": "Boston",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.3603,
+     "lng": -71.0578,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -7372,7 +7473,8 @@
     "https://find-and-update.company-information.service.gov.uk/company/12354133/filing-history/MzUwNDA2NTkxOWFkaXF6a2N4/document?format=xhtml&download=0",
     "https://www.basecamp-research.com/contact",
     "https://api.postcodes.io/postcodes/EC1R%200AT",
-    "https://www.basecamp-research.com/about"
+    "https://www.basecamp-research.com/about",
+    "https://jobs.ashbyhq.com/basecamp-research"
    ],
    "confidence": "high",
    "founders": [
@@ -10858,13 +10960,25 @@
      "lng": -4.295979,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "San Francisco",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.7749,
+     "lng": -122.4194,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.chemify.io/news",
     "https://www.chemify.io/about",
     "https://www.chemify.io/contact",
-    "https://api.postcodes.io/postcodes/G11%206EW"
+    "https://api.postcodes.io/postcodes/G11%206EW",
+    "https://www.chemify.io/careers"
    ],
    "confidence": "medium",
    "id": "chemify",
@@ -11389,7 +11503,11 @@
     "enterprise"
    ],
    "founded": 2019,
-   "founders": [],
+   "founders": [
+    "Kevin Schmitt",
+    "Michael Mercurio",
+    "and others"
+   ],
    "products": [
     "CMX CARE"
    ],
@@ -11419,7 +11537,9 @@
     "https://www.signalfire.com/blog/codametrix-investor",
     "https://www.codametrix.com/about",
     "https://www.codametrix.com/",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=399+Boylston+St%2C+Boston%2C+MA+02116&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=399+Boylston+St%2C+Boston%2C+MA+02116&benchmark=Public_AR_Current&format=json",
+    "https://www.codametrix.com/resources/care-shift-podcast-codametrix-co-founder-kevin-schmitt-the-unfair-advantage-of-building-inside-mass-general-brigham",
+    "https://www.codametrix.com/resources/codametrix-expands-leadership-team"
    ],
    "confidence": "medium",
    "id": "codametrix",
@@ -11590,6 +11710,17 @@
      "address": null,
      "lat": 30.2672,
      "lng": -97.7431,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": null,
+     "lat": 35.6762,
+     "lng": 139.6503,
      "precision": "city",
      "is_hq": false
     }
@@ -11916,6 +12047,39 @@
      "lng": -99.133,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Munich",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 48.1371,
+     "lng": 11.5754,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Stockholm",
+     "region": "Stockholm County",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": null,
+     "lat": 59.3294,
+     "lng": 18.0686,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": null,
+     "lat": 45.4669,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -12176,7 +12340,10 @@
    "funding_note": "Total raised per FinSMEs (2025-05-14), after a $90M Series C led by Temasek",
    "employees": null,
    "notable_models": [],
-   "founders": [],
+   "founders": [
+    "Siva Namasivayam",
+    "and others"
+   ],
    "products": [
     "Cohere Unify",
     "Cohere Surface"
@@ -12209,7 +12376,8 @@
     "https://www.finsmes.com/2025/05/cohere-health-raises-90m-series-c-funding.html",
     "https://www.coherehealth.com/careers",
     "https://www.coherehealth.com/",
-    "https://www.coherehealth.com"
+    "https://www.coherehealth.com",
+    "https://www.coherehealth.com/news/cohere-health-90m-series-c-ai-platform-expansion"
    ],
    "confidence": "high",
    "id": "cohere-health",
@@ -14170,7 +14338,7 @@
     "enterprise",
     "data"
    ],
-   "founded": null,
+   "founded": 2019,
    "founders": [
     "Thomas Li",
     "Daniel Chen",
@@ -14208,7 +14376,8 @@
     "https://daloopa.com/",
     "https://daloopa.com/about-us",
     "https://daloopa.com/careers",
-    "https://geocoding.geo.census.gov/ (122 E 42ND ST, NEW YORK, NY, 10017)"
+    "https://geocoding.geo.census.gov/ (122 E 42ND ST, NEW YORK, NY, 10017)",
+    "https://daloopa.com/blog/company-news/ceo-note-daloopa-started-with-a-phone-call"
    ],
    "confidence": "high",
    "id": "daloopa",
@@ -15581,7 +15750,11 @@
    "funding_note": "$100M Series B at a $1B valuation in February 2024 (tech.eu, 2024-02-01).",
    "employees": null,
    "notable_models": [],
-   "founders": [],
+   "founders": [
+    "Maarten Alblas",
+    "Jonas Ruyter",
+    "Kai Bakker"
+   ],
    "products": [
     "Alwin by DataSnipper",
     "DataSnipper AI Vision",
@@ -15651,7 +15824,8 @@
     "https://www.datasnipper.com/about-us",
     "https://tech.eu/2024/02/01/datasnippers-ai-platform-raises-100m-in-series-b/",
     "https://api.gleif.org/api/v1/lei-records/724500PRCFRTDK10K977",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E6%B8%8B%E8%B0%B72-21-1"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E6%B8%8B%E8%B0%B72-21-1",
+    "https://www.datasnipper.com/resources/datasnipper-announces-minority-investment-insight-partners"
    ],
    "confidence": "high",
    "id": "datasnipper",
@@ -15958,6 +16132,17 @@
      "address": null,
      "lat": -33.8688,
      "lng": 151.2093,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "São Paulo",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": null,
+     "lat": -23.55,
+     "lng": -46.633,
      "precision": "city",
      "is_hq": false
     }
@@ -17103,12 +17288,18 @@
    "tags": [
     "legal"
    ],
-   "founded": null,
+   "founded": 2017,
    "founders": [
     "Feargus MacDaeid",
     "Nnamdi Emelifeonwu"
    ],
-   "products": [],
+   "products": [
+    "Draft",
+    "Proof",
+    "Vault",
+    "Cascade",
+    "Enhance"
+   ],
    "hq_city": "London",
    "hq_country": "United Kingdom",
    "description": "Legal technology company whose AI-powered product suite helps lawyers draft and review complex contracts, with defined-term lookup, proofreading and issues reports inside Word and enterprise AI tools.",
@@ -17134,7 +17325,9 @@
     "https://www.definely.com/about",
     "https://www.definely.com/terms-of-use",
     "https://www.definely.com/",
-    "https://api.postcodes.io/postcodes/E1%208FA"
+    "https://api.postcodes.io/postcodes/E1%208FA",
+    "https://www.definely.com/llms.txt",
+    "https://www.definely.com/blogs/ai-powered-legal-tech-scale-up-definely-raises-30m-series-b"
    ],
    "confidence": "medium",
    "id": "definely",
@@ -19112,7 +19305,7 @@
     "healthcare",
     "agents"
    ],
-   "founded": null,
+   "founded": 2020,
    "hq_city": "Waltham",
    "hq_country": "United States",
    "description": "Eleos Health builds AI agents for behavioral-health providers that take on clinical documentation and other administrative work, drawing on a large dataset of real-world treatment sessions.",
@@ -19158,7 +19351,8 @@
     "https://siliconangle.com/2025/01/22/eleos-gets-60m-funding-transform-behavioral-healthcare-ai-agents/",
     "https://eleos.health",
     "https://eleos.health/career/",
-    "https://boards-api.greenhouse.io/v1/boards/eleoshealth/jobs"
+    "https://boards-api.greenhouse.io/v1/boards/eleoshealth/jobs",
+    "https://eleos.health/press-releases/eleos-health-raises-6m-seed-funding-to-pioneer-the-behavioral-health-care-intelligence-category/"
    ],
    "confidence": "high",
    "id": "eleos-health",
@@ -19617,7 +19811,10 @@
    "funding_usd_bn": null,
    "funding_note": "Raised an $80 million Series D in December 2026.",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Andrew Buckler",
+    "and others"
+   ],
    "products": [
     "PlaqueIQ",
     "FFR-IQ"
@@ -19640,7 +19837,8 @@
     "https://elucid.com/",
     "https://elucid.com/about-elucid/",
     "https://www.finsmes.com/wp-json/wp/v2/posts?search=AI&after=2026-01-01T00:00:00&per_page=100&_fields=title,date,excerpt",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=399+Boylston+Street%2C+Boston%2C+MA+02116&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=399+Boylston+Street%2C+Boston%2C+MA+02116&benchmark=Public_AR_Current&format=json",
+    "https://elucid.com/elucid-secures-8-million-in-series-a-funding-led-by-medtex-ventures-and-global-health-impact-fund/"
    ],
    "confidence": "high",
    "id": "elucid",
@@ -21256,7 +21454,10 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": 659,
-   "founders": [],
+   "founders": [
+    "Makoto Haruta",
+    "and others"
+   ],
    "products": [
     "exaBase",
     "exaBase Studio",
@@ -21324,7 +21525,9 @@
     "https://exawizards.com/en/company/",
     "https://exawizards.com/en/company/aboutus/",
     "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E8%8A%9D%E6%B5%A64-2-8",
-    "https://exawizards.com/company/"
+    "https://exawizards.com/company/",
+    "https://exawizards.com/en/ir/company/risk/",
+    "https://exawizards.com/ir/company/risk/"
    ],
    "confidence": "medium",
    "id": "exawizards",
@@ -21397,11 +21600,16 @@
     "https://epoch.ai/data",
     "https://factory.com",
     "https://factory.com/company",
-    "https://factory.com/"
+    "https://factory.com/",
+    "https://factory.com/news/factory-japan"
    ],
    "confidence": "high",
    "products": [
     "Droid"
+   ],
+   "founders": [
+    "Matan Grinberg",
+    "and others"
    ],
    "id": "factory",
    "segments": [
@@ -23622,6 +23830,62 @@
    ]
   },
   {
+   "name": "Gather AI",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://gather.ai",
+   "category": "applied_ai",
+   "tags": [
+    "computer_vision",
+    "logistics",
+    "robotics"
+   ],
+   "founded": 2017,
+   "hq_city": "Pittsburgh",
+   "hq_country": "United States",
+   "description": "Builds a physical AI platform for warehouses and logistics that uses computer vision to check inventory and floor operations against what systems record.",
+   "parent": null,
+   "funding_usd_bn": 0.074,
+   "funding_note": "Has raised 4 million to date, including a 0 million Series B led by Smith Point Capital Management in February 2026.",
+   "employees": null,
+   "founders": [
+    "Sankalp Arora",
+    "Daniel Maturana",
+    "Geetesh Dubey"
+   ],
+   "products": [
+    "Vision",
+    "Sage"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Pittsburgh",
+     "region": "PA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1138 River Ave, Pittsburgh, PA 15212",
+     "lat": 40.45575,
+     "lng": -79.988152,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://gather.ai/company",
+    "https://gather.ai/",
+    "https://gather.ai/news-and-insights/gather-ai-raises-40m-led-by-smith-point-capital-management-to-scale-its-physical-ai-platform-for-global-logistics",
+    "https://www.finsmes.com/wp-json/wp/v2/posts?search=AI&after=2026-01-01T00:00:00&before=2026-04-01T00:00:00&per_page=100&_fields=title,date,excerpt",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1138%20River%20Ave%2C%20Pittsburgh%2C%20PA%2015212&benchmark=Public_AR_Current&format=json",
+    "https://gather.ai/llms.txt"
+   ],
+   "confidence": "medium",
+   "id": "gather-ai",
+   "segments": [
+    "a54_ai_cov76"
+   ]
+  },
+  {
    "name": "Gatik",
    "aliases": [],
    "native_name": null,
@@ -23712,7 +23976,9 @@
    "funding_note": "Raised US$50M in a Series D (FinSMEs, 2024-05-14).",
    "employees": null,
    "notable_models": [],
-   "founders": [],
+   "founders": [
+    "Edward Cheng"
+   ],
    "products": [
     "Phantas",
     "Beetle",
@@ -23783,7 +24049,9 @@
     "https://gausium.com/",
     "https://gausium.com/careers/",
     "https://gausium.com/contact/",
-    "https://gausium.com/news/gausium-introduces-two-new-outdoor-sweepers-and-industrys-largest-cleaning-robot-lineup-at-interclean-amsterdam-2026/"
+    "https://gausium.com/news/gausium-introduces-two-new-outdoor-sweepers-and-industrys-largest-cleaning-robot-lineup-at-interclean-amsterdam-2026/",
+    "https://gausium.com/2023/06/28/meet-the-superhero-for-facility-maintenance-commercial-floor-cleaning/",
+    "https://gausium.com/news/gaussian-robotics-secures-188-million-in-series-c-funding/"
    ],
    "confidence": "medium",
    "id": "gausium",
@@ -24736,6 +25004,17 @@
      "lng": 77.5917,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "New South Wales",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": null,
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -24749,7 +25028,9 @@
     "https://www.glean.com/press/glean-adds-support-for-nvidia-nemotron-3-ultra-expanding-model-choice-for-cost-effective-enterprise-ai",
     "https://www.glean.com",
     "https://www.glean.com/about",
-    "https://www.glean.com/about/culture-and-values"
+    "https://www.glean.com/about/culture-and-values",
+    "https://www.glean.com/careers",
+    "https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs"
    ],
    "confidence": "high",
    "products": [
@@ -24837,7 +25118,7 @@
     "interpretability",
     "biology"
    ],
-   "founded": null,
+   "founded": 2024,
    "hq_city": "San Francisco",
    "hq_country": "United States",
    "description": "AI interpretability research lab focused on understanding and intentionally designing advanced AI systems.",
@@ -24879,9 +25160,16 @@
     "https://www.goodfire.com/company",
     "https://www.goodfire.com/blog/our-series-b",
     "https://data.sec.gov/submissions/CIK0002070813.json",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=1265%20BATTERY%20ST.%2C%20SAN%20FRANCISCO%2C%20CA%2094111%2C%20CA"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=1265%20BATTERY%20ST.%2C%20SAN%20FRANCISCO%2C%20CA%2094111%2C%20CA",
+    "https://www.goodfire.com/blog/our-series-c",
+    "https://www.goodfire.com/blog/announcing-our-50m-series-a"
    ],
    "confidence": "high",
+   "founders": [
+    "Eric Ho",
+    "Tom McGrath",
+    "and others"
+   ],
    "id": "goodfire",
    "segments": [
     "w2_discovery"
@@ -25439,7 +25727,7 @@
     "marketing",
     "enterprise"
    ],
-   "founded": null,
+   "founded": 2023,
    "hq_city": "Seattle",
    "hq_country": "United States",
    "description": "Builds an AI-native, agentic marketing operations and content operations platform for enterprise marketing teams.",
@@ -25447,7 +25735,11 @@
    "funding_usd_bn": null,
    "funding_note": "Raised a $65 million Series C in June 2026.",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Doug Tallmadge",
+    "Anish Chadalavada",
+    "and others"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -25466,7 +25758,10 @@
    "sources": [
     "https://www.gradial.com/",
     "https://www.gradial.com/about",
-    "https://www.finsmes.com/wp-json/wp/v2/posts?search=AI&after=2026-06-01T00:00:00&before=2026-10-21T00:00:00&per_page=100&_fields=title,date,excerpt"
+    "https://www.finsmes.com/wp-json/wp/v2/posts?search=AI&after=2026-06-01T00:00:00&before=2026-10-21T00:00:00&per_page=100&_fields=title,date,excerpt",
+    "https://www.gradial.com/blog/series-b-announcement",
+    "https://www.gradial.com/blog/gradial-expands-leadership-to-accelerate-enterprise-adoption-of-agentic-marketing",
+    "https://www.gradial.com/blog/announcing-series-a"
    ],
    "confidence": "low",
    "id": "gradial",
@@ -27101,6 +27396,87 @@
    ]
   },
   {
+   "name": "Havoc AI",
+   "aliases": [
+    "Havoc",
+    "HavocAI"
+   ],
+   "native_name": null,
+   "website": "https://www.havocai.com",
+   "category": "embodied_ai",
+   "tags": [
+    "autonomy",
+    "robotics",
+    "defense",
+    "maritime"
+   ],
+   "founded": 2024,
+   "hq_city": "Rumford",
+   "hq_country": "United States",
+   "description": "Builds collaborative autonomy software that lets operators run fleets of unmanned sea, air and land vehicles, and builds autonomous vessels.",
+   "parent": null,
+   "funding_usd_bn": 0.2,
+   "funding_note": "Has raised 00 million in total capital, including a 00 million Series A in May 2026.",
+   "employees": null,
+   "founders": [
+    "Paul Lwin",
+    "Joe Turner"
+   ],
+   "products": [
+    "Havoc Software Suite"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Rumford",
+     "region": "RI",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 41.84528,
+     "lng": -71.35194,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "North Kingstown",
+     "region": "RI",
+     "country": "United States",
+     "country_code": "US",
+     "address": "121 Ocean State Dr, North Kingstown, RI 02852",
+     "lat": 41.603368,
+     "lng": -71.444624,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "San Diego",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "5629 Copley Dr, San Diego, CA 92111",
+     "lat": 32.839941,
+     "lng": -117.165806,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.havocai.com/about",
+    "https://www.havocai.com/",
+    "https://www.havocai.com/careers",
+    "https://api.ashbyhq.com/posting-api/job-board/havocai",
+    "https://www.finsmes.com/wp-json/wp/v2/posts?search=AI&after=2026-04-01T00:00:00&before=2026-07-01T00:00:00&per_page=100&_fields=title,date,excerpt",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=121%20Ocean%20State%20Dr%2C%20North%20Kingstown%2C%20RI%2002852&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=5629%20Copley%20Dr%2C%20San%20Diego%2C%20CA%2092111&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "medium",
+   "id": "havoc-ai",
+   "segments": [
+    "a54_ai_cov76"
+   ]
+  },
+  {
    "name": "Hayden AI",
    "aliases": [
     "Hayden AI Technologies"
@@ -27121,7 +27497,12 @@
    "funding_note": "$90M Series C (FinSMEs, 2024-07-10)",
    "employees": null,
    "notable_models": [],
-   "founders": [],
+   "founders": [
+    "Chris Carson",
+    "Bo Shen",
+    "Vaibhav Ghadiok",
+    "Michael Byrne"
+   ],
    "products": [
     "Bus Lane Enforcement",
     "Bus Stop Enforcement",
@@ -27181,7 +27562,8 @@
     "https://www.hayden.ai/privacy-policy",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=460+Bryant+Street%2C+San+Francisco%2C+CA+94107&benchmark=Public_AR_Current&format=json",
     "https://www.hayden.ai/press/hayden-ai-announces-new-leadership",
-    "https://www.hayden.ai/press"
+    "https://www.hayden.ai/press",
+    "https://www.hayden.ai/blog/hayden-ai-raises-5m-funding-round-and-welcomes-industry-luminaries-to-the-team"
    ],
    "confidence": "medium",
    "id": "hayden-ai",
@@ -27917,7 +28299,7 @@
     "security",
     "safety"
    ],
-   "founded": null,
+   "founded": 2022,
    "hq_city": "Austin",
    "hq_country": "United States",
    "description": "HiddenLayer sells a security platform for AI applications, protecting agentic, generative and predictive AI systems from attack.",
@@ -27965,7 +28347,8 @@
     "https://www.finsmes.com/2026/09/hiddenlayer-raises-100m-in-series-b-funding.html",
     "https://www.hiddenlayer.com/about-us",
     "https://www.hiddenlayer.com",
-    "https://boards-api.greenhouse.io/v1/boards/hiddenlayer/jobs"
+    "https://boards-api.greenhouse.io/v1/boards/hiddenlayer/jobs",
+    "https://www.hiddenlayer.com/news/hiddenlayer-raises-50m-in-series-a-funding-to-safeguard-ai"
    ],
    "confidence": "medium",
    "id": "hiddenlayer",
@@ -28079,6 +28462,28 @@
      "lng": 76.95,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Los Angeles",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 34.05,
+     "lng": -118.25,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -28089,7 +28494,8 @@
     "https://siliconangle.com/2026/01/15/higgsfield-raises-80m-1-3b-valuation-scale-ai-video-platform/",
     "https://higgsfield.ai/about",
     "https://www.finsmes.com/2024/04/higgsfield-ai-raises-8m-in-seed-funding.html",
-    "https://higgsfield.ai"
+    "https://higgsfield.ai",
+    "https://jobs.ashbyhq.com/higgsfieldai"
    ],
    "confidence": "high",
    "founders": [
@@ -28153,6 +28559,17 @@
      "lng": -122.1833,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Pittsburgh",
+     "region": "Pennsylvania",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.4397,
+     "lng": -79.9764,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -28163,7 +28580,8 @@
     "https://www.finsmes.com/2025/11/hippocratic-ai-expands-leadership-team.html",
     "https://hippocraticai.com/careers/",
     "https://api.ashbyhq.com/posting-api/job-board/Hippocratic%20AI",
-    "https://hippocraticai.com/"
+    "https://hippocraticai.com/",
+    "https://api.ashbyhq.com/posting-api/job-board/Hippocratic AI"
    ],
    "confidence": "medium",
    "founders": [
@@ -30231,7 +30649,10 @@
     "enterprise"
    ],
    "founded": 2012,
-   "founders": [],
+   "founders": [
+    "Piotr Orzechowski",
+    "and others"
+   ],
    "products": [
     "Symptomate",
     "Clinical AI Triage"
@@ -30260,7 +30681,9 @@
    "sources": [
     "https://infermedica.com/press",
     "https://infermedica.com/contact",
-    "https://infermedica.com/"
+    "https://infermedica.com/",
+    "https://infermedica.com/blog/articles/infermedica-expands-companys-api-capabilities-to-include-ai-driven-patient-intake-workflows",
+    "https://infermedica.com/blog"
    ],
    "confidence": "medium",
    "id": "infermedica",
@@ -33510,6 +33933,17 @@
      "lng": -84.39,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Cambridge",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.3736,
+     "lng": -71.1106,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -33924,7 +34358,7 @@
     "agents",
     "consumer"
    ],
-   "founded": null,
+   "founded": 2026,
    "hq_city": "Mountain View",
    "hq_country": "United States",
    "description": "Company founded by Andrew Ng that builds an AI-native, one-to-one personalized learning product in which an agent plans and guides each learner's path to new skills.",
@@ -33954,7 +34388,8 @@
     "https://learnvector.ai/about",
     "https://learnvector.ai/careers",
     "https://learnvector.ai/",
-    "https://www.finsmes.com/wp-json/wp/v2/posts?search=AI&after=2026-07-01T00:00:00&before=2026-10-01T00:00:00&per_page=100&_fields=title,date,excerpt"
+    "https://www.finsmes.com/wp-json/wp/v2/posts?search=AI&after=2026-07-01T00:00:00&before=2026-10-01T00:00:00&per_page=100&_fields=title,date,excerpt",
+    "https://learnvector.ai/llms.txt"
    ],
    "confidence": "medium",
    "id": "learn-vector",
@@ -34514,6 +34949,57 @@
    ]
   },
   {
+   "name": "Letter AI",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.letter.ai",
+   "category": "applied_ai",
+   "tags": [
+    "sales",
+    "enablement",
+    "generative_ai",
+    "agents"
+   ],
+   "founded": 2023,
+   "hq_city": "Chicago",
+   "hq_country": "United States",
+   "description": "Builds a generative-AI revenue enablement platform that creates sales content and training, and gives B2B sales teams deal-specific coaching.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a $40 million Series B led by Battery Ventures in February 2026.",
+   "employees": 70,
+   "founders": [
+    "Ali Akhtar"
+   ],
+   "products": [
+    "Letter Compass"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 41.8781,
+     "lng": -87.6298,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.ycombinator.com/companies/letter-ai",
+    "https://www.letter.ai/blog/announcing-our-series-b-and-letter-compass-launch",
+    "https://www.letter.ai/blog"
+   ],
+   "confidence": "medium",
+   "id": "letter-ai",
+   "segments": [
+    "a55_ai_cov78"
+   ]
+  },
+  {
    "name": "Lexroom",
    "aliases": [],
    "native_name": null,
@@ -34634,7 +35120,7 @@
     "voice",
     "enterprise"
    ],
-   "founded": null,
+   "founded": 2022,
    "founders": [
     "Amrish Singh",
     "Ryan Eldridge",
@@ -34667,7 +35153,8 @@
    "sources": [
     "https://markets.financialcontent.com/wral/article/gnwcq-2025-10-15-liberate-raises-50m-to-build-the-first-ever-reasoning-ai-agents-for-insurance",
     "https://www.liberate.ai/about",
-    "https://www.liberate.ai/"
+    "https://www.liberate.ai/",
+    "https://www.liberate.ai/llms.txt"
    ],
    "confidence": "medium",
    "id": "liberate",
@@ -35282,7 +35769,7 @@
     "humanoid",
     "legged_robots"
    ],
-   "founded": null,
+   "founded": 2022,
    "hq_city": "Shenzhen",
    "hq_country": "China",
    "description": "Shenzhen maker of embodied-AI robots, including the Oli and Luna full-size humanoids and the TRON multi-form legged robots, which run its own COSA humanoid brain system.",
@@ -35308,7 +35795,8 @@
     "https://www.limxdynamics.com/",
     "https://embodiedglobal.com/en/article/humanoid-robot-funding-report-2026",
     "https://www.limxdynamics.com/zh",
-    "https://www.limxdynamics.com/zh/about"
+    "https://www.limxdynamics.com/zh/about",
+    "https://www.limxdynamics.com/llms.txt"
    ],
    "confidence": "medium",
    "products": [
@@ -35441,6 +35929,28 @@
      "lng": 139.6922,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Boston",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.3603,
+     "lng": -71.0578,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seattle",
+     "region": "Washington",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 47.6062,
+     "lng": -122.3321,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -35448,7 +35958,8 @@
     "https://en.wikipedia.org/wiki/Liquid_AI",
     "https://api.ashbyhq.com/posting-api/job-board/liquid-ai",
     "https://epoch.ai/data/ai-models",
-    "https://www.liquid.ai/company"
+    "https://www.liquid.ai/company",
+    "https://www.liquid.ai/careers"
    ],
    "confidence": "high",
    "founders": [
@@ -37608,7 +38119,10 @@
     "Sean Hacker",
     "Daniel Kelly"
    ],
-   "products": [],
+   "products": [
+    "Bastion",
+    "Reaper"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -37638,7 +38152,8 @@
     "https://method.security/blog/series-b",
     "https://method.security/about",
     "https://jobs.ashbyhq.com/method.security",
-    "https://api.ashbyhq.com/posting-api/job-board/method.security"
+    "https://api.ashbyhq.com/posting-api/job-board/method.security",
+    "https://method.security/llms.txt"
    ],
    "confidence": "medium",
    "id": "method-security",
@@ -39461,6 +39976,11 @@
     "Luca (面壁露卡)",
     "Pinea Pi"
    ],
+   "founders": [
+    "Li Dahai",
+    "Liu Zhiyuan",
+    "and others"
+   ],
    "id": "modelbest",
    "segments": [
     "china"
@@ -39778,7 +40298,10 @@
    "funding_usd_bn": null,
    "funding_note": "More than $60 million raised, including a $32 million round led by Khosla Ventures; investors include Khosla Ventures, Plural, Hummingbird, Northzone, Foundamental and NP-Hard.",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Salar al Khafaji",
+    "Sebastiaan Visser"
+   ],
    "products": [
     "Autonomous bricklaying robots"
    ],
@@ -39800,7 +40323,9 @@
     "https://www.monumental.co/",
     "https://www.monumental.co/llms.txt",
     "https://www.monumental.co/llms-full.txt",
-    "https://www.khoslaventures.com/category/frontier"
+    "https://www.khoslaventures.com/category/frontier",
+    "https://www.monumental.co/blog/we-raised-32-million-to-put-more/",
+    "https://www.monumental.co/about/"
    ],
    "confidence": "medium",
    "id": "monumental",
@@ -39982,6 +40507,83 @@
      "lng": 116.3975,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shenzhen",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 22.5431,
+     "lng": 114.0579,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chengdu",
+     "region": "Sichuan",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 30.5728,
+     "lng": 104.0668,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Xi'an",
+     "region": "Shaanxi",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 34.2611,
+     "lng": 108.9422,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hangzhou",
+     "region": "Zhejiang",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 30.267,
+     "lng": 120.153,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Wuxi",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.5492,
+     "lng": 120.0572,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Wuhan",
+     "region": "Hubei",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 30.595,
+     "lng": 114.2975,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -39990,7 +40592,9 @@
     "https://epoch.ai/data/ai-models",
     "http://static.cninfo.com.cn/finalpage/2026-04-27/1225197717.PDF",
     "https://www.mthreads.com",
-    "https://zh.wikipedia.org/wiki/%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B"
+    "https://zh.wikipedia.org/wiki/%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B",
+    "https://www.mthreads.com/jobs",
+    "https://mthreads.zhiye.com/social"
    ],
    "confidence": "high",
    "products": [
@@ -42456,11 +43060,16 @@
    ],
    "sources": [
     "https://www.nixtla.io",
-    "https://epoch.ai/data/ai-models"
+    "https://epoch.ai/data/ai-models",
+    "https://www.nixtla.io/blog/timegpt-2-1-announcement"
    ],
    "confidence": "high",
    "products": [
     "Nixtla Engine"
+   ],
+   "founders": [
+    "Cristian Challu",
+    "and others"
    ],
    "id": "nixtla",
    "segments": [
@@ -45996,12 +46605,24 @@
      "lng": -74.0061,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.ycombinator.com/companies/outset",
     "https://outset.ai/",
-    "https://api.ashbyhq.com/posting-api/job-board/outset"
+    "https://api.ashbyhq.com/posting-api/job-board/outset",
+    "https://jobs.ashbyhq.com/outset"
    ],
    "confidence": "high",
    "founders": [
@@ -46889,7 +47510,10 @@
    "funding_usd_bn": null,
    "funding_note": "Raised a $50 million Series B at a $500 million valuation in June 2026.",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Levi Fawcett",
+    "and others"
+   ],
    "products": [
     "PartlyRepair AI",
     "Interpreter 3"
@@ -46955,7 +47579,8 @@
    "sources": [
     "https://www.partly.com/us",
     "https://www.partly.com/us/about",
-    "https://www.finsmes.com/wp-json/wp/v2/posts?search=Partly&_fields=title,date,excerpt"
+    "https://www.finsmes.com/wp-json/wp/v2/posts?search=Partly&_fields=title,date,excerpt",
+    "https://www.partly.com/us/articles/partly-raises-series-b-to-bring-frontier-ai-to-the-repair-industry"
    ],
    "confidence": "medium",
    "id": "partly",
@@ -49484,7 +50109,10 @@
     "search"
    ],
    "founded": null,
-   "founders": [],
+   "founders": [
+    "Sean Gourley",
+    "and others"
+   ],
    "products": [
     "Primer Delta",
     "Primer API"
@@ -49538,7 +50166,8 @@
     "https://www.primer.ai/news/primer-announces-69m-in-funding-to-accelerate-ai-enabled-information-advantage",
     "https://www.primer.ai/company/about",
     "https://www.primer.ai/legal/terms-of-use",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=244%20Jackson%20Street%2C%20San%20Francisco%2C%20CA%2094111"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=244%20Jackson%20Street%2C%20San%20Francisco%2C%20CA%2094111",
+    "https://www.primer.ai/blog/introducing-our-new-ceo-sean-moriarty"
    ],
    "confidence": "medium",
    "id": "primer",
@@ -53572,7 +54201,10 @@
    "funding_note": "$52M (FinSMEs, 2026-03-17)",
    "employees": null,
    "notable_models": [],
-   "founders": [],
+   "founders": [
+    "Leo Ma",
+    "and others"
+   ],
    "products": [],
    "offices": [
     {
@@ -53592,7 +54224,8 @@
     "https://roboforce.ai/",
     "https://www.roboforce.ai/careers",
     "https://roboforce.ai",
-    "https://www.roboforce.ai/privacy-policy"
+    "https://www.roboforce.ai/privacy-policy",
+    "https://www.roboforce.ai/news/roboforce-fundraising-announcement-2026-03"
    ],
    "confidence": "medium",
    "id": "roboforce",
@@ -53895,6 +54528,11 @@
     "Watchtower",
     "Notes"
    ],
+   "founders": [
+    "Gabe Stengel",
+    "John Willett",
+    "and others"
+   ],
    "id": "rogo",
    "segments": [
     "us_apps"
@@ -54017,13 +54655,25 @@
      "lng": -97.7431,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.rox.com/",
     "https://www.rox.com/company",
     "https://api.ashbyhq.com/posting-api/job-board/Rox-Data-Corp",
-    "https://www.rox.com/articles/rox-announces-strategic-investment-from-databricks-ventures-as-part-of-100m-series-b-at-1.3b-valuation"
+    "https://www.rox.com/articles/rox-announces-strategic-investment-from-databricks-ventures-as-part-of-100m-series-b-at-1.3b-valuation",
+    "https://jobs.ashbyhq.com/Rox-Data-Corp"
    ],
    "confidence": "medium",
    "founders": [
@@ -56792,6 +57442,17 @@
      "lng": -74.0061,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Taipei",
+     "region": null,
+     "country": "Taiwan",
+     "country_code": "TW",
+     "address": null,
+     "lat": 25.033,
+     "lng": 121.5654,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -56799,7 +57460,8 @@
     "https://www.sesame.com/team",
     "https://roadtovr.com/former-oculus-ai-smart-glasses-startup-sesame-raises-250m/",
     "https://api.ashbyhq.com/posting-api/job-board/sesame",
-    "https://www.sesame.com"
+    "https://www.sesame.com",
+    "https://jobs.ashbyhq.com/sesame"
    ],
    "confidence": "medium",
    "founders": [
@@ -57022,7 +57684,10 @@
    "funding_usd_bn": null,
    "funding_note": "£250M funding raised as of May 2021, per Shift Technology.",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Jérémy Jawish",
+    "and others"
+   ],
    "products": [
     "Shift Claims",
     "Shift Fraud Detection"
@@ -57144,7 +57809,8 @@
     "https://www.shift-technology.com/en-gb/about",
     "https://fr.wikipedia.org/wiki/Shift_Technology",
     "https://www.shift-technology.com/about",
-    "https://data.geopf.fr/geocodage/search?q=14%20Rue%20Gerty%20Archim%C3%A8de%2075012%20Paris&limit=2"
+    "https://data.geopf.fr/geocodage/search?q=14%20Rue%20Gerty%20Archim%C3%A8de%2075012%20Paris&limit=2",
+    "https://www.shift-technology.com/resources/news/shift-technology-teams-with-accenture-to-enable-seamless-fraud-detection-in-guidewires-claims-management-solution"
    ],
    "confidence": "medium",
    "id": "shift-technology",
@@ -58170,6 +58836,60 @@
    ]
   },
   {
+   "name": "Slang AI",
+   "aliases": [
+    "Slang"
+   ],
+   "native_name": null,
+   "website": "https://www.slang.ai",
+   "category": "applied_ai",
+   "tags": [
+    "voice",
+    "agents",
+    "hospitality"
+   ],
+   "founded": 2019,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Builds AI voice agents that answer restaurant phone calls, take reservations and handle guest questions.",
+   "parent": null,
+   "funding_usd_bn": 0.068,
+   "funding_note": "Has raised 8 million in total, including a 6 million Series B (8 million equity and  million debt) led by US Venture Partners in February 2026.",
+   "employees": null,
+   "founders": [
+    "Alex Sambvani",
+    "Gabe Duncan"
+   ],
+   "products": [
+    "Superhost"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.slang.ai/press-releases/slang-ai-raises-36m-series-b",
+    "https://www.slang.ai/about",
+    "https://www.slang.ai/",
+    "https://www.finsmes.com/wp-json/wp/v2/posts?search=AI&after=2026-01-01T00:00:00&before=2026-04-01T00:00:00&per_page=100&_fields=title,date,excerpt"
+   ],
+   "confidence": "medium",
+   "id": "slang-ai",
+   "segments": [
+    "a54_ai_cov76"
+   ]
+  },
+  {
    "name": "Slingshot AI",
    "aliases": [
     "Slingshot"
@@ -58431,9 +59151,14 @@
     "https://snorkel.ai/press/snorkel-ai-valued-at-3-5-billion-amid-surging-demand-for-complex-ai-training-data-2/",
     "https://snorkel.ai/press/the-11-largest-us-funding-rounds-of-may-2025/",
     "https://snorkel.ai/contact",
-    "https://geocoding.geo.census.gov/geocoder/"
+    "https://geocoding.geo.census.gov/geocoder/",
+    "https://snorkel.ai/blog/85-million-series-c-accelerating-data-centric-ai-enterprise/"
    ],
    "confidence": "high",
+   "founders": [
+    "Alex Ratner",
+    "and others"
+   ],
    "id": "snorkel-ai",
    "segments": [
     "us_infra"
@@ -59184,6 +59909,17 @@
      "lng": 139.6922,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -59191,7 +59927,8 @@
     "https://www.speak.com/privacy",
     "https://api.ashbyhq.com/posting-api/job-board/speak",
     "https://www.speak.com",
-    "https://www.ycombinator.com/companies/speak"
+    "https://www.ycombinator.com/companies/speak",
+    "https://www.speak.com/careers"
    ],
    "confidence": "medium",
    "products": [
@@ -60628,6 +61365,17 @@
      "lng": -71.1106,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Boston",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.3603,
+     "lng": -71.0578,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -60636,7 +61384,8 @@
     "https://en.wikipedia.org/wiki/Suno_AI",
     "https://suno.com",
     "https://suno.com/terms",
-    "https://suno.com/"
+    "https://suno.com/",
+    "https://suno.com/careers"
    ],
    "confidence": "medium",
    "products": [
@@ -61097,7 +61846,11 @@
    "funding_usd_bn": null,
    "funding_note": "Raised $57 million in March 2026, with backing from Accel, Cyberstarts and Boldstart Ventures.",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Yair Grindlinger",
+    "Elad Horn",
+    "and others"
+   ],
    "products": [
     "Surf"
    ],
@@ -61129,7 +61882,9 @@
    "sources": [
     "https://www.surf.ai/about",
     "https://www.surf.ai/",
-    "https://www.finsmes.com/wp-json/wp/v2/posts?search=funding&after=2026-01-01T00:00:00&before=2026-06-01T00:00:00&per_page=100&_fields=title,date,excerpt"
+    "https://www.finsmes.com/wp-json/wp/v2/posts?search=funding&after=2026-01-01T00:00:00&before=2026-06-01T00:00:00&per_page=100&_fields=title,date,excerpt",
+    "https://www.surf.ai/blog/introducing-surf-ai",
+    "https://www.surf.ai/blog/your-security-team-knows-exactly-what-to-do-that-was-never-the-problem"
    ],
    "confidence": "medium",
    "id": "surf-ai",
@@ -62136,6 +62891,17 @@
      "lng": 13.405,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Oslo",
+     "region": "Oslo",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": null,
+     "lat": 59.91333,
+     "lng": 10.73889,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -62148,7 +62914,8 @@
     "https://siliconangle.com/2025/06/30/ai-startup-tandem-health-raises-50m-reduce-notetaking-burden-european-doctors/",
     "https://www.cartociudad.es/geocoder/api/geocoder/find?q=Paseo%20de%20la%20Castellana%20268%2C%20Madrid",
     "https://en.wikipedia.org/wiki/Leiden",
-    "https://tandemhealth.ai/legal/privacy-policy"
+    "https://tandemhealth.ai/legal/privacy-policy",
+    "https://tandemhealth.ai/about/careers"
    ],
    "confidence": "high",
    "products": [
@@ -62618,7 +63385,7 @@
     "chips",
     "inference"
    ],
-   "founded": null,
+   "founded": 2017,
    "hq_city": "San Jose",
    "hq_country": "United States",
    "description": "Tensordyne, formerly Recogni, builds AI computing hardware for running AI models.",
@@ -62676,7 +63443,8 @@
     "https://www.tensordyne.ai/",
     "https://www.tensordyne.ai/about",
     "https://job-boards.greenhouse.io/tensordyne",
-    "https://boards-api.greenhouse.io/v1/boards/tensordyne/jobs"
+    "https://boards-api.greenhouse.io/v1/boards/tensordyne/jobs",
+    "https://www.tensordyne.ai/stories/recogni-announces-1000-tops-class-solution-for-autonomous-driving"
    ],
    "confidence": "medium",
    "id": "tensordyne",
@@ -65762,6 +66530,17 @@
      "lng": 77.5917,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": null,
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -65776,7 +66555,8 @@
     "https://www.uniphore.com/contact/",
     "https://api.postcodes.io/postcodes/WC2B%204HN",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=575%20Fifth%20Ave%2C%20New%20York%2C%20NY",
-    "https://www.uniphore.com/about-us/"
+    "https://www.uniphore.com/about-us/",
+    "https://uniphore.wd503.myworkdayjobs.com/wday/cxs/uniphore/Uniphore/jobs"
    ],
    "confidence": "high",
    "products": [
@@ -66904,6 +67684,17 @@
      "region": "CA",
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Palo Alto",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.4419,
+     "lng": -122.143,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -66911,7 +67702,9 @@
     "https://tech.eu/2026/09/22/verda-raises-189m-to-advance-its-ai-cloud-and-expand-compute-capacity/",
     "https://verda.com/company",
     "https://verda.com/contact",
-    "https://api.postcodes.io/postcodes/NW1%201DB"
+    "https://api.postcodes.io/postcodes/NW1%201DB",
+    "https://verda.com/jobs",
+    "https://api.ashbyhq.com/posting-api/job-board/verda"
    ],
    "confidence": "high",
    "founders": [
@@ -70592,7 +71385,10 @@
    "funding_note": "$53M Series B (FinSMEs, 2024-07-01)",
    "employees": null,
    "notable_models": [],
-   "founders": [],
+   "founders": [
+    "Mike Lahiff",
+    "and others"
+   ],
    "products": [],
    "offices": [
     {
@@ -70623,7 +71419,8 @@
     "https://zeroeyes.com",
     "https://zeroeyes.com/about-us",
     "https://zeroeyes.com/contact-us",
-    "https://zeroeyes.com/"
+    "https://zeroeyes.com/",
+    "https://zeroeyes.com/press-release/zeroeyes-closes-out-2023-with-300-yoy-revenue-growth"
    ],
    "confidence": "medium",
    "id": "zeroeyes",
@@ -70965,6 +71762,82 @@
    ]
   },
   {
+   "name": "Zocks",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.zocks.io",
+   "category": "applied_ai",
+   "tags": [
+    "agents",
+    "finance",
+    "meeting_assistant"
+   ],
+   "founded": 2022,
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "description": "Builds a privacy-first AI assistant for financial advisors that automates meeting preparation, notes, follow-ups, CRM updates and client onboarding paperwork.",
+   "parent": null,
+   "funding_usd_bn": 0.065,
+   "funding_note": "Has raised 5 million in total, including a 5 million Series B co-led by Lightspeed Venture Partners and QED Investors in January 2026.",
+   "employees": null,
+   "founders": [
+    "Mark Gilbert",
+    "Ákos Ratku"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.7749,
+     "lng": -122.4194,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Budapest",
+     "region": "Budapest",
+     "country": "Hungary",
+     "country_code": "HU",
+     "address": "District XI, Budapest",
+     "lat": 47.4925,
+     "lng": 19.0514,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Denver",
+     "region": "Colorado",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 39.7392,
+     "lng": -104.9903,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.zocks.io/press/zocks-raises-45m-series-b-to-accelerate-ai-powered-automation-for-financial-advisors",
+    "https://www.zocks.io/about-us",
+    "https://www.zocks.io/",
+    "https://www.finsmes.com/wp-json/wp/v2/posts?search=AI&after=2026-01-01T00:00:00&before=2026-04-01T00:00:00&per_page=100&_fields=title,date,excerpt",
+    "https://careers.zocks.io/",
+    "https://jobs.lever.co/zocks/e2a33ad5-48a3-44be-9766-f5c761ab3b5a",
+    "https://jobs.lever.co/zocks/f8da2ae9-18c0-4f7a-80e7-4e0350bbd77f",
+    "https://jobs.lever.co/zocks/daa6085b-fc9a-4fd5-98f3-32d75913149c"
+   ],
+   "confidence": "medium",
+   "id": "zocks",
+   "segments": [
+    "a54_ai_cov76"
+   ]
+  },
+  {
    "name": "Zoox",
    "aliases": [
     "Zoox, Inc."
@@ -71130,11 +72003,16 @@
    "sources": [
     "https://www.zyphra.com",
     "https://api.ashbyhq.com/posting-api/job-board/zyphra",
-    "https://epoch.ai/data/ai-models"
+    "https://epoch.ai/data/ai-models",
+    "https://www.zyphra.com/our-work/zyphra-announces-15-megawatts-of-amd-instinct-mi355x-gpu-capacity-through-zyphra-cloud"
    ],
    "confidence": "high",
    "products": [
     "MAIA"
+   ],
+   "founders": [
+    "Krithik Puthalath",
+    "and others"
    ],
    "id": "zyphra",
    "segments": [

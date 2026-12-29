@@ -1,0 +1,188 @@
+name	reason
+Replit	careers page and its Ashby board (replit): 26 Foster City (HQ) postings, 1 'London Office', 2 'Hybrid - Japan' (no city); no second city with 2+ postings
+Labelbox	careers page names only its San Francisco HQ; Greenhouse board labelbox: San Francisco Bay Area (HQ) plus remote roles
+Inworld AI	Ashby board inworld-ai: Mountain View (HQ) postings and 1 Vancouver posting (under the bar)
+Zest AI	about page: headquartered in Burbank; Greenhouse board zestai: 1 remote posting
+Imbue	careers page and Greenhouse board imbue: San Francisco (HQ) only
+Contextual AI	JSON-LD and contact page: 150 W Evelyn Ave, Mountain View (HQ) only
+Krea	Ashby board krea: 7 on-site San Francisco (HQ) postings; its careers page redirects to jobs.ashbyhq.com (barred host, not followed)
+Pika	Ashby board pika: Palo Alto HQ only
+Nous Research	own pages name no office; Ashby board nousresearch: 12 remote (Americas) postings
+Federato	Greenhouse board federato: 6 postings, all remote
+Simbe Robotics	Lever board SimbeRobotics: San Francisco Bay Area (HQ region) postings, 1 St. Louis and 1 Portland posting (under the bar)
+DeepRoute.ai	site is JavaScript-rendered (no text, contact page 404); no board found
+Iambic Therapeutics	Ashby board iambic-therapeutics: San Diego HQ postings, 1 'Boston Office' and 1 'UK Office' posting (under the bar)
+Sublime Security	own pages (contact, about, careers) name no office beyond the HQ; no board found
+Gradient AI	contact page: 1 Marina Park Drive, Boston (HQ); Greenhouse board gradientai: Boston only
+CodaMetrix	home page and careers page: 399 Boylston St, Boston (HQ) only
+Kalepa	careers page: New York City headquarters, team elsewhere remote; Greenhouse board kalepa: New York plus country-only/remote postings
+Enigma	careers and contact pages 404; no board found
+Prewave	careers page mentions only the Vienna office; no board found
+SkillCorner	about/contact pages name only Paris (founded there); no board found
+Ultromics	contact page gives 3343 Peachtree Rd NE Ste 145-1626, Atlanta (a mailbox-style suite number: not an office); otherwise Oxford HQ only
+Parallel Systems	home page: 1245 Factory Place, Los Angeles (HQ) only (news pages barred, not read)
+Astribot	contact page gives only its Shenzhen address; its Moka boards return encrypted data (not decoded)
+Galaxea AI	scan read home, careers and contact pages (no office beyond Beijing HQ, no board); a later contact-page request gave no answer (HTTP 0), so the domain was left alone
+Robotera	site is JavaScript-rendered (no text); no board found
+Wrtn Technologies	own pages (careers, company, contact) name no office beyond the Seoul HQ; no board found
+Trillion Labs	own pages name no office beyond the Seoul HQ; no board found
+Euclyd	home page only (careers, contact 404); no office beyond Eindhoven HQ
+Ultra Robotics	careers page: all 21 roles in Brooklyn, NY; about page address 68 35th St, Brooklyn (the New York HQ)
+Learn Vector	own pages name no office beyond the HQ; no board found
+Ortet	Ashby board ortet: 8 on-site New York City (HQ) postings
+SUNMMIO	site is JavaScript-rendered (no text); no board found
+Fiddler AI	careers page says 'Offices in Palo Alto and India' (India city not named); contact/about pages name none; slug guesses found no board
+Tavus	careers page: 'teams in London and Munich' (teams, not offices); Ashby board tavus: San Francisco (HQ) and remote only
+DeepJudge	Ashby board deepjudge: 11 on-site 'Zurich HQ' postings; other roles remote (USA, New York, London, Canada)
+Zhuiyi Technology	home page footer gives only the Shenzhen address (讯美科技广场); about page's 'service teams' in other cities are not named offices
+PKSHA Technology	its HRMOS board (hrmos.co/pages/pkshatech) lists Sendai, Fukuoka, Nagoya, Osaka and Sapporo postings, but these belong to group companies (BizFreak, PKSHA Infinity, Circulation), not PKSHA Technology itself; not added
+ABEJA	HRMOS board abeja: Tokyo postings only
+AI inside	HERP board linked from its site is JavaScript-rendered (no locations read); own pages give only Tokyo
+ShengShu Technology	careers link goes to a Feishu jobs portal (shengshu.jobs.feishu.cn) that needs a session token; not read
+Galbot	careers link goes to a Moka portal whose API returns encrypted data; not decoded
+Konan Technology	its careers board is konantec.career.greetinghr.com (barred host); not contacted
+DatologyAI	wave 50 slug guesses (datology, datologyaihq) on Greenhouse/Lever/Ashby found no board; prior: only 1 posting names London (careers page); under the 2-posting bar
+Albert Invent	wave 50 slug guesses (albertinventai, albertinventhq) on Greenhouse/Lever/Ashby found no board; prior: careers page names countries (US, Germany, India, Japan) but no cities
+Scintil Photonics	wave 50 slug guesses (scintilphotonicsai, scintilphotonicshq) on Greenhouse/Lever/Ashby found no board; prior: about page: offices in Canada and the United States, no cities named
+Blitzy	wave 50 slug guesses (blitzyai, blitzyhq) on Greenhouse/Lever/Ashby found no board; prior: 2 on-site postings located only "India" (no city)
+Pindrop	wave 50 slug guesses (pindropai, pindrophq) on Greenhouse/Lever/Ashby found no board; prior: scan found no board slug or office list beyond the Atlanta HQ
+Capacity	wave 50 slug guesses (capacityai, capacityhq) on Greenhouse/Lever/Ashby found no board; prior: scan found nothing beyond the St. Louis HQ
+Healx	wave 50 slug guesses (healxai, healxhq) on Greenhouse/Lever/Ashby found no board; prior: only the Cambridge HQ address
+Infinitus	wave 50 slug guesses (infinitusai, infinitushq) on Greenhouse/Lever/Ashby found no board; prior: only San Francisco (HQ) postings
+Patronus AI	wave 50 slug guesses: ab:patronus: 4 postings, 0 name the firm, cities Berlin|Hybrid x4 -- Berlin-only board; no posting names Patronus AI; prior: only San Francisco (HQ) postings
+Crescendo	wave 50 slug guesses (crescendoai, crescendohq) on Greenhouse/Lever/Ashby found no board; prior: registered, office and JSON-LD addresses all in San Francisco (HQ city)
+PermitFlow	wave 50 slug guesses (permitflowai, permitflowhq) on Greenhouse/Lever/Ashby found no board; prior: only New York (HQ) postings
+Chai Discovery	wave 50 slug guesses (chaidiscoveryai, chaidiscoveryhq) on Greenhouse/Lever/Ashby found no board; prior: only San Francisco (HQ) postings
+Mirage	wave 50 slug guesses (mirageai, miragehq) on Greenhouse/Lever/Ashby found no board; prior: only New York (HQ) postings
+Forus	wave 50 slug guesses (forusai, forushq) on Greenhouse/Lever/Ashby found no board; prior: only New York (HQ) postings
+Qualified Health	wave 50 slug guesses (qualifiedhealthai, qualifiedhealthhq) on Greenhouse/Lever/Ashby found no board; prior: only Palo Alto (HQ) postings
+Eka Robotics	wave 50 slug guesses (ekaroboticsai, ekaroboticshq) on Greenhouse/Lever/Ashby found no board; prior: only Boston-area (HQ) postings
+Elorian	wave 50 slug guesses (elorianai, elorianhq) on Greenhouse/Lever/Ashby found no board; prior: only Palo Alto (HQ) postings
+Embo	wave 50 slug guesses (emboai, embohq) on Greenhouse/Lever/Ashby found no board; prior: only San Francisco (HQ) postings
+Gradial	wave 50 slug guesses (gradialai, gradialhq) on Greenhouse/Lever/Ashby found no board; prior: only Seattle (HQ) postings
+Hone	wave 50 slug guesses (honeai, honehq) on Greenhouse/Lever/Ashby found no board; prior: only San Francisco (HQ) postings
+Irregular	wave 50 slug guesses (irregularai, irregularhq) on Greenhouse/Lever/Ashby found no board; prior: only Tel Aviv (HQ) postings
+Lightfield	wave 50 slug guesses (lightfieldai, lightfieldhq) on Greenhouse/Lever/Ashby found no board; prior: only San Francisco (HQ) postings
+Medra	wave 50 slug guesses: ab:medraai: 17 postings, 16 name the firm, cities San Francisco|OnSite x17 -- no second city with 2+ on-site postings; prior: only San Francisco (HQ) postings
+New Lantern	wave 50 slug guesses (newlanternai, newlanternhq) on Greenhouse/Lever/Ashby found no board; prior: only San Francisco (HQ) postings
+Ricursive Intelligence	wave 50 slug guesses (ricursive, ricursiveintelligenceai) on Greenhouse/Lever/Ashby found no board; prior: only Palo Alto (HQ) postings
+The Bot Company	wave 50 slug guesses (bot, thebotcompanyai) on Greenhouse/Lever/Ashby found no board; prior: only San Francisco (HQ) postings
+Callosum	wave 50 slug guesses (callosumai, callosumhq) on Greenhouse/Lever/Ashby found no board; prior: only London (HQ) postings
+Crosby	wave 50 slug guesses (crosbyai, crosbyhq) on Greenhouse/Lever/Ashby found no board; prior: only New York (HQ) postings
+Arena	wave 50 slug guesses (arenaai, arenahq) on Greenhouse/Lever/Ashby found no board; prior: postings located "SF Bay Area" only (HQ area)
+Engram	wave 50 slug guesses (engramai, engramhq) on Greenhouse/Lever/Ashby found no board; prior: only San Francisco (HQ) postings
+Chai AI	wave 50 slug guesses (chai-research, chai) on Greenhouse/Lever/Ashby found no board; prior: site: fully on-site in Palo Alto (HQ) only
+Gimlet Labs	wave 50 slug guesses (gimletlabsai, gimletlabshq) on Greenhouse/Lever/Ashby found no board; prior: South Carolina (2 postings, no city) not added; Santa Clara added
+Armadin	wave 50 slug guesses (armadinai, armadinhq) on Greenhouse/Lever/Ashby found no board; prior: "Bay Area" (region, no city) not added; Washington added
+Nuance Labs	wave 50 slug guesses (nuancelabsai, nuancelabshq) on Greenhouse/Lever/Ashby found no board; prior: own site (home, contact, careers, about) shows no office beyond Seattle HQ; no job board found
+Playground	wave 50 slug guesses (playgroundai, playgroundhq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond HQ; jobs page is a Notion page (no locations read)
+Radical AI	wave 50 slug guesses (radical, radicalaihq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond New York HQ; careers page links to a third-party (nodi.global) listing, not read
+Reve	wave 50 slug guesses (reveai, revehq) on Greenhouse/Lever/Ashby found no board; prior: own site (home, careers, contact) shows no office beyond Palo Alto HQ; no job board found
+Siro	wave 50 slug guesses (siroai, sirohq) on Greenhouse/Lever/Ashby found no board; prior: careers page names only its Flatiron (New York) HQ
+Straiker	wave 50 slug guesses (straikerai, straikerhq) on Greenhouse/Lever/Ashby found no board; prior: contact/about: HQ 321 Castro Street, Mountain View only (home JSON-LD gives an older-looking Sunnyvale address, not adde
+Tala Health	wave 50 slug guesses (talahealthai, talahealthhq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond San Francisco HQ; no board found
+Theker	wave 50 slug guesses (thekerai, thekerhq) on Greenhouse/Lever/Ashby found no board; prior: own site (home, contact, careers) shows no office beyond Barcelona HQ
+Volantis	wave 50 slug guesses (volantissemi, volantisai) on Greenhouse/Lever/Ashby found no board; prior: own site (home, contact, careers, about) shows no office beyond San Francisco HQ
+Zyphra	wave 50 slug guesses (zyphraai, zyphrahq) on Greenhouse/Lever/Ashby found no board; prior: home page gives 415 Mission St, Floor 44 (San Francisco HQ) only
+Preferred Networks	wave 50 slug guesses (preferred, preferrednetworksai) on Greenhouse/Lever/Ashby found no board; prior: preferred.jp/en/company lists one location, Otemachi Building, Tokyo (HQ, held); group subsidiaries not added
+AI21 Labs	wave 50 slug guesses (ai21, ai21labsai) on Greenhouse/Lever/Ashby found no board; prior: ai21.com/careers: 3 openings, Tel Aviv-Yafo (HQ) and US Remote only
+Inception Labs	wave 50 slug guesses (inceptionlabsai, inceptionlabshq) on Greenhouse/Lever/Ashby found no board; prior: own site (home, careers) shows no office beyond Palo Alto HQ
+01.AI	wave 50 slug guesses (01, 01aihq) on Greenhouse/Lever/Ashby found no board; prior: own site (about, careers, contact) names Beijing HQ only; a Neijiang "industrial base" opened with the local government 
+Krutrim	wave 50 slug guesses (olakrutrim, krutrimai) on Greenhouse/Lever/Ashby found no board; prior: own site (home, contact) shows no office beyond Bengaluru HQ
+Langboat	wave 50 slug guesses (langboatai, langboathq) on Greenhouse/Lever/Ashby found no board; prior: home page gives only its Beijing address (Founder International Building, Haidian)
+ModelBest	wave 50 slug guesses (modelbestai, modelbesthq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond Beijing HQ
+StepFun	wave 50 slug guesses (stepfunai, stepfunhq) on Greenhouse/Lever/Ashby found no board; prior: own site (home, careers, contact) shows no office beyond Shanghai HQ
+XVERSE Technology	wave 50 slug guesses (xverse, xversetechnologyai) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond Shenzhen HQ
+Ubie	wave 50 slug guesses (ubieai, ubiehq) on Greenhouse/Lever/Ashby found no board; prior: about page lists only the Tokyo (Nihonbashi) head office
+fal	wave 50 slug guesses (falai, falhq) on Greenhouse/Lever/Ashby found no board; prior: careers page names only its headquarters (San Francisco)
+Qdrant	wave 50 slug guesses (qdrantai, qdranthq) on Greenhouse/Lever/Ashby found no board; prior: JSON-LD gives only its Berlin address; careers/contact 404
+Weaviate	wave 50 slug guesses (weaviateai, weaviatehq) on Greenhouse/Lever/Ashby found no board; prior: careers page: all positions fully remote; only the Amsterdam address is given
+Surge AI	wave 50 slug guesses (surgehq, surge) on Greenhouse/Lever/Ashby found no board; prior: own site (home, contact, careers) shows no office beyond San Francisco HQ
+Subtle Medical	wave 50 slug guesses (subtlemedicalai, subtlemedicalhq) on Greenhouse/Lever/Ashby found no board; prior: own site (contact, careers, about) shows no office beyond Menlo Park HQ
+Xelix	wave 50 slug guesses (xelixai, xelixhq) on Greenhouse/Lever/Ashby found no board; prior: contact page: HQ London; its US address (1401 Pennsylvania Ave Suite 105 #4006, Wilmington, DE) is a mailbox-style addre
+Vitestro	wave 50 slug guesses (vitestroai, vitestrohq) on Greenhouse/Lever/Ashby found no board; prior: own pages name only its Utrecht offices
+Infermedica	wave 50 slug guesses (infermedicaai, infermedicahq) on Greenhouse/Lever/Ashby found no board; prior: contact page lists Wrocław (HQ) and a US address 1580 N Logan St Ste 660 PMB 81145, Denver: a private mailbox, not added
+Adalat AI	wave 50 slug guesses (adalat, adalataihq) on Greenhouse/Lever/Ashby found no board; prior: careers page: remote office on Gather; no office beyond Bengaluru HQ named
+Synthflow	wave 50 slug guesses (synthflowai, synthflowhq) on Greenhouse/Lever/Ashby found no board; prior: own pages show no office beyond Berlin HQ
+Sola Security	wave 50 slug guesses: ab:sola: 10 postings, 0 name the firm, cities New York City|OnSite x8; Remote|Remote x1; New York City|Hybrid x1; +Atlanta|Hybrid x1 -- postings describe a different 'Sola' (work automation, New York), not Sola Security; prior: own site shows no office beyond Ramat Gan HQ
+Arda Industries	wave 50 slug guesses (arda, ardaindustriesai) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond San Francisco HQ
+Langdock	wave 50 slug guesses (langdockai, langdockhq) on Greenhouse/Lever/Ashby found no board; prior: JSON-LD gives only its Berlin address
+Mindee	wave 50 slug guesses (mindeeai, mindeehq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond Paris HQ (a Santa Monica address on the home page is demo document text)
+Reality Defender	wave 50 slug guesses (realitydefenderai, realitydefenderhq) on Greenhouse/Lever/Ashby found no board; prior: careers page: Tribeca, New York office (HQ) only
+Domu	wave 50 slug guesses (domuai, domuhq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond San Francisco HQ
+Numerion Labs	wave 50 slug guesses (numerionlabsai, numerionlabshq) on Greenhouse/Lever/Ashby found no board; prior: own site (contact-us, team) shows no office beyond San Francisco HQ
+Datasaur	wave 50 slug guesses (datasaurai, datasaurhq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond San Francisco HQ
+Arintra	wave 50 slug guesses (arintraai, arintrahq) on Greenhouse/Lever/Ashby found no board; prior: home page: headquartered in San Francisco; the Austin address 5900 Balcones Drive STE 4253 looks like a mailbox suite, n
+Sanctuary AI	wave 50 slug guesses (sanctuary, sanctuaryaihq) on Greenhouse/Lever/Ashby found no board; prior: about page: headquartered in Vancouver; no other office named
+LightOn	wave 50 slug guesses (lightonai, lightonhq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond Paris HQ
+Lightblue	wave 50 slug guesses (lightblue-tech, lightblueai) on Greenhouse/Lever/Ashby found no board; prior: own pages give only its Tokyo (Otemachi) address
+Hedra	wave 50 slug guesses (hedraai, hedrahq) on Greenhouse/Lever/Ashby found no board; prior: contact page gives 2261 Market Street STE 5341, San Francisco (a mailbox-style suite; HQ held) only
+Daloopa	wave 50 slug guesses (daloopaai, daloopahq) on Greenhouse/Lever/Ashby found no board; prior: home page gives 122 East 42nd St, New York (HQ) only
+Mathpresso	wave 50 slug guesses (mathpressoai, mathpressohq) on Greenhouse/Lever/Ashby found no board; prior: own site (careers, contact) shows no office beyond Seoul HQ
+Bioptimus	wave 50 slug guesses (bioptimusai, bioptimushq) on Greenhouse/Lever/Ashby found no board; prior: own site (contact, careers, team) shows no office beyond Paris HQ
+Alaffia Health	wave 50 slug guesses (alaffiahealthai, alaffiahealthhq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond New York HQ
+Daytona	wave 50 slug guesses (daytonaai, daytonahq) on Greenhouse/Lever/Ashby found no board; prior: contact page: 224 W 35th St Ste 500 #297, New York (a mailbox-style suite; HQ held) only
+Tabs	wave 50 slug guesses (tabsai, tabshq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond New York HQ
+Trunk Tools	wave 50 slug guesses (trunktoolsai, trunktoolshq) on Greenhouse/Lever/Ashby found no board; prior: careers page: New York City HQ; Austin and Bay Area appear only as remote-US time-zone options
+Mintlify	wave 50 slug guesses (mintlifyai, mintlifyhq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond San Francisco HQ
+Chef Robotics	wave 50 slug guesses (chefroboticsai, chefroboticshq) on Greenhouse/Lever/Ashby found no board; prior: home page gives 200 Kansas St, San Francisco (HQ) only
+Tolan	wave 50 slug guesses (tolans, tolanai) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond San Francisco HQ
+Squint	wave 50 slug guesses (squintai, squinthq) on Greenhouse/Lever/Ashby found no board; prior: home/careers: 101 2nd Street, San Francisco (HQ) only
+Kindo	wave 50 slug guesses (kindoai, kindohq) on Greenhouse/Lever/Ashby found no board; prior: contact/company: 2017 Pacific Ave, Venice (HQ) only
+Outmarket AI	wave 50 slug guesses: ab:outmarket: 19 postings, 2 name the firm, cities Remote US|Remote x14; +Remote India|Remote x8; Remote India|Remote x5 -- no second city with 2+ on-site postings; prior: own site shows no office beyond San Francisco HQ
+Resemble AI	wave 50 slug guesses (resemble, resembleaihq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond Mountain View HQ
+/dev/agents	wave 50 slug guesses (sdsa, devagentsai) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond San Francisco HQ
+Bay	wave 50 slug guesses (bayai, bayhq) on Greenhouse/Lever/Ashby found no board; prior: accessibility page lists Tel Aviv (HQ) and a US entity address at 108 W. 13th Street, Suite 100, Wilmington, DE (a regis
+SolveAI	wave 50 slug guesses (solve, solveaihq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond London HQ
+FASHN AI	wave 50 slug guesses (fashn, fashnaihq) on Greenhouse/Lever/Ashby found no board; prior: home page gives 71-75 Shelton Street, London (a mail-forwarding address; HQ held) only
+42AI	wave 50 slug guesses (42, 42aihq) on Greenhouse/Lever/Ashby found no board; prior: contact page: Azrieli Triangle Tower, Tel Aviv (HQ) only
+Abacus.AI	wave 50 slug guesses: gh:abacus: 43 postings, 0 name the firm, cities Chennai, Tamil Nadu, India x5; Remote in US x4; Atlanta, Georgia, United States x3; Frisco, Texas, United States x3 -- no posting names Abacus.AI (another firm); prior: JSON-LD gives 1 Sutter Street, San Francisco (HQ) only
+Adaption Labs	wave 50 slug guesses (adaptionlabsai, adaptionlabshq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond San Francisco HQ
+AgiBot	wave 50 slug guesses (agibotai, agibothq) on Greenhouse/Lever/Ashby found no board; prior: agibot.com about/contact page names no offices beyond the Shanghai entity
+Arcade	wave 50 slug guesses: ab:arcadeai: 5 postings, 4 name the firm, cities San Francisco, CA|OnSite x2; New York, NY|Hybrid x1; San Francisco, CA|Hybrid x1; Austin, TX|Hybrid x1 -- no second city with 2+ on-site postings; prior: JSON-LD gives South San Francisco only
+Aurascape	wave 50 slug guesses (aurascapeai, aurascapehq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond Santa Clara HQ
+CassetteAI	wave 50 slug guesses (cassette, cassetteaihq) on Greenhouse/Lever/Ashby found no board; prior: contact page: "One HQ"; home page address 26 S Rio Grande St #2072 (mailbox-style)
+Deep Cogito	wave 50 slug guesses (deepcogitoai, deepcogitohq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond San Francisco HQ
+doubleAI	wave 50 slug guesses: ab:double: 10 postings, 0 name the firm, cities United States (Remote)|Remote x3; Argentina/Uruguay (Remote)|Remote x2; São Paulo/Belo Horizonte (Remote)|Remote x2; Remote|None x1 -- no posting names doubleAI; prior: own site shows no office beyond Ramat Gan HQ
+Dreamfold	wave 50 slug guesses (dreamfoldai, dreamfoldhq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond Palo Alto HQ
+EFFYIC	wave 50 slug guesses (effyicai, effyichq) on Greenhouse/Lever/Ashby found no board; prior: contact page names no office beyond Beijing HQ
+Gensmo	wave 50 slug guesses (gensmoai, gensmohq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond New York HQ
+Dulo	wave 50 slug guesses (duloai, dulohq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond San Francisco HQ
+GenRobot AI	wave 50 slug guesses (genrobot, genrobotaihq) on Greenhouse/Lever/Ashby found no board; prior: own site (contact) shows no office beyond Beijing HQ
+HPC-AI Tech	wave 50 slug guesses (hpc-ai, hpcaitechai) on Greenhouse/Lever/Ashby found no board; prior: own site (contact, company) shows no office beyond Singapore HQ
+Instinct	wave 50 slug guesses (instinctai, instincthq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond San Francisco HQ
+Jump	wave 50 slug guesses (jumpai, jumphq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond Salt Lake City HQ
+Marlowe	wave 50 slug guesses (marloweai, marlowehq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond Bellevue HQ
+Monumental	wave 50 slug guesses (monumentalai, monumentalhq) on Greenhouse/Lever/Ashby found no board; prior: home page: headquarters Amsterdam; no other office named
+Motion	wave 50 slug guesses (usemotion, motionai) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond San Francisco HQ
+Nooks	wave 50 slug guesses (nooksai, nookshq) on Greenhouse/Lever/Ashby found no board; prior: about page: SF HQ only
+OnCorps AI	wave 50 slug guesses (oncorps, oncorpsaihq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond Boston HQ
+BigHat Biosciences	wave 50 slug guesses (bighatbio, bighatbiosciencesai) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond San Mateo HQ
+Deep Robotics	wave 50 slug guesses (deeproboticsai, deeproboticshq) on Greenhouse/Lever/Ashby found no board; prior: contact and about (global layout) pages give Hangzhou only; the global section counts sales countries, not offices
+Forterra	wave 50 slug guesses (forterraai, forterrahq) on Greenhouse/Lever/Ashby found no board; prior: contact page gives 22521 Gateway Center Drive, Clarksburg (HQ) only
+Standard Intelligence	wave 50 slug guesses: gh:si: 8 postings, 0 name the firm, cities Remote x8 -- no posting names the firm; all remote; prior: own site (careers, contact) shows no office beyond San Francisco HQ
+Elucid	wave 50 slug guesses (elucidai, elucidhq) on Greenhouse/Lever/Ashby found no board; prior: contact page gives 399 Boylston Street, Boston (HQ) only
+Healthee	wave 50 slug guesses (healtheeai, healtheehq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond New York HQ
+KARAKURI	wave 50 slug guesses (karakuriai, karakurihq) on Greenhouse/Lever/Ashby found no board; prior: own site (contact) shows no office beyond Tokyo HQ
+Kyutai	wave 50 slug guesses (kyut, kyutaihq) on Greenhouse/Lever/Ashby found no board; prior: own site (team) shows no office beyond Paris HQ
+LimX Dynamics	wave 50 slug guesses (limxdynamicsai, limxdynamicshq) on Greenhouse/Lever/Ashby found no board; prior: home page gives its Shenzhen (Nanshan iPark) address only
+Neolix	wave 50 slug guesses (neolixai, neolixhq) on Greenhouse/Lever/Ashby found no board; prior: own site (careers, contact) shows no office beyond Beijing HQ
+OrionStar	wave 50 slug guesses (en, orionstarai) on Greenhouse/Lever/Ashby found no board; prior: en.orionstar.com about page shows no office beyond Beijing HQ
+Lingxin AI	wave 50 slug guesses (lingxin, lingxinaihq) on Greenhouse/Lever/Ashby found no board; prior: own site (careers, contact) shows no office beyond Beijing HQ
+Noetix Robotics	wave 50 slug guesses (noetixroboticsai, noetixroboticshq) on Greenhouse/Lever/Ashby found no board; prior: JSON-LD gives its Beijing (Changping) address only
+Pactum	wave 50 slug guesses (pactumai, pactumhq) on Greenhouse/Lever/Ashby found no board; prior: own site (contact, about, careers) shows no office beyond Mountain View HQ
+PharMolix	wave 50 slug guesses (pharmolixai, pharmolixhq) on Greenhouse/Lever/Ashby found no board; prior: own site (contact, careers) shows no office beyond Beijing HQ
+SoundAI	wave 50 slug guesses (sound, soundaihq) on Greenhouse/Lever/Ashby found no board; prior: own site (careers, contact) shows no office beyond Beijing HQ
+Yalo	wave 50 slug guesses (yaloai, yalohq) on Greenhouse/Lever/Ashby found no board; prior: own site (contactanos) shows no office beyond Mexico City HQ
+Accrual	wave 50 slug guesses (accrualai, accrualhq) on Greenhouse/Lever/Ashby found no board; prior: own site shows no office beyond San Francisco HQ ("Armanino offices" on the home page are a customer's)
+Fourier	wave 50 slug guesses (fftai, fourierai) on Greenhouse/Lever/Ashby found no board; prior: own site (careers, contact; JavaScript pages) names no office beyond Shanghai HQ
+Coco Robotics	not reached by wave 50 slug guesses (or on hold); prior: on hold per TASK (postings may be delivery markets, not offices)
+Vahan	vahan.ai/jobs is a marketplace of third-party jobs (Zomato, Swiggy delivery roles in many cities): not Vahan offices; careers page names only the Bengaluru HQ
+Draftwise	draftwise.com/careers: 1 London (hybrid) posting, others New York (HQ); under the bar
+Aureka Biotechnologies	aurekabio.com/careers location filter lists Irvine, Pudong (Shanghai) and San Francisco, but only 1 posting (San Francisco) is shown; under the bar
+Enter	getenter.ai/carreiras lists cities where its hires came from (repatriation section), not offices
+LiveKit	livekit.com/careers: London and New York roles are marked Remote; 1 London (Hybrid) posting; under the bar
+Norm Ai	norm.ai/careers and Ashby board norm: New York City HQ; 1 London and 1 Washington D.C. posting; under the bar
+Mithril	mithril.ai/company: roles in 'Palo Alto / San Francisco Bay Area' (HQ area) only
+Arize AI	arize.com/careers: San Francisco (HQ) and remote roles (Singapore roles are Remote)
+Dream Labs	dreamlabs.ai/careers: all roles San Francisco (HQ), 1 contract role 'San Francisco / Atlanta'

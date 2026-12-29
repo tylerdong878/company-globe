@@ -1,0 +1,22 @@
+name	reason
+Essential AI	careers page https://essential.ai/careers (HTTP 200, 2026-12-27) links jobs.ashbyhq.com/essentialai and lists no roles itself; api.ashbyhq.com posting API answers 404 for 'essentialai', 'Essential AI', 'essential-ai' and 'Essential' on 2026-12-27; no readable count
+SiMa.ai	careers page https://sima.ai/careers/ embeds Jobvite (simaai); jobs.jobvite.com/simaai/jobs redirects to sima.ai/careers/?jobviteiframe=jobs&nl=1, which renders postings by script; no readable count on 2026-12-27
+Contextual AI	careers page https://contextual.ai/careers (HTTP 200, 2026-12-27) has an 'Open roles' heading but no roles or board in its HTML or its 19 script files; no count
+Wrtn Technologies	careers page https://wrtn.io/careers/ (HTTP 200, 2026-12-27) links '채용공고 보러가기' but no board found in HTML or 7 script files; no count
+Ultromics	careers page https://www.ultromics.com/about/careers (HTTP 200, 2026-12-27) invites applicants to 'explore our current job openings' but lists none and no board found in HTML or 24 script files
+Chai AI	careers page https://www.chai-research.com/careers/ (HTTP 200, 2026-12-27) shows 5 'Featured roles' (all Palo Alto); 'featured' may be a subset, so not counted
+Corma	https://www.corma.ai/join (HTTP 200, 2026-12-27) is an open-application form only (standing sign-up, not openings)
+Robovision	careers page https://robovision.ai/about-us/careers (HTTP 200, 2026-12-27) shows department filters but the job list loads by script; no board in HTML or 4 script files
+Instinct	https://instinct.com/careers (HTTP 200, 2026-12-27) returns a 1.7 KB script shell; no roles or board readable
+SolveAI	https://solve.ai/careers (HTTP 200, 2026-12-27) returns a 2 KB script shell; no roles or board readable
+Euclyd	https://careers.euclyd.ai/ (HTTP 200, 2026-12-27) says the careers website is being prepared; no openings listed, no board
+Biorce	about page shows no board; its board host revolutpeople.com bars us (wave 49); no count
+PixVerse	https://pixverse.ai/en/careers (HTTP 200, 2026-12-27): no roles or board in HTML or script files
+Skywork AI	https://skywork.ai/careers (HTTP 200, 2026-12-27) returns a 3.9 KB script shell; no roles or board readable
+Sublime Security	https://sublime.security/about/ (HTTP 200, 2026-12-27): no board or role list found in HTML
+Einride	https://careers.einride.tech timed out (75 s) in the script scan in wave 49 and again on 2026-12-27; not read
+Nvidia	refresh skipped 2026-12-27: careers page https://www.nvidia.com/en-us/about-nvidia/careers/ (HTTP 200) no longer shows the Workday link in its HTML and https://jobs.nvidia.com/careers is robots-disallowed for us; current line's jobs_total 2000 is Workday's cap, not a count
+Groq	refresh skipped 2026-12-27: firm page still links jobs.gem.com board, but api.gem.com/job_board/v0/.../job_posts/ answered HTTP 503 'Application Error'; not contacted again
+11x	refresh skipped 2026-12-27: firm page still links jobs.gem.com board, but api.gem.com/job_board/v0/.../job_posts/ answered HTTP 503 'Application Error'; not contacted again
+Supio	refresh skipped 2026-12-27: firm page still links jobs.gem.com board, but api.gem.com/job_board/v0/.../job_posts/ answered HTTP 503 'Application Error'; not contacted again
+SpaceX Super Intelligence	refresh not written: its greenhouse board 'spacex' is the parent's (SpaceX, 3,635 postings on 2026-12-27); counts stay null

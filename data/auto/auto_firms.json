@@ -206,6 +206,134 @@
    ]
   },
   {
+   "name": "Ahresty",
+   "aliases": [
+    "Ahresty Corporation"
+   ],
+   "native_name": "株式会社アーレスティ",
+   "website": "https://www.ahresty.co.jp/en/",
+   "category": "supplier",
+   "tags": [
+    "powertrain",
+    "public"
+   ],
+   "founded": 1938,
+   "hq_city": "Toyohashi",
+   "hq_country": "Japan",
+   "description": "Japanese maker of aluminium die castings for cars; also makes raised floor systems for offices and clean rooms.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 5190,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Toyohashi",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Head Office and Technical Center, 1-2 Nakabara, Mitsuya-cho, Toyohashi-shi, Aichi 441-3114",
+     "lat": 34.76917,
+     "lng": 137.391528,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tokyo Head Office, Nakano-sakaue Sunbright Twin 5F, 2-46-1 Honcho, Nakano-ku, Tokyo 164-0012",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.ahresty.co.jp/en/company/company_profile/",
+    "https://www.ahresty.co.jp/en/company/global_network/",
+    "https://en.wikipedia.org/wiki/Toyohashi"
+   ],
+   "confidence": "high",
+   "id": "ahresty",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
+   "name": "Aisan Industry",
+   "aliases": [
+    "AISAN INDUSTRY CO., LTD.",
+    "Aisan"
+   ],
+   "native_name": "愛三工業株式会社",
+   "website": "https://www.aisan-ind.co.jp/en/",
+   "category": "supplier",
+   "tags": [
+    "powertrain",
+    "public"
+   ],
+   "founded": 1938,
+   "hq_city": "Ōbu",
+   "hq_country": "Japan",
+   "description": "Japanese maker of automotive parts for carmakers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange",
+   "employees": 11356,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Ōbu",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-1-1 Kyowa-cho, Obu, Aichi 474-8588",
+     "lat": 35.01167,
+     "lng": 136.963667,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Anjo",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Anjo Plant, 100 Kitayama, Higashibata-cho, Anjo, Aichi 444-1213",
+     "lat": 34.9587,
+     "lng": 137.0803,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toyota",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hirose Technical Center, 519-3 Kawaharada, Nishihirose-cho, Toyota, Aichi 470-0309",
+     "lat": 35.0824,
+     "lng": 137.1563,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.aisan-ind.co.jp/en/company/outline.html",
+    "https://www.aisan-ind.co.jp/en/company/location.html",
+    "https://en.wikipedia.org/wiki/Ōbu"
+   ],
+   "confidence": "high",
+   "id": "aisan-industry",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
    "name": "Aisin",
    "aliases": [
     "AISIN CORPORATION",
@@ -399,6 +527,52 @@
    "id": "allison-transmission",
    "segments": [
     "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Aoyama Seisakusho",
+   "aliases": [
+    "Aoyama Seisakusho Co., Ltd."
+   ],
+   "native_name": "株式会社青山製作所",
+   "website": "https://www.asj-fasteners.co.jp/",
+   "category": "supplier",
+   "tags": [
+    "chassis"
+   ],
+   "founded": 1950,
+   "hq_city": "Ōguchi",
+   "hq_country": "Japan",
+   "description": "Japanese maker of automotive fasteners, including bolts, nuts and plastic fastening parts.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 5495,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Ōguchi",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-8 Takahashi, Oguchi-cho, Niwa-gun, Aichi 480-0198",
+     "lat": 35.3325,
+     "lng": 136.907806,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.asj-fasteners.co.jp/company/outline/",
+    "https://www.asj-fasteners.co.jp/company/network/japan/",
+    "https://en.wikipedia.org/wiki/Ōguchi,_Aichi"
+   ],
+   "confidence": "high",
+   "id": "aoyama-seisakusho",
+   "segments": [
+    "m5_auto_cov_4"
    ]
   },
   {
@@ -661,6 +835,62 @@
    "id": "bajaj-auto",
    "segments": [
     "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Bajaj Mobility",
+   "aliases": [
+    "Bajaj Mobility AG",
+    "PIERER Mobility AG",
+    "Pierer Mobility",
+    "KTM",
+    "KTM AG"
+   ],
+   "native_name": "Bajaj Mobility AG",
+   "website": "https://www.bajajmobility.com/en",
+   "category": "automaker",
+   "tags": [
+    "motorcycles",
+    "two_wheelers"
+   ],
+   "founded": null,
+   "hq_city": "Mattighofen",
+   "hq_country": "Austria",
+   "description": "Austrian holding company of motorcycle maker KTM, formerly named Pierer Mobility.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 3782,
+   "founders": [],
+   "products": [
+    "KTM",
+    "Husqvarna",
+    "GASGAS"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Mattighofen",
+     "region": "Upper Austria",
+     "country": "Austria",
+     "country_code": "AT",
+     "address": "Stallhofnerstraße 3, 5230 Mattighofen",
+     "lat": 48.10667,
+     "lng": 13.14944,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/5299008TBI1EUJJSWP89",
+    "https://www.bajajmobility.com/en",
+    "https://www.bajajmobility.com/en/imprint",
+    "https://en.wikipedia.org/wiki/Mattighofen"
+   ],
+   "confidence": "high",
+   "id": "bajaj-mobility",
+   "segments": [
+    "m5_auto_cov_4"
    ]
   },
   {
@@ -1173,13 +1403,135 @@
      "lng": 114.0579,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Hoofddorp",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "BYD Europe B.V., Scorpius 112, 2132 LR Hoofddorp",
+     "lat": 52.3061,
+     "lng": 4.6907,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Los Angeles",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "BYD Motors Inc., 1800 S. Figueroa St., Los Angeles, CA 90015",
+     "lat": 34.035344,
+     "lng": -118.271339,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Campinas",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "BYD Brazil, Avenida Antonio Buscato 230, Terminal Intermodal de Cargas, Campinas, SP 13060-119",
+     "lat": -22.90583,
+     "lng": -47.06083,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Yokohama",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "BYD Japan Co., Ltd., Portside Dia Bldg. 5F, 10-35 Sakae-cho, Kanagawa-ku, Yokohama 221-0052",
+     "lat": 35.4442,
+     "lng": 139.6381,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": "Seoul",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "BYD Korea Company Ltd., 8th Floor, 366 Hangang-daero, Yongsan-gu, Seoul 04323",
+     "lat": 37.56,
+     "lng": 126.99,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sriperumbudur",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": "BYD India Pvt. Ltd., D2 & D8 SIPCOT Industrial Park, Irungattukottai, Sriperumbudur, Kancheepuram 602105",
+     "lat": 12.96667,
+     "lng": 79.945,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Subang Jaya",
+     "region": "Selangor",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "BYD Malaysia Sdn. Bhd., Level 31, Sunway Square Corporate Tower 2, Jalan Lagoon Selatan, 47500 Subang Jaya",
+     "lat": 3.06444,
+     "lng": 101.59361,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santiago",
+     "region": "Santiago Metropolitan",
+     "country": "Chile",
+     "country_code": "CL",
+     "address": "BYD Chile SpA, Room 701, Bucarest 150, Santiago 7510018",
+     "lat": -33.4375,
+     "lng": -70.65,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bogotá",
+     "region": "Bogotá",
+     "country": "Colombia",
+     "country_code": "CO",
+     "address": "BYD Motor Colombia, Autopista Norte 123-87, Bogotá",
+     "lat": 4.7111,
+     "lng": -74.0722,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lima",
+     "region": "Lima",
+     "country": "Peru",
+     "country_code": "PE",
+     "address": "BYD Motors Peru S.A.C., Bloom Tower, Av. Javier Prado Oeste 2506, Of. 901, Lima",
+     "lat": -12.06,
+     "lng": -77.0375,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Quito",
+     "region": "Pichincha",
+     "country": "Ecuador",
+     "country_code": "EC",
+     "address": "BYD E-Motors Ecuador S.A., Torre Londres, Of. 601, Av. República de El Salvador y Naciones Unidas, Quito",
+     "lat": -0.22,
+     "lng": -78.5125,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/5299005557VL7ULJ7A69",
     "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
     "https://en.wikipedia.org/wiki/BYD_Company",
-    "https://www.bydglobal.com/en/"
+    "https://www.bydglobal.com/en/",
+    "https://www.bydglobal.com/cn/contact"
    ],
    "confidence": "high",
    "id": "byd",
@@ -1273,13 +1625,58 @@
      "lng": 0.49,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Oak Brook",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "CNH Industrial America LLC (North America), 711 Jorie Blvd., Oak Brook, IL 60523",
+     "lat": 41.846885,
+     "lng": -87.938847,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Turin",
+     "region": "Piedmont",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "CNH Industrial Italia S.p.A. (Europe), Lungo Stura Lazio 19, 10156 Turin",
+     "lat": 45.0792,
+     "lng": 7.6761,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lugano",
+     "region": "Ticino",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "CNHI International S.A. (Asia Pacific), Riva Paradiso 14, 6900 Lugano",
+     "lat": 46.0037,
+     "lng": 8.9511,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Curitiba",
+     "region": "Paraná",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "CNH Industrial Latin America Ltda. (South America), Avenida Juscelino Kubitscheck de Oliveira 11825, Cidade Industrial de Curitiba, PR 81170-901",
+     "lat": -25.42972,
+     "lng": -49.27111,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300WGC2HZ5J67V817",
     "https://www.cnh.com/Our-Company",
     "https://companiesmarketcap.com/cnh-industrial/marketcap/",
-    "https://en.wikipedia.org/wiki/CNH_Industrial"
+    "https://en.wikipedia.org/wiki/CNH_Industrial",
+    "https://www.cnh.com/Contact"
    ],
    "confidence": "high",
    "id": "cnh",
@@ -1332,6 +1729,276 @@
    "id": "continental",
    "segments": [
     "m1_auto_cov_1"
+   ]
+  },
+  {
+   "name": "Daido Metal",
+   "aliases": [
+    "Daido Metal Co., Ltd."
+   ],
+   "native_name": "大同メタル工業株式会社",
+   "website": "https://www.daidometal.com",
+   "category": "supplier",
+   "tags": [
+    "powertrain",
+    "public"
+   ],
+   "founded": 1939,
+   "hq_city": "Nagoya",
+   "hq_country": "Japan",
+   "description": "Japanese maker of bearings for automobile engines, other vehicle parts and industrial machinery.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange and Nagoya Stock Exchange",
+   "employees": 7267,
+   "founders": [],
+   "products": [
+    "Automobile Engine Bearings"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Nagoya-Hirokoji Bldg. 13F, 2-3-1 Sakae, Naka-ku, Nagoya 460-0008",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tokyo Headquarters, Tennoz Central Tower 17F, 2-2-24 Higashi Shinagawa, Shinagawa-ku, Tokyo 140-0002",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hamamatsu",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hamamatsu Sales Office, Central Plaza 21 4F, 3-7-10 Chuo, Chuo-ku, Hamamatsu, Shizuoka 430-0929",
+     "lat": 34.7108,
+     "lng": 137.7275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gujō",
+     "region": "Gifu",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Gifu Plant, 135 Ohara, Minami, Gujo, Gifu 501-4107",
+     "lat": 35.748556,
+     "lng": 136.964333,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.daidometal.com",
+    "https://www.daidometal.com/company/history/",
+    "https://en.wikipedia.org/wiki/Gujō"
+   ],
+   "confidence": "high",
+   "id": "daido-metal",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
+   "name": "Daihatsu",
+   "aliases": [
+    "DAIHATSU MOTOR CO., LTD.",
+    "Daihatsu Motor"
+   ],
+   "native_name": "ダイハツ工業株式会社",
+   "website": "https://www.daihatsu.com",
+   "category": "automaker",
+   "tags": [
+    "passenger_cars",
+    "division"
+   ],
+   "founded": 1907,
+   "hq_city": "Ikeda",
+   "hq_country": "Japan",
+   "description": "Japanese maker of compact passenger and commercial vehicles; part of the Toyota group.",
+   "parent": "Toyota",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 13009,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Ikeda",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-1 Daihatsu-cho, Ikeda-shi, Osaka 563-0044",
+     "lat": 34.8217,
+     "lng": 135.4286,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Kawanishi",
+     "region": "Hyogo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tada Engineer Center, 3-21-2 Yato, Kawanishi, Hyogo 666-0131",
+     "lat": 34.833,
+     "lng": 135.417,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kurume",
+     "region": "Fukuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Daihatsu Group Kyushu Development Center, 1-2 Yoshimoto, Tanushimaru-machi, Kurume-shi, Fukuoka 839-1206",
+     "lat": 33.31917,
+     "lng": 130.50833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tokyo Office, 2-2-10 Nihonbashihoncho, Chuo-ku, Tokyo 103-0023",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ryūō",
+     "region": "Shiga",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shiga (Ryuo) Plant, 2910 Ooaza Yamanoue, Ryuo-cho, Gamo-gun, Shiga 520-2593",
+     "lat": 35.067,
+     "lng": 136.117,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ōyamazaki",
+     "region": "Kyoto",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kyoto (Oyamazaki) Plant, 1 Koaza Kitahosoike, Aza Shimoueno, Oyamazaki-cho, Otokuni-gun, Kyoto 618-0081",
+     "lat": 34.90278,
+     "lng": 135.68833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nakatsu",
+     "region": "Oita",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Daihatsu Motor Kyushu Oita (Nakatsu) Plant, 1 Ooaza-Showashinden, Nakatsu-shi, Oita 879-0107",
+     "lat": 33.59833,
+     "lng": 131.18833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Itami",
+     "region": "Hyogo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kitaitami Office, 9-37-2 Kitaitami, Itami-shi, Hyogo 664-0831",
+     "lat": 34.783,
+     "lng": 135.4,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.daihatsu.com/company/company_profile.html",
+    "https://www.daihatsu.com/company/access/index.html",
+    "https://en.wikipedia.org/wiki/Kawanishi,_Hyōgo",
+    "https://en.wikipedia.org/wiki/Kurume",
+    "https://en.wikipedia.org/wiki/Ryūō,_Shiga",
+    "https://en.wikipedia.org/wiki/Ōyamazaki,_Kyoto",
+    "https://en.wikipedia.org/wiki/Itami,_Hyōgo"
+   ],
+   "confidence": "high",
+   "id": "daihatsu",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
+   "name": "DaikyoNishikawa",
+   "aliases": [
+    "DaikyoNishikawa Corporation",
+    "DNC"
+   ],
+   "native_name": "ダイキョーニシカワ株式会社",
+   "website": "https://www.daikyonishikawa.co.jp/en/",
+   "category": "supplier",
+   "tags": [
+    "interior",
+    "public"
+   ],
+   "founded": 2007,
+   "hq_city": "Higashihiroshima",
+   "hq_country": "Japan",
+   "description": "Japanese maker of plastic parts for cars, including outer body panels, and of plastic products for housing.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 5712,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Higashihiroshima",
+     "region": "Hiroshima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Headquarters/Honsha Plant, 5-1 Jike-sangyodanchi, Higashihiroshima-shi, Hiroshima 739-0049",
+     "lat": 34.42639,
+     "lng": 132.74333,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Hiroshima",
+     "region": "Hiroshima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kabe Plant, 2-25-31 Kabe-minami, Asakita-ku, Hiroshima 731-0223",
+     "lat": 34.3914,
+     "lng": 132.4519,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.daikyonishikawa.co.jp/en/company/about-us/",
+    "https://www.daikyonishikawa.co.jp/en/company/our-office.html",
+    "https://en.wikipedia.org/wiki/Higashihiroshima"
+   ],
+   "confidence": "high",
+   "id": "daikyonishikawa",
+   "segments": [
+    "m5_auto_cov_4"
    ]
   },
   {
@@ -1483,6 +2150,81 @@
    "id": "dongfeng-motor-corporation",
    "segments": [
     "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Eberspächer",
+   "aliases": [
+    "Eberspächer Group",
+    "Eberspächer Gruppe GmbH & Co. KG",
+    "Eberspaecher"
+   ],
+   "native_name": "Eberspächer Gruppe GmbH & Co. KG",
+   "website": "https://www.eberspaecher.com/en",
+   "category": "supplier",
+   "tags": [
+    "thermal",
+    "electronics"
+   ],
+   "founded": 1865,
+   "hq_city": "Esslingen am Neckar",
+   "hq_country": "Germany",
+   "description": "German family-owned supplier of exhaust technology, automotive controls and thermal-management systems for vehicles.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 10374,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Esslingen am Neckar",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Eberspächerstraße 24, 73730 Esslingen am Neckar",
+     "lat": 48.733,
+     "lng": 9.317,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Renningen",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Fritz-Müller-Straße 107, 71272 Renningen",
+     "lat": 48.76611,
+     "lng": 8.93472,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Wilsdruff",
+     "region": "Saxony",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "01723 Wilsdruff",
+     "lat": 51.05222,
+     "lng": 13.53833,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/529900TPI9K2ZCWZOW03",
+    "https://www.eberspaecher.com/en/company/facts-and-figures",
+    "https://www.eberspaecher.com/en/company/history",
+    "https://www.eberspaecher.com/en/worldwide",
+    "https://en.wikipedia.org/wiki/Esslingen_am_Neckar",
+    "https://en.wikipedia.org/wiki/Renningen",
+    "https://en.wikipedia.org/wiki/Wilsdruff"
+   ],
+   "confidence": "high",
+   "id": "eberspacher",
+   "segments": [
+    "m5_auto_cov_4"
    ]
   },
   {
@@ -1770,6 +2512,146 @@
    ]
   },
   {
+   "name": "GS Yuasa",
+   "aliases": [
+    "GS Yuasa Corporation",
+    "GS Yuasa International"
+   ],
+   "native_name": "株式会社ジーエス・ユアサ コーポレーション",
+   "website": "https://www.gs-yuasa.com/en/",
+   "category": "battery",
+   "tags": [
+    "energy_storage",
+    "public"
+   ],
+   "founded": 2004,
+   "hq_city": "Kyoto",
+   "hq_country": "Japan",
+   "description": "Japanese maker of automotive and motorcycle batteries, industrial batteries, power-supply systems and lithium-ion batteries for vehicles.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (6674)",
+   "employees": 12562,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Kyoto",
+     "region": "Kyoto",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1 Inobanba-cho, Nishinosho, Kisshoin, Minami-ku, Kyoto 601-8520",
+     "lat": 35.0116,
+     "lng": 135.7681,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tokyo Office, 1-7-13 Shiba-koen, Minato-ku, Tokyo 105-0011",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Chubu Office, 4-2-29 Sakae, Naka-ku, Nagoya 460-0008",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Osaka",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kansai Office, 2-2-2 Dojima, Kita-ku, Osaka 530-0003",
+     "lat": 34.6939,
+     "lng": 135.5022,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Fukuoka",
+     "region": "Fukuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kyushu Office, 2-12-1 Tenjin, Chuo-ku, Fukuoka 810-0001",
+     "lat": 33.59,
+     "lng": 130.4017,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rittō",
+     "region": "Shiga",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Ritto Plant, 780-1 Hachiya, Ritto-shi, Shiga 520-3021",
+     "lat": 35.017,
+     "lng": 136.0,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Fukuchiyama",
+     "region": "Kyoto",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Osadano Plant, 1-37 Osadanocho, Fukuchiyama-shi, Kyoto 620-0853",
+     "lat": 35.3,
+     "lng": 135.133,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Isesaki",
+     "region": "Gunma",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Gunma Plant, 671 Sakaikamiyajima, Isesaki-shi, Gunma 370-0111",
+     "lat": 36.311361,
+     "lng": 139.196806,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kawagoe",
+     "region": "Saitama",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kawagoe Plant, 677 Shimoakasaka-Ohnohara, Kawagoe, Saitama 350-1155",
+     "lat": 35.925139,
+     "lng": 139.485778,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.gs-yuasa.com/en/company/profile.php",
+    "https://www.gs-yuasa.com/en/company/establishment.php",
+    "https://ir.gs-yuasa.com/en/ir/library/annualreport/main/011/teaserItems1/013/link/GS_Yuasa_Report_2026e_A4.pdf",
+    "https://en.wikipedia.org/wiki/Rittō,_Shiga",
+    "https://en.wikipedia.org/wiki/Fukuchiyama",
+    "https://en.wikipedia.org/wiki/Isesaki,_Gunma",
+    "https://en.wikipedia.org/wiki/Kawagoe,_Saitama"
+   ],
+   "confidence": "high",
+   "id": "gs-yuasa",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
    "name": "Hankook Tire & Technology",
    "aliases": [
     "Hankook Tire",
@@ -1904,6 +2786,57 @@
    ]
   },
   {
+   "name": "Hino Motors",
+   "aliases": [
+    "Hino",
+    "Hino Motors, Ltd."
+   ],
+   "native_name": "日野自動車株式会社",
+   "website": "https://www.hino-global.com",
+   "category": "truck_offhighway",
+   "tags": [
+    "trucks",
+    "buses",
+    "military_vehicles",
+    "division"
+   ],
+   "founded": null,
+   "hq_city": "Hino",
+   "hq_country": "Japan",
+   "description": "Japanese maker of trucks and buses; part of the ARCHION group.",
+   "parent": "ARCHION",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 33608,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Hino",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Head Office, 3-1-1 Hinodai, Hino-shi, Tokyo 191-8660",
+     "lat": 35.671278,
+     "lng": 139.395139,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.hino-global.com/corp/about_us/network/japan.html",
+    "https://www.hino-global.com/corp/for_investors/pdf/integrated_report/integrated_report_2025_en.pdf",
+    "https://companiesmarketcap.com/hino-motors/marketcap/",
+    "https://en.wikipedia.org/wiki/Hino,_Tokyo"
+   ],
+   "confidence": "medium",
+   "id": "hino-motors",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
    "name": "Honda",
    "aliases": [
     "Honda Motor Co., Ltd.",
@@ -1926,7 +2859,7 @@
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (7267) and New York Stock Exchange (HMC)",
-   "employees": null,
+   "employees": 195109,
    "founders": [
     "Soichiro Honda"
    ],
@@ -1943,13 +2876,534 @@
      "lng": 139.6503,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Wako",
+     "region": "Saitama",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Honda Motor Co., Ltd. Wako Building, 8-1 Honcho, Wako-shi, Saitama",
+     "lat": 35.781222,
+     "lng": 139.605694,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Torrance",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "American Honda Motor Co., Inc. (regional headquarters)",
+     "lat": 33.83045,
+     "lng": -118.35662,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bracknell",
+     "region": "Berkshire",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Honda Motor Europe Ltd., Cain Road, Bracknell RG12 1HL",
+     "lat": 51.416,
+     "lng": -0.749,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Honda Motor (China) Investment Co., Ltd., Room 301, Beijing Fortune Building, 5 Dongsanhuan Beilu, Chaoyang District, Beijing 100004",
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bangkok",
+     "region": "Bangkok",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "Asian Honda Motor Co., Ltd., 14 Sarasin Building, Surasak Road, Silom, Bangrak, Bangkok 10500",
+     "lat": 13.7525,
+     "lng": 100.4942,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "São Paulo",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Honda South America Ltda., Rua Dr. José Áureo Bustamante 377, Santo Amaro, São Paulo, SP 04710-090",
+     "lat": -23.55,
+     "lng": -46.633,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Honda Africa and the Middle East Representative Office, Plot No. S10703, Jebel Ali Free Zone South, Dubai",
+     "lat": 25.0743,
+     "lng": 55.1886,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Offenbach am Main",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Honda R&D Europe (Deutschland) GmbH and Honda Research Institute Europe GmbH",
+     "lat": 50.10466,
+     "lng": 8.76132,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Reading",
+     "region": "Berkshire",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Honda R&D Europe (U.K.) Ltd.",
+     "lat": 51.4542,
+     "lng": -0.9731,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rome",
+     "region": "Lazio",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Honda R&D Europe (Italia) S.r.l.",
+     "lat": 41.89333,
+     "lng": 12.48278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Honda Motorcycle R&D China Co., Ltd.",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Guangzhou",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Honda Motor (China) Technology Co., Ltd.",
+     "lat": 23.13,
+     "lng": 113.26,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jakarta",
+     "region": "Jakarta",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "PT. Honda R&D Indonesia and PT. Honda Power Products Production",
+     "lat": -6.18,
+     "lng": 106.83,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ayutthaya",
+     "region": "Phra Nakhon Si Ayutthaya",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "Honda Engineering Asian Co., Ltd.",
+     "lat": 14.34778,
+     "lng": 100.56056,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mountain View",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Drivemode, Inc.",
+     "lat": 37.38611,
+     "lng": -122.08389,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Yorii",
+     "region": "Saitama",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Saitama Factory Automobile Plant, Yorii-machi, Osato-gun, Saitama",
+     "lat": 36.11833,
+     "lng": 139.192972,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ogawa",
+     "region": "Saitama",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Saitama Factory Engine Plant, Ogawa-machi, Hiki-gun, Saitama",
+     "lat": 36.05667,
+     "lng": 139.261833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Suzuka",
+     "region": "Mie",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Suzuka Factory, Suzuka-shi, Mie",
+     "lat": 34.881972,
+     "lng": 136.58417,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Yokkaichi",
+     "region": "Mie",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Honda Auto Body Co., Ltd., Yokkaichi-shi, Mie",
+     "lat": 34.965,
+     "lng": 136.6244,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ozu",
+     "region": "Kumamoto",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kumamoto Factory, Ozu-machi, Kikuchi-gun, Kumamoto",
+     "lat": 32.87889,
+     "lng": 130.86833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hamamatsu",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hamamatsu Factory, Hamamatsu-shi, Shizuoka",
+     "lat": 34.7108,
+     "lng": 137.7275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Marysville",
+     "region": "Ohio",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Honda Development and Manufacturing of America, LLC, Marysville Auto Plant",
+     "lat": 40.24222,
+     "lng": -83.37361,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "East Liberty",
+     "region": "Ohio",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Honda Development and Manufacturing of America, LLC, East Liberty Auto Plant",
+     "lat": 40.33389,
+     "lng": -83.585,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Anna",
+     "region": "Ohio",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Honda Development and Manufacturing of America, LLC, Anna Engine Plant",
+     "lat": 40.395,
+     "lng": -84.17528,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Timmonsville",
+     "region": "South Carolina",
+     "country": "United States",
+     "country_code": "US",
+     "address": "American Honda Motor Co., Inc., ATV and engine plant",
+     "lat": 34.13,
+     "lng": -79.93944,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Swepsonville",
+     "region": "North Carolina",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Honda North Carolina Manufacturing",
+     "lat": 36.02861,
+     "lng": -79.355,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Markham",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Honda Canada Inc., head office",
+     "lat": 43.8767,
+     "lng": -79.2633,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Alliston",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Honda Canada Inc., Alliston factory",
+     "lat": 44.15,
+     "lng": -79.86333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "El Salto",
+     "region": "Jalisco",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Honda de México S.A. de C.V.",
+     "lat": 20.51605,
+     "lng": -103.17835,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Celaya",
+     "region": "Guanajuato",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Honda de México S.A. de C.V., Celaya Auto Plant",
+     "lat": 20.52306,
+     "lng": -100.81389,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Itirapina",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Honda Automóveis do Brasil Ltda.",
+     "lat": -22.25278,
+     "lng": -47.82278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Manaus",
+     "region": "Amazonas",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Moto Honda da Amazônia Ltda.",
+     "lat": -3.1189,
+     "lng": -60.0217,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Buenos Aires",
+     "region": "Buenos Aires",
+     "country": "Argentina",
+     "country_code": "AR",
+     "address": "Honda Motor de Argentina S.A.",
+     "lat": -34.6039,
+     "lng": -58.3814,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Iquitos",
+     "region": "Loreto",
+     "country": "Peru",
+     "country_code": "PE",
+     "address": "Honda Selva del Perú S.A.",
+     "lat": -3.75,
+     "lng": -73.25,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ormes",
+     "region": "Centre-Val de Loire",
+     "country": "France",
+     "country_code": "FR",
+     "address": "Honda France Manufacturing S.A.S.",
+     "lat": 47.9417,
+     "lng": 1.8217,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Atessa",
+     "region": "Abruzzo",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Honda Italia Industriale S.p.A.",
+     "lat": 42.067,
+     "lng": 14.45,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Barcelona",
+     "region": "Catalonia",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Montesa Honda, S.A.U.",
+     "lat": 41.3828,
+     "lng": 2.1769,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Istanbul",
+     "region": "Istanbul",
+     "country": "Turkey",
+     "country_code": "TR",
+     "address": "Honda Türkiye A.Ş., head office, Maltepe, Istanbul",
+     "lat": 41.1076,
+     "lng": 28.9884,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Aliağa",
+     "region": "İzmir",
+     "country": "Turkey",
+     "country_code": "TR",
+     "address": "Honda Türkiye A.Ş., motorcycle plant",
+     "lat": 38.80083,
+     "lng": 26.97278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nairobi",
+     "region": "Nairobi",
+     "country": "Kenya",
+     "country_code": "KE",
+     "address": "Honda Motorcycle Kenya Limited, Building No. 92, Enterprise Road, Nairobi",
+     "lat": -1.2864,
+     "lng": 36.8172,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ota",
+     "region": "Ogun",
+     "country": "Nigeria",
+     "country_code": "NG",
+     "address": "Honda Manufacturing (Nigeria) Ltd.",
+     "lat": 6.683,
+     "lng": 3.233,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chongqing",
+     "region": "Chongqing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Honda Power Products (China) Co., Ltd.",
+     "lat": 29.5637,
+     "lng": 106.5504,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Foshan",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Honda Auto Parts Manufacturing Co., Ltd.",
+     "lat": 23.0214,
+     "lng": 113.1216,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Prachinburi",
+     "region": "Prachinburi",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "Honda Automobile (Thailand) Co., Ltd., Prachinburi Plant",
+     "lat": 14.05667,
+     "lng": 101.37389,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Manesar",
+     "region": "Haryana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Honda Motorcycle and Scooter India Pvt. Ltd., No. 1 plant",
+     "lat": 28.3553,
+     "lng": 76.9327,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Greater Noida",
+     "region": "Uttar Pradesh",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Honda India Power Products Ltd.",
+     "lat": 28.47,
+     "lng": 77.51,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Malacca",
+     "region": "Malacca",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Honda Malaysia Sdn Bhd",
+     "lat": 2.19444,
+     "lng": 102.24861,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300P7ZYCQJ36CCS16",
     "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
     "https://en.wikipedia.org/wiki/Honda",
-    "https://global.honda/en/"
+    "https://global.honda/en/",
+    "https://global.honda/en/about/group/office/index.html",
+    "https://global.honda/en/about/group/RandD/index.html",
+    "https://global.honda/en/about/group/manufacturing-facilities/index.html",
+    "https://global.honda/en/about/assets/overview/pdf/2026_CorporateProfile_E.pdf"
    ],
    "confidence": "high",
    "id": "honda",
@@ -2009,6 +3463,166 @@
    "id": "hyundai-motor-company",
    "segments": [
     "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Hyundai Transys",
+   "aliases": [
+    "HYUNDAI TRANSYS"
+   ],
+   "native_name": "현대트랜시스 주식회사",
+   "website": "https://www.hyundai-transys.com/en/main.do",
+   "category": "supplier",
+   "tags": [
+    "powertrain",
+    "seating",
+    "division"
+   ],
+   "founded": 1994,
+   "hq_city": "Seosan",
+   "hq_country": "South Korea",
+   "description": "South Korean maker of automotive powertrains, including transmissions, axles and electric drive systems, and of vehicle seats.",
+   "parent": "Hyundai Motor Company",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 11185,
+   "founders": [],
+   "products": [
+    "Hybrid Drive System",
+    "Electric Drive System",
+    "Complete Seat"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Seosan",
+     "region": "South Chungcheong",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "105 Sindang 1-ro, Seongyeon-myeon, Seosan 31930",
+     "lat": 36.78167,
+     "lng": 126.45222,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/984500C7KB00ED409C48",
+    "https://www.hyundai-transys.com/en/company/information/overview.do",
+    "https://www.hyundai-transys.com/en/main.do",
+    "https://en.wikipedia.org/wiki/Seosan"
+   ],
+   "confidence": "high",
+   "id": "hyundai-transys",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
+   "name": "Ichikoh Industries",
+   "aliases": [
+    "ICHIKOH INDUSTRIES, LTD.",
+    "Ichikoh"
+   ],
+   "native_name": "市光工業株式会社",
+   "website": "https://www.ichikoh.com/en/",
+   "category": "supplier",
+   "tags": [
+    "lighting",
+    "public"
+   ],
+   "founded": 1903,
+   "hq_city": "Isehara",
+   "hq_country": "Japan",
+   "description": "Japanese maker of lamps and other automotive parts; part of the Valeo group.",
+   "parent": "Valeo",
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange",
+   "employees": 3800,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Isehara",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "80 Itado, Isehara-shi, Kanagawa 259-1192",
+     "lat": 35.383,
+     "lng": 139.3,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.ichikoh.com/en/company",
+    "https://en.wikipedia.org/wiki/Isehara,_Kanagawa"
+   ],
+   "confidence": "high",
+   "id": "ichikoh-industries",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
+   "name": "Iseki",
+   "aliases": [
+    "ISEKI & CO., LTD."
+   ],
+   "native_name": "井関農機株式会社",
+   "website": "https://www.iseki.co.jp/global/english/",
+   "category": "truck_offhighway",
+   "tags": [
+    "agriculture"
+   ],
+   "founded": 1926,
+   "hq_city": "Matsuyama",
+   "hq_country": "Japan",
+   "description": "Japanese maker of farm machinery, including tractors, rice transplanters and combine harvesters.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 5292,
+   "founders": [],
+   "products": [
+    "Tractor",
+    "Rice Transplanter",
+    "Combine Harvester",
+    "Mower"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Matsuyama",
+     "region": "Ehime",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "700 Umaki-cho, Matsuyama-shi, Ehime 799-2692",
+     "lat": 33.833333,
+     "lng": 132.766667,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tokyo Headquarters, 5-3-14 Nishi-Nippori, Arakawa-ku, Tokyo 116-8541",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.iseki.co.jp/global/english/company/profile/"
+   ],
+   "confidence": "high",
+   "id": "iseki",
+   "segments": [
+    "m5_auto_cov_4"
    ]
   },
   {
@@ -2088,6 +3702,122 @@
    ]
   },
   {
+   "name": "JATCO",
+   "aliases": [
+    "JATCO Ltd",
+    "Jatco"
+   ],
+   "native_name": "ジヤトコ株式会社",
+   "website": "https://www.jatco.co.jp/english/",
+   "category": "supplier",
+   "tags": [
+    "powertrain",
+    "division"
+   ],
+   "founded": 1999,
+   "hq_city": "Fuji",
+   "hq_country": "Japan",
+   "description": "Japanese maker of automatic and continuously variable transmissions and electrified powertrains for cars.",
+   "parent": "Nissan",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 10500,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Fuji",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "700-1 Imaizumi, Fuji City, Shizuoka 417-8585",
+     "lat": 35.161333,
+     "lng": 138.676278,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Yokohama",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shin-Yokohama Office, Attend on Tower 14F, 2-8-12 Shin-Yokohama, Kohoku-ku, Yokohama, Kanagawa 222-0033",
+     "lat": 35.4442,
+     "lng": 139.6381,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Atsugi",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Atsugi R&D Center, 560-2 Okatsukoku, Atsugi City, Kanagawa 243-0126",
+     "lat": 35.43333,
+     "lng": 139.36667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Okazaki",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Okazaki R&D Center, 1 Nakashinkiri, Hashime-cho, Okazaki City, Aichi 444-8501",
+     "lat": 34.9543,
+     "lng": 137.1744,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Zama",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Zama R&D Center, 10-1 Hironodai 2-chome, Zama City, Kanagawa 252-0012",
+     "lat": 35.483,
+     "lng": 139.4,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kyoto",
+     "region": "Kyoto",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kyoto Area, 1 Araki-cho, Uzumasa, Ukyo-ku, Kyoto 616-8501",
+     "lat": 35.0116,
+     "lng": 135.7681,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kakegawa",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kakegawa Area, 16 Tanyo, Kakegawa City, Shizuoka 436-0082",
+     "lat": 34.768694,
+     "lng": 137.998417,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.jatco.co.jp/english/company/profile.html",
+    "https://www.jatco.co.jp/english/company/office/",
+    "https://en.wikipedia.org/wiki/Fuji,_Shizuoka",
+    "https://en.wikipedia.org/wiki/Atsugi",
+    "https://en.wikipedia.org/wiki/Zama,_Kanagawa"
+   ],
+   "confidence": "high",
+   "id": "jatco",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
    "name": "JTEKT",
    "aliases": [
     "JTEKT Corporation"
@@ -2143,6 +3873,99 @@
    "id": "jtekt",
    "segments": [
     "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Kasai Kogyo",
+   "aliases": [
+    "KASAI KOGYO CO., LTD.",
+    "Kasai"
+   ],
+   "native_name": "河西工業株式会社",
+   "website": "https://www.kasai.co.jp/en/",
+   "category": "supplier",
+   "tags": [
+    "interior",
+    "public"
+   ],
+   "founded": 1946,
+   "hq_city": "Samukawa",
+   "hq_country": "Japan",
+   "description": "Japanese maker of car interior and exterior parts, including door and cabin trim, luggage trim and noise insulation parts.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 7358,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Samukawa",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "3316 Miyayama, Samukawa-machi, Koza-gun, Kanagawa 253-0106",
+     "lat": 35.3767,
+     "lng": 139.3847,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.kasai.co.jp/en/company/outline/"
+   ],
+   "confidence": "high",
+   "id": "kasai-kogyo",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
+   "name": "Kawasaki Motors",
+   "aliases": [
+    "Kawasaki Motors, Ltd."
+   ],
+   "native_name": "カワサキモータース株式会社",
+   "website": "https://www.global-kawasaki-motors.com/en/",
+   "category": "automaker",
+   "tags": [
+    "motorcycles",
+    "two_wheelers",
+    "division"
+   ],
+   "founded": 2021,
+   "hq_city": "Akashi",
+   "hq_country": "Japan",
+   "description": "Japanese maker of motorcycles, off-road four-wheelers, personal watercraft and general-purpose engines, split from Kawasaki Heavy Industries in 2021.",
+   "parent": "Kawasaki Heavy Industries",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 11329,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Akashi",
+     "region": "Hyogo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-1 Kawasaki-cho, Akashi-shi, Hyogo 673-8666",
+     "lat": 34.65,
+     "lng": 135.0,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.global-kawasaki-motors.com/en/company/",
+    "https://en.wikipedia.org/wiki/Akashi,_Hyōgo"
+   ],
+   "confidence": "high",
+   "id": "kawasaki-motors",
+   "segments": [
+    "m5_auto_cov_4"
    ]
   },
   {
@@ -2231,11 +4054,248 @@
      "lng": 139.6503,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Farmington Hills",
+     "region": "Michigan",
+     "country": "United States",
+     "country_code": "US",
+     "address": "North American Lighting, Inc. Technical Center, 36600 Corporate Drive, Farmington Hills, MI 48331",
+     "lat": 42.495125,
+     "lng": -83.411534,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "North American Lighting, Inc. Head Office, 2275 South Main Street, Paris, IL 61944",
+     "lat": 39.625,
+     "lng": -87.69167,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Flora",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "North American Lighting, Inc. Flora Plant, 20 Industrial Park, Flora, IL 62839",
+     "lat": 38.670467,
+     "lng": -88.460204,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Salem",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "North American Lighting, Inc. Salem Plant, 1875 West Main Street, Salem, IL 62881",
+     "lat": 38.622556,
+     "lng": -88.985744,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Muscle Shoals",
+     "region": "Alabama",
+     "country": "United States",
+     "country_code": "US",
+     "address": "North American Lighting, Inc. Alabama Plant, 100 Counts Drive, Muscle Shoals, AL 35661",
+     "lat": 34.75833,
+     "lng": -87.63611,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Elberfeld",
+     "region": "Indiana",
+     "country": "United States",
+     "country_code": "US",
+     "address": "North American Lighting, Inc. Indiana Tooling Plant, 11833 Industrial Park Drive, Elberfeld, IN 47613",
+     "lat": 38.178882,
+     "lng": -87.463362,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "San Luis Potosí",
+     "region": "San Luis Potosí",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "North American Lighting Mexico, S.A. de C.V., Av. Santiago Poniente 109, Ciudad Satélite, Villa de Pozos, San Luis Potosí 78423",
+     "lat": 22.15111,
+     "lng": -100.97611,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sorocaba",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "NAL do Brasil Indústria e Comércio de Componentes de Iluminação Ltda., Av. Comendador Camillo Júlio 500, Jardim Ibiti do Paço, Sorocaba, SP 18086-000",
+     "lat": -23.501667,
+     "lng": -47.458056,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Žatec",
+     "region": "Ústí nad Labem",
+     "country": "Czech Republic",
+     "country_code": "CZ",
+     "address": "Koito Czech s.r.o., Na Astře 3001, 438 01 Žatec",
+     "lat": 50.33,
+     "lng": 13.54444,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Guangzhou",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Guangzhou Koito Automotive Lamp Co., Ltd., No. B01, Transnational Industry Park, Yuexi Village, Shilou Town, Panyu District, Guangzhou 511447",
+     "lat": 23.13,
+     "lng": 113.26,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Xiaogan",
+     "region": "Hubei",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Hubei Koito Automotive Lamp Co., Ltd., No. 1 Wenchang Road, Xiaogan National Hi-Tech Development Zone, Xiaogan 432100",
+     "lat": 30.918,
+     "lng": 113.957,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bang Sao Thong",
+     "region": "Samut Prakan",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "Thai Koito Company Limited, 370 Moo 17, Bang Sao Thong, Samut Prakan 10570",
+     "lat": 13.595,
+     "lng": 100.83056,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Karawang",
+     "region": "West Java",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "PT. Indonesia Koito, Kawasan Industri Indotaisei Sektor 1A Blok P-3, Kalihurip-Cikampek, Karawang 41373",
+     "lat": -6.302,
+     "lng": 107.3046,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": "India Japan Lighting Private Limited, No. 1 Puduchatram, via Thirumazhisai, Tiruvallur High Road, Chennai 600124",
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bawal",
+     "region": "Haryana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "India Japan Lighting Private Limited, Bawal Plant, Plot No. 22 to 35, Sector 6, HSIIDC Growth Centre, Bawal 123501",
+     "lat": 28.08,
+     "lng": 76.58,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sanand",
+     "region": "Gujarat",
+     "country": "India",
+     "country_code": "IN",
+     "address": "India Japan Lighting Private Limited, Gujarat Plant, Plot No. SM-9/4, Sanand-II Industrial Estate, Sanand 382110",
+     "lat": 22.98,
+     "lng": 72.38,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seremban",
+     "region": "Negeri Sembilan",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Koito Malaysia Sdn. Bhd., PT 12630 Jalan Techvalley 4/2, Sendayan Techvalley, Bandar Sri Sendayan, 71950 Seremban",
+     "lat": 2.7222,
+     "lng": 101.9417,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Saga",
+     "region": "Saga",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Koito Kyushu Limited, 1580-6 Oaza Kamiizumi, Kuboizumi-machi, Saga City, Saga",
+     "lat": 33.26361,
+     "lng": 130.30083,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shizuoka",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shizuokadenso Co., Ltd., 632 Nagasaki, Shimizu-ku, Shizuoka City, Shizuoka",
+     "lat": 34.97556,
+     "lng": 138.38278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hamamatsu",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Aoitec Co., Ltd., 162-1 Higashimikata-cho, Chuo-ku, Hamamatsu City, Shizuoka",
+     "lat": 34.7108,
+     "lng": 137.7275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagaizumi",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Koito Electric Industries, Ltd., 720 Minamiishiki, Nagaizumi-cho, Sunto-gun, Shizuoka",
+     "lat": 35.137667,
+     "lng": 138.897167,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.koito.co.jp/english/corp/profile/",
-    "https://companiesmarketcap.com/koito-manufacturing/marketcap/"
+    "https://companiesmarketcap.com/koito-manufacturing/marketcap/",
+    "https://www.koito.co.jp/english/corp/global/",
+    "https://www.koito.co.jp/english/corp/global/americas/",
+    "https://www.koito.co.jp/english/corp/global/asia/",
+    "https://www.koito.co.jp/english/corp/global/china/",
+    "https://www.koito.co.jp/english/corp/global/europe/",
+    "https://www.koito.co.jp/english/corp/global/domestic/"
    ],
    "confidence": "high",
    "id": "koito",
@@ -2413,7 +4473,7 @@
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (6326)",
-   "employees": null,
+   "employees": 52503,
    "founders": [],
    "products": [],
    "notable_models": [],
@@ -2428,16 +4488,690 @@
      "lng": 135.5022,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Grapevine",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Kubota North America Corporation (regional headquarters), 1000 Kubota Drive, Grapevine, TX 76051",
+     "lat": 32.977272,
+     "lng": -97.031304,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Nieuw-Vennep",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Kubota Holdings Europe B.V. (European headquarters), Hoofdweg 1264, 2153 LR Nieuw-Vennep",
+     "lat": 52.2644,
+     "lng": 4.6347,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Kubota China Holdings Co., Ltd. (regional headquarters), 6F, Tower 1, Kerry Everbright City, No. 128 Tianmu Road West, Jing'an District, Shanghai 200070",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tokyo Head Office, 2-1-3 Kyobashi, Chuo-ku, Tokyo 104-8307",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gainesville",
+     "region": "Georgia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Kubota Research & Development North America Corporation, 5855 Whitehall Road, Gainesville, GA 30507",
+     "lat": 34.363112,
+     "lng": -83.737508,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Crépy-en-Valois",
+     "region": "Oise",
+     "country": "France",
+     "country_code": "FR",
+     "address": "Kubota Research and Development Europe S.A.S., 80 rue du Bois de Tillet, 60800 Crépy-en-Valois",
+     "lat": 49.2358,
+     "lng": 2.89,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Khlong Luang",
+     "region": "Pathum Thani",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "Kubota Research and Development Asia Co., Ltd. and Siam Kubota Corporation, Navanakorn Industrial Estate, Khlong Nueng, Khlong Luang, Pathum Thani 12120",
+     "lat": 14.065,
+     "lng": 100.64611,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Salina",
+     "region": "Kansas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Great Plains Manufacturing, Inc., 1525 E. North St, Salina, KS 67401",
+     "lat": 38.848818,
+     "lng": -97.587104,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Lincolnshire",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Kubota Engine America Corporation, 505 Schelter Road, Lincolnshire, IL 60069",
+     "lat": 42.1897,
+     "lng": -87.940544,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Bothell",
+     "region": "Washington",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Kubota Water and Environment U.S.A. Corporation, 19910 North Creek Parkway, Suite 100, Bothell, WA 98011",
+     "lat": 47.772943,
+     "lng": -122.187038,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Pickering",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Kubota Canada Ltd., 1155 Kubota Drive, Pickering, ON L1X 0H4",
+     "lat": 43.83944,
+     "lng": -79.08139,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Orillia",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Kubota Materials Canada Corporation, 25 Commerce Road, Orillia, ON L3V 0Z2",
+     "lat": 44.60417,
+     "lng": -79.42389,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tlajomulco de Zúñiga",
+     "region": "Jalisco",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Kubota México S.A. de C.V., Carretera Chapala No. 9999, Edificio 6A, Tlajomulco de Zúñiga, Jalisco 45672",
+     "lat": 20.47361,
+     "lng": -103.44306,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Suzhou",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Kubota Agricultural Machinery (Suzhou) Co., Ltd., 77 East Suhong Road, Industrial Park, Suzhou 215026",
+     "lat": 31.3,
+     "lng": 120.6194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Wuxi",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Kubota Construction Machinery (Wuxi) Co., Ltd., No. 1 Xinyou South Road, Xinwu District, Wuxi 214028",
+     "lat": 31.5492,
+     "lng": 120.0572,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Kubota Rice Industry (H.K.) Co., Ltd., 4F, Ever Gain Building, 21-23 Yuen Shun Circuit, Sha Tin",
+     "lat": 22.27972,
+     "lng": 114.17167,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kaohsiung",
+     "region": "Kaohsiung",
+     "country": "Taiwan",
+     "country_code": "TW",
+     "address": "Shin Taiwan Kubota Co., Ltd., No. 16 Fengping 2nd Road, Daliao District, Kaohsiung 831",
+     "lat": 22.615,
+     "lng": 120.2975,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": "Seoul",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "Kubota Korea Co., Ltd., 11F, KAMCO Yangjae Tower, 262 Gangnam-daero, Gangnam-gu, Seoul 06265",
+     "lat": 37.56,
+     "lng": 126.99,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Quezon City",
+     "region": "Metro Manila",
+     "country": "Philippines",
+     "country_code": "PH",
+     "address": "Kubota Philippines, Inc., 232 Quirino Highway, Baesa, Quezon City 1106",
+     "lat": 14.65,
+     "lng": 121.0475,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Phanom Sarakham",
+     "region": "Chachoengsao",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "Kubota Engine (Thailand) Co., Ltd., 360 Moo 3, Khao Hin Son, Phanom Sarakham, Chachoengsao 24120",
+     "lat": 13.74472,
+     "lng": 101.34722,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Si Racha",
+     "region": "Chonburi",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "Kubota Precision Machinery (Thailand) Co., Ltd., 219/24 Moo 6, Pinthong 3 Industrial Estate, Bowin, Sriracha, Chonburi 20230",
+     "lat": 13.174,
+     "lng": 100.93,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Phnom Penh",
+     "region": "Phnom Penh",
+     "country": "Cambodia",
+     "country_code": "KH",
+     "address": "Kubota (Cambodia) Co., Ltd., BDC Building, 18th Floor, OCIC Blvd, Khan Chroy Changvar, Phnom Penh",
+     "lat": 11.56944,
+     "lng": 104.92111,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Vientiane",
+     "region": "Vientiane Prefecture",
+     "country": "Laos",
+     "country_code": "LA",
+     "address": "Kubota Lao Sole Company Limited, No. 384, Unit 29, T4 Road, Phontang Village, Saysettha District, Vientiane",
+     "lat": 17.98,
+     "lng": 102.63,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bến Cát",
+     "region": "Bình Dương",
+     "country": "Vietnam",
+     "country_code": "VN",
+     "address": "Kubota Vietnam Co., Ltd., Lot B-3A2-CN, My Phuoc 3 Industrial Park, Thoi Hoa Ward, Ben Cat, Binh Duong",
+     "lat": 11.151806,
+     "lng": 106.593333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Subang Jaya",
+     "region": "Selangor",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Kubota Malaysia Sdn Bhd, Lot 766, Jalan Subang 4, Sungai Penaga Industrial Park, 47500 Subang Jaya",
+     "lat": 3.06444,
+     "lng": 101.59361,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Petaling Jaya",
+     "region": "Selangor",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Kubota Malaysia Branch, Unit 1306, Level 13, Amcorp Tower, 18 Jalan Persiaran Barat, 46050 Petaling Jaya",
+     "lat": 3.0972,
+     "lng": 101.6444,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "Kubota Rice Industry (Singapore) Pte. Ltd., 1 Senoko Avenue #01-04, Singapore 758297",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Semarang",
+     "region": "Central Java",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "PT Kubota Indonesia, Taman Industri Bukit Semarang Baru Blok D.1 Kav. 8, Mijen, Semarang",
+     "lat": -6.99,
+     "lng": 110.4225,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jakarta",
+     "region": "Jakarta",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "PT Kubota Machinery Indonesia, Tower A, EightyEight@Kasablanka, 16th Floor, Jalan Raya Casablanca Kav. 88, Jakarta 12870",
+     "lat": -6.18,
+     "lng": 106.83,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Yangon",
+     "region": "Yangon",
+     "country": "Myanmar",
+     "country_code": "MM",
+     "address": "Kubota Myanmar Co., Ltd., BD-1, Zone B, Thilawa Special Economic Zone, Yangon Region",
+     "lat": 16.795,
+     "lng": 96.16,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Faridabad",
+     "region": "Haryana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Escorts Kubota Limited, 15/5 Mathura Road, Faridabad 121003",
+     "lat": 28.4211,
+     "lng": 77.3078,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Melbourne",
+     "region": "Victoria",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Kubota Australia Pty Ltd., 25-29 Permas Way, Truganina, VIC 3029",
+     "lat": -37.8136,
+     "lng": 144.9631,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Palmerston North",
+     "region": "Manawatū-Whanganui",
+     "country": "New Zealand",
+     "country_code": "NZ",
+     "address": "Kubota New Zealand Ltd., 433 Rangitikei Street, Cloverlea, Palmerston North 4412",
+     "lat": -40.355,
+     "lng": 175.6117,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Argenteuil",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "Kubota Europe S.A.S., 19-25 rue Jules Vercruysse, 95101 Argenteuil",
+     "lat": 48.9478,
+     "lng": 2.2489,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rodgau",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Kubota (Deutschland) GmbH, Senefelder Straße 3-5, 63110 Rodgau",
+     "lat": 50.017,
+     "lng": 8.883,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Zweibrücken",
+     "region": "Rhineland-Palatinate",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Kubota Baumaschinen GmbH, Steinhauser Straße 100, 66482 Zweibrücken",
+     "lat": 49.25,
+     "lng": 7.367,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Duisburg",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Kubota Brabender Technologie GmbH, Kulturstraße 49, 47055 Duisburg",
+     "lat": 51.4347,
+     "lng": 6.7625,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Thame",
+     "region": "Oxfordshire",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Kubota (U.K.) Ltd., Dormer Road, Thame OX9 3UN",
+     "lat": 51.75,
+     "lng": -0.97,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Kubota Water and Environment Europe Ltd., 1st Floor, The Foundry, 77 Fulham Palace Road, London W6 8AF",
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Leganés",
+     "region": "Community of Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Kubota España S.A., Calle Fernando Alonso 15, 28914 Leganés",
+     "lat": 40.32805555555556,
+     "lng": -3.7644444444444445,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cheste",
+     "region": "Valencian Community",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Pulverizadores Fede, S.L.U., Polígono Industrial Castilla, vial 3, parcela 61G-61F, 46380 Cheste",
+     "lat": 39.47972,
+     "lng": -0.68444,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Klepp stasjon",
+     "region": "Rogaland",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": "Kverneland AS, Plogfabrikkvegen 1, 4353 Klepp stasjon",
+     "lat": 58.77423,
+     "lng": 5.62936,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gebze",
+     "region": "Kocaeli",
+     "country": "Turkey",
+     "country_code": "TR",
+     "address": "Kubota Turkey Makine Ticaret Limited Şirketi, Cumhuriyet Mahallesi, Yahya Kaptan Caddesi No: 3, Şekerpınar, 41435 Gebze",
+     "lat": 40.8,
+     "lng": 29.433,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Reggiolo",
+     "region": "Emilia-Romagna",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Kubota Gianni Ferrari s.r.l., Via Vespucci 53, 42046 Reggiolo",
+     "lat": 44.917,
+     "lng": 10.817,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.kubota.com/corporate/overview/index.html",
-    "https://companiesmarketcap.com/kubota/marketcap/"
+    "https://companiesmarketcap.com/kubota/marketcap/",
+    "https://www.kubota.com/network/index.html"
    ],
    "confidence": "high",
    "id": "kubota",
    "segments": [
     "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "KYB",
+   "aliases": [
+    "KYB Corporation",
+    "Kayaba"
+   ],
+   "native_name": "カヤバ株式会社",
+   "website": "https://www.kyb.co.jp/en/",
+   "category": "supplier",
+   "tags": [
+    "chassis"
+   ],
+   "founded": 1919,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Japanese maker of shock absorbers, suspension and power-steering systems for cars and motorcycles, and of hydraulic equipment for industrial machinery.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 13418,
+   "founders": [
+    "Shiro Kayaba"
+   ],
+   "products": [
+    "Shock Absorbers",
+    "Power Steering Systems"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "World Trade Center Building South Tower 28F, 2-4-1 Hamamatsu-cho, Minato-ku, Tokyo 105-5128",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Sagamihara",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Advanced Technology R&D Center, 1-12-1 Asamizo-dai, Minami-ku, Sagamihara, Kanagawa 252-0328",
+     "lat": 35.567,
+     "lng": 139.367,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kani",
+     "region": "Gifu",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Production Technology R&D Center, 60 Dota, Kani-shi, Gifu 509-0206",
+     "lat": 35.426056,
+     "lng": 137.061333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Nagoya Branch, Chunichi Building 12F, 4-1-1 Sakae, Naka-ku, Nagoya 460-0008",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hiroshima",
+     "region": "Hiroshima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hiroshima Office, 1-12-16 Hikari-machi, Higashi-ku, Hiroshima 732-0052",
+     "lat": 34.3914,
+     "lng": 132.4519,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Fukuoka",
+     "region": "Fukuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Fukuoka Office, 2-6-26 Hakataeki-higashi, Hakata-ku, Fukuoka 812-0013",
+     "lat": 33.59,
+     "lng": 130.4017,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Fukaya",
+     "region": "Saitama",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kumagaya Plant, 2050 Nagazaike, Fukaya-shi, Saitama 369-1193",
+     "lat": 36.19747,
+     "lng": 139.2815,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tsu",
+     "region": "Mie",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Mie Plant, 1129 Kumozunagatsunecho, Tsu, Mie 514-0396",
+     "lat": 34.73306,
+     "lng": 136.51333,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.kyb.co.jp/en/company/information.html",
+    "https://www.kyb.co.jp/en/company/global/japan.html",
+    "https://www.kyb.co.jp/en/company/history.html",
+    "https://en.wikipedia.org/wiki/Kani,_Gifu",
+    "https://en.wikipedia.org/wiki/Tsu,_Mie"
+   ],
+   "confidence": "high",
+   "id": "kyb",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
+   "name": "Kyokuto Kaihatsu Kogyo",
+   "aliases": [
+    "Kyokuto Kaihatsu Kogyo Co., Ltd.",
+    "KYOKUTO"
+   ],
+   "native_name": "極東開発工業株式会社",
+   "website": "https://www.kyokuto.com/en/",
+   "category": "truck_offhighway",
+   "tags": [
+    "trucks",
+    "construction",
+    "public"
+   ],
+   "founded": 1955,
+   "hq_city": "Osaka",
+   "hq_country": "Japan",
+   "description": "Japanese maker of special-purpose truck bodies, including dump trucks, concrete pumps, tank trucks, tailgate lifters and refuse trucks.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 3585,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Osaka",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kyokuto Group Head Office Building, 2-5-11 Awajimachi, Chuo-ku, Osaka 541-8519",
+     "lat": 34.6939,
+     "lng": 135.5022,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tokyo Head Office, 3-15-10 Higashi-shinagawa, Shinagawa-ku, Tokyo 140-0002",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.kyokuto.com/en/company/profile.html"
+   ],
+   "confidence": "high",
+   "id": "kyokuto-kaihatsu-kogyo",
+   "segments": [
+    "m5_auto_cov_4"
    ]
   },
   {
@@ -2522,13 +5256,157 @@
      "lng": 126.978,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Daejeon",
+     "region": "Daejeon",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "R&D Campus Daejeon, 188 Munji-ro, Yuseong-gu, Daejeon",
+     "lat": 36.35,
+     "lng": 127.385,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gwacheon",
+     "region": "Gyeonggi",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "R&D Campus Gwacheon, 36 Jangeunmaeul 3-gil, Gwacheon-si, Gyeonggi-do",
+     "lat": 37.433,
+     "lng": 127.0,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cheongju",
+     "region": "North Chungcheong",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "Ochang EnergyPlant, 29 Gwahaksaneop 3-ro, Oksan-myeon, Heungdeok-gu, Cheongju-si, Chungcheongbuk-do",
+     "lat": 36.633,
+     "lng": 127.483,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nanjing",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "LG Energy Solution (Nanjing) Co., Ltd., No. 17-18 Hengyi Road, Nanjing Economic & Technological Development Zone, Nanjing",
+     "lat": 32.0608,
+     "lng": 118.7789,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Biskupice Podgórne",
+     "region": "Lower Silesia",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "LG Energy Solution Wroclaw sp. z o.o., ul. LG 1a, Biskupice Podgórne, 55-040 Kobierzyce",
+     "lat": 51.03167,
+     "lng": 16.88389,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Holland",
+     "region": "Michigan",
+     "country": "United States",
+     "country_code": "US",
+     "address": "LG Energy Solution Michigan, Inc., 1 LG Way, Holland, MI 49423",
+     "lat": 42.7875,
+     "lng": -86.10889,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Queen Creek",
+     "region": "Arizona",
+     "country": "United States",
+     "country_code": "US",
+     "address": "LG Energy Solution Arizona, 335 E. Pecos Rd, Queen Creek, AZ 85140",
+     "lat": 33.24861,
+     "lng": -111.63417,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Westborough",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "LG Energy Solution Vertech Inc., 155 Flanders Road, Westborough, MA 01581",
+     "lat": 42.27572,
+     "lng": -71.569554,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Sulzbach",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "LG Energy Solution Europe GmbH, Otto-Volger-Str. 7C, 65843 Sulzbach (Taunus)",
+     "lat": 50.133,
+     "lng": 8.533,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "LG Energy Solution Japan Co., Ltd., Holland Hills Mori Tower 17F, 5-11-2 Toranomon, Minato-ku, Tokyo 105-0001",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Taipei",
+     "region": "Taipei",
+     "country": "Taiwan",
+     "country_code": "TW",
+     "address": "LG Energy Solution (Taiwan), Ltd., No. 58, Ruihu Street, Neihu District, Taipei City",
+     "lat": 25.0375,
+     "lng": 121.5625,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New Delhi",
+     "region": "Delhi",
+     "country": "India",
+     "country_code": "IN",
+     "address": "LG Energy Solution India Private Limited, Unit No. 203, Worldmark 2, Asset No. 8, Aerocity, New Delhi 110037",
+     "lat": 28.6139,
+     "lng": 77.209,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Melbourne",
+     "region": "Victoria",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "LG Energy Solution Australia Pty Ltd, Unit 12, 35 Dunlop Rd, Mulgrave, VIC 3170",
+     "lat": -37.8136,
+     "lng": 144.9631,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/988400QX6P286XA6ZS85",
     "https://www.lgensol.com/en/company/info-outline",
     "https://companiesmarketcap.com/lg-energy-solution/marketcap/",
-    "https://en.wikipedia.org/wiki/LG_Energy_Solution"
+    "https://en.wikipedia.org/wiki/LG_Energy_Solution",
+    "https://www.lgensol.com/en/company/network-all"
    ],
    "confidence": "high",
    "id": "lg-energy-solution",
@@ -2695,6 +5573,57 @@
    ]
   },
   {
+   "name": "Mahle",
+   "aliases": [
+    "MAHLE GmbH",
+    "MAHLE Group"
+   ],
+   "native_name": "MAHLE GmbH",
+   "website": "https://www.mahle.com/en/",
+   "category": "supplier",
+   "tags": [
+    "thermal",
+    "powertrain"
+   ],
+   "founded": 1920,
+   "hq_city": "Stuttgart",
+   "hq_country": "Germany",
+   "description": "German foundation-owned automotive supplier of engine components, electrification and thermal-management products for vehicle makers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 64242,
+   "founders": [
+    "Hermann Mahle"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Stuttgart",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Pragstraße 26-46, 70376 Stuttgart",
+     "lat": 48.7775,
+     "lng": 9.18,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/52990098TR1QJBWIYG58",
+    "https://newsroom.mahle.com/press/en/press-releases/mahle-improves-operating-result-in-2025-111936",
+    "https://www.mahle.com/en/about-mahle/",
+    "https://en.wikipedia.org/wiki/Mahle_GmbH"
+   ],
+   "confidence": "high",
+   "id": "mahle",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
    "name": "Maruti Suzuki",
    "aliases": [
     "Maruti Suzuki India Limited",
@@ -2742,6 +5671,74 @@
    "id": "maruti-suzuki",
    "segments": [
     "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Maruyasu Industries",
+   "aliases": [
+    "MARUYASU INDUSTRIES CO., LTD.",
+    "Maruyasu"
+   ],
+   "native_name": "マルヤス工業株式会社",
+   "website": "https://www.maruyasu.co.jp/en/",
+   "category": "supplier",
+   "tags": [
+    "powertrain",
+    "chassis"
+   ],
+   "founded": 1956,
+   "hq_city": "Okazaki",
+   "hq_country": "Japan",
+   "description": "Japanese maker of piping parts for cars, including fuel delivery pipes, and of industrial products.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 4574,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Okazaki",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Head Office / Okazaki Plant, 1 Kitayama, Hashime-cho, Okazaki, Aichi 444-8580",
+     "lat": 34.9543,
+     "lng": 137.1744,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Nagoya Head Office, 2-7-11 Shirakane, Showa-ku, Nagoya, Aichi 466-0058",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hiroshima",
+     "region": "Hiroshima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hiroshima Sales Office, Hiroshima Matoba Building 6F, 1-3-6 Matoba-cho, Minami-ku, Hiroshima 732-0824",
+     "lat": 34.3914,
+     "lng": 132.4519,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.maruyasu.co.jp/en/"
+   ],
+   "confidence": "high",
+   "id": "maruyasu-industries",
+   "segments": [
+    "m5_auto_cov_4"
    ]
   },
   {
@@ -2869,6 +5866,193 @@
      "lng": 131.5625,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Huntsville",
+     "region": "Alabama",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Mazda Toyota Manufacturing, U.S.A., Inc. (plant)",
+     "lat": 34.7304,
+     "lng": -86.5861,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Salamanca",
+     "region": "Guanajuato",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Mazda de Mexico Vehicle Operation (plant)",
+     "lat": 20.57028,
+     "lng": -101.19722,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nanjing",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Changan Mazda Automobile Co., Ltd. and Changan Mazda Engine Co., Ltd. (plants)",
+     "lat": 32.0608,
+     "lng": 118.7789,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Mazda Motor (China) Co., Ltd. Beijing Branch, Chaoyang District",
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Richmond Hill",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Mazda Canada Inc.",
+     "lat": 43.87472,
+     "lng": -79.43944,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": "Mexico City",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Mazda Motor de Mexico",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dartford",
+     "region": "Kent",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Mazda Motors UK Ltd.",
+     "lat": 51.44444,
+     "lng": 0.21722,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Saint-Germain-en-Laye",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "Mazda Automobiles France S.A.S.",
+     "lat": 48.8989,
+     "lng": 2.0938,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rome",
+     "region": "Lazio",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Mazda Motor Italia S.r.l.",
+     "lat": 41.89333,
+     "lng": 12.48278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": "Community of Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Mazda Automoviles Espana, S.A.",
+     "lat": 40.4169,
+     "lng": -3.7033,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lisbon",
+     "region": "Lisbon",
+     "country": "Portugal",
+     "country_code": "PT",
+     "address": "Mazda Motor de Portugal Lda.",
+     "lat": 38.7253,
+     "lng": -9.15,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Warsaw",
+     "region": "Masovia",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "Mazda Motor Poland Sp. z o.o.",
+     "lat": 52.23,
+     "lng": 21.0111,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Melbourne",
+     "region": "Victoria",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Mazda Australia Pty Ltd., Mulgrave, Victoria",
+     "lat": -37.8136,
+     "lng": 144.9631,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Auckland",
+     "region": "Auckland",
+     "country": "New Zealand",
+     "country_code": "NZ",
+     "address": "Mazda Motors of New Zealand Ltd.",
+     "lat": -36.8492,
+     "lng": 174.7653,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Taipei",
+     "region": "Taipei",
+     "country": "Taiwan",
+     "country_code": "TW",
+     "address": "Mazda Motor Taiwan Co., Ltd.",
+     "lat": 25.0375,
+     "lng": 121.5625,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bogotá",
+     "region": "Bogotá",
+     "country": "Colombia",
+     "country_code": "CO",
+     "address": "Mazda de Colombia S.A.S.",
+     "lat": 4.7111,
+     "lng": -74.0722,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Johannesburg",
+     "region": "Gauteng",
+     "country": "South Africa",
+     "country_code": "ZA",
+     "address": "Mazda Southern Africa (Pty) Ltd",
+     "lat": -26.205,
+     "lng": 28.0497,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -2936,6 +6120,53 @@
    ]
   },
   {
+   "name": "Minebea AccessSolutions",
+   "aliases": [
+    "Minebea AccessSolutions Inc.",
+    "Honda Lock"
+   ],
+   "native_name": "ミネベア アクセスソリューションズ株式会社",
+   "website": "https://www.minebea-accesssolutions.com/en/",
+   "category": "supplier",
+   "tags": [
+    "electronics",
+    "division"
+   ],
+   "founded": 1962,
+   "hq_city": "Miyazaki",
+   "hq_country": "Japan",
+   "description": "Japanese maker of key, lock and access parts for cars and motorcycles; formerly Honda Lock, now part of MinebeaMitsumi.",
+   "parent": "MinebeaMitsumi",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 7248,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Miyazaki",
+     "region": "Miyazaki",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "3700 Shimonaka, Sadowara-cho, Miyazaki-shi, Miyazaki 880-0293",
+     "lat": 31.9078,
+     "lng": 131.4203,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.minebea-accesssolutions.com/en/",
+    "https://minebea-accesssolutions.com/en/company/"
+   ],
+   "confidence": "high",
+   "id": "minebea-accesssolutions",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
    "name": "Minth Group",
    "aliases": [
     "Minth",
@@ -2977,6 +6208,122 @@
    "id": "minth-group",
    "segments": [
     "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Mitsuba",
+   "aliases": [
+    "MITSUBA Corporation"
+   ],
+   "native_name": "株式会社ミツバ",
+   "website": "https://www.mitsuba.co.jp/en/",
+   "category": "supplier",
+   "tags": [
+    "electronics"
+   ],
+   "founded": 1946,
+   "hq_city": "Kiryū",
+   "hq_country": "Japan",
+   "description": "Japanese maker of components for car and motorcycle makers, developed and built under contract with each manufacturer.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 21202,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Kiryū",
+     "region": "Gunma",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Head Office and Mitsuba R&D Center, 1-2681 Hirosawa-cho, Kiryu-shi, Gunma 376-8555",
+     "lat": 36.405167,
+     "lng": 139.49725,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Atsugi",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Atsugi R&D Center, Kanaori Bldg., 3088-1 Okata, Atsugi-shi, Kanagawa 243-0021",
+     "lat": 35.43333,
+     "lng": 139.36667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sendai",
+     "region": "Miyagi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Sendai R&D Center, Sendai 983-0852",
+     "lat": 38.2682,
+     "lng": 140.8694,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Midori",
+     "region": "Gunma",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Akagi Plant, 1106 Omama, Omama-cho, Midori-shi, Gunma 376-0101",
+     "lat": 36.394806,
+     "lng": 139.281139,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tomioka",
+     "region": "Gunma",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tomioka Plant, 1259-1 Tomioka, Tomioka-shi, Gunma 370-2316",
+     "lat": 36.259917,
+     "lng": 138.889917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Numata",
+     "region": "Gunma",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tone Plant, 300 Oai, Shirasawa-machi, Numata-shi, Gunma 378-0124",
+     "lat": 36.646028,
+     "lng": 139.04417,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hamamatsu",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hamamatsu Office, 110-5 Itaya-cho, Chuo-ku, Hamamatsu, Shizuoka 430-0928",
+     "lat": 34.7108,
+     "lng": 137.7275,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.mitsuba.co.jp/en/company/outline.html",
+    "https://www.mitsuba.co.jp/en/company/base/index.html",
+    "https://en.wikipedia.org/wiki/Kiryū,_Gunma",
+    "https://en.wikipedia.org/wiki/Atsugi,_Kanagawa",
+    "https://en.wikipedia.org/wiki/Midori,_Gunma",
+    "https://en.wikipedia.org/wiki/Tomioka,_Gunma",
+    "https://en.wikipedia.org/wiki/Numata,_Gunma"
+   ],
+   "confidence": "high",
+   "id": "mitsuba",
+   "segments": [
+    "m5_auto_cov_4"
    ]
   },
   {
@@ -3143,6 +6490,228 @@
    ]
   },
   {
+   "name": "Musashi Seimitsu Industry",
+   "aliases": [
+    "Musashi Seimitsu",
+    "Musashi"
+   ],
+   "native_name": "武蔵精密工業株式会社",
+   "website": "https://www.musashi.co.jp/en/",
+   "category": "supplier",
+   "tags": [
+    "powertrain",
+    "chassis"
+   ],
+   "founded": 1938,
+   "hq_city": "Toyohashi",
+   "hq_country": "Japan",
+   "description": "Japanese maker of transportation-equipment parts for car and motorcycle makers, including Honda.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 16450,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Toyohashi",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "39-5 Daizen, Ueta-cho, Toyohashi-shi, Aichi",
+     "lat": 34.76917,
+     "lng": 137.391528,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Shinshiro",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Horai Plant, 10 Yamamotomae, Nagashino, Shinshiro-shi, Aichi",
+     "lat": 34.8989389,
+     "lng": 137.4977194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Suzuka",
+     "region": "Mie",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Suzuka Plant, 3-12-16 Oike, Suzuka-shi, Mie",
+     "lat": 34.881972,
+     "lng": 136.58417,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tokyo Office, Tamachi Tower 10F, 5-33-11 Shiba, Minato-ku, Tokyo",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mukō",
+     "region": "Kyoto",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kyoto Tech Center, 5 Shibagamoto, Kamiueno-cho, Muko-shi, Kyoto",
+     "lat": 34.94861,
+     "lng": 135.69833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Fukuchiyama",
+     "region": "Kyoto",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Musashi Casting Head Plant, 1-29 Osadanocho, Fukuchiyama-shi, Kyoto",
+     "lat": 35.3,
+     "lng": 135.133,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.musashi.co.jp/en/company/profile/",
+    "https://www.musashi.co.jp/en/company/network.html",
+    "https://en.wikipedia.org/wiki/Toyohashi",
+    "https://en.wikipedia.org/wiki/Shinshiro,_Aichi",
+    "https://en.wikipedia.org/wiki/Mukō",
+    "https://en.wikipedia.org/wiki/Fukuchiyama"
+   ],
+   "confidence": "high",
+   "id": "musashi-seimitsu-industry",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
+   "name": "Nidec Mobility",
+   "aliases": [
+    "NIDEC MOBILITY CORPORATION"
+   ],
+   "native_name": "ニデックモビリティ株式会社",
+   "website": "https://www.nidec.com/en/nidec-mobility/",
+   "category": "supplier",
+   "tags": [
+    "electronics",
+    "division"
+   ],
+   "founded": 2010,
+   "hq_city": "Komaki",
+   "hq_country": "Japan",
+   "description": "Japanese maker of automotive electronic components and control units, part of motor maker Nidec.",
+   "parent": "Nidec",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 4029,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Komaki",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "6368 Nenjozaka, Okusa, Komaki, Aichi 485-0802",
+     "lat": 35.291,
+     "lng": 136.912111,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Kawasaki",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kawasaki Office (R&D), 2-8 Shinkawasaki, Saiwai-ku, Kawasaki, Kanagawa 212-0032",
+     "lat": 35.517,
+     "lng": 139.7,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Nagoya Office (R&D), BIZrium Nagoya, 3-1-17 Noritake Shinmachi, Nishi-ku, Nagoya, Aichi 451-0051",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kyoto",
+     "region": "Kyoto",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kyoto Office, 338 Kuze Tonoshiro-cho, Minami-ku, Kyoto 601-8205",
+     "lat": 35.0116,
+     "lng": 135.7681,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Utsunomiya",
+     "region": "Tochigi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Utsunomiya Factory (R&D, production), 9-21 Hiraide Kogyo Danchi, Utsunomiya, Tochigi 321-0905",
+     "lat": 36.555,
+     "lng": 139.8825,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Iida",
+     "region": "Nagano",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Iida Factory, 2254-28 Kiribayashi, Iida, Nagano 399-2565",
+     "lat": 35.515,
+     "lng": 137.82139,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Oakville",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Nidec Mobility Canada (R&D), 2030 Bristol Circle, Suite 100, Oakville, ON",
+     "lat": 43.45639,
+     "lng": -79.71389,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.nidec.com/en/nidec-mobility/corporate/about/outline/",
+    "https://www.nidec.com/en/nidec-mobility/corporate/network/",
+    "https://en.wikipedia.org/wiki/Komaki,_Aichi",
+    "https://en.wikipedia.org/wiki/Utsunomiya",
+    "https://en.wikipedia.org/wiki/Iida,_Nagano",
+    "https://en.wikipedia.org/wiki/Oakville,_Ontario"
+   ],
+   "confidence": "high",
+   "id": "nidec-mobility",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
    "name": "Niterra",
    "aliases": [
     "Niterra Co., Ltd.",
@@ -3191,6 +6760,114 @@
    ]
   },
   {
+   "name": "NSK",
+   "aliases": [
+    "NSK Ltd."
+   ],
+   "native_name": "日本精工株式会社",
+   "website": "https://www.nsk.com",
+   "category": "supplier",
+   "tags": [
+    "chassis",
+    "powertrain",
+    "public"
+   ],
+   "founded": 1916,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Japanese maker of bearings, electric power steering and other automotive parts, and of industrial bearings, ball screws and precision machinery parts.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (6471)",
+   "employees": 26278,
+   "founders": [],
+   "products": [
+    "Electric Power Steering",
+    "Hub Unit Bearings"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Nissei Bldg., 1-6-3 Ohsaki, Shinagawa-ku, Tokyo 141-8560",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.nsk.com/company/about-us/corporate-profile/",
+    "https://www.nsk.com/company/investors/",
+    "https://www.nsk.com/content/dam/nsk/common/company/investors/library/pdf/financial_announcement/2026/fy2026q2e.pdf"
+   ],
+   "confidence": "high",
+   "id": "nsk",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
+   "name": "Pioneer",
+   "aliases": [
+    "Pioneer Corporation"
+   ],
+   "native_name": "パイオニア株式会社",
+   "website": "https://global.pioneer/en/",
+   "category": "supplier",
+   "tags": [
+    "electronics",
+    "infotainment"
+   ],
+   "founded": 1938,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Japanese maker of car electronics, including car navigation systems.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 6116,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "28-8 Honkomagome 2-chome, Bunkyo-ku, Tokyo 113-0021",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Kawagoe",
+     "region": "Saitama",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kawagoe Plant, 25-1 Yamada, Kawagoe, Saitama 350-8555",
+     "lat": 35.925139,
+     "lng": 139.485778,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://global.pioneer/en/corp/info/outline/",
+    "https://en.wikipedia.org/wiki/Kawagoe,_Saitama"
+   ],
+   "confidence": "high",
+   "id": "pioneer",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
    "name": "Pirelli",
    "aliases": [
     "Pirelli & C. S.p.A."
@@ -3226,13 +6903,168 @@
      "lng": 9.19,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Settimo Torinese",
+     "region": "Piedmont",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": null,
+     "lat": 45.133,
+     "lng": 7.767,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bollate",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": null,
+     "lat": 45.55,
+     "lng": 9.117,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Slatina",
+     "region": "Olt",
+     "country": "Romania",
+     "country_code": "RO",
+     "address": null,
+     "lat": 44.42972,
+     "lng": 24.36417,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Breuberg",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 49.81722,
+     "lng": 9.035,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Burton upon Trent",
+     "region": "Staffordshire",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 52.80194,
+     "lng": -1.63667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Carlisle",
+     "region": "Cumbria",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 54.89472,
+     "lng": -2.93639,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Izmit",
+     "region": "Kocaeli",
+     "country": "Turkey",
+     "country_code": "TR",
+     "address": null,
+     "lat": 40.76,
+     "lng": 29.92,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rome",
+     "region": "Georgia",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 34.26,
+     "lng": -85.185,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Yanzhou",
+     "region": "Shandong",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 35.55,
+     "lng": 116.783,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jiaozuo",
+     "region": "Henan",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 35.2157,
+     "lng": 113.2419,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Silao",
+     "region": "Guanajuato",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": null,
+     "lat": 20.94778,
+     "lng": -101.42806,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Campinas",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": null,
+     "lat": -22.90583,
+     "lng": -47.06083,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Feira de Santana",
+     "region": "Bahia",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": null,
+     "lat": -12.25,
+     "lng": -38.95,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Merlo",
+     "region": "Buenos Aires",
+     "country": "Argentina",
+     "country_code": "AR",
+     "address": null,
+     "lat": -34.65,
+     "lng": -58.717,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/815600A0C9AFC1F2A709",
     "https://www.pirelli.com/global/en-ww/homepage/",
     "https://companiesmarketcap.com/pirelli/marketcap/",
-    "https://en.wikipedia.org/wiki/Pirelli"
+    "https://en.wikipedia.org/wiki/Pirelli",
+    "https://corp-assets.pirelli.com/corporate/PIRELLI_ANNUAL_REPORT_2025_ENG.pdf"
    ],
    "confidence": "high",
    "id": "pirelli",
@@ -3461,6 +7293,111 @@
    ]
   },
   {
+   "name": "Sango",
+   "aliases": [
+    "Sango Co., Ltd."
+   ],
+   "native_name": "株式会社三五",
+   "website": "https://sango.jp/",
+   "category": "supplier",
+   "tags": [
+    "powertrain"
+   ],
+   "founded": 1928,
+   "hq_city": "Miyoshi",
+   "hq_country": "Japan",
+   "description": "Japanese maker of car exhaust systems, including mufflers, exhaust pipes and manifolds, and of body parts.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 8527,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Miyoshi",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-1 Miyashita, Fukuta-cho, Miyoshi City, Aichi",
+     "lat": 35.08944,
+     "lng": 137.074833,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://sango.jp/company.html",
+    "https://en.wikipedia.org/wiki/Miyoshi,_Aichi"
+   ],
+   "confidence": "high",
+   "id": "sango",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
+   "name": "Sany Heavy Industry",
+   "aliases": [
+    "SANY",
+    "Sany Heavy Industry Co., Ltd.",
+    "Sany Heavy"
+   ],
+   "native_name": "三一重工股份有限公司",
+   "website": "https://www.sanyglobal.com",
+   "category": "truck_offhighway",
+   "tags": [
+    "construction",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Beijing",
+   "hq_country": "China",
+   "description": "Chinese maker of construction machinery, including excavators and concrete machinery.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shanghai Stock Exchange (600031)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Beijing",
+     "lat": 39.9057,
+     "lng": 116.3913,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Changsha",
+     "region": "Hunan",
+     "country": "China",
+     "country_code": "CN",
+     "address": "SANY Industrial Park, Economic and Technological Development Zone, Changsha, Hunan 410100",
+     "lat": 28.228,
+     "lng": 112.939,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.sanyglobal.com/company_overview/",
+    "https://www.sanyglobal.com/contact_us/",
+    "https://companiesmarketcap.com/sany-heavy-industry/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "sany-heavy-industry",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
    "name": "Scania",
    "aliases": [
     "Scania CV AB",
@@ -3545,11 +7482,287 @@
      "lng": 139.6503,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Yokohama",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Research & Development Laboratory, 1-3-1 Edanishi, Aoba-ku, Yokohama-shi, Kanagawa 225-0014",
+     "lat": 35.4442,
+     "lng": 139.6381,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hadano",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hatano Technical Center, 242 Soya, Hadano-shi, Kanagawa 257-8577",
+     "lat": 35.367,
+     "lng": 139.217,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hiroshima",
+     "region": "Hiroshima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hiroshima Satellite Center, 16F, Hiroshima High Building 21, 3-1 Kanayama-cho, Naka-ku, Hiroshima 730-0022",
+     "lat": 34.3914,
+     "lng": 132.4519,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Utsunomiya",
+     "region": "Tochigi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Utsunomiya Satellite Center, Grand Core Utsunomiya WEST, 2-1-18 Ekimae-dori, Utsunomiya-shi, Tochigi 321-0964",
+     "lat": 36.555,
+     "lng": 139.8825,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hamamatsu",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hamamatsu Factory, 1705 Nakagawa, Hosoe-cho, Hamana-ku, Hamamatsu-shi, Shizuoka 431-1304",
+     "lat": 34.7108,
+     "lng": 137.7275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Okazaki",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Okazaki Factory, 3-33 Aza-Iwata, Makihira-cho, Okazaki-shi, Aichi 444-3698",
+     "lat": 34.9543,
+     "lng": 137.1744,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tsuruoka",
+     "region": "Yamagata",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tsuruoka Factory, 271-6 Aza-Nihonkoku, Daihoji, Tsuruoka-shi, Yamagata 997-0017",
+     "lat": 38.7272,
+     "lng": 139.8267,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "Ohio",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Stanley Electric U.S. Co., Inc., 420 E. High St., London, OH 43140",
+     "lat": 39.897783,
+     "lng": -83.414936,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Battle Creek",
+     "region": "Michigan",
+     "country": "United States",
+     "country_code": "US",
+     "address": "I I Stanley Co., Inc., 1500 Hill-Brady Road, Battle Creek, MI 49037",
+     "lat": 42.318526,
+     "lng": -85.275267,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Livonia",
+     "region": "Michigan",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Stanley Electric Holding of America, Inc., 17197 N. Laurel Park Dr., Suite 513, Livonia, MI 48152",
+     "lat": 42.414932,
+     "lng": -83.419468,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Morrisville",
+     "region": "North Carolina",
+     "country": "United States",
+     "country_code": "US",
+     "address": "HexaTech, Inc., 991 Aviation Parkway, Suite 800, Morrisville, NC 27560",
+     "lat": 35.832297,
+     "lng": -78.815111,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Limeira",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Stanley Electric do Brasil Ltda., Avenida Stanley 2250, Bairro Geada, Limeira, SP 13482-860",
+     "lat": -22.565,
+     "lng": -47.40194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lagos de Moreno",
+     "region": "Jalisco",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Stanley Electric Manufacturing Mexico S.A. de C.V., Avenida Rita Pérez de Moreno 2045, Parque Industrial Colinas de Lagos, Lagos de Moreno, Jalisco 47515",
+     "lat": 21.35,
+     "lng": -101.917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gyöngyös",
+     "region": "Heves",
+     "country": "Hungary",
+     "country_code": "HU",
+     "address": "Stanley Electric Hungary Kft., Gábor Dénes út 1, 3200 Gyöngyös",
+     "lat": 47.78528,
+     "lng": 19.92556,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mörfelden-Walldorf",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Stanley Electric GmbH, Waldecker Straße 5, 64546 Mörfelden-Walldorf",
+     "lat": 50.0,
+     "lng": 8.583,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bracknell",
+     "region": "Berkshire",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Stanley Electric Holding Europe Co., Ltd., Greenwood House, London Road, Bracknell RG12 2UB",
+     "lat": 51.416,
+     "lng": -0.749,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Silang",
+     "region": "Cavite",
+     "country": "Philippines",
+     "country_code": "PH",
+     "address": "Stanley Electric Philippines Inc., Central Boulevard, Maguyam, Silang, Cavite 4118",
+     "lat": 14.23056,
+     "lng": 120.975,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Pathum Thani",
+     "region": "Pathum Thani",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "Thai Stanley Electric Public Co., Ltd., 29/3 Moo 1, Bangpoon-Rangsit Road, Ban Klang, Mueang, Pathum Thani 12000",
+     "lat": 14.05,
+     "lng": 100.4833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tangerang Regency",
+     "region": "Banten",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "PT. Indonesia Stanley Electric, Jalan Millennium Raya 4A Blok G, Millennium Industrial Estate, Panongan, Tangerang Regency, Banten 15711",
+     "lat": -6.2,
+     "lng": 106.49,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hanoi",
+     "region": "Hanoi",
+     "country": "Vietnam",
+     "country_code": "VN",
+     "address": "Vietnam Stanley Electric Co., Ltd., Yen Binh Village, Gia Lam Commune, Hanoi",
+     "lat": 21.0,
+     "lng": 105.85,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "Stanley Electric Holding Asia-Pacific Pte. Ltd., 1 Kim Seng Promenade, Great World City Tower West #12-10/11, Singapore 237994",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Stanley Electric (China) Investment Co., Ltd., 208B, 2F, Tower A, Hongwell International Plaza, No. 1600 Zhongshan West Road, Xuhui District, Shanghai 200235",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tianjin",
+     "region": "Tianjin",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Tianjin Stanley Electric Technology Co., Ltd., No. 99, 6th Avenue, TEDA, Tianjin 300457",
+     "lat": 39.1336,
+     "lng": 117.2054,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Guangzhou",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Guangzhou Stanley Electric Co., Ltd., No. 10 Canghai 3rd Road, Huangpu Development Zone, Guangzhou 511356",
+     "lat": 23.13,
+     "lng": 113.26,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Wuhan",
+     "region": "Hubei",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Wuhan Stanley Electric Co., Ltd., No. 818 Gexin Road, Dongxihu District, Wuhan 430040",
+     "lat": 30.595,
+     "lng": 114.2975,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.stanley-electric.com/en/about/outline/",
-    "https://companiesmarketcap.com/stanley-electric/marketcap/"
+    "https://companiesmarketcap.com/stanley-electric/marketcap/",
+    "https://www.stanley-electric.com/en/about/locations/"
    ],
    "confidence": "high",
    "id": "stanley-electric",
@@ -3648,17 +7861,166 @@
      "lng": 135.19556,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tokyo head office, Toyosu Center Bldg., 3-3-3 Toyosu, Koto-ku, Tokyo 135-6005",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shirakawa",
+     "region": "Fukushima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shirakawa Factory (tires), 1 Kurabeishi-Hirokubo, Shirakawa, Fukushima 961-0017",
+     "lat": 37.12631,
+     "lng": 140.21092,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toyota",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Nagoya Factory (tires), 4-1 Shinsei-cho, Toyota, Aichi 471-0837",
+     "lat": 35.0824,
+     "lng": 137.1563,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Izumiotsu",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Izumiotsu Factory (tires and industrial products), 9-1 Kawahara-cho, Izumiotsu, Osaka 595-0044",
+     "lat": 34.5,
+     "lng": 135.4,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Miyakonojo",
+     "region": "Miyazaki",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Miyazaki Factory (tires and sports goods), 3 Tohoku-cho, Miyakonojo, Miyazaki 885-0004",
+     "lat": 31.71944,
+     "lng": 131.06167,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tamba",
+     "region": "Hyogo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Golf Science Center and Ichijima Factory (sports goods), 5 Kajiwara, Ichijima-cho, Tamba, Hyogo 669-4323",
+     "lat": 35.183,
+     "lng": 135.033,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kakogawa",
+     "region": "Hyogo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kakogawa Factory (industrial products), 410-1 Kitano, Noguchi-cho, Kakogawa, Hyogo 675-0011",
+     "lat": 34.75,
+     "lng": 134.833,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/353800JD4V72SJ3EOX37",
     "https://www.srigroup.co.jp/english/corporate/outline.html",
-    "https://companiesmarketcap.com/sumitomo-rubber-industries/marketcap/"
+    "https://companiesmarketcap.com/sumitomo-rubber-industries/marketcap/",
+    "https://www.srigroup.co.jp/english/corporate/group/japan.html"
    ],
    "confidence": "high",
    "id": "sumitomo-rubber-industries",
    "segments": [
     "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Sumitomo Wiring Systems",
+   "aliases": [
+    "Sumitomo Wiring Systems, Ltd.",
+    "SWS"
+   ],
+   "native_name": "住友電装株式会社",
+   "website": "https://www.sws.co.jp/en/",
+   "category": "supplier",
+   "tags": [
+    "electronics",
+    "division"
+   ],
+   "founded": 1917,
+   "hq_city": "Yokkaichi",
+   "hq_country": "Japan",
+   "description": "Japanese maker of automotive wiring harnesses, harness components and electric wires; part of the Sumitomo Electric group.",
+   "parent": "Sumitomo Electric",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 256871,
+   "founders": [],
+   "products": [
+    "Wiring Harnesses"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Yokkaichi",
+     "region": "Mie",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "5-28 Hamada-cho, Yokkaichi, Mie 510-8528",
+     "lat": 34.965,
+     "lng": 136.6244,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Head Office (Tokyo), Kanden Fudosan Akasaka Bldg. 11F, 1-3-13 Motoakasaka, Minato-ku, Tokyo 107-0051",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Nagoya Office, Nagoya Lucent Tower 20F, 6-1 Ushijima-cho, Nishi-ku, Nagoya 451-6020",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.sws.co.jp/en/corporation/outline/overview.html",
+    "https://www.sws.co.jp/en/corporation/outline/office/"
+   ],
+   "confidence": "high",
+   "id": "sumitomo-wiring-systems",
+   "segments": [
+    "m5_auto_cov_4"
    ]
   },
   {
@@ -3781,6 +8143,150 @@
    ]
   },
   {
+   "name": "Tachi-S",
+   "aliases": [
+    "TACHI-S CO., LTD.",
+    "TACHI-S"
+   ],
+   "native_name": "株式会社タチエス",
+   "website": "https://www.tachi-s.co.jp/en/",
+   "category": "supplier",
+   "tags": [
+    "seating",
+    "interiors"
+   ],
+   "founded": 1954,
+   "hq_city": "Ōme",
+   "hq_country": "Japan",
+   "description": "Japanese maker of automotive seats and seat parts.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 8790,
+   "founders": [],
+   "products": [
+    "Automotive Seats"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Ōme",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Headquarters and Technical Monozukuri Center, 1-3-1 Suehiro-cho, Ome-shi, Tokyo 198-0025",
+     "lat": 35.787972,
+     "lng": 139.27583,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Anjo",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Technical Center Aichi and Aichi Plant, 125-2 Yanagihara, Toei-cho, Anjo-shi, Aichi 446-0007",
+     "lat": 34.9587,
+     "lng": 137.0803,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Iruma",
+     "region": "Saitama",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Musashi Plant, 108-13 Sayamagahara, Iruma-shi, Saitama 358-0032",
+     "lat": 35.835806,
+     "lng": 139.391139,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Suzuka",
+     "region": "Mie",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Suzuka Plant, 3600-10 Kamata, Misono-cho, Suzuka-shi, Mie 510-0261",
+     "lat": 34.881972,
+     "lng": 136.58417,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.tachi-s.co.jp/en/company/overview.html",
+    "https://www.tachi-s.co.jp/en/company/locations/domestic.html",
+    "https://en.wikipedia.org/wiki/Ōme,_Tokyo",
+    "https://en.wikipedia.org/wiki/Iruma,_Saitama"
+   ],
+   "confidence": "high",
+   "id": "tachi-s",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
+   "name": "TBK",
+   "aliases": [
+    "TBK Co., Ltd."
+   ],
+   "native_name": "株式会社TBK",
+   "website": "https://tbk-jp.com/en/",
+   "category": "supplier",
+   "tags": [
+    "chassis",
+    "powertrain",
+    "trucks",
+    "public"
+   ],
+   "founded": 1949,
+   "hq_city": "Machida",
+   "hq_country": "Japan",
+   "description": "Japanese maker of brakes, retarders, water and oil pumps and engine parts for trucks, buses and construction machinery.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 2721,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Machida",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Head Office, 4-21-1 Minami-Naruse, Machida City, Tokyo 194-0045",
+     "lat": 35.55417,
+     "lng": 139.44306,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Tsuruoka",
+     "region": "Yamagata",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tsuruoka Plant, 1-11-16 Takarada, Tsuruoka, Yamagata",
+     "lat": 38.72722,
+     "lng": 139.82667,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://tbk-jp.com/en/company/",
+    "https://en.wikipedia.org/wiki/Machida,_Tokyo",
+    "https://en.wikipedia.org/wiki/Tsuruoka,_Yamagata"
+   ],
+   "confidence": "high",
+   "id": "tbk",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
    "name": "Tokai Rika",
    "aliases": [
     "Tokai Rika Co., Ltd.",
@@ -3820,18 +8326,506 @@
      "lng": 136.907806,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Plymouth",
+     "region": "Michigan",
+     "country": "United States",
+     "country_code": "US",
+     "address": "TRAM, Inc., 47200 Port Street, Plymouth, MI 48170",
+     "lat": 42.387678,
+     "lng": -83.508078,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Zaventem",
+     "region": "Flemish Brabant",
+     "country": "Belgium",
+     "country_code": "BE",
+     "address": "Tokai Rika Belgium N.V., Ikaroslaan 37, 1930 Zaventem",
+     "lat": 50.86667,
+     "lng": 4.46667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Electronics Business Center Nagoya Office, Nagoya Building Sakurakan 7F, 4-2-25 Meieki, Nakamura-ku, Nagoya",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Yokohama",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Yokohama Office, SD 12 Bldg. 6F, 3-6-12 Shin-Yokohama, Kohoku-ku, Yokohama 222-0033",
+     "lat": 35.4442,
+     "lng": 139.6381,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Utsunomiya",
+     "region": "Tochigi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kita Kanto Office, big B Utsunomiya 5F, 1-6-12 Higashishukugo, Utsunomiya, Tochigi 321-0953",
+     "lat": 36.555,
+     "lng": 139.8825,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hiroshima",
+     "region": "Hiroshima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hiroshima Office, Hiroshima Daiichi Seimei OS Bldg. 6F, 1-2-21 Matoba-cho, Minami-ku, Hiroshima 732-0824",
+     "lat": 34.3914,
+     "lng": 132.4519,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toyota",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Toyota Plant, 2-47-1 Konosu-cho, Toyota, Aichi 471-0836",
+     "lat": 35.0824,
+     "lng": 137.1563,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toyokawa",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Otowa Plant, 1 Hirayama, Akasaka-cho, Toyokawa, Aichi 441-0295",
+     "lat": 34.826778,
+     "lng": 137.375917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Battle Creek",
+     "region": "Michigan",
+     "country": "United States",
+     "country_code": "US",
+     "address": "TRMI, Inc., 100 Hill Brady Road, Battle Creek, MI 49037",
+     "lat": 42.334548,
+     "lng": -85.275142,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Jackson",
+     "region": "Michigan",
+     "country": "United States",
+     "country_code": "US",
+     "address": "TAC Manufacturing, Inc., 4111 County Farm Road, Jackson, MI 49201",
+     "lat": 42.276489,
+     "lng": -84.474639,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Tecumseh",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "TRQSS, Inc., 255 Patillo Road, Tecumseh, ON N8N 2L9",
+     "lat": 42.3125,
+     "lng": -82.88528,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Salinas Victoria",
+     "region": "Nuevo León",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Tokai Rika Mexico, S.A. de C.V., Blvd. Interpuerto Monterrey No. 103, Parque Industrial Interpuerto, Salinas Victoria, N.L. 65500",
+     "lat": 25.967,
+     "lng": -100.3,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santa Bárbara d'Oeste",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "TRBR Indústria e Comércio Ltda., Avenida Marginal 1515, Polo Industrial, Santa Bárbara d'Oeste, SP 13458-840",
+     "lat": -22.75444,
+     "lng": -47.41417,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tianjin",
+     "region": "Tianjin",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Tianjin Tokairika Automotive Parts Co., Ltd., 200 Huanghai Road, Tianjin Economic-Technological Development Area, Tianjin",
+     "lat": 39.1336,
+     "lng": 117.2054,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Wuxi",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Wuxi Risho Technology Co., Ltd., 38 Changjiang Road, Wuxi National Hi-Tech Industrial Development Zone, Wuxi",
+     "lat": 31.5492,
+     "lng": 120.0572,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Foshan",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Foshan Tokairika Automotive Parts Co., Ltd., No. 10 Wusha Section, Shunpan Road, Daliang, Shunde, Foshan",
+     "lat": 23.0214,
+     "lng": 113.1216,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Taoyuan",
+     "region": "Taoyuan",
+     "country": "Taiwan",
+     "country_code": "TW",
+     "address": "Rica Auto Parts Co., Ltd., No. 1076, Sec. 3, Fuguo Road, Luzhu District, Taoyuan 338",
+     "lat": 24.9913,
+     "lng": 121.3143,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chonburi",
+     "region": "Chonburi",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "Tokai Rika Asia Co., Ltd., 700/104 Moo 5, Khlong Tamru, Mueang Chonburi, Chonburi 20000",
+     "lat": 13.3611,
+     "lng": 100.985,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Pluak Daeng",
+     "region": "Rayong",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "Tokai Rika (Thailand) Co., Ltd., 7/114 Mu 4, Map Yang Phon, Pluak Daeng, Rayong 21140",
+     "lat": 12.97222,
+     "lng": 101.21528,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santa Rosa",
+     "region": "Laguna",
+     "country": "Philippines",
+     "country_code": "PH",
+     "address": "TRP, Inc., Toyota Sta. Rosa (Laguna) Industrial Complex, Barangay Pulong Santa Cruz, Santa Rosa, Laguna 4026",
+     "lat": 14.32,
+     "lng": 121.12,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bekasi",
+     "region": "West Java",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "PT. Tokai Rika Indonesia, Jl. Selayar III Blok I-9, MM2100 Industrial Estate, Cikarang Barat, Bekasi 17845",
+     "lat": -6.2349,
+     "lng": 106.9923,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Karawang",
+     "region": "West Java",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "PT. Tokai Rika Safety Indonesia, Jl. Mitra Barat 1, Blok F 11, Kawasan Industri Mitrakarawang, Karawang 41363",
+     "lat": -6.302,
+     "lng": 107.3046,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "St Asaph",
+     "region": "Denbighshire",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "TRB Limited, 1 TRB Drive, St Asaph Business Park, St Asaph LL17 0JB",
+     "lat": 53.258,
+     "lng": -3.442,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lovosice",
+     "region": "Ústí nad Labem",
+     "country": "Czech Republic",
+     "country_code": "CZ",
+     "address": "TRCZ s.r.o., Průmyslová 1165, 410 02 Lovosice",
+     "lat": 50.515,
+     "lng": 14.05111,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.tokai-rika.co.jp/en/company/profile/",
     "https://www.tokai-rika.co.jp/en/company/kokunai/",
     "https://www.tokai-rika.co.jp/en/",
-    "https://en.wikipedia.org/wiki/%C5%8Cguchi,_Aichi"
+    "https://en.wikipedia.org/wiki/%C5%8Cguchi,_Aichi",
+    "https://www.tokai-rika.co.jp/en/company/plants/",
+    "https://www.tokai-rika.co.jp/en/company/kaigai/"
    ],
    "confidence": "high",
    "id": "tokai-rika",
    "segments": [
     "m3_auto_cov_3"
+   ]
+  },
+  {
+   "name": "Topre",
+   "aliases": [
+    "Topre Corporation"
+   ],
+   "native_name": "東プレ株式会社",
+   "website": "https://www.topre.co.jp/en/",
+   "category": "supplier",
+   "tags": [
+    "chassis",
+    "public"
+   ],
+   "founded": 1935,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Japanese maker of pressed automotive parts, refrigerated-transport equipment, air-conditioning equipment and electronic equipment.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange",
+   "employees": 6860,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Asahi Bldg., 3-12-2 Nihonbashi, Chuo-ku, Tokyo 103-0027",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Sagamihara",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Sagamihara Plant, 3-2-25 Minami Hashimoto, Chuo-ku, Sagamihara, Kanagawa 252-5287",
+     "lat": 35.567,
+     "lng": 139.367,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Higashihiroshima",
+     "region": "Hiroshima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hiroshima Plant, 128-50 Hachihonmatsu-cho Hara, Higashihiroshima, Hiroshima 739-0151",
+     "lat": 34.42639,
+     "lng": 132.74333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kaminokawa",
+     "region": "Tochigi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tochigi Plant, 3777 Kaminokawa, Kaminokawa-machi, Kawachi-gun, Tochigi 329-0611",
+     "lat": 36.439306,
+     "lng": 139.909861,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.topre.co.jp/en/company/profile.html",
+    "https://www.topre.co.jp/en/company/offices.html",
+    "https://en.wikipedia.org/wiki/Higashihiroshima",
+    "https://en.wikipedia.org/wiki/Kaminokawa,_Tochigi"
+   ],
+   "confidence": "high",
+   "id": "topre",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
+   "name": "Toyo Tire",
+   "aliases": [
+    "Toyo Tire Corporation",
+    "Toyo Tires"
+   ],
+   "native_name": "TOYO TIRE株式会社",
+   "website": "https://www.toyotires-global.com",
+   "category": "supplier",
+   "tags": [
+    "tyres",
+    "public"
+   ],
+   "founded": 1945,
+   "hq_city": "Itami",
+   "hq_country": "Japan",
+   "description": "Japanese maker of tyres for passenger vehicles, light trucks, trucks and buses, and of anti-vibration rubber parts for vehicles.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (5105)",
+   "employees": 10702,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Itami",
+     "region": "Hyogo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "2-2-13 Fujinoki, Itami City, Hyogo 664-0847",
+     "lat": 34.783,
+     "lng": 135.4,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Kawanishi",
+     "region": "Hyogo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Corporate Technology Center, 3-10-1 Yato, Kawanishi, Hyogo 666-0131",
+     "lat": 34.833,
+     "lng": 135.417,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tokyo Office, 4-12-4 Higashishinagawa, Shinagawa-ku, Tokyo 140-0002",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Miyoshi",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Automotive Parts Technical Center and Nagoya Office, 3 Syogayama, Uchikoshi-cho, Miyoshi, Aichi 470-0213",
+     "lat": 35.08944,
+     "lng": 137.074833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hiroshima",
+     "region": "Hiroshima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hiroshima Office, 1-13-20 Hikari-machi, Higashi-ku, Hiroshima 732-0052",
+     "lat": 34.3914,
+     "lng": 132.4519,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Iwanuma",
+     "region": "Miyagi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Sendai Plant, 3-5-1 Fukiage, Iwanuma, Miyagi 989-2484",
+     "lat": 38.104278,
+     "lng": 140.870167,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Costa Mesa",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Toyo Tire Holdings of Americas, 3565 Harbor Blvd, Costa Mesa, CA 92626",
+     "lat": 33.665,
+     "lng": -117.9122,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Richmond",
+     "region": "British Columbia",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Toyo Tire Canada, 7791 Nelson Road, Unit 120, Richmond, BC V6W 1G3",
+     "lat": 49.167,
+     "lng": -123.133,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Toyo Tire (Shanghai), Room 323, 686 Jiujiang Road, Huangpu District, Shanghai",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.toyotires-global.com/corporate/data/",
+    "https://www.toyotires-global.com/corporate/network/",
+    "https://www.toyotires-global.com/corporate/oversea_network/",
+    "https://companiesmarketcap.com/toyo-tire/marketcap/",
+    "https://en.wikipedia.org/wiki/Itami,_Hyōgo",
+    "https://en.wikipedia.org/wiki/Kawanishi,_Hyōgo",
+    "https://en.wikipedia.org/wiki/Miyoshi,_Aichi",
+    "https://en.wikipedia.org/wiki/Iwanuma"
+   ],
+   "confidence": "high",
+   "id": "toyo-tire",
+   "segments": [
+    "m5_auto_cov_4"
    ]
   },
   {
@@ -3867,12 +8861,291 @@
      "lng": 136.8529,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Troy",
+     "region": "Michigan",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Toyoda Gosei North America Corporation (regional headquarters), 1400 Stephenson Highway, Troy, MI 48083",
+     "lat": 42.547345,
+     "lng": -83.120511,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Toyoda Gosei (China) Investment Co., Ltd. (regional headquarters), No. 611 Chunguang Road, Xinzhuang Industry Zone, Shanghai 201108",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Phan Thong",
+     "region": "Chonburi",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "Toyoda Gosei Asia Co., Ltd. (regional headquarters), 700/489 Moo 4, Amata Nakorn Industrial Estate, Bankao, Phan Thong, Chonburi 20160",
+     "lat": 13.4706,
+     "lng": 101.0969,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Saarbrücken",
+     "region": "Saarland",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Toyoda Gosei Europe GmbH, Ernst-Abbe-Str. 3, 66115 Saarbrücken",
+     "lat": 49.233,
+     "lng": 7.0,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Inazawa",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kitajima Technical Center, 30 Nishinomachi, Kitajima, Inazawa, Aichi 492-8540",
+     "lat": 35.2647,
+     "lng": 136.7969,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ama",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Miwa Technical Center, 1-1 Higashitakasuka, Futatsudera, Ama, Aichi 490-1207",
+     "lat": 35.200444,
+     "lng": 136.783222,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tokyo Sales Branch, 3F Kishimoto Building, 2-2-1 Marunouchi, Chiyoda-ku, Tokyo 100-0005",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Nagoya Marunouchi Office, 8F, I-FOREST Nagoya Fushimi, 2-8-1 Nishiki, Naka-ku, Nagoya 460-0003",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ichinomiya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Bisai Plant, 40 Higashishimoshiro, Meichi, Ichinomiya, Aichi 494-8502",
+     "lat": 35.30389,
+     "lng": 136.80306,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mori",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Morimachi Plant, 1310-128 Mutsumi, Mori-machi, Shuchi-gun, Shizuoka 437-0213",
+     "lat": 34.833,
+     "lng": 137.933,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seto",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Seto Plant, 141 Sosaku, Seto, Aichi 489-8452",
+     "lat": 35.223583,
+     "lng": 137.084194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Inabe",
+     "region": "Mie",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Inabe Plant, 6-1 Fujigaoka, Fujiwara-cho, Inabe, Mie 511-0508",
+     "lat": 35.11556,
+     "lng": 136.56139,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Perryville",
+     "region": "Missouri",
+     "country": "United States",
+     "country_code": "US",
+     "address": "TG Missouri Corporation, 2200 Plattin Road, Perryville, MO 63775",
+     "lat": 37.72806,
+     "lng": -89.86111,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lebanon",
+     "region": "Kentucky",
+     "country": "United States",
+     "country_code": "US",
+     "address": "TG Kentucky, LLC, 633 E. Main Street, Lebanon, KY 40033",
+     "lat": 37.574804,
+     "lng": -85.239523,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Brighton",
+     "region": "Michigan",
+     "country": "United States",
+     "country_code": "US",
+     "address": "TG Fluid Systems USA Corporation, 100 Brighton Interior Drive, Brighton, MI 48116",
+     "lat": 42.543371,
+     "lng": -83.805802,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Hopkinsville",
+     "region": "Kentucky",
+     "country": "United States",
+     "country_code": "US",
+     "address": "TG Automotive Sealing Kentucky, LLC, 501 Frank Yost Lane, Hopkinsville, KY 42240",
+     "lat": 36.803431,
+     "lng": -87.388858,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "San Antonio",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Toyoda Gosei Texas, LLC, 1 Lone Star Pass, Building 31, San Antonio, TX 78264",
+     "lat": 29.425,
+     "lng": -98.4939,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Waterville",
+     "region": "Quebec",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Waterville TG Inc., 10 rue Dépôt, Waterville, QC J0B 3H0",
+     "lat": 45.267,
+     "lng": -71.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Irapuato",
+     "region": "Guanajuato",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Toyoda Gosei Irapuato Mexico, S.A. de C.V., Río San Lorenzo 842, Fracc. Industrial Castro del Río, Irapuato, Guanajuato 36813",
+     "lat": 20.667,
+     "lng": -101.35,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Itapetininga",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "GDBR Indústria e Comércio de Componentes Químicos e de Borracha Ltda., Estrada Municipal Olavo Egydio de Souza Aranha Setúbal 1000, Itapetininga, SP 18208-860",
+     "lat": -23.59167,
+     "lng": -48.05306,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Klášterec nad Ohří",
+     "region": "Ústí nad Labem",
+     "country": "Czech Republic",
+     "country_code": "CZ",
+     "address": "Toyoda Gosei Czech, s.r.o., Průmyslová 2, 431 51 Klášterec nad Ohří",
+     "lat": 50.39028,
+     "lng": 13.17194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tianjin",
+     "region": "Tianjin",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Tianjin Toyoda Gosei Co., Ltd., No. 4 Libei Street, Sanjing Road, Dongli Development Area, Tianjin 300300",
+     "lat": 39.1336,
+     "lng": 117.2054,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Foshan",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Toyoda Gosei (Foshan) Auto Parts Co., Ltd., No. 3 Wusha Section, Shunpan Road, Daliang, Shunde, Foshan 528333",
+     "lat": 23.0214,
+     "lng": 113.1216,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Haiphong",
+     "region": "Haiphong",
+     "country": "Vietnam",
+     "country_code": "VN",
+     "address": "Toyoda Gosei Haiphong Co., Ltd., Land Plots M&K, Japan-Haiphong Industrial Zone, Hong An Ward, Hai Phong",
+     "lat": 20.865139,
+     "lng": 106.683833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Karawang",
+     "region": "West Java",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "PT Toyoda Gosei Indonesia, Jl. Industri Raya Lot MM-25, KIIC, Telukjambe Barat, Karawang 41361",
+     "lat": -6.302,
+     "lng": 107.3046,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.toyoda-gosei.com/kigyou/gaiyou/company/",
     "https://companiesmarketcap.com/toyoda-gosei/marketcap/",
-    "https://en.wikipedia.org/wiki/Kiyosu,_Aichi"
+    "https://en.wikipedia.org/wiki/Kiyosu,_Aichi",
+    "https://www.toyoda-gosei.com/kigyou/kyoten/japan/",
+    "https://www.toyoda-gosei.com/kigyou/kyoten/usa/",
+    "https://www.toyoda-gosei.com/kigyou/kyoten/asia/",
+    "https://www.toyoda-gosei.com/kigyou/kyoten/europe/"
    ],
    "confidence": "high",
    "id": "toyoda-gosei",
@@ -3956,6 +9229,145 @@
    "id": "toyota",
    "segments": [
     "m1_auto_cov_1"
+   ]
+  },
+  {
+   "name": "Toyota Auto Body",
+   "aliases": [
+    "TOYOTA AUTO BODY CO.,LTD."
+   ],
+   "native_name": "トヨタ車体株式会社",
+   "website": "https://www.toyota-body.co.jp/english",
+   "category": "automaker",
+   "tags": [
+    "passenger_cars",
+    "suvs",
+    "division"
+   ],
+   "founded": 1945,
+   "hq_city": "Kariya",
+   "hq_country": "Japan",
+   "description": "Toyota subsidiary in Japan that plans, develops and builds Toyota vehicles.",
+   "parent": "Toyota",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 17712,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Kariya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Head Office and Fujimatsu Plant, 100 Kanayama, Ichiriyama-cho, Kariya, Aichi 448-8666",
+     "lat": 34.9893,
+     "lng": 137.0021,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Toyota",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kotobuki New Development Center, 1-36-1 Kotobuki-cho, Toyota, Aichi 471-0834",
+     "lat": 35.0824,
+     "lng": 137.1563,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Inabe",
+     "region": "Mie",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Inabe Plant, 10 Ichinohara, Inabe-cho, Inabe, Mie 511-0201",
+     "lat": 35.11556,
+     "lng": 136.56139,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tokyo Office, 2-12-24 Sengoku, Koto-ku, Tokyo 135-0015",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Osaka",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Osaka Office, Matsuya Building No. 27 13F, 5-1-18 Miyahara, Yodogawa-ku, Osaka 532-0003",
+     "lat": 34.6939,
+     "lng": 135.5022,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.toyota-body.co.jp/english/corporate/profile",
+    "https://en.wikipedia.org/wiki/Inabe,_Mie"
+   ],
+   "confidence": "high",
+   "id": "toyota-auto-body",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
+   "name": "Toyota Battery",
+   "aliases": [
+    "TOYOTA BATTERY Co., Ltd.",
+    "Primearth EV Energy"
+   ],
+   "native_name": "トヨタバッテリー株式会社",
+   "website": "https://www.toyota-battery.com/en/",
+   "category": "battery",
+   "tags": [
+    "division"
+   ],
+   "founded": 1996,
+   "hq_city": "Kosai",
+   "hq_country": "Japan",
+   "description": "Japanese maker of nickel-metal hydride and lithium-ion batteries and battery management systems for hybrid and electric vehicles.",
+   "parent": "Toyota",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 5716,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Kosai",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "20 Okasaki, Kosai, Shizuoka 431-0422",
+     "lat": 34.718444,
+     "lng": 137.531611,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.toyota-battery.com/en/",
+    "https://www.toyota-battery.com/company/",
+    "https://en.wikipedia.org/wiki/Kosai,_Shizuoka",
+    "https://en.wikipedia.org/wiki/Primearth_EV_Energy"
+   ],
+   "confidence": "high",
+   "id": "toyota-battery",
+   "segments": [
+    "m5_auto_cov_4"
    ]
   },
   {
@@ -4054,11 +9466,279 @@
      "lng": 139.5939,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Reynoldsburg",
+     "region": "Ohio",
+     "country": "United States",
+     "country_code": "US",
+     "address": "TS Tech Americas, Inc. (Americas head office and R&D), 8458 East Broad Street, Reynoldsburg, OH 43068",
+     "lat": 39.96,
+     "lng": -82.78472,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bangkok",
+     "region": "Bangkok",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "TS Tech Asian Co., Ltd. (Asia management and R&D), Bangkok Business Center Building 24F, 29 Soi Sukhumvit 63, Sukhumvit Road, Watthana, Bangkok 10110",
+     "lat": 13.7525,
+     "lng": 100.4942,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "TS Tech (Hong Kong) Co., Ltd. (China management), Suite 1605, 16/F, Tower 1, Silvercord, 30 Canton Road, Tsim Sha Tsui, Kowloon",
+     "lat": 22.3,
+     "lng": 114.2,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Guangzhou",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Guangzhou TS Tech Automotive Interior Research & Development Co., Ltd., U3406-3408, CITIC Plaza, No. 233 Tianhe North Road, Tianhe District, Guangzhou 510620",
+     "lat": 23.13,
+     "lng": 113.26,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Wolfsburg",
+     "region": "Lower Saxony",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "TS Tech Deutschland GmbH (sales and R&D), Peter-Hurst-Straße 1b, 38444 Wolfsburg",
+     "lat": 52.4231,
+     "lng": 10.7872,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Makati",
+     "region": "Metro Manila",
+     "country": "Philippines",
+     "country_code": "PH",
+     "address": "TS Tech Business Services Philippines, Inc., 4th and 6th Floors, 6780 Ayala Avenue Building, San Lorenzo, Makati 1223",
+     "lat": 14.5567,
+     "lng": 121.0214,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gyoda",
+     "region": "Saitama",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Gyoda Plant, 3600 No, Gyoda-shi, Saitama 361-0026",
+     "lat": 36.13889,
+     "lng": 139.455639,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hamamatsu",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hamamatsu Plant, 358 Zenji, Hamana-ku, Hamamatsu-shi, Shizuoka 434-0025",
+     "lat": 34.7108,
+     "lng": 137.7275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Suzuka",
+     "region": "Mie",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Suzuka Plant, 60 Kida-cho, Suzuka-shi, Mie 513-0015",
+     "lat": 34.881972,
+     "lng": 136.58417,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kikuchi",
+     "region": "Kumamoto",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kyusyu TS Co., Ltd., 1890 Akahoshi, Kikuchi-shi, Kumamoto 861-1311",
+     "lat": 32.9794,
+     "lng": 130.8133,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lincoln",
+     "region": "Nebraska",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Tri-Con Industries, Ltd., 4000 N.W. 44th Street, Lincoln, NE 68524",
+     "lat": 40.853518,
+     "lng": -96.782127,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Canal Winchester",
+     "region": "Ohio",
+     "country": "United States",
+     "country_code": "US",
+     "address": "TS Trim Industries Inc., 6380 Canal Street, Canal Winchester, OH 43110",
+     "lat": 39.851135,
+     "lng": -82.829954,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Boaz",
+     "region": "Alabama",
+     "country": "United States",
+     "country_code": "US",
+     "address": "TS Tech Alabama, LLC, 1685 North Main Street, Boaz, AL 35957",
+     "lat": 34.227714,
+     "lng": -86.173089,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "New Castle",
+     "region": "Indiana",
+     "country": "United States",
+     "country_code": "US",
+     "address": "TS Tech Indiana, LLC, 3800 Brooks Drive, New Castle, IN 47362",
+     "lat": 39.881679,
+     "lng": -85.382048,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Newmarket",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "TS Tech Canada Inc., 17855 Leslie Street, Newmarket, ON L3Y 3E3",
+     "lat": 44.05806,
+     "lng": -79.45833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Irapuato",
+     "region": "Guanajuato",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "TST Manufacturing de Mexico, S. de R.L. de C.V., Río Ota 978, Parque Tecnoindustrial Castro del Río, Irapuato, Guanajuato 36814",
+     "lat": 20.667,
+     "lng": -101.35,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Leme",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "TS Tech do Brasil Ltda., Rua 27 de Outubro 400, Polo Industrial Paulo Kinock II, Leme, SP 13612-460",
+     "lat": -22.18611,
+     "lng": -47.39056,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Wuhan",
+     "region": "Hubei",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Wuhan TS-GSK Auto Parts Co., Ltd., No. 187 Wanjiahu Road, Wuhan Economic and Technological Development Zone, Wuhan 430056",
+     "lat": 30.595,
+     "lng": 114.2975,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ningbo",
+     "region": "Zhejiang",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Ningbo TS Automotive Interior Inc., 5 Tianshan Road, Ningbo Export Processing Zone, Ningbo 315806",
+     "lat": 29.869,
+     "lng": 121.554,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chongqing",
+     "region": "Chongqing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Chongqing TS Auto Parts Co., Ltd., Fengshu Intelligent Garden Building 1, No. 2 Gangtong 4th Road, Mu'er Town, Liangjiang New District, Chongqing",
+     "lat": 29.5637,
+     "lng": 106.5504,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nong Khae",
+     "region": "Saraburi",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "TS Tech (Thailand) Co., Ltd., 88 Moo 6, WHA Saraburi Industrial Land, Nong Pla Mo, Nong Khae, Saraburi 18140",
+     "lat": 14.33917,
+     "lng": 100.86167,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Purwakarta",
+     "region": "West Java",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "PT. TS Tech Indonesia, Kawasan Industri Kota Bukit Indah, Blok A II No. 3 & 4, Wanakerta, Bungursari, Purwakarta 41181",
+     "lat": -6.556,
+     "lng": 107.4421,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Neemrana",
+     "region": "Rajasthan",
+     "country": "India",
+     "country_code": "IN",
+     "address": "TS Tech Sun Rajasthan Private Limited, SP2 5&6, NIC (Majrakath), Neemrana, Rajasthan 301705",
+     "lat": 27.98889,
+     "lng": 76.38833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Częstochowa",
+     "region": "Silesia",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "TS Tech Poland sp. z o.o., ul. Legionów 202/210, 42-200 Częstochowa",
+     "lat": 50.8,
+     "lng": 19.117,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.tstech.co.jp/english/company/profile/",
-    "https://en.wikipedia.org/wiki/Asaka,_Saitama"
+    "https://en.wikipedia.org/wiki/Asaka,_Saitama",
+    "https://www.tstech.co.jp/english/company/networkfc/",
+    "https://www.tstech.co.jp/english/company/networkjp/",
+    "https://www.tstech.co.jp/english/company/networkfc/data.csv",
+    "https://www.tstech.co.jp/english/company/networkjp/data.csv"
    ],
    "confidence": "high",
    "id": "ts-tech",
@@ -4163,6 +9843,63 @@
    "id": "uno-minda",
    "segments": [
     "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Verkor",
+   "aliases": [
+    "VERKOR SAS"
+   ],
+   "native_name": "Verkor",
+   "website": "https://verkor.com/en/",
+   "category": "battery",
+   "tags": [],
+   "founded": 2020,
+   "hq_city": "Grenoble",
+   "hq_country": "France",
+   "description": "French maker of low-carbon lithium-ion battery cells and modules for electric vehicles, with a gigafactory near Dunkirk.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "More than EUR 2bn in Series C equity, EIB debt and subsidies announced in September 2023",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Grenoble",
+     "region": "Auvergne-Rhône-Alpes",
+     "country": "France",
+     "country_code": "FR",
+     "address": "Verkor Innovation Centre, 2-4 rue Charles Berthier, 38000 Grenoble",
+     "lat": 45.1715,
+     "lng": 5.7224,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Bourbourg",
+     "region": "Hauts-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "Gigafactory Verkor, 7264 route du Cap Horn, 59630 Bourbourg",
+     "lat": 50.9472,
+     "lng": 2.1986,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://verkor.com/en/about-us/",
+    "https://verkor.com/en/contact/",
+    "https://verkor.com/en/verkor-secures-more-than-e2-billion-to-launch-high-performance-battery-gigafactory-in-france-and-accelerate-future-sustainable-mobility/",
+    "https://api.gleif.org/api/v1/lei-records/9695001AMNKSVRXJYZ19",
+    "https://en.wikipedia.org/wiki/Bourbourg"
+   ],
+   "confidence": "high",
+   "id": "verkor",
+   "segments": [
+    "m5_auto_cov_4"
    ]
   },
   {
@@ -4328,6 +10065,62 @@
    ]
   },
   {
+   "name": "Vuteq",
+   "aliases": [
+    "VUTEQ CORPORATION"
+   ],
+   "native_name": "ビューテック株式会社",
+   "website": "https://www.vuteq.co.jp/eng/",
+   "category": "supplier",
+   "tags": [
+    "interior"
+   ],
+   "founded": 1964,
+   "hq_city": "Toyota",
+   "hq_country": "Japan",
+   "description": "Japanese maker and assembler of automotive glass and plastic parts, with contract production and logistics for car makers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 14994,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Toyota",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "9-30-3 Umetsubo-cho, Toyota City, Aichi 471-8522",
+     "lat": 35.0824,
+     "lng": 137.1563,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Amagasaki",
+     "region": "Hyogo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "West Japan Division Office, 16-3 Kitahatsushima-cho, Amagasaki, Hyogo 660-0834",
+     "lat": 34.733,
+     "lng": 135.4,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.vuteq.co.jp/eng/company/outline/",
+    "https://www.vuteq.co.jp/eng/office/office/"
+   ],
+   "confidence": "high",
+   "id": "vuteq",
+   "segments": [
+    "m5_auto_cov_4"
+   ]
+  },
+  {
    "name": "Yamaha Motor",
    "aliases": [
     "Yamaha Motor Co., Ltd.",
@@ -4414,11 +10207,288 @@
      "lng": 139.35,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tokyo Office, Shinagawa Intercity Tower C 13F, 2-15-3 Konan, Minato-ku, Tokyo 108-6213",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santa Ana",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Yokohama Corporation of North America and Yokohama Tire Corporation, 1 MacArthur Place, Suite 900, Santa Ana, CA 92707",
+     "lat": 33.700157,
+     "lng": -117.867931,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Wakefield",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Yokohama Off-Highway Tires America, Inc., 201 Edgewater Drive, Suite 285, Wakefield, MA 01880",
+     "lat": 42.520886,
+     "lng": -71.044111,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Düsseldorf",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Yokohama Europe GmbH, Monschauer Straße 12, 40549 Düsseldorf",
+     "lat": 51.2256,
+     "lng": 6.7767,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Amsterdam",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Alliance Tire Europe B.V., Vesta Building, Herikerbergweg 181, 1101 CN Amsterdam",
+     "lat": 52.3731,
+     "lng": 4.8925,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Yokohama Pneumatici S.r.l., Via Tonale 26, 20125 Milan",
+     "lat": 45.4669,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milton Keynes",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Yokohama H.P.T. Ltd., Dawson Road, Mount Farm, Bletchley, Milton Keynes MK1 1QY",
+     "lat": 52.04,
+     "lng": -0.76,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Warsaw",
+     "region": "Masovia",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "Yokohama CEE Sp. z o.o., Aleje Jerozolimskie 132-136, 02-305 Warsaw",
+     "lat": 52.23,
+     "lng": 21.0111,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Yokohama Rubber (China) Co., Ltd., 10F, Gubei SOHO, 188 Ruby Road, Shanghai 201103",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bangkok",
+     "region": "Bangkok",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "Yokohama Asia Co., Ltd., 23rd Floor, Thanapoom Tower, 1550 New Petchburi Road, Makkasan, Ratchathewi, Bangkok 10400",
+     "lat": 13.7525,
+     "lng": 100.4942,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "ATC Tires Private Ltd. head office, Unit No. 1001, 10th Floor, Tower A, Embassy 247, LBS Marg, Vikhroli West, Mumbai 400083",
+     "lat": 19.076,
+     "lng": 72.8777,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mishima",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Mishima Plant, 8-1 Minami-Futsukamachi, Mishima City, Shizuoka 411-0832",
+     "lat": 35.1185,
+     "lng": 138.918556,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ise",
+     "region": "Mie",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Mie Plant, 1038 Takabuku, Misono-cho, Ise City, Mie 516-8530",
+     "lat": 34.483,
+     "lng": 136.717,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shinshiro",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shinshiro Plant, 1 Furuyashiki, Noda, Shinshiro City, Aichi 441-1343",
+     "lat": 34.8989389,
+     "lng": 137.4977194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Onomichi",
+     "region": "Hiroshima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Onomichi Plant, 20 Higashi-Onomichi, Onomichi City, Hiroshima 722-0051",
+     "lat": 34.417,
+     "lng": 133.2,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "West Point",
+     "region": "Mississippi",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Yokohama Tire Manufacturing Mississippi, LLC, 1 Yokohama Blvd, West Point, MS 39773",
+     "lat": 33.60611,
+     "lng": -88.6525,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Charles City",
+     "region": "Iowa",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Yokohama TWS North America, Inc., Charles City Plant, 1200 Rove Avenue, Charles City, IA 50616",
+     "lat": 43.047677,
+     "lng": -92.691457,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Tivoli",
+     "region": "Lazio",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Yokohama TWS S.p.A., Tivoli Plant, Via Nazionale Tiburtina 143, Tivoli",
+     "lat": 41.95972,
+     "lng": 12.79806,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Otrokovice",
+     "region": "Zlín",
+     "country": "Czech Republic",
+     "country_code": "CZ",
+     "address": "Yokohama TWS Czech Republic a.s., Otrokovice Plant, Tomáše Bati 1740, 765 01 Otrokovice",
+     "lat": 49.21,
+     "lng": 17.53083,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ruma",
+     "region": "Vojvodina",
+     "country": "Serbia",
+     "country_code": "RS",
+     "address": "Yokohama TWS Serbia d.o.o., Ruma Plant, Industrijska bb, 22400 Ruma",
+     "lat": 45.0,
+     "lng": 19.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kranj",
+     "region": "Upper Carniola",
+     "country": "Slovenia",
+     "country_code": "SI",
+     "address": "Yokohama TWS Slovenia d.o.o., Kranj Plant, Škofjeloška cesta 6, 4000 Kranj",
+     "lat": 46.233,
+     "lng": 14.367,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hangzhou",
+     "region": "Zhejiang",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Hangzhou Yokohama Tire Co., Ltd., No. 55, No. 3 Street, Hangzhou Economic and Technological Development Area, Hangzhou 310018",
+     "lat": 30.267,
+     "lng": 120.153,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Suzhou",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Suzhou Yokohama Tire Co., Ltd., No. 158 Huaqiao Road, Xuguan Industrial Park, Suzhou 215151",
+     "lat": 31.3,
+     "lng": 120.6194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bahadurgarh",
+     "region": "Haryana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Yokohama India Pvt. Ltd., Plot No. 1, Sector 4B, HSIIDC Bahadurgarh Industrial Estate, Jhajjar, Haryana 124507",
+     "lat": 28.68,
+     "lng": 76.92,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Visakhapatnam",
+     "region": "Andhra Pradesh",
+     "country": "India",
+     "country_code": "IN",
+     "address": "ATC Tires AP Private Ltd., Visakhapatnam Plant, Denotified Area, Atchutapuram, Anakapalle, Andhra Pradesh 531011",
+     "lat": 17.6939,
+     "lng": 83.2922,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.y-yokohama.com/global/profile/company/",
-    "https://en.wikipedia.org/wiki/Hiratsuka,_Kanagawa"
+    "https://en.wikipedia.org/wiki/Hiratsuka,_Kanagawa",
+    "https://www.y-yokohama.com/global/profile/location/lab/",
+    "https://www.y-yokohama.com/global/profile/pdf/co-profileE.pdf"
    ],
    "confidence": "high",
    "id": "yokohama-rubber",
@@ -4478,6 +10548,93 @@
    "id": "zoomlion",
    "segments": [
     "m3_auto_cov_3"
+   ]
+  },
+  {
+   "name": "Škoda Auto",
+   "aliases": [
+    "ŠKODA AUTO a.s.",
+    "Škoda",
+    "Skoda Auto",
+    "Skoda"
+   ],
+   "native_name": "Škoda Auto a.s.",
+   "website": "https://www.skoda-auto.com",
+   "category": "automaker",
+   "tags": [
+    "passenger_cars",
+    "suvs",
+    "bev",
+    "division"
+   ],
+   "founded": 1895,
+   "hq_city": "Mladá Boleslav",
+   "hq_country": "Czech Republic",
+   "description": "Czech car maker in the Volkswagen Group, building passenger cars and SUVs including battery-electric models.",
+   "parent": "Volkswagen",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 34006,
+   "founders": [
+    "Václav Laurin",
+    "Václav Klement"
+   ],
+   "products": [
+    "Elroq",
+    "Enyaq",
+    "Octavia",
+    "Karoq",
+    "Fabia"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Mladá Boleslav",
+     "region": "Central Bohemian Region",
+     "country": "Czech Republic",
+     "country_code": "CZ",
+     "address": "tř. Václava Klementa 869, 293 01 Mladá Boleslav",
+     "lat": 50.4125,
+     "lng": 14.90444,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Kvasiny",
+     "region": "Hradec Králové Region",
+     "country": "Czech Republic",
+     "country_code": "CZ",
+     "address": "Kvasiny Plant",
+     "lat": 50.2125,
+     "lng": 16.26333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Vrchlabí",
+     "region": "Hradec Králové Region",
+     "country": "Czech Republic",
+     "country_code": "CZ",
+     "address": "Vrchlabí Plant",
+     "lat": 50.62778,
+     "lng": 15.61028,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/529900I8XOZDM4ZQSQ21",
+    "https://reporting.skoda-auto.com/",
+    "https://www.skoda-auto.com/company/about",
+    "https://en.wikipedia.org/wiki/Mladá_Boleslav",
+    "https://en.wikipedia.org/wiki/Kvasiny",
+    "https://en.wikipedia.org/wiki/Vrchlabí",
+    "https://en.wikipedia.org/wiki/%C5%A0koda_Auto"
+   ],
+   "confidence": "high",
+   "id": "skoda-auto",
+   "segments": [
+    "m5_auto_cov_4"
    ]
   }
  ]

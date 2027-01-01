@@ -1,0 +1,75 @@
+name	reason
+ORIX	held, scope: diversified (insurance, leasing, real estate, private equity); segment table not read. Own profile names Tokyo and Osaka headquarters
+Edward Jones	held: no dated exact headcount on a readable page; GLEIF YZRCLX72FTV74B522G90 (ISSUED) gives HQ 12555 Manchester Road, St. Louis
+Virtus Investment Partners	held: own contact page names the headquarters (One Financial Plaza, Hartford) but no dated AUM on the pages read
+Guggenheim Investments	held: AUM USD 237.6bn at 30 Sep 2026 on its own site, but no page names a headquarters; the ISSUED GLEIF record (227 West Monroe Street, Chicago) is for Guggenheim Partners Investment Management, LLC, one of several affiliates
+Brown Brothers Harriman	held: own site gives AUM USD 120.4bn and USD 6.2tn under custody at 30 Jun 2026; custody looks like the main business, so it would be a bank, and then no bar is shown (private; headcount is a floor, 6,000+). GLEIF 5493006KMX1VFTPYPW14 HQ 140 Broadway, New York
+Asset Management One	held: own site names the Tokyo head office (Tekko Building, 1-8-2 Marunouchi); no dated AUM on the pages read
+DekaBank	held: GLEIF 0W2PZJM8XOY22M4GG883 (ISSUED) gives HQ Große Gallusstraße 14, Frankfurt; no dated headcount or customer-asset total read (robots.txt denies its report PDFs)
+Zürcher Kantonalbank	held: own page gives 6,000 employees, rounded and undated; GLEIF 165GRDQ39W63PHVONY02 (ISSUED) HQ Bahnhofstrasse 9, Zurich
+Creative Planning	AUM stated only as a floor that mixes management and advisement (USD 780bn+); GLEIF HQ 5454 W. 110th Street, Overland Park
+Corient	only a floor (USD 550bn+ client assets); no group headquarters page or GLEIF record found
+Evelyn Partners	AUM GBP 68.6bn at 31 Dec 2025, below the bar
+CAPTRUST	only assets under advisement stated; no GLEIF record of the firm
+Mariner	no firm AUM on the page read
+Hightower	no firm AUM on the pages read
+Kennedy Lewis	no dated AUM or HQ statement read on klimllc.com; not pursued
+Payden & Rygel	no dated AUM read on the home page; not pursued
+Perpetual	no dated AUM read on the home page; not pursued
+Brown Advisory	home page is a near-empty region gate (755 characters); not pursued. GLEIF HQ Baltimore
+Pzena	AUM USD 87bn, below the bar
+GLP	AUM about USD 79bn, undated on its home page; HQ not checked
+Metrobank	market cap USD 4.44bn (companiesmarketcap), below the bar; GLEIF HQ Makati
+PGGM	own site answered HTTP 403 (refusal)
+TCW	own site served a block page (refusal)
+GTCR	own site served a block page (refusal)
+AustralianSuper	own site answered HTTP 403 (refusal)
+Alpha Bank	own site answered HTTP 403 (refusal)
+Banco Santander-Chile	own site answered HTTP 403 (refusal)
+LaSalle Investment Management	own site answered HTTP 403 (refusal)
+Global X	own site answered HTTP 429 (refusal)
+TransUnion	own site answered HTTP 403 (refusal); also a data company, scope doubtful
+Dubai Financial Market	own site answered HTTP 429 (refusal)
+Itaú Unibanco	own site is on the barred list
+Clearlake	own site is on the barred list
+VanEck	robots.txt crawl delay (t.py DELAY); not read
+Coller Capital	robots.txt denies or gave no answer; also now part of EQT
+Saudi National Bank	own site gave no robots.txt answer; GLEIF 5586006ZEFQ542K7CY16 HQ Riyadh
+Samsung Asset Management	own site gave no usable robots.txt answer (502)
+Eurizon	home page redirects (302) and was not followed; AUM not read. GLEIF HQ Via Melchiorre Gioia 22, Milan; Intesa Sanpaolo unit
+CVC	held: GLEIF HQ is St Helier; its offices page names no headquarters
+Vista Equity Partners	held: GLEIF record LAPSED (Oakland); offices page lists Austin first but names no headquarters
+Golub Capital	held: GLEIF 254900XGOVZIGZL9FR59 (ISSUED) gives Chicago, its own page lists New York first; AUM is a floor that includes leverage
+PAG	held: contact page lists offices and names no headquarters
+Silver Lake	held: no headquarters page
+CaixaBank	held: GLEIF address is the Valencia legal seat, not where it is run from
+Bank of Baroda	own site gave no robots.txt answer; GLEIF HQ Mumbai
+GF Securities	GLEIF record LAPSED; no other HQ source read
+China Merchants Securities	GLEIF record LAPSED and own robots.txt denies us
+Guosen Securities	GLEIF record LAPSED
+Everbright Securities	GLEIF record LAPSED
+Shenwan Hongyuan	GLEIF record LAPSED
+Bank of Suzhou	GLEIF record LAPSED
+CICC	own English site's robots.txt answered 521; not read
+Banorte	own site gave no robots.txt answer
+SinoPac	own site gave no robots.txt answer
+SouthState	no usable GLEIF record; no HQ page read
+Commerce Bancshares	no usable GLEIF record; no HQ page read
+Kyoto Financial Group	no usable GLEIF record; no HQ page read
+Iyogin Holdings	no usable GLEIF record; no HQ page read
+Masraf Al Rayan	no usable GLEIF record
+Chang Hwa Bank	no usable GLEIF record
+AIB	barred
+Equifax	scope: data company, not a finance category
+Bajaj Finance	scope: non-bank lender, no category in the schema
+Mitsubishi HC Capital	scope: leasing, no category in the schema
+East Money	scope: online platform, fintech
+China Asset Management	held: USD 464.5bn AUM on its English home page is undated; GLEIF 3003004EF16H3EQG2C52 (ISSUED) gives HQ Beijing, 6 Beichen West Road
+Harvest Fund Management	held: USD 207bn AUM on its Hong Kong site is undated; GLEIF address is a Shanghai free-trade-zone seat
+SBI Funds Management	held: no dated AUM on its about page; GLEIF 335800ES69GBGRRH7193 (ISSUED) HQ Crescenzo, Bandra Kurla Complex, Mumbai
+CI Financial	held: no AUM on its about page; GLEIF HQ 15 York Street, Toronto
+China Southern Asset Management	held: about page 404, no AUM read; GLEIF 3003004H5O0W502CUL73 (ISSUED) HQ Shenzhen
+GF Fund Management	own site did not answer; GLEIF HQ Guangzhou
+Fullgoal	own site gave no robots.txt answer; GLEIF HQ Shanghai
+KB Asset Management	own site gave no robots.txt answer
+ICICI Prudential Asset Management	about page 404; GLEIF address is the New Delhi legal seat; no HQ source

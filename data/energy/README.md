@@ -1,6 +1,6 @@
 # Energy and climate dataset
 
-**146 companies · 217 offices · 133 cities · 43 countries** (2 research rounds, 2027-01-01)
+**207 companies · 558 offices · 262 cities · 65 countries** (3 research rounds, 2027-01-01)
 
 Oil, gas and integrated energy, utilities and power, renewables developers and manufacturers, nuclear and fusion,
 grid, storage and electrification, and climate tech and carbon. `SCHEMA.md` has the inclusion rule. In short, a
@@ -29,3 +29,7 @@ Three agents. 48 oil and gas firms (Shell, Petrobras, Equinor, Eni, ConocoPhilli
 ## Round 2 (2027-01-01, wave 68)
 
 Two agents. 15 more firms: Bharat Petroleum, ONGC, Inpex, ENEOS, Idemitsu Kosan, SK Innovation, PTTEP, Kyushu Electric, PGE, ACWA Power, JSW Energy, Axia Energia (formerly Eletrobras), CEMIG, Adani Total Gas and LS Electric. 35 offices from the firms' own contact pages: OMV +15, Equinor +15 (offices and its Porsgrunn research centre; no plants, terminals or supply bases), Enbridge +3, Eni +1 and ConocoPhillips +1. Enbridge's Superior, WI office sits at its pipeline terminal and was left out. Held: CG Power (its motors segment may be larger), Halliburton, Baker Hughes, nVent and Western Midstream (no HQ source), EDP and Mingyang (no notability source). NOV refused us.
+
+## Round 3 (2027-01-01, wave 69)
+
+Two agents. 61 more firms: 15 unlisted utilities and grid operators that publish a dated staff figure (EDF, JERA, Vattenfall, Hydro-Québec, Orano, Urenco, EWE, ESB, Alliander, Amprion, Statnett and others), 37 listed firms (Reliance Industries, WEC, DTE, AES, EDP, Neste, A2A, LONGi, TechnipFMC, Technip Energies, Tüpraş, Origin Energy and others) and nine private ones (Octopus Energy, TerraPower, Climeworks, Base Power, Stegra, Zenobē, Proxima Fusion, Aalo Atomics and Intersect, a Google unit since 2026). 219 offices for 39 firms we held, from their own pages: Legrand +25, RWE, SSE, Sungrow and Vestas +15 each, Nordex +13, Enel +10. Held: Antora Energy (only a headline gives its round), Valar Atomics, Radiant, EnerVenue, Sunfire, Statkraft, Axpo, Baker Hughes and nVent. Thirty-three sites refused us, among them PTT, Halliburton, Tenaris, X-energy, Canadian Solar, General Fusion and ADNOC. Left for a person: Oil India (Noida or New Delhi), Centrica (Windsor or Reading) and NTPC Green Energy (New Delhi or Greater Noida).

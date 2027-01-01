@@ -1,0 +1,5 @@
+name	reason
+TC Energy	Houston (700 Louisiana St) held: its contact page calls it only a Houston mailing address; record in scripts/held/tce.txt
+Naturgy	contact page redirected to a bot check; domain recorded as refused, nothing added
+Constellation Energy	location pages gave status 0 after my unthrottled burst; domain recorded as refused, nothing added
+Waaree Energies	Goregaon is a second Mumbai site and the UAE address is a free-zone one; nothing added

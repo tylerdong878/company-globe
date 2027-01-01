@@ -89,13 +89,181 @@
      "lng": 4.9041,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Utrecht",
+     "region": "Utrecht",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Beneluxlaan 1010, 3526 KK Utrecht",
+     "lat": 52.0908,
+     "lng": 5.1217,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Antwerp",
+     "region": "Antwerp",
+     "country": "Belgium",
+     "country_code": "BE",
+     "address": "Borsbeeksebrug 30, 2600 Antwerp-Berchem",
+     "lat": 51.2178,
+     "lng": 4.4003,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Ile-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "119-121 Boulevard Haussmann, 75008 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Mainzer Landstraße 1, 60329 Frankfurt am Main",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cologne",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Kaiser-Wilhelm-Ring 17-21, Cologne",
+     "lat": 50.9364,
+     "lng": 6.9528,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Athens",
+     "region": "Attica",
+     "country": "Greece",
+     "country_code": "GR",
+     "address": "38 Patriarchou Ioakim St., 106 75 Athens",
+     "lat": 37.98417,
+     "lng": 23.72806,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Oslo",
+     "region": "Oslo",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": "Olav V Gate 5, 0161 Oslo",
+     "lat": 59.9133,
+     "lng": 10.7389,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "101 Moorgate, London EC2Y 9AA",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "175 West Jackson Boulevard, Chicago, IL 60604",
+     "lat": 41.878065,
+     "lng": -87.633291,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "250 Park Avenue, New York, NY 10177",
+     "lat": 40.755047,
+     "lng": -73.975625,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "São Paulo",
+     "region": "SP",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Rua Fidêncio Ramos 302, 11º andar, Torre B, Vila Olímpia, São Paulo 04551-010",
+     "lat": -23.5505,
+     "lng": -46.6333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Suite 1, Level 8, 255 George Street, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Suites 2407-2409, Level 24, Three Pacific Place, 1 Queen's Road East, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "39F Atago Green Hills Mori Tower, Minato-ku, Tokyo 105-6239",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "77 Robinson Road #32-01, Singapore 068896",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://search.gleif.org/#/record/BFXS5XCH7N0Y05NIXW11",
     "https://www.abnamro.com/en/about-abn-amro/annual-report",
     "https://en.wikipedia.org/wiki/ABN_AMRO",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
+    "https://www.abnamro.com/en/about-abn-amro/information/our-locations",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=175%20West%20Jackson%20Boulevard%2C%20Chicago%2C%20IL%2060604&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=250%20Park%20Avenue%2C%20New%20York%2C%20NY%2010177&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -1406,6 +1574,62 @@
    ]
   },
   {
+   "name": "American Express",
+   "aliases": [
+    "American Express Company",
+    "Amex"
+   ],
+   "native_name": null,
+   "website": "https://www.americanexpress.com",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "public"
+   ],
+   "founded": 1850,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "US bank holding company that issues credit and charge cards to consumers and businesses and runs its own card payment network.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NYSE (AXP)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Membership Rewards",
+    "Resy",
+    "American Express Global Network"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "200 Vesey Street, New York, NY 10285",
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/R4PP93JZOLY261QX3811",
+    "https://www.americanexpress.com/en-us/company/our-business/",
+    "https://www.americanexpress.com/en-us/company/",
+    "https://en.wikipedia.org/wiki/American_Express",
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=1"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "american-express",
+   "segments": [
+    "f4_finance_cov_4"
+   ]
+  },
+  {
    "name": "Ameriprise Financial",
    "aliases": [
     "Ameriprise Financial, Inc."
@@ -1535,6 +1759,144 @@
    ]
   },
   {
+   "name": "Amova Asset Management",
+   "aliases": [
+    "Amova",
+    "Nikko Asset Management",
+    "Nikko AM"
+   ],
+   "native_name": "アモーヴァ・アセットマネジメント株式会社",
+   "website": "https://www.amova-am.com",
+   "category": "asset_manager",
+   "tags": [],
+   "founded": 1959,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Japanese asset manager, known as Nikko Asset Management until September 2025, that runs equity, bond, multi-asset and exchange-traded funds for retail and institutional investors.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 1353,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Azabudai Hills Mori JP Tower, 1-3-1 Azabudai, Minato-ku, Tokyo 106-0041",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "12 Marina View, #18-02 Asia Square Tower 2, Singapore 018961",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Suite 2201-02, 22/F, Man Yee Building, 60-68 Des Voeux Road Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "36 Queen Street, London EC4R 1BN",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dublin",
+     "region": "County Dublin",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "The Greenway, Ardilaun Court (Block C), 112-114 St Stephen's Green, Dublin D02 TD18",
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Spaces Tower ONE, Brüsseler Str. 1-3, 60327 Frankfurt am Main",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Amsterdam",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "The Base B, Evert van de Beekstraat 1-104, 1118 CL Schiphol",
+     "lat": 52.3676,
+     "lng": 4.9041,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "605 Third Avenue, 38th Floor, New York, NY 10158",
+     "lat": 40.749015,
+     "lng": -73.975638,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Auckland",
+     "region": "Auckland",
+     "country": "New Zealand",
+     "country_code": "NZ",
+     "address": "Level 28, Vero Centre, 48 Shortland Street, Auckland 1010",
+     "lat": -36.8485,
+     "lng": 174.7633,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.amova-am.com/about/outline (head office, offices, 1,353 staff at 30 Jun 2026)",
+    "https://www.amova-am.com/about/fact",
+    "https://api.gleif.org/api/v1/lei-records/3538005OEGLF0BFHZG45",
+    "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=605%20Third%20Avenue%2C%2038th%20Floor%2C%20New%20York%2C%20NY%2010158&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 340.8,
+   "aum_note": "JPY 53,507.7bn at 30 September 2026 (Amova facts page), converted at the ECB reference rates of that date",
+   "id": "amova-asset-management",
+   "segments": [
+    "f4_finance_cov_4"
+   ]
+  },
+  {
    "name": "Amundi",
    "aliases": [
     "Amundi S.A."
@@ -1572,13 +1934,180 @@
      "lng": 2.3522,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "77 Coleman Street, London EC2R 5BJ",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dublin",
+     "region": "County Dublin",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "1 George's Quay Plaza, George's Quay, Dublin 2, D02 V002",
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via Cernaia 8/10, 20121 Milan",
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Munich",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Arnulfstraße 124-126, 80636 Munich",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Vienna",
+     "region": "Vienna",
+     "country": "Austria",
+     "country_code": "AT",
+     "address": "Schwarzenbergplatz 3, 1010 Vienna",
+     "lat": 48.2083,
+     "lng": 16.3725,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Prague",
+     "region": "Prague",
+     "country": "Czech Republic",
+     "country_code": "CZ",
+     "address": "Rohanské nábřeží 693/10, 186 00 Prague 8",
+     "lat": 50.0755,
+     "lng": 14.4378,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": "Community of Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Paseo de la Castellana 1, 28046 Madrid",
+     "lat": 40.4168,
+     "lng": -3.7038,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Luxembourg",
+     "region": "Luxembourg",
+     "country": "Luxembourg",
+     "country_code": "LU",
+     "address": "37-39 Allée Scheffer, Luxembourg",
+     "lat": 49.6114,
+     "lng": 6.13,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Zurich",
+     "region": "Zurich",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Uraniastrasse 28, 8001 Zurich",
+     "lat": 47.3744,
+     "lng": 8.5411,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "80 Raffles Place, UOB Plaza 1, #23-01, Singapore 048624",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Suites 04-06, 32nd Floor, Two Taikoo Place, 979 King's Road, Quarry Bay, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shiodome Sumitomo Building 14F, 1-9-2 Higashi-Shimbashi, Minato-ku, Tokyo 105-0021",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": "Gangnam District",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "10F Nonghyup Building, 2 Gukjegeumyung-ro 8-gil, Yeongdeungpo-gu, Seoul 07330",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Boston",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "28 State Street, Boston, MA 02109",
+     "lat": 42.358944,
+     "lng": -71.057466,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "DIFC Gate Village 2, Office 404-505, Dubai",
+     "lat": 25.2048,
+     "lng": 55.2708,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://about.amundi.com/who-we-are-0",
     "https://about.amundi.com/our-history",
     "https://api.gleif.org/api/v1/lei-records/96950010FL2T1TJKR531",
-    "https://en.wikipedia.org/wiki/Amundi"
+    "https://en.wikipedia.org/wiki/Amundi",
+    "https://about.amundi.com/our-global-presence",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=28%20State%20Street%2C%20Boston%2C%20MA%2002109&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "high",
    "id": "amundi",
@@ -1900,6 +2429,115 @@
    ]
   },
   {
+   "name": "APG",
+   "aliases": [
+    "APG Groep",
+    "APG Groep N.V.",
+    "APG Asset Management"
+   ],
+   "native_name": null,
+   "website": "https://apg.nl",
+   "category": "asset_manager",
+   "tags": [
+    "pensions"
+   ],
+   "founded": null,
+   "hq_city": "Heerlen",
+   "hq_country": "Netherlands",
+   "description": "Dutch pension provider that invests the assets of ABP and other Dutch pension funds and administers their pension schemes.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Heerlen",
+     "region": null,
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Oude Lindestraat 70, 6411 EJ Heerlen",
+     "lat": 50.883,
+     "lng": 5.983,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Amsterdam",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Basisweg 10, 1043 AP Amsterdam",
+     "lat": 52.3676,
+     "lng": 4.9041,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brussels",
+     "region": "Brussels",
+     "country": "Belgium",
+     "country_code": "BE",
+     "address": "Robert Schumanplein 9, 1040 Brussels",
+     "lat": 50.8467,
+     "lng": 4.3525,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "666 Third Avenue, New York, NY 10017",
+     "lat": 40.751288,
+     "lng": -73.974157,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Three Pacific Place, 1 Queen's Road East, Wan Chai, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "10 Collyer Quay, OFC Tower #03-04A, Singapore 049315",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300UXZ1R1RBZVU469",
+    "https://apg.nl/en/about-apg/",
+    "https://apg.nl/en/contact/",
+    "https://assetmanagement.apg.nl/our-global-presence/",
+    "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
+    "https://en.wikipedia.org/wiki/Heerlen",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=666%20Third%20Avenue%2C%20New%20York%2C%20NY%2010017&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": "Over EUR 590bn managed for pension funds at end June 2025 (About APG page), converted at the ECB reference rate of 30 June 2025",
+   "id": "apg",
+   "segments": [
+    "f4_finance_cov_4"
+   ]
+  },
+  {
    "name": "Apollo Global Management",
    "aliases": [
     "Apollo",
@@ -1942,6 +2580,171 @@
      "lng": -73.97425,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "1 Soho Place, 2nd Floor, London W1D 3BG",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "MH",
+     "country": "India",
+     "country_code": "IN",
+     "address": "16th Floor, South Wing (A), Nesco IT Park Tower 4, Nesco Centre, Goregaon East, Mumbai 400063",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "8 Marina Boulevard, #07-02, Marina Bay Financial Centre Tower 1, Singapore 018981",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "West Des Moines",
+     "region": "Iowa",
+     "country": "United States",
+     "country_code": "US",
+     "address": "7700 Mills Civic Parkway, West Des Moines, IA 50266",
+     "lat": 41.561566,
+     "lng": -93.796797,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "El Segundo",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2121 Rosecrans Avenue, El Segundo, CA 90245",
+     "lat": 33.901931,
+     "lng": -118.387939,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Houston",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "609 Main Street, Houston, TX 77002",
+     "lat": 29.759841,
+     "lng": -95.362559,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Miami",
+     "region": "Florida",
+     "country": "United States",
+     "country_code": "US",
+     "address": "701 Brickell Ave, Miami, FL 33131",
+     "lat": 25.767093,
+     "lng": -80.190388,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "36/F, One Exchange Square, 8 Connaught Place, Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Level 17, The Okura Prestige Tower, 2-10-4 Toranomon, Minato-ku, Tokyo 105-0001",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 26, 1 Bligh Street, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Mainzer Landstraße 10, 60325 Frankfurt am Main",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Ile-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "22 Boulevard Malesherbes, 75008 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via Dante 7, 20123 Milan",
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Luxembourg",
+     "region": "Luxembourg",
+     "country": "Luxembourg",
+     "country_code": "LU",
+     "address": "Vertigo Polaris, 2 Rue Eugène Ruppert, L-2453 Luxembourg",
+     "lat": 49.6114,
+     "lng": 6.13,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Zurich",
+     "region": "Zurich",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Bahnhofplatz 1, 8001 Zurich",
+     "lat": 47.3744,
+     "lng": 8.5411,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -1949,7 +2752,12 @@
     "https://www.apollo.com/aboutus/apollo-history",
     "https://www.apollo.com/aboutus",
     "https://companiesmarketcap.com/apollo-global-management/marketcap/",
-    "https://en.wikipedia.org/wiki/Apollo_Global_Management"
+    "https://en.wikipedia.org/wiki/Apollo_Global_Management",
+    "https://www.apollo.com/aboutus/our-locations",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=7700%20Mills%20Civic%20Parkway%2C%20West%20Des%20Moines%2C%20IA%2050266&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2121%20Rosecrans%20Avenue%2C%20El%20Segundo%2C%20CA%2090245&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=609%20Main%20Street%2C%20Houston%2C%20TX%2077002&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=701%20Brickell%20Ave%2C%20Miami%2C%20FL%2033131&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -2937,6 +3745,58 @@
    ]
   },
   {
+   "name": "Banco do Brasil",
+   "aliases": [
+    "Banco do Brasil S.A.",
+    "BB"
+   ],
+   "native_name": null,
+   "website": "https://www.bb.com.br",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "public"
+   ],
+   "founded": 1808,
+   "hq_city": "Brasília",
+   "hq_country": "Brazil",
+   "description": "Brazilian state-controlled bank offering retail, corporate and investment banking, credit cards, insurance and asset management.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on B3 (BBAS3)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Brasília",
+     "region": "Federal District",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Edifício BB, Torre I, Setor de Autarquias Norte, Quadra 5, Lote B, Brasília 70040-250",
+     "lat": -15.7939,
+     "lng": -47.8828,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/QE0Q0253K88YAGNPE356",
+    "https://ri.bb.com.br/en/",
+    "https://en.wikipedia.org/wiki/Banco_do_Brasil",
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "banco-do-brasil",
+   "segments": [
+    "f4_finance_cov_4"
+   ]
+  },
+  {
    "name": "Bank Albilad",
    "aliases": [
     "Albilad Bank"
@@ -3299,6 +4159,56 @@
    "id": "bank-of-beijing",
    "segments": [
     "f1_finance_cov_banks_apac"
+   ]
+  },
+  {
+   "name": "Bank of Changsha",
+   "aliases": [
+    "Bank of Changsha Co., Ltd."
+   ],
+   "native_name": "长沙银行股份有限公司",
+   "website": "https://www.bankofchangsha.com",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "public"
+   ],
+   "founded": 1997,
+   "hq_city": "Changsha",
+   "hq_country": "China",
+   "description": "Chinese regional commercial bank serving retail and corporate customers in Hunan and Guangdong provinces.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on SSE (601577)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Changsha",
+     "region": "Hunan",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Bank of Changsha Tower, Block B, Kailin Business Centre, 53 Binjiang Road, Yuelu District, Changsha 410205",
+     "lat": 28.228,
+     "lng": 112.939,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/300300C1086243000041",
+    "https://www.bankofchangsha.com/",
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "bank-of-changsha",
+   "segments": [
+    "f4_finance_cov_4"
    ]
   },
   {
@@ -3671,6 +4581,94 @@
    ]
   },
   {
+   "name": "Bank of Ireland",
+   "aliases": [
+    "Bank of Ireland Group",
+    "Bank of Ireland Group plc"
+   ],
+   "native_name": null,
+   "website": "https://www.bankofireland.com",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "public"
+   ],
+   "founded": 1783,
+   "hq_city": "Dublin",
+   "hq_country": "Ireland",
+   "description": "Irish bank offering retail, corporate and private banking, mortgages, credit cards and insurance in Ireland and the United Kingdom.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Euronext Dublin (BIRG)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Dublin",
+     "region": "County Dublin",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "Baggot Plaza, 27-33 Upper Baggot Street, Dublin 4, D04 VX58",
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Stamford",
+     "region": "Connecticut",
+     "country": "United States",
+     "country_code": "US",
+     "address": "680 Washington Blvd, Stamford, CT 06901",
+     "lat": 41.049209,
+     "lng": -73.543008,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "140 E 45th Street, New York, NY 10017",
+     "lat": 40.753036,
+     "lng": -73.974018,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "200 South Wacker Drive, Chicago, IL 60606",
+     "lat": 41.879291,
+     "lng": -87.63703,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.bankofireland.com/about-bank-of-ireland/about-the-group/bank-of-ireland-worldwide/country/republic-of-ireland/",
+    "https://www.bankofireland.com/about-bank-of-ireland/about-the-group/bank-of-ireland-worldwide/country/united-states/",
+    "https://en.wikipedia.org/wiki/Bank_of_Ireland",
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=680%20Washington%20Blvd%2C%20Stamford%2C%20CT%2006901&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=140%20E%2045th%20Street%2C%20New%20York%2C%20NY%2010017&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=200%20South%20Wacker%20Drive%2C%20Chicago%2C%20IL%2060606&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "bank-of-ireland",
+   "segments": [
+    "f4_finance_cov_4"
+   ]
+  },
+  {
    "name": "Bank of Nanjing",
    "aliases": [],
    "native_name": "南京银行",
@@ -3764,6 +4762,58 @@
    "id": "bank-of-ningbo",
    "segments": [
     "f1_finance_cov_banks_apac"
+   ]
+  },
+  {
+   "name": "Bank of Shanghai",
+   "aliases": [
+    "Bank of Shanghai Co., Ltd.",
+    "BOSC"
+   ],
+   "native_name": "上海银行股份有限公司",
+   "website": "https://www.bosc.cn",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "public"
+   ],
+   "founded": 1996,
+   "hq_city": "Shanghai",
+   "hq_country": "China",
+   "description": "Chinese commercial bank serving retail and corporate customers from Shanghai.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on SSE (601229)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "688 South Zhongshan Road, Shanghai 200011",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/300300C1091231000098",
+    "https://en.wikipedia.org/wiki/Bank_of_Shanghai",
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2",
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=2"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "bank-of-shanghai",
+   "segments": [
+    "f4_finance_cov_4"
    ]
   },
   {
@@ -4018,6 +5068,502 @@
    "id": "banque-saudi-fransi",
    "segments": [
     "f1_finance_cov_banks_emea"
+   ]
+  },
+  {
+   "name": "Barclays",
+   "aliases": [
+    "Barclays PLC",
+    "Barclays Bank PLC"
+   ],
+   "native_name": null,
+   "website": "https://home.barclays",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "m_and_a",
+    "sales_trading",
+    "wealth_management",
+    "public"
+   ],
+   "founded": 1690,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "description": "British bank offering retail, business and corporate banking, credit cards, mortgages, investment banking and wealth management.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on LSE (BARC) and NYSE (BCS)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "1 Churchill Place, London E14 5HP",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "745 Seventh Avenue, New York, NY 10019",
+     "lat": 40.760748,
+     "lng": -73.98343,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Dublin",
+     "region": "County Dublin",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "One Molesworth Street, Dublin 2, D02 RF29",
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Ile-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "52 avenue Hoche, 75008 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Taunustor 1, 60310 Frankfurt am Main",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "The Medelan Building, Via Broletto 4, 20121 Milan",
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": "Community of Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Calle José Abascal 51, 28003 Madrid",
+     "lat": 40.4168,
+     "lng": -3.7038,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "41/F Cheung Kong Center, 2 Queen's Road Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "Level 25, MBFC Tower 2, Singapore 018983",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "31F Roppongi Hills Mori Tower, 6-10-1 Roppongi, Minato-ku, Tokyo 106-6131",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "MH",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Raheja Altimus, Levels 32 and 33, Dr. GM Bhosale Marg, Worli, Mumbai 400018",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Suite 3101, Azia Centre, 1233 Lujiazui Ring Road, Pudong, Shanghai 200120",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 19, Quay Quarter Tower, 50 Bridge Street, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Level 6, Building 10, The Gate Village, DIFC, Dubai",
+     "lat": 25.2048,
+     "lng": 55.2708,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "São Paulo",
+     "region": "SP",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Av. Brigadeiro Faria Lima 4440, 12th floor, Itaim Bibi, São Paulo 04538-132",
+     "lat": -23.5505,
+     "lng": -46.6333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": "ON",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "181 Bay Street, Suite 4700, Toronto, ON M5J 2T3",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/213800LBQA1Y9L22JB70",
+    "https://home.barclays/contact-us/united-states/",
+    "https://home.barclays/contact-us/europe/",
+    "https://home.barclays/contact-us/asia/",
+    "https://home.barclays/contact-us/americas/",
+    "https://home.barclays/contact-us/africa-and-middle-east/",
+    "https://en.wikipedia.org/wiki/Barclays",
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=1",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=745%20Seventh%20Avenue%2C%20New%20York%2C%20NY%2010019&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "barclays",
+   "segments": [
+    "f4_finance_cov_4"
+   ]
+  },
+  {
+   "name": "Barings",
+   "aliases": [
+    "Barings LLC"
+   ],
+   "native_name": null,
+   "website": "https://www.barings.com",
+   "category": "asset_manager",
+   "tags": [
+    "private_credit",
+    "real_estate"
+   ],
+   "founded": 2016,
+   "hq_city": "Charlotte",
+   "hq_country": "United States",
+   "description": "Asset manager investing in public and private credit, real estate, capital solutions and emerging markets for institutional, insurance and wealth clients.",
+   "parent": "MassMutual",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Charlotte",
+     "region": "North Carolina",
+     "country": "United States",
+     "country_code": "US",
+     "address": "300 South Tryon Street, Suite 2500, Charlotte, NC 28202",
+     "lat": 35.22566,
+     "lng": -80.845403,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Boston",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "10 Fan Pier Boulevard, 9th Floor, Boston, MA 02210",
+     "lat": 42.353716,
+     "lng": -71.045319,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Springfield",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1295 State Street, Springfield, MA 01111",
+     "lat": 42.11818,
+     "lng": -72.54748,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "340 Madison Avenue, 18th Floor, New York, NY 10173",
+     "lat": 40.754078,
+     "lng": -73.978435,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "111 South Wacker Drive, Suite 3100, Chicago, IL 60606",
+     "lat": 41.880451,
+     "lng": -87.636652,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": "ON",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "77 Bloor Street West, Suite 600, Toronto, ON M5S 1M2",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "20 Old Bailey, London EC4M 7BF",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dublin",
+     "region": "County Dublin",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "3rd Floor, Building 3, Number 1 Ballsbridge, Dublin D04 EP27",
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Unterlindau 29, 60323 Frankfurt am Main",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "35/F, Gloucester Tower, 15 Queen's Road Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "1 Wallich Street, #25-01 Guoco Tower, Singapore 078881",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "7F Kyobashi Edogrand, 2-2-1 Kyobashi, Chuo-ku, Tokyo 104-0031",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": "Gangnam District",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "7th Floor, 29 Eulji-ro, Jung-gu, Seoul 04523",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 19, 60 Castlereagh Street, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Taipei",
+     "region": "Taipei",
+     "country": "Taiwan",
+     "country_code": "TW",
+     "address": "55F, Taipei 101 Tower, No. 7, Sec. 5, Xinyi Road, Xinyi District, Taipei 110615",
+     "lat": 25.033,
+     "lng": 121.5654,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Unit 1511, Level 15, IFC Tower 2, 8 Century Avenue, Pudong, Shanghai",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.barings.com/guest/contact/locations (offices; menu caption names the Charlotte headquarters office)",
+    "https://www.barings.com/en-us/guest/about/who-we-are",
+    "https://api.gleif.org/api/v1/lei-records/ANDKRHQKPRRG4Q2KLR05",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=300%20South%20Tryon%20Street%2C%20Suite%202500%2C%20Charlotte%2C%20NC%2028202&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10%20Fan%20Pier%20Boulevard%2C%209th%20Floor%2C%20Boston%2C%20MA%2002210&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1295%20State%20Street%2C%20Springfield%2C%20MA%2001111&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=340%20Madison%20Avenue%2C%2018th%20Floor%2C%20New%20York%2C%20NY%2010173&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=111%20South%20Wacker%20Drive%2C%20Suite%203100%2C%20Chicago%2C%20IL%2060606&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 500,
+   "aum_note": "USD 500bn (rounded) at 30 September 2026 (barings.com)",
+   "id": "barings",
+   "segments": [
+    "f4_finance_cov_4"
+   ]
+  },
+  {
+   "name": "BAWAG Group",
+   "aliases": [
+    "BAWAG Group AG",
+    "BAWAG",
+    "BAWAG P.S.K."
+   ],
+   "native_name": null,
+   "website": "https://www.bawaggroup.com",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Vienna",
+   "hq_country": "Austria",
+   "description": "Austrian banking group serving more than four million customers in Europe and the United States.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Vienna Stock Exchange (BG)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Vienna",
+     "region": "Vienna",
+     "country": "Austria",
+     "country_code": "AT",
+     "address": "Wiedner Gürtel 11, 1100 Vienna",
+     "lat": 48.2083,
+     "lng": 16.3725,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/529900S9YO2JHTIIDG38",
+    "https://www.bawaggroup.com/en",
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "bawag-group",
+   "segments": [
+    "f4_finance_cov_4"
    ]
   },
   {
@@ -4980,6 +6526,64 @@
    ]
   },
   {
+   "name": "Bosera Asset Management",
+   "aliases": [
+    "Bosera",
+    "Bosera Funds"
+   ],
+   "native_name": "博时基金管理有限公司",
+   "website": "https://www.bosera.com",
+   "category": "asset_manager",
+   "tags": [],
+   "founded": 1998,
+   "hq_city": "Shenzhen",
+   "hq_country": "China",
+   "description": "Chinese fund manager offering mutual funds, exchange-traded funds and pension and social-security mandates.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Shenzhen",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "21/F, Fund Building, 5999 Yitian Road, Futian District, Shenzhen 518017",
+     "lat": 22.5431,
+     "lng": 114.0579,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": null,
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.bosera.com/english/index.html (headquarters, Hong Kong subsidiary, AUM)",
+    "https://api.gleif.org/api/v1/lei-records/254900IISXKJ23FRVA82",
+    "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 220.4,
+   "aum_note": "RMB 1,608.9bn excluding subsidiaries at 31 December 2024 (Bosera English home page), converted at the ECB reference rates of that date",
+   "id": "bosera-asset-management",
+   "segments": [
+    "f4_finance_cov_4"
+   ]
+  },
+  {
    "name": "Boubyan Bank",
    "aliases": [
     "Boubyan Bank K.S.C.P."
@@ -5875,6 +7479,57 @@
    ]
   },
   {
+   "name": "China Galaxy Securities",
+   "aliases": [
+    "China Galaxy Securities Co., Ltd.",
+    "CGS"
+   ],
+   "native_name": "中国银河证券股份有限公司",
+   "website": "https://www.chinastock.com.cn",
+   "category": "investment_bank",
+   "tags": [
+    "sales_trading",
+    "wealth_management",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Beijing",
+   "hq_country": "China",
+   "description": "Chinese state-owned securities firm providing brokerage, trading, investment banking and investment management services.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on SSE (601881) and HKEX (6881)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Building 1, 8 Xiying Street, Beijing 100073",
+     "lat": 39.9057,
+     "lng": 116.3913,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/3003008KFQXO06OK8582",
+    "https://en.wikipedia.org/wiki/China_Galaxy_Securities",
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=2"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "china-galaxy-securities",
+   "segments": [
+    "f4_finance_cov_4"
+   ]
+  },
+  {
    "name": "China Merchants Bank",
    "aliases": [
     "CMB",
@@ -6304,6 +7959,227 @@
    ]
   },
   {
+   "name": "CITIC Securities",
+   "aliases": [
+    "CITIC Securities Company Limited",
+    "CITICS",
+    "CLSA"
+   ],
+   "native_name": "中信证券股份有限公司",
+   "website": "https://www.citics.com",
+   "category": "investment_bank",
+   "tags": [
+    "sales_trading",
+    "equity_research",
+    "wealth_management",
+    "public"
+   ],
+   "founded": 1995,
+   "hq_city": "Beijing",
+   "hq_country": "China",
+   "description": "Chinese securities group providing investment banking, brokerage, wealth management, asset management and futures services to corporate, institutional and retail clients.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on SSE (600030) and HKEX (6030)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "CITIC Securities Tower, 48 Liangmaqiao Road, Chaoyang District, Beijing",
+     "lat": 39.9057,
+     "lng": 116.3913,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Shenzhen",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "CITIC Securities Tower, 8 Zhongxin San Road, Futian District, Shenzhen",
+     "lat": 22.5431,
+     "lng": 114.0579,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Room 910, 100 Century Avenue, Pudong New Area, Shanghai",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "18/F, One Pacific Place, 88 Queensway, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "16/F, Shiodome Sumitomo Building, 1-9-2 Higashi-Shimbashi, Minato-ku, Tokyo 105-0021",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": "Gangnam District",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "30th Floor, One IFC, 10 Gukjegeumyung-ro, Yeongdeungpo-gu, Seoul 07326",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "80 Raffles Place #18-01, UOB Plaza 1, Singapore 048624",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "MH",
+     "country": "India",
+     "country_code": "IN",
+     "address": "8/F Dalamal House, Nariman Point, Mumbai 400021",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Pune",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "4/F, C-Wing, Panchshil Tech Park-1, Yerawada, Pune 411006",
+     "lat": 18.5211,
+     "lng": 73.8553,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jakarta",
+     "region": "Jakarta",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "Sequis Tower, Suite 16-01, Jl. Jend. Sudirman No. 71, Jakarta 12190",
+     "lat": -6.2088,
+     "lng": 106.8456,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bangkok",
+     "region": "Bangkok",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "16/F, M. Thai Tower, All Seasons Place, 87 Wireless Road, Pathumwan, Bangkok 10330",
+     "lat": 13.7563,
+     "lng": 100.5018,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kuala Lumpur",
+     "region": "Federal Territory of Kuala Lumpur",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Suite 21-01, Level 21, Menara Generali, 27 Jalan Sultan Ismail, 50250 Kuala Lumpur",
+     "lat": 3.139,
+     "lng": 101.6869,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1155 Avenue of the Americas, New York, NY 10036",
+     "lat": 40.756689,
+     "lng": -73.982857,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 35, Grosvenor Place, 225 George Street, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Amsterdam",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "World Trade Center, Tower B Level 7, Strawinskylaan 729, 1077 XX Amsterdam",
+     "lat": 52.3676,
+     "lng": 4.9041,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Level 34, 8 Bishopsgate, London EC2N 4BQ",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/300300E1006744000068",
+    "https://www.citics.com/newsite/AboutUs/layout/",
+    "https://www.citics.com/newsite/",
+    "https://en.wikipedia.org/wiki/CITIC_Securities",
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=1",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1155%20Avenue%20of%20the%20Americas%2C%20New%20York%2C%20NY%2010036&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "citic-securities",
+   "segments": [
+    "f4_finance_cov_4"
+   ]
+  },
+  {
    "name": "Citigroup",
    "aliases": [
     "Citi",
@@ -6634,12 +8510,117 @@
      "lng": 151.21,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Level 43-031, Hang Seng Bank Tower, 1000 Lujiazui Ring Road, Pudong, Shanghai",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Level 46, China World Tower A, 1 Jianguomenwai Avenue, Beijing 100004",
+     "lat": 39.9057,
+     "lng": 116.3913,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Suite 1401, One Exchange Square, 8 Connaught Place, Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "13F, Muromachi Furukawa Mitsui Building, 2-3-1 Nihonbashi Muromachi, Chuo-ku, Tokyo 103-0022",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "38 Beach Road, South Beach Tower #07-11, Singapore 189767",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "60 Ludgate Hill, London EC4M 7AW",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Amsterdam",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "UN Studio, Level 14, Gustav Mahlerlaan 352, 1082 ME Amsterdam",
+     "lat": 52.3676,
+     "lng": 4.9041,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Auckland",
+     "region": "Auckland",
+     "country": "New Zealand",
+     "country_code": "NZ",
+     "address": "ASB North Wharf, 12 Jellicoe Street, Auckland 1010",
+     "lat": -36.8485,
+     "lng": 174.7633,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "599 Lexington Avenue, New York, NY 10022",
+     "lat": 40.758295,
+     "lng": -73.970964,
+     "precision": "address",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/MSFSBD3QN1GSN7Q6C537",
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
-    "https://en.wikipedia.org/wiki/Commonwealth_Bank"
+    "https://en.wikipedia.org/wiki/Commonwealth_Bank",
+    "https://www.commbank.com.au/about-us/our-company/international-branches/asia.html",
+    "https://www.commbank.com.au/about-us/our-company/international-branches/europe.html",
+    "https://www.commbank.com.au/about-us/our-company/international-branches/european-union.html",
+    "https://www.commbank.com.au/about-us/our-company/international-branches/new-zealand.html",
+    "https://www.commbank.com.au/about-us/our-company/international-branches/north-america.html",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=599%20Lexington%20Avenue%2C%20New%20York%2C%20NY%2010022&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -6647,6 +8628,58 @@
    "id": "commonwealth-bank",
    "segments": [
     "f1_finance_cov_banks_apac"
+   ]
+  },
+  {
+   "name": "Conning",
+   "aliases": [
+    "Conning, Inc.",
+    "Conning Holdings"
+   ],
+   "native_name": null,
+   "website": "https://www.conning.com",
+   "category": "asset_manager",
+   "tags": [
+    "insurance_asset_management"
+   ],
+   "founded": 1912,
+   "hq_city": "Hartford",
+   "hq_country": "United States",
+   "description": "Asset manager that runs fixed-income, credit and other portfolios for insurers, pension plans and other institutions, and sells risk-modelling software and insurance research.",
+   "parent": "Generali Investments",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [
+    "William S. Conning"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Hartford",
+     "region": "Connecticut",
+     "country": "United States",
+     "country_code": "US",
+     "address": "One Financial Plaza, Hartford, CT 06103",
+     "lat": 41.7625,
+     "lng": -72.67417,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.conning.com/about-us",
+    "https://api.gleif.org/api/v1/lei-records/549300ZOGI4KK37BDV40",
+    "https://api.gleif.org/api/v1/lei-records/549300Z270AD04I6HY87",
+    "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": "Over USD 190bn for Conning and its affiliates at 30 September 2026 (conning.com About us page)",
+   "id": "conning",
+   "segments": [
+    "f4_finance_cov_4"
    ]
   },
   {
@@ -7081,6 +9114,58 @@
    "id": "credit-agricole",
    "segments": [
     "f1_finance_cov_banks_emea"
+   ]
+  },
+  {
+   "name": "CSC Financial",
+   "aliases": [
+    "China Securities",
+    "CSC Financial Co., Ltd.",
+    "China Securities Co."
+   ],
+   "native_name": "中信建投证券股份有限公司",
+   "website": "https://www.csc108.com",
+   "category": "investment_bank",
+   "tags": [
+    "sales_trading",
+    "wealth_management",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Beijing",
+   "hq_country": "China",
+   "description": "Chinese securities firm providing investment banking, brokerage, trading and asset management services to corporate, institutional and retail clients.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on SSE (601066) and HKEX (6066)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "10 Guanghua Road, Beijing 100020",
+     "lat": 39.9057,
+     "lng": 116.3913,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/3003006CDEBNKXHOI130",
+    "https://en.wikipedia.org/wiki/CSC_Financial",
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=2"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "csc-financial",
+   "segments": [
+    "f4_finance_cov_4"
    ]
   },
   {
@@ -7572,12 +9657,180 @@
      "lng": 103.852,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "11th Floor, The Center, 99 Queen's Road Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Jin Mao Tower, 88 Century Avenue, Pudong New Area, Shanghai",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Guangzhou",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Room 301, Block A4, No. 1 China-Singapore Smart 1st Street, Guangzhou Knowledge City, Huangpu District, Guangzhou 510555 (DBS Technology China)",
+     "lat": 23.1291,
+     "lng": 113.2644,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Taipei",
+     "region": "Taipei",
+     "country": "Taiwan",
+     "country_code": "TW",
+     "address": "15F & 17F, 32 & 36 Songren Road, Xinyi District, Taipei 110",
+     "lat": 25.033,
+     "lng": 121.5654,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "MH",
+     "country": "India",
+     "country_code": "IN",
+     "address": "First Floor, Express Towers, Nariman Point, Mumbai 400021",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hyderabad",
+     "region": "Telangana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "17th Floor, Skyview 20 Building, Raidurg, Serilingampally, Hyderabad (DBS Technology Services India)",
+     "lat": 17.3617,
+     "lng": 78.4747,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jakarta",
+     "region": "Jakarta",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "DBS Bank Tower, Ciputra World 1, Jalan Prof. Dr. Satrio Kav. 3-5, Jakarta 12940",
+     "lat": -6.2088,
+     "lng": 106.8456,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Otemachi First Square East Tower 15F, 1-5-1 Otemachi, Chiyoda-ku, Tokyo 100-0004",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": "Gangnam District",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "18th Floor, Seoul Finance Center, 136 Sejong-daero, Jung-gu, Seoul 04520",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Suite 1901, Level 19, Chifley Tower, 2 Chifley Square, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Units 608-610, Level 6, Gate Precinct Building 5, DIFC, Dubai",
+     "lat": 25.2048,
+     "lng": 55.2708,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "One London Wall, London EC2Y 5EA",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ho Chi Minh City",
+     "region": "Ho Chi Minh City",
+     "country": "Vietnam",
+     "country_code": "VN",
+     "address": "11th Floor, Saigon Centre, 65 Le Loi Boulevard, Ho Chi Minh City",
+     "lat": 10.8231,
+     "lng": 106.6297,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "777 Third Ave, New York, NY 10017",
+     "lat": 40.754592,
+     "lng": -73.971574,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Los Angeles",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "300 South Grand Ave, Los Angeles, CA 90071",
+     "lat": 34.052942,
+     "lng": -118.251191,
+     "precision": "address",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/5493007FKT78NKPM5V55",
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
-    "https://en.wikipedia.org/wiki/DBS_Bank"
+    "https://en.wikipedia.org/wiki/DBS_Bank",
+    "https://www.dbs.com/about-us/our-global-offices/default.page",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=777%20Third%20Ave%2C%20New%20York%2C%20NY%2010017&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=300%20South%20Grand%20Ave%2C%20Los%20Angeles%2C%20CA%2090071&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -7951,6 +10204,90 @@
    "id": "dnb",
    "segments": [
     "f1_finance_cov_banks_emea"
+   ]
+  },
+  {
+   "name": "Dodge & Cox",
+   "aliases": [
+    "Dodge and Cox"
+   ],
+   "native_name": null,
+   "website": "https://www.dodgeandcox.com",
+   "category": "asset_manager",
+   "tags": [],
+   "founded": 1930,
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "description": "Employee-owned US asset manager that runs value-oriented equity, balanced and fixed-income mutual funds and separate accounts.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Dodge & Cox Stock Fund",
+    "Dodge & Cox Income Fund"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "San Francisco",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "555 California Street, 40th Floor, San Francisco, CA 94104",
+     "lat": 37.792618,
+     "lng": -122.404134,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Munich",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Maximilianstrasse 13, 80539 Munich",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.dodgeandcox.com/individual-investor/us/en/about-us/our-firm-overview.html",
+    "https://www.dodgeandcox.com/content/dam/dc/us/en/pdf/fact-sheets/Dodge_Cox_Firm_Fact_Sheet.pdf",
+    "https://api.gleif.org/api/v1/lei-records/549300SV2HIB7EJR0U84",
+    "https://api.gleif.org/api/v1/lei-records/254900C9WPBIYLK9A079",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=555%20California%20Street%2C%2040th%20Floor%2C%20San%20Francisco%2C%20CA%2094104&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 467,
+   "aum_note": "USD 467bn at 31 December 2025 (Dodge & Cox firm fact sheet)",
+   "id": "dodge-cox",
+   "segments": [
+    "f4_finance_cov_4"
    ]
   },
   {
@@ -8806,12 +11143,178 @@
      "lng": 114.1588,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "5 Temasek Boulevard, #12-01 Suntec Tower 5, Singapore 038985",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Unit 22F, New Bund International Square, 90 Qirong Road, Shanghai",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Room 2807, Block A, Yuanyang Guanghua Center, 10 Jintong West Road, Chaoyang District, Beijing",
+     "lat": 39.9057,
+     "lng": 116.3913,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Guangzhou",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Room 1502, Tower A, Center Plaza, 161 Linhexi Road, Tianhe District, Guangzhou",
+     "lat": 23.1291,
+     "lng": 113.2644,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Level 13, TriSeven Roppongi, 7-7-7 Roppongi, Minato-ku, Tokyo",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Osaka",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Ujiden Building 6F, 4-8-17 Nishitemma, Kita-ku, Osaka 530-0047",
+     "lat": 34.6939,
+     "lng": 135.5022,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": "Gangnam District",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "35F Three IFC, 10 Gukjegeumyung-ro, Yeongdeungpo-gu, Seoul",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "MH",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Parinee Crescenzo, 8th Floor, B Wing, Bandra Kurla Complex, Bandra (East), Mumbai 400051",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 13, 39 Martin Place, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Melbourne",
+     "region": "VIC",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 19, HWT Tower, 40 City Road, Southbank VIC 3006",
+     "lat": -37.8142,
+     "lng": 144.9631,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brisbane",
+     "region": "QLD",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 20, Gold Tower, 10 Eagle Street, Brisbane QLD 4000",
+     "lat": -27.4678,
+     "lng": 153.0281,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Auckland",
+     "region": "Auckland",
+     "country": "New Zealand",
+     "country_code": "NZ",
+     "address": "Level 17, 41 Shortland Street, Auckland 1010",
+     "lat": -36.8485,
+     "lng": 174.7633,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jakarta",
+     "region": "Jakarta",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "Sentral Senayan II, 9th Floor, Jl. Asia Afrika No. 8, Jakarta 10270",
+     "lat": -6.2088,
+     "lng": 106.8456,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kuala Lumpur",
+     "region": "Federal Territory of Kuala Lumpur",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Unit 31-7, Q Sentral, 2A Jalan Stesen Sentral 2, 50470 Kuala Lumpur",
+     "lat": 3.139,
+     "lng": 101.6869,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bangkok",
+     "region": "Bangkok",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "622 Emporium Tower, Sukhumvit Road, Khlongtoei, Bangkok 10110",
+     "lat": 13.7563,
+     "lng": 100.5018,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.esr.com/",
     "https://www.esr.com/about-us/",
-    "https://api.gleif.org/api/v1/lei-records/549300C81AR42BZUFZ09"
+    "https://api.gleif.org/api/v1/lei-records/549300C81AR42BZUFZ09",
+    "https://www.esr.com/connect-with-us/"
    ],
    "confidence": "medium",
    "aum_usd_bn": 60.9,
@@ -9297,6 +11800,89 @@
    ]
   },
   {
+   "name": "Federated Hermes",
+   "aliases": [
+    "Federated Hermes, Inc.",
+    "Federated Investors"
+   ],
+   "native_name": null,
+   "website": "https://www.federatedhermes.com",
+   "category": "asset_manager",
+   "tags": [
+    "public"
+   ],
+   "founded": 1955,
+   "hq_city": "Pittsburgh",
+   "hq_country": "United States",
+   "description": "US asset manager offering equity, fixed-income, money market, multi-asset and alternative investment funds to institutions and intermediaries.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NYSE (FHI)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Pittsburgh",
+     "region": "Pennsylvania",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1001 Liberty Avenue, Pittsburgh, PA 15222",
+     "lat": 40.443905,
+     "lng": -79.993792,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Boston",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.3601,
+     "lng": -71.0589,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.federatedhermes.com/siteassets/documents/corporate/press-releases/2026/102926_q3_2026_fhi_epr.pdf",
+    "https://www.federatedhermes.com/investor-relations/corporate-overview",
+    "https://api.gleif.org/api/v1/lei-records/R05X5UQ874RGFF7HHD84",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1001%20Liberty%20Avenue%2C%20Pittsburgh%2C%20PA%2015222&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 884.4,
+   "aum_note": "USD 884.4bn total managed assets at 30 September 2026 (company earnings release)",
+   "id": "federated-hermes",
+   "segments": [
+    "f4_finance_cov_4"
+   ]
+  },
+  {
    "name": "Fidelity Investments",
    "aliases": [
     "FMR LLC",
@@ -9362,6 +11948,190 @@
    "id": "fidelity-investments",
    "segments": [
     "f1_finance_cov_am"
+   ]
+  },
+  {
+   "name": "Fiera Capital",
+   "aliases": [
+    "Fiera Capital Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.fieracapital.com",
+   "category": "asset_manager",
+   "tags": [
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Montreal",
+   "hq_country": "Canada",
+   "description": "Canadian asset manager offering public-market and private-market strategies to institutional, private-wealth and retail investors.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on TSX (FSZ)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Montreal",
+     "region": "QC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1981 McGill College Avenue, Suite 1500, Montreal, QC H3A 0H5",
+     "lat": 45.5089,
+     "lng": -73.5542,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Toronto",
+     "region": "ON",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "200 Bay Street, Suite 3800, South Tower, Toronto, ON M5J 2J1",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Calgary",
+     "region": "AB",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "255 5 Avenue SW, Suite 2100, Calgary, AB T2P 3G6",
+     "lat": 51.0456,
+     "lng": -114.0575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Laval",
+     "region": "QC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1699 Le Corbusier Boulevard, Suite 400, Laval, QC H7S 1Z3",
+     "lat": 45.583,
+     "lng": -73.75,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "477 Madison Avenue, Suite 720, New York, NY 10022",
+     "lat": 40.75851,
+     "lng": -73.975031,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Boston",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "200 State Street, Suite 405, Boston, MA 02109",
+     "lat": 42.35945,
+     "lng": -71.053234,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Dayton",
+     "region": "Ohio",
+     "country": "United States",
+     "country_code": "US",
+     "address": "10050 Innovation Drive, Suite 120, Dayton, OH 45342",
+     "lat": 39.60309,
+     "lng": -84.234811,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "3rd Floor, Queensberry House, 3 Old Burlington Street, London W1S 3AE",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Neue Rothofstraße 13-19, 60313 Frankfurt am Main",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Zurich",
+     "region": "Zurich",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Stockerstrasse 33, 8002 Zurich",
+     "lat": 47.3744,
+     "lng": 8.5411,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Suite 3205, 9 Queen's Road Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "6 Temasek Boulevard, #38-03 Suntec Tower 4, Singapore 038986",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "xLink Marunouchi Park Building 8F, 2-6-1 Marunouchi, Chiyoda-ku, Tokyo",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300KJAKQN5OEO4N05",
+    "https://www.fieracapital.com/en/contact-us/",
+    "https://www.fieracapital.com/en/press-releases/press-release-123040/",
+    "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=477%20Madison%20Avenue%2C%20Suite%20720%2C%20New%20York%2C%20NY%2010022&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=200%20State%20Street%2C%20Suite%20405%2C%20Boston%2C%20MA%2002109&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10050%20Innovation%20Drive%2C%20Suite%20120%2C%20Dayton%2C%20OH%2045342&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": 106.7,
+   "aum_note": "CAD 151.4bn (preliminary) at 30 September 2026 (company press release), converted at the ECB reference rates of that date",
+   "id": "fiera-capital",
+   "segments": [
+    "f4_finance_cov_4"
    ]
   },
   {
@@ -9453,12 +12223,119 @@
      "lng": 54.3773,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "20 Berkeley Square, London W1J 6EQ",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Ile-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "10 rue Magellan, 75008 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Geneva",
+     "region": "Geneva",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Quai du Général-Guisan 14, 1204 Geneva",
+     "lat": 46.2018,
+     "lng": 6.1466,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "12 Marina View #28-01, Asia Square Tower 2, Singapore 018961",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Suites 705-8, 7th Floor, ICBC Tower, 3 Garden Road, Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Manama",
+     "region": "Capital Governorate",
+     "country": "Bahrain",
+     "country_code": "BH",
+     "address": "Diplomat Commercial Office Tower, Building 1565, Road 1722, Block 317, Diplomatic Area, Manama",
+     "lat": 26.22333,
+     "lng": 50.5875,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Riyadh",
+     "region": "Riyadh",
+     "country": "Saudi Arabia",
+     "country_code": "SA",
+     "address": "Cayan Group Building, King Fahd Road, Al Malqa District, Riyadh 13524",
+     "lat": 24.6383,
+     "lng": 46.715,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jeddah",
+     "region": "Makkah Province",
+     "country": "Saudi Arabia",
+     "country_code": "SA",
+     "address": "Randa Tower, King Abdulaziz Road, An Nahdah District, Jeddah 23523",
+     "lat": 21.54333,
+     "lng": 39.17278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Khobar",
+     "region": "Eastern Province",
+     "country": "Saudi Arabia",
+     "country_code": "SA",
+     "address": "Al Reziza Tower, King Fahd Ibn Abdulaziz Road, Al Bandariyah District, Al Khobar 34424",
+     "lat": 26.283,
+     "lng": 50.2,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.bankfab.com/en-ae/contact-us",
     "https://en.wikipedia.org/wiki/First_Abu_Dhabi_Bank",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
+    "https://www.bankfab.com/en-gb/contact-us",
+    "https://www.bankfab.com/en-fr/contact-us",
+    "https://www.bankfab.com/en-ch/contact-us",
+    "https://www.bankfab.com/en-sg/contact-us",
+    "https://www.bankfab.com/en-hk/contact-us",
+    "https://www.bankfab.com/en-bh/contact-us",
+    "https://www.bankfab.com/en-sa/contact-us",
+    "https://en.wikipedia.org/wiki/Khobar"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -9986,12 +12863,95 @@
      "lng": -0.1276,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "San Francisco",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "75 Hawthorne Street, San Francisco, CA 94105",
+     "lat": 37.78503,
+     "lng": -122.398168,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "148 Lafayette Street, New York, NY 10013",
+     "lat": 40.719525,
+     "lng": -73.999629,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Washington",
+     "region": "District of Columbia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "800 Connecticut Ave NW, Washington, DC 20006",
+     "lat": 38.900231,
+     "lng": -77.038052,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Jackson",
+     "region": "Wyoming",
+     "country": "United States",
+     "country_code": "US",
+     "address": "172 Center Street, Jackson, WY 83001",
+     "lat": 43.481417,
+     "lng": -110.76117,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Bellevue",
+     "region": "Washington",
+     "country": "United States",
+     "country_code": "US",
+     "address": "500 108th Ave NE, Bellevue, WA 98004",
+     "lat": 47.614653,
+     "lng": -122.196188,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Berlin",
+     "region": "Berlin",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Schönhauser Allee 8, 10119 Berlin",
+     "lat": 52.52,
+     "lng": 13.405,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bengaluru",
+     "region": "KA",
+     "country": "India",
+     "country_code": "IN",
+     "address": "7th Floor, Tablespace Tower, 23/2 Vittal Mallya Road, Ashok Nagar, Bengaluru 560001",
+     "lat": 12.9789,
+     "lng": 77.5917,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.generalcatalyst.com/",
     "https://api.gleif.org/api/v1/lei-records/9845005RCEA680FC7936",
-    "https://api.gleif.org/api/v1/lei-records/254900KISJ4HIUDKAX69"
+    "https://api.gleif.org/api/v1/lei-records/254900KISJ4HIUDKAX69",
+    "https://www.generalcatalyst.com/contact",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=75%20Hawthorne%20Street%2C%20San%20Francisco%2C%20CA%2094105&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=148%20Lafayette%20Street%2C%20New%20York%2C%20NY%2010013&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=800%20Connecticut%20Ave%20NW%2C%20Washington%2C%20DC%2020006&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=172%20Center%20Street%2C%20Jackson%2C%20WY%2083001&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=500%20108th%20Ave%20NE%2C%20Bellevue%2C%20WA%2098004&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "medium",
    "aum_usd_bn": 43,
@@ -10533,6 +13493,59 @@
    "id": "gunma-bank",
    "segments": [
     "f2_finance_cov_banks2"
+   ]
+  },
+  {
+   "name": "Guotai Haitong Securities",
+   "aliases": [
+    "Guotai Haitong",
+    "Guotai Junan Securities",
+    "Haitong Securities",
+    "GTHT"
+   ],
+   "native_name": "国泰海通证券股份有限公司",
+   "website": "https://www.gtht.com",
+   "category": "investment_bank",
+   "tags": [
+    "sales_trading",
+    "wealth_management",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Shanghai",
+   "hq_country": "China",
+   "description": "Chinese securities firm providing brokerage, investment banking, trading and asset management services to retail, corporate and institutional clients.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on SSE (601211) and HKEX (2611)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "768 West Nanjing Road, Shanghai 200041",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/300300E1005431000017",
+    "https://en.wikipedia.org/wiki/Guotai_Junan_Securities",
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=2"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "guotai-haitong-securities",
+   "segments": [
+    "f4_finance_cov_4"
    ]
   },
   {
@@ -11467,13 +14480,47 @@
      "lng": -74.006,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Unit 902-903, 9/F, Winland IFC, 7 Financial Street, Xicheng District, Beijing 100033",
+     "lat": 39.9057,
+     "lng": 116.3913,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "7/F, MYP Centre, 9 Battery Road, Singapore 049910",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Riyadh",
+     "region": "Riyadh",
+     "country": "Saudi Arabia",
+     "country_code": "SA",
+     "address": "King Abdullah Financial District, Building 2.08, Level 5, Unit 512, Riyadh 13519",
+     "lat": 24.6383,
+     "lng": 46.715,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.hkexgroup.com/About-HKEX/Careers-at-HKEX?sc_lang=en",
     "https://www.hkexgroup.com/About-HKEX/About-HKEX/HKEX-Milestones?sc_lang=en",
     "https://www.hkexgroup.com/?sc_lang=en",
-    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/"
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/",
+    "https://www.hkexgroup.com/Global/HKEX-Group/Contact?sc_lang=en"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -11701,6 +14748,57 @@
    "id": "hua-xia-bank",
    "segments": [
     "f1_finance_cov_banks_apac"
+   ]
+  },
+  {
+   "name": "Huatai Securities",
+   "aliases": [
+    "Huatai Securities Co., Ltd.",
+    "HTSC"
+   ],
+   "native_name": "华泰证券股份有限公司",
+   "website": "https://www.htsc.com.cn",
+   "category": "investment_bank",
+   "tags": [
+    "sales_trading",
+    "wealth_management",
+    "public"
+   ],
+   "founded": 1991,
+   "hq_city": "Nanjing",
+   "hq_country": "China",
+   "description": "Chinese securities firm providing brokerage, investment banking and investment management services to retail, corporate and institutional clients.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on SSE (601688), HKEX (6886) and LSE (HTSC)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Nanjing",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "228 Middle Jiangdong Road, Nanjing 210019",
+     "lat": 32.0608,
+     "lng": 118.7789,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/3003009ABT0UCWO79Q77",
+    "https://en.wikipedia.org/wiki/Huatai_Securities",
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=2"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "huatai-securities",
+   "segments": [
+    "f4_finance_cov_4"
    ]
   },
   {
@@ -12023,6 +15121,58 @@
    ]
   },
   {
+   "name": "IDBI Bank",
+   "aliases": [
+    "IDBI Bank Limited",
+    "Industrial Development Bank of India"
+   ],
+   "native_name": null,
+   "website": "https://www.idbi.bank.in",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "public"
+   ],
+   "founded": 1964,
+   "hq_city": "Mumbai",
+   "hq_country": "India",
+   "description": "Indian commercial bank offering retail, commercial and investment banking, mortgages and credit cards.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NSE (IDBI) and BSE (500116)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Mumbai",
+     "region": "MH",
+     "country": "India",
+     "country_code": "IN",
+     "address": "IDBI Tower, WTC Complex, Cuffe Parade, Mumbai 400005",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/335800UL1OJYBFEAPY30",
+    "https://www.idbi.bank.in/contact-us.aspx",
+    "https://en.wikipedia.org/wiki/IDBI_Bank",
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "idbi-bank",
+   "segments": [
+    "f4_finance_cov_4"
+   ]
+  },
+  {
    "name": "IDFC FIRST Bank",
    "aliases": [
     "IDFC First Bank Limited",
@@ -12288,6 +15438,110 @@
    "id": "igm-financial",
    "segments": [
     "f1_finance_cov_am"
+   ]
+  },
+  {
+   "name": "Indian Bank",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://indianbank.bank.in",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "public"
+   ],
+   "founded": 1907,
+   "hq_city": "Chennai",
+   "hq_country": "India",
+   "description": "Indian public-sector bank offering consumer, corporate and investment banking.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NSE (INDIANB) and BSE (532814)",
+   "employees": null,
+   "founders": [
+    "S. Rm. M. Ramaswami Chettiar"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": "254-260 Avvai Shanmugam Salai, Royapettah, Chennai 600014",
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/5493008JR8FCVQ6FJL94",
+    "https://indianbank.bank.in/en/quick-contact",
+    "https://en.wikipedia.org/wiki/Indian_Bank",
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "indian-bank",
+   "segments": [
+    "f4_finance_cov_4"
+   ]
+  },
+  {
+   "name": "Indian Overseas Bank",
+   "aliases": [
+    "IOB"
+   ],
+   "native_name": null,
+   "website": "https://www.iob.bank.in",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "public"
+   ],
+   "founded": 1937,
+   "hq_city": "Chennai",
+   "hq_country": "India",
+   "description": "Indian public-sector bank offering consumer, corporate and investment banking.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NSE (IOB) and BSE (532388)",
+   "employees": null,
+   "founders": [
+    "M. Ct. M. Chidambaram Chettiar"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": "763 Anna Salai, Chennai 600002",
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/335800QFIPQ9AFX1CS84",
+    "https://www.iob.bank.in/en/reach-us",
+    "https://en.wikipedia.org/wiki/Indian_Overseas_Bank",
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "indian-overseas-bank",
+   "segments": [
+    "f4_finance_cov_4"
    ]
   },
   {
@@ -14514,6 +17768,60 @@
    ]
   },
   {
+   "name": "Lloyds Banking Group",
+   "aliases": [
+    "Lloyds Banking Group plc",
+    "Lloyds Bank",
+    "Halifax",
+    "Bank of Scotland"
+   ],
+   "native_name": null,
+   "website": "https://www.lloydsbankinggroup.com",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "public"
+   ],
+   "founded": 2009,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "description": "British banking group offering retail and commercial banking, insurance, pensions and investment management in the United Kingdom.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on LSE (LLOY) and NYSE (LYG)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "33 Old Broad Street, London EC2N 1HZ",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300PPXHEU2JF0AM85",
+    "https://www.lloydsbankinggroup.com/",
+    "https://en.wikipedia.org/wiki/Lloyds_Banking_Group",
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=1"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "lloyds-banking-group",
+   "segments": [
+    "f4_finance_cov_4"
+   ]
+  },
+  {
    "name": "Loomis Sayles",
    "aliases": [
     "Loomis, Sayles & Company, L.P."
@@ -14560,12 +17868,93 @@
      "lng": -0.1276,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Oakbrook Terrace",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "18W140 Butterfield Road, Oakbrook Terrace, IL 60181",
+     "lat": 41.85389,
+     "lng": -87.96889,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bloomfield Hills",
+     "region": "Michigan",
+     "country": "United States",
+     "country_code": "US",
+     "address": "39533 Woodward Ave, Bloomfield Hills, MI 48304",
+     "lat": 42.583069,
+     "lng": -83.244971,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Minneapolis",
+     "region": "Minnesota",
+     "country": "United States",
+     "country_code": "US",
+     "address": "800 N Washington Ave, Minneapolis, MN 55401",
+     "lat": 44.988946,
+     "lng": -93.278633,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Orinda",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "4 Orinda Way, Orinda, CA 94563",
+     "lat": 37.880731,
+     "lng": -122.185775,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Utrecht",
+     "region": "Utrecht",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Stadsplateau 12, 3521 AZ Utrecht",
+     "lat": 52.0908,
+     "lng": 5.1217,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Ile-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "43 Avenue Pierre Mendès France, 75013 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "10 Collyer Quay #05-01/03, Ocean Financial Centre, Singapore 049315",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.loomissayles.com/",
     "https://www.loomissayles.com/about-loomis-sayles/",
-    "https://www.loomissayles.com/contact/"
+    "https://www.loomissayles.com/contact/",
+    "https://en.wikipedia.org/wiki/Oakbrook_Terrace%2C_Illinois",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=39533%20Woodward%20Ave%2C%20Bloomfield%20Hills%2C%20MI%2048304&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=800%20N%20Washington%20Ave%2C%20Minneapolis%2C%20MN%2055401&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4%20Orinda%20Way%2C%20Orinda%2C%20CA%2094563&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "high",
    "id": "loomis-sayles",
@@ -14838,13 +18227,182 @@
      "lng": -0.1276,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "28 Liberty Street, New York, NY 10005",
+     "lat": 40.707875,
+     "lng": -74.008562,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Nottingham",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Chapel Bar, Nottingham NG1 6HQ",
+     "lat": 52.96,
+     "lng": -1.15,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Ile-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "Le Centorial, 18 rue du Quatre Septembre, 75002 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Piazza Diaz 2, Milan",
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Messeturm, Friedrich-Ebert-Anlage 49, 60327 Frankfurt",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Amsterdam",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "10th floor, Eduard van Beinumstraat 24, 1077 CZ Amsterdam",
+     "lat": 52.3676,
+     "lng": 4.9041,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bucharest",
+     "region": "Bucharest",
+     "country": "Romania",
+     "country_code": "RO",
+     "address": "Campus Building 6.1, 6L Iuliu Maniu Boulevard, District 6, Bucharest 061103",
+     "lat": 44.4268,
+     "lng": 26.1025,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gdynia",
+     "region": "Pomeranian",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "3T Office Park, Kazimierza Górskiego 3, 81-304 Gdynia",
+     "lat": 54.5175,
+     "lng": 18.54,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bengaluru",
+     "region": "KA",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Divyashree Technopolis, 36/2 & 124 Yamalur Village, Varthur Hobli, Bengaluru 560037",
+     "lat": 12.9789,
+     "lng": 77.5917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hyderabad",
+     "region": "Telangana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "CapitaLand Block A, International Tech Park Hyderabad, Madhapur, Hyderabad 500081",
+     "lat": 17.3617,
+     "lng": 78.4747,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "18/F, ICBC Tower, 3 Garden Road, Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "One Raffles Quay, North Tower #28-01, Singapore 048583",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Akasaka Biz Tower 30th Floor, 5-3-1 Akasaka, Minato-ku, Tokyo 107-6330",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "60 Margaret Street, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.lseg.com/en/about-us",
     "https://www.lseg.com/en/careers",
     "https://www.lseg.com/en/locations",
-    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/"
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/",
+    "https://www.lseg.com/en/locations/details/new-york",
+    "https://www.lseg.com/en/locations/details/bucharest",
+    "https://www.lseg.com/en/locations/details/malabe",
+    "https://www.lseg.com/en/locations/details/gdynia",
+    "https://www.lseg.com/en/locations/details/hyderabad",
+    "https://www.lseg.com/en/locations/details/paris",
+    "https://www.lseg.com/en/locations/details/hong-kong",
+    "https://www.lseg.com/en/locations/details/singapore",
+    "https://www.lseg.com/en/locations/details/tokyo",
+    "https://www.lseg.com/en/locations/details/sydney",
+    "https://www.lseg.com/en/locations/details/nottingham",
+    "https://www.lseg.com/en/locations/details/frankfurt",
+    "https://www.lseg.com/en/locations/details/milan",
+    "https://www.lseg.com/en/locations/details/amsterdam",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=28%20Liberty%20Street%2C%20New%20York%2C%20NY%2010005&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -16922,11 +20480,112 @@
      "lng": -73.5542,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Toronto",
+     "region": "ON",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "The Exchange Tower, 130 King St. W., 4th Floor Podium, Toronto, ON M5X 1J9",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Vancouver",
+     "region": "BC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Park Place, 475 Howe Street, Vancouver, BC V6C 2B3",
+     "lat": 49.2608,
+     "lng": -123.1139,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Calgary",
+     "region": "AB",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Banker's Court, 850 2 Street SW, Calgary, AB T2P 1B7",
+     "lat": 51.0456,
+     "lng": -114.0575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "65 East 55th Street, New York, NY 10022",
+     "lat": 40.760648,
+     "lng": -73.972339,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "70 St Mary Axe, London EC3A 8BE",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dublin",
+     "region": "County Dublin",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "5th Floor, Block 2, Fibonacci Place, Merrion Road, Dublin 4, D04 X5A0",
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Ile-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "25 rue Chateaubriand, 75008 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Gate District 4, Floor 6, DIFC, Dubai",
+     "lat": 25.2048,
+     "lng": 55.2708,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Suite 1913-16, 19/F Two International Finance Centre, 8 Finance Street, Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://companiesmarketcap.com/nbc-bank/marketcap/ (market cap USD 54.12bn, 2026-12-31)",
-    "https://www.nbc.ca/about-us.html (founded in 1859; new head office in Montreal inaugurated 2024)"
+    "https://www.nbc.ca/about-us.html (founded in 1859; new head office in Montreal inaugurated 2024)",
+    "https://www.nbc.ca/en/capitalmarkets/our-locations.html",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=65%20East%2055th%20Street%2C%20New%20York%2C%20NY%2010022&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -17025,12 +20684,147 @@
      "lng": 47.9783,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Manama",
+     "region": "Capital Governorate",
+     "country": "Bahrain",
+     "country_code": "BH",
+     "address": "GB Corp Tower, Building 1411, Road 4626, Block 346, Manama",
+     "lat": 26.22333,
+     "lng": 50.5875,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beirut",
+     "region": null,
+     "country": "Lebanon",
+     "country_code": "LB",
+     "address": "BAC Building, Justinian Street, Sanayeh, Beirut",
+     "lat": 33.89806,
+     "lng": 35.50583,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New Cairo",
+     "region": "Cairo Governorate",
+     "country": "Egypt",
+     "country_code": "EG",
+     "address": "Plot No. 155, City Centre, First Sector, 5th Settlement, New Cairo",
+     "lat": 30.03,
+     "lng": 31.47,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Latifa Tower, Sheikh Zayed Road, Dubai",
+     "lat": 25.2048,
+     "lng": 55.2708,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Abu Dhabi",
+     "region": "Abu Dhabi",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Sheikh Rashed Bin Saeed Al Maktoom (Old Airport) Road, Abu Dhabi",
+     "lat": 24.4539,
+     "lng": 54.3773,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jeddah",
+     "region": "Makkah Province",
+     "country": "Saudi Arabia",
+     "country_code": "SA",
+     "address": "Al Mukmal Tower, Al Khalidiah District, Jeddah 21444",
+     "lat": 21.54333,
+     "lng": 39.17278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "13 George Street, London W1U 3QJ",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Ile-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "90 avenue des Champs-Élysées, 75008 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "299 Park Avenue, New York, NY 10171",
+     "lat": 40.756478,
+     "lng": -73.974409,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "9 Raffles Place #44-01, Republic Plaza, Singapore 048619",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Suite 1501-1502, 15th Floor, Azia Center, 1233 Lujiazui Ring Road, Shanghai 200120",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Geneva",
+     "region": "Geneva",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": null,
+     "lat": 46.2018,
+     "lng": 6.1466,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.nbk.com/about-nbk-group/our-network/",
     "https://en.wikipedia.org/wiki/National_Bank_of_Kuwait",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2",
+    "https://www.nbk.com/about-nbk-group/our-network.html",
+    "https://en.wikipedia.org/wiki/Beirut",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=299%20Park%20Avenue%2C%20New%20York%2C%20NY%2010171&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -17293,13 +21087,159 @@
      "lng": -3.30222,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "250 Bishopsgate, London EC2M 4AA",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Manchester",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "1 Spinningfields Square, Manchester M3 3AP",
+     "lat": 53.4794,
+     "lng": -2.2453,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gurugram",
+     "region": "Haryana",
+     "country": "India",
+     "country_code": "IN",
+     "address": null,
+     "lat": 28.4646,
+     "lng": 77.0299,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": null,
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bengaluru",
+     "region": "KA",
+     "country": "India",
+     "country_code": "IN",
+     "address": null,
+     "lat": 12.9789,
+     "lng": 77.5917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Amsterdam",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Claude Debussylaan 94, 1082 MD Amsterdam",
+     "lat": 52.3676,
+     "lng": 4.9041,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Ulmenstraße 30, 60325 Frankfurt am Main",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Piazzetta Pattari 7, 20122 Milan",
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Ile-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "32 rue de Monceau, 75008 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Stockholm",
+     "region": "Stockholm",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Jakobsbergsgatan 13, Stockholm",
+     "lat": 59.3293,
+     "lng": 18.0686,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Stamford",
+     "region": "Connecticut",
+     "country": "United States",
+     "country_code": "US",
+     "address": "600 Washington Boulevard, Stamford, CT 06901",
+     "lat": 41.048144,
+     "lng": -73.543111,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "One Raffles Quay, #23-10 South Tower, Singapore 048583",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shin-Marunouchi Center Building, 1-6-2 Marunouchi, Chiyoda-ku, Tokyo",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.natwestgroup.com/who-we-are/about-natwest-group/worldwide-locations.html",
     "https://www.natwestgroup.com/who-we-are/about-natwest-group/our-history.html",
     "https://en.wikipedia.org/wiki/NatWest_Group",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
+    "https://www.natwestgroup.com/who-we-are/board-and-governance/our-subsidiaries/natwest-markets-plc/locations.html",
+    "https://www.natwestgroup.com/who-we-are/about-natwest-group/worldwide-locations/natwest-group-india.html",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=600%20Washington%20Boulevard%2C%20Stamford%2C%20CT%2006901&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -17523,13 +21463,50 @@
      "lng": 24.9435,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "101 Moorgate, London EC2M 6SA",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1211 Avenue of the Americas, New York, NY 10036",
+     "lat": 40.758426,
+     "lng": -73.981586,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Unit 2701-2703, Tower 2, Jing An Kerry Centre, 1539 West Nanjing Road, Shanghai",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.nordea.com/en/about-us/contact/find-us-here",
     "https://search.gleif.org/#/record/529900ODI3047E2LIV03",
     "https://en.wikipedia.org/wiki/Nordea",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
+    "https://www.nordea.com/en/our-services/nordea-in-london",
+    "https://www.nordea.com/en/our-services/nordea-in-new-york",
+    "https://www.nordea.com/en/our-services/nordea-in-shanghai",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1211%20Avenue%20of%20the%20Americas%2C%20New%20York%2C%20NY%2010036&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -17972,12 +21949,168 @@
      "lng": 121.4737,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Kuala Lumpur",
+     "region": "Federal Territory of Kuala Lumpur",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Menara OCBC, 18 Jalan Tun Perak, 50050 Kuala Lumpur",
+     "lat": 3.139,
+     "lng": 101.6869,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jakarta",
+     "region": "Jakarta",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "OCBC NISP Tower, Jl. Prof. Dr. Satrio Kav. 25, Jakarta 12940",
+     "lat": -6.2088,
+     "lng": 106.8456,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "161 Queen's Road Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Taipei",
+     "region": "Taipei",
+     "country": "Taiwan",
+     "country_code": "TW",
+     "address": "41F, No. 68, Sec. 5, Zhongxiao East Road, Xinyi District, Taipei 11065",
+     "lat": 25.033,
+     "lng": 121.5654,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bangkok",
+     "region": "Bangkok",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "26th Floor, One Bangkok Tower 4, 195 Witthayu Road, Lumphini, Pathumwan, Bangkok 10330",
+     "lat": 13.7563,
+     "lng": 100.5018,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ho Chi Minh City",
+     "region": "Ho Chi Minh City",
+     "country": "Vietnam",
+     "country_code": "VN",
+     "address": "Unit 708-709, Level 7, Saigon Tower, 29 Le Duan Street, Ho Chi Minh City",
+     "lat": 10.8231,
+     "lng": 106.6297,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Sanno Park Tower 5F, 2-11-1 Nagata-cho, Chiyoda-ku, Tokyo 100-6105",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": "Gangnam District",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "25th Floor, Seoul Finance Center, 136 Sejong-daero, Jung-gu, Seoul 04520",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 4, 75 Castlereagh Street, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "The Gilbert, 2nd Floor, 40 Finsbury Square, London EC2A 1PX",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "66 Hudson Blvd E, New York, NY 10001",
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Los Angeles",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "801 South Figueroa Street, Los Angeles, CA 90017",
+     "lat": 34.047944,
+     "lng": -118.261278,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Level 28, Central Park Tower, DIFC, Dubai (Bank of Singapore)",
+     "lat": 25.2048,
+     "lng": 55.2708,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Luxembourg",
+     "region": "Luxembourg",
+     "country": "Luxembourg",
+     "country_code": "LU",
+     "address": "33 rue Ste Zithe, L-2763 Luxembourg (BOS Wealth Management Europe)",
+     "lat": 49.6114,
+     "lng": 6.13,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.ocbc.com/group/about-us/group-business",
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
-    "https://en.wikipedia.org/wiki/OCBC_Bank"
+    "https://en.wikipedia.org/wiki/OCBC_Bank",
+    "https://www.ocbc.com/group/about-us/international-network",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=801%20South%20Figueroa%20Street%2C%20Los%20Angeles%2C%20CA%2090017&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -19003,10 +23136,10 @@
      "region": "",
      "country": "United States",
      "country_code": "US",
-     "address": null,
-     "lat": 40.7128,
-     "lng": -74.006,
-     "precision": "city",
+     "address": "280 Park Avenue, New York, NY 10017",
+     "lat": 40.756006,
+     "lng": -73.974927,
+     "precision": "address",
      "is_hq": true
     },
     {
@@ -19019,13 +23152,161 @@
      "lng": -0.1276,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Boston",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "53 State Street, Boston, MA 02109",
+     "lat": 42.35889,
+     "lng": -71.056423,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "200 West Madison Street, Chicago, IL 60606",
+     "lat": 41.882002,
+     "lng": -87.633902,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Houston",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "600 Travis Street, Houston, TX 77002",
+     "lat": 29.760486,
+     "lng": -95.363508,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Santa Monica",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "100 Wilshire Blvd, Santa Monica, CA 90401",
+     "lat": 34.0195,
+     "lng": -118.4912,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "San Francisco",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1 Market Plaza, 27th Floor, Steuart Tower, San Francisco, CA 94105",
+     "lat": 37.7749,
+     "lng": -122.4194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "OpernTurm, 16th Floor, Bockenheimer Landstraße 2-4, 60306 Frankfurt am Main",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": "Community of Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Paseo de la Castellana 41, 28046 Madrid",
+     "lat": 40.4168,
+     "lng": -3.7038,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via Alessandro Manzoni 43, 20121 Milan",
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Ile-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "134 boulevard Haussmann, 75008 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "ICD Brookfield Place, Level 18, DIFC, Dubai",
+     "lat": 25.2048,
+     "lng": 55.2708,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Riyadh",
+     "region": "Riyadh",
+     "country": "Saudi Arabia",
+     "country_code": "SA",
+     "address": "25th Floor, Kingdom Centre, Al Olaya, Riyadh",
+     "lat": 24.6383,
+     "lng": 46.715,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Suite 3609-11, 36F, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Roppongi Hills Mori Tower 16F, 6-10-1 Roppongi, Minato-ku, Tokyo 106-6116",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.pjtpartners.com/about/our-story",
     "https://www.pjtpartners.com/",
     "https://en.wikipedia.org/wiki/PJT_Partners",
-    "https://companiesmarketcap.com/pjt-partners/marketcap/"
+    "https://companiesmarketcap.com/pjt-partners/marketcap/",
+    "https://www.pjtpartners.com/locations",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=280%20Park%20Avenue%2C%20New%20York%2C%20NY%2010017&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=53%20State%20Street%2C%20Boston%2C%20MA%2002109&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=200%20West%20Madison%20Street%2C%20Chicago%2C%20IL%2060606&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=600%20Travis%20Street%2C%20Houston%2C%20TX%2077002&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -19460,13 +23741,147 @@
      "lng": 16.3725,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Tower 42, Leaf 11b, 25 Old Broad Street, London EC2N 1HQ",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Wiesenhüttenplatz 26, 60329 Frankfurt am Main",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Düsseldorf",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Benrather Straße 12, 40213 Düsseldorf",
+     "lat": 51.2256,
+     "lng": 6.7767,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Ile-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "9-11 avenue Franklin D. Roosevelt, 75008 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Stockholm",
+     "region": "Stockholm",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Drottninggatan 89, 14th floor, 113 60 Stockholm",
+     "lat": 59.3293,
+     "lng": 18.0686,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Warsaw",
+     "region": "Masovia",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "Plac Konesera 12, 03-736 Warsaw",
+     "lat": 52.2297,
+     "lng": 21.0122,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1177 Avenue of the Americas, New York, NY 10036",
+     "lat": 40.757313,
+     "lng": -73.982397,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Unit 700, Building No. 6, 21 Jianguomenwai Dajie, Chaoyang District, Beijing 100020",
+     "lat": 39.9057,
+     "lng": 116.3913,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "50 Raffles Place, #31-03 Singapore Land Tower, Singapore 048623",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": "Gangnam District",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "#1809 Le Meilleur Jongno Town, 19 Jong-ro, Jongno-gu, Seoul 03157",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "MH",
+     "country": "India",
+     "country_code": "IN",
+     "address": "9 Elysium Mansion, 4th floor, 7 Walton Road, Apollo Bandar, Colaba, Mumbai 400001",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ho Chi Minh City",
+     "region": "Ho Chi Minh City",
+     "country": "Vietnam",
+     "country_code": "VN",
+     "address": "35 Nguyen Hue St., Harbour View Tower, Room 601A, Ho Chi Minh City",
+     "lat": 10.8231,
+     "lng": 106.6297,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.rbinternational.com/en/raiffeisen/rbi-group/about-us/our-network.html",
     "https://search.gleif.org/#/record/9ZHRYM6F437SQJ6OUG95",
     "https://en.wikipedia.org/wiki/Raiffeisen_Bank_International",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2",
+    "https://www.rbinternational.com/en/raiffeisen/rbi-group/about-us/our-network/international-network.html",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1177%20Avenue%20of%20the%20Americas%2C%20New%20York%2C%20NY%2010036&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -20055,16 +24470,121 @@
      "region": "WA",
      "country": "United States",
      "country_code": "US",
-     "address": null,
-     "lat": 47.6062,
-     "lng": -122.3321,
-     "precision": "city",
+     "address": "401 Union Street, Seattle, WA 98101",
+     "lat": 47.609201,
+     "lng": -122.33566,
+     "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "575 Fifth Avenue, New York, NY 10017",
+     "lat": 40.756577,
+     "lng": -73.978536,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Milwaukee",
+     "region": "Wisconsin",
+     "country": "United States",
+     "country_code": "US",
+     "address": "833 E. Michigan Street, Milwaukee, WI 53202",
+     "lat": 43.037784,
+     "lng": -87.900999,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": "ON",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "100 King Street West, Suite 5715, Toronto, ON M5X 1E4",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Rex House, 10 Regent Street, London SW1Y 4PE",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dublin",
+     "region": "County Dublin",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "Ella House, 41 Merrion Square East, Dublin D02 NP96",
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Ile-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "6 rue Christophe Colomb, 75008 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via Brera 4, 20121 Milan",
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Amsterdam",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "World Trade Centre, Strawinskylaan 771, 1077 XX Amsterdam",
+     "lat": 52.3676,
+     "lng": 4.9041,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Office 104, Level 1, Gate Village Building 3, DIFC, Dubai",
+     "lat": 25.2048,
+     "lng": 55.2708,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://russellinvestments.com/content/ri/us/en/about-us.html",
-    "https://russellinvestments.com/content/ri/nz/en-gb/about-us.html"
+    "https://russellinvestments.com/content/ri/nz/en-gb/about-us.html",
+    "https://russellinvestments.com/content/ri/us/en/about-us/contact-us.html",
+    "https://russellinvestments.com/de/contact-us/emea-offices",
+    "https://russellinvestments.com/content/ri/ca/en/about-us/contact-us.html",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=401%20Union%20Street%2C%20Seattle%2C%20WA%2098101&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=575%20Fifth%20Avenue%2C%20New%20York%2C%20NY%2010017&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=833%20E.%20Michigan%20Street%2C%20Milwaukee%2C%20WI%2053202&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "medium",
    "id": "russell-investments",
@@ -20111,12 +24631,24 @@
      "lng": -73.975869,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "53 Davies Street, London W1K 5JH",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.sabacapital.com/",
     "https://api.gleif.org/api/v1/lei-records/254900Z43RH3PY17Y397",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=405+Lexington+Ave%2C+New+York%2C+NY+10174&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=405+Lexington+Ave%2C+New+York%2C+NY+10174&benchmark=Public_AR_Current&format=json",
+    "https://www.sabacapital.com/contact"
    ],
    "aum_usd_bn": 7.0,
    "aum_note": "USD 7bn at 1 Dec 2026, including uncalled commitments (Saba homepage)",
@@ -20472,6 +25004,60 @@
    "id": "scotiabank",
    "segments": [
     "f1_finance_cov_banks_amer"
+   ]
+  },
+  {
+   "name": "SEB",
+   "aliases": [
+    "Skandinaviska Enskilda Banken",
+    "Skandinaviska Enskilda Banken AB",
+    "SEB Group"
+   ],
+   "native_name": null,
+   "website": "https://sebgroup.com",
+   "category": "universal_bank",
+   "tags": [
+    "corporate_banking",
+    "retail_banking",
+    "wealth_management",
+    "public"
+   ],
+   "founded": 1972,
+   "hq_city": "Stockholm",
+   "hq_country": "Sweden",
+   "description": "Swedish bank offering corporate and institutional banking across northern Europe, plus retail banking, wealth management, life insurance and pensions.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq Stockholm (SEB A)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Stockholm",
+     "region": "Stockholm",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Kungsträdgårdsgatan 8, Stockholm",
+     "lat": 59.3293,
+     "lng": 18.0686,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/F3JS33DEI6XQ4ZBPTN86",
+    "https://sebgroup.com/about-us/our-locations",
+    "https://en.wikipedia.org/wiki/SEB_Group",
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=1"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "seb",
+   "segments": [
+    "f4_finance_cov_4"
    ]
   },
   {
@@ -22351,6 +26937,63 @@
    ]
   },
   {
+   "name": "Synchrony",
+   "aliases": [
+    "Synchrony Financial",
+    "Synchrony Bank"
+   ],
+   "native_name": null,
+   "website": "https://www.synchrony.com",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "public"
+   ],
+   "founded": 2003,
+   "hq_city": "Stamford",
+   "hq_country": "United States",
+   "description": "US consumer lender that issues store-brand and co-branded credit cards, offers instalment loans and takes online savings deposits.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NYSE (SYF)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "CareCredit",
+    "Synchrony Pay Later",
+    "Synchrony HOME",
+    "Synchrony Car Care"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Stamford",
+     "region": "Connecticut",
+     "country": "United States",
+     "country_code": "US",
+     "address": "777 Long Ridge Road, Stamford, CT 06902",
+     "lat": 41.095084,
+     "lng": -73.563142,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300RS7EWPM9MA6C78",
+    "https://www.synchrony.com/about-us",
+    "https://en.wikipedia.org/wiki/Synchrony_Financial",
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=2",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=777%20Long%20Ridge%20Road%2C%20Stamford%2C%20CT%2006902&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "synchrony",
+   "segments": [
+    "f4_finance_cov_4"
+   ]
+  },
+  {
    "name": "T. Rowe Price",
    "aliases": [
     "T. Rowe Price Group, Inc."
@@ -23943,6 +28586,67 @@
    "id": "veritas-capital",
    "segments": [
     "f1_finance_cov_pc"
+   ]
+  },
+  {
+   "name": "Victory Capital",
+   "aliases": [
+    "Victory Capital Holdings",
+    "Victory Capital Management"
+   ],
+   "native_name": null,
+   "website": "https://www.vcm.com",
+   "category": "asset_manager",
+   "tags": [
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "San Antonio",
+   "hq_country": "United States",
+   "description": "US asset manager that runs equity, fixed-income, multi-asset and alternative strategies through separate investment franchises and an ETF and model-portfolio platform.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NASDAQ (VCTR)",
+   "employees": 699,
+   "founders": [],
+   "products": [
+    "VictoryShares"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "San Antonio",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 29.425,
+     "lng": -98.4939,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Boston",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.3601,
+     "lng": -71.0589,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.vcm.com/about-victory (headquarters, Boston office, 699 staff at 31 Dec 2025)",
+    "https://www.vcm.com/contact-us"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 354.1,
+   "aum_note": "USD 354.1bn total client assets at 30 November 2026 (About Victory Capital page); the figure may include advisory-only assets",
+   "id": "victory-capital",
+   "segments": [
+    "f4_finance_cov_4"
    ]
   },
   {

@@ -1,6 +1,130 @@
 {
  "firms": [
   {
+   "name": "A2A",
+   "aliases": [
+    "A2A S.p.A."
+   ],
+   "native_name": null,
+   "website": "https://www.gruppoa2a.it/en/home",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "gas_utility",
+    "retail_energy",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Brescia",
+   "hq_country": "Italy",
+   "description": "Italian multi-utility that generates and sells electricity and gas, runs distribution networks and manages waste and water services.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Borsa Italiana (A2A)",
+   "employees": 14959,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Brescia",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": null,
+     "lat": 45.54167,
+     "lng": 10.21667,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": null,
+     "lat": 45.4669,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/81560076E3944316DB24",
+    "https://www.gruppoa2a.it/en/about-us",
+    "https://companiesmarketcap.com/a2a/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "a2a",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
+   "name": "Aalo Atomics",
+   "aliases": [
+    "Aalo",
+    "Aalo Atomics, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.aalo.com/",
+   "category": "nuclear_fusion",
+   "tags": [
+    "advanced_reactor"
+   ],
+   "founded": 2023,
+   "hq_city": "Austin",
+   "hq_country": "United States",
+   "description": "US company developing factory-built modular nuclear reactors to supply power to data centres.",
+   "parent": null,
+   "funding_usd_bn": 0.3,
+   "funding_note": "More than $300m raised, as stated on its site; $100m Series B in 2025",
+   "employees": null,
+   "founders": [
+    "Matt Loszak",
+    "Yasir Arafat"
+   ],
+   "products": [
+    "Aalo Pod",
+    "Aalo-X"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Austin",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 30.2672,
+     "lng": -97.7431,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Idaho Falls",
+     "region": "Idaho",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1075 S Utah Ave, Ste 201, Idaho Falls, ID 83402",
+     "lat": 43.50056,
+     "lng": -112.02778,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.aalo.com/contact",
+    "https://www.aalo.com/company",
+    "https://www.aalo.com/"
+   ],
+   "confidence": "high",
+   "id": "aalo-atomics",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "ABB",
    "aliases": [
     "ABB Ltd"
@@ -291,6 +415,154 @@
    ]
   },
   {
+   "name": "ADNOC Drilling",
+   "aliases": [
+    "ADNOC Drilling Company",
+    "ADNOC Drilling Company PJSC"
+   ],
+   "native_name": null,
+   "website": "https://www.adnocdrilling.ae/en",
+   "category": "oil_gas",
+   "tags": [
+    "oilfield_services",
+    "offshore",
+    "public"
+   ],
+   "founded": 1972,
+   "hq_city": "Abu Dhabi",
+   "hq_country": "United Arab Emirates",
+   "description": "Drilling contractor that provides onshore and offshore drilling rigs and oilfield services, mainly to ADNOC in Abu Dhabi.",
+   "parent": "ADNOC",
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Abu Dhabi Securities Exchange (ADNOCDRILL)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Abu Dhabi",
+     "region": "Abu Dhabi",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "SKEC 2, Zone 1 - E-17, P.O. Box 4017, Abu Dhabi",
+     "lat": 24.4539,
+     "lng": 54.3773,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.adnocdrilling.ae/en/contact-us",
+    "https://www.adnocdrilling.ae/en",
+    "https://companiesmarketcap.com/adnoc-drilling-company/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "adnoc-drilling",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
+   "name": "AES",
+   "aliases": [
+    "AES Corporation",
+    "The AES Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.aes.com/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "solar",
+    "wind",
+    "energy_storage",
+    "public"
+   ],
+   "founded": 1981,
+   "hq_city": "Arlington",
+   "hq_country": "United States",
+   "description": "US power company that owns electric utilities and generates electricity, including renewable power for large corporate customers, in the Americas and other regions.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (AES)",
+   "employees": null,
+   "founders": [
+    "Roger Sant",
+    "Dennis Bakke"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Arlington",
+     "region": "VA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 38.8803,
+     "lng": -77.1083,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Amsterdam",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": null,
+     "lat": 52.3731,
+     "lng": 4.8925,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Indianapolis",
+     "region": "Indiana",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 39.7686,
+     "lng": -86.1581,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Panama City",
+     "region": null,
+     "country": "Panama",
+     "country_code": "PA",
+     "address": null,
+     "lat": 8.9824,
+     "lng": -79.5199,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santiago",
+     "region": "Santiago Metropolitan Region",
+     "country": "Chile",
+     "country_code": "CL",
+     "address": null,
+     "lat": -33.4375,
+     "lng": -70.65,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.aes.com/contact",
+    "https://www.aes.com/about-us/our-history",
+    "https://www.aes.com/read-about-aes-transaction",
+    "https://companiesmarketcap.com/aes/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "aes",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Aker BP",
    "aliases": [
     "Aker BP ASA"
@@ -325,6 +597,39 @@
      "lng": 10.61667,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Stavanger",
+     "region": "Rogaland",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": "Gnist West & East, Jåttåflaten 28, 4020 Stavanger",
+     "lat": 58.97,
+     "lng": 5.7314,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Trondheim",
+     "region": "Trøndelag",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": "Munkegata 26, Føniks, 7011 Trondheim",
+     "lat": 63.4297,
+     "lng": 10.3933,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Harstad",
+     "region": "Troms",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": "Storåkeren 11, 9411 Harstad",
+     "lat": 68.8,
+     "lng": 16.545833333333334,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -338,6 +643,102 @@
    "id": "aker-bp",
    "segments": [
     "e1_energy_cov_oilgas"
+   ]
+  },
+  {
+   "name": "Alliander",
+   "aliases": [
+    "Alliander N.V."
+   ],
+   "native_name": null,
+   "website": "https://www.alliander.com/en",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "gas_utility",
+    "state_owned"
+   ],
+   "founded": null,
+   "hq_city": "Arnhem",
+   "hq_country": "Netherlands",
+   "description": "Dutch energy network company that builds and operates electricity and gas distribution grids, mainly through its Liander subsidiary.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Owned by Dutch provinces and municipalities, not listed; 8,608 permanent staff in FTE at the end of 2025",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Arnhem",
+     "region": "Gelderland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Utrechtseweg 68, 6812 AH Arnhem",
+     "lat": 51.983,
+     "lng": 5.917,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/724500XBZ9QOPTI11U82",
+    "https://www.alliander.com/en/investor-relations/key-figures",
+    "https://www.alliander.com/-/media/files/corporate/financiering/financial-publications/alliander-annual-report-2025.pdf?v=1&d=20260615T153714Z"
+   ],
+   "confidence": "high",
+   "id": "alliander",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
+   "name": "AltaGas",
+   "aliases": [
+    "AltaGas Ltd."
+   ],
+   "native_name": null,
+   "website": "https://www.altagas.ca/",
+   "category": "utility_power",
+   "tags": [
+    "gas_utility",
+    "midstream",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Calgary",
+   "hq_country": "Canada",
+   "description": "Canadian energy infrastructure company that runs US natural gas utilities and a midstream business exporting propane and butane to Asia.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Toronto Stock Exchange (ALA)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Calgary",
+     "region": "Alberta",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1300, 707 - 5th Street SW, Calgary, AB T2P 1V8",
+     "lat": 51.0456,
+     "lng": -114.0575,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.altagas.ca/contact",
+    "https://www.altagas.ca/newsroom/news-releases/altagas-reports-strong-fourth-quarter-and-full-year-2025-results",
+    "https://companiesmarketcap.com/altagas/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "altagas",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -438,6 +839,52 @@
    ]
   },
   {
+   "name": "Amprion",
+   "aliases": [
+    "Amprion GmbH"
+   ],
+   "native_name": null,
+   "website": "https://www.amprion.net/index-2.html",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "transmission"
+   ],
+   "founded": null,
+   "hq_city": "Dortmund",
+   "hq_country": "Germany",
+   "description": "German transmission system operator that runs and expands an extra-high-voltage electricity grid in western and southern Germany.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 3400,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Dortmund",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Robert-Schuman-Straße 7, 44263 Dortmund",
+     "lat": 51.5139,
+     "lng": 7.4653,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/529900ZIV0ETYHYZM863",
+    "https://www.amprion.net/Contact/"
+   ],
+   "confidence": "high",
+   "id": "amprion",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Antero Resources",
    "aliases": [
     "Antero Resources Corporation",
@@ -472,13 +919,25 @@
      "lng": -105.00077,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "Bridgeport",
+     "region": "West Virginia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "West Virginia District Office, 535 White Oaks Boulevard, Bridgeport, WV 26330",
+     "lat": 39.29666666666667,
+     "lng": -80.25138888888888,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.anteroresources.com/",
     "https://api.gleif.org/api/v1/lei-records/APVBKPOULHUX7YZLKU17",
     "https://companiesmarketcap.com/antero-resources/marketcap/",
-    "https://en.wikipedia.org/wiki/Antero_Resources"
+    "https://en.wikipedia.org/wiki/Antero_Resources",
+    "https://www.anteroresources.com/contact-us"
    ],
    "confidence": "medium",
    "id": "antero-resources",
@@ -522,13 +981,47 @@
      "lng": -95.3698,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Midland",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "303 Veterans Airpark Lane, Suite 1000, Midland, TX 79705",
+     "lat": 31.9975,
+     "lng": -102.07444,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Aberdeen",
+     "region": "Scotland",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Hill of Rubislaw, Anderson Drive, Aberdeen AB15 6BL",
+     "lat": 57.15,
+     "lng": -2.11,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cairo",
+     "region": "Cairo",
+     "country": "Egypt",
+     "country_code": "EG",
+     "address": "Apache Egypt Companies, 14D01, Business Park, Cairo Festival City, Cairo",
+     "lat": 30.0444,
+     "lng": 31.2358,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://apacorp.com/",
     "https://api.gleif.org/api/v1/lei-records/549300VCIWLRHYVSHC79",
     "https://companiesmarketcap.com/apache-corporation/marketcap/",
-    "https://en.wikipedia.org/wiki/APA_Corporation"
+    "https://en.wikipedia.org/wiki/APA_Corporation",
+    "https://apacorp.com/contact-us/"
    ],
    "confidence": "medium",
    "id": "apa-corporation",
@@ -686,6 +1179,57 @@
    ]
   },
   {
+   "name": "Base Power",
+   "aliases": [
+    "Base Power Company",
+    "Base Power, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.basepowercompany.com/",
+   "category": "grid_storage",
+   "tags": [
+    "energy_storage",
+    "retail_energy"
+   ],
+   "founded": 2023,
+   "hq_city": "Austin",
+   "hq_country": "United States",
+   "description": "US company that installs and operates home batteries, sells electricity to households in Texas and provides battery capacity to utilities.",
+   "parent": null,
+   "funding_usd_bn": 2.5,
+   "funding_note": "$2.5bn raised to date, as stated on its careers page; includes a $1bn Series C",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Base Core"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Austin",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "205 E Riverside Dr, Suite 100, Austin, TX 78704",
+     "lat": 30.255886,
+     "lng": -97.745772,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.basepowercompany.com/careers",
+    "https://www.basepowercompany.com/press",
+    "https://www.basepowercompany.com/about",
+    "https://api.gleif.org/api/v1/lei-records/254900GDJLNDE2NVX251"
+   ],
+   "confidence": "high",
+   "id": "base-power",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Bharat Petroleum",
    "aliases": [
     "BPCL",
@@ -784,6 +1328,56 @@
    ]
   },
   {
+   "name": "BKW",
+   "aliases": [
+    "BKW AG",
+    "BKW Group"
+   ],
+   "native_name": null,
+   "website": "https://www.bkw.com/en",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "hydro",
+    "wind",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Bern",
+   "hq_country": "Switzerland",
+   "description": "Swiss energy and infrastructure company that generates and sells electricity, runs a power grid and provides engineering and building services.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on SIX Swiss Exchange (BKW)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Bern",
+     "region": "Bern",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Viktoriaplatz 2, 3013 Bern",
+     "lat": 46.955261,
+     "lng": 7.450731,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300IE30SKTUO98Q38",
+    "https://www.bkw.com/en/contact",
+    "https://companiesmarketcap.com/bkw-ag/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "bkw",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Bloom Energy",
    "aliases": [
     "Bloom Energy Corporation"
@@ -830,6 +1424,53 @@
    "id": "bloom-energy",
    "segments": [
     "e1_energy_cov_clean"
+   ]
+  },
+  {
+   "name": "Cadent",
+   "aliases": [
+    "Cadent Gas",
+    "Cadent Gas Limited"
+   ],
+   "native_name": null,
+   "website": "https://cadentgas.com/",
+   "category": "utility_power",
+   "tags": [
+    "gas_utility"
+   ],
+   "founded": null,
+   "hq_city": "Coventry",
+   "hq_country": "United Kingdom",
+   "description": "UK gas distribution company that owns and runs gas networks in the North West, West Midlands, East of England and north London.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 5923,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Coventry",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Pilot Way, Ansty Park, Coventry CV7 9JU",
+     "lat": 52.425326,
+     "lng": -1.404827,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://cadentgas.com/contactus",
+    "https://cadentgas.com/getContentAsset/b89af1b9-6c8c-487d-9978-36c898d5f380/1edc10b3-193a-4a87-9cfc-cbb68531e06b/Cadent-Gas-Ltd-Annual-Report-and-Accounts-2025_26.pdf?language=en",
+    "https://api.gleif.org/api/v1/lei-records/549300KCZ04E6ZUCZ288"
+   ],
+   "confidence": "high",
+   "id": "cadent",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -915,13 +1556,25 @@
      "lng": -114.0575,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Aberdeen",
+     "region": "Scotland",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "CNR International (U.K.) Limited, St. Magnus House, Guild Street, Aberdeen AB11 6NJ",
+     "lat": 57.15,
+     "lng": -2.11,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.cnrl.com/",
     "https://api.gleif.org/api/v1/lei-records/549300T15RIMIKZC5Q38",
     "https://companiesmarketcap.com/canadian-natural-resources/marketcap/",
-    "https://en.wikipedia.org/wiki/Canadian_Natural_Resources"
+    "https://en.wikipedia.org/wiki/Canadian_Natural_Resources",
+    "https://www.cnrl.com/contact-us/"
    ],
    "confidence": "medium",
    "id": "canadian-natural-resources",
@@ -963,12 +1616,46 @@
      "lng": -113.4903,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Calgary",
+     "region": "AB",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "City Centre Building, Suite 2500, 215 2nd Street SW, Calgary, Alberta T2P 1M4",
+     "lat": 51.0456,
+     "lng": -114.0575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Phoenix",
+     "region": "AZ",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Biltmore Center, Suite 1060, 2398 E Camelback Road, Phoenix, AZ 85016",
+     "lat": 33.4484,
+     "lng": -112.074,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Washington",
+     "region": "DC",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2300 N St NW, Suite 520, Washington, D.C. 20037",
+     "lat": 38.9072,
+     "lng": -77.0369,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.capitalpower.com/",
     "https://api.gleif.org/api/v1/lei-records/549300QRKTEXGXYVPO80",
-    "https://companiesmarketcap.com/capital-power/marketcap/"
+    "https://companiesmarketcap.com/capital-power/marketcap/",
+    "https://www.capitalpower.com/contact/"
    ],
    "confidence": "medium",
    "id": "capital-power",
@@ -1061,13 +1748,36 @@
      "lng": -114.0575,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Houston",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "820 Gessner, Suite 1400, Houston, TX 77024",
+     "lat": 29.7604,
+     "lng": -95.3698,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "St. John's",
+     "region": "NL",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "351 Water Street, St. John's, NL A1C 1C2",
+     "lat": 47.5614,
+     "lng": -52.7119,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.cenovus.com/",
     "https://api.gleif.org/api/v1/lei-records/254900LJGL2N2XEMD470",
     "https://companiesmarketcap.com/cenovus-energy/marketcap/",
-    "https://en.wikipedia.org/wiki/Cenovus_Energy"
+    "https://en.wikipedia.org/wiki/Cenovus_Energy",
+    "https://www.cenovus.com/Our-company/Contact-us"
    ],
    "confidence": "high",
    "id": "cenovus-energy",
@@ -1160,13 +1870,36 @@
      "lng": -0.639614,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Marble Arch, Park House, 116 Park St., London",
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Aalborg",
+     "region": "North Denmark Region",
+     "country": "Denmark",
+     "country_code": "DK",
+     "address": "Skelagervej 1, 9000 Aalborg",
+     "lat": 57.05,
+     "lng": 9.917,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.centrica.com/",
     "https://api.gleif.org/api/v1/lei-records/E26EDV109X6EEPBKVH76",
     "https://companiesmarketcap.com/centrica/marketcap/",
-    "https://api.postcodes.io/postcodes/SL45GD"
+    "https://api.postcodes.io/postcodes/SL45GD",
+    "https://centricaenergy.com/contact/"
    ],
    "confidence": "medium",
    "id": "centrica",
@@ -1259,18 +1992,153 @@
      "lng": -95.3698,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Cheniere Marketing Ltd, 3rd Floor, The Zig Zag Building, 70 Victoria Street, London SW1E 6SQ",
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Washington",
+     "region": "DC",
+     "country": "United States",
+     "country_code": "US",
+     "address": "601 Pennsylvania Avenue NW, Suite 1000, Washington, D.C. 20004",
+     "lat": 38.9072,
+     "lng": -77.0369,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Room 2339, Level 23, China World Tower B, No. 1 Jianguomenwai Avenue, Chaoyang District, Beijing 100004",
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Level 20, Marunouchi Trust Tower Main, 1-8-3 Marunouchi, Chiyoda-ku, Tokyo 100-0005",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "17th Floor, Office 1701, North Tower, Emirates Financial Towers, DIFC, Dubai",
+     "lat": 25.0743,
+     "lng": 55.1886,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.cheniere.com/",
     "https://api.gleif.org/api/v1/lei-records/MIHC87W9WTYSYZWV1J40",
     "https://companiesmarketcap.com/cheniere-energy/marketcap/",
-    "https://en.wikipedia.org/wiki/Cheniere_Energy"
+    "https://en.wikipedia.org/wiki/Cheniere_Energy",
+    "https://www.cheniere.com/about/where-we-work"
    ],
    "confidence": "medium",
    "id": "cheniere-energy",
    "segments": [
     "e1_energy_cov_oilgas"
+   ]
+  },
+  {
+   "name": "Chord Energy",
+   "aliases": [
+    "Chord Energy Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.chordenergy.com/",
+   "category": "oil_gas",
+   "tags": [
+    "upstream",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Houston",
+   "hq_country": "United States",
+   "description": "US independent oil and gas producer operating in the Williston Basin of North Dakota and Montana.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (CHRD)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Houston",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1001 Fannin Street, Suite 1500, Houston, TX 77002",
+     "lat": 29.75635,
+     "lng": -95.364034,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Williston",
+     "region": "North Dakota",
+     "country": "United States",
+     "country_code": "US",
+     "address": "6205 16th Avenue W, Williston, ND 58801",
+     "lat": 48.199884,
+     "lng": -103.646952,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Watford City",
+     "region": "North Dakota",
+     "country": "United States",
+     "country_code": "US",
+     "address": "213 6th Street NW, Watford City, ND 58854",
+     "lat": 47.8015,
+     "lng": -103.2667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dickinson",
+     "region": "North Dakota",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 46.88361,
+     "lng": -102.78889,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.chordenergy.com/contact/",
+    "https://companiesmarketcap.com/chord-energy/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "chord-energy",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -1320,6 +2188,56 @@
    "id": "chubu-electric-power",
    "segments": [
     "e1_energy_cov_power"
+   ]
+  },
+  {
+   "name": "Climeworks",
+   "aliases": [
+    "Climeworks AG"
+   ],
+   "native_name": null,
+   "website": "https://climeworks.com/",
+   "category": "climate_tech",
+   "tags": [
+    "direct_air_capture",
+    "carbon_removal"
+   ],
+   "founded": 2009,
+   "hq_city": "Opfikon",
+   "hq_country": "Switzerland",
+   "description": "Swiss company that builds direct air capture plants and sells carbon removal to companies and individuals.",
+   "parent": null,
+   "funding_usd_bn": 1.0,
+   "funding_note": "More than $1bn raised in total by July 2025, including a $162m round that month",
+   "employees": null,
+   "founders": [
+    "Christoph Gebald",
+    "Jan Wurzbacher"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Opfikon",
+     "region": "Zürich",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Thurgauerstrasse 132, 8152 Glattpark (Opfikon)",
+     "lat": 47.424099,
+     "lng": 8.560148,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/54930006YPODWHHFXR63",
+    "https://climeworks.com/press-release/climeworks-raises-usd-162m-to-scale-up-technology",
+    "https://climeworks.com/"
+   ],
+   "confidence": "high",
+   "id": "climeworks",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -1613,13 +2531,58 @@
      "lng": -95.3698,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Oklahoma City",
+     "region": "OK",
+     "country": "United States",
+     "country_code": "US",
+     "address": "333 West Sheridan Avenue, Oklahoma City, OK 73102",
+     "lat": 35.4686,
+     "lng": -97.5214,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tulsa",
+     "region": "OK",
+     "country": "United States",
+     "country_code": "US",
+     "address": "222 N Detroit Ave., Tulsa, OK 74103",
+     "lat": 36.1314,
+     "lng": -95.9372,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Midland",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "6001 Deauville Blvd., Suite 300N, Midland, TX 79706",
+     "lat": 31.9975,
+     "lng": -102.07444,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Pittsburgh",
+     "region": "PA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "501 Marketplace Ave., Suite 500, Coraopolis, PA 15108",
+     "lat": 40.4397,
+     "lng": -79.9764,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.devonenergy.com/",
     "https://api.gleif.org/api/v1/lei-records/54930042348RKR3ZPN35",
     "https://companiesmarketcap.com/devon-energy/marketcap/",
-    "https://en.wikipedia.org/wiki/Devon_Energy"
+    "https://en.wikipedia.org/wiki/Devon_Energy",
+    "https://www.devonenergy.com/about-us/contact-us"
    ],
    "confidence": "high",
    "id": "devon-energy",
@@ -1756,6 +2719,54 @@
    ]
   },
   {
+   "name": "DTE Energy",
+   "aliases": [
+    "DTE",
+    "DTE Energy Company"
+   ],
+   "native_name": null,
+   "website": "https://www.dteenergy.com/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "gas_utility",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Detroit",
+   "hq_country": "United States",
+   "description": "US energy company that supplies electricity and natural gas to customers in Michigan and runs related energy services businesses.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (DTE)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Detroit",
+     "region": "MI",
+     "country": "United States",
+     "country_code": "US",
+     "address": "One Energy Plaza, Detroit, MI 48226",
+     "lat": 42.3317,
+     "lng": -83.0458,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.dteenergy.com/us/en/residential/about-dte/about-dte/about-dte.html",
+    "https://companiesmarketcap.com/dte-energy/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "dte-energy",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Duke Energy",
    "aliases": [
     "Duke Energy Corporation"
@@ -1856,6 +2867,55 @@
    ]
   },
   {
+   "name": "EDF",
+   "aliases": [
+    "Électricité de France",
+    "EDF Group"
+   ],
+   "native_name": null,
+   "website": "https://www.edf.fr/en",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "retail_energy",
+    "hydro",
+    "state_owned"
+   ],
+   "founded": null,
+   "hq_city": "Paris",
+   "hq_country": "France",
+   "description": "French state-owned power group that generates electricity, mainly from nuclear and hydro plants, and sells electricity and gas to customers in France and abroad.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "State-owned, not listed",
+   "employees": 197363,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Paris",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "22-30 Avenue de Wagram, 75008 Paris",
+     "lat": 48.876186,
+     "lng": 2.297074,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300X3UK4GG3FNMO06",
+    "https://www.edf.fr/en/the-edf-group/edf-at-a-glance"
+   ],
+   "confidence": "high",
+   "id": "edf",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Edison International",
    "aliases": [
     "Southern California Edison",
@@ -1901,6 +2961,58 @@
    "id": "edison-international",
    "segments": [
     "e1_energy_cov_power"
+   ]
+  },
+  {
+   "name": "EDP",
+   "aliases": [
+    "EDP Group",
+    "EDP - Energias de Portugal",
+    "EDP, S.A."
+   ],
+   "native_name": null,
+   "website": "https://edp.com/en",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "hydro",
+    "wind",
+    "solar",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Lisbon",
+   "hq_country": "Portugal",
+   "description": "Portuguese energy group that generates, distributes and sells electricity, with wind, solar and hydro operations in Europe, the Americas and Asia-Pacific.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Euronext Lisbon (EDP)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Lisbon",
+     "region": "Lisbon",
+     "country": "Portugal",
+     "country_code": "PT",
+     "address": "Avenida 24 de Julho 12, 1249-300 Lisboa",
+     "lat": 38.7253,
+     "lng": -9.15,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://edp.com/en/about-us/global-contacts",
+    "https://api.gleif.org/api/v1/lei-records/529900CLC3WDMGI9VH80",
+    "https://companiesmarketcap.com/edp-group/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "edp",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -2170,16 +3282,174 @@
      "lng": 12.4828,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Andover",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "100 Brickstone Square, Suite 300, Andover, MA 01810",
+     "lat": 42.6575,
+     "lng": -71.1408,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Berlin",
+     "region": "Berlin",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Münzstraße 12, 10178 Berlin",
+     "lat": 52.52,
+     "lng": 13.405,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Marousi",
+     "region": "Attica",
+     "country": "Greece",
+     "country_code": "GR",
+     "address": "4 Gravias Str., 151 25 Marousi, Athens",
+     "lat": 38.05,
+     "lng": 23.8,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": "CDMX",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Corporativo Miyana, Av. Ejército Nacional No. 769, Torre B, Piso 17, Col. Granada, C.P. 11520, Ciudad de México",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Guatemala City",
+     "region": "Guatemala",
+     "country": "Guatemala",
+     "country_code": "GT",
+     "address": "Diagonal 6, 10-65 Zona 10, Centro Gerencial Las Margaritas, Torre 1, Nivel 8, Guatemala City",
+     "lat": 14.6417,
+     "lng": -90.5133,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rio de Janeiro",
+     "region": "Rio de Janeiro",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Avenida Oscar Niemeyer 2000, Bloco 01, Sala 601, Aqwa Corporate, Santo Cristo, 20220-297 Rio de Janeiro, RJ",
+     "lat": -22.9111,
+     "lng": -43.2056,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santiago",
+     "region": "Santiago Metropolitan",
+     "country": "Chile",
+     "country_code": "CL",
+     "address": "Roger de Flor 2725, Las Condes, Santiago",
+     "lat": -33.4375,
+     "lng": -70.65,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Buenos Aires",
+     "region": "Buenos Aires",
+     "country": "Argentina",
+     "country_code": "AR",
+     "address": "Adolfo Alsina 1367, Buenos Aires",
+     "lat": -34.6039,
+     "lng": -58.3814,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Johannesburg",
+     "region": "Gauteng",
+     "country": "South Africa",
+     "country_code": "ZA",
+     "address": "102 Rivonia Road, Tower 2, EY Building, Johannesburg",
+     "lat": -26.205,
+     "lng": 28.0497,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 23, One International Towers, 100 Barangaroo Ave, Sydney NSW 2000",
+     "lat": -33.8688,
+     "lng": 151.2093,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/WOCMU6HCI0OJWNPRZS33",
-    "https://companiesmarketcap.com/enel/marketcap/"
+    "https://companiesmarketcap.com/enel/marketcap/",
+    "https://www.enelgreenpower.com/contacts"
    ],
    "confidence": "medium",
    "id": "enel",
    "segments": [
     "e1_energy_cov_power"
+   ]
+  },
+  {
+   "name": "Enel Américas",
+   "aliases": [
+    "Enel Americas S.A."
+   ],
+   "native_name": null,
+   "website": "https://www.enelamericas.com/en",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Santiago",
+   "hq_country": "Chile",
+   "description": "Electricity company that generates and distributes power in Latin American countries; a listed subsidiary of Enel.",
+   "parent": "Enel",
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Santiago Stock Exchange (ENELAM)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Santiago",
+     "region": "Santiago Metropolitan Region",
+     "country": "Chile",
+     "country_code": "CL",
+     "address": "Avenida Santa Rosa 76, Santiago",
+     "lat": -33.4375,
+     "lng": -70.65,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300LKH11TFCJLZK20",
+    "https://www.enelamericas.com/en/aboutus/a201609-about-enel-americas.html",
+    "https://companiesmarketcap.com/enel-americas/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "enel-americas",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -2231,6 +3501,53 @@
    ]
   },
   {
+   "name": "Energy Queensland",
+   "aliases": [
+    "Energy Queensland Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.energyq.com.au/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "retail_energy",
+    "state_owned"
+   ],
+   "founded": null,
+   "hq_city": "Townsville",
+   "hq_country": "Australia",
+   "description": "Australian electricity group that runs the Energex and Ergon distribution networks in Queensland and retails power in regional areas.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Owned by the Queensland Government, not listed",
+   "employees": 9491,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Townsville",
+     "region": "Queensland",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 6, 420 Flinders Street, Townsville QLD 4810",
+     "lat": -19.25,
+     "lng": 146.817,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.energyq.com.au/__data/assets/pdf_file/0004/2143372/Energy-Queensland-Limited-Annual-Report-2025-26.pdf",
+    "https://www.energyq.com.au/"
+   ],
+   "confidence": "high",
+   "id": "energy-queensland",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Energy Transfer",
    "aliases": [
     "Energy Transfer LP"
@@ -2279,6 +3596,55 @@
    ]
   },
   {
+   "name": "Enexis",
+   "aliases": [
+    "Enexis Groep",
+    "Enexis Holding N.V."
+   ],
+   "native_name": null,
+   "website": "https://www.enexisgroep.com/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "gas_utility",
+    "state_owned"
+   ],
+   "founded": null,
+   "hq_city": "'s-Hertogenbosch",
+   "hq_country": "Netherlands",
+   "description": "Dutch network company that builds, manages and maintains electricity and gas distribution grids in the Netherlands.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Owned by Dutch provinces and municipalities, not listed",
+   "employees": 6602,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "'s-Hertogenbosch",
+     "region": "North Brabant",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Magistratenlaan 116, 5223 MB 's-Hertogenbosch",
+     "lat": 51.68333,
+     "lng": 5.3,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.enexisgroep.com/contact/",
+    "https://www.enexisgroep.com/media/2uknqlp5/annual-report-2025-enexis-holding-nv.pdf",
+    "https://api.gleif.org/api/v1/lei-records/7245009Q5867Q0YC9Q13"
+   ],
+   "confidence": "high",
+   "id": "enexis",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Engie",
    "aliases": [
     "ENGIE SA",
@@ -2315,12 +3681,93 @@
      "lng": 2.2531,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Berlin",
+     "region": "Berlin",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "ENGIE Deutschland AG, Ella-Barowsky-Straße 44, 10829 Berlin",
+     "lat": 52.52,
+     "lng": 13.405,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cologne",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "ENGIE Deutschland GmbH, Aachener Straße 1044, 50858 Köln",
+     "lat": 50.93639,
+     "lng": 6.95278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Houston",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1360 Post Oak Blvd., Houston, TX 77056",
+     "lat": 29.7604,
+     "lng": -95.3698,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "108 Pasir Panjang Road, #05-04 Golden Agri Plaza, Singapore 118535",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cyberjaya",
+     "region": "Selangor",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Unit L2-03A, CoPlace 3, Block 3740, Persiaran APEC, Cyber 8, 63000 Cyberjaya, Selangor",
+     "lat": 2.9225,
+     "lng": 101.655,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Pasig",
+     "region": "Metro Manila",
+     "country": "Philippines",
+     "country_code": "PH",
+     "address": "19/F, IBP Tower, Jade Drive, Ortigas Center, Pasig City 1605",
+     "lat": 14.5605,
+     "lng": 121.0765,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Warsaw",
+     "region": "Masovia",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "ENGIE Services Sp. z o.o., ul. Grochowska 312, 03-839 Warszawa",
+     "lat": 52.23,
+     "lng": 21.0111,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.engie.com/en/contact/",
     "https://api.gleif.org/api/v1/lei-records/LAXUQCHT4FH58LRZDY46",
-    "https://companiesmarketcap.com/engie/marketcap/"
+    "https://companiesmarketcap.com/engie/marketcap/",
+    "https://www.engie-deutschland.de/de/kontakt",
+    "https://www.engie-na.com/contact/",
+    "https://www.engie-sea.com/contact-us/",
+    "https://engie-polska.pl/kontakt/"
    ],
    "confidence": "medium",
    "id": "engie",
@@ -2762,6 +4209,56 @@
    ]
   },
   {
+   "name": "ESB",
+   "aliases": [
+    "Electricity Supply Board",
+    "ESB Group"
+   ],
+   "native_name": null,
+   "website": "https://esb.ie/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "wind",
+    "retail_energy",
+    "state_owned"
+   ],
+   "founded": null,
+   "hq_city": "Dublin",
+   "hq_country": "Ireland",
+   "description": "Irish electricity company that generates power, owns and runs electricity networks in Ireland and Northern Ireland, and supplies homes and businesses.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Majority owned by the Irish State, not listed",
+   "employees": 9968,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Dublin",
+     "region": "County Dublin",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "27 Fitzwilliam Street Lower, Dublin 2, D02 KT92",
+     "lat": 53.35,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://esb.ie/who-we-are/contact-us",
+    "https://cdn.esb.ie/media/docs/default-source/investor-relations-documents/esb-annual-report-and-financial-statements-2025462b391a-8f8b-48d8-b770-ce225c33ea36.pdf?sfvrsn=204734a1_5",
+    "https://api.gleif.org/api/v1/lei-records/635400UFHDIQCDZ6JK11"
+   ],
+   "confidence": "high",
+   "id": "esb",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Evergy",
    "aliases": [
     "Evergy, Inc."
@@ -2806,6 +4303,106 @@
    "id": "evergy",
    "segments": [
     "e1_energy_cov_power"
+   ]
+  },
+  {
+   "name": "EVN",
+   "aliases": [
+    "EVN AG",
+    "EVN Group"
+   ],
+   "native_name": null,
+   "website": "https://www.evn.at/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "gas_utility",
+    "hydro",
+    "wind",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Maria Enzersdorf",
+   "hq_country": "Austria",
+   "description": "Austrian utility that generates, distributes and sells electricity, gas and heat and supplies water, with operations in Lower Austria, Bulgaria and North Macedonia.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Vienna Stock Exchange (EVN)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Maria Enzersdorf",
+     "region": "Lower Austria",
+     "country": "Austria",
+     "country_code": "AT",
+     "address": "EVN Platz, 2344 Maria Enzersdorf",
+     "lat": 48.1,
+     "lng": 16.283,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/529900P4JZBFEVNEAE60",
+    "https://www.evn.at/",
+    "https://companiesmarketcap.com/evn-group/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "evn",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
+   "name": "EWE",
+   "aliases": [
+    "EWE AG",
+    "EWE Aktiengesellschaft"
+   ],
+   "native_name": null,
+   "website": "https://www.ewe.com/en",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "gas_utility",
+    "retail_energy"
+   ],
+   "founded": null,
+   "hq_city": "Oldenburg",
+   "hq_country": "Germany",
+   "description": "German utility group that sells electricity and gas, runs energy networks, develops renewable generation and provides telecommunications services.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 11159,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Oldenburg",
+     "region": "Lower Saxony",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Tirpitzstraße 39, 26122 Oldenburg",
+     "lat": 53.143889,
+     "lng": 8.213889,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/529900L64X6KZZW19R71",
+    "https://www.ewe.com/en/investor-relations/facts-and-figures",
+    "https://www.ewe.com/en/about-us"
+   ],
+   "confidence": "high",
+   "id": "ewe",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -2954,18 +4551,102 @@
      "lng": -111.987481,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "Mexico City",
+     "region": "CDMX",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Av. Paseo de la Reforma 509, Piso 16, Col. Cuauhtémoc, Ciudad de México, C.P. 06500",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "First Solar FE Holdings Pte. Ltd., 3 Temasek Avenue, Level 17 & 18, Centennial Tower, Singapore 039190",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New Delhi",
+     "region": "Delhi",
+     "country": "India",
+     "country_code": "IN",
+     "address": "First Solar Power India (P) Ltd, 808, 8th Floor, Narain Manzil, 23 Barakhamba Road, New Delhi 110001",
+     "lat": 28.6139,
+     "lng": 77.209,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.firstsolar.com/en/About-Us/Contact",
     "https://api.gleif.org/api/v1/lei-records/549300NPYMLM4NHTOF27",
     "https://companiesmarketcap.com/first-solar/marketcap/",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4300%20E%20Camelback%20Road%2C%20Phoenix%2C%20AZ%2085018&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4300%20E%20Camelback%20Road%2C%20Phoenix%2C%20AZ%2085018&benchmark=Public_AR_Current&format=json",
+    "https://www.firstsolar.com/About-Us/Locations"
    ],
    "confidence": "high",
    "id": "first-solar",
    "segments": [
     "e1_energy_cov_clean"
+   ]
+  },
+  {
+   "name": "Forgent Power Solutions",
+   "aliases": [
+    "Forgent",
+    "Forgent Power Solutions, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.forgentpower.com/",
+   "category": "grid_storage",
+   "tags": [
+    "transformers",
+    "switchgear",
+    "electrification",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Maple Grove",
+   "hq_country": "United States",
+   "description": "US maker of electrical distribution equipment, including transformers, switchgear and transfer switches, for data centres, utilities and industry.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (FPS)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Maple Grove",
+     "region": "Minnesota",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 45.0725,
+     "lng": -93.45556,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://ir.forgentpower.com/",
+    "https://www.forgentpower.com/",
+    "https://companiesmarketcap.com/forgent-power-solutions/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "forgent-power-solutions",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -3246,6 +4927,57 @@
    ]
   },
   {
+   "name": "Gulf Development",
+   "aliases": [
+    "Gulf",
+    "Gulf Energy Development",
+    "Gulf Development Public Company Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.gulf.co.th/en/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "solar",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Bangkok",
+   "hq_country": "Thailand",
+   "description": "Thai holding company that develops gas-fired and renewable power plants, and also invests in ports, data centres and telecommunications.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Stock Exchange of Thailand (GULF)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Bangkok",
+     "region": "Bangkok",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "87 M.Thai Tower, 11th Floor, All Seasons Place, Wireless Road, Lumpini, Bangkok 10330",
+     "lat": 13.7525,
+     "lng": 100.4942,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/254900RO3BZTYPBQSX73",
+    "https://www.gulf.co.th/en/contact",
+    "https://www.gulf.co.th/en/business-overview",
+    "https://companiesmarketcap.com/gulf-energy-development-public-company/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "gulf-development",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "HD Hyundai Electric",
    "aliases": [
     "HD Hyundai Electric Co., Ltd.",
@@ -3492,6 +5224,54 @@
    ]
   },
   {
+   "name": "Hydro-Québec",
+   "aliases": [
+    "Hydro-Quebec"
+   ],
+   "native_name": null,
+   "website": "https://www.hydroquebec.com/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "hydro",
+    "state_owned"
+   ],
+   "founded": null,
+   "hq_city": "Montreal",
+   "hq_country": "Canada",
+   "description": "Canadian public utility that generates, transmits and distributes electricity in Quebec, mostly from hydropower, and exports power to neighbouring markets.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Owned by the Government of Québec, not listed",
+   "employees": 23915,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Montreal",
+     "region": "QC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 45.5019,
+     "lng": -73.5674,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.hydroquebec.com/contact-us/",
+    "https://api.gleif.org/api/v1/lei-records/6THEVG93PYJH84S4D167",
+    "https://www.hydroquebec.com/data/documents-donnees/pdf/hq-rapport-annuel-2025-anglais.pdf"
+   ],
+   "confidence": "high",
+   "id": "hydro-quebec",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Hyosung Heavy Industries",
    "aliases": [
     "Hyosung Heavy Industries Corporation"
@@ -3526,11 +5306,89 @@
      "lng": 126.978,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Madrid",
+     "region": "Community of Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Hyosung Heavy Industries Corporation Spain, C/ Quintanavides 17, P. 3º F, 28050 Madrid",
+     "lat": 40.4169,
+     "lng": -3.7033,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Riyadh",
+     "region": "Riyadh",
+     "country": "Saudi Arabia",
+     "country_code": "SA",
+     "address": "Jareer Street, Malaz, Riyadh 12836-7151",
+     "lat": 24.6383,
+     "lng": 46.715,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Abu Dhabi",
+     "region": "Abu Dhabi",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Office No. 311 A&B, Al Fahim Building, Street No. 10, Plot M4, Musaffah, Abu Dhabi",
+     "lat": 24.4539,
+     "lng": 54.3773,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santiago",
+     "region": "Santiago Metropolitan",
+     "country": "Chile",
+     "country_code": "CL",
+     "address": "Office 308, Level 3, Cerro El Plomo 5855, Las Condes, Santiago",
+     "lat": -33.4375,
+     "lng": -70.65,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "North Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Suite 3, Level 3, 201 Miller Street, North Sydney 2060",
+     "lat": -33.8396,
+     "lng": 151.2054,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Pittsburgh",
+     "region": "PA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "HICO America Sales and Technology, Three Penn Center West, Suite 300, Pittsburgh, PA 15276",
+     "lat": 40.4397,
+     "lng": -79.9764,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brea",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "HICO America Sales and Technology, L.A. Office, 910 Columbia Street, Brea, CA 92821",
+     "lat": 33.9233,
+     "lng": -117.8889,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/988400IDLF9EQ95M0928",
-    "https://companiesmarketcap.com/hyosung-heavy-industries-corporation/marketcap/"
+    "https://companiesmarketcap.com/hyosung-heavy-industries-corporation/marketcap/",
+    "https://www.hyosungheavyindustries.com/kr/company/info/global-network"
    ],
    "confidence": "medium",
    "id": "hyosung-heavy-industries",
@@ -3681,6 +5539,54 @@
    ]
   },
   {
+   "name": "Intersect",
+   "aliases": [
+    "Intersect Power",
+    "Intersect Power, LLC"
+   ],
+   "native_name": null,
+   "website": "https://www.intersect.com/",
+   "category": "renewables",
+   "tags": [
+    "solar",
+    "energy_storage"
+   ],
+   "founded": null,
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "description": "US developer and operator of solar, battery storage and other power plants, including power supply built beside data centres; owned by Google.",
+   "parent": "Google",
+   "funding_usd_bn": null,
+   "funding_note": "Acquired by Google in March 2026; $800m funding round in December 2024",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "San Francisco",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "140 New Montgomery St, San Francisco, CA 94105",
+     "lat": 37.78693,
+     "lng": -122.399975,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.intersect.com/news/mayor-lurie-intersect-power-announce-new-headquarters-in-historic-downtown-san-francisco-building",
+    "https://www.intersect.com/about",
+    "https://www.intersect.com/news/intersect-power-forms-strategic-partnership-with-google-and-tpg-rise-climate-to-co-locate-data-center-load-and-clean-power-generation"
+   ],
+   "confidence": "medium",
+   "id": "intersect",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Italgas",
    "aliases": [
     "Italgas S.p.A."
@@ -3725,6 +5631,112 @@
    "id": "italgas",
    "segments": [
     "e1_energy_cov_power"
+   ]
+  },
+  {
+   "name": "Ithaca Energy",
+   "aliases": [
+    "Ithaca Energy plc"
+   ],
+   "native_name": null,
+   "website": "https://www.ithacaenergy.com/",
+   "category": "oil_gas",
+   "tags": [
+    "upstream",
+    "offshore",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Aberdeen",
+   "hq_country": "United Kingdom",
+   "description": "UK oil and gas producer with fields in the North Sea.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on London Stock Exchange (ITH)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Aberdeen",
+     "region": "Scotland",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Hill of Rubislaw, Aberdeen AB15 6XL",
+     "lat": 57.141975,
+     "lng": -2.150292,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/21380057TNFLXPXBIP34",
+    "https://www.ithacaenergy.com/",
+    "https://companiesmarketcap.com/ithaca-energy-plc/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "ithaca-energy",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
+   "name": "JERA",
+   "aliases": [
+    "JERA Co., Inc."
+   ],
+   "native_name": "株式会社JERA",
+   "website": "https://www.jera.co.jp/en/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "lng",
+    "wind"
+   ],
+   "founded": 2015,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Japanese power company that generates electricity from thermal and renewable sources and buys, trades and transports LNG; owned equally by TEPCO Fuel & Power and Chubu Electric Power.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Joint venture of TEPCO Fuel & Power and Chubu Electric Power, not listed",
+   "employees": 6271,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Nihonbashi Takashimaya Mitsui Building 25F, 2-5-1 Nihonbashi, Chuo-ku, Tokyo",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "JP Tower Nagoya 18F, 1-1-1 Meieki, Nakamura-ku, Nagoya",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.jera.co.jp/en/corporate/about/com_outline",
+    "https://api.gleif.org/api/v1/lei-records/353800OO5E7W1FV1SB75"
+   ],
+   "confidence": "high",
+   "id": "jera",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -3988,7 +6000,7 @@
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on Euronext Paris",
-   "employees": null,
+   "employees": 35967,
    "founders": [],
    "products": [],
    "notable_models": [],
@@ -4003,17 +6015,348 @@
      "lng": 1.2625,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Legrand China Head Office, 19F, No. 480 Urumqi North Road, Jing'an District, Shanghai",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "São Paulo",
+     "region": "SP",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Legrand Group Headquarters, Av. Alfredo Egídio de Souza Aranha 145, Vila Cruzeiro, São Paulo, SP, 04726-170",
+     "lat": -23.5505,
+     "lng": -46.6333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "MH",
+     "country": "India",
+     "country_code": "IN",
+     "address": "61/62 Kalpataru Square, 6th Floor, Off Andheri-Kurla Road, Andheri (East), Mumbai 400059",
+     "lat": 19.076,
+     "lng": 72.8777,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bogotá",
+     "region": "Bogotá",
+     "country": "Colombia",
+     "country_code": "CO",
+     "address": "Legrand Colombia S.A., Calle 65 N°93-91, Bogotá",
+     "lat": 4.7111,
+     "lng": -74.0722,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santiago",
+     "region": "Santiago Metropolitan",
+     "country": "Chile",
+     "country_code": "CL",
+     "address": "Bticino Chile Ltda., Av. Andrés Bello 2457, Piso 15, Torre 2 Costanera Center, Providencia, Santiago",
+     "lat": -33.4375,
+     "lng": -70.65,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lima",
+     "region": "Lima",
+     "country": "Peru",
+     "country_code": "PE",
+     "address": "Av. José Pardo 819, Miraflores, Lima",
+     "lat": -12.06,
+     "lng": -77.0375,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Warsaw",
+     "region": "Masovia",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "Legrand Polska Sp. z o.o., ul. Domaniewska 48, 02-672 Warsaw",
+     "lat": 52.23,
+     "lng": 21.0111,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Prague",
+     "region": "Prague",
+     "country": "Czech Republic",
+     "country_code": "CZ",
+     "address": "Legrand s.r.o., Meteor Centre Office Park, Sokolovská 100/94, 180 00 Prague 8",
+     "lat": 50.0875,
+     "lng": 14.4214,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Vienna",
+     "region": "Vienna",
+     "country": "Austria",
+     "country_code": "AT",
+     "address": "Legrand Austria GmbH, Floridotower, Floridsdorfer Hauptstraße 1-7, 1210 Wien",
+     "lat": 48.2083,
+     "lng": 16.3725,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bucharest",
+     "region": "Bucharest",
+     "country": "Romania",
+     "country_code": "RO",
+     "address": "Legrand Romania SRL, Str. Gara Herăstrău 4, Green Court Bucharest, Clădirea C, București",
+     "lat": 44.4325,
+     "lng": 26.1039,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Casablanca",
+     "region": "Casablanca-Settat",
+     "country": "Morocco",
+     "country_code": "MA",
+     "address": "Legrand Maroc, Immeuble Sigma, Sidi Maarouf, Lotissement Alafak, 20150 Casablanca",
+     "lat": 33.6,
+     "lng": -7.633,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nairobi",
+     "region": "Nairobi",
+     "country": "Kenya",
+     "country_code": "KE",
+     "address": "Legrand East Africa Office, GLS1, Block A, Ground Floor, Warwick Centre, United Nations Avenue, Nairobi",
+     "lat": -1.28639,
+     "lng": 36.81722,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": "Gangnam District",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "Legrand Korea Co., Ltd., 3rd fl., 27-8 Gukjegeumyung-ro 8-gil, Yeongdeungpo-gu, Seoul",
+     "lat": 37.49667,
+     "lng": 127.0275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "1 Bulim Lane 2, #06-53 Bulim Square, Singapore 648110",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Solna",
+     "region": "Stockholm County",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Legrand Sweden, Gustav III:s Boulevard 42, 169 73 Solna",
+     "lat": 59.35,
+     "lng": 18.0,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bangkok",
+     "region": "Bangkok",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "Bticino (Thailand) Limited, 10/F Ploenchit Center 2, Sukhumvit Road, Klongtoey, Bangkok 10110",
+     "lat": 13.7525,
+     "lng": 100.4942,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ho Chi Minh City",
+     "region": "Ho Chi Minh City",
+     "country": "Vietnam",
+     "country_code": "VN",
+     "address": "Central Garden Tower, 7th floor, 328 Vo Van Kiet, Co Giang Ward, District 1, Ho Chi Minh City",
+     "lat": 10.7756,
+     "lng": 106.7019,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Makati",
+     "region": "Metro Manila",
+     "country": "Philippines",
+     "country_code": "PH",
+     "address": "Bticino Philippines Inc., G/F All Seasons Bldg., 112 Aguirre St., Legaspi Village, Makati City 1229",
+     "lat": 14.5567,
+     "lng": 121.0214,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Legrand SNC FZE, Wing C, Office 701, Dubai Silicon Oasis, Dubai",
+     "lat": 25.0743,
+     "lng": 55.1886,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Zaventem",
+     "region": "Flemish Brabant",
+     "country": "Belgium",
+     "country_code": "BE",
+     "address": "Legrand Group Belgium, Hector Henneaulaan 366, 1930 Zaventem",
+     "lat": 50.86667,
+     "lng": 4.46667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Budapest",
+     "region": "Budapest",
+     "country": "Hungary",
+     "country_code": "HU",
+     "address": "Office Campus, Gubacsi út 6, B épület 3. emelet, 1097 Budapest",
+     "lat": 47.4925,
+     "lng": 19.0514,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bratislava",
+     "region": "Bratislava",
+     "country": "Slovakia",
+     "country_code": "SK",
+     "address": "Legrand Slovakia, Plus Centrum, Panónska cesta 7, 851 04 Bratislava",
+     "lat": 48.1439,
+     "lng": 17.1097,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sofia",
+     "region": "Sofia City",
+     "country": "Bulgaria",
+     "country_code": "BG",
+     "address": "Legrand Bulgaria, Business Park Sofia, Building 7A, Office P06, 1766 Sofia",
+     "lat": 42.7,
+     "lng": 23.33,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tunis",
+     "region": "Tunis",
+     "country": "Tunisia",
+     "country_code": "TN",
+     "address": "Bureau 2.1, 2ème étage, Immeuble Skazar, 1 Rue Alfred Nobel, Lac 3, Tunis",
+     "lat": 36.8064,
+     "lng": 10.1817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Espoo",
+     "region": "Uusimaa",
+     "country": "Finland",
+     "country_code": "FI",
+     "address": "Legrand Finland Oy, Linnoitustie 11, 02600 Espoo",
+     "lat": 60.2056,
+     "lng": 24.6556,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.legrand.com/en",
     "https://api.gleif.org/api/v1/lei-records/969500XXRPGD7HCAFA90",
-    "https://companiesmarketcap.com/legrand/marketcap/"
+    "https://companiesmarketcap.com/legrand/marketcap/",
+    "https://www.legrand.com/en/world-presence",
+    "https://www.legrand.com/sites/default/files/Documents_PDF_Legrand/Finance/2026/autre/DUE/Legrand_URD_2025_ENGLISH_1782480263.pdf"
    ],
    "confidence": "medium",
    "id": "legrand",
    "segments": [
     "e1_energy_cov_clean"
+   ]
+  },
+  {
+   "name": "LONGi",
+   "aliases": [
+    "LONGi Green Energy Technology",
+    "LONGi Green Energy",
+    "LONGi Solar"
+   ],
+   "native_name": null,
+   "website": "https://www.longi.com/en/",
+   "category": "renewables",
+   "tags": [
+    "solar",
+    "public"
+   ],
+   "founded": 2000,
+   "hq_city": "Xi'an",
+   "hq_country": "China",
+   "description": "Chinese maker of monocrystalline silicon wafers, solar cells and solar modules for utility, commercial and home solar systems.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shanghai Stock Exchange (601012)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Hi-MO X10",
+    "Hi-MO 9",
+    "Hi-MO 7",
+    "Hi-MO X6"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Xi'an",
+     "region": "Shaanxi",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 34.2611,
+     "lng": 108.9422,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.longi.com/en/global-distribution/",
+    "https://www.longi.com/en/about-longi/",
+    "https://companiesmarketcap.com/longi-green-energy-tech/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "longi",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -4063,6 +6406,54 @@
    "id": "ls-electric",
    "segments": [
     "e2_energy_cov_2"
+   ]
+  },
+  {
+   "name": "Manitoba Hydro",
+   "aliases": [
+    "The Manitoba Hydro-Electric Board"
+   ],
+   "native_name": null,
+   "website": "https://www.hydro.mb.ca/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "hydro",
+    "gas_utility",
+    "state_owned"
+   ],
+   "founded": null,
+   "hq_city": "Winnipeg",
+   "hq_country": "Canada",
+   "description": "Canadian Crown corporation that generates and delivers electricity, mostly from hydropower, and distributes natural gas in Manitoba.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Owned by the Province of Manitoba, not listed; 5,653 full-time equivalent employees in the year to March 2026",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Winnipeg",
+     "region": "MB",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "360 Portage Avenue, Winnipeg",
+     "lat": 49.8956,
+     "lng": -97.1386,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.hydro.mb.ca/docs/corporate/annual_report_2025_26.pdf",
+    "https://www.hydro.mb.ca/corporate/publications/"
+   ],
+   "confidence": "high",
+   "id": "manitoba-hydro",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -4166,6 +6557,105 @@
    ]
   },
   {
+   "name": "Motor Oil Hellas",
+   "aliases": [
+    "Motor Oil",
+    "Motor Oil (Hellas) Corinth Refineries S.A."
+   ],
+   "native_name": "Μότορ Όιλ (Ελλάς) Διυλιστήρια Κορίνθου Α.Ε.",
+   "website": "https://www.moh.gr/en/",
+   "category": "oil_gas",
+   "tags": [
+    "refining",
+    "downstream",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Marousi",
+   "hq_country": "Greece",
+   "description": "Greek oil refiner that produces and sells fuels, lubricants and other petroleum products.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Athens Stock Exchange (MOH)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Marousi",
+     "region": "Attica",
+     "country": "Greece",
+     "country_code": "GR",
+     "address": "12A Irodou Attikou Street, 15124 Marousi",
+     "lat": 38.05,
+     "lng": 23.8,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/213800U3Y9UL7Y4QVM11",
+    "https://www.moh.gr/en/",
+    "https://companiesmarketcap.com/motor-oil-hellas-corinth-refineries/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "motor-oil-hellas",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
+   "name": "National Fuel Gas",
+   "aliases": [
+    "National Fuel",
+    "National Fuel Gas Company"
+   ],
+   "native_name": null,
+   "website": "https://www.nationalfuel.com/",
+   "category": "oil_gas",
+   "tags": [
+    "upstream",
+    "midstream",
+    "gas_utility",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Williamsville",
+   "hq_country": "United States",
+   "description": "US natural gas company that produces and gathers gas in Appalachia, runs pipelines and storage, and supplies utility customers in New York and Pennsylvania.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (NFG)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Williamsville",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "6363 Main Street, Williamsville, NY 14221",
+     "lat": 42.966142,
+     "lng": -78.71708,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://investor.nationalfuelgas.com/home/default.aspx",
+    "https://api.gleif.org/api/v1/lei-records/8JB38FFW1Y3C1HM8E841",
+    "https://companiesmarketcap.com/national-fuel-gas/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "national-fuel-gas",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Naturgy",
    "aliases": [
     "Naturgy Energy Group, S.A.",
@@ -4215,6 +6705,113 @@
    ]
   },
   {
+   "name": "Neste",
+   "aliases": [
+    "Neste Oyj",
+    "Neste Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.neste.com/",
+   "category": "oil_gas",
+   "tags": [
+    "refining",
+    "downstream",
+    "sustainable_fuels",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Espoo",
+   "hq_country": "Finland",
+   "description": "Finnish oil refiner that produces petroleum fuels, renewable diesel and sustainable aviation fuel and sells them worldwide.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq Helsinki (NESTE)",
+   "employees": 5214,
+   "founders": [],
+   "products": [
+    "Neste MY Renewable Diesel",
+    "Neste MY Sustainable Aviation Fuel",
+    "Neste RE"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Espoo",
+     "region": "Uusimaa",
+     "country": "Finland",
+     "country_code": "FI",
+     "address": "Keilaranta 21, 02150 Espoo",
+     "lat": 60.2056,
+     "lng": 24.6556,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.neste.com/contacts",
+    "https://www.neste.com/about-neste/who-we-are",
+    "https://api.gleif.org/api/v1/lei-records/5493009GY1X8GQ66AM14",
+    "https://companiesmarketcap.com/neste/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "neste",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
+   "name": "New Jersey Resources",
+   "aliases": [
+    "NJR",
+    "New Jersey Natural Gas",
+    "New Jersey Resources Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.njresources.com/",
+   "category": "utility_power",
+   "tags": [
+    "gas_utility",
+    "midstream",
+    "solar",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Wall Township",
+   "hq_country": "United States",
+   "description": "US energy company that distributes natural gas in New Jersey and also runs gas storage, pipeline, energy services and solar businesses.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (NJR)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Wall Township",
+     "region": "New Jersey",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1415 Wyckoff Road, Wall, NJ 07719",
+     "lat": 40.165827,
+     "lng": -74.09799,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://investor.njresources.com/home/default.aspx",
+    "https://www.njresources.com/contact-us/index.aspx",
+    "https://api.gleif.org/api/v1/lei-records/549300QKBSQBIX4DQ583",
+    "https://companiesmarketcap.com/new-jersey-resources/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "new-jersey-resources",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Nexans",
    "aliases": [
     "Nexans S.A."
@@ -4248,11 +6845,23 @@
      "lng": 2.2389,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Thornhill",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Nexans Canada Head Office, 55 Commerce Valley Dr. West, Suite 700, Thornhill, Ontario L3T 7V9",
+     "lat": 43.816111111111105,
+     "lng": -79.42444444444445,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/96950015FU78G84UIV14",
-    "https://companiesmarketcap.com/nexans/marketcap/"
+    "https://companiesmarketcap.com/nexans/marketcap/",
+    "https://www.nexans.ca/en/About-Us/Locations.html"
    ],
    "confidence": "high",
    "id": "nexans",
@@ -4308,6 +6917,53 @@
    "id": "nextera-energy",
    "segments": [
     "e1_energy_cov_power"
+   ]
+  },
+  {
+   "name": "NHPC",
+   "aliases": [
+    "NHPC Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.nhpcindia.com/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "hydro",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Faridabad",
+   "hq_country": "India",
+   "description": "Indian power company that develops and operates hydroelectric, solar and wind generation.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on National Stock Exchange of India (NHPC)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Faridabad",
+     "region": "Haryana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "NHPC Office Complex, Sector 33, Faridabad 121003",
+     "lat": 28.4211,
+     "lng": 77.3078,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.nhpcindia.com/",
+    "https://companiesmarketcap.com/nhpc-limited/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "nhpc",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -4418,6 +7074,111 @@
    ]
   },
   {
+   "name": "Noble Corporation",
+   "aliases": [
+    "Noble",
+    "Noble Drilling",
+    "Noble Corporation plc"
+   ],
+   "native_name": null,
+   "website": "https://noblecorp.com/",
+   "category": "oil_gas",
+   "tags": [
+    "oilfield_services",
+    "offshore",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Houston",
+   "hq_country": "United States",
+   "description": "Offshore drilling contractor that operates drillships, semisubmersibles and jackup rigs for oil and gas companies.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (NE)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Houston",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2101 Citywest Blvd., Suite 600, Houston, TX 77042",
+     "lat": 29.744849,
+     "lng": -95.560981,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Stavanger",
+     "region": "Rogaland",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": "Moseidveien 19, 4033 Stavanger",
+     "lat": 58.97,
+     "lng": 5.7314,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gdańsk",
+     "region": "Pomeranian",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "Jana z Kolna 11, 80-864 Gdańsk",
+     "lat": 54.3475,
+     "lng": 18.6453,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Doha",
+     "region": "Doha",
+     "country": "Qatar",
+     "country_code": "QA",
+     "address": "Offices 807 and 837, Tower II, The Gate Mall, West Bay, Doha",
+     "lat": 25.2867,
+     "lng": 51.5333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Perth",
+     "region": "Western Australia",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "16 Ord Street, West Perth WA 6005",
+     "lat": -32.0,
+     "lng": 115.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kuala Lumpur",
+     "region": "Kuala Lumpur",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Level 31, Menara Prestige, 1 Jalan Pinang, 50450 Kuala Lumpur",
+     "lat": 3.1478,
+     "lng": 101.6953,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://noblecorp.com/contact/",
+    "https://api.gleif.org/api/v1/lei-records/549300I3HBUNXO0OG954",
+    "https://companiesmarketcap.com/noble-corp/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "noble-corporation",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Nordex",
    "aliases": [
     "Nordex SE",
@@ -4453,12 +7214,167 @@
      "lng": 10.0,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Melbourne",
+     "region": "VIC",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Nordex Oceania Pty Ltd, Level 35, 360 Elizabeth Street, Melbourne VIC 3000",
+     "lat": -37.8136,
+     "lng": 144.9631,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Vienna",
+     "region": "Vienna",
+     "country": "Austria",
+     "country_code": "AT",
+     "address": "Nordex Austria GmbH, QBC 4, Am Belvedere 4, Vienna",
+     "lat": 48.2083,
+     "lng": 16.3725,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "São Paulo",
+     "region": "SP",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Edifício Atrium VI, Rua Gomes de Carvalho 1510, 4º andar, Vila Olímpia, São Paulo, 04547-005",
+     "lat": -23.5505,
+     "lng": -46.6333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Saint-Denis",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "Nordex France, 194 avenue du Président Wilson, 93217 La Plaine Saint-Denis",
+     "lat": 48.9356,
+     "lng": 2.3539,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": "CDMX",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Sinaloa 195, Piso 3, Col. Roma Norte, Cuauhtémoc, CP 06700, Mexico City",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Zwolle",
+     "region": "Overijssel",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": null,
+     "lat": 52.516666666666666,
+     "lng": 6.1,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Uppsala",
+     "region": "Uppsala",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": null,
+     "lat": 59.85806,
+     "lng": 17.64472,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Helsinki",
+     "region": "Uusimaa",
+     "country": "Finland",
+     "country_code": "FI",
+     "address": "Nordex Finland Oy, Porkkalankatu 24, 00180 Helsinki",
+     "lat": 60.1708,
+     "lng": 24.9375,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Montreal",
+     "region": "QC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Nordex Energy Canada ULC, 380 Saint-Antoine Street West, Suite 3300, Montreal, Quebec H2Y 3X7",
+     "lat": 45.5019,
+     "lng": -73.5674,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cape Town",
+     "region": "Western Cape",
+     "country": "South Africa",
+     "country_code": "ZA",
+     "address": "The Towers South, 7th Floor, 2 Heerengracht Street, Foreshore, Cape Town 8001",
+     "lat": -33.9253,
+     "lng": 18.4239,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Alcobendas",
+     "region": "Community of Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "C/ Anabel Segura 11, Edif. A, Planta 2ª, 28108 Alcobendas (Madrid)",
+     "lat": 40.533,
+     "lng": -3.633,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Istanbul",
+     "region": "Istanbul",
+     "country": "Turkey",
+     "country_code": "TR",
+     "address": "EGS Business Park, B1 Blok, Kat 15, No. 451-454, Yeşilköy, 34149 Istanbul",
+     "lat": 41.0064,
+     "lng": 28.9759,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Manchester",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Worthington House, Towers Business Park, Wilmslow Road, Didsbury, Manchester M20 2HY",
+     "lat": 53.4794,
+     "lng": -2.2453,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.nordex-online.com/en/company/",
     "https://api.gleif.org/api/v1/lei-records/529900HVDYCUWVD0OE76",
-    "https://companiesmarketcap.com/nordex/marketcap/"
+    "https://companiesmarketcap.com/nordex/marketcap/",
+    "https://www.nordex-online.com/en/australia/",
+    "https://www.nordex-online.com/en/austria/",
+    "https://www.nordex-online.com/en/brazil/",
+    "https://www.nordex-online.com/en/france/",
+    "https://www.nordex-online.com/en/mexico/",
+    "https://www.nordex-online.com/en/netherlands/",
+    "https://www.nordex-online.com/en/nordics/",
+    "https://www.nordex-online.com/en/north-america/",
+    "https://www.nordex-online.com/en/south-africa/",
+    "https://www.nordex-online.com/en/spain/",
+    "https://www.nordex-online.com/en/turkey/",
+    "https://www.nordex-online.com/en/uk-ireland/"
    ],
    "confidence": "high",
    "id": "nordex",
@@ -4600,18 +7516,79 @@
      "lng": -95.431404,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "Washington",
+     "region": "DC",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1899 Pennsylvania Ave. NW, Suite 900, Washington, D.C. 20006",
+     "lat": 38.9072,
+     "lng": -77.0369,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.oxy.com/",
     "https://api.gleif.org/api/v1/lei-records/IM7X0T3ECJW4C1T7ON55",
     "https://companiesmarketcap.com/occidental-petroleum/marketcap/",
-    "https://en.wikipedia.org/wiki/Occidental_Petroleum"
+    "https://en.wikipedia.org/wiki/Occidental_Petroleum",
+    "https://www.oxy.com/contact-us"
    ],
    "confidence": "medium",
    "id": "occidental-petroleum",
    "segments": [
     "e1_energy_cov_oilgas"
+   ]
+  },
+  {
+   "name": "Octopus Energy",
+   "aliases": [
+    "Octopus Energy Group",
+    "Octopus Energy Group Limited"
+   ],
+   "native_name": null,
+   "website": "https://octopus.energy/",
+   "category": "utility_power",
+   "tags": [
+    "retail_energy",
+    "electricity",
+    "electrification"
+   ],
+   "founded": null,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "description": "UK energy group that supplies electricity and gas to homes and businesses, installs heat pumps and invests in renewable generation, with operations in several countries.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Valued at $9bn in May 2024",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "UK House, 5th Floor, 164-182 Oxford Street, London W1D 1NN",
+     "lat": 51.516037,
+     "lng": -0.139293,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/213800Q9ZJB7ZIT7WN80",
+    "https://octopus.energy/press/Octopus-Energy-valuation-increases-to-9bn-following-further-commitments-from-existing-investors/",
+    "https://octopus.energy/about-us/"
+   ],
+   "confidence": "high",
+   "id": "octopus-energy",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -4651,13 +7628,69 @@
      "lng": 77.391,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "New Delhi",
+     "region": "Delhi",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Corporate Office, Unit No. K-400, 500 & 600, Tower K, World Trade Centre, Nauroji Nagar, New Delhi 110029",
+     "lat": 28.6139,
+     "lng": 77.209,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jodhpur",
+     "region": "Rajasthan",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Rajasthan Field office, OIL House, 2-A District Shopping Centre, Saraswati Nagar, Basni, Jodhpur 342005",
+     "lat": 26.28,
+     "lng": 73.02,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bhubaneswar",
+     "region": "Odisha",
+     "country": "India",
+     "country_code": "IN",
+     "address": "IDCO Tower, Janpath, Bhubaneswar 751002",
+     "lat": 20.27,
+     "lng": 85.84,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kolkata",
+     "region": "West Bengal",
+     "country": "India",
+     "country_code": "IN",
+     "address": "6th Floor, NBCC Square, Akandakeshari Main Rd, Rajarhat, Action Area III, New Town, Kolkata 700135",
+     "lat": 22.5726,
+     "lng": 88.3639,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kakinada",
+     "region": "Andhra Pradesh",
+     "country": "India",
+     "country_code": "IN",
+     "address": "KG Basin Project, Down Town Building, 3rd Floor, Door No. 70-14-16/4, Sri Vidya Colony, Venkat Nagar, Kakinada 533003",
+     "lat": 16.96611,
+     "lng": 82.255,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.oil-india.com/",
     "https://api.gleif.org/api/v1/lei-records/335800XXEP14XISP1A16",
     "https://companiesmarketcap.com/oil-india/marketcap/",
-    "https://en.wikipedia.org/wiki/Oil_India"
+    "https://en.wikipedia.org/wiki/Oil_India",
+    "https://www.oil-india.com/oil-offices"
    ],
    "confidence": "medium",
    "id": "oil-india",
@@ -4934,6 +7967,52 @@
    ]
   },
   {
+   "name": "ONE Gas",
+   "aliases": [
+    "ONE Gas, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.onegas.com/",
+   "category": "utility_power",
+   "tags": [
+    "gas_utility",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Tulsa",
+   "hq_country": "United States",
+   "description": "US natural gas utility that distributes gas to homes and businesses in Kansas, Oklahoma and Texas.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (OGS)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tulsa",
+     "region": "Oklahoma",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 36.1314,
+     "lng": -95.9372,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.onegas.com/about-one-gas/default.aspx",
+    "https://companiesmarketcap.com/one-gas/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "one-gas",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "ONEOK",
    "aliases": [
     "ONEOK, Inc."
@@ -5017,16 +8096,213 @@
      "lng": 77.209,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Dehradun",
+     "region": "Uttarakhand",
+     "country": "India",
+     "country_code": "IN",
+     "address": "KDMIPE, 9 Kaulagarh Road, Dehradun 248195",
+     "lat": 30.345,
+     "lng": 78.029,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ahmedabad",
+     "region": "Gujarat",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Institute of Reservoir Studies, Chandkheda, Ahmedabad 380005",
+     "lat": 23.0225,
+     "lng": 72.5714,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Navi Mumbai",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Institute of Engineering & Ocean Technology, ONGC Complex, Phase II, Panvel, Navi Mumbai 410221",
+     "lat": 19.08,
+     "lng": 73.01,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Vadodara",
+     "region": "Gujarat",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Makarpura Road, Vadodara 390009",
+     "lat": 22.3,
+     "lng": 73.2,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "MH",
+     "country": "India",
+     "country_code": "IN",
+     "address": "ONGC Vasudhara Bhavan, Western Express Highway, Bandra (East), Mumbai 400051",
+     "lat": 19.076,
+     "lng": 72.8777,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kolkata",
+     "region": "West Bengal",
+     "country": "India",
+     "country_code": "IN",
+     "address": "2-4 Floors, Technopolis Building, Salt Lake City, Block BP, Sector V, Kolkata 700091",
+     "lat": 22.5726,
+     "lng": 88.3639,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Thalamuthu Natarajan Bldg. (CMDA Tower-I), No. 1 Gandhi Irwin Road, Egmore, Chennai 600008",
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bhubaneswar",
+     "region": "Odisha",
+     "country": "India",
+     "country_code": "IN",
+     "address": "2nd Floor, Block 1, BMC Bhabani Office Complex, Sahid Nagar, Bhubaneswar 751007",
+     "lat": 20.27,
+     "lng": 85.84,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jorhat",
+     "region": "Assam",
+     "country": "India",
+     "country_code": "IN",
+     "address": "P.O. Cinnamara, Jorhat, Assam 785704",
+     "lat": 26.75,
+     "lng": 94.22,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/335800FPDZ9MRSNO7N41",
-    "https://companiesmarketcap.com/oil-and-natural-gas/marketcap/"
+    "https://companiesmarketcap.com/oil-and-natural-gas/marketcap/",
+    "https://ongcindia.com/web/eng/about-ongc/contact-us-1"
    ],
    "confidence": "medium",
    "id": "ongc",
    "segments": [
     "e2_energy_cov_2"
+   ]
+  },
+  {
+   "name": "Orano",
+   "aliases": [
+    "Orano Group"
+   ],
+   "native_name": null,
+   "website": "https://www.orano.group/en",
+   "category": "nuclear_fusion",
+   "tags": [
+    "nuclear_fuel",
+    "uranium",
+    "state_owned"
+   ],
+   "founded": null,
+   "hq_city": "Châtillon",
+   "hq_country": "France",
+   "description": "French nuclear fuel company that mines, converts and enriches uranium, recycles used fuel and provides nuclear logistics and dismantling services.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "90.33% held by the French State, not listed",
+   "employees": 21222,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Châtillon",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "125 Avenue de Paris, 92320 Châtillon",
+     "lat": 48.809112,
+     "lng": 2.297163,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/969500161UMNDC85C891",
+    "https://cdn.orano.group/orano/docs/default-source/orano-doc/finance/publications-financieres-et-reglementees/2025/orano_-annual-activity-report-2025_mel.pdf?sfvrsn=316136e0_24",
+    "https://www.orano.group/en/group"
+   ],
+   "confidence": "high",
+   "id": "orano",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
+   "name": "Origin Energy",
+   "aliases": [
+    "Origin",
+    "Origin Energy Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.originenergy.com.au/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "retail_energy",
+    "gas_utility",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Sydney",
+   "hq_country": "Australia",
+   "description": "Australian energy company that generates electricity and sells electricity, gas and LPG to homes and businesses.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Australian Securities Exchange (ORG)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Sydney",
+     "region": "New South Wales",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Tower 1, Level 32, 100 Barangaroo Avenue, Barangaroo NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/ZSN2LWNPYW6ISMRUC664",
+    "https://companiesmarketcap.com/origin-energy/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "origin-energy",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -5113,18 +8389,100 @@
      "lng": -104.988111,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "The Woodlands",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "4 Waterway Square Place, Suite 100, The Woodlands, TX 77380",
+     "lat": 30.162777777777777,
+     "lng": -95.46138888888889,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Calgary",
+     "region": "AB",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "500 Centre Street SE, Calgary, AB T2G 1A6",
+     "lat": 51.0456,
+     "lng": -114.0575,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.ovintiv.com/",
     "https://api.gleif.org/api/v1/lei-records/2549003MEX7YMKLGI239",
     "https://companiesmarketcap.com/ovintiv/marketcap/",
-    "https://en.wikipedia.org/wiki/Ovintiv"
+    "https://en.wikipedia.org/wiki/Ovintiv",
+    "https://www.ovintiv.com/contact-information/"
    ],
    "confidence": "medium",
    "id": "ovintiv",
    "segments": [
     "e1_energy_cov_oilgas"
+   ]
+  },
+  {
+   "name": "PBF Energy",
+   "aliases": [
+    "PBF Energy Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.pbfenergy.com/",
+   "category": "oil_gas",
+   "tags": [
+    "refining",
+    "downstream",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Parsippany",
+   "hq_country": "United States",
+   "description": "US independent oil refiner that supplies transportation fuels, heating oil, lubricants and petrochemical feedstocks.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (PBF)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Parsippany",
+     "region": "New Jersey",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1 Sylvan Way, Second Floor, Parsippany, NJ 07054",
+     "lat": 40.859636,
+     "lng": -74.423348,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Calgary",
+     "region": "Alberta",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "202 6th Avenue SW, 3rd Floor, Calgary, AB",
+     "lat": 51.0456,
+     "lng": -114.0575,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.pbfenergy.com/contact-us/",
+    "https://api.gleif.org/api/v1/lei-records/2549003PBEDCSZMZIY02",
+    "https://companiesmarketcap.com/pbf-energy/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "pbf-energy",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -5162,6 +8520,17 @@
      "lng": -114.0575,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Houston",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1300 Post Oak Blvd, Suite 1050, Houston, TX 77056",
+     "lat": 29.7604,
+     "lng": -95.3698,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -5211,12 +8580,35 @@
      "lng": -102.079279,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "Denver",
+     "region": "CO",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1001 17th St., Suite 1800, Denver, CO 80202",
+     "lat": 39.7392,
+     "lng": -104.9903,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "The Woodlands",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1400 Woodloch Forest Dr., Suite 300, The Woodlands, TX 77380",
+     "lat": 30.162777777777777,
+     "lng": -95.46138888888889,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://permianres.com/",
     "https://api.gleif.org/api/v1/lei-records/25490023TX4AHF18OB67",
-    "https://companiesmarketcap.com/permian-resources/marketcap/"
+    "https://companiesmarketcap.com/permian-resources/marketcap/",
+    "https://permianres.com/contact/"
    ],
    "confidence": "medium",
    "id": "permian-resources",
@@ -5262,13 +8654,69 @@
      "lng": -43.2056,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Houston",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Petrobras America, 757 N. Eldridge Parkway, Suite 1100, Houston, TX 77079",
+     "lat": 29.7604,
+     "lng": -95.3698,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rotterdam",
+     "region": "South Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Petrobras Netherlands B.V., Weena 798C, 23rd Floor, 3014 DA Rotterdam",
+     "lat": 51.92,
+     "lng": 4.48,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "Petrobras Singapore Private Limited, 9 Raffles Place, #08-01, Republic Plaza, Singapore 048619",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bogotá",
+     "region": "Bogotá",
+     "country": "Colombia",
+     "country_code": "CO",
+     "address": "Petrobras International Braspetro B.V. Sucursal Colombia, Cra 7 No. 71-21, Torre A, Piso 2, Oficina 201B, Bogotá",
+     "lat": 4.7111,
+     "lng": -74.0722,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santa Cruz de la Sierra",
+     "region": "Santa Cruz Department",
+     "country": "Bolivia",
+     "country_code": "BO",
+     "address": "Avenida Gral. Libertador José de San Martín, esq. calle Los Lirios No. 1700, Santa Cruz de la Sierra",
+     "lat": -17.8,
+     "lng": -63.18333333333333,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://petrobras.com.br/",
     "https://api.gleif.org/api/v1/lei-records/5493000J801JZRCMFE49",
     "https://companiesmarketcap.com/petrobras/marketcap/",
-    "https://en.wikipedia.org/wiki/Petrobras"
+    "https://en.wikipedia.org/wiki/Petrobras",
+    "https://petrobras.com.br/en/quem-somos/nossos-escritorios"
    ],
    "confidence": "medium",
    "id": "petrobras",
@@ -5310,13 +8758,25 @@
      "lng": 77.209,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "Petronet LNG Singapore Pte. Ltd., 12 Marina View, #12-05, Asia Square Tower 2, Singapore 018961",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.petronetlng.in/",
     "https://api.gleif.org/api/v1/lei-records/335800KIIKNA7GRD9351",
     "https://companiesmarketcap.com/petronet-lng/marketcap/",
-    "https://en.wikipedia.org/wiki/Petronet_LNG"
+    "https://en.wikipedia.org/wiki/Petronet_LNG",
+    "https://www.petronetlng.in/contact-us"
    ],
    "confidence": "medium",
    "id": "petronet-lng",
@@ -5598,13 +9058,25 @@
      "lng": -95.372616,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "Calgary",
+     "region": "AB",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 51.0456,
+     "lng": -114.0575,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.plains.com/",
     "https://api.gleif.org/api/v1/lei-records/5521FA2ITF25TVH63740",
     "https://companiesmarketcap.com/plains-all-american-pipeline/marketcap/",
-    "https://en.wikipedia.org/wiki/Plains_All_American_Pipeline"
+    "https://en.wikipedia.org/wiki/Plains_All_American_Pipeline",
+    "https://www.plains.com/contact-us/"
    ],
    "confidence": "medium",
    "id": "plains-all-american",
@@ -5709,6 +9181,80 @@
    ]
   },
   {
+   "name": "Proxima Fusion",
+   "aliases": [
+    "Proxima Fusion GmbH"
+   ],
+   "native_name": null,
+   "website": "https://www.proximafusion.com/",
+   "category": "nuclear_fusion",
+   "tags": [
+    "fusion"
+   ],
+   "founded": 2023,
+   "hq_city": "Munich",
+   "hq_country": "Germany",
+   "description": "German company designing stellarator fusion power plants with high-temperature superconducting magnets, spun out of the Max Planck Institute for Plasma Physics.",
+   "parent": null,
+   "funding_usd_bn": 0.74,
+   "funding_note": "About €650m ($740m) raised in private and public funding, as stated on its site in late 2026",
+   "employees": null,
+   "founders": [
+    "Francesco Sciortino",
+    "Lucio Milanese",
+    "Jorrit Lion",
+    "Martin Kubie",
+    "Jonathan Schilling"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Munich",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Flößergasse 2, 81369 München",
+     "lat": 48.1371,
+     "lng": 11.5754,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Zurich",
+     "region": "Zurich",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": null,
+     "lat": 47.3744,
+     "lng": 8.5411,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Oxford",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.75194,
+     "lng": -1.25778,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.proximafusion.com/about",
+    "https://www.proximafusion.com/legal/imprint",
+    "https://api.gleif.org/api/v1/lei-records/3912006JENIXRJ4ROT37"
+   ],
+   "confidence": "high",
+   "id": "proxima-fusion",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Prysmian",
    "aliases": [
     "Prysmian S.p.A.",
@@ -5744,11 +9290,107 @@
      "lng": 9.19,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Highland Heights",
+     "region": "Kentucky",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Prysmian North America HQ, 4 Tesseneer Drive, Highland Heights, KY 41076",
+     "lat": 39.035555555555554,
+     "lng": -84.45666666666666,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Berlin",
+     "region": "Berlin",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Alt-Moabit 91D, 10559 Berlin",
+     "lat": 52.52,
+     "lng": 13.405,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Manlleu",
+     "region": "Catalonia",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Research, Development and Innovation Center, Carrer d'en Santiago Rusiñol 63, 08560 Manlleu",
+     "lat": 42.0,
+     "lng": 2.28361,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Prysmian Cavi e Sistemi S.r.l. (DMCC Branch), Saba 1, 27th Floor, 2703, Cluster E, Jumeirah Lakes Towers, Dubai",
+     "lat": 25.0743,
+     "lng": 55.1886,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Puteaux",
+     "region": "Ile-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "La Grande Arche, Paroi Nord, 1 Parvis de la Défense, 92044 Puteaux",
+     "lat": 48.885,
+     "lng": 2.2389,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Istanbul",
+     "region": "Istanbul",
+     "country": "Turkey",
+     "country_code": "TR",
+     "address": "Akıncı Bayırı Sokağı No: 74, Kat: 5/21, 34394 Şişli/İstanbul",
+     "lat": 41.0064,
+     "lng": 28.9759,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": "CDMX",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Boulevard Manuel Ávila Camacho 126, Piso 9, Lomas de Chapultepec, C.P. 11000, Mexico City",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "MH",
+     "country": "India",
+     "country_code": "IN",
+     "address": "8/35 Ajanta House, Marol Co-op Industrial Estate, M. V. Road, Marol, Andheri (E), Mumbai 400059",
+     "lat": 19.076,
+     "lng": 72.8777,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/529900X0H1IO3RS1A464",
-    "https://companiesmarketcap.com/prysmian-group/marketcap/"
+    "https://companiesmarketcap.com/prysmian-group/marketcap/",
+    "https://na.prysmian.com/contact-us",
+    "https://de.prysmian.com/contact-us",
+    "https://es.prysmian.com/contactanos",
+    "https://me.prysmian.com/contact-us",
+    "https://fr.prysmian.com/nous-contacter",
+    "https://tr.prysmian.com/tr/iletisim",
+    "https://mx.prysmian.com/es/contact-us",
+    "https://in.prysmian.com/contact-us"
    ],
    "confidence": "high",
    "id": "prysmian",
@@ -5964,6 +9606,57 @@
    ]
   },
   {
+   "name": "Reliance Industries",
+   "aliases": [
+    "RIL",
+    "Reliance Industries Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.ril.com/",
+   "category": "oil_gas",
+   "tags": [
+    "refining",
+    "downstream",
+    "upstream",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Mumbai",
+   "hq_country": "India",
+   "description": "Indian conglomerate whose largest business refines crude oil and makes fuels and petrochemicals; it also runs retail stores, telecoms and oil and gas production.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on National Stock Exchange of India (RELIANCE)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Mumbai",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Maker Chambers IV, 222 Nariman Point, Mumbai 400021",
+     "lat": 19.076,
+     "lng": 72.8777,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.ril.com/contact-us",
+    "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31",
+    "https://www.ril.com/sites/default/files/2026-04/24042026_Media_Release_RIL_Q4_FY2025-26_Financial_and_Operational_Performance.pdf",
+    "https://companiesmarketcap.com/reliance-industries/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "reliance-industries",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Repsol",
    "aliases": [
     "Repsol, S.A."
@@ -6014,6 +9707,55 @@
    ]
   },
   {
+   "name": "Romgaz",
+   "aliases": [
+    "SNGN Romgaz",
+    "Societatea Națională de Gaze Naturale Romgaz"
+   ],
+   "native_name": null,
+   "website": "https://www.romgaz.ro/en",
+   "category": "oil_gas",
+   "tags": [
+    "upstream",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Mediaș",
+   "hq_country": "Romania",
+   "description": "Romanian natural gas company that explores for, produces, stores and supplies natural gas and generates some electricity.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Bucharest Stock Exchange (SNG)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Mediaș",
+     "region": "Sibiu County",
+     "country": "Romania",
+     "country_code": "RO",
+     "address": "Piața C. I. Motaș 4, 551130 Mediaș",
+     "lat": 46.16389,
+     "lng": 24.35083,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.romgaz.ro/en/contact-us",
+    "https://www.romgaz.ro/en",
+    "https://api.gleif.org/api/v1/lei-records/2549009R7KJ38D9RW354",
+    "https://companiesmarketcap.com/romgaz/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "romgaz",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "RWE",
    "aliases": [
     "RWE AG",
@@ -6051,12 +9793,178 @@
      "lng": 7.013056,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Hamburg",
+     "region": "Hamburg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "RWE renewables office, Drehbahn, Hamburg",
+     "lat": 53.55,
+     "lng": 10.0,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "The Northcliffe, 28 Tudor Street, London",
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Swindon",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Trigonos building, Swindon",
+     "lat": 51.56,
+     "lng": -1.78,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Copenhagen",
+     "region": "Capital Region",
+     "country": "Denmark",
+     "country_code": "DK",
+     "address": null,
+     "lat": 55.6761,
+     "lng": 12.5683,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Clichy",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "RWE Renouvelables France, Clichy",
+     "lat": 48.9044,
+     "lng": 2.3064,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Austin",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 30.2672,
+     "lng": -97.7431,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bellevue",
+     "region": "WA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "RWE AI Research Laboratory, Bellevue",
+     "lat": 47.6144,
+     "lng": -122.1536,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 41.8781,
+     "lng": -87.6298,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "RWE Trading Americas, Rockefeller Center, New York",
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Oakland",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.80444,
+     "lng": -122.27083,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "San Diego",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 32.715,
+     "lng": -117.1625,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "RWE Supply & Trading (Shanghai) Co., Ltd.",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "MH",
+     "country": "India",
+     "country_code": "IN",
+     "address": "RWE Supply & Trading (India) Private Limited",
+     "lat": 19.076,
+     "lng": 72.8777,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": null,
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.rwe.com/en/the-group/",
     "https://api.gleif.org/api/v1/lei-records/529900GB7KCA94ACC940",
-    "https://companiesmarketcap.com/rwe/marketcap/"
+    "https://companiesmarketcap.com/rwe/marketcap/",
+    "https://www.rwe.com/en/rwe-careers-portal/why-work-here/global-presence/"
    ],
    "confidence": "medium",
    "id": "rwe",
@@ -6315,6 +10223,61 @@
      "lng": 138.6,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Perth",
+     "region": "WA",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 7, 100 St Georges Terrace, Perth, Western Australia 6000",
+     "lat": -32.0,
+     "lng": 115.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brisbane",
+     "region": "QLD",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Santos Place, Level 22, 32 Turbot Street, Brisbane, Queensland 4000",
+     "lat": -27.4678,
+     "lng": 153.0281,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "7 Straits View, Level 12, Marina One East Tower, Singapore 018936",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dili",
+     "region": "Dili",
+     "country": "Timor-Leste",
+     "country_code": "TL",
+     "address": "Unit 401, Level 4, CBD3, Timor Plaza Building, Comoro, Dili",
+     "lat": -8.553611111111111,
+     "lng": 125.57833333333333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Anchorage",
+     "region": "Alaska",
+     "country": "United States",
+     "country_code": "US",
+     "address": "601 W 5th Avenue, Anchorage, Alaska 99501",
+     "lat": 61.21666666666667,
+     "lng": -149.8936111111111,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -6364,17 +10327,156 @@
      "lng": 2.181,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Manama",
+     "region": "Capital Governorate",
+     "country": "Bahrain",
+     "country_code": "BH",
+     "address": "Unit 32, Building 872, Road 3617, Block 436, Al Seef, Manama",
+     "lat": 26.22333,
+     "lng": 50.5875,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Salmiya",
+     "region": "Hawalli Governorate",
+     "country": "Kuwait",
+     "country_code": "KW",
+     "address": "Schneider Electric Kuwait WLL, Al Hamad Tower (A), 7th Floor, Block 14, Building 8, Salmiya",
+     "lat": 29.333333333333332,
+     "lng": 48.083333333333336,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Muscat",
+     "region": "Muscat Governorate",
+     "country": "Oman",
+     "country_code": "OM",
+     "address": "Schneider Electric Oman, Knowledge Oasis Muscat, Building 4, Office 0401, First Floor, Muscat",
+     "lat": 23.5889,
+     "lng": 58.4083,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Doha",
+     "region": "Doha",
+     "country": "Qatar",
+     "country_code": "QA",
+     "address": "Schneider Electric Services LLC, Q03 Building, Level 4, Zone 03, Street 820, Building 44, Msheireb Downtown, Doha",
+     "lat": 25.2867,
+     "lng": 51.5333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Schneider Electric Gulf, The NEST, Dubai Silicon Oasis, Dubai",
+     "lat": 25.0743,
+     "lng": 55.1886,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "2 Banfield Road, Macquarie Park NSW 2113",
+     "lat": -33.8688,
+     "lng": 151.2093,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Melbourne",
+     "region": "VIC",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 5, 2 Ferntree Place, Notting Hill VIC 3168",
+     "lat": -37.8136,
+     "lng": 144.9631,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brisbane",
+     "region": "QLD",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 10, Jubilee Place, 470 St Pauls Terrace, Brisbane",
+     "lat": -27.4678,
+     "lng": 153.0281,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/969500A1YF1XUYYXS284",
     "https://companiesmarketcap.com/schneider-electric/marketcap/",
-    "https://www.se.com/ww/en/about-us/"
+    "https://www.se.com/ww/en/about-us/",
+    "https://www.se.com/ae/en/work/support/offices/offices/",
+    "https://www.se.com/au/en/about-us/office-locations/"
    ],
    "confidence": "high",
    "id": "schneider-electric",
    "segments": [
     "e1_energy_cov_clean"
+   ]
+  },
+  {
+   "name": "SDIC Power",
+   "aliases": [
+    "SDIC Power Holdings",
+    "SDIC Power Holdings Co., Ltd."
+   ],
+   "native_name": "国投电力控股股份有限公司",
+   "website": "https://www.sdicpower.com/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "hydro",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Beijing",
+   "hq_country": "China",
+   "description": "Chinese power producer that owns and operates hydropower, thermal, wind and solar generation.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shanghai Stock Exchange (600886)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "147 Xizhimen South Alley, 11th Floor, Beijing 100034",
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/300300LQJ91PHBNFC721",
+    "https://www.sdicpower.com/gtdln/index.htm",
+    "https://companiesmarketcap.com/sdic-power-holdings/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "sdic-power",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -6557,17 +10659,121 @@
      "lng": -95.474417,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "4F, Indigo 1, No. 20 Jiuxianqiao Road, Chaoyang District, Beijing",
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shenzhen",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "2004 Prince Plaza, Nanshan District, Shenzhen, Guangdong",
+     "lat": 22.5431,
+     "lng": 114.0579,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.slb.com/",
     "https://api.gleif.org/api/v1/lei-records/213800ZUA17OK3QLGM62",
-    "https://companiesmarketcap.com/schlumberger/marketcap/"
+    "https://companiesmarketcap.com/schlumberger/marketcap/",
+    "https://www.slb.com/zh-cn/about/who-we-are/our-global-presence/slb-china/chg-locations",
+    "https://www.slb.com/newsroom/updates/2023/slb-opens-new-regional-office-in-lagos"
    ],
    "confidence": "medium",
    "id": "slb",
    "segments": [
     "e1_energy_cov_oilgas"
+   ]
+  },
+  {
+   "name": "SM Energy",
+   "aliases": [
+    "SM Energy Company"
+   ],
+   "native_name": null,
+   "website": "https://www.sm-energy.com/",
+   "category": "oil_gas",
+   "tags": [
+    "upstream",
+    "public"
+   ],
+   "founded": 1908,
+   "hq_city": "Denver",
+   "hq_country": "United States",
+   "description": "US independent oil and gas exploration and production company operating in Texas, Colorado and Utah.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (SM)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Denver",
+     "region": "Colorado",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1700 Lincoln Street, Suite 3200, Denver, CO 80203",
+     "lat": 39.743336,
+     "lng": -104.986041,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Houston",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "777 N. Eldridge Pkwy, Suite 1100, Houston, TX 77079",
+     "lat": 29.776964,
+     "lng": -95.618397,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Midland",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "6301 Holiday Hill Road, Building 1, Midland, TX 79707",
+     "lat": 32.049396,
+     "lng": -102.170476,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Windsor",
+     "region": "Colorado",
+     "country": "United States",
+     "country_code": "US",
+     "address": "650 Southgate Dr., Windsor, CO 80550",
+     "lat": 40.411949,
+     "lng": -104.908303,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.sm-energy.com/contact",
+    "https://www.sm-energy.com/about-us/history",
+    "https://companiesmarketcap.com/sm-energy/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "sm-energy",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -6618,6 +10824,57 @@
    ]
   },
   {
+   "name": "Solaris Energy Infrastructure",
+   "aliases": [
+    "Solaris",
+    "Solaris Oilfield Infrastructure",
+    "Solaris Energy Infrastructure, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.solaris-energy.com/",
+   "category": "grid_storage",
+   "tags": [
+    "turbines",
+    "oilfield_services",
+    "public"
+   ],
+   "founded": 2014,
+   "hq_city": "Houston",
+   "hq_country": "United States",
+   "description": "US company that supplies mobile power generation and distribution equipment to data centres and industry, and logistics equipment to oil and gas operators.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (SEI)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Houston",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "9651 Katy Freeway, Suite 300, Houston, TX 77024",
+     "lat": 29.783764,
+     "lng": -95.530151,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/529900MTK3C8Y8TIIC10",
+    "https://www.solaris-energy.com/contact-us",
+    "https://www.solaris-energy.com/company",
+    "https://companiesmarketcap.com/solaris-oilfield-infrastructure/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "solaris-energy-infrastructure",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "South Bow",
    "aliases": [
     "South Bow Corporation"
@@ -6651,12 +10908,24 @@
      "lng": -114.0575,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Houston",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "920 Memorial City Way, Suite 800, Houston, TX 77024",
+     "lat": 29.7604,
+     "lng": -95.3698,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.southbow.com/",
     "https://api.gleif.org/api/v1/lei-records/2549000XS5TAFA3YF943",
-    "https://companiesmarketcap.com/south-bow/marketcap/"
+    "https://companiesmarketcap.com/south-bow/marketcap/",
+    "https://www.southbow.com/about/contact-us/"
    ],
    "confidence": "medium",
    "id": "south-bow",
@@ -6751,18 +11020,330 @@
      "lng": -3.464187,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "Glasgow",
+     "region": "Scotland",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "SSE Renewables, 1 Waterloo Street, Glasgow G2 6AY",
+     "lat": 55.8611,
+     "lng": -4.25,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lyon",
+     "region": "Auvergne-Rhône-Alpes",
+     "country": "France",
+     "country_code": "FR",
+     "address": null,
+     "lat": 45.7675,
+     "lng": 4.835,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": "Community of Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": null,
+     "lat": 40.4169,
+     "lng": -3.7033,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bilbao",
+     "region": "Basque Country",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": null,
+     "lat": 43.2569,
+     "lng": -2.9236,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santiago de Compostela",
+     "region": "Galicia",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": null,
+     "lat": 42.87777777777778,
+     "lng": -8.544444444444444,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Zaragoza",
+     "region": "Aragon",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": null,
+     "lat": 41.65,
+     "lng": -0.883,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rome",
+     "region": "Lazio",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": null,
+     "lat": 41.89333,
+     "lng": 12.48278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Athens",
+     "region": "Attica",
+     "country": "Greece",
+     "country_code": "GR",
+     "address": null,
+     "lat": 37.9842,
+     "lng": 23.7281,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Warsaw",
+     "region": "Masovia",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": null,
+     "lat": 52.23,
+     "lng": 21.0111,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rotterdam",
+     "region": "South Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": null,
+     "lat": 51.92,
+     "lng": 4.48,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Reading",
+     "region": "Berkshire",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "One Forbury Place, 43 Forbury Road, Reading RG1 3JH",
+     "lat": 51.4542,
+     "lng": -0.9731,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Guildford",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Abbots Place, Walnut Tree Close, Guildford GU1 4RW",
+     "lat": 51.2365,
+     "lng": -0.5703,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dublin",
+     "region": "County Dublin",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "Red Oak South, South County Business Park, Leopardstown, Dublin D18 W688",
+     "lat": 53.35,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Belfast",
+     "region": "Northern Ireland",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Millennium House, 25 Great Victoria Street, Belfast BT2 7AQ",
+     "lat": 54.5967,
+     "lng": -5.93,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Azabudai Hills Mori JP Tower 46F, 1-3-1 Azabudai, Tokyo",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.sse.com/about-us/",
     "https://api.gleif.org/api/v1/lei-records/549300KI75VYLLMSK856",
     "https://companiesmarketcap.com/sse/marketcap/",
-    "https://api.postcodes.io/postcodes/PH13AQ"
+    "https://api.postcodes.io/postcodes/PH13AQ",
+    "https://www.sserenewables.com/contact-us/",
+    "https://www.sserenewables.com/international-locations/france/",
+    "https://www.sserenewables.com/international-locations/spain/",
+    "https://www.sserenewables.com/international-locations/italy/",
+    "https://www.sserenewables.com/international-locations/greece/",
+    "https://www.sserenewables.com/international-locations/poland/",
+    "https://www.sserenewables.com/international-locations/netherlands/",
+    "https://www.sserenewables.com/international-locations/japan/"
    ],
    "confidence": "medium",
    "id": "sse",
    "segments": [
     "e1_energy_cov_power"
+   ]
+  },
+  {
+   "name": "Statnett",
+   "aliases": [
+    "Statnett SF"
+   ],
+   "native_name": null,
+   "website": "https://www.statnett.no/en/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "transmission",
+    "state_owned"
+   ],
+   "founded": null,
+   "hq_city": "Oslo",
+   "hq_country": "Norway",
+   "description": "Norwegian transmission system operator that builds and runs the country's main power grid and its interconnectors abroad.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Owned by the Norwegian state, not listed",
+   "employees": 2372,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Oslo",
+     "region": "Oslo",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": "Nydalen allé 33, 0484 Oslo",
+     "lat": 59.91333,
+     "lng": 10.73889,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Trondheim",
+     "region": "Trøndelag",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": null,
+     "lat": 63.42972,
+     "lng": 10.39333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bergen",
+     "region": "Vestland",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": null,
+     "lat": 60.38944,
+     "lng": 5.33,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sandnes",
+     "region": "Rogaland",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": null,
+     "lat": 58.85167,
+     "lng": 5.73611,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.statnett.no/en/about-statnett/contact-us/",
+    "https://www.statnett.no/globalassets/om-statnett/investor-relations/annual-reports/annual-report-2025.pdf"
+   ],
+   "confidence": "high",
+   "id": "statnett",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
+   "name": "Stegra",
+   "aliases": [
+    "H2 Green Steel"
+   ],
+   "native_name": null,
+   "website": "https://stegra.com/en",
+   "category": "climate_tech",
+   "tags": [
+    "green_steel",
+    "hydrogen",
+    "electrolysers"
+   ],
+   "founded": 2020,
+   "hq_city": "Stockholm",
+   "hq_country": "Sweden",
+   "description": "Swedish company building a plant in Boden to make steel with hydrogen from renewable electricity for carmakers and other industrial customers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised more than €1.8bn of equity by September 2023; closed a €1.4bn financing round in June 2026",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Stockholm",
+     "region": "Stockholm",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Norra Stationsgatan 93A, 113 64 Stockholm",
+     "lat": 59.3294,
+     "lng": 18.0686,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Boden",
+     "region": "Norrbotten",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": null,
+     "lat": 65.82556,
+     "lng": 21.69056,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://stegra.com/en/career",
+    "https://stegra.com/en/news-and-stories/h2-green-steel-raises-15-billion-in-equity-to-build-the-worlds-first-green-steel-plant",
+    "https://stegra.com/en/about-us"
+   ],
+   "confidence": "high",
+   "id": "stegra",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -6802,16 +11383,229 @@
      "lng": 117.2273,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Munich",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Balanstrasse 59, 81541 München",
+     "lat": 48.1371,
+     "lng": 11.5754,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Amsterdam",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Sungrow Benelux B.V., H.J.E. Wenckebachweg 210, 1096 AS Amsterdam",
+     "lat": 52.3731,
+     "lng": 4.8925,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milton Keynes",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Sungrow Power UK Ltd., 2nd Floor, Moorgate House, 201 Silbury Boulevard, Milton Keynes MK9 1LZ",
+     "lat": 52.04,
+     "lng": -0.76,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lyon",
+     "region": "Auvergne-Rhône-Alpes",
+     "country": "France",
+     "country_code": "FR",
+     "address": "Sungrow Power France, 50 Quai Paul Sédallian, 69009 Lyon",
+     "lat": 45.7675,
+     "lng": 4.835,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Sungrow Italy s.r.l., Via Copernico 38, 20125 Milano",
+     "lat": 45.4669,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Warsaw",
+     "region": "Masovia",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "Sungrow Polska, Ul. Senatorska 2, 00-075 Warszawa",
+     "lat": 52.23,
+     "lng": 21.0111,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Istanbul",
+     "region": "Istanbul",
+     "country": "Turkey",
+     "country_code": "TR",
+     "address": "Sungrow Turkey, Barbaros Mah. Halk Cad. Palladium Residence (A Blok) No: 8, 34746 Ataşehir/İstanbul",
+     "lat": 41.0064,
+     "lng": 28.9759,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kuala Lumpur",
+     "region": "Federal Territory of Kuala Lumpur",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Unit 19-01 & 19-02, The MET Corporate Tower @ KL Metropolis, Jalan Dutamas 2, 50480 Kuala Lumpur",
+     "lat": 3.1478,
+     "lng": 101.6953,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "North Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 7, 1 Elizabeth Plaza, North Sydney, NSW 2060",
+     "lat": -33.8396,
+     "lng": 151.2054,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Anyang",
+     "region": "Gyeonggi",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "#C-228, Acro Tower, 230 Simin-daero, Dongan-gu, Anyang-si, Gyeonggi-do",
+     "lat": 37.383,
+     "lng": 126.933,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gurugram",
+     "region": "Haryana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "304, 3rd Floor, Picasso Centre, Golf Course Extension Road, Sector 61, Gurugram, Haryana 122102",
+     "lat": 28.4595,
+     "lng": 77.0266,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Costa Mesa",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Sungrow USA Corporation, 3200 Park Center Dr, Suite 850, Costa Mesa, CA 92626",
+     "lat": 33.665,
+     "lng": -117.9122,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "São Paulo",
+     "region": "SP",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Av. Chedid Jafet 222, Bloco D, Vila Olímpia, São Paulo, SP, 04551-065",
+     "lat": -23.5505,
+     "lng": -46.6333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Petah Tikva",
+     "region": "Central District",
+     "country": "Israel",
+     "country_code": "IL",
+     "address": "Sungrow Israel Ltd, Tozeret Haaretz 3, Building Y, Petah Tikva",
+     "lat": 32.0889,
+     "lng": 34.8864,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Marousi",
+     "region": "Attica",
+     "country": "Greece",
+     "country_code": "GR",
+     "address": "Sungrow Greece, Agiou Konstantinou 59-61, 15124 Marousi",
+     "lat": 38.05,
+     "lng": 23.8,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/30030052IWC7RGVFG505",
-    "https://companiesmarketcap.com/sungrow-power-supply/marketcap/"
+    "https://companiesmarketcap.com/sungrow-power-supply/marketcap/",
+    "https://www.sungrowpower.com/en/about-us/contact-us"
    ],
    "confidence": "high",
    "id": "sungrow",
    "segments": [
     "e1_energy_cov_clean"
+   ]
+  },
+  {
+   "name": "Sunoco LP",
+   "aliases": [
+    "Sunoco"
+   ],
+   "native_name": null,
+   "website": "https://www.sunocolp.com/",
+   "category": "oil_gas",
+   "tags": [
+    "downstream",
+    "midstream",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Dallas",
+   "hq_country": "United States",
+   "description": "US partnership that distributes motor fuel to stations and commercial customers and operates fuel pipelines and terminals.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (SUN)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Dallas",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "8111 Westchester Drive, Dallas, TX 75225",
+     "lat": 32.861465,
+     "lng": -96.806568,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.sunocolp.com/contact-us",
+    "https://companiesmarketcap.com/sunoco/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "sunoco-lp",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -6848,16 +11642,87 @@
      "lng": -95.397019,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "The Woodlands",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1725 Hughes Landing Boulevard, Suite 800, The Woodlands, TX 77380",
+     "lat": 30.162777777777777,
+     "lng": -95.46138888888889,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Allentown",
+     "region": "Pennsylvania",
+     "country": "United States",
+     "country_code": "US",
+     "address": "600 Hamilton Street, Suite 600, Allentown, PA 18101",
+     "lat": 40.60166666666667,
+     "lng": -75.47722222222222,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/2549000RIT3BBR7QM395",
-    "https://companiesmarketcap.com/talen-energy/marketcap/"
+    "https://companiesmarketcap.com/talen-energy/marketcap/",
+    "https://www.talenenergy.com/contact-us/"
    ],
    "confidence": "medium",
    "id": "talen-energy",
    "segments": [
     "e1_energy_cov_power"
+   ]
+  },
+  {
+   "name": "Tamarack Valley Energy",
+   "aliases": [
+    "Tamarack Valley",
+    "Tamarack Valley Energy Ltd."
+   ],
+   "native_name": null,
+   "website": "https://www.tamarackvalley.ca/",
+   "category": "oil_gas",
+   "tags": [
+    "upstream",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Calgary",
+   "hq_country": "Canada",
+   "description": "Canadian oil and gas producer with operations in Alberta.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Toronto Stock Exchange (TVE)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Calgary",
+     "region": "Alberta",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1700, 525 - 8th Avenue SW, Eighth Avenue Place, Calgary, AB T2P 1G1",
+     "lat": 51.0456,
+     "lng": -114.0575,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.tamarackvalley.ca/contact",
+    "https://api.gleif.org/api/v1/lei-records/894500Q1UHXHCWFTYW95",
+    "https://companiesmarketcap.com/tamarack-valley-energy/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "tamarack-valley-energy",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -6945,6 +11810,94 @@
      "lng": 72.8777,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Delhi",
+     "region": "Delhi",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Tata Power Delhi Distribution Limited, NDPL House, Hudson Lines, Kingsway Camp, Delhi 110009",
+     "lat": 28.61,
+     "lng": 77.23,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bhubaneswar",
+     "region": "Odisha",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Tata Power Central Odisha Distribution Limited, 2nd Floor, IDCO Tower, Janpath, Bhubaneswar 751022",
+     "lat": 20.27,
+     "lng": 85.84,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sambalpur",
+     "region": "Odisha",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Tata Power Western Odisha Distribution Limited, WESCO Corporate Building, Burla, Sambalpur 768017",
+     "lat": 21.47,
+     "lng": 83.97,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Berhampur",
+     "region": "Odisha",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Tata Power Southern Odisha Distribution Limited, Kamapalli, Courtpeta, Berhampur, Ganjam 760004",
+     "lat": 19.315,
+     "lng": 84.7941,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ajmer",
+     "region": "Rajasthan",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Tata Power Ajmer Distribution Limited, Water Tank Road, Janta Colony, Vaishali Nagar, Ajmer 305004",
+     "lat": 26.4499,
+     "lng": 74.6399,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "Tata Power International Pte Limited, 78 Shenton Way, #17-01/02, Singapore 079120",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jakarta",
+     "region": "Jakarta",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "Representative Office, Prince Centre #806, Jl. Jend. Sudirman Kav 3-4, Jakarta 10220",
+     "lat": -6.18,
+     "lng": 106.83,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Johannesburg",
+     "region": "Gauteng",
+     "country": "South Africa",
+     "country_code": "ZA",
+     "address": "Representative Office, 39 Ferguson Road, Illovo 2196, Johannesburg",
+     "lat": -26.205,
+     "lng": 28.0497,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -7005,6 +11958,438 @@
    "id": "tc-energy",
    "segments": [
     "e1_energy_cov_oilgas"
+   ]
+  },
+  {
+   "name": "Technip Energies",
+   "aliases": [
+    "T.EN",
+    "Technip Energies N.V."
+   ],
+   "native_name": null,
+   "website": "https://www.ten.com/en",
+   "category": "oil_gas",
+   "tags": [
+    "lng",
+    "hydrogen",
+    "carbon_capture",
+    "offshore",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Nanterre",
+   "hq_country": "France",
+   "description": "Engineering and technology company that designs and delivers LNG, hydrogen, low-carbon and chemical process projects for energy companies.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Euronext Paris (TE)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Nanterre",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "2126 Boulevard de la Défense, 92000 Nanterre",
+     "lat": 48.896639,
+     "lng": 2.22859,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Villeurbanne",
+     "region": "Auvergne-Rhône-Alpes",
+     "country": "France",
+     "country_code": "FR",
+     "address": "10 Rue Henri Legay, 69100 Villeurbanne",
+     "lat": 45.757534,
+     "lng": 4.91651,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Houston",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "15377 Memorial Drive, Suite 1400, Houston, TX 77079",
+     "lat": 29.779833,
+     "lng": -95.625662,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Boston",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "One Financial Center, Boston, MA 02111",
+     "lat": 42.3603,
+     "lng": -71.0578,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Claremont",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "555 West Arrow Hwy, Claremont, CA 91711",
+     "lat": 34.090556,
+     "lng": -117.72168,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "100 Fetter Lane, London EC4A 1ES",
+     "lat": 51.516133,
+     "lng": -0.10931,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Milton Keynes",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "170 Midsummer Boulevard, Milton Keynes MK9 1BP",
+     "lat": 52.036599,
+     "lng": -0.767283,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Rome",
+     "region": "Lazio",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Viale Castello della Magliana 68, 00148 Rome",
+     "lat": 41.89333,
+     "lng": 12.48278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Barcelona",
+     "region": "Catalonia",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "WTC Almeda Park, Edificio 8, Cornellà de Llobregat, 08940 Barcelona",
+     "lat": 41.3828,
+     "lng": 2.1769,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Zoetermeer",
+     "region": "South Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Afrikaweg 30, 2713 AW Zoetermeer",
+     "lat": 52.067,
+     "lng": 4.5,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Noida",
+     "region": "Uttar Pradesh",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Technip Tower, A-4, Sector 1, Noida 201301",
+     "lat": 28.5355,
+     "lng": 77.391,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Technip Centre, 19 Velachery Main Road, Guindy, Chennai 600032",
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Prima Bay, 5th Floor, Tower B, Saki Vihar Road, Powai, Mumbai 400072",
+     "lat": 19.076,
+     "lng": 72.8777,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kuala Lumpur",
+     "region": "Kuala Lumpur",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Menara Technip Energies, 38 Jalan Inai, Imbi, 55100 Kuala Lumpur",
+     "lat": 3.1478,
+     "lng": 101.6953,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Block A, Xuhui Vanke Center, 55 Dingan Road, Shanghai 200030",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Perth",
+     "region": "Western Australia",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "One William Street, Perth WA 6000",
+     "lat": -32.0,
+     "lng": 115.9,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.ten.com/en/contact",
+    "https://www.ten.com/en/about/technip-energies-at-a-glance",
+    "https://api.gleif.org/api/v1/lei-records/724500FLODI49NSCIP70",
+    "https://companiesmarketcap.com/technip-energies/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "technip-energies",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
+   "name": "TechnipFMC",
+   "aliases": [
+    "TechnipFMC plc"
+   ],
+   "native_name": null,
+   "website": "https://www.technipfmc.com/",
+   "category": "oil_gas",
+   "tags": [
+    "oilfield_services",
+    "offshore",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Houston",
+   "hq_country": "United States",
+   "description": "Oil and gas technology company that designs, makes and installs subsea production systems, flexible pipe and surface wellhead equipment for energy producers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (FTI)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "iComplete"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Houston",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "13640 Lockwood Rd., Houston, TX 77044",
+     "lat": 29.7604,
+     "lng": -95.3698,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Rio de Janeiro",
+     "region": "Rio de Janeiro",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Rua Marquês de Sapucaí 200, 16º e 17º andares, Cidade Nova, Rio de Janeiro",
+     "lat": -22.9111,
+     "lng": -43.2056,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lisbon",
+     "region": "Lisbon",
+     "country": "Portugal",
+     "country_code": "PT",
+     "address": "Rua Tomás da Fonseca, Torres de Lisboa, Torre E, 9º, 1600-209 Lisboa",
+     "lat": 38.7253,
+     "lng": -9.15,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Perth",
+     "region": "Western Australia",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "The Quadrant, 1 William Street, Perth WA 6000",
+     "lat": -32.0,
+     "lng": 115.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New Cairo",
+     "region": "Cairo Governorate",
+     "country": "Egypt",
+     "country_code": "EG",
+     "address": "Building A2, Block 14B01, Administrative District, Cairo Festival City, New Cairo",
+     "lat": 30.03,
+     "lng": 31.47,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lagos",
+     "region": "Lagos",
+     "country": "Nigeria",
+     "country_code": "NG",
+     "address": "22a Gerrard Road, Ikoyi, Lagos",
+     "lat": 6.45611,
+     "lng": 3.39361,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "20th Floor, Vanke Centre Xuhui Block A, 55 Dingan Road, Shanghai 200031",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Noida",
+     "region": "Uttar Pradesh",
+     "country": "India",
+     "country_code": "IN",
+     "address": "A-4, Sector 1, Institutional Area, Noida 201301",
+     "lat": 28.5355,
+     "lng": 77.391,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kuala Lumpur",
+     "region": "Kuala Lumpur",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Level 43, TSLAW Tower, 39 Jalan Kemuning, 55100 Kuala Lumpur",
+     "lat": 3.1478,
+     "lng": 101.6953,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Baku",
+     "region": null,
+     "country": "Azerbaijan",
+     "country_code": "AZ",
+     "address": "Marine Plaza BC, 17th floor, Uzeyir Hajibeyov Street 62, Baku",
+     "lat": 40.37555555555556,
+     "lng": 49.8325,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": "Mexico City",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Av. Vasco de Quiroga 3000, piso 6, Col. Santa Fe, 01210 Mexico City",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Krakow",
+     "region": "Lesser Poland",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "Al. Jana Pawła II 43B, 31-864 Kraków",
+     "lat": 50.0614,
+     "lng": 19.9372,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "St. John's",
+     "region": "NL",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "131 Kelsey Drive, St. John's, NL A1B 0L2",
+     "lat": 47.5614,
+     "lng": -52.7119,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Buenos Aires",
+     "region": "Buenos Aires",
+     "country": "Argentina",
+     "country_code": "AR",
+     "address": "Lola Mora 421, Piso 18, Oficina 1802, Buenos Aires",
+     "lat": -34.6039,
+     "lng": -58.3814,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Doha",
+     "region": "Doha",
+     "country": "Qatar",
+     "country_code": "QA",
+     "address": "4th Floor, Manarat Building, B-Ring Road, Doha",
+     "lat": 25.2867,
+     "lng": 51.5333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Sheikh Rashid Building, Office 106, Sheikh Zayed Road, Dubai",
+     "lat": 25.0743,
+     "lng": 55.1886,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.technipfmc.com/en/contact/",
+    "https://www.technipfmc.com/en/about-us/",
+    "https://companiesmarketcap.com/technipfmc/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "technipfmc",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -7104,6 +12489,54 @@
    "id": "terna",
    "segments": [
     "e1_energy_cov_power"
+   ]
+  },
+  {
+   "name": "TerraPower",
+   "aliases": [
+    "TerraPower, LLC"
+   ],
+   "native_name": null,
+   "website": "https://www.terrapower.com/",
+   "category": "nuclear_fusion",
+   "tags": [
+    "advanced_reactor"
+   ],
+   "founded": null,
+   "hq_city": "Bellevue",
+   "hq_country": "United States",
+   "description": "US company developing the Natrium sodium-cooled reactor with molten-salt energy storage, and producing medical isotopes.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised $650m in June 2025 and at least $750m in August 2022",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Natrium"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Bellevue",
+     "region": "Washington",
+     "country": "United States",
+     "country_code": "US",
+     "address": "15800 Northup Way, Bellevue, WA 98008",
+     "lat": 47.61444,
+     "lng": -122.15361,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.terrapower.com/contact/",
+    "https://www.terrapower.com/terrapower-announces-650-million-fundraise",
+    "https://www.terrapower.com/fundraise"
+   ],
+   "confidence": "high",
+   "id": "terrapower",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -7347,6 +12780,104 @@
    ]
   },
   {
+   "name": "TXNM Energy",
+   "aliases": [
+    "PNM Resources",
+    "TXNM Energy, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.txnmenergy.com/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "transmission",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Albuquerque",
+   "hq_country": "United States",
+   "description": "US utility holding company that supplies electricity in New Mexico through PNM and runs power lines in Texas through TNMP.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (TXNM)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Albuquerque",
+     "region": "New Mexico",
+     "country": "United States",
+     "country_code": "US",
+     "address": "414 Silver Avenue SW, Albuquerque, NM 87158",
+     "lat": 35.082546,
+     "lng": -106.652221,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.txnmenergy.com/contact-us.aspx",
+    "https://api.gleif.org/api/v1/lei-records/5493003JOBJGLZSDDQ28",
+    "https://companiesmarketcap.com/txnm-energy/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "txnm-energy",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
+   "name": "Tüpraş",
+   "aliases": [
+    "Tupras",
+    "Türkiye Petrol Rafinerileri"
+   ],
+   "native_name": null,
+   "website": "https://www.tupras.com.tr/en/",
+   "category": "oil_gas",
+   "tags": [
+    "refining",
+    "downstream",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Istanbul",
+   "hq_country": "Turkey",
+   "description": "Turkish oil refiner that runs four refineries and sells petroleum products in Turkey and abroad.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Borsa Istanbul (TUPRS)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Istanbul",
+     "region": "Istanbul",
+     "country": "Turkey",
+     "country_code": "TR",
+     "address": "Gülbahar Mah. Büyükdere Cad. No: 101/A, 34394 Şişli, Istanbul",
+     "lat": 41.0064,
+     "lng": 28.9759,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.tupras.com.tr/en/contact-us",
+    "https://api.gleif.org/api/v1/lei-records/789000RCNG97UV50EE03",
+    "https://companiesmarketcap.com/turkiye-petrol-rafinerileri/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "tupras",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
    "name": "Uranium Energy Corp",
    "aliases": [
     "Uranium Energy Corp.",
@@ -7381,17 +12912,98 @@
      "lng": -123.1139,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Corpus Christi",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "500 North Shoreline, Suite 800N, Corpus Christi, TX 78401",
+     "lat": 27.74277777777778,
+     "lng": -97.40194444444445,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Casper",
+     "region": "Wyoming",
+     "country": "United States",
+     "country_code": "US",
+     "address": "907 N. Poplar, Suite 260, Casper, WY 82601",
+     "lat": 42.84027777777778,
+     "lng": -106.31805555555555,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300VD69WD2USLIP04",
     "https://companiesmarketcap.com/uranium-energy/marketcap/",
-    "https://www.uraniumenergy.com/"
+    "https://www.uraniumenergy.com/",
+    "https://www.uraniumenergy.com/contact/"
    ],
    "confidence": "medium",
    "id": "uranium-energy-corp",
    "segments": [
     "e1_energy_cov_clean"
+   ]
+  },
+  {
+   "name": "Urenco",
+   "aliases": [
+    "Urenco Limited",
+    "Urenco Group"
+   ],
+   "native_name": null,
+   "website": "https://www.urenco.com/",
+   "category": "nuclear_fusion",
+   "tags": [
+    "nuclear_fuel"
+   ],
+   "founded": null,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "description": "Uranium enrichment company that supplies enriched uranium to nuclear power operators worldwide and produces isotopes.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 2620,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "1 Paddington Square, London W2 1DL",
+     "lat": 51.51642,
+     "lng": -0.175095,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Arlington",
+     "region": "VA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 38.8803,
+     "lng": -77.1083,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.urenco.com/about/global-locations",
+    "https://www.urenco.com/cdn/uploads/supporting-files/Urenco_2025_annual_report.pdf",
+    "https://api.gleif.org/api/v1/lei-records/XCJQ23OWIJNLHN7RQC93"
+   ],
+   "confidence": "high",
+   "id": "urenco",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -7431,17 +13043,112 @@
      "lng": -98.607823,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "Montreal",
+     "region": "QC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Valero Energy Inc., 1801 McGill College Avenue, 13th Floor, Montreal, Quebec H3A 2N4",
+     "lat": 45.5019,
+     "lng": -73.5674,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "1 Canada Square, Canary Wharf, London E14 5AA",
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": "CDMX",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Torre Virreyes, Calle Pedregal No. 24, Piso 15, Col. Molino del Rey, Alc. Miguel Hidalgo, Ciudad de México",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Amarillo",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Valero Payment Service Center, 7201 Canyon Drive, Amarillo, TX 79110",
+     "lat": 35.19917,
+     "lng": -101.84528,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.valero.com/",
     "https://companiesmarketcap.com/valero/marketcap/",
-    "https://en.wikipedia.org/wiki/Valero_Energy"
+    "https://en.wikipedia.org/wiki/Valero_Energy",
+    "https://www.valero.com/about/offices"
    ],
    "confidence": "high",
    "id": "valero-energy",
    "segments": [
     "e1_energy_cov_oilgas"
+   ]
+  },
+  {
+   "name": "Vattenfall",
+   "aliases": [
+    "Vattenfall AB"
+   ],
+   "native_name": null,
+   "website": "https://group.vattenfall.com/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "wind",
+    "hydro",
+    "retail_energy",
+    "state_owned"
+   ],
+   "founded": null,
+   "hq_city": "Solna",
+   "hq_country": "Sweden",
+   "description": "Swedish power company that generates electricity and heat and sells them to customers in Sweden, Germany, the Netherlands, Denmark and the UK.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Wholly owned by the Swedish state, not listed",
+   "employees": 20869,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Solna",
+     "region": "Stockholm County",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Evenemangsgatan 13, Solna",
+     "lat": 59.35,
+     "lng": 18.0,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://group.vattenfall.com/about-us/contact-us/",
+    "https://group.vattenfall.com/about-us/",
+    "https://group.vattenfall.com/investors/financial-reports-and-presentations/annual-and-sustainability-report-2025-in-highlights/"
+   ],
+   "confidence": "high",
+   "id": "vattenfall",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -7576,12 +13283,179 @@
      "lng": 10.2107,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Hamburg",
+     "region": "Hamburg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Vestas Northern & Central Europe, Klostertor 1, 20097 Hamburg",
+     "lat": 53.55,
+     "lng": 10.0,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": "Community of Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Vestas Mediterranean, Calle Serrano Galvache 56, Edificio Madroño, 28033 Madrid",
+     "lat": 40.4169,
+     "lng": -3.7033,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "Vestas Asia Pacific, The Metropolis Tower 1 #05-02/03, 9 North Buona Vista Drive, Singapore 138588",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Portland",
+     "region": "CT",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1417 NW Everett Street, Portland, OR 97209",
+     "lat": 41.5725,
+     "lng": -72.64056,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "São Paulo",
+     "region": "SP",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Av. Chedid Jafet 222, Millennium Office Park, Bloco D, 4º Andar, 04551-065 São Paulo, SP",
+     "lat": -23.5505,
+     "lng": -46.6333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "22/F Tower A, Ping An International Financial Center, No. 1-3 Xinyuan South Road, Chaoyang District, 100027 Beijing",
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": "298 Rajiv Gandhi Salai, Sholinganallur, 600119 Chennai",
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Malmö",
+     "region": "Skåne",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Vestas Northern Europe AB, Grophusgatan 5, 21586 Malmö",
+     "lat": 55.6048,
+     "lng": 13.0051,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Melbourne",
+     "region": "VIC",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 8, 567 Collins Street, Melbourne 3000",
+     "lat": -37.8136,
+     "lng": 144.9631,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "West 15F, Shin-Aoyama Building, 1-1-1 Minami-Aoyama, Minato-ku, 107-0062 Tokyo",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Porto",
+     "region": "Porto District",
+     "country": "Portugal",
+     "country_code": "PT",
+     "address": "Vestas Technology Centre Porto, Rua Lionesa, 4465-671 Leça do Balio, Porto",
+     "lat": 41.15,
+     "lng": -8.6108,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dortmund",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Vestas Turbines R&D, Martin-Schmeißer-Weg 18, 44227 Dortmund",
+     "lat": 51.5139,
+     "lng": 7.4653,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Warrington",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "302 Bridgewater Place, Birchwood Park, Warrington WA3 6XG",
+     "lat": 53.39,
+     "lng": -2.59,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": "CDMX",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Avenida Paseo de la Reforma No. 115, piso 7, Col. Lomas de Chapultepec, C.P. 11000 Mexico City",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rome",
+     "region": "Lazio",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Vestas Italia, Via Sardegna 40, 00187 Roma",
+     "lat": 41.89333,
+     "lng": 12.48278,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300DYMC8BGZZC8844",
     "https://companiesmarketcap.com/vestas-wind-systems/marketcap/",
-    "https://www.vestas.com/en/about/this-is-vestas"
+    "https://www.vestas.com/en/about/this-is-vestas",
+    "https://www.vestas.com/en/about/our-locations/sales-and-service",
+    "https://www.vestas.com/en/about/our-locations/research"
    ],
    "confidence": "high",
    "id": "vestas",
@@ -7673,6 +13547,28 @@
      "lng": 5.73611,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Oslo",
+     "region": "Oslo",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": "Filipstad Brygge 1, 0252 Oslo",
+     "lat": 59.91333,
+     "lng": 10.73889,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hammerfest",
+     "region": "Finnmark",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": "Strandgata 36, 9600 Hammerfest",
+     "lat": 70.6634,
+     "lng": 23.6821,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -7680,7 +13576,8 @@
     "https://api.gleif.org/api/v1/lei-records/549300LIVN3FFOJN2K47",
     "https://en.wikipedia.org/wiki/Sandnes",
     "https://companiesmarketcap.com/var-energi/marketcap/",
-    "https://en.wikipedia.org/wiki/V%C3%A5r_Energi"
+    "https://en.wikipedia.org/wiki/V%C3%A5r_Energi",
+    "https://varenergi.no/en/contact/"
    ],
    "confidence": "medium",
    "id": "var-energi",
@@ -7733,6 +13630,101 @@
    "id": "waaree-energies",
    "segments": [
     "e1_energy_cov_clean"
+   ]
+  },
+  {
+   "name": "WEC Energy Group",
+   "aliases": [
+    "WEC Energy",
+    "WEC Energy Group, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.wecenergygroup.com/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "gas_utility",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Milwaukee",
+   "hq_country": "United States",
+   "description": "US utility holding company that supplies electricity and natural gas to customers in Wisconsin and neighbouring Midwestern states.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (WEC)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Milwaukee",
+     "region": "Wisconsin",
+     "country": "United States",
+     "country_code": "US",
+     "address": "231 W. Michigan St., Milwaukee, WI 53203",
+     "lat": 43.03732,
+     "lng": -87.913534,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.wecenergygroup.com/contact/contactus.htm",
+    "https://companiesmarketcap.com/wec-energy/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "wec-energy-group",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
+   "name": "Whitecap Resources",
+   "aliases": [
+    "Whitecap Resources Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.wcap.ca/",
+   "category": "oil_gas",
+   "tags": [
+    "upstream",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Calgary",
+   "hq_country": "Canada",
+   "description": "Canadian oil and gas producer with operations in Western Canada.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Toronto Stock Exchange (WCP)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Calgary",
+     "region": "Alberta",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "3800, 525 - 8th Avenue SW, Eighth Avenue Place East Tower, Calgary, AB T2P 1G1",
+     "lat": 51.0456,
+     "lng": -114.0575,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.wcap.ca/about/corporate-information",
+    "https://api.gleif.org/api/v1/lei-records/894500UA4G4BTB67II45",
+    "https://companiesmarketcap.com/whitecap-resources/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "whitecap-resources",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   },
   {
@@ -7931,6 +13923,157 @@
    "id": "ypf",
    "segments": [
     "e1_energy_cov_oilgas"
+   ]
+  },
+  {
+   "name": "YTL Power",
+   "aliases": [
+    "YTL Power International",
+    "YTL Power International Berhad"
+   ],
+   "native_name": null,
+   "website": "https://www.ytlpowerinternational.com/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Kuala Lumpur",
+   "hq_country": "Malaysia",
+   "description": "Malaysian multi-utility company with power generation, water, telecoms and data centre businesses in Malaysia, Singapore, the UK and other countries.",
+   "parent": "YTL Corporation",
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Bursa Malaysia (6742)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Kuala Lumpur",
+     "region": "Kuala Lumpur",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": null,
+     "lat": 3.1478,
+     "lng": 101.6953,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.ytlpowerinternational.com/about-us/",
+    "https://companiesmarketcap.com/ytl-power-international/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "ytl-power",
+   "segments": [
+    "e3_energy_cov_3"
+   ]
+  },
+  {
+   "name": "Zenobē",
+   "aliases": [
+    "Zenobe",
+    "Zenobe Energy Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.zenobe.com/",
+   "category": "grid_storage",
+   "tags": [
+    "energy_storage",
+    "electrification"
+   ],
+   "founded": 2017,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "description": "UK company that owns and operates grid-scale battery storage and finances and runs electric bus and truck fleets with their charging equipment.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "More than £850m of equity raised by September 2023, including about £600m from KKR and about £270m from Infracapital",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "First Floor, Burdett House, 15-16 Buckingham Street, London WC2N 6DU",
+     "lat": 51.50834,
+     "lng": -0.122963,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "33 Irving Pl, New York, NY 10003",
+     "lat": 40.73527,
+     "lng": -73.98792,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "222 S Riverside Plaza, Suite 1500, Chicago, IL 60606",
+     "lat": 41.8781,
+     "lng": -87.6298,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "New South Wales",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "7/80 Albion St, Surry Hills, NSW 2010",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Breda",
+     "region": "North Brabant",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Paardeweide 3, 4824 EB Breda",
+     "lat": 51.58889,
+     "lng": 4.77583,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sint-Niklaas",
+     "region": "East Flanders",
+     "country": "Belgium",
+     "country_code": "BE",
+     "address": "Industriepark-West 75, 9100 Sint-Niklaas",
+     "lat": 51.167,
+     "lng": 4.133,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.zenobe.com/our-story",
+    "https://www.zenobe.com/contact",
+    "https://www.zenobe.com/news-and-events/zenobe-new-investment-kkr-infracapital/",
+    "https://api.gleif.org/api/v1/lei-records/213800NXBP2YE1MS1660"
+   ],
+   "confidence": "high",
+   "id": "zenobe",
+   "segments": [
+    "e3_energy_cov_3"
    ]
   }
  ]

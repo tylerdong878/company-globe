@@ -1,0 +1,47 @@
+name	reason
+Mindray	held for a human: HQ now settled (own Chinese contact page labels Mindray Building, Keji 12th Road South, Nanshan, Shenzhen the 总部) and 21,288 employees at end 2025 (2025 ESG report), cap end-2025 $34.61B; but no segment table could be read (ir.mindray.com gave no robots answer) and in-vitro diagnostics may be its largest line, which would put it in biotech (tools_dx)
+Cook Medical	held for a human: own contact page gives its world headquarters (750 Daniels Way, Bloomington, Indiana); headcount only "10,000+" and "12,000" for Cook Group (undated); its 2026 report says 7,530 of 10,230 employees answered its staff survey, which may or may not count as a dated headcount
+Mölnlycke	held: 8,315 employees at 30 Sept 2026 (Investor AB Q3 2026 report), so the bar is met, but no page or report calls an address the headquarters: its locations page gives only a registered office (Entreprenörsstråket 21, Mölndal) and GLEIF gives a PO box
+Permobil	held: 2,125 employees at 30 Sept 2026 (Investor AB Q3 2026 report), so the bar is met, but no HQ statement found and GLEIF gives only a PO box (Sundsvall)
+Hoya	held: group HQ (6-10-1 Nishi-Shinjuku, Tokyo) and 37,752 employees on its own profile page, cap $51B, but spectacle lenses may be its largest line (consumer eyewear is out of scope) and it has a large semiconductor-materials line; segment split not read
+Topcon	held: headquarters and 4,909 employees confirmed in Topcon Report 2026, but the report gives no sales split between Eye Care and Positioning, so scope stays open
+Ansell	held: FY2026 annual report shows Healthcare as the larger segment ($1,192.9m of $2,140.2m), but headcount is only "more than 15,000" and cap was $3.42B (end-2025) and $4.31B (end-2026); it also names four corporate headquarters
+Synchron	held: $200M Series D (Nov 2025) listed on its own news page, but no stated funding total read and no page calls an address the headquarters (footer: New York, San Diego, Melbourne)
+Neuralink	held: $650M Series E (June 2025, own post), but no page states its headquarters
+Precision Neuroscience	notability not shown and no HQ statement found on its own site
+Lyra Health	held: own contact page gives its headquarters (700 Gateway Boulevard, South San Francisco), but its funding announcements state no valuation and no total
+Spring Health	held: $3.3B valuation on its own news page (Series E), but its site says only "headquartered in the United States"
+Maven Clinic	held: $300m raised and a $1.7B valuation headline on its own site, but no page found stating its headquarters
+Alcon	held: contact, about, careers and investor pages read again; none calls an address the headquarters
+MED-EL	held: HQ Innsbruck confirmed on its own page and by GLEIF, but headcount only a floor ("über 3.400 Mitarbeitern")
+Biotronik	held: GLEIF ISSUED HQ Woermannkehre 1, Berlin, but no dated exact headcount found on its site
+Brainlab	notability not shown: HQ Munich confirmed, but only 780 employees shown for the headquarters and no valuation found
+Arthrex	held: GLEIF record of Arthrex, Inc. is LAPSED; www.arthrex.com/about is a 404 and no company page found
+LivaNova	investor.livanova.com answered HTTP 403: refused, stays out
+Ivoclar	ivoclar.com answered HTTP 403: refused, stays out
+Zocdoc	zocdoc.com answered HTTP 403: refused, stays out
+Headway	headway.co answered HTTP 403: refused, stays out
+Top Glove	topglove.com answered HTTP 403: refused, stays out
+TransMedics	transmedics.com answered HTTP 202: refused, stays out
+Omron Healthcare	healthcare.omron.co.jp answered HTTP 403: refused, stays out
+Inovalon	inovalon.com answered HTTP 403: refused, stays out
+R1 RCM	r1rcm.com answered HTTP 403: refused, stays out
+Enovis (DJO)	djoglobal.com answered with a bot check: refused
+BVI Medical	bvimedical.com gave an empty page: refused, stays out
+Ypsomed	ypsomed.com robots.txt disallows us: stays out (cap qualifies: end-2025 $5.64B)
+Vantive	vantive.com robots.txt disallows us: stays out
+Poly Medicure	polymedicure.com robots.txt disallows us: stays out
+Flo Health	flo.health robots.txt disallows us: stays out
+Linet	linet.com robots.txt disallows us: stays out
+Lepu Medical	en.lepumedical.com gave no robots.txt answer: stay away
+Vatech	vatech.com gave no robots.txt answer: stay away
+Samsung Healthcare (Samsung Medison)	samsunghealthcare.com robots.txt disallows its company-information page; left out
+Shandong Weigao	held: its annual report sits on hkexnews.hk, which the fetcher marked refused after a short reply; the group site gives no HQ statement
+Hartalega	notability not shown: cap $0.84B (end-2025); no dated headcount read
+Nidek	notability not shown: 1,663 employees as of 1 April 2026 (own page), not listed
+Medela	notability not shown: "approximately 1,500 employees"
+Dürr Dental	notability not shown: about 1,400 employees
+Amplifon	out of scope (hearing-aid retail) and cap under $5bn ($4.52B end-2026)
+Whoop	whoop.com is on the barred list: stays out
+athenahealth	athenahealth.com is on the barred list: stays out
+Commure	already in known_ai.tsv: stays there

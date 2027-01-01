@@ -1,0 +1,59 @@
+name	reason
+ABeam Consulting	refused: abeam.com HTTP 403
+HLB International	refused: hlb.global HTTP 403
+Systra	refused: systra.com HTTP 429
+Devoteam	refused: devoteam.com HTTP 403
+Horváth	refused: horvath-partners.com HTTP 403
+Arthur D. Little	refused: adlittle.com HTTP 403
+Crowe	refused: crowe.com HTTP 403
+Surbana Jurong / SJ Group	refused: sjgroup.com HTTP 403
+Sia	refused: sia-partners.com HTTP 403
+BearingPoint	robots.txt bars us
+msg group	robots.txt bars us
+Knowit	robots.txt bars us
+Norconsult	HELD: HQ Sandvika stated and GLEIF ISSUED; only "approximately 7,200" staff read; annual report PDF path robots-denied
+COWI	HELD: HQ Kongens Lyngby stated; "more than 7,500" is a floor; annual report PDF gave no text
+Turner & Townsend	HELD: gross revenue GBP 5.76bn (2025) meets bar 3, but only a registered office (Low Hall, Horsforth, Leeds) found, no stated HQ; majority parent CBRE
+Mott MacDonald	HELD: turnover GBP 2.48bn meets bar 3; no HQ statement found
+Ramboll	HELD: revenue DKK 17.3bn meets bar 3; no HQ statement or ISSUED GLEIF record found
+HDR	HELD: HQ 1917 S. 67th St, Omaha stated; "more than 14,000" is a floor and no revenue read
+ICF	HELD: HQ 1902 Reston Metro Plaza, Reston stated; no dated exact headcount read
+Cyient	HELD: GLEIF HQ Hyderabad; only the DET segment's headcount (14,151 at 30 Sep 2026) read, group figure unclear
+Avanade	HELD: HQ Seattle stated; no headcount read; parent Accenture
+Thoughtworks	HELD: GLEIF ISSUED HQ Chicago; no headcount or revenue read
+Baker Tilly International	HELD: GLEIF ISSUED, 2 London Wall Place, London; no network revenue read
+adesso	HELD: GLEIF HQ Dortmund; "more than 11,500" is a floor
+KPIT Technologies	HELD: GLEIF HQ Pune; "14,000+" is a floor
+Zensar Technologies	HELD: HQ Pune; "over 10,000" is a floor; market cap INR 9,613 crore is below bar 1
+Sonata Software	HELD: "6,200+" is a floor
+Arup	no dated headcount, revenue or HQ statement read
+Slalom	no firm-wide headcount or revenue read; Seattle page calls it where the story began, not the HQ
+UST	HQ Aliso Viejo stated; no headcount read
+CRA International	HQ Boston stated; no headcount read
+Segal	"more than 1,100" is a floor and below bar 2
+HOK	about 1,800 staff, below bar 2
+Deloitte	only a related entity (Deloitte Global Services Ltd, New York) in GLEIF; no HQ statement read
+EY	no GLEIF record for the global firm; no HQ statement read
+Mercer	GLEIF shows only Mercer Holdings LLC, a related entity
+LG CNS	contact page redirect path robots-denied; GLEIF shows related entities only
+Atos	about page on atos.ai returned 404; nothing usable read
+GHD	floor headcount only
+Hatch	floor headcount only
+Kimley-Horn	floor headcount only
+Black & Veatch	floor headcount only; much of the business is EPC construction
+Egis	GLEIF HQ ISSUED; no dated headcount read
+Artelia	GLEIF HQ ISSUED; no dated headcount read
+Assystem	GLEIF HQ ISSUED; results PDFs gave no text
+SONDA	integrated report PDF gave no text
+Stefanini	no qualifying figure read
+CI&T	no qualifying figure read
+Alithya	no qualifying figure read
+Management Solutions	no qualifying figure read
+Protiviti	no qualifying figure read
+Heidrick & Struggles	no qualifying figure read
+Spencer Stuart	no qualifying figure read
+Publicis Sapient	no qualifying figure read
+West Monroe	no qualifying figure read
+Exponent	no qualifying figure read
+Buro Happold	no qualifying figure read
+Aurecon	no qualifying figure read

@@ -1,6 +1,6 @@
 # Consulting and professional services dataset
 
-**36 companies · 256 offices** (4 research rounds, 2026-12-31 to 2027-01-01)
+**51 companies · 713 offices** (5 research rounds, 2026-12-31 to 2027-01-01)
 
 Management and strategy consultancies, the Big Four and other audit and advisory networks, technology consulting and
 IT services firms, economic and litigation consultancies, engineering and design consultancies, and HR, actuarial and
@@ -38,3 +38,7 @@ One agent. Huron (its careers page gives a dated floor of 3,300 employees, which
 ## Round 4 (2027-01-01, wave 68)
 
 Offices only: WSP Global +15 (its largest cities, from an office list of 538).
+
+## Round 5 (2027-01-01, wave 69)
+
+One agent. 15 more firms: Sopra Steria, Nagarro, GFT Technologies, Tieto, Netcompany, Tata Elxsi, Birlasoft, Wavestone, Inetum, Happiest Minds, Dentsu Soken, BayCurrent, AFRY, Rejlers and Multiconsult. 248 offices for firms we held: Capgemini +100 (its larger cities, from about 250), Wipro +80, HCLTech +27, Jacobs and Simon-Kucher +15 each, Roland Berger +11. Capgemini's headcount is published rounded, so it is left blank. Held: Mott MacDonald, Ramboll and Turner & Townsend (no stated HQ), and COWI, HDR, adesso, KPIT, Zensar and Sonata (rounded headcounts). Arthur D. Little, Crowe, Devoteam, Horváth and Sia Partners refused us.

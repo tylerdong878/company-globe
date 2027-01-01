@@ -1,0 +1,131 @@
+name	reason
+PTT	HTTP 403 (pttplc.com)
+UGI	HTTP 403
+Transocean	HTTP 403 (deepwater.com); valaris.com now redirects there
+Valaris	redirects to refused deepwater.com
+Halliburton	HTTP 403
+Tenaris	HTTP 403
+Enterprise Products Partners	HTTP 403
+Hess Midstream	HTTP 403
+Black Hills	HTTP 403
+Ultrapar	HTTP 403
+Matador Resources	HTTP 403
+DEWA	HTTP 403
+Engie Brasil Energia	HTTP 403
+Energisa	HTTP 403
+X-energy	HTTP 403
+Canadian Solar	HTTP 403
+Boston Metal	HTTP 202
+General Fusion	HTTP 403
+ADNOC	HTTP 403 (group site; ADNOC Drilling has its own site and is written)
+Western Midstream	HTTP 403
+Generac	HTTP 403
+Enel Chile	enel.cl HTTP 403; enelchile.cl gave no robots answer
+Ontario Power Generation	HTTP 403
+Tennessee Valley Authority	HTTP 403
+McDermott	HTTP 403
+UK Power Networks	HTTP 403
+Essential Energy	HTTP 403
+Fluvius	HTTP 403
+S-Oil	block page "Request Rejected"
+Formosa Petrochemical	security-check page
+China National Nuclear Power	HTTP 412 bot challenge
+PetroChina	HTTP 412 bot challenge
+Saudi Electricity (Saudi Energy)	block page; GLEIF ISSUED Riyadh, no cap or staff page read
+Fortune Electric	bot check
+Petronas Gas	robots.txt answered 502
+PV Gas	robots: no usable answer
+Helleniq Energy	robots: no usable answer
+Enlight Renewable Energy	robots: no usable answer
+Dongfang Electric	robots: no usable answer
+QatarEnergy	robots: no usable answer
+Pemex	robots: no usable answer
+Hidroelectrica	robots: no usable answer
+China Resources Gas	robots: no usable answer
+Mingyang Smart Energy	robots: no usable answer
+Inertia	robots: no usable answer
+Ascend Elements	robots answered 503
+TenneT	robots disallow
+Energinet	robots disallow
+Gasunie	robots disallow
+CPS Energy	robots disallow
+Baker Hughes	held: no HQ statement found on own pages
+nVent	held: only an IR contact in St. Louis Park, no HQ statement
+FirstEnergy	held: no HQ page; GLEIF gives a Columbus suite, against Akron
+Eversource	held: no HQ statement; GLEIF gives Springfield
+Kinetik	held: Midland and Houston offices, neither named HQ
+Magnolia Oil & Gas	held: Houston address without HQ wording, no GLEIF record
+PRIO	held: IR address in Rio only
+Vista Energy	held: Mexico City and Buenos Aires offices, no HQ named
+Oklo	held: offices in Santa Clara, Rockville and Brooklyn, no HQ named; GLEIF is a registered agent
+Copel	held: no HQ statement, GLEIF LAPSED
+CPFL Energia	held: no HQ statement, GLEIF LAPSED
+OPC Energy	held: no HQ statement, GLEIF LAPSED (cap USD 6.88bn end 2025, 11.00bn end 2026)
+ENN Energy	held: Langfang address against GLEIF Hong Kong, no HQ wording
+Meralco	held: HQ Pasig on own page, but no market cap source and GLEIF LAPSED
+HK Electric	held: no readable HQ or cap
+Envision	held: no readable HQ or bar
+Taesa	held: no readable HQ or cap
+Cosan	held: no readable HQ or cap
+Watershed	held: no HQ and no valuation on own pages
+Pacific Fusion	held: HQ "Bay Area" without city, no funding figure
+Kairos Power	held: HQ Alameda, but no funding figure on own pages
+Tokamak Energy	held: USD 335m raised, but no HQ wording and GLEIF LAPSED
+Electric Hydrogen	held: no HQ wording, GLEIF LAPSED, funding total includes debt
+Enercon	held: "over 13,000" staff is a floor
+Hitachi Energy	held: "over 56,000" staff is an undated floor; no own GLEIF match
+Petronas	held: 46,000 is a floor
+Tongwei	held: HQ Chengdu (own page), cap USD 13.20bn/7.65bn; feed against solar segment split not read
+PrairieSky Royalty	held for scope: royalty owner, not an operator (GLEIF Calgary ISSUED, cap USD 5.66bn)
+Valar Atomics	held: USD 1bn Series B (August 2026, own post), but no HQ statement on own pages and no GLEIF record
+Radiant	held: HQ 1921 E Maple Ave, El Segundo (own pages), but no funding total or valuation on own pages
+EnerVenue	held: USD 300m Series B extension (March 2026), Fremont dateline only, no HQ statement
+Marvel Fusion	held: EUR 385m total, of which EUR 215m is public cooperation projects and EUR 170m private investment; GLEIF Munich ISSUED
+Sunfire	held: head office Dresden; EUR 500m in 2024 mixes Series E with an EIB loan, equity part not read
+Quaise Energy	held: USD 180m Series B in 2026, total raised not stated
+Heirloom	held: USD 150m Series B, total not stated
+Hithium	held: HQ Xiamen sits on a manufacturing base page; no dated staff, cap or funding figure read
+Statkraft	held: HQ Lilleakerveien 6, Oslo (own page), but only "around 6000 employees"; annual report not found
+Axpo	held: "about 7500 employees", undated
+Eskom	held: head office Megawatt Park on own page, no dated staff figure found
+SaskPower	held: HQ Regina (annual report), but "nearly 3,900" FTE is rounded
+Salt River Project	held: HQ 1500 N Mill Ave, Tempe (own page), no staff figure in its FY2026 annual report
+BC Hydro	held: head office 333 Dunsmuir St, Vancouver (own page), no dated staff figure found
+Bruce Power	held: "more than 4,000" is a floor
+LADWP	held: "nearly 12,000" staff, undated and includes water
+Hafslund	held: head office Oslo (own page), annual report PDF did not read, no staff figure
+Snowy Hydro	held: no HQ wording or staff figure of 2,000+ read
+Petrofac	held: 8,500 employees undated, no HQ read
+Pattern Energy	held: HQ San Francisco, no valuation or staff figure
+Invenergy	held: no HQ wording, valuation or staff figure read
+Masdar	held: no dated staff figure or HQ wording read
+Sila	out of scope: battery anode materials maker (HQ Alameda; USD 300m Series H in 2026); the automotive schema also leaves these out
+TransAlta	below bar: cap USD 3.80bn/4.93bn
+Aboitiz Power	below bar: cap USD 4.66bn/4.87bn
+Kodiak Gas Services	below bar: cap USD 3.11bn/4.73bn
+Cenergy	below bar: cap USD 3.72bn/4.99bn
+Técnicas Reunidas	below bar: cap USD 2.56bn/2.94bn
+LanzaJet	below bar: USD 650m pre-money plus 47m
+Svante	below bar: last round read is the USD 318m Series E; none since 2023 found
+Lunar Energy	below bar: own post gives USD 232m in two rounds; the USD 300m is earlier press
+Peak Energy	below bar: USD 157m Series B
+Last Energy	below bar: USD 100m Series C
+Blykalla	below bar: USD 50m round
+Alpiq	below bar: about 1,400 staff
+Fingrid	below bar: no staff figure of 2,000+
+EDP Renováveis	edpr.com redirects to edp.com; stays inside EDP
+Antero Midstream	no HQ or staff of its own, run by its parent
+Viper Energy	no HQ or staff of its own, run by its parent
+Plains GP Holdings	holding unit of Plains All American
+Frontline	tanker shipping, out of scope
+COSCO Shipping Energy	tanker shipping, out of scope
+Albemarle	lithium mining and chemicals, out of scope
+Ganfeng Lithium	lithium mining and chemicals, out of scope
+Crusoe	held in the AI dataset
+GD Power	held: no HQ statement, GLEIF LAPSED
+Datang International Power	held: no HQ statement, GLEIF LAPSED
+Zhejiang Zheneng Electric Power	held: no HQ statement, GLEIF LAPSED
+Sichuan Chuantou Energy	held: no HQ statement, GLEIF LAPSED
+ENN Natural Gas	held: no HQ statement, GLEIF LAPSED
+TBEA	held: no HQ statement, GLEIF LAPSED
+Zhongtian Technology	held: no HQ statement, GLEIF LAPSED

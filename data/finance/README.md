@@ -1,14 +1,14 @@
 # Finance dataset
 
-**254 companies · 1,283 offices · 220 cities · 66 countries** (3 research rounds, 2026-12-31 to 2027-01-01)
+**281 companies · 1,601 offices · 246 cities · 68 countries** (4 research rounds, 2026-12-31 to 2027-01-01)
 
 | Category | Companies |
 |---|---|
-| Universal and commercial banks | 129 |
-| Private equity, credit and venture | 33 |
-| Asset and wealth managers | 25 |
+| Universal and commercial banks | 165 |
+| Private equity, credit and venture | 37 |
+| Asset and wealth managers | 45 |
 | Exchanges and market infrastructure | 13 |
-| Investment banks and brokers | 12 |
+| Investment banks and brokers | 17 |
 | Discretionary hedge funds | 4 |
 
 HQ countries: United States 81, China 16, United Kingdom 9, Japan 9, France 7, Canada 7, Germany 5, India 5, others 77.
@@ -52,3 +52,7 @@ Two agents. 22 more banks, all above USD 5bn in market value at the 2026-12-31 c
 ## Round 3 (2027-01-01, wave 67)
 
 One agent. Sumitomo Mitsui Trust Group and Banca Generali, plus 62 offices from the firms' own location pages: Edmond de Rothschild +15, Crédit Agricole +15 (its corporate and investment bank), Bank of China +15 and Agricultural Bank of China +14 (overseas branches), Handelsbanken +2 and Baillie Gifford +1. Held: E Fund (undated AUM), KGI Financial (insurer scope), Lion Finance Group (London holding office) and FinecoBank (scope). Banca Mediolanum and Mirae Asset refused us; Banco Sabadell, Saudi Awwal Bank and Riyad Bank bar us in robots.txt.
+
+## Round 4 (2027-01-01, wave 69)
+
+One agent. 27 more firms: American Express, Synchrony, CITIC Securities, Huatai, Guotai Haitong, CSC Financial, China Galaxy, Barclays, Lloyds, SEB, Bank of Ireland, BAWAG, Banco do Brasil, Bank of Shanghai, Bank of Changsha, Indian Bank, IDBI Bank, Indian Overseas Bank, Federated Hermes, Victory Capital, Dodge & Cox, Amova, APG, Fiera Capital, Barings, Bosera and Conning. Barclays, Lloyds and SEB, held in round 1, now have a current GLEIF headquarters address. 210 offices for 20 firms we held: Amundi, Apollo, ABN AMRO, DBS and ESR +15 each, OCBC and LSEG +14, PJT Partners and NatWest +13. Held: Edward Jones, DekaBank and Zürcher Kantonalbank (no exact headcount), Guggenheim, CVC, Vista, PAG and Silver Lake (no HQ statement), and Golub. Left for a person: ESR (Hong Kong or Singapore) and SIX's head office address.

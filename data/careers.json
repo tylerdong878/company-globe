@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15",
+ "checked": "2026-12-30",
  "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever or Ashby) or Kadoa's open quant jobs dataset (MIT licence), whichever lists more.",
  "firms": {
   "323-trading": {
@@ -67,14 +67,15 @@
   "acadian-asset-management": {
    "careers": "https://www.acadian-asset.com/careers",
    "students": null,
-   "jobs": 6,
+   "jobs": 9,
    "early": 1,
    "via": "greenhouse",
    "cities": {
-    "Boston": 5,
-    "Sydney": 1
+    "Boston": 6,
+    "Singapore": 1,
+    "Sydney": 1,
+    "London": 1
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-09",
     "2027": "2026-10"
@@ -109,17 +110,14 @@
    "careers": "https://akunacapital.com/work-with-us/",
    "students": "https://akunacapital.com/work-with-us/internships/",
    "jobs": 31,
-   "early": 5,
+   "early": 1,
    "via": "greenhouse",
    "cities": {
     "Chicago": 21,
+    "Singapore": 4,
     "Sydney": 3,
-    "Shanghai": 3,
-    "Singapore": 2,
-    "Virtual": 1,
-    "Remote": 1
+    "Shanghai": 3
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-07",
     "2027": "2026-07"
@@ -209,14 +207,9 @@
   "amber-group": {
    "careers": "https://www.ambergroup.io/careers",
    "students": null,
-   "jobs": 3,
-   "early": 1,
-   "via": "lever",
-   "cities": {
-    "Hong Kong": 2,
-    "Singapore": 1
-   },
-   "checked": "2026-11-30"
+   "jobs": null,
+   "early": null,
+   "via": null
   },
   "ampersan": {
    "careers": "https://www.ampersan.com/careers",
@@ -231,12 +224,7 @@
    "students": null,
    "jobs": 5,
    "early": 1,
-   "via": "lever",
-   "cities": {
-    "New York": 3,
-    "London": 2
-   },
-   "checked": "2026-11-30"
+   "via": "kadoa"
   },
   "apt-portfolio": {
    "careers": "https://www.aptportfolio.com/career/index.html",
@@ -244,22 +232,20 @@
    "jobs": null,
    "early": null,
    "via": null,
-   "checked": "2026-12-14",
    "interview": "'our interviews are strategically personalized on the basis of application forms and the initial understanding of the candidate derived from his/her CV and cover letter.' The page also mentions an onsite interview.",
    "interviewUrl": "https://www.aptportfolio.com/career/index.html"
   },
   "aqr-capital-management": {
    "careers": "https://www.aqr.com/Our-Firm/Careers",
    "students": "https://www.aqr.com/Our-Firm/Greenwich-Internships",
-   "jobs": 44,
-   "early": 3,
+   "jobs": 42,
+   "early": 1,
    "via": "greenhouse",
    "cities": {
-    "Greenwich": 32,
+    "Greenwich": 30,
     "Bengaluru": 9,
     "London": 3
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-06",
     "2027": "2026-05"
@@ -273,13 +259,7 @@
    "students": null,
    "jobs": 12,
    "early": 3,
-   "via": "greenhouse",
-   "cities": {
-    "Chicago": 11,
-    "New York": 4,
-    "London": 2
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "opens": {
     "2026": "2025-05",
     "2027": "2026-04"
@@ -325,7 +305,8 @@
    "cities": {
     "London": 7,
     "China": 1
-   }
+   },
+   "checked": "2026-12-15"
   },
   "astratinvest": {
    "careers": "https://career.astratinvest.com/careers",
@@ -338,16 +319,15 @@
   "atto-trading": {
    "careers": "https://atto-trading.com/join-us",
    "students": null,
-   "jobs": 6,
+   "jobs": 5,
    "early": null,
    "via": "greenhouse",
    "cities": {
-    "New York": 4,
+    "New York": 3,
     "Miami": 1,
     "Kyiv": 1,
     "Lisboa": 1
-   },
-   "checked": "2026-12-14"
+   }
   },
   "auros": {
    "careers": "https://www.auros.global/careers",
@@ -356,14 +336,12 @@
    "early": null,
    "via": "greenhouse",
    "cities": {
-    "Hong Kong": 2,
+    "Hong Kong": 1,
     "New York": 1,
-    "UK": 1,
-    "Europe": 1,
-    "Singapore": 1,
-    "Asia": 1
-   },
-   "checked": "2026-11-30"
+    "Remote - UK or Europe": 1,
+    "Hong Kong or Singapore": 1,
+    "Remote - Asia": 1
+   }
   },
   "auspice-capital-advisors": {
    "careers": "https://www.auspicecapital.com/careers",
@@ -449,12 +427,7 @@
    "students": "https://www.belvederetrading.com/new-graduates-campus-recruiting",
    "jobs": 10,
    "early": 4,
-   "via": "lever",
-   "cities": {
-    "Chicago": 10,
-    "New York": 1
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "opens": {
     "2026": "2025-08",
     "2027": "2026-08"
@@ -494,13 +467,12 @@
   "blackedge-capital": {
    "careers": "https://job-boards.greenhouse.io/blackedgecapital",
    "students": null,
-   "jobs": 2,
+   "jobs": 1,
    "early": null,
    "via": "greenhouse",
    "cities": {
-    "Chicago": 2
+    "Chicago": 1
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-08"
    },
@@ -527,14 +499,13 @@
   "blocktech": {
    "careers": "https://www.block-tech.io/careers",
    "students": null,
-   "jobs": 16,
-   "early": 3,
+   "jobs": 15,
+   "early": 2,
    "via": "ashby",
    "cities": {
-    "Amsterdam": 10,
+    "Amsterdam": 9,
     "Singapore": 6
-   },
-   "checked": "2026-11-30"
+   }
   },
   "bluefin-companies": {
    "careers": "https://www.bfcm.com/careers/",
@@ -555,14 +526,13 @@
   "boerboel-trading": {
    "careers": "https://www.boerboeltrading.com/jobs.html",
    "students": null,
-   "jobs": 3,
+   "jobs": 2,
    "early": null,
    "via": "greenhouse",
    "cities": {
-    "New York": 2,
+    "New York": 1,
     "London": 1
-   },
-   "checked": "2026-12-14"
+   }
   },
   "boke-private-fund": {
    "careers": "https://www.bokefunds.com/join-us",
@@ -599,16 +569,15 @@
   "bridgewater-associates": {
    "careers": "https://www.bridgewater.com/careers",
    "students": null,
-   "jobs": 15,
-   "early": 1,
+   "jobs": 16,
+   "early": 2,
    "via": "greenhouse",
    "cities": {
-    "Westport": 8,
-    "New York": 5,
+    "Westport": 10,
+    "New York City": 4,
     "New York City & Westport": 1,
     "Singapore": 1
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-04"
    },
@@ -659,15 +628,14 @@
   "caladan": {
    "careers": "https://caladan.xyz/careers",
    "students": null,
-   "jobs": 6,
+   "jobs": 7,
    "early": null,
    "via": "greenhouse",
    "cities": {
-    "Singapore": 4,
+    "Singapore": 5,
     "Kraków": 1,
     "New York": 1
-   },
-   "checked": "2026-11-30"
+   }
   },
   "campbell-company": {
    "careers": "https://www.campbell.com/careers/",
@@ -698,12 +666,7 @@
    "students": null,
    "jobs": 13,
    "early": 7,
-   "via": "greenhouse",
-   "cities": {
-    "London": 10,
-    "New York": 3
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "opens": {
     "2027": "2026-09"
    }
@@ -889,14 +852,13 @@
   "connor-clark-lunn-investment-management": {
    "careers": "https://cclinvest.cclgroup.com/careers/",
    "students": null,
-   "jobs": 6,
-   "early": null,
+   "jobs": 7,
+   "early": 2,
    "via": "greenhouse",
    "cities": {
-    "Vancouver": 4,
+    "Vancouver": 5,
     "Toronto": 2
    },
-   "checked": "2026-11-30",
    "newgrad": "2026-08"
   },
   "constella-capital": {
@@ -926,14 +888,9 @@
   "crabel-capital-management": {
    "careers": "https://crabel.com/careers/",
    "students": null,
-   "jobs": 1,
+   "jobs": null,
    "early": null,
-   "via": "greenhouse",
-   "cities": {
-    "Milwaukee": 1,
-    "Los Angeles": 1
-   },
-   "checked": "2026-11-30"
+   "via": null
   },
   "criterion-arbitrage-trading": {
    "careers": "https://www.criterion-trading.nl/join.html",
@@ -954,20 +911,19 @@
   "cubist-systematic-strategies": {
    "careers": "https://careers.point72.com/",
    "students": null,
-   "jobs": 27,
-   "early": 1,
+   "jobs": 31,
+   "early": 3,
    "via": "greenhouse",
    "cities": {
     "New York": 12,
-    "Singapore": 5,
+    "Singapore": 7,
     "Dubai": 3,
     "Chicago": 2,
+    "Hong Kong": 2,
     "Taiwan": 2,
-    "Hong Kong": 1,
-    "London": 1,
+    "London": 2,
     "Bengaluru": 1
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-05"
    },
@@ -1041,7 +997,6 @@
    "cities": {
     "US - Remote": 4
    },
-   "checked": "2026-11-30",
    "newgrad": "2026-08"
   },
   "derivatives-asset-management-yansheng": {
@@ -1141,20 +1096,19 @@
   "dv-trading": {
    "careers": "https://dvtrading.co/join-dv/",
    "students": null,
-   "jobs": 70,
-   "early": 21,
+   "jobs": 57,
+   "early": 18,
    "via": "greenhouse",
    "cities": {
-    "New York": 19,
-    "London": 17,
-    "Chicago": 16,
+    "New York": 14,
     "Hong Kong": 12,
-    "Singapore": 5,
+    "London": 12,
+    "Chicago": 10,
+    "Singapore": 6,
     "Remote": 4,
-    "Dubai": 3,
+    "Dubai": 2,
     "Toronto": 1
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-08",
     "2027": "2026-08"
@@ -1172,13 +1126,13 @@
   "dymon-asia-capital": {
    "careers": "https://www.dymonasia.com/join-us/",
    "students": null,
-   "jobs": 22,
+   "jobs": 23,
    "early": 9,
    "via": "greenhouse",
    "cities": {
-    "Singapore": 17,
-    "Bangalore": 3,
-    "Hong Kong": 2
+    "Singapore": 19,
+    "Hong Kong": 2,
+    "Bangalore": 2
    },
    "opens": {
     "2027": "2026-11"
@@ -1203,17 +1157,16 @@
   "eclipse-trading": {
    "careers": "https://www.eclipsetrading.com/careers",
    "students": null,
-   "jobs": 16,
+   "jobs": 17,
    "early": 3,
    "via": "greenhouse",
    "cities": {
-    "Hong Kong": 9,
+    "Hong Kong": 10,
     "Hong Kong/ Shanghai/ Sydney": 2,
     "Shanghai": 2,
     "Chicago": 2,
     "Hong Kong/ Sydney": 1
-   },
-   "checked": "2026-11-30"
+   }
   },
   "edgehog-trading": {
    "careers": null,
@@ -1231,8 +1184,7 @@
    "via": "greenhouse",
    "cities": {
     "Princeton": 4
-   },
-   "checked": "2026-11-30"
+   }
   },
   "elequin-capital": {
    "careers": "https://www.elequincapital.com/join",
@@ -1271,14 +1223,7 @@
    "students": null,
    "jobs": 9,
    "early": 2,
-   "via": "greenhouse",
-   "cities": {
-    "London": 3,
-    "New York": 2,
-    "Singapore": 2,
-    "Hong Kong": 2
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "opens": {
     "2026": "2025-08"
    }
@@ -1297,22 +1242,20 @@
   "epoch-capital": {
    "careers": "https://epoch.capital/careers/",
    "students": null,
-   "jobs": 1,
+   "jobs": null,
    "early": null,
-   "via": "greenhouse",
-   "checked": "2026-12-14"
+   "via": null
   },
   "eqvilent": {
    "careers": "https://www.eqvilent.com/careers",
    "students": null,
-   "jobs": 26,
+   "jobs": 24,
    "early": null,
    "via": "greenhouse",
    "cities": {
-    "Remote": 25,
+    "Remote": 23,
     "Malta": 1
-   },
-   "checked": "2026-11-30"
+   }
   },
   "eschaton-trading": {
    "careers": "https://www.eschatontrading.com/careers",
@@ -1362,8 +1305,7 @@
    "via": "greenhouse",
    "cities": {
     "Bellevue": 3
-   },
-   "checked": "2026-12-14"
+   }
   },
   "evolution-asset-management": {
    "careers": null,
@@ -1383,15 +1325,9 @@
   "exoduspoint-capital-management": {
    "careers": "https://job-boards.greenhouse.io/exoduspoint",
    "students": null,
-   "jobs": 5,
+   "jobs": 4,
    "early": 3,
-   "via": "greenhouse",
-   "cities": {
-    "Anywhere": 2,
-    "Hong Kong": 2,
-    "Wynnewood": 1
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "opens": {
     "2026": "2026-02"
    }
@@ -1407,15 +1343,15 @@
   "falconx": {
    "careers": "https://www.falconx.io/work-with-us",
    "students": null,
-   "jobs": 14,
+   "jobs": 16,
    "early": null,
    "via": "greenhouse",
    "cities": {
-    "New York": 10,
-    "Bengaluru": 3,
-    "Malta": 1
-   },
-   "checked": "2026-11-30"
+    "New York City": 8,
+    "Bangalore": 6,
+    "Malta": 1,
+    "European Union": 1
+   }
   },
   "fasanara-digital": {
    "careers": "https://www.fasanara.com/careers",
@@ -1445,7 +1381,8 @@
    "via": "comeet",
    "cities": {
     "Ramat Hasharon": 6
-   }
+   },
+   "checked": "2026-12-15"
   },
   "finovesta": {
    "careers": "https://finovesta.de/careers_archive/wertpapierhaendler-m-w-d/",
@@ -1475,14 +1412,13 @@
    "careers": "https://fiverings.com/careers/",
    "students": "https://fiverings.com/campus-recruiting/",
    "jobs": 22,
-   "early": 14,
+   "early": 11,
    "via": "greenhouse",
    "cities": {
-    "New York": 15,
-    "London": 5,
+    "New York": 16,
+    "London": 4,
     "Amsterdam": 2
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-07",
     "2027": "2026-07"
@@ -1503,7 +1439,6 @@
    "jobs": 46,
    "early": 6,
    "via": "kadoa",
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-08",
     "2027": "2026-07"
@@ -1515,18 +1450,14 @@
   "flowdesk": {
    "careers": "https://www.flowdesk.co/careers",
    "students": null,
-   "jobs": 10,
-   "early": 1,
+   "jobs": 8,
+   "early": null,
    "via": "greenhouse",
    "cities": {
-    "London": 2,
-    "Singapore": 2,
-    "New York": 2,
-    "Dubai": 2,
-    "Paris": 1,
+    "London": 4,
+    "Singapore": 3,
     "Hong Kong": 1
-   },
-   "checked": "2026-11-30"
+   }
   },
   "fort": {
    "careers": "https://www.fortlp.com/careers",
@@ -1585,20 +1516,19 @@
   "galaxy": {
    "careers": "https://www.galaxy.com/careers",
    "students": "https://www.galaxy.com/digital-assets-academy-about",
-   "jobs": 51,
-   "early": 9,
+   "jobs": 57,
+   "early": 7,
    "via": "greenhouse",
    "cities": {
-    "New York": 15,
-    "India": 14,
-    "Dallas": 6,
-    "Afton": 5,
-    "London": 4,
+    "New York": 13,
+    "India": 13,
+    "Afton": 11,
+    "Dallas": 9,
+    "London": 5,
     "Hong Kong": 3,
-    "Remote": 1,
-    "Bahamas": 1
+    "Lubbock": 1,
+    "Waco": 1
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-11"
    }
@@ -1616,16 +1546,7 @@
    "students": null,
    "jobs": 8,
    "early": 3,
-   "via": "greenhouse",
-   "cities": {
-    "Wayzata": 5,
-    "Wayzata (WYZ": 2,
-    "Scottsdale": 1,
-    "Geneva": 1,
-    "GVA - Non-Investment": 1,
-    "New York": 1
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "opens": {
     "2026": "2025-10",
     "2027": "2026-08"
@@ -1634,15 +1555,14 @@
   "gelber-group": {
    "careers": "https://www.gelbergroup.com/careers/",
    "students": null,
-   "jobs": 13,
+   "jobs": 14,
    "early": 1,
    "via": "greenhouse",
    "cities": {
-    "Chicago": 7,
+    "Chicago": 8,
     "White Plains": 4,
     "Amsterdam": 2
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-08",
     "2027": "2026-09"
@@ -1652,14 +1572,8 @@
    "careers": "https://www.genevatrading.com/career-in-trading/",
    "students": "https://www.genevatrading.com/trading-internship/",
    "jobs": 12,
-   "early": 4,
-   "via": "greenhouse",
-   "cities": {
-    "Chicago Office": 8,
-    "Dublin Ireland Office": 3,
-    "London": 1
-   },
-   "checked": "2026-11-30",
+   "early": null,
+   "via": "kadoa",
    "opens": {
     "2026": "2025-06",
     "2027": "2026-09"
@@ -1676,13 +1590,12 @@
   "geode-capital-management": {
    "careers": "https://www.geodecapital.com/careers",
    "students": null,
-   "jobs": 9,
+   "jobs": 10,
    "early": null,
    "via": "ashby",
    "cities": {
-    "Boston": 9
-   },
-   "checked": "2026-12-14"
+    "Boston": 10
+   }
   },
   "gladius-capital-management": {
    "careers": "https://www.gladiusgroup.com/careers",
@@ -1695,13 +1608,12 @@
   "gmo": {
    "careers": "https://www.gmo.com/americas/careers/",
    "students": null,
-   "jobs": 7,
+   "jobs": 5,
    "early": null,
    "via": "lever",
    "cities": {
-    "Boston": 7
+    "Boston": 5
    },
-   "checked": "2026-11-30",
    "newgrad": "2026-08"
   },
   "goku-technology": {
@@ -1717,14 +1629,7 @@
    "students": null,
    "jobs": 13,
    "early": 2,
-   "via": "greenhouse",
-   "cities": {
-    "Norwalk": 8,
-    "London": 5,
-    "New York": 4,
-    "West Palm Beach": 3
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "newgrad": "2026-10",
    "interview": "'Intern candidates participate in a rigorous interview process that typically involves discussions with various department heads and/or senior members of each team.'",
    "interviewUrl": "https://www.grahamcapital.com/careers/"
@@ -1742,29 +1647,23 @@
    "students": null,
    "jobs": 6,
    "early": null,
-   "via": "greenhouse",
-   "cities": {
-    "Singapore": 5,
-    "Vietnam": 1
-   },
-   "checked": "2026-11-30"
+   "via": "kadoa"
   },
   "graviton-research-capital": {
    "careers": "https://www.gravitontrading.com/careers.html",
    "students": null,
-   "jobs": 20,
+   "jobs": 16,
    "early": 3,
    "via": "greenhouse",
    "cities": {
-    "Gurugram": 10,
     "Singapore": 8,
+    "Gurugram": 6,
     "Amsterdam": 2,
     "London": 2,
     "Noida": 1,
     "New York": 1,
-    "Graviton Research Capital Pte. Ltd": 1
+    "Graviton Research Capital (Singapore) Pte. Ltd": 1
    },
-   "checked": "2026-11-30",
    "opens": {
     "2027": "2026-10"
    },
@@ -1811,12 +1710,7 @@
    "students": null,
    "jobs": 11,
    "early": 5,
-   "via": "greenhouse",
-   "cities": {
-    "London": 10,
-    "Virtual": 1
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "opens": {
     "2026": "2025-09"
    },
@@ -1880,16 +1774,15 @@
    "careers": "https://www.headlandstech.com/careers/",
    "students": null,
    "jobs": 8,
-   "early": 2,
+   "early": 3,
    "via": "greenhouse",
    "cities": {
+    "Chicago": 8,
     "Amsterdam": 7,
-    "Chicago": 7,
     "London": 6,
     "New York": 6,
-    "Singapore": 2
+    "Singapore": 1
    },
-   "checked": "2026-11-30",
    "newgrad": "2026-07"
   },
   "hengru-asset-management": {
@@ -1961,18 +1854,7 @@
    "students": null,
    "jobs": 86,
    "early": 13,
-   "via": "greenhouse",
-   "cities": {
-    "New York": 63,
-    "London": 31,
-    "Singapore": 22,
-    "Chicago": 18,
-    "Austin": 14,
-    "Boulder": 5,
-    "Dublin": 4,
-    "Mumbai": 2
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "opens": {
     "2026": "2025-07",
     "2027": "2026-07"
@@ -2009,7 +1891,6 @@
    "jobs": 161,
    "early": 37,
    "via": "kadoa",
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-07",
     "2027": "2026-07"
@@ -2031,7 +1912,8 @@
    "students": null,
    "jobs": 11,
    "early": null,
-   "via": "own_page"
+   "via": "own_page",
+   "checked": "2026-12-15"
   },
   "infinitequant": {
    "careers": null,
@@ -2301,13 +2183,12 @@
   "jump-crypto": {
    "careers": "https://jumpcrypto.com/careers",
    "students": null,
-   "jobs": 2,
-   "early": 2,
+   "jobs": 1,
+   "early": 1,
    "via": "greenhouse",
    "cities": {
-    "London": 2
-   },
-   "checked": "2026-11-30"
+    "London": 1
+   }
   },
   "jump-trading": {
    "careers": "https://www.jumptrading.com/careers",
@@ -2357,20 +2238,19 @@
   "keyrock": {
    "careers": "https://keyrock.com/careers/",
    "students": null,
-   "jobs": 11,
-   "early": 6,
+   "jobs": 12,
+   "early": 8,
    "via": "ashby",
    "cities": {
-    "Brussels": 10,
     "London": 10,
-    "Geneva": 5,
-    "Zurich": 5,
-    "Zug": 4,
-    "Amsterdam": 4,
-    "Madrid": 4,
-    "Berlin": 4
+    "London OR Brussels": 9,
+    "Brussels": 8,
+    "Geneva": 3,
+    "Zurich": 3,
+    "Barcelona": 2,
+    "Zug": 2,
+    "Amsterdam": 2
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2026-02"
    }
@@ -2415,8 +2295,7 @@
    "via": "greenhouse",
    "cities": {
     "Sydney": 3
-   },
-   "checked": "2026-12-14"
+   }
   },
   "linden-shore": {
    "careers": "https://www.lindenshore.com/careers-new-1",
@@ -2459,7 +2338,8 @@
    "cities": {
     "London": 2,
     "New York": 2
-   }
+   },
+   "checked": "2026-12-15"
   },
   "long-life-quant-jiuqi-lianghe": {
    "careers": "http://www.liangheinvest.com/stationWebsite/w/h?mt=1&mc=55265386&cc=8224212",
@@ -2503,16 +2383,16 @@
   "ma-capital": {
    "careers": "https://ma-capital.com/career-with-us/",
    "students": null,
-   "jobs": 9,
+   "jobs": 13,
    "early": null,
    "via": "greenhouse",
    "cities": {
-    "New York": 4,
+    "New York": 5,
+    "Chicago": 3,
     "Dubai": 2,
-    "Chicago": 2,
-    "London": 1
-   },
-   "checked": "2026-12-14"
+    "London": 2,
+    "Sofia": 1
+   }
   },
   "machina-capital": {
    "careers": "https://www.machinacap.com/vacancies/",
@@ -2530,21 +2410,18 @@
    "via": "greenhouse",
    "cities": {
     "Evanston": 4
-   },
-   "checked": "2026-11-30"
+   }
   },
   "mako-group": {
    "careers": "https://www.mako.com/early-careers",
    "students": "https://www.mako.com/early-careers",
-   "jobs": 3,
-   "early": 2,
+   "jobs": 2,
+   "early": 1,
    "via": "greenhouse",
    "cities": {
     "London": 1,
-    "Sydney": 1,
     "Singapore": 1
    },
-   "checked": "2026-12-14",
    "programs": [
     {
      "name": "Summer internship",
@@ -2694,17 +2571,16 @@
   "maven-securities": {
    "careers": "https://www.mavensecurities.com/jobs/",
    "students": null,
-   "jobs": 31,
-   "early": 4,
+   "jobs": 35,
+   "early": 5,
    "via": "greenhouse",
    "cities": {
-    "London": 13,
+    "London": 16,
     "Chicago": 9,
-    "Amsterdam": 4,
+    "Amsterdam": 5,
     "Hong Kong": 3,
     "Monaco": 2
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-09",
     "2027": "2026-07"
@@ -2716,14 +2592,13 @@
   "maverick-derivatives": {
    "careers": "https://www.maverickderivatives.com/careers.html",
    "students": null,
-   "jobs": 2,
+   "jobs": 3,
    "early": null,
    "via": "greenhouse",
    "cities": {
-    "Singapore": 1,
-    "Amsterdam": 1
-   },
-   "checked": "2026-11-30"
+    "Amsterdam": 2,
+    "Singapore": 1
+   }
   },
   "mazi-asset-management": {
    "careers": "https://www.mazi-assetmanagement.co.za/careers",
@@ -2864,14 +2739,13 @@
   "nine-mile": {
    "careers": "https://www.nmftrading.com/careers",
    "students": null,
-   "jobs": 9,
+   "jobs": 8,
    "early": null,
    "via": "greenhouse",
    "cities": {
-    "Sydney": 8,
+    "Sydney": 7,
     "Amsterdam": 1
-   },
-   "checked": "2026-12-14"
+   }
   },
   "nitor-energy": {
    "careers": "https://nitorenergy.com/career",
@@ -2899,8 +2773,7 @@
     "Gurugram/Gandhinagar/Singapore": 1,
     "Singapore": 1,
     "Remote": 1
-   },
-   "checked": "2026-12-14"
+   }
   },
   "northpool": {
    "careers": "https://www.northpool.nl/vacancies",
@@ -2943,7 +2816,6 @@
    "jobs": 38,
    "early": 10,
    "via": "kadoa",
-   "checked": "2026-11-30",
    "opens": {
     "2027": "2026-07"
    },
@@ -3031,13 +2903,9 @@
   "paloma-partners": {
    "careers": "https://www.paloma.com/careers",
    "students": null,
-   "jobs": 1,
+   "jobs": null,
    "early": null,
-   "via": "greenhouse",
-   "cities": {
-    "Flexible": 1
-   },
-   "checked": "2026-11-30"
+   "via": null
   },
   "panagora-asset-management": {
    "careers": "https://www.panagora.com/careers-panagora-asset-management/",
@@ -3085,14 +2953,13 @@
   "pdt-partners": {
    "careers": "https://pdtpartners.com/careers",
    "students": null,
-   "jobs": 15,
+   "jobs": 16,
    "early": 3,
    "via": "greenhouse",
    "cities": {
-    "New York": 14,
+    "New York": 15,
     "London": 1
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-08",
     "2027": "2026-07"
@@ -3144,14 +3011,13 @@
   "pinely": {
    "careers": "https://pinely.com/careers",
    "students": "https://pinely.com/internship",
-   "jobs": 16,
+   "jobs": 14,
    "early": 3,
    "via": "ashby",
    "cities": {
-    "Amsterdam": 15,
+    "Amsterdam": 13,
     "Singapore": 1
-   },
-   "checked": "2026-12-14"
+   }
   },
   "pingfanghe-investment": {
    "careers": "https://www.alpha2fund.com/joinus.html",
@@ -3199,7 +3065,6 @@
    "jobs": 203,
    "early": 21,
    "via": "kadoa",
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-03",
     "2027": "2026-03"
@@ -3406,12 +3271,7 @@
    "students": null,
    "jobs": 4,
    "early": 3,
-   "via": "greenhouse",
-   "cities": {
-    "Hong Kong": 3,
-    "London": 1
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "opens": {
     "2026": "2025-10",
     "2027": "2026-08"
@@ -3466,15 +3326,15 @@
   "quantiq": {
    "careers": "https://www.quantiqpartners.com/careers",
    "students": null,
-   "jobs": 11,
-   "early": 3,
+   "jobs": 10,
+   "early": 2,
    "via": "greenhouse",
    "cities": {
-    "Austin": 7,
+    "Austin": 5,
     "Chicago": 2,
-    "Gurugram": 2
+    "Gurugram": 2,
+    "Austin TX": 1
    },
-   "checked": "2026-12-14",
    "opens": {
     "2027": "2026-06"
    },
@@ -3499,13 +3359,9 @@
   "quantlane": {
    "careers": "https://www.quantlane.com/career",
    "students": null,
-   "jobs": 2,
+   "jobs": null,
    "early": null,
-   "via": "lever",
-   "cities": {
-    "Prague": 2
-   },
-   "checked": "2026-11-30"
+   "via": null
   },
   "quantpi-investment": {
    "careers": null,
@@ -3519,18 +3375,7 @@
    "students": null,
    "jobs": 208,
    "early": 14,
-   "via": "greenhouse",
-   "cities": {
-    "London": 80,
-    "Hong Kong": 54,
-    "Paris": 21,
-    "New York": 12,
-    "Sydney": 10,
-    "Mumbai": 5,
-    "Amsterdam": 5,
-    "Chicago": 4
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "opens": {
     "2027": "2026-09"
    },
@@ -3600,7 +3445,8 @@
    "students": null,
    "jobs": 6,
    "early": null,
-   "via": "peoplehr"
+   "via": "peoplehr",
+   "checked": "2026-12-15"
   },
   "renaissance-technologies": {
    "careers": "https://www.rentec.com/Careers.action?jobs=true",
@@ -3621,15 +3467,15 @@
   "rock-bund-capital": {
    "careers": "https://job-boards.greenhouse.io/rockbund",
    "students": null,
-   "jobs": 9,
+   "jobs": 15,
    "early": 1,
    "via": "greenhouse",
    "cities": {
-    "Shanghai": 7,
-    "Singapore": 1,
-    "Hong Kong": 1
-   },
-   "checked": "2026-11-30"
+    "Shanghai": 8,
+    "Hong Kong": 4,
+    "Shenzhen": 2,
+    "Singapore": 1
+   }
   },
   "rokos-capital-management": {
    "careers": "https://www.rokoscapital.com/careers",
@@ -3677,7 +3523,6 @@
    "jobs": 67,
    "early": 15,
    "via": "kadoa",
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-09",
     "2027": "2026-09"
@@ -3717,8 +3562,7 @@
     "London": 2,
     "Global": 1,
     "Open to location": 1
-   },
-   "checked": "2026-11-30"
+   }
   },
   "seven-points-capital": {
    "careers": "https://sevenpointscapital.pinpointhq.com/",
@@ -3731,13 +3575,12 @@
   "seven-research": {
    "careers": "https://www.sevenresearch.com/careers",
    "students": null,
-   "jobs": 16,
-   "early": 8,
+   "jobs": 14,
+   "early": 6,
    "via": "greenhouse",
    "cities": {
-    "New York": 16
+    "New York": 14
    },
-   "checked": "2026-12-14",
    "opens": {
     "2027": "2026-07"
    }
@@ -3790,8 +3633,7 @@
    "via": "greenhouse",
    "cities": {
     "Chicago": 5
-   },
-   "checked": "2026-12-14"
+   }
   },
   "sky-quant": {
    "careers": "https://sky-quant.eu/careers/",
@@ -3826,8 +3668,7 @@
    "cities": {
     "Onsite": 1,
     "Remote": 1
-   },
-   "checked": "2026-11-30"
+   }
   },
   "spartak-trading": {
    "careers": "https://www.spartaktrading.com/job-board/all-positions",
@@ -3850,18 +3691,7 @@
    "students": null,
    "jobs": 88,
    "early": 9,
-   "via": "greenhouse",
-   "cities": {
-    "London": 40,
-    "Montreal": 15,
-    "Singapore": 8,
-    "New York": 7,
-    "Bengaluru": 7,
-    "Houston": 4,
-    "Geneva": 3,
-    "Warsaw": 1
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "opens": {
     "2026": "2025-07",
     "2027": "2026-05"
@@ -3888,12 +3718,7 @@
    "students": null,
    "jobs": 29,
    "early": 2,
-   "via": "greenhouse",
-   "cities": {
-    "Radnor": 20,
-    "Jersey City": 9
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "opens": {
     "2026": "2025-07",
     "2027": "2026-08"
@@ -3980,14 +3805,9 @@
   "tanius-technology": {
    "careers": "https://www.tanius.com/jobs",
    "students": null,
-   "jobs": 8,
+   "jobs": null,
    "early": null,
-   "via": "greenhouse",
-   "cities": {
-    "Alamo": 7,
-    "New York": 1
-   },
-   "checked": "2026-12-14"
+   "via": null
   },
   "techsharpe-quant-tiansuan": {
    "careers": null,
@@ -4001,13 +3821,7 @@
    "students": "https://www.teza.com/internship27/",
    "jobs": 8,
    "early": null,
-   "via": "ashby",
-   "cities": {
-    "Austin": 6,
-    "London": 5,
-    "Yerevan": 5
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "newgrad": "2026-07"
   },
   "tgs-management": {
@@ -4015,8 +3829,7 @@
    "students": null,
    "jobs": null,
    "early": null,
-   "via": null,
-   "checked": "2026-11-30"
+   "via": null
   },
   "thn-capital": {
    "careers": "https://thncapital.com/careers",
@@ -4062,18 +3875,7 @@
    "students": "https://tower-research.com/internships/",
    "jobs": 94,
    "early": 20,
-   "via": "greenhouse",
-   "cities": {
-    "New York": 32,
-    "Singapore": 16,
-    "Gurugram": 11,
-    "London": 11,
-    "Hong Kong": 10,
-    "Montreal": 7,
-    "Gift City": 2,
-    "Montréal": 2
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "opens": {
     "2026": "2025-06",
     "2027": "2026-07"
@@ -4115,7 +3917,6 @@
    "cities": {
     "Chicago": 17
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-06",
     "2027": "2026-06"
@@ -4205,12 +4006,12 @@
    "early": 1,
    "via": "greenhouse",
    "cities": {
-    "New York": 3,
     "All": 2,
+    "New York City": 2,
+    "NYC": 1,
     "Stamford": 1,
     "London": 1
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-09"
    }
@@ -4290,11 +4091,7 @@
    "students": null,
    "jobs": 5,
    "early": null,
-   "via": "lever",
-   "cities": {
-    "Chicago": 5
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "newgrad": "2026-07"
   },
   "vatic-labs": {
@@ -4302,12 +4099,7 @@
    "students": null,
    "jobs": 6,
    "early": null,
-   "via": "greenhouse",
-   "cities": {
-    "New York": 4,
-    "Abu Dhabi": 2
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "opens": {
     "2027": "2026-11"
    }
@@ -4361,19 +4153,18 @@
   "virtu-financial": {
    "careers": "https://www.virtu.com/careers/",
    "students": null,
-   "jobs": 41,
-   "early": 12,
+   "jobs": 40,
+   "early": 8,
    "via": "greenhouse",
    "cities": {
-    "Singapore": 13,
+    "Singapore": 14,
     "New York": 11,
-    "Austin": 8,
-    "Dublin": 7,
-    "London": 2,
+    "Dublin": 8,
+    "Austin": 6,
     "Remote": 1,
+    "Chicago": 1,
     "Hong Kong": 1
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-07",
     "2027": "2026-06"
@@ -4391,13 +4182,12 @@
   "vivcourt-trading": {
    "careers": "https://www.vivcourt.com/careers/",
    "students": "https://www.vivcourt.com/careers/trading-internship/",
-   "jobs": 4,
+   "jobs": 2,
    "early": null,
    "via": "greenhouse",
    "cities": {
-    "Sydney": 4
+    "Sydney": 2
    },
-   "checked": "2026-12-14",
    "interview": "Graduate Trader: an online technical test (sequences, probability, statistics), a behavioural phone screen, then two interview rounds (behavioural and technical) before an offer. Graduate SWE: three interview rounds, ending with a technical onsite. Internships are for penultimate-year students. Graduate roles need AU/NZ citizenship or Australian PR.",
    "interviewUrl": "https://www.vivcourt.com/careers/graduate-trader/"
   },
@@ -4406,14 +4196,7 @@
    "students": null,
    "jobs": 62,
    "early": 5,
-   "via": "ashby",
-   "cities": {
-    "Berkeley": 39,
-    "New York": 32,
-    "Remote": 32,
-    "London": 10
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "opens": {
     "2026": "2025-08",
     "2027": "2026-06"
@@ -4423,13 +4206,12 @@
   "voloridge-investment-management": {
    "careers": "https://www.voloridge.com/join-our-team",
    "students": null,
-   "jobs": 9,
-   "early": 4,
+   "jobs": 10,
+   "early": 3,
    "via": "greenhouse",
    "cities": {
-    "Jupiter": 9
+    "Jupiter": 10
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-05",
     "2027": "2026-07"
@@ -4484,7 +4266,6 @@
     "Boston": 2,
     "Hong Kong": 1
    },
-   "checked": "2026-11-30",
    "opens": {
     "2027": "2026-03"
    }
@@ -4500,19 +4281,15 @@
   "wincent": {
    "careers": "https://www.wincent.com/careers",
    "students": "https://www.wincent.com/careers/internships",
-   "jobs": 16,
-   "early": 1,
+   "jobs": 9,
+   "early": 2,
    "via": "ashby",
    "cities": {
-    "Bratislava": 6,
-    "Europe": 6,
-    "Prague": 2,
-    "Czechia": 1,
+    "Europe": 5,
+    "Bratislava": 2,
     "Slovakia": 1,
-    "Hong Kong": 1,
-    "Brno": 1
-   },
-   "checked": "2026-11-30"
+    "Prague": 1
+   }
   },
   "wintermute": {
    "careers": "https://www.wintermute.com/company/careers",
@@ -4583,7 +4360,6 @@
    "jobs": 79,
    "early": 2,
    "via": "kadoa",
-   "checked": "2026-11-30",
    "newgrad": "2026-08",
    "interview": "How we hire: 01 Apply online (resume, academic background and relevant experience); 02 Complete an assessment ('Depending on the role, you may be asked to complete a self-paced quantitative, technical or coding assessment'); 03 Meet the team ('Talk with recruiters, hiring managers and potential colleagues'); 04 Join and build.",
    "interviewUrl": "https://www.worldquant.com/careers/"
@@ -4633,12 +4409,7 @@
    "students": null,
    "jobs": 10,
    "early": 2,
-   "via": "greenhouse",
-   "cities": {
-    "London": 10,
-    "New York": 1
-   },
-   "checked": "2026-11-30",
+   "via": "kadoa",
    "opens": {
     "2026": "2025-08",
     "2027": "2026-08"
@@ -4682,15 +4453,15 @@
   "xtx-markets": {
    "careers": "https://www.xtxmarkets.com/careers",
    "students": null,
-   "jobs": 7,
+   "jobs": 9,
    "early": null,
    "via": "greenhouse",
    "cities": {
     "Singapore": 3,
     "London": 3,
+    "New York": 2,
     "Finland": 1
    },
-   "checked": "2026-11-30",
    "opens": {
     "2026": "2025-09"
    }

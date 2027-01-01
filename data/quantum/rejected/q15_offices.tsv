@@ -1,0 +1,9 @@
+name	reason
+Q-CTRL	Los Angeles office not added: Lever board q-ctrl has 11 hybrid postings in "Los Angeles" (fetched 2026-12-19), but we already hold Q-CTRL Santa Monica, CA, which is probably the same office; a human should decide whether to rename Santa Monica or add LA
+IonQ	no new offices: every 2+-posting city on the Greenhouse board (Oxford, College Park, Louisville CO, Bothell, Santa Clara, Geneva, Boston, Boulder, San Francisco) is already in data/quantum/quantum_offices.csv; Goteborg appears only in multi-city postings (with Toronto); both are already held
+Maybell Quantum	no new offices: Denver, Singapore and Helsinki are already held; Santa Fe and New York appear only in multi-city or single postings
+Atom Computing	no new offices: Boulder, Austin, Berkeley and Toronto are all already held
+Riverlane	no new offices: Cambridge UK, College Park, Delft and Boston are all already held
+Sygaldry Technologies	no new offices: Ann Arbor, San Francisco and Copenhagen are all already held
+Equal1	no new offices: Dublin and Timisoara are already held; "California" has no city
+Alice & Bob	no new offices: Paris and Aubervilliers are already held

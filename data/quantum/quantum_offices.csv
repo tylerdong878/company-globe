@@ -1,0 +1,270 @@
+firm_id,firm,category,website,city,region,country,country_code,address,lat,lng,precision,is_hq,confidence
+1qbit,1QBit,software,https://1qbit.com,Vancouver,BC,Canada,CA,"1285 West Pender Street, Unit 200, Vancouver, BC V6E 4B1",49.26083,-123.11389,city,True,low
+1qbit,1QBit,software,https://1qbit.com,Waterloo,Ontario,Canada,CA,,43.467,-80.517,city,False,low
+1qbit,1QBit,software,https://1qbit.com,Sherbrooke,QC,Canada,CA,,45.4,-71.9,city,False,low
+algorithmiq,Algorithmiq,software,https://www.algorithmiq.fi,Milan,,Italy,IT,"Via della Chiusa 15, 20123 Milano",45.4669,9.19,city,True,medium
+alice-bob,Alice & Bob,superconducting,https://alice-bob.com,Paris,,France,FR,,48.8567,2.3522,city,True,medium
+alice-bob,Alice & Bob,superconducting,https://alice-bob.com,Boston,MA,United States,US,,42.3603,-71.0578,city,False,medium
+alice-bob,Alice & Bob,superconducting,https://alice-bob.com,Aubervilliers,Île-de-France,France,FR,,48.9131,2.3831,city,False,medium
+aqarios,Aqarios,software,https://www.aqarios.com,Munich,Bavaria,Germany,DE,"Prinzregentenstraße 120, 81677 München",48.1375,11.575,city,True,high
+archer-materials,Archer Materials,photonic_spin,https://archerx.com.au,Sydney,NSW,Australia,AU,"Level 2, 477 Pitt Street, Haymarket NSW 2000",-33.86778,151.21,city,True,medium
+archer-materials,Archer Materials,photonic_spin,https://archerx.com.au,Adelaide,SA,Australia,AU,"Lot Fourteen, Frome Road, Adelaide SA 5000",-34.9275,138.6,city,False,medium
+arqit,Arqit,sensing_networking,https://arqitgroup.com,London,England,United Kingdom,GB,"3 Orchard Place, London SW1H 0BF",51.498734,-0.133025,address,True,high
+arqit,Arqit,sensing_networking,https://arqitgroup.com,Washington,DC,United States,US,,38.9047,-77.0164,city,False,high
+arqit,Arqit,sensing_networking,https://arqitgroup.com,Belfast,Northern Ireland,United Kingdom,GB,,54.5967,-5.93,city,False,high
+atom-computing,Atom Computing,atoms_ions,https://atom-computing.com,Berkeley,CA,United States,US,"1901 Fourth St. Suite 200, Berkeley, CA 94710",37.868849,-122.300241,address,True,high
+atom-computing,Atom Computing,atoms_ions,https://atom-computing.com,Boulder,CO,United States,US,,39.99333,-105.245,city,False,high
+atom-computing,Atom Computing,atoms_ions,https://atom-computing.com,Austin,TX,United States,US,,30.26722,-97.74306,city,False,high
+atom-computing,Atom Computing,atoms_ions,https://atom-computing.com,Toronto,Ontario,Canada,CA,,43.6525,-79.3817,city,False,high
+atom-computing,Atom Computing,atoms_ions,https://atom-computing.com,Copenhagen,Capital Region,Denmark,DK,,55.6761,12.5683,city,False,high
+aws-center-for-quantum-computing,AWS Center for Quantum Computing,superconducting,https://aws.amazon.com/braket/,Pasadena,CA,United States,US,,34.1475,-118.1439,city,True,medium
+bluefors,Bluefors,enabling_tech,https://bluefors.com,Helsinki,,Finland,FI,"Arinatie 10, 00370 Helsinki",60.1708,24.9375,city,True,high
+bluefors,Bluefors,enabling_tech,https://bluefors.com,Syracuse,NY,United States,US,"6682 Moore Rd., Syracuse, NY 13211",43.095337,-76.108227,address,False,high
+bluefors,Bluefors,enabling_tech,https://bluefors.com,Munich,,Germany,DE,,48.1375,11.575,city,False,high
+bluefors,Bluefors,enabling_tech,https://bluefors.com,Tokyo,,Japan,JP,,35.6897,139.6922,city,False,high
+bluefors,Bluefors,enabling_tech,https://bluefors.com,Brooklyn,NY,United States,US,,40.65,-73.95,city,False,high
+bluefors,Bluefors,enabling_tech,https://bluefors.com,Chicago,IL,United States,US,,41.8819,-87.6278,city,False,high
+bluefors,Bluefors,enabling_tech,https://bluefors.com,Delft,,Netherlands,NL,,52.0117,4.3592,city,False,high
+bosch-quantum-sensing,Bosch Quantum Sensing,sensing_networking,,Ludwigsburg,Baden-Württemberg,Germany,DE,,48.8975,9.1922,city,True,medium
+bose-quantum,Bose Quantum,photonic_spin,https://www.qboson.com,Beijing,Beijing,China,CN,"Building D, ICPIC Innovation Center, 2 Wanhong West Street, Chaoyang District, Beijing",39.90667,116.3975,city,True,medium
+bose-quantum,Bose Quantum,photonic_spin,https://www.qboson.com,Shenzhen,Guangdong,China,CN,Photonic quantum computer factory,22.54667,114.05444,city,False,medium
+btq-technologies,BTQ Technologies,software,https://www.btq.com,Vancouver,BC,Canada,CA,"Suite 2500, 700 West Georgia Street, Vancouver, BC V7Y 1B3",49.26083,-123.11389,city,True,medium
+btq-technologies,BTQ Technologies,software,https://www.btq.com,New York,NY,United States,US,"36-38 W 20th St, Floor 10 South Suite, New York, NY 10011",40.740112,-73.992141,address,False,medium
+btq-technologies,BTQ Technologies,software,https://www.btq.com,Portland,OR,United States,US,"811 SW 6th Ave Suite 850, Portland, OR 97204",45.51831,-122.679092,address,False,medium
+btq-technologies,BTQ Technologies,software,https://www.btq.com,San Francisco,CA,United States,US,,37.7775,-122.41639,city,False,medium
+btq-technologies,BTQ Technologies,software,https://www.btq.com,Sydney,New South Wales,Australia,AU,"477 Pitt Street, Haymarket NSW",-33.86778,151.21,city,False,medium
+btq-technologies,BTQ Technologies,software,https://www.btq.com,Seoul,,South Korea,KR,,37.56,126.99,city,False,medium
+btq-technologies,BTQ Technologies,software,https://www.btq.com,Taipei,,Taiwan,TW,,25.0375,121.5625,city,False,medium
+btq-technologies,BTQ Technologies,software,https://www.btq.com,Vaduz,,Liechtenstein,LI,,47.1406,9.5222,city,False,medium
+btq-technologies,BTQ Technologies,software,https://www.btq.com,Strasbourg,Grand Est,France,FR,"23 rue du Loess, 67200 Strasbourg",48.604484,7.711978,address,False,medium
+c12-quantum-electronics,C12 Quantum Electronics,photonic_spin,https://www.c12qe.com,Paris,,France,FR,"26 rue des Fossés Saint-Jacques, 75005 Paris",48.84494,2.344854,address,True,high
+china-telecom-quantum-group,China Telecom Quantum Group,superconducting,,Hefei,Anhui,China,CN,,31.8206,117.2273,city,True,medium
+ciqtek,CIQTEK,sensing_networking,https://www.ciqtek.com,Hefei,Anhui,China,CN,,31.8206,117.2273,city,True,medium
+ciqtek,CIQTEK,sensing_networking,https://www.ciqtek.com,Wuxi,Jiangsu,China,CN,,31.5492,120.0572,city,False,medium
+ciqtek,CIQTEK,sensing_networking,https://www.ciqtek.com,Guangzhou,Guangdong,China,CN,,23.13,113.26,city,False,medium
+cisco-quantum-labs,Cisco Quantum Labs,sensing_networking,https://www.cisco.com,Santa Monica,CA,United States,US,,34.02194,-118.48139,city,True,medium
+classiq,Classiq,software,https://www.classiq.io,Tel Aviv,,Israel,IL,,32.08,34.78,city,True,high
+classiq,Classiq,software,https://www.classiq.io,Tokyo,,Japan,JP,"Shin Marunouchi Building, 9th floor, Tokyo",35.6897,139.6922,city,False,high
+creotech-quantum,Creotech Quantum,sensing_networking,,Warsaw,Masovian,Poland,PL,"Migdałowa 4, 02-796 Warszawa",52.23,21.0111,city,True,medium
+d-wave-quantum,D-Wave Quantum,superconducting,https://www.dwavequantum.com,Palo Alto,CA,United States,US,,37.44444,-122.16,city,True,high
+d-wave-quantum,D-Wave Quantum,superconducting,https://www.dwavequantum.com,Burnaby,BC,Canada,CA,,49.267,-122.967,city,False,high
+d-wave-quantum,D-Wave Quantum,superconducting,https://www.dwavequantum.com,New Haven,CT,United States,US,,41.3083,-72.925,city,False,high
+d-wave-quantum,D-Wave Quantum,superconducting,https://www.dwavequantum.com,Boca Raton,Florida,United States,US,,26.3778,-80.1139,city,False,high
+delft-circuits,Delft Circuits,enabling_tech,https://delft-circuits.com,Delft,,Netherlands,NL,"Schieweg 15A, 2627 AN Delft",52.0117,4.3592,city,True,high
+diraq,Diraq,photonic_spin,https://www.diraq.com,Sydney,NSW,Australia,AU,"Head office, manufacturing and cryo-test facilities",-33.86778,151.21,city,True,high
+diraq,Diraq,photonic_spin,https://www.diraq.com,Melbourne,VIC,Australia,AU,Technology hub,-37.81417,144.96306,city,False,high
+diraq,Diraq,photonic_spin,https://www.diraq.com,Cambridge,England,United Kingdom,GB,Cryo-test facility,52.205,0.1225,city,False,high
+diraq,Diraq,photonic_spin,https://www.diraq.com,Palo Alto,CA,United States,US,U.S. head office,37.44444,-122.16,city,False,high
+diraq,Diraq,photonic_spin,https://www.diraq.com,Los Angeles,CA,United States,US,Technology hub,34.05,-118.25,city,False,high
+diraq,Diraq,photonic_spin,https://www.diraq.com,Chicago,IL,United States,US,Cryo-test facility,41.88194,-87.62778,city,False,high
+diraq,Diraq,photonic_spin,https://www.diraq.com,Albuquerque,NM,United States,US,Cryo-test facility,35.08444,-106.65167,city,False,high
+eleqtron,eleQtron,atoms_ions,https://eleqtron.com,Siegen,,Germany,DE,"Heeserstraße 5, 57072 Siegen",50.883,8.017,city,True,high
+eleqtron,eleQtron,atoms_ions,https://eleqtron.com,Hamburg,,Germany,DE,"Osterstraße 116, 20259 Hamburg",53.55,10.0,city,False,high
+epb-quantum,EPB Quantum,software,https://quantum.epb.com,Chattanooga,TN,United States,US,"10 W M.L.K. Blvd, Chattanooga, TN 37402",35.0458,-85.3094,city,True,low
+equal1,Equal1,photonic_spin,https://www.equal1.com,Dublin,Leinster,Ireland,IE,"Block 9/10, Belfield Office Park, Clonskeagh, Dublin 4, D04 V2N9",53.35,-6.26028,city,True,high
+equal1,Equal1,photonic_spin,https://www.equal1.com,Delft,South Holland,Netherlands,NL,"Delftechpark 1, 2628 XJ Delft",52.01167,4.35917,city,False,high
+equal1,Equal1,photonic_spin,https://www.equal1.com,Fremont,California,United States,US,"101 Hammond Avenue, Fremont, CA 94539",37.476325,-121.921924,address,False,high
+equal1,Equal1,photonic_spin,https://www.equal1.com,Sherbrooke,Quebec,Canada,CA,"Espace Quantique 1, 1950 Rue Roy, Sherbrooke, QC J1K 1B7",45.390167,-71.92218,address,False,high
+equal1,Equal1,photonic_spin,https://www.equal1.com,Timișoara,Timiș County,Romania,RO,"United Business Center, Piața Consiliul Europei 2, 300627 Timișoara",45.75972,21.23,city,False,high
+fujitsu-research-quantum-laboratory,Fujitsu Research Quantum Laboratory,superconducting,https://global.fujitsu/en-global/technology/research/quantum,Tokyo,Tokyo,Japan,JP,,35.68972,139.69222,city,True,low
+google-quantum-ai,Google Quantum AI,superconducting,https://quantumai.google,Goleta,CA,United States,US,,34.44056,-119.81361,city,True,high
+horizon-quantum,Horizon Quantum,software,https://www.horizonquantum.com,Singapore,,Singapore,SG,"29 Media Cir., #05-22, Singapore, 138565",1.283,103.833,city,True,high
+horizon-quantum,Horizon Quantum,software,https://www.horizonquantum.com,Dublin,Leinster,Ireland,IE,"24 Fitzwilliam Place , Dublin D02 T296",53.35,-6.26028,city,False,high
+ibm-quantum,IBM Quantum,superconducting,https://www.ibm.com/quantum,Armonk,NY,United States,US,"1 New Orchard Road, Armonk, NY 10504",41.109726,-73.724621,address,True,medium
+ibm-quantum,IBM Quantum,superconducting,https://www.ibm.com/quantum,Ehningen,Baden-Württemberg,Germany,DE,,48.65889,8.94028,city,False,medium
+ibm-quantum,IBM Quantum,superconducting,https://www.ibm.com/quantum,Yorktown Heights,New York,United States,US,,41.2772,-73.7814,city,False,medium
+id-quantique,ID Quantique,sensing_networking,https://www.idquantique.com,Geneva,,Switzerland,CH,"Rue Eugène-Marziano 25, 1227 Acacias-Genève",46.191387,6.130531,address,True,high
+id-quantique,ID Quantique,sensing_networking,https://www.idquantique.com,Boston,MA,United States,US,,42.3603,-71.0578,city,False,high
+id-quantique,ID Quantique,sensing_networking,https://www.idquantique.com,Vienna,Vienna,Austria,AT,,48.2083,16.3725,city,False,high
+id-quantique,ID Quantique,sensing_networking,https://www.idquantique.com,Singapore,,Singapore,SG,,1.283,103.833,city,False,high
+id-quantique,ID Quantique,sensing_networking,https://www.idquantique.com,Seongnam,Gyeonggi,South Korea,KR,,37.433,127.15,city,False,high
+infleqtion,Infleqtion,atoms_ions,https://infleqtion.com,Louisville,CO,United States,US,"1315 West Century Drive, Louisville, CO 80027",39.973193,-105.168681,address,True,high
+infleqtion,Infleqtion,atoms_ions,https://infleqtion.com,Boulder,CO,United States,US,"Suite 100, 3030 Sterling Circle, Boulder, CO 80301",40.031964,-105.227406,address,False,high
+infleqtion,Infleqtion,atoms_ions,https://infleqtion.com,Chicago,IL,United States,US,"125 S Wacker Drive, Suite 3100, Chicago, IL 60606",41.880285,-87.636648,address,False,high
+infleqtion,Infleqtion,atoms_ions,https://infleqtion.com,Madison,WI,United States,US,"Suite 105, 612 West Main Street, Madison, WI 53703",43.067213,-89.392557,address,False,high
+infleqtion,Infleqtion,atoms_ions,https://infleqtion.com,Kidlington,England,United Kingdom,GB,"Unit 1, Innovation Quarter, Oxford Technology Park, Technology Drive, Kidlington OX5 1GN",51.828815,-1.311147,address,False,high
+infleqtion,Infleqtion,atoms_ions,https://infleqtion.com,Melbourne,Victoria,Australia,AU,"Melbourne Connect, Level 5, 700 Swanston St, Carlton VIC 3053",-37.81417,144.96306,city,False,high
+infleqtion,Infleqtion,atoms_ions,https://infleqtion.com,Harwell,England,United Kingdom,GB,,51.597,-1.293,city,False,high
+ionq,IonQ,atoms_ions,https://ionq.com,College Park,MD,United States,US,"4505 Campus Drive, College Park, MD 20740",38.99667,-76.9275,city,True,high
+ionq,IonQ,atoms_ions,https://ionq.com,Bothell,WA,United States,US,,47.75778,-122.2025,city,False,high
+ionq,IonQ,atoms_ions,https://ionq.com,Louisville,CO,United States,US,,39.97056,-105.13056,city,False,high
+ionq,IonQ,atoms_ions,https://ionq.com,Boulder,CO,United States,US,,39.99333,-105.245,city,False,high
+ionq,IonQ,atoms_ions,https://ionq.com,Santa Clara,CA,United States,US,,37.35444,-121.96917,city,False,high
+ionq,IonQ,atoms_ions,https://ionq.com,Boston,MA,United States,US,,42.36028,-71.05778,city,False,high
+ionq,IonQ,atoms_ions,https://ionq.com,Oxford,England,United Kingdom,GB,,51.75194,-1.25778,city,False,high
+ionq,IonQ,atoms_ions,https://ionq.com,Geneva,Geneva,Switzerland,CH,,46.20167,6.14694,city,False,high
+ionq,IonQ,atoms_ions,https://ionq.com,Gothenburg,Västra Götaland,Sweden,SE,,57.7075,11.9675,city,False,high
+ionq,IonQ,atoms_ions,https://ionq.com,Seoul,Seoul,South Korea,KR,,37.56,126.99,city,False,high
+ionq,IonQ,atoms_ions,https://ionq.com,San Francisco,California,United States,US,,37.7775,-122.4164,city,False,high
+ionq,IonQ,atoms_ions,https://ionq.com,Toronto,Ontario,Canada,CA,,43.6525,-79.3817,city,False,high
+iqm-quantum-computers,IQM Quantum Computers,superconducting,https://iqm.tech,Espoo,,Finland,FI,"Keilalahdentie 2-4, 02150 Espoo",60.2056,24.6556,city,True,high
+iqm-quantum-computers,IQM Quantum Computers,superconducting,https://iqm.tech,Munich,,Germany,DE,"Georg-Brauchle-Ring 23-25, 80992 Munich",48.1375,11.575,city,False,high
+iqm-quantum-computers,IQM Quantum Computers,superconducting,https://iqm.tech,Paris,,France,FR,"4 Rue Royale, 75001 Paris",48.8567,2.3522,city,False,high
+iqm-quantum-computers,IQM Quantum Computers,superconducting,https://iqm.tech,Singapore,,Singapore,SG,"2 Shenton Way #18-01, SGX Centre 1, Singapore 068804",1.283,103.833,city,False,high
+iqm-quantum-computers,IQM Quantum Computers,superconducting,https://iqm.tech,Riverdale Park,MD,United States,US,"5700 Rivertech Ct, Suite 220, Riverdale, MD 20737",38.967446,-76.929762,address,False,high
+iqm-quantum-computers,IQM Quantum Computers,superconducting,https://iqm.tech,Warsaw,,Poland,PL,"Stanisława Moniuszki 1A, 00-014 Warszawa",52.23,21.0111,city,False,high
+iqm-quantum-computers,IQM Quantum Computers,superconducting,https://iqm.tech,Madrid,,Spain,ES,"Paseo de la Castellana 200, oficina 909, 28046 Madrid",40.462393,-3.688977,address,False,high
+kiutra,kiutra,enabling_tech,https://kiutra.com,Munich,,Germany,DE,"Flößergasse 2, 81369 Munich",48.1375,11.575,city,True,high
+matriq,MatriQ,atoms_ions,,Hangzhou,Zhejiang,China,CN,,30.267,120.153,city,True,medium
+maybell-quantum,Maybell Quantum,enabling_tech,https://www.maybellquantum.com,Denver,CO,United States,US,"7100 Broadway, Building 3, Suite D-E, Denver, CO 80221",39.825166,-104.987312,address,True,medium
+maybell-quantum,Maybell Quantum,enabling_tech,https://www.maybellquantum.com,Singapore,,Singapore,SG,,1.283,103.833,city,False,medium
+maybell-quantum,Maybell Quantum,enabling_tech,https://www.maybellquantum.com,Helsinki,Uusimaa,Finland,FI,,60.17083,24.9375,city,False,medium
+microsoft-azure-quantum,Microsoft Azure Quantum,photonic_spin,https://quantum.microsoft.com,Redmond,WA,United States,US,,47.67611,-122.11694,city,True,medium
+microsoft-azure-quantum,Microsoft Azure Quantum,photonic_spin,https://quantum.microsoft.com,Kongens Lyngby,Capital Region,Denmark,DK,,55.775,12.501944,city,False,medium
+monarch-quantum,Monarch Quantum,enabling_tech,https://monarchquantum.com,San Diego,CA,United States,US,"10150 Meanley Dr, Suite 100, San Diego, CA 92131",32.909106,-117.107568,address,True,medium
+monarch-quantum,Monarch Quantum,enabling_tech,https://monarchquantum.com,Mountain View,CA,United States,US,Monarch Quantum – Advanced Robotics & Packaging,37.3861,-122.0839,city,False,medium
+monarch-quantum,Monarch Quantum,enabling_tech,https://monarchquantum.com,Boston,MA,United States,US,Monarch Quantum – PIC Center of Excellence,42.3603,-71.0578,city,False,medium
+multiverse-computing-2,Multiverse Computing,software,https://multiversecomputing.com,San Sebastián,,Spain,ES,"Parque Científico y Tecnológico de Gipuzkoa, Paseo de Miramón 170, Planta 2, 20014 Donostia/San Sebastián, Spain",43.3214,-1.9856,city,True,medium
+multiverse-computing-2,Multiverse Computing,software,https://multiversecomputing.com,Paris,,France,FR,,48.8567,2.3522,city,False,medium
+nord-quantique,Nord Quantique,superconducting,https://nordquantique.ca,Sherbrooke,QC,Canada,CA,"1950 rue Roy, Sherbrooke, QC J1K 1B7",45.390167,-71.92218,address,True,medium
+nu-quantum,Nu Quantum,sensing_networking,https://www.nu-quantum.com,Cambridge,England,United Kingdom,GB,"Broers Building, 21 JJ Thomson Avenue, Cambridge CB3 0FA",52.20885,0.090463,address,True,high
+nu-quantum,Nu Quantum,sensing_networking,https://www.nu-quantum.com,Los Angeles,CA,United States,US,,34.05,-118.25,city,False,high
+nvision,NVision,sensing_networking,https://www.nvision-quantum.com,Ulm,Baden-Württemberg,Germany,DE,"89081 Ulm, Germany",48.3986,9.9911,city,True,medium
+oratomic,Oratomic,atoms_ions,https://www.oratomic.com,Pasadena,CA,United States,US,,34.1475,-118.1439,city,True,medium
+orca-computing,ORCA Computing,photonic_spin,https://orcacomputing.com,London,England,United Kingdom,GB,"Lower Ground Floor, 30 Eastbourne Terrace, London W2 6LA",51.516458,-0.178696,address,True,high
+orca-computing,ORCA Computing,photonic_spin,https://orcacomputing.com,Austin,TX,United States,US,,30.26722,-97.74306,city,False,high
+origin-quantum,Origin Quantum,superconducting,https://originqc.com.cn,Hefei,Anhui,China,CN,"Zhong an Chuang Gu Sci. Park D8, Hefei High-Tech Zone, Hefei, Anhui",31.8206,117.2273,city,True,medium
+origin-quantum,Origin Quantum,superconducting,https://originqc.com.cn,Chengdu,Sichuan,China,CN,"Origin Keyi (Chengdu) Technology Co., Ltd. (subsidiary)",30.66,104.06333,city,False,medium
+oxford-quantum-circuits,Oxford Quantum Circuits,superconducting,https://oqc.tech,Reading,England,United Kingdom,GB,"Thames Valley Science Park, Reading, RG2 9LH",51.415235,-0.941228,address,True,high
+oxford-quantum-circuits,Oxford Quantum Circuits,superconducting,https://oqc.tech,Barcelona,Catalonia,Spain,ES,,41.3828,2.1769,city,False,high
+oxford-quantum-circuits,Oxford Quantum Circuits,superconducting,https://oqc.tech,New York,New York,United States,US,,40.7128,-74.0061,city,False,high
+pasqal,Pasqal,atoms_ions,https://www.pasqal.com,Palaiseau,,France,FR,"24 rue Emile Baudot, 91120 Palaiseau",48.7182,2.26549,address,True,high
+pasqal,Pasqal,atoms_ions,https://www.pasqal.com,Riyadh,,Saudi Arabia,SA,"3071 Anas Bin Malik Road, Al Malqa District, Riyadh",24.6383,46.715,city,False,high
+pasqal,Pasqal,atoms_ions,https://www.pasqal.com,Sherbrooke,QC,Canada,CA,"1950 rue Roy, Espace Quantique 1, Sherbrooke QC J1K 1B7",45.390167,-71.92218,address,False,high
+pasqal,Pasqal,atoms_ions,https://www.pasqal.com,Chicago,IL,United States,US,"The Wrigley Building, Suite S1020, 400 North Michigan Avenue, Chicago, IL 60611",41.889367,-87.624394,address,False,high
+pasqal,Pasqal,atoms_ions,https://www.pasqal.com,Seoul,,South Korea,KR,"311 Gangnam-daero, Seocho-gu, Seoul",37.56,126.99,city,False,high
+phasecraft,Phasecraft,software,https://www.phasecraft.io,London,England,United Kingdom,GB,"77 Charlotte St., London W1T 4PW",51.520224,-0.136802,address,True,high
+phasecraft,Phasecraft,software,https://www.phasecraft.io,Bristol,England,United Kingdom,GB,,51.4536,-2.5975,city,False,high
+phasecraft,Phasecraft,software,https://www.phasecraft.io,Arlington,VA,United States,US,,38.8803,-77.1083,city,False,high
+photonic-inc,Photonic Inc.,photonic_spin,https://photonic.com,Vancouver,BC,Canada,CA,,49.26083,-123.11389,city,True,medium
+photonic-inc,Photonic Inc.,photonic_spin,https://photonic.com,Coquitlam,British Columbia,Canada,CA,,49.2839,-122.7919,city,False,medium
+planqc,planqc,atoms_ions,https://www.planqc.eu,Munich,,Germany,DE,,48.1375,11.575,city,True,medium
+planqc,planqc,atoms_ions,https://www.planqc.eu,Cambridge,England,United Kingdom,GB,,52.205,0.1225,city,False,medium
+pqshield,PQShield,sensing_networking,https://pqshield.com,Oxford,England,United Kingdom,GB,"Prama House, 267 Banbury Road, Oxford OX2 7HT",51.778909,-1.265783,address,True,high
+pqshield,PQShield,sensing_networking,https://pqshield.com,Paris,,France,FR,"WeWork Bercy, 8 Rue des Pirogues de Bercy, 75012 Paris",48.831893,2.386024,address,False,high
+pqshield,PQShield,sensing_networking,https://pqshield.com,Amsterdam,,Netherlands,NL,"Keizersgracht 62, 1015 CS Amsterdam",52.3728,4.8936,city,False,high
+pqshield,PQShield,sensing_networking,https://pqshield.com,New York,NY,United States,US,"228 East 45th Street, Suite 9E, New York, NY 10017",40.75236,-73.972413,address,False,high
+pqshield,PQShield,sensing_networking,https://pqshield.com,Campbell,CA,United States,US,"900 E Hamilton Ave #100, Campbell, CA 95008",37.294172,-121.935535,address,False,high
+pqshield,PQShield,sensing_networking,https://pqshield.com,Tokyo,,Japan,JP,"Daiwa Akasaka Bldg. 4F, 2-14-5 Akasaka, Minato-ku, Tokyo 107-0052",35.672062,139.737106,address,False,high
+project-eleven,Project Eleven,software,https://www.projecteleven.com,New York,NY,United States,US,,40.7128,-74.0061,city,True,low
+psiquantum,PsiQuantum,photonic_spin,https://www.psiquantum.com,Palo Alto,CA,United States,US,,37.44444,-122.16,city,True,high
+psiquantum,PsiQuantum,photonic_spin,https://www.psiquantum.com,Milpitas,CA,United States,US,,37.43472,-121.895,city,False,high
+psiquantum,PsiQuantum,photonic_spin,https://www.psiquantum.com,Daresbury,England,United Kingdom,GB,,53.3402,-2.6332,city,False,high
+psiquantum,PsiQuantum,photonic_spin,https://www.psiquantum.com,Brisbane,Queensland,Australia,AU,,-27.46778,153.02806,city,False,high
+psiquantum,PsiQuantum,photonic_spin,https://www.psiquantum.com,New York,NY,United States,US,,40.7128,-74.0061,city,False,high
+q-ctrl,Q-CTRL,software,https://q-ctrl.com,Sydney,NSW,Australia,AU,"93 Shepherd Street, Chippendale NSW 2008",-33.86778,151.21,city,True,high
+q-ctrl,Q-CTRL,software,https://q-ctrl.com,San Francisco,CA,United States,US,,37.7775,-122.41639,city,False,high
+q-ctrl,Q-CTRL,software,https://q-ctrl.com,Santa Monica,CA,United States,US,,34.02194,-118.48139,city,False,high
+q-ctrl,Q-CTRL,software,https://q-ctrl.com,Huntsville,AL,United States,US,,34.69333,-86.56083,city,False,high
+q-ctrl,Q-CTRL,software,https://q-ctrl.com,Oxford,England,United Kingdom,GB,,51.75194,-1.25778,city,False,high
+q-ctrl,Q-CTRL,software,https://q-ctrl.com,Berlin,Berlin,Germany,DE,,52.52,13.405,city,False,high
+q-ctrl,Q-CTRL,software,https://q-ctrl.com,Tokyo,Tokyo,Japan,JP,,35.68972,139.69222,city,False,high
+qblox,Qblox,enabling_tech,https://qblox.com,Delft,,Netherlands,NL,"Delftechpark 22, 2628 XH Delft",52.0117,4.3592,city,True,high
+qblox,Qblox,enabling_tech,https://qblox.com,Boston,MA,United States,US,"99 High St, Suite 804, Boston, MA 02110",42.35457,-71.054596,address,False,high
+qedma,Qedma,software,https://www.qedma.com,Tel Aviv,,Israel,IL,"101 Rokach Blvd., Tel Aviv",32.08,34.78,city,True,high
+qilimanjaro-quantum-tech,Qilimanjaro Quantum Tech,superconducting,https://qilimanjaro.tech,Barcelona,,Spain,ES,"Carrer de Veneçuela, 74, Sant Martí, 08019 Barcelona",41.41107,2.208888,address,True,high
+qnu-labs,QNu Labs,sensing_networking,https://www.qnulabs.com,Bengaluru,Karnataka,India,IN,"Centenary Building, 2nd Floor, East Wing, 28 M.G. Road, Bengaluru 560025",12.9789,77.5917,city,True,high
+qnu-labs,QNu Labs,sensing_networking,https://www.qnulabs.com,Austin,TX,United States,US,"115 Wild Basin Rd, Suite 307, Austin, TX 78746",30.306,-97.8233,address,False,high
+qolab,Qolab,superconducting,https://qolab.ai,Santa Barbara,CA,United States,US,,34.417,-119.7,city,True,medium
+qolab,Qolab,superconducting,https://qolab.ai,Madison,WI,United States,US,,43.07472,-89.38417,city,False,medium
+qphox,QphoX,enabling_tech,https://qphox.eu,Delft,South Holland,Netherlands,NL,"Elektronicaweg 10, 2628 XG Delft",52.01167,4.35917,city,True,high
+qpiai,QpiAI,superconducting,https://www.qpiai.tech,Bengaluru,Karnataka,India,IN,"4/10, Yashoda Nagar, Jakkur, Bengaluru 560065",12.97889,77.59167,city,True,medium
+qpiai,QpiAI,superconducting,https://www.qpiai.tech,Milpitas,CA,United States,US,"691 S Milpitas Blvd #217, Milpitas, CA 95035",37.42279,-121.893503,address,False,medium
+qpiai,QpiAI,superconducting,https://www.qpiai.tech,Espoo,,Finland,FI,"QpiAI Finland Oy, Otakaari 5 A, 02150 Espoo",60.2056,24.6556,city,False,medium
+qpiai,QpiAI,superconducting,https://www.qpiai.tech,Singapore,,Singapore,SG,"1 Harbourfront Avenue, #14-07, Keppel Bay Tower, Singapore 098632",1.283,103.833,city,False,medium
+qtlabs,qtlabs,sensing_networking,https://www.qtlabs.at,Vienna,Vienna,Austria,AT,"Clemens-Holzmeister-Straße 6/6, 1100 Vienna",48.2083,16.3725,city,True,medium
+quamcore,QuamCore,superconducting,https://www.quamcore.com,Herzliya,,Israel,IL,,32.1653,34.8458,city,True,high
+quandela,Quandela,photonic_spin,https://www.quandela.com,Massy,,France,FR,"Eiffel Campus, 7 Rue Léonard de Vinci, 91300 Massy",48.722352,2.266368,address,True,high
+quandela,Quandela,photonic_spin,https://www.quandela.com,Palaiseau,,France,FR,"IPVF cleanroom, 18 Bd Thomas Gobert, 91120 Palaiseau",48.7145,2.2457,city,False,high
+quandela,Quandela,photonic_spin,https://www.quandela.com,Paris,,France,FR,"15 Rue du Louvre, 75001 Paris",48.863501,2.341996,address,False,high
+quandela,Quandela,photonic_spin,https://www.quandela.com,Munich,,Germany,DE,"Mühldorfstraße 8, 81671 München",48.1375,11.575,city,False,high
+quandela,Quandela,photonic_spin,https://www.quandela.com,Montreal,QC,Canada,CA,"Mila, 6666 Rue Saint-Urbain, Montréal, QC H2S 3H1",45.5089,-73.5542,city,False,high
+quandela,Quandela,photonic_spin,https://www.quandela.com,Seoul,,South Korea,KR,"215, 2 Floor, GangNam tower, 415, Teheran-ro, Gangnam-gu, Seoul, Republic of Korea, 06160",37.56,126.99,city,False,high
+quantinuum,Quantinuum,atoms_ions,https://www.quantinuum.com,Broomfield,CO,United States,US,"303 S Technology Court, Broomfield, CO 80021",39.917973,-105.114643,address,True,high
+quantinuum,Quantinuum,atoms_ions,https://www.quantinuum.com,Cambridge,England,United Kingdom,GB,"Terrington House, 13-15 Hills Road, Cambridge CB2 1NL",52.19787,0.129223,address,False,high
+quantinuum,Quantinuum,atoms_ions,https://www.quantinuum.com,Brooklyn Park,MN,United States,US,"8799 Brooklyn Boulevard, Brooklyn Park, MN 55428",45.094541,-93.393267,address,False,high
+quantinuum,Quantinuum,atoms_ions,https://www.quantinuum.com,Washington,DC,United States,US,,38.90472,-77.01639,city,False,high
+quantinuum,Quantinuum,atoms_ions,https://www.quantinuum.com,London,England,United Kingdom,GB,"Partnership House, Carlisle Place, London SW1P 1BX",51.495996,-0.141234,address,False,high
+quantinuum,Quantinuum,atoms_ions,https://www.quantinuum.com,Oxford,England,United Kingdom,GB,"17 Beaumont Street, Oxford OX1 2NA",51.754821,-1.261436,address,False,high
+quantinuum,Quantinuum,atoms_ions,https://www.quantinuum.com,Tokyo,Tokyo,Japan,JP,"Otemachi Financial City Grand Cube 3F, Global Business Hub Tokyo, 1-9-2 Otemachi, Chiyoda-ku, Tokyo",35.688286,139.765411,address,False,high
+quantinuum,Quantinuum,atoms_ions,https://www.quantinuum.com,Munich,Bavaria,Germany,DE,"Leopoldstraße 180 , 80804 München Germany",48.1375,11.575,city,False,high
+quantinuum,Quantinuum,atoms_ions,https://www.quantinuum.com,Malta,New York,United States,US,,42.967,-73.8,city,False,high
+quantinuum,Quantinuum,atoms_ions,https://www.quantinuum.com,Salt Lake City,Utah,United States,US,,40.7608,-111.8911,city,False,high
+quantinuum,Quantinuum,atoms_ions,https://www.quantinuum.com,Singapore,,Singapore,SG,"1 Fusionopolis Way, #07-15 Connexis North, Singapore 138632",1.283,103.833,city,False,high
+quantinuum,Quantinuum,atoms_ions,https://www.quantinuum.com,Albuquerque,NM,United States,US,,35.08444,-106.65167,city,False,high
+quantinuum,Quantinuum,atoms_ions,https://www.quantinuum.com,San Diego,CA,United States,US,,32.715,-117.1625,city,False,high
+quantum-art,Quantum Art,atoms_ions,https://www.quantum-art.tech,Ness Ziona,,Israel,IL,,31.933,34.8,city,True,medium
+quantum-brilliance,Quantum Brilliance,photonic_spin,https://quantumbrilliance.com,Sydney,NSW,Australia,AU,"Level 1/477 Pitt Street, Sydney NSW 2000",-33.86778,151.21,city,True,medium
+quantum-brilliance,Quantum Brilliance,photonic_spin,https://quantumbrilliance.com,Canberra,ACT,Australia,AU,Quantum engineering team,-35.29306,149.12694,city,False,medium
+quantum-brilliance,Quantum Brilliance,photonic_spin,https://quantumbrilliance.com,Melbourne,VIC,Australia,AU,Quantum Diamond Foundry,-37.81417,144.96306,city,False,medium
+quantum-brilliance,Quantum Brilliance,photonic_spin,https://quantumbrilliance.com,Stuttgart,Baden-Württemberg,Germany,DE,"Industriestrasse 4, 70565 Stuttgart",48.7775,9.18,city,False,medium
+quantum-brilliance,Quantum Brilliance,photonic_spin,https://quantumbrilliance.com,Freiburg im Breisgau,Baden-Württemberg,Germany,DE,"Tullastrasse 72, 79108 Freiburg i.B.",47.995,7.85,city,False,medium
+quantum-brilliance,Quantum Brilliance,photonic_spin,https://quantumbrilliance.com,Tokyo,Tokyo,Japan,JP,"Toranomon Hills Business Tower, 15th floor",35.68972,139.69222,city,False,medium
+quantum-computing-inc,Quantum Computing Inc.,photonic_spin,https://quantumcomputinginc.com,Hoboken,NJ,United States,US,"5 Marine View Plaza, Suite 214, Hoboken, NJ 07030",40.745,-74.0325,city,True,medium
+quantum-computing-inc,Quantum Computing Inc.,photonic_spin,https://quantumcomputinginc.com,Tempe,AZ,United States,US,Thin-film lithium niobate (TFLN) chip foundry,33.4128,-111.9431,city,False,medium
+quantum-design-oxford,Quantum Design Oxford,enabling_tech,https://www.qd-oxford.com,Abingdon,England,United Kingdom,GB,"Tubney Woods, Abingdon, Oxfordshire OX13 5QX",51.695371,-1.353309,address,True,medium
+quantum-emotion,Quantum eMotion,sensing_networking,https://www.quantumemotion.com,Montreal,QC,Canada,CA,"2300 Boul Alfred Nobel, Saint-Laurent, QC H4S 2A4",45.480595,-73.760956,address,True,medium
+quantum-emotion,Quantum eMotion,sensing_networking,https://www.quantumemotion.com,Irvine,CA,United States,US,"5270 California Avenue, Irvine, CA 92617",33.637957,-117.850601,address,False,medium
+quantum-machines,Quantum Machines,enabling_tech,https://www.quantum-machines.co,Tel Aviv,,Israel,IL,,32.08,34.78,city,True,medium
+quantum-motion,Quantum Motion,photonic_spin,https://quantummotion.tech,London,England,United Kingdom,GB,"9 Sterling Way, London N7 9HJ",51.546371,-0.119061,address,True,low
+quantum-secure-encryption,Quantum Secure Encryption,software,https://www.qse-corp.com,Vancouver,British Columbia,Canada,CA,"1000 – 1055 West Hastings St., Vancouver, BC V6E 2E9",49.2608,-123.1139,city,True,medium
+quantum-secure-encryption,Quantum Secure Encryption,software,https://www.qse-corp.com,Burnaby,British Columbia,Canada,CA,"2109 – 4710 Kingsway, Burnaby, BC V5H 4M2",49.267,-122.967,city,False,medium
+quantum-source,Quantum Source,photonic_spin,,Rehovot,,Israel,IL,,31.89694,34.81667,city,True,medium
+quantum-x-labs,Quantum X Labs,sensing_networking,,Tel Aviv,Tel Aviv District,Israel,IL,"3 Hanehoshet St, Tel Aviv 6971068",32.08,34.78,city,True,medium
+quantumctek,QuantumCTek,sensing_networking,https://www.quantum-info.com,Hefei,Anhui,China,CN,,31.8206,117.2273,city,True,high
+quantumctek,QuantumCTek,sensing_networking,https://www.quantum-info.com,Jinan,Shandong,China,CN,,36.6702,117.0207,city,False,high
+quantumctek,QuantumCTek,sensing_networking,https://www.quantum-info.com,Shanghai,Shanghai,China,CN,,31.2304,121.4737,city,False,high
+quantumdiamonds-2,QuantumDiamonds,sensing_networking,https://www.qd-st.com,Munich,Bavaria,Germany,DE,"St.-Martin-Str. 76, 81541 Munich",48.1375,11.575,city,True,high
+quantware,QuantWare,superconducting,https://quantware.com,Delft,,Netherlands,NL,"Molengraaffsingel 8, 2629 JD Delft",52.0117,4.3592,city,True,high
+quantware,QuantWare,superconducting,https://quantware.com,Zurich,Zurich,Switzerland,CH,,47.3744,8.5411,city,False,high
+qubit-pharmaceuticals,Qubit Pharmaceuticals,software,https://www.qubit-pharmaceuticals.com,Paris,,France,FR,"29 rue du Faubourg Saint-Jacques, 75014 Paris, France",48.836953,2.338545,address,True,medium
+qubit-pharmaceuticals,Qubit Pharmaceuticals,software,https://www.qubit-pharmaceuticals.com,Boston,MA,United States,US,,42.3603,-71.0578,city,False,medium
+qubit-pharmaceuticals,Qubit Pharmaceuticals,software,https://www.qubit-pharmaceuticals.com,Chicago,IL,United States,US,,41.8819,-87.6278,city,False,medium
+quera-computing,QuEra Computing,atoms_ions,https://www.quera.com,Boston,MA,United States,US,"1380 Soldiers Field Road, Boston, MA 02135",42.363884,-71.137889,address,True,high
+quera-computing,QuEra Computing,atoms_ions,https://www.quera.com,Tsukuba,Ibaraki,Japan,JP,"AIST Tsukuba Central 2, 2-11A 3F, 1-1-1 Umezono, Tsukuba",36.0835,140.0764,city,False,high
+quera-computing,QuEra Computing,atoms_ions,https://www.quera.com,Zurich,Zurich,Switzerland,CH,,47.3744,8.5411,city,False,high
+quera-computing,QuEra Computing,atoms_ions,https://www.quera.com,Albuquerque,NM,United States,US,"523 Commercial St NE, Albuquerque, NM 87102",35.088429,-106.645533,address,False,high
+quera-computing,QuEra Computing,atoms_ions,https://www.quera.com,Riverdale Park,MD,United States,US,"5700 Rivertech Ct, Ste 210, Riverdale, MD 20737",38.967446,-76.929762,address,False,high
+quera-computing,QuEra Computing,atoms_ions,https://www.quera.com,Harwell,Oxfordshire,United Kingdom,GB,"QuEra Computing UK Ltd., Unit 2, Tech Foundry 2, Coln Road, Harwell Campus, OX11 0QQ",51.583509,-1.311008,address,False,high
+quera-computing,QuEra Computing,atoms_ions,https://www.quera.com,Tokyo,,Japan,JP,"QuEra Computing Japan Inc., Nihombashi",35.6897,139.6922,city,False,high
+quobly,Quobly,photonic_spin,https://quobly.io,Grenoble,,France,FR,"69 rue Félix Esclangon, 38000 Grenoble",45.196956,5.710021,address,True,high
+quobly,Quobly,photonic_spin,https://quobly.io,Paris,,France,FR,,48.8567,2.3522,city,False,high
+quobly,Quobly,photonic_spin,https://quobly.io,Singapore,,Singapore,SG,"1 Fusionopolis Way, #03-20, Galaxis, Singapore 138522",1.283,103.833,city,False,high
+quobly,Quobly,photonic_spin,https://quobly.io,Sherbrooke,QC,Canada,CA,"DistriQ, 1950 rue Roy, Sherbrooke, QC J1K 1B7",45.390167,-71.92218,address,False,high
+rigetti-computing,Rigetti Computing,superconducting,https://www.rigetti.com,Berkeley,CA,United States,US,"775 Heinz Avenue, Berkeley, CA 94710",37.853102,-122.294179,address,True,high
+rigetti-computing,Rigetti Computing,superconducting,https://www.rigetti.com,Fremont,CA,United States,US,,37.5486,-121.9883,city,False,high
+rigetti-computing,Rigetti Computing,superconducting,https://www.rigetti.com,London,England,United Kingdom,GB,,51.50722,-0.1275,city,False,high
+rigetti-computing,Rigetti Computing,superconducting,https://www.rigetti.com,Sydney,New South Wales,Australia,AU,,-33.86778,151.21,city,False,high
+riverlane,Riverlane,software,https://www.riverlane.com,Cambridge,England,United Kingdom,GB,"1st Floor, St. Andrews House, 59 St. Andrews Street, Cambridge CB2 3BZ",52.20471,0.122891,address,True,high
+riverlane,Riverlane,software,https://www.riverlane.com,Cambridge,MA,United States,US,"1 Broadway, Suite 14, Cambridge, MA",42.3736,-71.1106,city,False,high
+riverlane,Riverlane,software,https://www.riverlane.com,Delft,,Netherlands,NL,,52.0117,4.3592,city,False,high
+riverlane,Riverlane,software,https://www.riverlane.com,College Park,MD,United States,US,Discovery District,38.9967,-76.9275,city,False,high
+riverlane,Riverlane,software,https://www.riverlane.com,Boston,MA,United States,US,,42.3603,-71.0578,city,False,high
+sandboxaq,SandboxAQ,software,https://www.sandboxaq.com,Palo Alto,CA,United States,US,,37.44444,-122.16,city,True,medium
+sandboxaq,SandboxAQ,software,https://www.sandboxaq.com,Tarrytown,NY,United States,US,"303 South Broadway, Tarrytown, NY 10591",41.065513,-73.862485,address,False,medium
+seeqc,SEEQC,enabling_tech,https://seeqc.com,Elmsford,NY,United States,US,"150 Clearbrook Road, Elmsford, NY 10523",41.0739,-73.814,address,True,high
+seeqc,SEEQC,enabling_tech,https://seeqc.com,London,England,United Kingdom,GB,"Cargo Works, 1-2 Hatfields, London SE1 9PG",51.507582,-0.107719,address,False,high
+seeqc,SEEQC,enabling_tech,https://seeqc.com,Naples,Campania,Italy,IT,"Università degli studi di Napoli Federico II, Corso Nicolangelo Protopisani 70, 80146 Napoli",40.8358,14.2486,city,False,high
+silicon-quantum-computing,Silicon Quantum Computing,photonic_spin,https://sqc.com,Sydney,NSW,Australia,AU,,-33.86778,151.21,city,True,high
+sparrow-quantum,Sparrow Quantum,enabling_tech,https://sparrowquantum.com,Frederiksberg,Capital Region of Denmark,Denmark,DK,"Nordre Fasanvej 215, 2000 Frederiksberg, Denmark",55.667,12.533,city,True,medium
+sparrow-quantum,Sparrow Quantum,enabling_tech,https://sparrowquantum.com,Copenhagen,Capital Region of Denmark,Denmark,DK,"Niels Bohr Bygningen (NBB), Jagtvej 128, 2200 Copenhagen N, Denmark",55.6761,12.5683,city,False,medium
+spinq,SpinQ,superconducting,https://www.spinq.com,Shenzhen,Guangdong,China,CN,,22.54667,114.05444,city,True,high
+spinq,SpinQ,superconducting,https://www.spinq.com,Chengdu,Sichuan,China,CN,,30.5728,104.0668,city,False,high
+superq-quantum-computing,SuperQ Quantum Computing,software,https://www.superq.co,Calgary,Alberta,Canada,CA,"340 Midpark Way SE, #300, Calgary, Alberta T2X 1P1",50.90862,-114.06261,address,True,medium
+sygaldry-technologies,Sygaldry Technologies,photonic_spin,https://sygaldry.com,Ann Arbor,MI,United States,US,,42.28139,-83.74833,city,True,low
+sygaldry-technologies,Sygaldry Technologies,photonic_spin,https://sygaldry.com,San Francisco,California,United States,US,,37.7775,-122.4164,city,False,low
+sygaldry-technologies,Sygaldry Technologies,photonic_spin,https://sygaldry.com,Copenhagen,Capital Region,Denmark,DK,,55.6761,12.5683,city,False,low
+taiyi-quantum,Taiyi Quantum,atoms_ions,,Shanghai,Shanghai,China,CN,,31.2325,121.4692,city,True,medium
+toshiba-quantum-technology,Toshiba Quantum Technology,sensing_networking,https://www.toshiba.eu/quantum/,Cambridge,England,United Kingdom,GB,"406 Cambridge Science Park, Milton Road, Cambridge CB4 0WW",52.234081,0.137664,address,True,medium
+toshiba-quantum-technology,Toshiba Quantum Technology,sensing_networking,https://www.toshiba.eu/quantum/,Kawasaki,Kanagawa,Japan,JP,"72-34 Horikawa-cho, Saiwai-ku, Kawasaki-shi, Kanagawa 212-8585",35.517,139.7,city,False,medium
+turingq,TuringQ,photonic_spin,https://www.turingq.com,Shanghai,Shanghai,China,CN,"Building 2, 888 Jianchuan Road, Minhang District, Shanghai",31.2325,121.46917,city,True,medium
+universal-quantum,Universal Quantum,atoms_ions,https://universalquantum.com,Haywards Heath,England,United Kingdom,GB,"Gemini House, Mill Green Business Estate, Haywards Heath RH16 1XQ",51.007954,-0.102977,address,True,high
+universal-quantum,Universal Quantum,atoms_ions,https://universalquantum.com,Hamburg,,Germany,DE,"Willy-Brandt-Str. 59, 20457 Hamburg",53.55,10.0,city,False,high
+universal-quantum,Universal Quantum,atoms_ions,https://universalquantum.com,Singapore,,Singapore,SG,,1.283,103.833,city,False,high
+universal-quantum,Universal Quantum,atoms_ions,https://universalquantum.com,Tokyo,Tokyo,Japan,JP,,35.6897,139.6922,city,False,high
+xanadu,Xanadu,photonic_spin,https://www.xanadu.ai,Toronto,ON,Canada,CA,"24th fl, 777 Bay Street, Toronto, Ontario, M5G 2C8",43.6525,-79.38167,city,True,high
+zurich-instruments,Zurich Instruments,enabling_tech,https://www.zhinst.com,Zurich,,Switzerland,CH,"Technoparkstrasse 1, 8005 Zürich",47.389778,8.516196,address,True,high
+zurich-instruments,Zurich Instruments,enabling_tech,https://www.zhinst.com,Shanghai,Shanghai,China,CN,"Room 2102-2103, Block G, Gateway International Plaza, 327 Tianyaoqiao Road, Xuhui District, Shanghai 200030",31.2325,121.46917,city,False,high
+zurich-instruments,Zurich Instruments,enabling_tech,https://www.zhinst.com,Munich,,Germany,DE,"Zurich Instruments Germany GmbH, Mühldorfstrasse 15, 81671 München",48.1375,11.575,city,False,high
+zurich-instruments,Zurich Instruments,enabling_tech,https://www.zhinst.com,Waltham,MA,United States,US,"400 5th Avenue, Suite 115, Waltham, MA 02451",42.390137,-71.25863,address,False,high
+zuriq,ZuriQ,atoms_ions,https://www.zuriq.com,Zurich,Zurich,Switzerland,CH,"Otto-Stern-Weg 1, 8093 Zürich",47.3744,8.5411,city,True,medium

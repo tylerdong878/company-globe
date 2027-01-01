@@ -1,0 +1,6981 @@
+{
+ "firms": [
+  {
+   "name": "1QBit",
+   "aliases": [
+    "1QB Information Technologies"
+   ],
+   "native_name": null,
+   "website": "https://1qbit.com",
+   "category": "software",
+   "tags": [],
+   "founded": 2012,
+   "hq_city": "Vancouver",
+   "hq_country": "Canada",
+   "description": "Develops software for quantum and other advanced computing hardware, with products for chemistry simulation (QEMIST) and medical imaging AI.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [
+    "QEMIST",
+    "1Qloud"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Vancouver",
+     "region": "BC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1285 West Pender Street, Unit 200, Vancouver, BC V6E 4B1",
+     "lat": 49.26083,
+     "lng": -123.11389,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Waterloo",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 43.467,
+     "lng": -80.517,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sherbrooke",
+     "region": "QC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 45.4,
+     "lng": -71.9,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://1qbit.com/about/",
+    "https://en.wikipedia.org/wiki/1QBit",
+    "https://en.wikipedia.org/wiki/List_of_companies_involved_in_quantum_computing,_communication_or_sensing",
+    "https://1qbit.com/careers/"
+   ],
+   "confidence": "low",
+   "id": "1qbit",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "Algorithmiq",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.algorithmiq.fi",
+   "category": "software",
+   "tags": [
+    "quantum_software",
+    "error_mitigation"
+   ],
+   "founded": null,
+   "hq_city": "Milan",
+   "hq_country": "Italy",
+   "description": "Develops quantum algorithms and error-mitigation software for chemistry and life-science applications.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "€36m raised in total, per The Quantum Insider (May 2026)",
+   "employees": null,
+   "founders": [
+    "Sabrina Maniscalco",
+    "Guillermo García-Pérez",
+    "Matteo Rossi",
+    "Boris Sokolov"
+   ],
+   "products": [
+    "Digital Quantum Interface",
+    "Tensor-Network Error Mitigation"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Milan",
+     "region": null,
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via della Chiusa 15, 20123 Milano",
+     "lat": 45.4669,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.algorithmiq.fi/",
+    "https://thequantuminsider.com/2026/05/12/algorithmiq-raises-e18-million-establishes-headquarters-in-milan/",
+    "https://www.algorithmiq.fi/team/",
+    "https://www.algorithmiq.fi/quantum-products/"
+   ],
+   "confidence": "medium",
+   "id": "algorithmiq",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Alice & Bob",
+   "aliases": [
+    "Alice&Bob"
+   ],
+   "native_name": null,
+   "website": "https://alice-bob.com",
+   "category": "superconducting",
+   "tags": [
+    "superconducting",
+    "error_correction"
+   ],
+   "founded": 2020,
+   "hq_city": "Paris",
+   "hq_country": "France",
+   "description": "Develops fault-tolerant quantum computers based on superconducting cat qubits.",
+   "parent": null,
+   "funding_usd_bn": 0.134,
+   "funding_note": "More than $134m raised, per Wikipedia (2026)",
+   "employees": null,
+   "founders": [
+    "Théau Peronnin",
+    "Raphaël Lescanne"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Paris",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": null,
+     "lat": 48.8567,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.3603,
+     "lng": -71.0578,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Aubervilliers",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": null,
+     "lat": 48.9131,
+     "lng": 2.3831,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alice_%26_Bob_(company)",
+    "https://api.lever.co/v0/postings/alice-bob?mode=json"
+   ],
+   "confidence": "medium",
+   "id": "alice-bob",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Aqarios",
+   "aliases": [
+    "Aqarios Quantum Technologies AG",
+    "Aqarios GmbH"
+   ],
+   "native_name": null,
+   "website": "https://www.aqarios.com",
+   "category": "software",
+   "tags": [
+    "public"
+   ],
+   "founded": 2021,
+   "hq_city": "Munich",
+   "hq_country": "Germany",
+   "description": "LMU Munich spin-off that develops Luna, a hardware-agnostic software platform for quantum optimization in manufacturing, energy, logistics and finance.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on the Düsseldorf Stock Exchange after a SPAC merger with Fonterelli SPAC 4 AG (July 2026)",
+   "employees": null,
+   "founders": [
+    "Michael Lachner",
+    "and others"
+   ],
+   "products": [
+    "Luna"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Munich",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Prinzregentenstraße 120, 81677 München",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://thequantuminsider.com/2026/07/15/aqarios-lists-on-dusseldorf-exchange-says-it-is-germanys-first-pure-play-public-quantum-computing-company/",
+    "https://www.aqarios.com/imprint",
+    "https://api.gleif.org/api/v1/lei-records/8945003A3LTMLGKBD790",
+    "https://www.aqarios.com"
+   ],
+   "confidence": "high",
+   "id": "aqarios",
+   "segments": [
+    "q2_cov"
+   ]
+  },
+  {
+   "name": "Archer Materials",
+   "aliases": [
+    "Archer",
+    "ASX: AXE"
+   ],
+   "native_name": null,
+   "website": "https://archerx.com.au",
+   "category": "photonic_spin",
+   "tags": [
+    "spin_qubits",
+    "public"
+   ],
+   "founded": 2007,
+   "hq_city": "Sydney",
+   "hq_country": "Australia",
+   "description": "Develops a carbon-based spin qubit chip (12CQ) for quantum computing and a graphene-based biochip, as a company listed on the Australian Securities Exchange.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on the Australian Securities Exchange (AXE).",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "12CQ"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 2, 477 Pitt Street, Haymarket NSW 2000",
+     "lat": -33.86778,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Adelaide",
+     "region": "SA",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Lot Fourteen, Frome Road, Adelaide SA 5000",
+     "lat": -34.9275,
+     "lng": 138.6,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.archerx.com.au/about",
+    "https://www.archerx.com.au/contact-us"
+   ],
+   "confidence": "medium",
+   "id": "archer-materials",
+   "segments": [
+    "q1_asia"
+   ]
+  },
+  {
+   "name": "Arqit",
+   "aliases": [
+    "Arqit Quantum Inc.",
+    "Arqit Limited"
+   ],
+   "native_name": null,
+   "website": "https://arqitgroup.com",
+   "category": "sensing_networking",
+   "tags": [
+    "post_quantum_crypto",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "description": "Sells quantum-safe encryption software, including symmetric key agreement for networks and devices.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (ARQQ) as Arqit Quantum Inc.",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Encryption Intelligence",
+    "NetworkSecure",
+    "Sovereign Key Platform"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "3 Orchard Place, London SW1H 0BF",
+     "lat": 51.498734,
+     "lng": -0.133025,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Washington",
+     "region": "DC",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 38.9047,
+     "lng": -77.0164,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Belfast",
+     "region": "Northern Ireland",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 54.5967,
+     "lng": -5.93,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://arqitgroup.com/",
+    "https://arqitgroup.com/company/",
+    "https://thequantuminsider.com/2026/10/09/arqit-preliminary-fiscal-2026-revenue-1-million/",
+    "https://boards-api.greenhouse.io/v1/boards/arqitlimited/jobs"
+   ],
+   "confidence": "high",
+   "id": "arqit",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Atom Computing",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://atom-computing.com",
+   "category": "atoms_ions",
+   "tags": [
+    "neutral_atom",
+    "error_correction"
+   ],
+   "founded": 2018,
+   "hq_city": "Berkeley",
+   "hq_country": "United States",
+   "description": "Builds quantum computers from arrays of optically trapped neutral atoms, with its commercial operations in Boulder, Colorado.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a $355 million Series D at a $5.9 billion post-money valuation in December 2026 (FinSMEs)",
+   "employees": null,
+   "founders": [
+    "Ben Bloom",
+    "Jonathan King"
+   ],
+   "products": [
+    "AC1000"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Berkeley",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1901 Fourth St. Suite 200, Berkeley, CA 94710",
+     "lat": 37.868849,
+     "lng": -122.300241,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Boulder",
+     "region": "CO",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 39.99333,
+     "lng": -105.245,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Austin",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 30.26722,
+     "lng": -97.74306,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Copenhagen",
+     "region": "Capital Region",
+     "country": "Denmark",
+     "country_code": "DK",
+     "address": "",
+     "lat": 55.6761,
+     "lng": 12.5683,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://atom-computing.com/",
+    "https://atom-computing.com/about-us/",
+    "https://atom-computing.com/news-resources/",
+    "https://en.wikipedia.org/wiki/Atom_Computing",
+    "https://api.lever.co/v0/postings/atomcomputing?mode=json",
+    "https://www.finsmes.com/2026/12/atom-computing-raises-355m-in-series-d-funding-at-a-6-billion-post-money-valuation.html",
+    "https://atom-computing.com/quantum-computing-technology/",
+    "https://atom-computing.com/ac1000/"
+   ],
+   "confidence": "high",
+   "id": "atom-computing",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "AWS Center for Quantum Computing",
+   "aliases": [
+    "Amazon Center for Quantum Computing",
+    "AWS CQC"
+   ],
+   "native_name": null,
+   "website": "https://aws.amazon.com/braket/",
+   "category": "superconducting",
+   "tags": [
+    "superconducting",
+    "error_correction",
+    "cloud_access",
+    "division"
+   ],
+   "founded": 2021,
+   "hq_city": "Pasadena",
+   "hq_country": "United States",
+   "description": "Amazon Web Services' quantum hardware research centre at Caltech, which develops superconducting quantum processors; AWS sells quantum computer access through Amazon Braket.",
+   "parent": "Amazon",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Pasadena",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 34.1475,
+     "lng": -118.1439,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_companies_involved_in_quantum_computing,_communication_or_sensing"
+   ],
+   "confidence": "medium",
+   "id": "aws-center-for-quantum-computing",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "Bluefors",
+   "aliases": [
+    "BlueFors Cryogenics",
+    "Bluefors Oy"
+   ],
+   "native_name": null,
+   "website": "https://bluefors.com",
+   "category": "enabling_tech",
+   "tags": [
+    "cryogenics"
+   ],
+   "founded": 2008,
+   "hq_city": "Helsinki",
+   "hq_country": "Finland",
+   "description": "Makes dilution refrigerators, cryocoolers and cryogenic measurement systems used to cool quantum computers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 700,
+   "founders": [
+    "Rob Blaauwgeers",
+    "Pieter Vorselman"
+   ],
+   "products": [
+    "XLDsl"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Helsinki",
+     "region": null,
+     "country": "Finland",
+     "country_code": "FI",
+     "address": "Arinatie 10, 00370 Helsinki",
+     "lat": 60.1708,
+     "lng": 24.9375,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Syracuse",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "6682 Moore Rd., Syracuse, NY 13211",
+     "lat": 43.095337,
+     "lng": -76.108227,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Munich",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": null,
+     "lat": 35.6897,
+     "lng": 139.6922,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brooklyn",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.65,
+     "lng": -73.95,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 41.8819,
+     "lng": -87.6278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Delft",
+     "region": null,
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": null,
+     "lat": 52.0117,
+     "lng": 4.3592,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://bluefors.com/company/",
+    "https://bluefors.com/company/story/",
+    "https://bluefors.com/contact/",
+    "https://en.wikipedia.org/wiki/Bluefors",
+    "https://bluefors.com/contact/bluefors-syracuse",
+    "https://geocoding.geo.census.gov/geocoder/"
+   ],
+   "confidence": "high",
+   "id": "bluefors",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Bosch Quantum Sensing",
+   "aliases": [],
+   "native_name": null,
+   "website": null,
+   "category": "sensing_networking",
+   "tags": [
+    "quantum_sensing",
+    "division"
+   ],
+   "founded": 2022,
+   "hq_city": "Ludwigsburg",
+   "hq_country": "Germany",
+   "description": "Joint venture of Bosch and synthetic-diamond maker Element Six (25% stake) that commercialises diamond-based quantum sensors for medical and mobility uses; it grew out of a Bosch in-house startup of the same name.",
+   "parent": "Bosch",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Ludwigsburg",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 48.8975,
+     "lng": 9.1922,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://thequantuminsider.com/2025/04/07/bosch-and-element-six-form-joint-venture-to-scale-quantum-sensing-technologies/"
+   ],
+   "confidence": "medium",
+   "id": "bosch-quantum-sensing",
+   "segments": [
+    "q2_cov"
+   ]
+  },
+  {
+   "name": "Bose Quantum",
+   "aliases": [
+    "QBoson",
+    "Bose Quantum Technology"
+   ],
+   "native_name": "玻色量子",
+   "website": "https://www.qboson.com",
+   "category": "photonic_spin",
+   "tags": [
+    "photonic",
+    "coherent_ising_machine"
+   ],
+   "founded": 2020,
+   "hq_city": "Beijing",
+   "hq_country": "China",
+   "description": "Builds photonic special-purpose quantum computers (coherent Ising machines) for optimisation, and opened a photonic quantum computer factory in Shenzhen in November 2025.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Series B of CNY 1 billion (about USD 145 million) in March 2026, followed by a pre-IPO round in July 2026 (The Quantum Insider).",
+   "employees": null,
+   "founders": [
+    "Wen Kai",
+    "Ma Yin"
+   ],
+   "products": [
+    "Kaiwu SDK",
+    "QLI"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Building D, ICPIC Innovation Center, 2 Wanhong West Street, Chaoyang District, Beijing",
+     "lat": 39.90667,
+     "lng": 116.3975,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Shenzhen",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Photonic quantum computer factory",
+     "lat": 22.54667,
+     "lng": 114.05444,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.qboson.com/",
+    "https://thequantuminsider.com/2026/04/06/chinas-quantum-sector-sees-investment-surge-as-larger-funding-rounds-return/",
+    "https://thequantuminsider.com/2026/07/06/chinas-bose-quantum-reportedly-raises-pre-ipo-funding/",
+    "https://www.qboson.com/about"
+   ],
+   "confidence": "medium",
+   "id": "bose-quantum",
+   "segments": [
+    "q1_asia"
+   ]
+  },
+  {
+   "name": "BTQ Technologies",
+   "aliases": [
+    "BTQ"
+   ],
+   "native_name": null,
+   "website": "https://www.btq.com",
+   "category": "software",
+   "tags": [
+    "post_quantum_crypto",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Vancouver",
+   "hq_country": "Canada",
+   "description": "Develops post-quantum cryptography hardware and software, with offices in North America, Asia-Pacific and Liechtenstein.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Public company, listed on Nasdaq and Cboe Canada (BTQ)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "QCIM",
+    "QSSN",
+    "Bitcoin Quantum",
+    "MIMIQ",
+    "QLU"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Vancouver",
+     "region": "BC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Suite 2500, 700 West Georgia Street, Vancouver, BC V7Y 1B3",
+     "lat": 49.26083,
+     "lng": -123.11389,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "36-38 W 20th St, Floor 10 South Suite, New York, NY 10011",
+     "lat": 40.740112,
+     "lng": -73.992141,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Portland",
+     "region": "OR",
+     "country": "United States",
+     "country_code": "US",
+     "address": "811 SW 6th Ave Suite 850, Portland, OR 97204",
+     "lat": 45.51831,
+     "lng": -122.679092,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.7775,
+     "lng": -122.41639,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "New South Wales",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "477 Pitt Street, Haymarket NSW",
+     "lat": -33.86778,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": null,
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": null,
+     "lat": 37.56,
+     "lng": 126.99,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Taipei",
+     "region": null,
+     "country": "Taiwan",
+     "country_code": "TW",
+     "address": null,
+     "lat": 25.0375,
+     "lng": 121.5625,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Vaduz",
+     "region": null,
+     "country": "Liechtenstein",
+     "country_code": "LI",
+     "address": null,
+     "lat": 47.1406,
+     "lng": 9.5222,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Strasbourg",
+     "region": "Grand Est",
+     "country": "France",
+     "country_code": "FR",
+     "address": "23 rue du Loess, 67200 Strasbourg",
+     "lat": 48.604484,
+     "lng": 7.711978,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.btq.com/company",
+    "https://www.btq.com/",
+    "https://thequantuminsider.com/2026/12/02/btq-crypto-agile-hardware-networks/",
+    "https://www.btq.com/products/mimiq",
+    "https://www.btq.com/contact",
+    "https://www.btq.com/careers",
+    "https://data.geopf.fr/geocodage/search?q=23%20rue%20du%20Loess%2067200%20Strasbourg&limit=1"
+   ],
+   "confidence": "medium",
+   "id": "btq-technologies",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "C12 Quantum Electronics",
+   "aliases": [
+    "C12"
+   ],
+   "native_name": null,
+   "website": "https://www.c12qe.com",
+   "category": "photonic_spin",
+   "tags": [
+    "spin_qubits"
+   ],
+   "founded": 2020,
+   "hq_city": "Paris",
+   "hq_country": "France",
+   "description": "Develops quantum processors with spin qubits in carbon nanotubes.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "More than €25m raised in private funding, per C12 (December 2026); includes an €18m pre-Series A in June 2024.",
+   "employees": 50,
+   "founders": [
+    "Pierre Desjardins",
+    "Matthieu Desjardins"
+   ],
+   "products": [
+    "Callisto"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Paris",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": "26 rue des Fossés Saint-Jacques, 75005 Paris",
+     "lat": 48.84494,
+     "lng": 2.344854,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.c12qe.com/about"
+   ],
+   "confidence": "high",
+   "id": "c12-quantum-electronics",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "China Telecom Quantum Group",
+   "aliases": [
+    "CTQG",
+    "China Telecom Quantum Information Technology Group"
+   ],
+   "native_name": "中电信量子信息科技集团有限公司",
+   "website": null,
+   "category": "superconducting",
+   "tags": [
+    "superconducting",
+    "cloud_access",
+    "qkd",
+    "quantum_networking",
+    "division"
+   ],
+   "founded": 2023,
+   "hq_city": "Hefei",
+   "hq_country": "China",
+   "description": "China Telecom's quantum subsidiary, which launched the 504-qubit Tianyan-504 superconducting quantum computer and runs the Tianyan quantum cloud platform, and deploys quantum key distribution across China Telecom's network; it is the controlling shareholder of QuantumCTek.",
+   "parent": "China Telecom",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Tianyan-504",
+    "Tianyan quantum cloud"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Hefei",
+     "region": "Anhui",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.8206,
+     "lng": 117.2273,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://thequantuminsider.com/2024/12/06/china-introduces-504-qubit-superconducting-chip/",
+    "https://thequantuminsider.com/2025/10/14/china-opens-its-superconducting-quantum-computer-for-commercial-use/",
+    "https://thequantuminsider.com/2026/05/15/10-plus-companies-leading-the-quantum-technologies-race-in-china/"
+   ],
+   "confidence": "medium",
+   "id": "china-telecom-quantum-group",
+   "segments": [
+    "q1_asia"
+   ]
+  },
+  {
+   "name": "CIQTEK",
+   "aliases": [
+    "Guoyi Quantum",
+    "CIQTEK Co., Ltd."
+   ],
+   "native_name": "国仪量子技术（合肥）股份有限公司",
+   "website": "https://www.ciqtek.com",
+   "category": "sensing_networking",
+   "tags": [
+    "quantum_sensing",
+    "public"
+   ],
+   "founded": 2016,
+   "hq_city": "Hefei",
+   "hq_country": "China",
+   "description": "Makes scientific instruments based on quantum precision measurement, including wide-field and scanning NV-centre microscopes and magnetic resonance spectrometers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on the Shanghai Stock Exchange STAR Market (688828) since 11 August 2026.",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Wide-field NV microscope",
+    "Scanning NV probe microscope"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Hefei",
+     "region": "Anhui",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.8206,
+     "lng": 117.2273,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Wuxi",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.5492,
+     "lng": 120.0572,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Guangzhou",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 23.13,
+     "lng": 113.26,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.ciqtek.com/",
+    "https://thequantuminsider.com/2026/04/06/chinas-quantum-sector-sees-investment-surge-as-larger-funding-rounds-return/",
+    "https://ciqtek.zhiye.com/"
+   ],
+   "confidence": "medium",
+   "id": "ciqtek",
+   "segments": [
+    "q1_asia"
+   ]
+  },
+  {
+   "name": "Cisco Quantum Labs",
+   "aliases": [
+    "Cisco Quantum Lab"
+   ],
+   "native_name": null,
+   "website": "https://www.cisco.com",
+   "category": "sensing_networking",
+   "tags": [
+    "quantum_networking",
+    "division"
+   ],
+   "founded": null,
+   "hq_city": "Santa Monica",
+   "hq_country": "United States",
+   "description": "Cisco's quantum networking research unit, which develops the Quantum Network Entanglement Chip, the Universal Quantum Switch and a quantum networking software stack for linking quantum computers.",
+   "parent": "Cisco",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Quantum Network Entanglement Chip",
+    "Universal Quantum Switch"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Santa Monica",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 34.02194,
+     "lng": -118.48139,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://thequantuminsider.com/2025/05/07/cisco-unveils-entanglement-chip-to-accelerate-distributed-quantum-computing/",
+    "https://thequantuminsider.com/2026/04/23/cisco-universal-quantum-switch-quantum-network/"
+   ],
+   "confidence": "medium",
+   "id": "cisco-quantum-labs",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "Classiq",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.classiq.io",
+   "category": "software",
+   "tags": [
+    "quantum_software"
+   ],
+   "founded": 2020,
+   "hq_city": "Tel Aviv",
+   "hq_country": "Israel",
+   "description": "Makes a platform that synthesises and optimises quantum circuits from high-level models of algorithms.",
+   "parent": null,
+   "funding_usd_bn": 0.2,
+   "funding_note": "More than $200m raised, per Classiq (December 2026)",
+   "employees": 100,
+   "founders": [
+    "Nir Minerbi",
+    "Amir Naveh",
+    "Yehuda Naveh"
+   ],
+   "products": [
+    "Qmod",
+    "Fault Tolerance Engine",
+    "Hardware Hub"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tel Aviv",
+     "region": null,
+     "country": "Israel",
+     "country_code": "IL",
+     "address": null,
+     "lat": 32.08,
+     "lng": 34.78,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shin Marunouchi Building, 9th floor, Tokyo",
+     "lat": 35.6897,
+     "lng": 139.6922,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.classiq.io/about-us",
+    "https://www.classiq.io/contact-us",
+    "https://technionuk.org/news-post/israels-quantum-boom-startups-hit-500-million-in-funding-in-2025/",
+    "https://en.wikipedia.org/wiki/List_of_companies_involved_in_quantum_computing,_communication_or_sensing",
+    "https://www.classiq.io/"
+   ],
+   "confidence": "high",
+   "id": "classiq",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Creotech Quantum",
+   "aliases": [
+    "Creotech Quantum S.A.",
+    "Creotech Quantum Spółka Akcyjna"
+   ],
+   "native_name": null,
+   "website": null,
+   "category": "sensing_networking",
+   "tags": [
+    "qkd",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Warsaw",
+   "hq_country": "Poland",
+   "description": "Develops and commercialises quantum technologies, chiefly quantum key distribution systems and superconducting-nanowire single-photon detectors; spun off from Creotech Instruments.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on the Warsaw Stock Exchange",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Warsaw",
+     "region": "Masovian",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "Migdałowa 4, 02-796 Warszawa",
+     "lat": 52.23,
+     "lng": 21.0111,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://thequantuminsider.com/2026/09/25/creotech-quantum-qkd-system-commercialization/",
+    "https://thequantuminsider.com/2026/12/04/creotech-quantum-pln-11-million-qkd-pqc-development/",
+    "https://api.gleif.org/api/v1/lei-records/259400S5PBXB6PYCWM34"
+   ],
+   "confidence": "medium",
+   "id": "creotech-quantum",
+   "segments": [
+    "q2_cov"
+   ]
+  },
+  {
+   "name": "D-Wave Quantum",
+   "aliases": [
+    "D-Wave",
+    "D-Wave Systems",
+    "D-Wave Quantum Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.dwavequantum.com",
+   "category": "superconducting",
+   "tags": [
+    "superconducting",
+    "annealing",
+    "cloud_access",
+    "public"
+   ],
+   "founded": 1999,
+   "hq_city": "Palo Alto",
+   "hq_country": "United States",
+   "description": "Builds superconducting quantum annealers (Advantage2) sold through its Leap cloud service, and since buying Quantum Circuits in January 2026 also develops gate-model machines with dual-rail qubits.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Public company (QBTS), listed on Nasdaq since July 2026 after earlier trading on the NYSE",
+   "employees": null,
+   "founders": [
+    "Haig Farris",
+    "Geordie Rose",
+    "Bob Wiens",
+    "Alexandre Zagoskin"
+   ],
+   "products": [
+    "Advantage2",
+    "Leap"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Palo Alto",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.44444,
+     "lng": -122.16,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Burnaby",
+     "region": "BC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 49.267,
+     "lng": -122.967,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New Haven",
+     "region": "CT",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 41.3083,
+     "lng": -72.925,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Boca Raton",
+     "region": "Florida",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 26.3778,
+     "lng": -80.1139,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.dwavequantum.com/company/contact/",
+    "https://www.dwavequantum.com/company/about-d-wave/",
+    "https://www.dwavequantum.com/",
+    "https://en.wikipedia.org/wiki/D-Wave_Systems",
+    "https://api.rippling.com/platform/api/ats/v1/board/d-wave-quantum/jobs",
+    "https://www.dwavequantum.com/company/about-d-wave"
+   ],
+   "confidence": "high",
+   "id": "d-wave-quantum",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "Delft Circuits",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://delft-circuits.com",
+   "category": "enabling_tech",
+   "tags": [
+    "cryogenics",
+    "cabling"
+   ],
+   "founded": 2017,
+   "hq_city": "Delft",
+   "hq_country": "Netherlands",
+   "description": "Makes high-density cryogenic input/output cabling for quantum computers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "€15m raised in total, per The Quantum Insider (December 2025)",
+   "employees": 50,
+   "founders": [
+    "Daan Kuitenbrouwer",
+    "and others"
+   ],
+   "products": [
+    "Cri/oFlex"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Delft",
+     "region": null,
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Schieweg 15A, 2627 AN Delft",
+     "lat": 52.0117,
+     "lng": 4.3592,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://delft-circuits.com/company/",
+    "https://delft-circuits.com/careers/",
+    "https://thequantuminsider.com/2025/12/03/delft-circuits-new-ceo-financing/",
+    "https://delft-circuits.com/"
+   ],
+   "confidence": "high",
+   "id": "delft-circuits",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Diraq",
+   "aliases": [
+    "Diraq Pty Ltd"
+   ],
+   "native_name": null,
+   "website": "https://www.diraq.com",
+   "category": "photonic_spin",
+   "tags": [
+    "spin_qubits"
+   ],
+   "founded": 2022,
+   "hq_city": "Sydney",
+   "hq_country": "Australia",
+   "description": "Builds quantum processors from silicon spin qubits made with standard CMOS foundry processes, aiming to put millions of qubits on a chip.",
+   "parent": null,
+   "funding_usd_bn": 0.14,
+   "funding_note": "More than USD 140 million raised (company, 2026-12).",
+   "employees": 150,
+   "founders": [
+    "Andrew Dzurak"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Head office, manufacturing and cryo-test facilities",
+     "lat": -33.86778,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Melbourne",
+     "region": "VIC",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Technology hub",
+     "lat": -37.81417,
+     "lng": 144.96306,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cambridge",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Cryo-test facility",
+     "lat": 52.205,
+     "lng": 0.1225,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Palo Alto",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "U.S. head office",
+     "lat": 37.44444,
+     "lng": -122.16,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Technology hub",
+     "lat": 34.05,
+     "lng": -118.25,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Cryo-test facility",
+     "lat": 41.88194,
+     "lng": -87.62778,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Albuquerque",
+     "region": "NM",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Cryo-test facility",
+     "lat": 35.08444,
+     "lng": -106.65167,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.diraq.com/about",
+    "https://en.wikipedia.org/wiki/Diraq",
+    "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/"
+   ],
+   "confidence": "high",
+   "id": "diraq",
+   "segments": [
+    "q1_asia"
+   ]
+  },
+  {
+   "name": "eleQtron",
+   "aliases": [
+    "eleQtron GmbH"
+   ],
+   "native_name": null,
+   "website": "https://eleqtron.com",
+   "category": "atoms_ions",
+   "tags": [
+    "trapped_ion"
+   ],
+   "founded": 2020,
+   "hq_city": "Siegen",
+   "hq_country": "Germany",
+   "description": "Builds trapped-ion quantum computers that control qubits with microwaves (MAGIC technology).",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a €57m Series A in 2026, per The Quantum Insider",
+   "employees": null,
+   "founders": [
+    "Jan Leisse",
+    "Michael Johanning",
+    "and others"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Siegen",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Heeserstraße 5, 57072 Siegen",
+     "lat": 50.883,
+     "lng": 8.017,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Hamburg",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Osterstraße 116, 20259 Hamburg",
+     "lat": 53.55,
+     "lng": 10.0,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://eleqtron.com/company/",
+    "https://eleqtron.com/contact/",
+    "https://thequantuminsider.com/2026/05/05/eleqtron-secures-e57-million-in-series-a-funding-round/",
+    "https://eleqtron.com/"
+   ],
+   "confidence": "high",
+   "id": "eleqtron",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "EPB Quantum",
+   "aliases": [
+    "EPB Quantum Center"
+   ],
+   "native_name": null,
+   "website": "https://quantum.epb.com",
+   "category": "software",
+   "tags": [
+    "cloud_access",
+    "division"
+   ],
+   "founded": null,
+   "hq_city": "Chattanooga",
+   "hq_country": "United States",
+   "description": "Quantum technology unit of EPB, Chattanooga's municipally owned electric and fibre-optic utility, offering quantum computing access and business education programmes, including a series presented with IonQ.",
+   "parent": "EPB",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Chattanooga",
+     "region": "TN",
+     "country": "United States",
+     "country_code": "US",
+     "address": "10 W M.L.K. Blvd, Chattanooga, TN 37402",
+     "lat": 35.0458,
+     "lng": -85.3094,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://epbquantum.com/about-us",
+    "https://epbquantum.com/contact",
+    "https://quantum.epb.com/contact/"
+   ],
+   "confidence": "low",
+   "id": "epb-quantum",
+   "segments": [
+    "q2_cov"
+   ]
+  },
+  {
+   "name": "Equal1",
+   "aliases": [
+    "Equal1 Laboratories"
+   ],
+   "native_name": null,
+   "website": "https://www.equal1.com",
+   "category": "photonic_spin",
+   "tags": [
+    "spin_qubits"
+   ],
+   "founded": null,
+   "hq_city": "Dublin",
+   "hq_country": "Ireland",
+   "description": "Irish quantum computing company spun out of University College Dublin. It builds silicon spin-qubit quantum computers with standard semiconductor manufacturing, integrating qubits, control electronics and error correction on chip, and ships its rack-mounted RacQ quantum server to customers including the European Space Agency.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised $60M in a round led by the Ireland Strategic Investment Fund (January 2026)",
+   "employees": null,
+   "founders": [
+    "Dirk Leipold",
+    "and others"
+   ],
+   "products": [
+    "RacQ"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Dublin",
+     "region": "Leinster",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "Block 9/10, Belfield Office Park, Clonskeagh, Dublin 4, D04 V2N9",
+     "lat": 53.35,
+     "lng": -6.26028,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Delft",
+     "region": "South Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Delftechpark 1, 2628 XJ Delft",
+     "lat": 52.01167,
+     "lng": 4.35917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Fremont",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "101 Hammond Avenue, Fremont, CA 94539",
+     "lat": 37.476325,
+     "lng": -121.921924,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Sherbrooke",
+     "region": "Quebec",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Espace Quantique 1, 1950 Rue Roy, Sherbrooke, QC J1K 1B7",
+     "lat": 45.390167,
+     "lng": -71.92218,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Timișoara",
+     "region": "Timiș County",
+     "country": "Romania",
+     "country_code": "RO",
+     "address": "United Business Center, Piața Consiliul Europei 2, 300627 Timișoara",
+     "lat": 45.75972,
+     "lng": 21.23,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.equal1.com/company",
+    "https://www.equal1.com/contact",
+    "https://thequantuminsider.com/2026/01/15/equal1-announces-60-million-raise-for-quantum-computer-that-use-existing-semiconductor-manufacturing/",
+    "https://thequantuminsider.com/2026/11/27/equal1-selected-to-advance-in-eic-step-scale-up-program-for-potential-equity-investment-of-up-to-e30-million/",
+    "https://thequantuminsider.com/2021/10/05/equal1-receives-e6-million-in-new-seed-capital-from-btov-industrial-technologies-atlantic-bridge/",
+    "https://jobs.ashbyhq.com/equal1",
+    "https://geogratis.gc.ca/services/geolocation/en/locate?q=1950%20Rue%20Roy%2C%20Sherbrooke%2C%20QC%20J1K%201B7"
+   ],
+   "confidence": "high",
+   "id": "equal1",
+   "segments": [
+    "q4_cov"
+   ]
+  },
+  {
+   "name": "Fujitsu Research Quantum Laboratory",
+   "aliases": [
+    "Fujitsu Quantum",
+    "Fujitsu Quantum Laboratory"
+   ],
+   "native_name": null,
+   "website": "https://global.fujitsu/en-global/technology/research/quantum",
+   "category": "superconducting",
+   "tags": [
+    "superconducting",
+    "spin_qubits",
+    "software",
+    "division"
+   ],
+   "founded": null,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Fujitsu Research's quantum laboratory, which develops superconducting quantum computers (with a plus-10,000-qubit machine targeted for 2030), diamond-spin qubits with QuTech, a 40-qubit quantum simulator and open-source quantum software.",
+   "parent": "Fujitsu",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": null,
+     "lat": 35.68972,
+     "lng": 139.69222,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://thequantuminsider.com/2026/09/09/fujitsu-and-yaqumo-begin-testing-on-neutral-atom-quantum-computer-hardware/",
+    "https://thequantuminsider.com/2026/09/15/fujitsu-releases-open-quantum-application-research-package-as-open-source/",
+    "https://thequantuminsider.com/2026/09/08/fujitsu-develops-diamond-spin-quantum-computer-prototype/",
+    "https://en.wikipedia.org/wiki/List_of_companies_involved_in_quantum_computing,_communication_or_sensing"
+   ],
+   "confidence": "low",
+   "id": "fujitsu-research-quantum-laboratory",
+   "segments": [
+    "q1_asia"
+   ]
+  },
+  {
+   "name": "Google Quantum AI",
+   "aliases": [
+    "Google Quantum AI Lab",
+    "Google QuAIL"
+   ],
+   "native_name": null,
+   "website": "https://quantumai.google",
+   "category": "superconducting",
+   "tags": [
+    "superconducting",
+    "error_correction",
+    "division"
+   ],
+   "founded": 2012,
+   "hq_city": "Goleta",
+   "hq_country": "United States",
+   "description": "Google's quantum computing division, which builds superconducting quantum processors such as the Willow chip and works on quantum error correction from its campus near Santa Barbara.",
+   "parent": "Alphabet",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [
+    "Hartmut Neven"
+   ],
+   "products": [
+    "Willow",
+    "Sycamore"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Goleta",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 34.44056,
+     "lng": -119.81361,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Google_Quantum_AI",
+    "https://quantumai.google/"
+   ],
+   "confidence": "high",
+   "id": "google-quantum-ai",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "Horizon Quantum",
+   "aliases": [
+    "Horizon Quantum Computing",
+    "Horizon Quantum Holdings Ltd."
+   ],
+   "native_name": null,
+   "website": "https://www.horizonquantum.com",
+   "category": "software",
+   "tags": [
+    "software",
+    "public"
+   ],
+   "founded": 2018,
+   "hq_city": "Singapore",
+   "hq_country": "Singapore",
+   "description": "Builds software infrastructure for programming quantum computers, including the Triple Alpha development environment, and runs a hardware testbed at its Singapore headquarters.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (HQ) as Horizon Quantum Holdings Ltd.",
+   "employees": null,
+   "founders": [
+    "Joe Fitzsimons"
+   ],
+   "products": [
+    "Triple Alpha"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "29 Media Cir., #05-22, Singapore, 138565",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Dublin",
+     "region": "Leinster",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "24 Fitzwilliam Place , Dublin D02 T296",
+     "lat": 53.35,
+     "lng": -6.26028,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.horizonquantum.com/company/about",
+    "https://thequantuminsider.com/2026/12/10/horizon-quantum-carbon-algorithm-synthesis/",
+    "https://www.horizonquantum.com/company/careers"
+   ],
+   "confidence": "high",
+   "id": "horizon-quantum",
+   "segments": [
+    "q1_asia"
+   ]
+  },
+  {
+   "name": "IBM Quantum",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.ibm.com/quantum",
+   "category": "superconducting",
+   "tags": [
+    "superconducting",
+    "cloud_access",
+    "error_correction",
+    "division"
+   ],
+   "founded": null,
+   "hq_city": "Armonk",
+   "hq_country": "United States",
+   "description": "IBM's quantum computing unit, which builds superconducting quantum processors such as Heron and Nighthawk and offers them through the IBM Quantum Platform cloud service and the Qiskit software stack.",
+   "parent": "IBM",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Heron",
+    "Nighthawk",
+    "IBM Quantum Platform",
+    "Qiskit",
+    "IBM Quantum System Two"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Armonk",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1 New Orchard Road, Armonk, NY 10504",
+     "lat": 41.109726,
+     "lng": -73.724621,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Ehningen",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 48.65889,
+     "lng": 8.94028,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Yorktown Heights",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 41.2772,
+     "lng": -73.7814,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.ibm.com/quantum",
+    "https://en.wikipedia.org/wiki/IBM_Quantum_Platform",
+    "https://en.wikipedia.org/wiki/IBM_Quantum_System_One",
+    "https://en.wikipedia.org/wiki/List_of_companies_involved_in_quantum_computing,_communication_or_sensing",
+    "https://www-api.ibm.com/search/api/v2",
+    "https://www.ibm.com/careers/us-en/search/?search=Quantum",
+    "https://www.ibm.com/contact/global",
+    "https://geocoding.geo.census.gov/geocoder/"
+   ],
+   "confidence": "medium",
+   "id": "ibm-quantum",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "ID Quantique",
+   "aliases": [
+    "IDQ",
+    "ID Quantique SA"
+   ],
+   "native_name": null,
+   "website": "https://www.idquantique.com",
+   "category": "sensing_networking",
+   "tags": [
+    "qkd",
+    "quantum_networking",
+    "qrng"
+   ],
+   "founded": 2001,
+   "hq_city": "Geneva",
+   "hq_country": "Switzerland",
+   "description": "Makes quantum key distribution systems, quantum random number generators and single-photon detectors.",
+   "parent": "IonQ",
+   "funding_usd_bn": null,
+   "funding_note": "Majority-owned by IonQ since 2025",
+   "employees": 130,
+   "founders": [
+    "Grégoire Ribordy",
+    "Nicolas Gisin",
+    "Hugo Zbinden",
+    "Olivier Guinnard"
+   ],
+   "products": [
+    "Clavis XG",
+    "Clavis XGR",
+    "Quantis QRNG",
+    "ID Qube",
+    "ID1000"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Geneva",
+     "region": null,
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Rue Eugène-Marziano 25, 1227 Acacias-Genève",
+     "lat": 46.191387,
+     "lng": 6.130531,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.3603,
+     "lng": -71.0578,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Vienna",
+     "region": "Vienna",
+     "country": "Austria",
+     "country_code": "AT",
+     "address": null,
+     "lat": 48.2083,
+     "lng": 16.3725,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": null,
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seongnam",
+     "region": "Gyeonggi",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": null,
+     "lat": 37.433,
+     "lng": 127.15,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.idquantique.com/about-idq/careers/",
+    "https://www.idquantique.com/contact-promise/",
+    "https://en.wikipedia.org/wiki/ID_Quantique",
+    "https://www.idquantique.com/",
+    "https://www.idquantique.com/about-idq/contact-us/"
+   ],
+   "confidence": "high",
+   "id": "id-quantique",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Infleqtion",
+   "aliases": [
+    "ColdQuanta"
+   ],
+   "native_name": null,
+   "website": "https://infleqtion.com",
+   "category": "atoms_ions",
+   "tags": [
+    "neutral_atom",
+    "quantum_sensing",
+    "clocks",
+    "public"
+   ],
+   "founded": 2007,
+   "hq_city": "Louisville",
+   "hq_country": "United States",
+   "description": "Builds neutral-atom quantum computers (Sqale) and quantum sensing products such as the Tiqker atomic clock; founded as ColdQuanta and listed on the NYSE in February 2026.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Public company, listed on the NYSE (INFQ) since 17 February 2026",
+   "employees": null,
+   "founders": [
+    "Dana Anderson"
+   ],
+   "products": [
+    "Sqale",
+    "Tiqker"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Louisville",
+     "region": "CO",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1315 West Century Drive, Louisville, CO 80027",
+     "lat": 39.973193,
+     "lng": -105.168681,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Boulder",
+     "region": "CO",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Suite 100, 3030 Sterling Circle, Boulder, CO 80301",
+     "lat": 40.031964,
+     "lng": -105.227406,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "125 S Wacker Drive, Suite 3100, Chicago, IL 60606",
+     "lat": 41.880285,
+     "lng": -87.636648,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Madison",
+     "region": "WI",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Suite 105, 612 West Main Street, Madison, WI 53703",
+     "lat": 43.067213,
+     "lng": -89.392557,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Kidlington",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Unit 1, Innovation Quarter, Oxford Technology Park, Technology Drive, Kidlington OX5 1GN",
+     "lat": 51.828815,
+     "lng": -1.311147,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Melbourne",
+     "region": "Victoria",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Melbourne Connect, Level 5, 700 Swanston St, Carlton VIC 3053",
+     "lat": -37.81417,
+     "lng": 144.96306,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Harwell",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.597,
+     "lng": -1.293,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://infleqtion.com/about/",
+    "https://infleqtion.com/contact-us/",
+    "https://infleqtion.com/",
+    "https://thequantuminsider.com/2026/12/11/infleqtion-founder-dana-anderson-national-academy-inventors/",
+    "https://apply.workable.com/api/v1/widget/accounts/coldquanta",
+    "https://api.postcodes.io/postcodes/OX51GN"
+   ],
+   "confidence": "high",
+   "id": "infleqtion",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "IonQ",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://ionq.com",
+   "category": "atoms_ions",
+   "tags": [
+    "trapped_ion",
+    "quantum_networking",
+    "quantum_sensing",
+    "qkd",
+    "cloud_access",
+    "public"
+   ],
+   "founded": 2015,
+   "hq_city": "College Park",
+   "hq_country": "United States",
+   "description": "Builds trapped-ion quantum computers and, through acquisitions including Oxford Ionics, ID Quantique, Lightsynq, Qubitekk and Vector Atomic, quantum networking, security and sensing products.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Public company, listed on the NYSE (IONQ)",
+   "employees": 1132,
+   "founders": [
+    "Chris Monroe",
+    "Jungsang Kim"
+   ],
+   "products": [
+    "Tempo",
+    "Forte",
+    "Forte Enterprise",
+    "Superion"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "College Park",
+     "region": "MD",
+     "country": "United States",
+     "country_code": "US",
+     "address": "4505 Campus Drive, College Park, MD 20740",
+     "lat": 38.99667,
+     "lng": -76.9275,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Bothell",
+     "region": "WA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 47.75778,
+     "lng": -122.2025,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Louisville",
+     "region": "CO",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 39.97056,
+     "lng": -105.13056,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Boulder",
+     "region": "CO",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 39.99333,
+     "lng": -105.245,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santa Clara",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.35444,
+     "lng": -121.96917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.36028,
+     "lng": -71.05778,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Oxford",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.75194,
+     "lng": -1.25778,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Geneva",
+     "region": "Geneva",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": null,
+     "lat": 46.20167,
+     "lng": 6.14694,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gothenburg",
+     "region": "Västra Götaland",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": null,
+     "lat": 57.7075,
+     "lng": 11.9675,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": "Seoul",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": null,
+     "lat": 37.56,
+     "lng": 126.99,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "San Francisco",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.7775,
+     "lng": -122.4164,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://ionq.com/company",
+    "https://ionq.com/contact",
+    "https://ionq.com/",
+    "https://en.wikipedia.org/wiki/IonQ",
+    "https://boards-api.greenhouse.io/v1/boards/ionq/jobs",
+    "https://www.finsmes.com/2025/06/ionq-to-acquire-oxford-ionics.html",
+    "https://www.finsmes.com/2025/05/ionq-closes-acquisition-of-id-quantique.html",
+    "https://www.finsmes.com/2025/10/ionq-acquires-vector-atomic.html",
+    "https://www.finsmes.com/2025/06/ionq-closes-acquisition-of-lightsynq.html",
+    "https://www.finsmes.com/2024/11/ionq-to-acquire-qubitekk.html",
+    "https://s28.q4cdn.com/828571518/files/doc_financials/2025/ar/IONQ-2025-Annual-Report.pdf",
+    "https://investors.ionq.com/financials/annual-reports/default.aspx"
+   ],
+   "confidence": "high",
+   "id": "ionq",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "IQM Quantum Computers",
+   "aliases": [
+    "IQM",
+    "IQM Quantum Computers Plc"
+   ],
+   "native_name": null,
+   "website": "https://iqm.tech",
+   "category": "superconducting",
+   "tags": [
+    "superconducting",
+    "cloud_access",
+    "public"
+   ],
+   "founded": 2018,
+   "hq_city": "Espoo",
+   "hq_country": "Finland",
+   "description": "Builds superconducting quantum computers for on-premises installation at customer sites and offers cloud access to its systems.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Dual-listed on the Nasdaq Global Select Market and Nasdaq Helsinki (IQMX) since July 2026; raised EUR 82.5 million in its first share offering on Nasdaq Helsinki in December 2026",
+   "employees": 300,
+   "founders": [
+    "Jan Goetz",
+    "and others"
+   ],
+   "products": [
+    "IQM Radiance"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Espoo",
+     "region": null,
+     "country": "Finland",
+     "country_code": "FI",
+     "address": "Keilalahdentie 2-4, 02150 Espoo",
+     "lat": 60.2056,
+     "lng": 24.6556,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Munich",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Georg-Brauchle-Ring 23-25, 80992 Munich",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": "4 Rue Royale, 75001 Paris",
+     "lat": 48.8567,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "2 Shenton Way #18-01, SGX Centre 1, Singapore 068804",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Riverdale Park",
+     "region": "MD",
+     "country": "United States",
+     "country_code": "US",
+     "address": "5700 Rivertech Ct, Suite 220, Riverdale, MD 20737",
+     "lat": 38.967446,
+     "lng": -76.929762,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Warsaw",
+     "region": null,
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "Stanisława Moniuszki 1A, 00-014 Warszawa",
+     "lat": 52.23,
+     "lng": 21.0111,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": null,
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Paseo de la Castellana 200, oficina 909, 28046 Madrid",
+     "lat": 40.462393,
+     "lng": -3.688977,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://iqm.tech/contact/",
+    "https://iqm.tech/careers/",
+    "https://iqm.tech/imprint/",
+    "https://thequantuminsider.com/2026/12/08/iqm-82-5-million-first-nasdaq-helsinki-share-offering/",
+    "https://iqm.tech/company/about-iqm/",
+    "https://www.cartociudad.es/geocoder/api/geocoder/candidatesJsonp?limit=5&q=Paseo%20de%20la%20Castellana%20200%2C%20Madrid",
+    "https://geocoding.geo.census.gov/geocoder/locations/addressbatch (benchmark=Public_AR_Census2020)",
+    "https://iqm.tech/press-releases/iqm-quantum-computers-raises-eur-82-5-million-in-its-first-share-offering-on-nasdaq-helsinki-to-accelerate-its-path-to-fault-tolerant-quantum-computing/"
+   ],
+   "confidence": "high",
+   "id": "iqm-quantum-computers",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "kiutra",
+   "aliases": [
+    "kiutra GmbH"
+   ],
+   "native_name": null,
+   "website": "https://kiutra.com",
+   "category": "enabling_tech",
+   "tags": [
+    "cryogenics"
+   ],
+   "founded": 2018,
+   "hq_city": "Munich",
+   "hq_country": "Germany",
+   "description": "Makes helium-free magnetic cryostats for quantum technology and materials research.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 50,
+   "founders": [
+    "Alexander Regnat",
+    "Tomek Schulz",
+    "Jan Spallek"
+   ],
+   "products": [
+    "L-Type Rapid"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Munich",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Flößergasse 2, 81369 Munich",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://kiutra.com/company",
+    "https://kiutra.com/company/careers",
+    "https://kiutra.com/"
+   ],
+   "confidence": "high",
+   "id": "kiutra",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "MatriQ",
+   "aliases": [
+    "Hangzhou MatriQ Computing Co., Ltd."
+   ],
+   "native_name": null,
+   "website": null,
+   "category": "atoms_ions",
+   "tags": [
+    "neutral_atom"
+   ],
+   "founded": 2025,
+   "hq_city": "Hangzhou",
+   "hq_country": "China",
+   "description": "Hangzhou-based developer of full-stack neutral-atom quantum computers, which says it has built and stably run a defect-free array of up to 2,310 physical qubits.",
+   "parent": null,
+   "funding_usd_bn": 0.14,
+   "funding_note": "More than 1 billion yuan (over US$140M) raised across five consecutive equity rounds within a year, the latest a Series B of several hundred million yuan in November 2026 with backers including Hangzhou Industrial Investment Group and Bosch Venture Capital.",
+   "employees": null,
+   "founders": [
+    "Xia Xiyuan"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Hangzhou",
+     "region": "Zhejiang",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 30.267,
+     "lng": 120.153,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://dealroom.co/news/174524-neutral-atom-quantum-startup-matriq-raises-series-b-tops-140m-in-a-year/",
+    "https://eu.36kr.com/en/p/4077393088386184",
+    "https://en.wikipedia.org/wiki/Hangzhou"
+   ],
+   "confidence": "medium",
+   "id": "matriq",
+   "segments": [
+    "q24_cov"
+   ]
+  },
+  {
+   "name": "Maybell Quantum",
+   "aliases": [
+    "Maybell Quantum Industries"
+   ],
+   "native_name": null,
+   "website": "https://www.maybellquantum.com",
+   "category": "enabling_tech",
+   "tags": [
+    "cryogenics"
+   ],
+   "founded": 2021,
+   "hq_city": "Denver",
+   "hq_country": "United States",
+   "description": "Designs and builds dilution refrigerators and cryogenic infrastructure for quantum computers, manufactured in Denver.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a $25 million Series A in March 2024 (FinSMEs)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Fridge",
+    "Fridge+",
+    "Big Fridge",
+    "Fast Fridge",
+    "ColdCloud"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Denver",
+     "region": "CO",
+     "country": "United States",
+     "country_code": "US",
+     "address": "7100 Broadway, Building 3, Suite D-E, Denver, CO 80221",
+     "lat": 39.825166,
+     "lng": -104.987312,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": null,
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Helsinki",
+     "region": "Uusimaa",
+     "country": "Finland",
+     "country_code": "FI",
+     "address": null,
+     "lat": 60.17083,
+     "lng": 24.9375,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.maybellquantum.com/about",
+    "https://www.maybellquantum.com/",
+    "https://boards-api.greenhouse.io/v1/boards/maybellquantum/jobs",
+    "https://www.finsmes.com/2024/03/maybell-quantum-raises-25m-in-series-a-funding.html",
+    "https://www.maybellquantum.com/privacy"
+   ],
+   "confidence": "medium",
+   "id": "maybell-quantum",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "Microsoft Azure Quantum",
+   "aliases": [
+    "Microsoft Quantum",
+    "Azure Quantum"
+   ],
+   "native_name": null,
+   "website": "https://quantum.microsoft.com",
+   "category": "photonic_spin",
+   "tags": [
+    "topological",
+    "cloud_access",
+    "division"
+   ],
+   "founded": null,
+   "hq_city": "Redmond",
+   "hq_country": "United States",
+   "description": "Microsoft's quantum computing unit, which develops topological qubit processors (Majorana 1 and Majorana 2) and runs the Azure Quantum cloud platform; its largest quantum site is a lab in Lyngby, Denmark.",
+   "parent": "Microsoft",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Majorana 2",
+    "Azure Quantum"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Redmond",
+     "region": "WA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 47.67611,
+     "lng": -122.11694,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Kongens Lyngby",
+     "region": "Capital Region",
+     "country": "Denmark",
+     "country_code": "DK",
+     "address": null,
+     "lat": 55.775,
+     "lng": 12.501944,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://quantum.microsoft.com/",
+    "https://en.wikipedia.org/wiki/Azure_Quantum",
+    "https://en.wikipedia.org/wiki/Majorana_1",
+    "https://en.wikipedia.org/wiki/List_of_companies_involved_in_quantum_computing,_communication_or_sensing",
+    "https://thequantuminsider.com/2025/11/13/microsoft-denmark-expansion-creates-the-companys-largest-quantum-site/",
+    "https://thequantuminsider.com/2026/11/05/majorana-qubits-explained-the-quantum-kid-goes-inside-microsofts-quantum-lab/"
+   ],
+   "confidence": "medium",
+   "id": "microsoft-azure-quantum",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "Monarch Quantum",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://monarchquantum.com",
+   "category": "enabling_tech",
+   "tags": [
+    "photonic",
+    "lasers"
+   ],
+   "founded": null,
+   "hq_city": "San Diego",
+   "hq_country": "United States",
+   "description": "Develops integrated photonics hardware for quantum technologies.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised $55 million in April 2026 (FinSMEs)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "San Diego",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "10150 Meanley Dr, Suite 100, San Diego, CA 92131",
+     "lat": 32.909106,
+     "lng": -117.107568,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Mountain View",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Monarch Quantum – Advanced Robotics & Packaging",
+     "lat": 37.3861,
+     "lng": -122.0839,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Monarch Quantum – PIC Center of Excellence",
+     "lat": 42.3603,
+     "lng": -71.0578,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://monarchquantum.com/",
+    "https://www.finsmes.com/2026/04/monarch-quantum-raises-55m-in-funding.html",
+    "https://monarchquantum.com/locations/"
+   ],
+   "confidence": "medium",
+   "id": "monarch-quantum",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "Multiverse Computing",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://multiversecomputing.com",
+   "category": "software",
+   "tags": [
+    "quantum_inspired",
+    "ai_compression"
+   ],
+   "founded": 2019,
+   "hq_city": "San Sebastián",
+   "hq_country": "Spain",
+   "description": "Develops quantum and quantum-inspired software, including tensor-network compression of AI models and optimisation tools.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a €189m ($215m) Series B in June 2025, per The Quantum Insider",
+   "employees": 480,
+   "founders": [
+    "Enrique Lizaso",
+    "Román Orús",
+    "Alfonso Rubio",
+    "and others"
+   ],
+   "products": [
+    "CompactifAI",
+    "Singularity"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "San Sebastián",
+     "region": null,
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Parque Científico y Tecnológico de Gipuzkoa, Paseo de Miramón 170, Planta 2, 20014 Donostia/San Sebastián, Spain",
+     "lat": 43.3214,
+     "lng": -1.9856,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Paris",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": null,
+     "lat": 48.8567,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://multiversecomputing.com/contact-us",
+    "https://multiversecomputing.com/join-us",
+    "https://en.wikipedia.org/wiki/Multiverse_Computing",
+    "https://thequantuminsider.com/2025/06/12/multiverse-computing-raises-215-million-to-scale-technology-that-compresses-llms-by-up-to-95/",
+    "https://multiversecomputing.com/our-team",
+    "https://multiversecomputing.com/locations",
+    "https://www.cartociudad.es/geocoder/api/geocoder/find"
+   ],
+   "confidence": "medium",
+   "id": "multiverse-computing-2",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Nord Quantique",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://nordquantique.ca",
+   "category": "superconducting",
+   "tags": [
+    "superconducting",
+    "error_correction"
+   ],
+   "founded": 2020,
+   "hq_city": "Sherbrooke",
+   "hq_country": "Canada",
+   "description": "Develops fault-tolerant quantum computers that encode qubits in bosonic modes (grid states) of superconducting cavities with built-in error correction.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised $30 million in May 2026 at a $1.4 billion valuation and a further $34 million in December 2026 (FinSMEs)",
+   "employees": null,
+   "founders": [
+    "Julien Camirand Lemyre",
+    "Philippe St-Jean"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Sherbrooke",
+     "region": "QC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1950 rue Roy, Sherbrooke, QC J1K 1B7",
+     "lat": 45.390167,
+     "lng": -71.92218,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://nordquantique.ca/en",
+    "https://www.finsmes.com/2026/05/nord-quantique-raises-30m-in-funding-valued-at-1-4-billion.html",
+    "https://www.finsmes.com/2026/12/nord-quantique-raises-additional-34m-in-series-a-funding.html",
+    "https://www.nordquantique.com/people/"
+   ],
+   "confidence": "medium",
+   "id": "nord-quantique",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "Nu Quantum",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.nu-quantum.com",
+   "category": "sensing_networking",
+   "tags": [
+    "quantum_networking",
+    "photonic"
+   ],
+   "founded": 2018,
+   "hq_city": "Cambridge",
+   "hq_country": "United Kingdom",
+   "description": "Builds quantum networking hardware to link quantum processors into distributed quantum computers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a $60m Series A in December 2025, per The Quantum Insider",
+   "employees": 65,
+   "founders": [
+    "Carmen Palacios-Berraquero"
+   ],
+   "products": [
+    "Qubit-Photon Interface",
+    "Quantum Networking Unit"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Cambridge",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Broers Building, 21 JJ Thomson Avenue, Cambridge CB3 0FA",
+     "lat": 52.20885,
+     "lng": 0.090463,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 34.05,
+     "lng": -118.25,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.nu-quantum.com/contact",
+    "https://www.nu-quantum.com/about-us",
+    "https://thequantuminsider.com/2026/07/24/9-quantum-computing-companies-working-with-photonics/",
+    "https://find-and-update.company-information.service.gov.uk/company/11568868/filing-history",
+    "https://www.nu-quantum.com/"
+   ],
+   "confidence": "high",
+   "id": "nu-quantum",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "NVision",
+   "aliases": [
+    "NVision Quantum",
+    "NVision Quantum Technologies"
+   ],
+   "native_name": null,
+   "website": "https://www.nvision-quantum.com",
+   "category": "sensing_networking",
+   "tags": [
+    "quantum_sensing",
+    "photonic",
+    "healthcare"
+   ],
+   "founded": null,
+   "hq_city": "Ulm",
+   "hq_country": "Germany",
+   "description": "Develops quantum technology for healthcare: its POLARIS polarizer uses parahydrogen-induced polarization to boost the MRI signal of metabolic imaging agents, and it is building a photonic quantum computer based on organic-molecule qubits.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "$55M Series B anchored by Abbott (May 2026, The Quantum Insider)",
+   "employees": null,
+   "founders": [
+    "Sella Brosh",
+    "and others"
+   ],
+   "products": [
+    "POLARIS"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Ulm",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "89081 Ulm, Germany",
+     "lat": 48.3986,
+     "lng": 9.9911,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://thequantuminsider.com/2026/05/13/nvision-quantum-sensing-quantum-computing-therapies/",
+    "https://www.nvision-imaging.com/imprint",
+    "https://www.nvision-imaging.com",
+    "https://www.nvision-quantum.com/legal/imprint"
+   ],
+   "confidence": "medium",
+   "id": "nvision",
+   "segments": [
+    "q2_cov"
+   ]
+  },
+  {
+   "name": "Oratomic",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.oratomic.com",
+   "category": "atoms_ions",
+   "tags": [
+    "neutral_atom",
+    "error_correction"
+   ],
+   "founded": 2026,
+   "hq_city": "Pasadena",
+   "hq_country": "United States",
+   "description": "Develops fault-tolerant quantum computers that use light and neutral atoms with low-overhead quantum error correction.",
+   "parent": null,
+   "funding_usd_bn": 0.775,
+   "funding_note": "Total raised since its March 2026 launch, per FinSMEs (2026-10)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Pasadena",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 34.1475,
+     "lng": -118.1439,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.oratomic.com/",
+    "https://api.ashbyhq.com/posting-api/job-board/oratomic",
+    "https://www.finsmes.com/2026/10/oratomic-raises-775m-in-total-funding.html",
+    "https://www.finsmes.com/2026/07/oratomic-raises-300m-in-series-a-funding.html",
+    "https://en.wikipedia.org/wiki/List_of_companies_involved_in_quantum_computing,_communication_or_sensing"
+   ],
+   "confidence": "medium",
+   "id": "oratomic",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "ORCA Computing",
+   "aliases": [
+    "ORCA"
+   ],
+   "native_name": null,
+   "website": "https://orcacomputing.com",
+   "category": "photonic_spin",
+   "tags": [
+    "photonic"
+   ],
+   "founded": 2019,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "description": "British photonic quantum computing company spun out of the University of Oxford in 2019. It builds PT Series photonic quantum systems, including the third-generation PT-3 accelerator for enterprise data centres, and has deployed 12 systems worldwide.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised £56.3 million in total, including a £32 million Series B led by Quantonation and Moulton Goodies Limited (December 2026)",
+   "employees": 45,
+   "founders": [
+    "Richard Murray",
+    "Josh Nunn",
+    "and others"
+   ],
+   "products": [
+    "PT-3"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Lower Ground Floor, 30 Eastbourne Terrace, London W2 6LA",
+     "lat": 51.516458,
+     "lng": -0.178696,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Austin",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "",
+     "lat": 30.26722,
+     "lng": -97.74306,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://orcacomputing.com/about/",
+    "https://thequantuminsider.com/2026/12/17/orca-computing-raises-32-million-series-b-funding/",
+    "https://api.postcodes.io/postcodes/W26LA",
+    "https://orcacomputing.com/orca-computing-secures-32m-series-b-appoints-new-cto-and-wins-landmark-government-investment/"
+   ],
+   "confidence": "high",
+   "id": "orca-computing",
+   "segments": [
+    "q6_cov"
+   ]
+  },
+  {
+   "name": "Origin Quantum",
+   "aliases": [
+    "Origin Quantum Computing Technology (Hefei) Co., Ltd.",
+    "OriginQ"
+   ],
+   "native_name": "本源量子",
+   "website": "https://originqc.com.cn",
+   "category": "superconducting",
+   "tags": [
+    "superconducting",
+    "cloud_access",
+    "cryogenics"
+   ],
+   "founded": 2017,
+   "hq_city": "Hefei",
+   "hq_country": "China",
+   "description": "Builds superconducting quantum computers, including the 180-qubit Origin Wukong-180, together with their control systems, dilution refrigerators, the Origin Pilot operating system and quantum cloud access.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Series B of about USD 148 million in July 2022 led by the China Internet Investment Fund; began STAR Market IPO tutoring in September 2025 (The Quantum Insider, 2026-04).",
+   "employees": null,
+   "founders": [
+    "Guo Guoping",
+    "Guo Guangcan"
+   ],
+   "products": [
+    "Origin Wukong",
+    "Origin Pilot",
+    "Tianji",
+    "SL400",
+    "ChemiQ"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Hefei",
+     "region": "Anhui",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Zhong an Chuang Gu Sci. Park D8, Hefei High-Tech Zone, Hefei, Anhui",
+     "lat": 31.8206,
+     "lng": 117.2273,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Chengdu",
+     "region": "Sichuan",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Origin Keyi (Chengdu) Technology Co., Ltd. (subsidiary)",
+     "lat": 30.66,
+     "lng": 104.06333,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://originqc.com.cn/en/about",
+    "https://originqc.com.cn/zh/about",
+    "https://thequantuminsider.com/2026/04/06/chinas-quantum-sector-sees-investment-surge-as-larger-funding-rounds-return/",
+    "https://thequantuminsider.com/2026/05/15/10-plus-companies-leading-the-quantum-technologies-race-in-china/"
+   ],
+   "confidence": "medium",
+   "id": "origin-quantum",
+   "segments": [
+    "q1_asia"
+   ]
+  },
+  {
+   "name": "Oxford Quantum Circuits",
+   "aliases": [
+    "OQC"
+   ],
+   "native_name": null,
+   "website": "https://oqc.tech",
+   "category": "superconducting",
+   "tags": [
+    "superconducting",
+    "cloud_access"
+   ],
+   "founded": 2017,
+   "hq_city": "Reading",
+   "hq_country": "United Kingdom",
+   "description": "Builds superconducting quantum computers and places them in partner data centres, with access as a service.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a £260m ($350m) Series C in June 2026, per The Quantum Insider",
+   "employees": null,
+   "founders": [
+    "Peter Leek"
+   ],
+   "products": [
+    "OQC Toshiko",
+    "OQC GENESIS"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Reading",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Thames Valley Science Park, Reading, RG2 9LH",
+     "lat": 51.415235,
+     "lng": -0.941228,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Barcelona",
+     "region": "Catalonia",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": null,
+     "lat": 41.3828,
+     "lng": 2.1769,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7128,
+     "lng": -74.0061,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://oqc.tech/",
+    "https://oqc.tech/company/",
+    "https://en.wikipedia.org/wiki/Oxford_Quantum_Circuits",
+    "https://thequantuminsider.com/2026/06/03/oqc-raises-260-million-in-series-c/",
+    "https://apply.workable.com/api/v1/widget/accounts/oxford-quantum-circuits-8",
+    "https://oqc.tech/get-in-touch/"
+   ],
+   "confidence": "high",
+   "id": "oxford-quantum-circuits",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Pasqal",
+   "aliases": [
+    "PASQAL",
+    "PASQAL SAS",
+    "Pasqal Holding SA"
+   ],
+   "native_name": null,
+   "website": "https://www.pasqal.com",
+   "category": "atoms_ions",
+   "tags": [
+    "neutral_atom",
+    "cloud_access",
+    "public"
+   ],
+   "founded": 2019,
+   "hq_city": "Palaiseau",
+   "hq_country": "France",
+   "description": "Builds neutral-atom quantum computers for on-premises deployment and cloud access, with software for industrial workloads.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (PSQL) as Pasqal Holding SA",
+   "employees": 300,
+   "founders": [
+    "Alain Aspect",
+    "and others"
+   ],
+   "products": [
+    "Orion Gamma",
+    "Vela",
+    "Centaurus"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Palaiseau",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": "24 rue Emile Baudot, 91120 Palaiseau",
+     "lat": 48.7182,
+     "lng": 2.26549,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Riyadh",
+     "region": null,
+     "country": "Saudi Arabia",
+     "country_code": "SA",
+     "address": "3071 Anas Bin Malik Road, Al Malqa District, Riyadh",
+     "lat": 24.6383,
+     "lng": 46.715,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sherbrooke",
+     "region": "QC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1950 rue Roy, Espace Quantique 1, Sherbrooke QC J1K 1B7",
+     "lat": 45.390167,
+     "lng": -71.92218,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "The Wrigley Building, Suite S1020, 400 North Michigan Avenue, Chicago, IL 60611",
+     "lat": 41.889367,
+     "lng": -87.624394,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": null,
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "311 Gangnam-daero, Seocho-gu, Seoul",
+     "lat": 37.56,
+     "lng": 126.99,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.pasqal.com/",
+    "https://www.pasqal.com/about-us/",
+    "https://www.pasqal.com/legal/notices/",
+    "https://thequantuminsider.com/2026/11/30/french-national-quantum-update-november-2026/",
+    "https://www.pasqal.com/solutions/hardware/"
+   ],
+   "confidence": "high",
+   "id": "pasqal",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Phasecraft",
+   "aliases": [
+    "Phasecraft Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.phasecraft.io",
+   "category": "software",
+   "tags": [
+    "quantum_software",
+    "algorithms"
+   ],
+   "founded": 2018,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "description": "Develops quantum algorithms and software for simulating materials, chemistry and energy problems.",
+   "parent": null,
+   "funding_usd_bn": 0.05,
+   "funding_note": "More than $50m raised in total after a $34m Series B, per The Quantum Insider (September 2025)",
+   "employees": 36,
+   "founders": [
+    "Ashley Montanaro",
+    "Toby Cubitt",
+    "John Morton"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "77 Charlotte St., London W1T 4PW",
+     "lat": 51.520224,
+     "lng": -0.136802,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Bristol",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.4536,
+     "lng": -2.5975,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Arlington",
+     "region": "VA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 38.8803,
+     "lng": -77.1083,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.phasecraft.io/contact",
+    "https://www.phasecraft.io/careers",
+    "https://en.wikipedia.org/wiki/Phasecraft",
+    "https://thequantuminsider.com/2025/09/02/phasecraft-raises-34-million-from-plural-playground-global-and-novo-holdings/",
+    "https://find-and-update.company-information.service.gov.uk/company/11211343/filing-history"
+   ],
+   "confidence": "high",
+   "id": "phasecraft",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Photonic Inc.",
+   "aliases": [
+    "Photonic"
+   ],
+   "native_name": null,
+   "website": "https://photonic.com",
+   "category": "photonic_spin",
+   "tags": [
+    "spin_qubits",
+    "photonic",
+    "quantum_networking"
+   ],
+   "founded": 2016,
+   "hq_city": "Vancouver",
+   "hq_country": "Canada",
+   "description": "Develops distributed quantum computing and networking systems built on photonically linked silicon spin qubits.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised over US$200 million (C$275 million) at a US$2 billion post-money valuation in May 2026 (FinSMEs)",
+   "employees": null,
+   "founders": [
+    "Stephanie Simmons",
+    "Michael Thewalt"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Vancouver",
+     "region": "BC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 49.26083,
+     "lng": -123.11389,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Coquitlam",
+     "region": "British Columbia",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 49.2839,
+     "lng": -122.7919,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://photonic.com/",
+    "https://www.finsmes.com/2026/05/photonic-raises-over-usd200m-275m-cad-in-funding-at-2-billion-usd-post-money-valuation.html",
+    "https://www.finsmes.com/2026/01/photonic-raises-usd130m-in-funding.html",
+    "https://careers.photonic.com/postings.json",
+    "https://photonic.com/careers/",
+    "https://photonic.com/about-us/"
+   ],
+   "confidence": "medium",
+   "id": "photonic-inc",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "planqc",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.planqc.eu",
+   "category": "atoms_ions",
+   "tags": [
+    "neutral_atom"
+   ],
+   "founded": 2022,
+   "hq_city": "Munich",
+   "hq_country": "Germany",
+   "description": "Builds neutral-atom quantum computers.",
+   "parent": null,
+   "funding_usd_bn": 0.0604,
+   "funding_note": "About $60.4m in private funding over three rounds, per The Quantum Insider (December 2026)",
+   "employees": 130,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Munich",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Cambridge",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 52.205,
+     "lng": 0.1225,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://thequantuminsider.com/2026/11/23/planqc-expands-into-the-uk-with-new-cambridge-site/",
+    "https://en.wikipedia.org/wiki/Planqc"
+   ],
+   "confidence": "medium",
+   "id": "planqc",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "PQShield",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://pqshield.com",
+   "category": "sensing_networking",
+   "tags": [
+    "post_quantum_crypto"
+   ],
+   "founded": 2018,
+   "hq_city": "Oxford",
+   "hq_country": "United Kingdom",
+   "description": "Develops post-quantum cryptography hardware IP and software libraries for chips and devices.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a $37m Series B in June 2024, per The Quantum Insider",
+   "employees": null,
+   "founders": [
+    "Ali El Kaafarani"
+   ],
+   "products": [
+    "PQPlatform",
+    "PQPerform",
+    "PQMicroLib",
+    "PQCryptoLib"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Oxford",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Prama House, 267 Banbury Road, Oxford OX2 7HT",
+     "lat": 51.778909,
+     "lng": -1.265783,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Paris",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": "WeWork Bercy, 8 Rue des Pirogues de Bercy, 75012 Paris",
+     "lat": 48.831893,
+     "lng": 2.386024,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Amsterdam",
+     "region": null,
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Keizersgracht 62, 1015 CS Amsterdam",
+     "lat": 52.3728,
+     "lng": 4.8936,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "228 East 45th Street, Suite 9E, New York, NY 10017",
+     "lat": 40.75236,
+     "lng": -73.972413,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Campbell",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "900 E Hamilton Ave #100, Campbell, CA 95008",
+     "lat": 37.294172,
+     "lng": -121.935535,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Daiwa Akasaka Bldg. 4F, 2-14-5 Akasaka, Minato-ku, Tokyo 107-0052",
+     "lat": 35.672062,
+     "lng": 139.737106,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://pqshield.com/contact/",
+    "https://thequantuminsider.com/2024/06/20/pqshield-raises-37-million-in-series-b-funding/",
+    "https://pqshield.com/",
+    "https://pqshield.com/team/",
+    "https://find-and-update.company-information.service.gov.uk/company/11388567/filing-history",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E8%B5%A4%E5%9D%822-14-5"
+   ],
+   "confidence": "high",
+   "id": "pqshield",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Project Eleven",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.projecteleven.com",
+   "category": "software",
+   "tags": [
+    "post_quantum_crypto"
+   ],
+   "founded": null,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Builds post-quantum security and migration tools for digital assets.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a $20 million Series A in January 2026 (FinSMEs)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7128,
+     "lng": -74.0061,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.finsmes.com/2026/01/project-eleven-raises-20m-in-series-a-funding.html"
+   ],
+   "confidence": "low",
+   "id": "project-eleven",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "PsiQuantum",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.psiquantum.com",
+   "category": "photonic_spin",
+   "tags": [
+    "photonic",
+    "error_correction"
+   ],
+   "founded": 2016,
+   "hq_city": "Palo Alto",
+   "hq_country": "United States",
+   "description": "Develops a utility-scale, fault-tolerant quantum computer based on silicon photonics, with systems planned in Brisbane and Chicago.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a $1 billion Series E in September 2025 (FinSMEs)",
+   "employees": null,
+   "founders": [
+    "Jeremy O'Brien"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Palo Alto",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.44444,
+     "lng": -122.16,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Milpitas",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.43472,
+     "lng": -121.895,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Daresbury",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 53.3402,
+     "lng": -2.6332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brisbane",
+     "region": "Queensland",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": null,
+     "lat": -27.46778,
+     "lng": 153.02806,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7128,
+     "lng": -74.0061,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/PsiQuantum",
+    "https://boards-api.greenhouse.io/v1/boards/psiquantum/jobs",
+    "https://www.finsmes.com/2025/09/psiquantum-raises-1-billion-in-series-e-funding.html"
+   ],
+   "confidence": "high",
+   "id": "psiquantum",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "Q-CTRL",
+   "aliases": [
+    "Q-CTRL Pty Ltd"
+   ],
+   "native_name": null,
+   "website": "https://q-ctrl.com",
+   "category": "software",
+   "tags": [
+    "software",
+    "error_correction",
+    "quantum_sensing",
+    "navigation"
+   ],
+   "founded": 2017,
+   "hq_city": "Sydney",
+   "hq_country": "Australia",
+   "description": "Makes software that improves the performance of quantum computers, such as Fire Opal, plus education tools and quantum navigation sensors that work without GPS.",
+   "parent": null,
+   "funding_usd_bn": 0.42,
+   "funding_note": "More than USD 420 million raised in total, latest round a Series C (company, 2026-12).",
+   "employees": 220,
+   "founders": [
+    "Michael J. Biercuk"
+   ],
+   "products": [
+    "Fire Opal",
+    "Black Opal"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "93 Shepherd Street, Chippendale NSW 2008",
+     "lat": -33.86778,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.7775,
+     "lng": -122.41639,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santa Monica",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 34.02194,
+     "lng": -118.48139,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Huntsville",
+     "region": "AL",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 34.69333,
+     "lng": -86.56083,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Oxford",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.75194,
+     "lng": -1.25778,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Berlin",
+     "region": "Berlin",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 52.52,
+     "lng": 13.405,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": null,
+     "lat": 35.68972,
+     "lng": 139.69222,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://q-ctrl.com/about",
+    "https://q-ctrl.com/",
+    "https://q-ctrl.com/privacy"
+   ],
+   "confidence": "high",
+   "id": "q-ctrl",
+   "segments": [
+    "q1_asia"
+   ]
+  },
+  {
+   "name": "Qblox",
+   "aliases": [
+    "Qblox B.V."
+   ],
+   "native_name": null,
+   "website": "https://qblox.com",
+   "category": "enabling_tech",
+   "tags": [
+    "control_electronics"
+   ],
+   "founded": null,
+   "hq_city": "Delft",
+   "hq_country": "Netherlands",
+   "description": "Makes modular control and readout electronics for quantum computers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a $26m Series A in June 2024, per The Quantum Insider",
+   "employees": null,
+   "founders": [
+    "Niels Bultink",
+    "Jules van Oven",
+    "and others"
+   ],
+   "products": [
+    "Cluster",
+    "DC Cluster",
+    "Qblox Scheduler"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Delft",
+     "region": null,
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Delftechpark 22, 2628 XH Delft",
+     "lat": 52.0117,
+     "lng": 4.3592,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "99 High St, Suite 804, Boston, MA 02110",
+     "lat": 42.35457,
+     "lng": -71.054596,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://qblox.com/contact",
+    "https://thequantuminsider.com/2024/06/20/qblox-says-26-million-in-series-a-funding-to-accelerate-quantum-control-stack-development/",
+    "https://qblox.com/about",
+    "https://qblox.com/"
+   ],
+   "confidence": "high",
+   "id": "qblox",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Qedma",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.qedma.com",
+   "category": "software",
+   "tags": [
+    "error_mitigation",
+    "quantum_software"
+   ],
+   "founded": 2020,
+   "hq_city": "Tel Aviv",
+   "hq_country": "Israel",
+   "description": "Makes error-suppression and error-mitigation software that runs algorithms on noisy quantum hardware.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a $26m Series A in July 2025, per Quantum Zeitgeist",
+   "employees": null,
+   "founders": [
+    "Asif Sinay",
+    "Dorit Aharonov",
+    "Netanel Lindner"
+   ],
+   "products": [
+    "QESEM"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tel Aviv",
+     "region": null,
+     "country": "Israel",
+     "country_code": "IL",
+     "address": "101 Rokach Blvd., Tel Aviv",
+     "lat": 32.08,
+     "lng": 34.78,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.qedma.com/about/",
+    "https://www.qedma.com/contact-us/",
+    "https://quantumzeitgeist.com/qedma-secures-26m-to-boost-quantum-computing-performance/"
+   ],
+   "confidence": "high",
+   "id": "qedma",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Qilimanjaro Quantum Tech",
+   "aliases": [
+    "Qilimanjaro"
+   ],
+   "native_name": null,
+   "website": "https://qilimanjaro.tech",
+   "category": "superconducting",
+   "tags": [
+    "superconducting",
+    "analog_quantum"
+   ],
+   "founded": 2019,
+   "hq_city": "Barcelona",
+   "hq_country": "Spain",
+   "description": "Builds full-stack superconducting quantum computers, including analog systems installed in supercomputing centres.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "First close of a €19.6m (about $22m) Series A in October 2026, per The Quantum Insider",
+   "employees": 80,
+   "founders": [],
+   "products": [
+    "SpeQtrum Cloud",
+    "QiliSDK",
+    "QiliOS"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Barcelona",
+     "region": null,
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Carrer de Veneçuela, 74, Sant Martí, 08019 Barcelona",
+     "lat": 41.41107,
+     "lng": 2.208888,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://qilimanjaro.tech/contact/",
+    "https://thequantuminsider.com/2026/10/14/qilimanjaro-quantum-tech-announces-nearly-e20-million-first-close-of-series-a-led-by-indra-group/",
+    "https://www.cartociudad.es/geocoder/api/geocoder/candidatesJsonp?limit=5&q=Carrer%20de%20Vene%C3%A7uela%2074%2C%20Barcelona",
+    "https://qilimanjaro.tech/technology/",
+    "https://qilimanjaro.tech/"
+   ],
+   "confidence": "high",
+   "id": "qilimanjaro-quantum-tech",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "QNu Labs",
+   "aliases": [
+    "QuNu Labs",
+    "QuNu Labs Private Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.qnulabs.com",
+   "category": "sensing_networking",
+   "tags": [
+    "qkd",
+    "qrng",
+    "post_quantum_crypto"
+   ],
+   "founded": null,
+   "hq_city": "Bengaluru",
+   "hq_country": "India",
+   "description": "Quantum-safe cybersecurity company offering quantum key distribution, quantum random number generation and post-quantum cryptography products, along with its QShield quantum security platform.",
+   "parent": null,
+   "funding_usd_bn": 0.0394,
+   "funding_note": "Total capital raised ₹375 crore (about $39.4M) after a ₹200 crore Series A1 led by India's National Quantum Mission and Speciale Invest (September 2026)",
+   "employees": null,
+   "founders": [
+    "Sunil Gupta",
+    "Srinivasa Rao Aluri",
+    "Mark Mathias",
+    "Anil Prabhakar"
+   ],
+   "products": [
+    "QShield"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Bengaluru",
+     "region": "Karnataka",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Centenary Building, 2nd Floor, East Wing, 28 M.G. Road, Bengaluru 560025",
+     "lat": 12.9789,
+     "lng": 77.5917,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Austin",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "115 Wild Basin Rd, Suite 307, Austin, TX 78746",
+     "lat": 30.306,
+     "lng": -97.8233,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://thequantuminsider.com/2026/09/09/qnu-labs-raises-%e2%82%b9200-crore-25-million-usd-led-by-national-quantum-mission-and-speciale-invest/",
+    "https://www.qnulabs.com/about-us",
+    "https://www.qnulabs.com/"
+   ],
+   "confidence": "high",
+   "id": "qnu-labs",
+   "segments": [
+    "q3_cov"
+   ]
+  },
+  {
+   "name": "Qolab",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://qolab.ai",
+   "category": "superconducting",
+   "tags": [
+    "superconducting"
+   ],
+   "founded": 2022,
+   "hq_city": "Santa Barbara",
+   "hq_country": "United States",
+   "description": "Develops superconducting quantum processors made with industrial semiconductor manufacturing partners.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Announced initial closings of a $54.2 million Series B in July 2026 (FinSMEs)",
+   "employees": null,
+   "founders": [
+    "Alan Ho",
+    "John Martinis",
+    "Robert McDermott",
+    "and others"
+   ],
+   "products": [
+    "Qolab Start"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Santa Barbara",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 34.417,
+     "lng": -119.7,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Madison",
+     "region": "WI",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 43.07472,
+     "lng": -89.38417,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://qolab.ai/",
+    "https://www.finsmes.com/2026/07/qolab-raises-54-2m-in-series-b-financing.html",
+    "https://www.finsmes.com/2025/01/qolab-raises-over-16-0m-in-series-a-financing.html",
+    "https://qolab.ai/about"
+   ],
+   "confidence": "medium",
+   "id": "qolab",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "QphoX",
+   "aliases": [
+    "QphoX B.V."
+   ],
+   "native_name": null,
+   "website": "https://qphox.eu",
+   "category": "enabling_tech",
+   "tags": [
+    "photonic",
+    "quantum_networking"
+   ],
+   "founded": 2021,
+   "hq_city": "Delft",
+   "hq_country": "Netherlands",
+   "description": "Dutch quantum interconnect company founded in Delft in 2021. Its quantum transducers convert microwave photons into optical photons so that quantum processors can be linked over optical fibre, and it also makes an optical control system that replaces coaxial wiring and a cryogenic microwave switch control module.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a €25 million (US$29 million) Series A co-led by Wind Capital and Santander Climate Fund (December 2026)",
+   "employees": 46,
+   "founders": [
+    "Simon Groeblacher",
+    "Rob Stockill",
+    "and others"
+   ],
+   "products": [
+    "Quantum Transducer",
+    "QphoX Quantum Optical Control System",
+    "Cryogenic Microwave Switch Control Module"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Delft",
+     "region": "South Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Elektronicaweg 10, 2628 XG Delft",
+     "lat": 52.01167,
+     "lng": 4.35917,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://qphox.eu/",
+    "https://qphox.eu/about",
+    "https://qphox.eu/contact",
+    "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+    "https://tech.eu/2026/12/16/qphox-powers-up-quantum-connectivity-with-eur25m-series-a"
+   ],
+   "confidence": "high",
+   "id": "qphox",
+   "segments": [
+    "q6_cov"
+   ]
+  },
+  {
+   "name": "QpiAI",
+   "aliases": [
+    "QpiAI India"
+   ],
+   "native_name": null,
+   "website": "https://www.qpiai.tech",
+   "category": "superconducting",
+   "tags": [
+    "superconducting",
+    "software"
+   ],
+   "founded": null,
+   "hq_city": "Bengaluru",
+   "hq_country": "India",
+   "description": "Builds superconducting quantum computers and chips in India, with its own quantum chip foundry, alongside AI and quantum software for enterprises.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Series A of USD 32 million in July 2025, led by Avataar Ventures and India's National Quantum Mission.",
+   "employees": null,
+   "founders": [
+    "Nagendra Nagaraja"
+   ],
+   "products": [
+    "Kaveri",
+    "QpiAI Gen-1"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Bengaluru",
+     "region": "Karnataka",
+     "country": "India",
+     "country_code": "IN",
+     "address": "4/10, Yashoda Nagar, Jakkur, Bengaluru 560065",
+     "lat": 12.97889,
+     "lng": 77.59167,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Milpitas",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "691 S Milpitas Blvd #217, Milpitas, CA 95035",
+     "lat": 37.42279,
+     "lng": -121.893503,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Espoo",
+     "region": null,
+     "country": "Finland",
+     "country_code": "FI",
+     "address": "QpiAI Finland Oy, Otakaari 5 A, 02150 Espoo",
+     "lat": 60.2056,
+     "lng": 24.6556,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "1 Harbourfront Avenue, #14-07, Keppel Bay Tower, Singapore 098632",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.qpiai.tech/about",
+    "https://thequantuminsider.com/2025/07/17/qpiai-raises-32-million-usd-inr-279-cr-in-series-a-round-led-by-avataar-ventures-and-national-quantum-mission/",
+    "https://thequantuminsider.com/2026/08/17/qpiai-opens-quantum-chip-foundry-in-india-targets-10000-qubit-processors/",
+    "https://www.qpiai.tech/"
+   ],
+   "confidence": "medium",
+   "id": "qpiai",
+   "segments": [
+    "q1_asia"
+   ]
+  },
+  {
+   "name": "qtlabs",
+   "aliases": [
+    "Quantum Technology Laboratories",
+    "Quantum Technology Laboratories GmbH"
+   ],
+   "native_name": null,
+   "website": "https://www.qtlabs.at",
+   "category": "sensing_networking",
+   "tags": [
+    "qkd",
+    "quantum_networking"
+   ],
+   "founded": 2017,
+   "hq_city": "Vienna",
+   "hq_country": "Austria",
+   "description": "Vienna-based maker of optical and quantum communication systems for quantum key distribution on Earth and from space, including entangled-photon sources, quantum receivers, horizontal free-space links, optical ground stations and adaptive optics.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Quantum Sources (EPS/FPS)",
+    "Quantum Receiver",
+    "Horizontal Free-Space Links",
+    "Optical Ground Stations (OGS)",
+    "Adaptive Optics"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Vienna",
+     "region": "Vienna",
+     "country": "Austria",
+     "country_code": "AT",
+     "address": "Clemens-Holzmeister-Straße 6/6, 1100 Vienna",
+     "lat": 48.2083,
+     "lng": 16.3725,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.qtlabs.at/",
+    "https://www.qtlabs.at/company/",
+    "https://www.qtlabs.at/contact/"
+   ],
+   "confidence": "medium",
+   "id": "qtlabs",
+   "segments": [
+    "q37_quantum_cov10"
+   ]
+  },
+  {
+   "name": "QuamCore",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.quamcore.com",
+   "category": "superconducting",
+   "tags": [
+    "superconducting"
+   ],
+   "founded": 2022,
+   "hq_city": "Herzliya",
+   "hq_country": "Israel",
+   "description": "Develops a superconducting quantum computer architecture designed to scale to a million qubits.",
+   "parent": null,
+   "funding_usd_bn": 0.035,
+   "funding_note": "$35m raised in total after a $26m Series A, per The Quantum Insider (August 2025)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Herzliya",
+     "region": null,
+     "country": "Israel",
+     "country_code": "IL",
+     "address": null,
+     "lat": 32.1653,
+     "lng": 34.8458,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.quamcore.com/",
+    "https://thequantuminsider.com/2025/08/04/quamcore-secures-26-million-series-a-to-build-1-million-qubit-quantum-computer/"
+   ],
+   "confidence": "high",
+   "id": "quamcore",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Quandela",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.quandela.com",
+   "category": "photonic_spin",
+   "tags": [
+    "photonic",
+    "cloud_access"
+   ],
+   "founded": 2017,
+   "hq_city": "Massy",
+   "hq_country": "France",
+   "description": "Builds photonic quantum computers from semiconductor single-photon sources, sold on-premises and offered through the cloud.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "More than €200m raised since 2017, per Quandela (December 2026)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Belenos",
+    "Lucy"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Massy",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": "Eiffel Campus, 7 Rue Léonard de Vinci, 91300 Massy",
+     "lat": 48.722352,
+     "lng": 2.266368,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Palaiseau",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": "IPVF cleanroom, 18 Bd Thomas Gobert, 91120 Palaiseau",
+     "lat": 48.7145,
+     "lng": 2.2457,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": "15 Rue du Louvre, 75001 Paris",
+     "lat": 48.863501,
+     "lng": 2.341996,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Munich",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Mühldorfstraße 8, 81671 München",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Montreal",
+     "region": "QC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Mila, 6666 Rue Saint-Urbain, Montréal, QC H2S 3H1",
+     "lat": 45.5089,
+     "lng": -73.5542,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": null,
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "215, 2 Floor, GangNam tower, 415, Teheran-ro, Gangnam-gu, Seoul, Republic of Korea, 06160",
+     "lat": 37.56,
+     "lng": 126.99,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.quandela.com/",
+    "https://www.quandela.com/about-us/",
+    "https://www.quandela.com/about-us/contact-us/",
+    "https://www.quandela.com/about-us/careers/",
+    "https://data.geopf.fr/geocodage/search?limit=3&q=15%20Rue%20du%20Louvre%2075001%20Paris"
+   ],
+   "confidence": "high",
+   "id": "quandela",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Quantinuum",
+   "aliases": [
+    "Quantinuum Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.quantinuum.com",
+   "category": "atoms_ions",
+   "tags": [
+    "trapped_ion",
+    "cloud_access",
+    "error_correction",
+    "public"
+   ],
+   "founded": 2021,
+   "hq_city": "Broomfield",
+   "hq_country": "United States",
+   "description": "Builds trapped-ion quantum computers (System Model H2 and Helios) and quantum software; formed in 2021 by merging Honeywell Quantum Solutions with Cambridge Quantum, and listed on Nasdaq in June 2026.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Public company, listed on Nasdaq (QNT) since its June 2026 IPO; Honeywell retains a large stake",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Helios",
+    "System Model H2",
+    "Nexus",
+    "Quantum Origin",
+    "TKET"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Broomfield",
+     "region": "CO",
+     "country": "United States",
+     "country_code": "US",
+     "address": "303 S Technology Court, Broomfield, CO 80021",
+     "lat": 39.917973,
+     "lng": -105.114643,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Cambridge",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Terrington House, 13-15 Hills Road, Cambridge CB2 1NL",
+     "lat": 52.19787,
+     "lng": 0.129223,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Brooklyn Park",
+     "region": "MN",
+     "country": "United States",
+     "country_code": "US",
+     "address": "8799 Brooklyn Boulevard, Brooklyn Park, MN 55428",
+     "lat": 45.094541,
+     "lng": -93.393267,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Washington",
+     "region": "DC",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 38.90472,
+     "lng": -77.01639,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Partnership House, Carlisle Place, London SW1P 1BX",
+     "lat": 51.495996,
+     "lng": -0.141234,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Oxford",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "17 Beaumont Street, Oxford OX1 2NA",
+     "lat": 51.754821,
+     "lng": -1.261436,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Otemachi Financial City Grand Cube 3F, Global Business Hub Tokyo, 1-9-2 Otemachi, Chiyoda-ku, Tokyo",
+     "lat": 35.688286,
+     "lng": 139.765411,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Munich",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Leopoldstraße 180 , 80804 München Germany",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Malta",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.967,
+     "lng": -73.8,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Salt Lake City",
+     "region": "Utah",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7608,
+     "lng": -111.8911,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "1 Fusionopolis Way, #07-15 Connexis North, Singapore 138632",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Albuquerque",
+     "region": "NM",
+     "country": "United States",
+     "country_code": "US",
+     "address": "",
+     "lat": 35.08444,
+     "lng": -106.65167,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "San Diego",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "",
+     "lat": 32.715,
+     "lng": -117.1625,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quantinuum",
+    "https://www.quantinuum.com/",
+    "https://www.quantinuum.com/company/about",
+    "https://api.eu.lever.co/v0/postings/quantinuum?mode=json",
+    "https://www.quantinuum.com/company/careers",
+    "https://geocoding.geo.census.gov/geocoder/",
+    "https://jobs.eu.lever.co/quantinuum",
+    "https://api.postcodes.io/postcodes/SW1P1BX"
+   ],
+   "confidence": "high",
+   "id": "quantinuum",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "Quantum Art",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.quantum-art.tech",
+   "category": "atoms_ions",
+   "tags": [
+    "trapped_ion"
+   ],
+   "founded": 2022,
+   "hq_city": "Ness Ziona",
+   "hq_country": "Israel",
+   "description": "Builds multi-core trapped-ion quantum computers; a spin-off from the Weizmann Institute of Science.",
+   "parent": null,
+   "funding_usd_bn": 0.124,
+   "funding_note": "$124m raised in total after a $100m Series A, per Technion UK (January 2026)",
+   "employees": null,
+   "founders": [
+    "Tal David",
+    "Amit Ben Kish",
+    "Roee Ozeri",
+    "and others"
+   ],
+   "products": [
+    "Perspective"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Ness Ziona",
+     "region": null,
+     "country": "Israel",
+     "country_code": "IL",
+     "address": null,
+     "lat": 31.933,
+     "lng": 34.8,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://technionuk.org/news-post/israels-quantum-boom-startups-hit-500-million-in-funding-in-2025/",
+    "https://en.wikipedia.org/wiki/List_of_companies_involved_in_quantum_computing,_communication_or_sensing",
+    "https://www.quantum-art.tech/team",
+    "https://www.quantum-art.tech/resources/quantum-art-extends-series-a-funding-to-140-millions-with-participation-from-global-financial-leaders"
+   ],
+   "confidence": "medium",
+   "id": "quantum-art",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Quantum Brilliance",
+   "aliases": [
+    "Quantum Brilliance Pty Ltd"
+   ],
+   "native_name": null,
+   "website": "https://quantumbrilliance.com",
+   "category": "photonic_spin",
+   "tags": [
+    "diamond_nv",
+    "quantum_sensing"
+   ],
+   "founded": 2019,
+   "hq_city": "Sydney",
+   "hq_country": "Australia",
+   "description": "Develops room-temperature quantum computers and quantum sensors built on nitrogen-vacancy centres in diamond, and runs a quantum diamond foundry in Melbourne.",
+   "parent": null,
+   "funding_usd_bn": 0.058,
+   "funding_note": "About USD 58 million raised in total, including a USD 20 million Series A in January 2025 (The Quantum Insider, 2026-07).",
+   "employees": null,
+   "founders": [
+    "Mark Luo"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 1/477 Pitt Street, Sydney NSW 2000",
+     "lat": -33.86778,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Canberra",
+     "region": "ACT",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Quantum engineering team",
+     "lat": -35.29306,
+     "lng": 149.12694,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Melbourne",
+     "region": "VIC",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Quantum Diamond Foundry",
+     "lat": -37.81417,
+     "lng": 144.96306,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Stuttgart",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Industriestrasse 4, 70565 Stuttgart",
+     "lat": 48.7775,
+     "lng": 9.18,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Freiburg im Breisgau",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Tullastrasse 72, 79108 Freiburg i.B.",
+     "lat": 47.995,
+     "lng": 7.85,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Toranomon Hills Business Tower, 15th floor",
+     "lat": 35.68972,
+     "lng": 139.69222,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://quantumbrilliance.com/about-us/",
+    "https://thequantuminsider.com/2026/07/10/8-quantum-computing-companies-working-with-nv-centre-in-diamond-technology/"
+   ],
+   "confidence": "medium",
+   "id": "quantum-brilliance",
+   "segments": [
+    "q1_asia"
+   ]
+  },
+  {
+   "name": "Quantum Computing Inc.",
+   "aliases": [
+    "QCi",
+    "QCI"
+   ],
+   "native_name": null,
+   "website": "https://quantumcomputinginc.com",
+   "category": "photonic_spin",
+   "tags": [
+    "photonic",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Hoboken",
+   "hq_country": "United States",
+   "description": "Develops photonic quantum and optical computing technology for optimisation, sensing and computing customers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Public company, listed on Nasdaq (QUBT)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Dirac-3",
+    "Dirac-3S",
+    "NeuraWave"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Hoboken",
+     "region": "NJ",
+     "country": "United States",
+     "country_code": "US",
+     "address": "5 Marine View Plaza, Suite 214, Hoboken, NJ 07030",
+     "lat": 40.745,
+     "lng": -74.0325,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Tempe",
+     "region": "AZ",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Thin-film lithium niobate (TFLN) chip foundry",
+     "lat": 33.4128,
+     "lng": -111.9431,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://quantumcomputinginc.com/contact",
+    "https://quantumcomputinginc.com/",
+    "https://en.wikipedia.org/wiki/List_of_companies_involved_in_quantum_computing,_communication_or_sensing",
+    "https://thequantuminsider.com/2022/12/21/top-quantum-research-stories-of-2022/",
+    "https://quantumcomputinginc.com/products",
+    "https://quantumcomputinginc.com/company"
+   ],
+   "confidence": "medium",
+   "id": "quantum-computing-inc",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "Quantum Design Oxford",
+   "aliases": [
+    "Oxford Instruments NanoScience"
+   ],
+   "native_name": null,
+   "website": "https://www.qd-oxford.com",
+   "category": "enabling_tech",
+   "tags": [
+    "cryogenics",
+    "division"
+   ],
+   "founded": 1959,
+   "hq_city": "Abingdon",
+   "hq_country": "United Kingdom",
+   "description": "Makes dilution refrigerators and cryogenic systems for quantum computing and low-temperature research; formerly Oxford Instruments NanoScience.",
+   "parent": "Quantum Design International",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [
+    "ProteoxLX",
+    "ProteoxMX",
+    "ProteoxS",
+    "Proteox5mK",
+    "TeslatronPT Plus"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Abingdon",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Tubney Woods, Abingdon, Oxfordshire OX13 5QX",
+     "lat": 51.695371,
+     "lng": -1.353309,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.qd-oxford.com/contact_us.html",
+    "https://thequantuminsider.com/2026/07/10/8-quantum-computing-companies-working-with-nv-centre-in-diamond/",
+    "https://www.qd-oxford.com/"
+   ],
+   "confidence": "medium",
+   "id": "quantum-design-oxford",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Quantum eMotion",
+   "aliases": [
+    "QeM",
+    "Quantum eMotion Corp."
+   ],
+   "native_name": null,
+   "website": "https://www.quantumemotion.com",
+   "category": "sensing_networking",
+   "tags": [
+    "post_quantum_crypto",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Montreal",
+   "hq_country": "Canada",
+   "description": "Montreal company selling quantum random number generation based on electron tunnelling together with post-quantum cryptography software; it completed the acquisition of Plurilock Security in November 2026.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NYSE American (QNC) since February 2026",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "eShield-Q",
+    "Sentry-Q",
+    "eCore-Q"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Montreal",
+     "region": "QC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "2300 Boul Alfred Nobel, Saint-Laurent, QC H4S 2A4",
+     "lat": 45.480595,
+     "lng": -73.760956,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Irvine",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "5270 California Avenue, Irvine, CA 92617",
+     "lat": 33.637957,
+     "lng": -117.850601,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.quantumemotion.com/",
+    "https://www.quantumemotion.com/contact-us",
+    "https://thequantuminsider.com/2026/02/20/quantum-emotion-begins-trading-nyse-american/",
+    "https://thequantuminsider.com/2026/11/26/quantum-emotion-completes-acquisition-plurilock-security/",
+    "https://thequantuminsider.com/2025/04/08/quantum-emotion-launches-u-s-subsidiary-in-california-appoints-cybersecurity-veteran-to-lead-expansion/"
+   ],
+   "confidence": "medium",
+   "id": "quantum-emotion",
+   "segments": [
+    "q7_cov"
+   ]
+  },
+  {
+   "name": "Quantum Machines",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.quantum-machines.co",
+   "category": "enabling_tech",
+   "tags": [
+    "control_electronics"
+   ],
+   "founded": 2018,
+   "hq_city": "Tel Aviv",
+   "hq_country": "Israel",
+   "description": "Makes quantum control hardware and software that generate and read the pulses driving qubits.",
+   "parent": null,
+   "funding_usd_bn": 0.28,
+   "funding_note": "$280m raised in total after a $170m Series C, per Tech Startups (February 2025)",
+   "employees": null,
+   "founders": [
+    "Itamar Sivan",
+    "Nissim Ofek",
+    "Yonatan Cohen"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tel Aviv",
+     "region": null,
+     "country": "Israel",
+     "country_code": "IL",
+     "address": null,
+     "lat": 32.08,
+     "lng": 34.78,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://techstartups.com/2025/02/26/quantum-machines-secures-170m-to-drive-the-next-leap-in-quantum-computing/",
+    "https://tech.eu/2020/03/19/quantum-machines-platform/"
+   ],
+   "confidence": "medium",
+   "id": "quantum-machines",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Quantum Motion",
+   "aliases": [
+    "Quantum Motion Technologies"
+   ],
+   "native_name": null,
+   "website": "https://quantummotion.tech",
+   "category": "photonic_spin",
+   "tags": [
+    "spin_qubits"
+   ],
+   "founded": null,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "description": "Builds silicon spin-qubit quantum computers made with standard CMOS chip-manufacturing processes.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a $160m Series C in 2026, per The Quantum Insider",
+   "employees": null,
+   "founders": [
+    "John Morton",
+    "Simon Benjamin"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "9 Sterling Way, London N7 9HJ",
+     "lat": 51.546371,
+     "lng": -0.119061,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://thequantuminsider.com/2026/05/07/quantum-motion-160m-series-c-silicon-quantum-computing/",
+    "https://thequantuminsider.com/2026/09/03/quantum-motion-additional-funding-silicon-quantum-computing/",
+    "https://find-and-update.company-information.service.gov.uk/company/10867089",
+    "https://api.postcodes.io/postcodes/N7%209HJ"
+   ],
+   "confidence": "low",
+   "id": "quantum-motion",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Quantum Secure Encryption",
+   "aliases": [
+    "Quantum Secure Encryption Corp.",
+    "QSE",
+    "QSE Corp.",
+    "Scope Technologies",
+    "Scope Technologies Corp."
+   ],
+   "native_name": null,
+   "website": "https://www.qse-corp.com",
+   "category": "software",
+   "tags": [
+    "software",
+    "post_quantum_crypto",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Vancouver",
+   "hq_country": "Canada",
+   "description": "Post-quantum cybersecurity company, formerly Scope Technologies Corp., whose Quantum Resilience Platform covers quantum risk assessment (QPrime), cryptographic discovery (QScope), quantum-safe identity and access (QAuth), QRNG-secured storage (QSE Storage) and hardware quantum random number generation as an API (Entropy Core).",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on the Canadian Securities Exchange (CSE: QSE), OTCQB (QSEGF) and Frankfurt Stock Exchange (VN80).",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "QPrime",
+    "QScope",
+    "QAuth",
+    "QSE Storage",
+    "Entropy Core"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Vancouver",
+     "region": "British Columbia",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1000 – 1055 West Hastings St., Vancouver, BC V6E 2E9",
+     "lat": 49.2608,
+     "lng": -123.1139,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Burnaby",
+     "region": "British Columbia",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "2109 – 4710 Kingsway, Burnaby, BC V5H 4M2",
+     "lat": 49.267,
+     "lng": -122.967,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://qse-corp.com/",
+    "https://qse-corp.com/contact",
+    "https://qse-corp.com/investors",
+    "https://en.wikipedia.org/wiki/Vancouver",
+    "https://en.wikipedia.org/wiki/Burnaby"
+   ],
+   "confidence": "medium",
+   "id": "quantum-secure-encryption",
+   "segments": [
+    "q24_cov"
+   ]
+  },
+  {
+   "name": "Quantum Source",
+   "aliases": [
+    "Quantum Source Labs"
+   ],
+   "native_name": null,
+   "website": null,
+   "category": "photonic_spin",
+   "tags": [
+    "photonic"
+   ],
+   "founded": 2021,
+   "hq_city": "Rehovot",
+   "hq_country": "Israel",
+   "description": "Israeli developer of photonic quantum computers that use chip-based photon-atom gates; founded in 2021 by semiconductor entrepreneurs and Weizmann Institute physicist Barak Dayan.",
+   "parent": null,
+   "funding_usd_bn": 0.077,
+   "funding_note": "Over $77 million raised in total after a $50 million Series A led by Eclipse (September 2024)",
+   "employees": 45,
+   "founders": [
+    "Oded Melamed",
+    "Gil Semo",
+    "Dan Charash",
+    "Barak Dayan"
+   ],
+   "products": [
+    "ORIGIN",
+    "QS-LINK"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Rehovot",
+     "region": null,
+     "country": "Israel",
+     "country_code": "IL",
+     "address": null,
+     "lat": 31.89694,
+     "lng": 34.81667,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://thequantuminsider.com/2024/09/10/quantum-source-raises-50-million-series-a-funding-to-make-scalable-useful-quantum-computing-a-reality/",
+    "https://thequantuminsider.com/2025/09/16/quantum-source-unveils-origin-a-noval-core-engine-for-scalable-fault-tolerant-photonic-quantum-computers/",
+    "https://thequantuminsider.com/2026/10/08/quantum-sources-qs-link-uses-a-single-atom-to-help-quantum-processors-connect/",
+    "https://jobs.eclipse.capital/companies/quantum-source-2-56140447-2ff4-4861-b0d6-553e1bf8687f",
+    "https://jobs.eclipse.capital/companies/quantum-source-2-56140447-2ff4-4861-b0d6-553e1bf8687f",
+    "https://en.wikipedia.org/wiki/Rehovot"
+   ],
+   "confidence": "medium",
+   "id": "quantum-source",
+   "segments": [
+    "q7_cov"
+   ]
+  },
+  {
+   "name": "Quantum X Labs",
+   "aliases": [
+    "Quantum X Labs Inc.",
+    "Viewbix"
+   ],
+   "native_name": null,
+   "website": null,
+   "category": "sensing_networking",
+   "tags": [
+    "navigation",
+    "clocks",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Tel Aviv",
+   "hq_country": "Israel",
+   "description": "Nasdaq-listed company, formerly Viewbix, whose subsidiary Quantum X Labs Ltd. develops quantum navigation, atomic clocks, quantum algorithms and quantum security technologies.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (QXL)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tel Aviv",
+     "region": "Tel Aviv District",
+     "country": "Israel",
+     "country_code": "IL",
+     "address": "3 Hanehoshet St, Tel Aviv 6971068",
+     "lat": 32.08,
+     "lng": 34.78,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://thequantuminsider.com/2026/10/09/quantum-x-labs-us-patent-application-cold-atom-technology/",
+    "https://thequantuminsider.com/2026/01/06/viewbix-quantum-x-labs-acquisition-approval/",
+    "https://api.gleif.org/api/v1/lei-records/875500QG4CQ9A6A2IO66"
+   ],
+   "confidence": "medium",
+   "id": "quantum-x-labs",
+   "segments": [
+    "q2_cov"
+   ]
+  },
+  {
+   "name": "QuantumCTek",
+   "aliases": [
+    "QuantumCTek Co., Ltd.",
+    "Guodun Quantum"
+   ],
+   "native_name": "科大国盾量子技术股份有限公司",
+   "website": "https://www.quantum-info.com",
+   "category": "sensing_networking",
+   "tags": [
+    "qkd",
+    "quantum_networking",
+    "cryogenics",
+    "public"
+   ],
+   "founded": 2009,
+   "hq_city": "Hefei",
+   "hq_country": "China",
+   "description": "Makes quantum key distribution equipment and runs much of the backbone of China's national quantum-secure communication network; it also builds superconducting quantum computing hardware and a domestic dilution refrigerator.",
+   "parent": "China Telecom Quantum Group",
+   "funding_usd_bn": null,
+   "funding_note": "Listed on the Shanghai STAR Market since 2020; China Telecom Quantum Group became its controlling shareholder in January 2025.",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Hefei",
+     "region": "Anhui",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.8206,
+     "lng": 117.2273,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Jinan",
+     "region": "Shandong",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 36.6702,
+     "lng": 117.0207,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.quantum-info.com/",
+    "https://thequantuminsider.com/2026/05/15/10-plus-companies-leading-the-quantum-technologies-race-in-china/",
+    "https://thequantuminsider.com/2026/04/06/chinas-quantum-sector-sees-investment-surge-as-larger-funding-rounds-return/",
+    "https://www.quantum-info.com/announcement/591.html"
+   ],
+   "confidence": "high",
+   "id": "quantumctek",
+   "segments": [
+    "q1_asia"
+   ]
+  },
+  {
+   "name": "QuantumDiamonds",
+   "aliases": [
+    "Quantum Diamonds",
+    "QuantumDiamonds GmbH",
+    "QD"
+   ],
+   "native_name": null,
+   "website": "https://www.qd-st.com",
+   "category": "sensing_networking",
+   "tags": [
+    "quantum_sensing",
+    "semiconductor_inspection"
+   ],
+   "founded": 2022,
+   "hq_city": "Munich",
+   "hq_country": "Germany",
+   "description": "Technical University of Munich spin-out that builds semiconductor inspection systems using quantum sensors based on synthetic diamonds, which image currents to find hidden defects in advanced chips without destroying them.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "€91M round (July 2026): a €15M equity round led by World Fund plus €76M in non-dilutive European Chips Act support",
+   "employees": 70,
+   "founders": [
+    "Kevin Berghoff",
+    "Fleming Bruckmaier"
+   ],
+   "products": [
+    "QDm.1"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Munich",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "St.-Martin-Str. 76, 81541 Munich",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://thequantuminsider.com/2026/07/09/quantumdiamonds-raises-e91-million-to-set-the-global-standard-for-next-generation-chip-inspection/",
+    "https://thequantuminsider.com/2026/03/30/quantum-diamonds-expands-to-asia-with-new-operation-in-taiwan/",
+    "https://www.qd-st.com/legal/imprint",
+    "https://www.qd-st.com/",
+    "https://www.qd-st.com/product"
+   ],
+   "confidence": "high",
+   "id": "quantumdiamonds-2",
+   "segments": [
+    "q3_cov"
+   ]
+  },
+  {
+   "name": "QuantWare",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://quantware.com",
+   "category": "superconducting",
+   "tags": [
+    "superconducting",
+    "qpu_foundry"
+   ],
+   "founded": 2021,
+   "hq_city": "Delft",
+   "hq_country": "Netherlands",
+   "description": "Designs and fabricates superconducting quantum processors on its VIO architecture for other system builders.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a $178m (€152m) Series B in May 2026, per The Quantum Insider",
+   "employees": null,
+   "founders": [
+    "Matt Rijlaarsdam",
+    "Alessandro Bruno"
+   ],
+   "products": [
+    "VIO"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Delft",
+     "region": null,
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Molengraaffsingel 8, 2629 JD Delft",
+     "lat": 52.0117,
+     "lng": 4.3592,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Zurich",
+     "region": "Zurich",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "",
+     "lat": 47.3744,
+     "lng": 8.5411,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://quantware.com/about",
+    "https://thequantuminsider.com/2026/10/06/quantware-bart-filius-chief-financial-officer/",
+    "https://api.ashbyhq.com/posting-api/job-board/quantware"
+   ],
+   "confidence": "high",
+   "id": "quantware",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Qubit Pharmaceuticals",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.qubit-pharmaceuticals.com",
+   "category": "software",
+   "tags": [
+    "drug_discovery",
+    "quantum_chemistry"
+   ],
+   "founded": null,
+   "hq_city": "Paris",
+   "hq_country": "France",
+   "description": "Develops molecular simulation software, including quantum computing methods, for drug discovery.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 60,
+   "founders": [
+    "Louis Lagardère",
+    "Matthieu Montes",
+    "Jean-Philip Piquemal",
+    "Jay Ponder",
+    "Pengyu Ren"
+   ],
+   "products": [
+    "Atlas"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Paris",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": "29 rue du Faubourg Saint-Jacques, 75014 Paris, France",
+     "lat": 48.836953,
+     "lng": 2.338545,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.3603,
+     "lng": -71.0578,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 41.8819,
+     "lng": -87.6278,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.qubit-pharmaceuticals.com/",
+    "https://www.qubit-pharmaceuticals.com/legal-notices",
+    "https://data.geopf.fr/geocodage/search"
+   ],
+   "confidence": "medium",
+   "id": "qubit-pharmaceuticals",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "QuEra Computing",
+   "aliases": [
+    "QuEra"
+   ],
+   "native_name": null,
+   "website": "https://www.quera.com",
+   "category": "atoms_ions",
+   "tags": [
+    "neutral_atom",
+    "cloud_access",
+    "error_correction"
+   ],
+   "founded": 2018,
+   "hq_city": "Boston",
+   "hq_country": "United States",
+   "description": "Builds neutral-atom quantum computers, including the analog Aquila machine on Amazon Braket and the gate-based Gemini system, and the open-source Bloqade SDK.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a $230 million financing in February 2025, later extended (FinSMEs)",
+   "employees": null,
+   "founders": [
+    "Mikhail Lukin",
+    "Vladan Vuletić",
+    "Markus Greiner",
+    "Dirk Englund",
+    "Nathan Gemelke",
+    "John Pena"
+   ],
+   "products": [
+    "Gemini",
+    "Aquila",
+    "Bloqade"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1380 Soldiers Field Road, Boston, MA 02135",
+     "lat": 42.363884,
+     "lng": -71.137889,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Tsukuba",
+     "region": "Ibaraki",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "AIST Tsukuba Central 2, 2-11A 3F, 1-1-1 Umezono, Tsukuba",
+     "lat": 36.0835,
+     "lng": 140.0764,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Zurich",
+     "region": "Zurich",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": null,
+     "lat": 47.3744,
+     "lng": 8.5411,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Albuquerque",
+     "region": "NM",
+     "country": "United States",
+     "country_code": "US",
+     "address": "523 Commercial St NE, Albuquerque, NM 87102",
+     "lat": 35.088429,
+     "lng": -106.645533,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Riverdale Park",
+     "region": "MD",
+     "country": "United States",
+     "country_code": "US",
+     "address": "5700 Rivertech Ct, Ste 210, Riverdale, MD 20737",
+     "lat": 38.967446,
+     "lng": -76.929762,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Harwell",
+     "region": "Oxfordshire",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "QuEra Computing UK Ltd., Unit 2, Tech Foundry 2, Coln Road, Harwell Campus, OX11 0QQ",
+     "lat": 51.583509,
+     "lng": -1.311008,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "QuEra Computing Japan Inc., Nihombashi",
+     "lat": 35.6897,
+     "lng": 139.6922,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.quera.com/",
+    "https://www.quera.com/about",
+    "https://en.wikipedia.org/wiki/QuEra_Computing",
+    "https://www.finsmes.com/2025/02/quera-computing-completes-230m-financing.html",
+    "https://boards-api.greenhouse.io/v1/boards/queracomputinginc/jobs",
+    "https://www.quera.com/contact-us",
+    "https://api.postcodes.io/postcodes/OX110QQ",
+    "https://geocoding.geo.census.gov/geocoder/locations/addressbatch (benchmark=Public_AR_Census2020)"
+   ],
+   "confidence": "high",
+   "id": "quera-computing",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "Quobly",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://quobly.io",
+   "category": "photonic_spin",
+   "tags": [
+    "spin_qubits"
+   ],
+   "founded": 2022,
+   "hq_city": "Grenoble",
+   "hq_country": "France",
+   "description": "Develops silicon spin-qubit quantum computers made with standard semiconductor processes.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Series A totalling €140m (about $152m) as of December 2026, per The Quantum Insider",
+   "employees": 140,
+   "founders": [
+    "Maud Vinet",
+    "Tristan Meunier",
+    "and others"
+   ],
+   "products": [
+    "Alloy Pioneer",
+    "Alloy Scale",
+    "Alloy Forge"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Grenoble",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": "69 rue Félix Esclangon, 38000 Grenoble",
+     "lat": 45.196956,
+     "lng": 5.710021,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Paris",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": null,
+     "lat": 48.8567,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "1 Fusionopolis Way, #03-20, Galaxis, Singapore 138522",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sherbrooke",
+     "region": "QC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "DistriQ, 1950 rue Roy, Sherbrooke, QC J1K 1B7",
+     "lat": 45.390167,
+     "lng": -71.92218,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.quobly.io/contact/",
+    "https://thequantuminsider.com/2026/12/08/quobly-raises-additional-e25-million-expands-series-a-to-e140-million/",
+    "https://www.quobly.io/leadership",
+    "https://geogratis.gc.ca/services/geolocation/en/locate?q=1950%20rue%20Roy%2C%20Sherbrooke%2C%20QC%20J1K%201B7",
+    "https://www.quobly.io/products/",
+    "https://fr.wikipedia.org/wiki/Quobly"
+   ],
+   "confidence": "high",
+   "id": "quobly",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Rigetti Computing",
+   "aliases": [
+    "Rigetti"
+   ],
+   "native_name": null,
+   "website": "https://www.rigetti.com",
+   "category": "superconducting",
+   "tags": [
+    "superconducting",
+    "cloud_access",
+    "public"
+   ],
+   "founded": 2013,
+   "hq_city": "Berkeley",
+   "hq_country": "United States",
+   "description": "Designs and fabricates superconducting quantum processors in its own Fab-1 in Fremont, California, and sells them as on-premises systems and through its Quantum Cloud Services.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Public company, listed on Nasdaq (RGTI)",
+   "employees": null,
+   "founders": [
+    "Chad Rigetti"
+   ],
+   "products": [
+    "Ankaa",
+    "Cepheus",
+    "Novera",
+    "Quantum Cloud Services"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Berkeley",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "775 Heinz Avenue, Berkeley, CA 94710",
+     "lat": 37.853102,
+     "lng": -122.294179,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Fremont",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.5486,
+     "lng": -121.9883,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.50722,
+     "lng": -0.1275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "New South Wales",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": null,
+     "lat": -33.86778,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.rigetti.com/about-rigetti-computing",
+    "https://www.rigetti.com/",
+    "https://en.wikipedia.org/wiki/Rigetti_Computing",
+    "https://api.lever.co/v0/postings/rigetti?mode=json",
+    "https://www.rigetti.com/privacy-policy"
+   ],
+   "confidence": "high",
+   "id": "rigetti-computing",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "Riverlane",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.riverlane.com",
+   "category": "software",
+   "tags": [
+    "error_correction"
+   ],
+   "founded": 2016,
+   "hq_city": "Cambridge",
+   "hq_country": "United Kingdom",
+   "description": "Builds quantum error correction systems, including real-time decoders, for quantum computer makers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a $140m Series D, per Riverlane (2026)",
+   "employees": 180,
+   "founders": [
+    "Steve Brierley"
+   ],
+   "products": [
+    "Deltaflow",
+    "Deltakit"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Cambridge",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "1st Floor, St. Andrews House, 59 St. Andrews Street, Cambridge CB2 3BZ",
+     "lat": 52.20471,
+     "lng": 0.122891,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Cambridge",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1 Broadway, Suite 14, Cambridge, MA",
+     "lat": 42.3736,
+     "lng": -71.1106,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Delft",
+     "region": null,
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": null,
+     "lat": 52.0117,
+     "lng": 4.3592,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "College Park",
+     "region": "MD",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Discovery District",
+     "lat": 38.9967,
+     "lng": -76.9275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "",
+     "lat": 42.3603,
+     "lng": -71.0578,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.riverlane.com/about-us",
+    "https://www.riverlane.com/contact",
+    "https://www.riverlane.com/",
+    "https://boards-api.greenhouse.io/v1/boards/riverlane/jobs"
+   ],
+   "confidence": "high",
+   "id": "riverlane",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "SandboxAQ",
+   "aliases": [
+    "Sandbox AQ"
+   ],
+   "native_name": null,
+   "website": "https://www.sandboxaq.com",
+   "category": "software",
+   "tags": [
+    "post_quantum_crypto",
+    "quantum_sensing",
+    "navigation"
+   ],
+   "founded": 2022,
+   "hq_city": "Palo Alto",
+   "hq_country": "United States",
+   "description": "Builds AI and quantum-technology software: large quantitative models for chemistry and materials, the AQtive Guard post-quantum cryptography product and AQNav magnetic navigation.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Nearly $1 billion raised in total since spinning out of Alphabet in 2022, after a $452 million primary round in April 2025 and a $95 million secondary sale in July 2025 (The Quantum Insider, July 2025).",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "AQtive Guard",
+    "AQNav",
+    "AQMed"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Palo Alto",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.44444,
+     "lng": -122.16,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Tarrytown",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "303 South Broadway, Tarrytown, NY 10591",
+     "lat": 41.065513,
+     "lng": -73.862485,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.sandboxaq.com/",
+    "https://www.sandboxaq.com/company/contact",
+    "https://www.finsmes.com/2024/12/sandboxaq-raises-more-than-300m-in-funding.html",
+    "https://www.finsmes.com/2025/04/sandboxaq-closes-series-e-funding-round.html",
+    "https://thequantuminsider.com/2026/09/09/sandboxaq-tests-gps-free-navigation-on-northrop-grumman-drone/",
+    "https://thequantuminsider.com/2025/07/15/sandboxaq-raises-95-million-to-advance-ai-models-that-solve-real-world-challenges/",
+    "https://www.sandboxaq.com/company/about-us"
+   ],
+   "confidence": "medium",
+   "id": "sandboxaq",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "SEEQC",
+   "aliases": [
+    "SeeQC, Inc.",
+    "SeeQC"
+   ],
+   "native_name": null,
+   "website": "https://seeqc.com",
+   "category": "enabling_tech",
+   "tags": [
+    "control_electronics",
+    "superconducting",
+    "cryogenics"
+   ],
+   "founded": 2019,
+   "hq_city": "Elmsford",
+   "hq_country": "United States",
+   "description": "Develops cryogenic, chip-based control and readout electronics for quantum processors using digital Single Flux Quantum (SFQ) superconducting logic, aiming to put the core functions of a quantum computer on a chip; spun out in 2019 from the superconducting electronics company Hypres.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "$30M round led by NordicNinja and Booz Allen Ventures (January 2025); filed in June 2026 for a proposed Nasdaq IPO under the ticker SEQC",
+   "employees": null,
+   "founders": [
+    "John Levy",
+    "and others"
+   ],
+   "products": [
+    "PRISM"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Elmsford",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "150 Clearbrook Road, Elmsford, NY 10523",
+     "lat": 41.0739,
+     "lng": -73.814,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Cargo Works, 1-2 Hatfields, London SE1 9PG",
+     "lat": 51.507582,
+     "lng": -0.107719,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Naples",
+     "region": "Campania",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Università degli studi di Napoli Federico II, Corso Nicolangelo Protopisani 70, 80146 Napoli",
+     "lat": 40.8358,
+     "lng": 14.2486,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://seeqc.com/about",
+    "https://seeqc.com/contact",
+    "https://seeqc.com/careers",
+    "https://thequantuminsider.com/2025/01/14/seeqc-raises-30-million-to-advance-quantum-computing-platforms/",
+    "https://thequantuminsider.com/2026/01/16/seeqc-to-go-public-through-merger-with-allegro-merger-corp/",
+    "https://thequantuminsider.com/2026/06/30/seeqc-files-registration-statement-for-proposed-initial-public-offering/",
+    "https://api.postcodes.io/postcodes/SE19PG"
+   ],
+   "confidence": "high",
+   "id": "seeqc",
+   "segments": [
+    "q3_cov"
+   ]
+  },
+  {
+   "name": "Silicon Quantum Computing",
+   "aliases": [
+    "SQC"
+   ],
+   "native_name": null,
+   "website": "https://sqc.com",
+   "category": "photonic_spin",
+   "tags": [
+    "spin_qubits"
+   ],
+   "founded": 2017,
+   "hq_city": "Sydney",
+   "hq_country": "Australia",
+   "description": "Builds quantum processors from phosphorus atoms placed with atomic precision in silicon, and sells two products built on them.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "AUD 60 million from Australia's National Reconstruction Fund Corporation in 2026; USD 65 million of outside funding by 2022 (The Quantum Insider).",
+   "employees": null,
+   "founders": [
+    "Michelle Simmons"
+   ],
+   "products": [
+    "Watermelon",
+    "Quantum Twins"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Sydney",
+     "region": "NSW",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": null,
+     "lat": -33.86778,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://sqc.com/about",
+    "https://sqc.com/",
+    "https://en.wikipedia.org/wiki/Silicon_Quantum_Computing",
+    "https://thequantuminsider.com/2026/06/11/silicon-quantum-computing-secures-additional-aud40-million-from-australias-nrfc/",
+    "https://thequantuminsider.com/2022/09/05/quantum-computing-companies-ultimate-list-for-2022/"
+   ],
+   "confidence": "high",
+   "id": "silicon-quantum-computing",
+   "segments": [
+    "q1_asia"
+   ]
+  },
+  {
+   "name": "Sparrow Quantum",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://sparrowquantum.com",
+   "category": "enabling_tech",
+   "tags": [
+    "photonic"
+   ],
+   "founded": 2015,
+   "hq_city": "Frederiksberg",
+   "hq_country": "Denmark",
+   "description": "Danish spin-out of the Niels Bohr Institute that makes deterministic single-photon source chips based on quantum dots, sold as the Sparrow Core chip and the Sparrow Nest integrated platform for photonic quantum computing and networking.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Completed a €27.5 million Series A round in December 2025",
+   "employees": null,
+   "founders": [
+    "Peter Lodahl"
+   ],
+   "products": [
+    "Sparrow Core",
+    "Sparrow Nest"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Frederiksberg",
+     "region": "Capital Region of Denmark",
+     "country": "Denmark",
+     "country_code": "DK",
+     "address": "Nordre Fasanvej 215, 2000 Frederiksberg, Denmark",
+     "lat": 55.667,
+     "lng": 12.533,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Copenhagen",
+     "region": "Capital Region of Denmark",
+     "country": "Denmark",
+     "country_code": "DK",
+     "address": "Niels Bohr Bygningen (NBB), Jagtvej 128, 2200 Copenhagen N, Denmark",
+     "lat": 55.6761,
+     "lng": 12.5683,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://sparrowquantum.com/",
+    "https://sparrowquantum.com/about/",
+    "https://thequantuminsider.com/2025/12/01/sparrow-quantum-raises-e27-5-million-strengthening-denmarks-role-in-the-global-quantum-race/",
+    "https://thequantuminsider.com/2026/10/22/sparrow-quantum-appoints-founder-peter-lodahl-ceo/",
+    "https://thequantuminsider.com/2023/05/11/danish-quantum-technology-firm-sparrow-quantum-lands-record-seed-funding/",
+    "https://en.wikipedia.org/wiki/Frederiksberg",
+    "https://sparrowquantum.com/contact"
+   ],
+   "confidence": "medium",
+   "id": "sparrow-quantum",
+   "segments": [
+    "q8_leads"
+   ]
+  },
+  {
+   "name": "SpinQ",
+   "aliases": [
+    "SpinQ Technology",
+    "Shenzhen SpinQ Technology Co., Ltd."
+   ],
+   "native_name": "量旋科技",
+   "website": "https://www.spinq.com",
+   "category": "superconducting",
+   "tags": [
+    "superconducting",
+    "nmr",
+    "cloud_access"
+   ],
+   "founded": 2018,
+   "hq_city": "Shenzhen",
+   "hq_country": "China",
+   "description": "Builds Ursa Major superconducting quantum computers and chips and desktop nuclear magnetic resonance (NMR) quantum computers for education and research, with a quantum cloud platform and application software.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Series D of RMB 1 billion in June 2026, after a Series C and a RMB 600 million Series C+ earlier in 2026 (company).",
+   "employees": null,
+   "founders": [
+    "Jingen Xiang"
+   ],
+   "products": [
+    "Ursa Major"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Shenzhen",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 22.54667,
+     "lng": 114.05444,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Chengdu",
+     "region": "Sichuan",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 30.5728,
+     "lng": 104.0668,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.spinq.com/en/about-us",
+    "https://www.spinq.com/en/contact-us",
+    "https://thequantuminsider.com/2026/04/06/chinas-quantum-sector-sees-investment-surge-as-larger-funding-rounds-return/",
+    "https://thequantuminsider.com/2026/05/15/10-plus-companies-leading-the-quantum-technologies-race-in-china/",
+    "https://spinq.zhiye.com/"
+   ],
+   "confidence": "high",
+   "id": "spinq",
+   "segments": [
+    "q1_asia"
+   ]
+  },
+  {
+   "name": "SuperQ Quantum Computing",
+   "aliases": [
+    "SuperQ Quantum Computing Inc.",
+    "SuperQ"
+   ],
+   "native_name": null,
+   "website": "https://www.superq.co",
+   "category": "software",
+   "tags": [
+    "software",
+    "annealing",
+    "post_quantum_crypto",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Calgary",
+   "hq_country": "Canada",
+   "description": "Developer of Super, a hybrid quantum computing software platform that combines quantum annealing, gate-based quantum computing and high-performance computing to solve optimization problems, alongside Super OS, Super PQC for quantum security and ChatQLM.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on the Canadian Securities Exchange (CSE: QBTQ) since October 24, 2022.",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Super",
+    "Super OS",
+    "Super Nova",
+    "Super PQC",
+    "ChatQLM"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Calgary",
+     "region": "Alberta",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "340 Midpark Way SE, #300, Calgary, Alberta T2X 1P1",
+     "lat": 50.90862,
+     "lng": -114.06261,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.thecse.com/listings/superq-quantum-computing-inc",
+    "https://www.superq.co/",
+    "https://www.superq.co/team",
+    "https://www.superq.co/filings",
+    "https://geogratis.gc.ca/services/geolocation/en/locate?q=340%20Midpark%20Way%20SE%2C%20Calgary"
+   ],
+   "confidence": "medium",
+   "id": "superq-quantum-computing",
+   "segments": [
+    "q20_cov"
+   ]
+  },
+  {
+   "name": "Sygaldry Technologies",
+   "aliases": [
+    "Sygaldry"
+   ],
+   "native_name": null,
+   "website": "https://sygaldry.com",
+   "category": "photonic_spin",
+   "tags": [],
+   "founded": null,
+   "hq_city": "Ann Arbor",
+   "hq_country": "United States",
+   "description": "Builds quantum-accelerated servers intended to speed up AI training and inference.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised a $105 million Series A in April 2026 (FinSMEs)",
+   "employees": null,
+   "founders": [
+    "Chad Rigetti",
+    "Idalia Friedson",
+    "Michael Keiser"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Ann Arbor",
+     "region": "MI",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.28139,
+     "lng": -83.74833,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "San Francisco",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.7775,
+     "lng": -122.4164,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Copenhagen",
+     "region": "Capital Region",
+     "country": "Denmark",
+     "country_code": "DK",
+     "address": null,
+     "lat": 55.6761,
+     "lng": 12.5683,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://sygaldry.com/",
+    "https://www.finsmes.com/2026/04/sygaldry-raises-105m-in-series-a-funding.html",
+    "https://en.wikipedia.org/wiki/List_of_companies_involved_in_quantum_computing,_communication_or_sensing",
+    "https://api.ashbyhq.com/posting-api/job-board/sygaldry-technologies"
+   ],
+   "confidence": "low",
+   "id": "sygaldry-technologies",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "Taiyi Quantum",
+   "aliases": [
+    "TAIYI Quantum"
+   ],
+   "native_name": null,
+   "website": null,
+   "category": "atoms_ions",
+   "tags": [
+    "neutral_atom",
+    "error_correction"
+   ],
+   "founded": 2026,
+   "hq_city": "Shanghai",
+   "hq_country": "China",
+   "description": "Builds fault-tolerant quantum computers based on ytterbium neutral atoms.",
+   "parent": null,
+   "funding_usd_bn": 0.14,
+   "funding_note": "Cumulative funding above RMB 1 billion (about $140M) as of October 2026 (The Quantum Insider), including a RMB 300M Pre-A in July 2026",
+   "employees": null,
+   "founders": [
+    "Zhenghao Fang",
+    "Hongbin Liu",
+    "and others"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.2325,
+     "lng": 121.4692,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://thequantuminsider.com/2026/07/22/taiyi-quantum-raises-42-million-to-advance-neutral-atom-quantum-computing/",
+    "https://thequantuminsider.com/2026/10/14/taiyi-quantum-surpasses-rmb-1-billion-in-funding-to-advance-fault-tolerant-neutral-atom-quantum-computing/"
+   ],
+   "confidence": "medium",
+   "id": "taiyi-quantum",
+   "segments": [
+    "q2_cov"
+   ]
+  },
+  {
+   "name": "Toshiba Quantum Technology",
+   "aliases": [
+    "Toshiba QKD",
+    "Toshiba Europe Quantum Technology"
+   ],
+   "native_name": null,
+   "website": "https://www.toshiba.eu/quantum/",
+   "category": "sensing_networking",
+   "tags": [
+    "qkd",
+    "quantum_networking",
+    "division"
+   ],
+   "founded": null,
+   "hq_city": "Cambridge",
+   "hq_country": "United Kingdom",
+   "description": "Toshiba's quantum key distribution business, which grew out of research begun in 1999 at its Cambridge Research Laboratory and sells QKD systems and a Quantum Safe Networking platform.",
+   "parent": "Toshiba",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Quantum Safe Networking (QSN)"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Cambridge",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "406 Cambridge Science Park, Milton Road, Cambridge CB4 0WW",
+     "lat": 52.234081,
+     "lng": 0.137664,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Kawasaki",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "72-34 Horikawa-cho, Saiwai-ku, Kawasaki-shi, Kanagawa 212-8585",
+     "lat": 35.517,
+     "lng": 139.7,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.toshiba.eu/quantum/",
+    "https://www.global.toshiba/ww/products-solutions/security-ict/qkd.html",
+    "https://www.toshiba.eu/quantum/contact/",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=13131%20West%20Little%20York%20Road%2C%20Houston%2C%20TX%2077041&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "medium",
+   "id": "toshiba-quantum-technology",
+   "segments": [
+    "q1_asia"
+   ]
+  },
+  {
+   "name": "TuringQ",
+   "aliases": [
+    "Shanghai TuringQ"
+   ],
+   "native_name": "图灵量子",
+   "website": "https://www.turingq.com",
+   "category": "photonic_spin",
+   "tags": [
+    "photonic"
+   ],
+   "founded": 2021,
+   "hq_city": "Shanghai",
+   "hq_country": "China",
+   "description": "Develops photonic quantum chips and computers built on CMOS-compatible silicon photonics, and entered China's pre-IPO guidance process in 2026.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised nearly CNY 1 billion during 2026, including a Series C in April (The Quantum Insider, 2026-08).",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "TuringQ Gen3",
+    "DeepQuantum"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Building 2, 888 Jianchuan Road, Minhang District, Shanghai",
+     "lat": 31.2325,
+     "lng": 121.46917,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.turingq.com/",
+    "https://thequantuminsider.com/2026/08/07/turingq-joins-chinas-ipo-pipeline-as-quantum-firms-push-toward-commercialization/",
+    "https://thequantuminsider.com/2026/04/06/chinas-quantum-sector-sees-investment-surge-as-larger-funding-rounds-return/",
+    "https://thequantuminsider.com/2026/03/24/11-companies-lighting-up-the-quantum-photonics-sector/"
+   ],
+   "confidence": "medium",
+   "id": "turingq",
+   "segments": [
+    "q1_asia"
+   ]
+  },
+  {
+   "name": "Universal Quantum",
+   "aliases": [
+    "Universal Quantum Ltd."
+   ],
+   "native_name": null,
+   "website": "https://universalquantum.com",
+   "category": "atoms_ions",
+   "tags": [
+    "trapped_ion"
+   ],
+   "founded": null,
+   "hq_city": "Haywards Heath",
+   "hq_country": "United Kingdom",
+   "description": "Builds modular trapped-ion quantum computers designed to be linked into large-scale systems.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised more than $100m in a Series A in October 2026, per The Quantum Insider",
+   "employees": null,
+   "founders": [
+    "Sebastian Weidt",
+    "Winfried Hensinger"
+   ],
+   "products": [
+    "iQPU",
+    "UQConnect"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Haywards Heath",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Gemini House, Mill Green Business Estate, Haywards Heath RH16 1XQ",
+     "lat": 51.007954,
+     "lng": -0.102977,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Hamburg",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Willy-Brandt-Str. 59, 20457 Hamburg",
+     "lat": 53.55,
+     "lng": 10.0,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": null,
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": null,
+     "lat": 35.6897,
+     "lng": 139.6922,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://universalquantum.com/who-we-are",
+    "https://universalquantum.com/contact-us",
+    "https://thequantuminsider.com/2026/10/08/universal-quantum-raises-over-100-million-series-a/",
+    "https://apply.workable.com/api/v1/widget/accounts/universalquantum",
+    "https://universalquantum.com/"
+   ],
+   "confidence": "high",
+   "id": "universal-quantum",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "Xanadu",
+   "aliases": [
+    "Xanadu Quantum Technologies"
+   ],
+   "native_name": null,
+   "website": "https://www.xanadu.ai",
+   "category": "photonic_spin",
+   "tags": [
+    "photonic",
+    "cloud_access",
+    "public"
+   ],
+   "founded": 2016,
+   "hq_city": "Toronto",
+   "hq_country": "Canada",
+   "description": "Builds photonic quantum computers, including the modular Aurora system, and develops the open-source PennyLane quantum software library.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Public company, listed on Nasdaq and the TSX (XNDU)",
+   "employees": null,
+   "founders": [
+    "Christian Weedbrook"
+   ],
+   "products": [
+    "Aurora",
+    "Borealis",
+    "PennyLane"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Toronto",
+     "region": "ON",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "24th fl, 777 Bay Street, Toronto, Ontario, M5G 2C8",
+     "lat": 43.6525,
+     "lng": -79.38167,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.xanadu.ai/about",
+    "https://www.xanadu.ai/",
+    "https://en.wikipedia.org/wiki/Xanadu_Quantum_Technologies",
+    "https://www.xanadu.ai/accessibility/"
+   ],
+   "confidence": "high",
+   "id": "xanadu",
+   "segments": [
+    "q1_us"
+   ]
+  },
+  {
+   "name": "Zurich Instruments",
+   "aliases": [
+    "Zurich Instruments AG"
+   ],
+   "native_name": null,
+   "website": "https://www.zhinst.com",
+   "category": "enabling_tech",
+   "tags": [
+    "control_electronics",
+    "division"
+   ],
+   "founded": 2008,
+   "hq_city": "Zurich",
+   "hq_country": "Switzerland",
+   "description": "Makes test and measurement instruments, including control systems for superconducting and spin qubits.",
+   "parent": "Rohde & Schwarz",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [
+    "Sadik Hafizovic",
+    "Flavio Heer",
+    "Beat Hofstetter"
+   ],
+   "products": [
+    "Quantum computing control systems",
+    "Lock-in amplifiers"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Zurich",
+     "region": null,
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Technoparkstrasse 1, 8005 Zürich",
+     "lat": 47.389778,
+     "lng": 8.516196,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Room 2102-2103, Block G, Gateway International Plaza, 327 Tianyaoqiao Road, Xuhui District, Shanghai 200030",
+     "lat": 31.2325,
+     "lng": 121.46917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Munich",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Zurich Instruments Germany GmbH, Mühldorfstrasse 15, 81671 München",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Waltham",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "400 5th Avenue, Suite 115, Waltham, MA 02451",
+     "lat": 42.390137,
+     "lng": -71.25863,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.zhinst.com/en/contact/",
+    "https://en.wikipedia.org/wiki/Zurich_Instruments",
+    "https://www.zhinst.com/en/company/locations/"
+   ],
+   "confidence": "high",
+   "id": "zurich-instruments",
+   "segments": [
+    "q1_europe"
+   ]
+  },
+  {
+   "name": "ZuriQ",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.zuriq.com",
+   "category": "atoms_ions",
+   "tags": [
+    "trapped_ion"
+   ],
+   "founded": null,
+   "hq_city": "Zurich",
+   "hq_country": "Switzerland",
+   "description": "ETH Zürich spin-off building trapped-ion quantum processors on a two-dimensional Penning micro-trap architecture.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "$25.5M seed (July 2026, The Quantum Insider), after a $4.2M raise in January 2025",
+   "employees": 18,
+   "founders": [
+    "Pavel Hrmo",
+    "and others"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Zurich",
+     "region": "Zurich",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Otto-Stern-Weg 1, 8093 Zürich",
+     "lat": 47.3744,
+     "lng": 8.5411,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://thequantuminsider.com/2026/07/28/zuriq-raises-25-5-million-2d-trapped-ion-quantum-processors/",
+    "https://thequantuminsider.com/2025/01/23/zuriq-raises-4-2-million-to-break-quantum-computings-scaling-barrier/",
+    "https://www.zuriq.com/about",
+    "https://www.zuriq.com/team",
+    "https://zuriq.com/privacy-policy/"
+   ],
+   "confidence": "medium",
+   "id": "zuriq",
+   "segments": [
+    "q2_cov"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+name	reason
+Diraq	no careers link on diraq.com (5 common careers paths 404); no Greenhouse/Lever/Ashby/Teamtailor/Recruitee/Workable/Personio board under "diraq"
+PsiQuantum	psiquantum.com robots.txt bars ClaudeBot; Greenhouse 'psiquantum' (103 postings) found by slug guess but left out (rounds 6-9 robots precedent)
+planqc	planqc.eu robots.txt bars ClaudeBot; nothing fetched from it, no board tried
+Project Eleven	projecteleven.com robots.txt bars ClaudeBot; Ashby 'projecteleven' (3 postings, all name the firm) left out (robots precedent)
+Bose Quantum	only careers link is a Moka campus page (app.mokahr.com, prior rounds dead-end host; answered 302); no line
+Microsoft Azure Quantum	quantum.microsoft.com has no careers link; Microsoft's job search APIs (gcsservices.careers.microsoft.com, apply.careers.microsoft.com) disallow us in robots.txt
+Quantum Machines	homepage answered 403; Workable 'quantum-machines' account exists with 0 jobs (not linked; not used)
+Algorithmiq	single-page site, no careers link found; slug guesses on 7 ATSs found nothing
+China Telecom Quantum Group	no website in our data
+Fujitsu Research Quantum Laboratory	global.fujitsu answered 429; not retried
+Google Quantum AI	quantumai.google has no careers link (common paths 404); Google's job search is on www.google.com, which is barred
+Phasecraft (count)	careers page embeds Workable account 581911; Workable 'phasecraft' answered 0 jobs and could not be tied to that id; careers link kept, no count
+Qedma (count)	Comeet company D8.C68 page loaded but its positions data did not parse; careers link kept, no count
+Xanadu (count)	HiBob board (xanadu.careers.hibob.com) is rendered by script; careers link kept, no count
+Quantum Design Oxford (count)	open-positions page lists no job links; no count
+AWS Center for Quantum Computing (offices)	Seattle 18, Arlington 6, San Francisco 5, New York 3, Bengaluru 3, Herndon 2 come from an Amazon-wide keyword search, not the unit; not added
+Cisco Quantum Labs (offices)	Holmdel 2 (Acacia laser roles) and San Jose 2 from a Cisco-wide keyword search; not added
+IBM Quantum (offices)	Albany 6 are DRAM/lithography roles; Poughkeepsie 4 only as secondary locations; not added
+Atom Computing (offices)	Copenhagen: 1 on-site posting plus a general application; not added
+IonQ (offices)	Toronto 3: only as one of several locations on Göteborg-first postings; not added
+Maybell Quantum (offices)	New York 4: 1 New York-only posting, 3 multi-city; not added
+Photonic Inc. (offices)	Bellevue 2: both remote; not added
+QuantWare (offices)	Zurich 4: secondary location on Delft on-site roles; not added
+Quantinuum (offices)	Albuquerque 9 and Arlington 2: mostly general-interest or multi-location postings; not added
+Quantum Motion (offices)	San Sebastián 2 and Maryland 2 (a state) on a slug-guessed Personio board; not added
+Riverlane (offices)	Boston 5: we hold Cambridge, MA; not added
+Q-CTRL (offices)	Los Angeles 12: we hold Santa Monica; not added
+Infleqtion (offices)	Oxford 2: we hold Kidlington; not added
+D-Wave Quantum / Classiq (offices)	labels 'FL', 'Ireland', 'United Kingdom', 'Germany' are not cities; not added
+Quantum Motion	careers line dropped at merge: Personio board "quantummotion" was a slug guess with no company name, and its postings in Maryland and San Sebastián do not match the firm

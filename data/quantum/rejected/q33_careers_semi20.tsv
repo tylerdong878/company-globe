@@ -1,0 +1,10 @@
+name	reason
+Edwards Vacuum	careers page embeds Atlas Copco Group's SuccessFactors site www.jobs.atlascopcogroup.com (Edwards = facet filter1 "Edwards"); the search page is script-rendered and robots.txt bars its /services/recruiting/v1/jobs API, so no count (2026-12-25)
+JCET	careers page links a SuccessFactors board on career15.sapsf.cn whose robots.txt bars us; no count (2026-12-25)
+Vishay Intertechnology	jobs.vishay.com (linked from vishay.com) bars us in robots.txt; no line written (2026-12-25)
+Rohm	careers page links rohm-semiconductor.jobs.personio.de, the German subsidiary's Personio board (not group-wide; Personio /xml feeds barred); no count
+Kioxia	careers page leads to kioxia.jposting.net, whose job list loads by script; no count
+Origin Quantum	originqc.com.cn/zh/join (HTTP 200) loads its job lists by script; no count (2026-12-25)
+Tokyo Electron	tel.com/careers links several subsidiary Workday boards (TET, TES, TEE, TSI, TMY) and tel.recruiter.co.kr, none group-wide; count stays null
+Ultra Clean Holdings	careers page links recruiting2.ultipro.com (UltiPro); not contacted at wrap-up
+Siltronic	careers page links siltronic.career.softgarden.de (Softgarden); not read before wrap-up

@@ -1,0 +1,26 @@
+name	reason
+Xanadu	HiBob board xanadu.careers.hibob.com renders by script; its /api/job-ad answered 401 (2026-12-15); no count
+Archer Materials	careers page https://www.archerx.com.au/careers lists no open roles and links no job board (2026-12-15); line unchanged
+Aqarios	homepage, contact, about and team pages link no careers page or job board (2026-12-15)
+Algorithmiq	homepage and team page link no careers page or job board (2026-12-15); site lists only the Milan HQ
+ZuriQ	homepage, contact, about and team pages link no careers page or job board and give no address (2026-12-15)
+EPB Quantum	quantum.epb.com links no careers page (parent EPB careers not searched); no line
+Quantum Motion	homepage answered 202 with an empty body again (2026-12-15); no careers link read
+Phasecraft Washington office	5 on-site postings in Washington DC; we already hold Phasecraft at Arlington, VA (same metro); not added
+Quantum Design Oxford offices	contact page lists Quantum Design group sales offices (Australia, Belgium, China, Germany) that represent the parent and its distributors; not added as QD Oxford offices
+Qedma Japan	1 remote role for Japan; remote roles do not make an office
+NVision USA East Coast	1 posting labelled USA East Coast (no city); not an office
+Comeet D8.C68	prior round uid for Qedma; the careers page now names uid 7A.006, which was used
+PsiQuantum / Project Eleven / planqc	own robots.txt bars ClaudeBot (precedent from rounds 6-9); not retried
+Google Quantum AI / Microsoft Azure Quantum / Fujitsu Research Quantum Laboratory	prior dead ends (barred host, robots disallow, 429); not retried
+Creotech Quantum / Quantum X Labs / Taiyi Quantum / Bosch Quantum Sensing / China Telecom Quantum Group	no website in our data; not reached
+CIQTEK / SpinQ / Origin Quantum / TuringQ / QuantumCTek / Bose Quantum	Chinese script-rendered or announcement boards (prior dead ends); not retried this round
+Quantum Machines	homepage answered 403 in the prior round; not retried
+kiutra / C12 / Delft Circuits / Nord Quantique / Oratomic / Qilimanjaro / QuamCore / Quantum Art / QuantWare / Silicon Quantum Computing / Xanadu / SpinQ	HQ-only firms: contact, about and careers pages read 2026-12-15 name no site beyond the HQ city we hold (C12 second office is also in Paris; kiutra both sites in Munich)
+Quantum Art US roles	contact/careers page lists a role with preferred US locations (Washington DC / Illinois / NY / Colorado); not an office
+Xanadu / Silicon Quantum Computing / Oratomic / QuamCore / Google Quantum AI offices	contact or home pages read 2026-12-15 give no site beyond the HQ we hold (QuamCore /contact is 404)
+QuantumCTek count	17 openings in an undated notice whose URL dates from 2020 (Wayback first capture 2020-08-04); count left null, offices added
+Origin Quantum	/zh/recruit renders its job list by script ('没有找到相关职位' in the HTML); location filter (Hefei, Chengdu, Beijing, Zhengzhou) is not evidence of postings; no count, no offices
+TuringQ	/joinus page lists no positions in its HTML (2026-12-15); no count
+Toshiba Quantum Technology	Houston and Singapore dropped at merge: group sales companies on the unit's contact page, not sites where the unit works
+QuantumCTek	Shanghai and Jinan dropped at merge: only source is an undated job notice from 2020

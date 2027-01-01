@@ -1,0 +1,903 @@
+{
+ "checked": "2026-12-25",
+ "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday).",
+ "firms": {
+  "1qbit": {
+   "careers": "https://1qbit.com/careers/",
+   "students": null,
+   "jobs": 1,
+   "early": null,
+   "via": "own page",
+   "checked": "2026-12-14"
+  },
+  "alice-bob": {
+   "careers": null,
+   "students": null,
+   "jobs": 38,
+   "early": 12,
+   "via": "lever",
+   "cities": {
+    "Paris": 20,
+    "Aubervilliers": 17,
+    "Boston": 1
+   },
+   "checked": "2026-12-19"
+  },
+  "aqarios": {
+   "careers": "https://careers.aqarios.com",
+   "students": null,
+   "jobs": 10,
+   "early": 3,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "archer-materials": {
+   "careers": "https://www.archerx.com.au/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-22"
+  },
+  "arqit": {
+   "careers": "https://arqitgroup.com/company/careers/",
+   "students": null,
+   "jobs": 12,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Belfast": 8,
+    "London": 3,
+    "Washington": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "atom-computing": {
+   "careers": "https://atom-computing.com/careers/",
+   "students": null,
+   "jobs": 52,
+   "early": 1,
+   "via": "lever",
+   "cities": {
+    "Boulder": 42,
+    "Berkeley": 4,
+    "Austin": 3,
+    "Toronto": 2,
+    "Copenhagen": 1
+   },
+   "checked": "2026-12-19"
+  },
+  "aws-center-for-quantum-computing": {
+   "careers": "https://atoz.amazon/en-us/jobs/teams/amazon-web-services#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Fteams%2Famazon-web-services%2F",
+   "students": null,
+   "jobs": 60,
+   "early": 8,
+   "via": "amazon.jobs",
+   "cities": {
+    "Seattle": 18,
+    "Pasadena": 16,
+    "Arlington": 6,
+    "San Francisco": 5,
+    "Bengaluru": 3,
+    "New York": 3,
+    "Herndon": 2,
+    "Hsinchu City": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "bluefors": {
+   "careers": "https://bluefors.com/people/",
+   "students": null,
+   "jobs": 25,
+   "early": null,
+   "via": "teamtailor",
+   "checked": "2026-12-14"
+  },
+  "bose-quantum": {
+   "careers": "https://app.mokahr.com/social-recruitment/boseq/140968",
+   "students": "https://app.mokahr.com/campus-recruitment/boseq/140969",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "btq-technologies": {
+   "careers": "https://www.btq.com/careers",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "own page",
+   "cities": {
+    "New York": 3,
+    "Portland": 3
+   },
+   "checked": "2026-12-15"
+  },
+  "c12-quantum-electronics": {
+   "careers": "https://www.c12qe.com/join-us",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Paris": 2
+   },
+   "checked": "2026-12-19"
+  },
+  "ciqtek": {
+   "careers": "https://ciqtek.zhiye.com/",
+   "students": null,
+   "jobs": 76,
+   "early": 65,
+   "via": "zhiye (Beisen)",
+   "cities": {
+    "Hefei": 55,
+    "Wuxi": 10,
+    "Guangzhou": 6,
+    "德国": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "cisco-quantum-labs": {
+   "careers": "https://careers.cisco.com/global/en/search-results?keywords=quantum",
+   "students": null,
+   "jobs": 10,
+   "early": null,
+   "via": "phenom",
+   "cities": {
+    "Santa Monica": 3,
+    "Holmdel": 2,
+    "San Jose": 2,
+    "Seattle": 1,
+    "Alpharetta": 1,
+    "Budapest": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "classiq": {
+   "careers": "https://www.classiq.io/careers-page",
+   "students": null,
+   "jobs": 22,
+   "early": null,
+   "via": "comeet",
+   "cities": {
+    "Tel Aviv": 10,
+    "Germany": 2,
+    "Tokyo": 2,
+    "Singapore": 1,
+    "Chicago": 1,
+    "Warsaw": 1,
+    "Romania": 1,
+    "Copenhagen": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "d-wave-quantum": {
+   "careers": "https://www.dwavequantum.com/company/careers/",
+   "students": null,
+   "jobs": 37,
+   "early": null,
+   "via": "rippling",
+   "cities": {
+    "New Haven": 9,
+    "Burnaby": 7,
+    "Boca Raton": 7,
+    "Remote": 4,
+    "Ireland": 2,
+    "United Kingdom": 2,
+    "Connecticut": 1,
+    "Canada": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "delft-circuits": {
+   "careers": "https://delft-circuits.com/careers/",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "own page",
+   "checked": "2026-12-14"
+  },
+  "diraq": {
+   "careers": "https://diraq-2022.careers.hibob.com/jobs",
+   "students": null,
+   "jobs": 15,
+   "early": null,
+   "via": "hibob",
+   "cities": {
+    "Santa Monica": 6,
+    "Palo Alto": 3,
+    "Sydney": 2,
+    "Chicago": 2,
+    "New Mexico": 1,
+    "Cambridge": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "eleqtron": {
+   "careers": "https://eleqtron.com/career/",
+   "students": null,
+   "jobs": 14,
+   "early": null,
+   "via": "recruitee",
+   "cities": {
+    "Hamburg": 7,
+    "Siegen": 7
+   },
+   "checked": "2026-12-14"
+  },
+  "equal1": {
+   "careers": null,
+   "students": null,
+   "jobs": 13,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Dublin": 8,
+    "Timișoara": 2,
+    "California": 2,
+    "Sherbrooke": 1
+   },
+   "checked": "2026-12-19"
+  },
+  "horizon-quantum": {
+   "careers": "https://www.horizonquantum.com/company/careers",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "jazzhr",
+   "cities": {
+    "Dublin": 4,
+    "Singapore": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "ibm-quantum": {
+   "careers": "https://www.ibm.com/careers/us-en/search/?search=Quantum",
+   "students": null,
+   "jobs": 93,
+   "early": 43,
+   "via": "ibm careers search",
+   "cities": {
+    "Yorktown Heights": 34,
+    "Tokyo": 6,
+    "Albany": 6,
+    "Cambridge": 4,
+    "Poughkeepsie": 4,
+    "Dublin": 3,
+    "Bengaluru": 3,
+    "Bethesda": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "id-quantique": {
+   "careers": "https://www.idquantique.com/about-idq/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-22"
+  },
+  "infleqtion": {
+   "careers": "https://infleqtion.com/careers/",
+   "students": null,
+   "jobs": 75,
+   "early": null,
+   "via": "workable",
+   "cities": {
+    "Louisville": 35,
+    "Chicago": 15,
+    "Kidlington": 7,
+    "Madison": 6,
+    "Boulder": 5,
+    "Harwell": 4,
+    "Oxford": 2,
+    "Washington": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "ionq": {
+   "careers": "https://ionq.com/careers",
+   "students": null,
+   "jobs": 122,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Oxford": 20,
+    "Bothell": 19,
+    "College Park": 16,
+    "Louisville": 13,
+    "Remote": 10,
+    "Santa Clara": 7,
+    "Geneva": 7,
+    "Boulder": 5
+   },
+   "checked": "2026-12-19"
+  },
+  "iqm-quantum-computers": {
+   "careers": "https://iqm.tech/careers/",
+   "students": null,
+   "jobs": 30,
+   "early": null,
+   "via": "teamtailor",
+   "checked": "2026-12-14"
+  },
+  "kiutra": {
+   "careers": "https://kiutra.com/company/careers",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "personio",
+   "checked": "2026-12-14"
+  },
+  "maybell-quantum": {
+   "careers": "https://www.maybellquantum.com/careers",
+   "students": null,
+   "jobs": 32,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Denver": 18,
+    "Singapore": 9,
+    "Helsinki": 2,
+    "Santa Fe": 1,
+    "Denver CO": 1,
+    "New York": 1
+   },
+   "checked": "2026-12-19"
+  },
+  "monarch-quantum": {
+   "careers": "https://monarchquantum.com/careers/",
+   "students": null,
+   "jobs": 70,
+   "early": null,
+   "via": "workable",
+   "cities": {
+    "San Diego": 69,
+    "Princeton": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "multiverse-computing-2": {
+   "careers": "https://multiversecomputing.com/join-us",
+   "students": null,
+   "jobs": 13,
+   "early": null,
+   "via": "teamtailor",
+   "checked": "2026-12-14"
+  },
+  "nord-quantique": {
+   "careers": "https://www.nordquantique.com/careers/",
+   "students": null,
+   "jobs": 35,
+   "early": null,
+   "via": "own page",
+   "checked": "2026-12-14"
+  },
+  "nu-quantum": {
+   "careers": "https://www.nu-quantum.com/careers",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "workable",
+   "cities": {
+    "Cambridge": 4
+   },
+   "checked": "2026-12-14"
+  },
+  "nvision": {
+   "careers": "https://nvision-quantum-technologies.jobs.personio.de/",
+   "students": null,
+   "jobs": 24,
+   "early": 1,
+   "via": "personio",
+   "cities": {
+    "Ulm": 22,
+    "Remote EU": 1,
+    "USA East Coast": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "oratomic": {
+   "careers": "https://www.oratomic.com/careers",
+   "students": null,
+   "jobs": 18,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Pasadena": 18
+   },
+   "checked": "2026-12-19"
+  },
+  "orca-computing": {
+   "careers": "https://orcacomputing.com/careers/",
+   "students": null,
+   "jobs": 12,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "London": 6,
+    "Austin": 4
+   }
+  },
+  "origin-quantum": {
+   "careers": "https://originqc.com.cn/zh/join",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "oxford-quantum-circuits": {
+   "careers": "https://oqc.tech/company/careers-at-oqc/",
+   "students": null,
+   "jobs": 40,
+   "early": null,
+   "via": "workable",
+   "cities": {
+    "Reading": 25,
+    "Barcelona": 11,
+    "New York": 4
+   },
+   "checked": "2026-12-14"
+  },
+  "pasqal": {
+   "careers": "https://www.pasqal.com/careers/",
+   "students": null,
+   "jobs": 30,
+   "early": 1,
+   "via": "teamtailor",
+   "checked": "2026-12-14"
+  },
+  "phasecraft": {
+   "careers": "https://www.phasecraft.io/careers",
+   "students": null,
+   "jobs": 10,
+   "early": null,
+   "via": "workable",
+   "cities": {
+    "London": 5,
+    "Bristol": 5,
+    "Washington": 5
+   },
+   "checked": "2026-12-15"
+  },
+  "photonic-inc": {
+   "careers": "https://photonic.com/careers/",
+   "students": null,
+   "jobs": 20,
+   "early": null,
+   "via": "pinpoint",
+   "cities": {
+    "Coquitlam": 16,
+    "Remote": 2,
+    "Bellevue": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "pqshield": {
+   "careers": "https://pqshield.com/careers/",
+   "students": null,
+   "jobs": 5,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "Oxford preferred": 2,
+    "Remote); within Belgium": 1,
+    "Ideally Tokyo": 1,
+    "Remote": 1
+   },
+   "checked": "2026-12-19"
+  },
+  "q-ctrl": {
+   "careers": "https://q-ctrl.com/careers",
+   "students": null,
+   "jobs": 27,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Los Angeles": 11,
+    "Sydney": 9,
+    "Huntsville": 2,
+    "San Francisco": 2,
+    "Berlin": 1,
+    "Oxford": 1,
+    "Remote": 1
+   },
+   "checked": "2026-12-19"
+  },
+  "qblox": {
+   "careers": null,
+   "students": null,
+   "jobs": 16,
+   "early": 2,
+   "via": "recruitee",
+   "cities": {
+    "Delft": 13,
+    "Remote": 2,
+    "Munich": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "qedma": {
+   "careers": "https://www.qedma.com/careers/",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "comeet",
+   "cities": {
+    "Tel Aviv-Yafo": 4,
+    "Remote": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "qilimanjaro-quantum-tech": {
+   "careers": "https://qilimanjaro.tech/careers/",
+   "students": null,
+   "jobs": 11,
+   "early": 1,
+   "via": "own page",
+   "checked": "2026-12-14"
+  },
+  "qnu-labs": {
+   "careers": "https://www.qnulabs.com/careers",
+   "students": null,
+   "jobs": 56,
+   "early": null,
+   "via": "unknown",
+   "cities": {
+    "Bengaluru": 50,
+    "New Delhi": 10
+   },
+   "checked": "2026-12-24"
+  },
+  "qolab": {
+   "careers": "https://qolab.ai/career",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "own page",
+   "checked": "2026-12-14"
+  },
+  "qphox": {
+   "careers": null,
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Delft": 3
+   },
+   "checked": "2026-12-19"
+  },
+  "qpiai": {
+   "careers": "https://www.qpiai.tech/careers",
+   "students": null,
+   "jobs": 10,
+   "early": null,
+   "via": "own page",
+   "checked": "2026-12-14"
+  },
+  "quamcore": {
+   "careers": "https://www.quamcore.com/careers/",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "own page",
+   "checked": "2026-12-14"
+  },
+  "quandela": {
+   "careers": "https://www.quandela.com/about-us/careers/",
+   "students": null,
+   "jobs": 38,
+   "early": 9,
+   "via": "workable",
+   "cities": {
+    "Massy": 31,
+    "Palaiseau": 7
+   },
+   "checked": "2026-12-14"
+  },
+  "quantinuum": {
+   "careers": "https://www.quantinuum.com/company/careers",
+   "students": null,
+   "jobs": 115,
+   "early": 5,
+   "via": "lever",
+   "cities": {
+    "Broomfield": 75,
+    "Brooklyn Park": 19,
+    "Albuquerque": 9,
+    "Remote": 9,
+    "London": 7,
+    "Cambridge": 5,
+    "Malta": 4,
+    "Tokyo": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "quantum-art": {
+   "careers": "https://www.quantum-art.tech/careers",
+   "students": null,
+   "jobs": 23,
+   "early": null,
+   "via": "own page",
+   "checked": "2026-12-14"
+  },
+  "quantum-brilliance": {
+   "careers": "https://quantumbrilliance.com/careers/",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "own page",
+   "checked": "2026-12-14"
+  },
+  "quantum-computing-inc": {
+   "careers": "https://quantumcomputinginc.com/company/careers",
+   "students": null,
+   "jobs": 65,
+   "early": null,
+   "via": "own page",
+   "checked": "2026-12-14"
+  },
+  "quantum-design-oxford": {
+   "careers": "https://www.qd-oxford.com/about_us/careers.html",
+   "students": null,
+   "jobs": 9,
+   "early": null,
+   "via": "own page",
+   "checked": "2026-12-15"
+  },
+  "quantum-emotion": {
+   "careers": "https://www.quantumemotion.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "quantum-machines": {
+   "careers": "https://qm.teamme.link/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "quantum-secure-encryption": {
+   "careers": "https://qse-corp.com/careers",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "unknown",
+   "checked": "2026-12-22"
+  },
+  "quantumctek": {
+   "careers": "https://www.quantum-info.com/announcement/591.html",
+   "students": null,
+   "jobs": 17,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Hefei": 13,
+    "Jinan": 3,
+    "Shanghai": 2
+   }
+  },
+  "quantumdiamonds-2": {
+   "careers": null,
+   "students": null,
+   "jobs": 22,
+   "early": 8,
+   "via": "ashby",
+   "cities": {
+    "Munich HQ": 21,
+    "USA": 1
+   },
+   "checked": "2026-12-19"
+  },
+  "quantware": {
+   "careers": "https://quantware.com/careers",
+   "students": null,
+   "jobs": 30,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Delft": 30
+   },
+   "checked": "2026-12-19"
+  },
+  "qubit-pharmaceuticals": {
+   "careers": "https://qubitpharmaceuticals.teamtailor.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "quera-computing": {
+   "careers": "https://www.quera.com/careers",
+   "students": null,
+   "jobs": 86,
+   "early": 9,
+   "via": "greenhouse",
+   "cities": {
+    "Boston": 72,
+    "Tsukuba": 8,
+    "Zurich": 4,
+    "Albuquerque": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "quobly": {
+   "careers": "https://careers.quobly.io/",
+   "students": null,
+   "jobs": 16,
+   "early": null,
+   "via": "recruitee",
+   "cities": {
+    "Grenoble": 16
+   },
+   "checked": "2026-12-14"
+  },
+  "rigetti-computing": {
+   "careers": "https://www.rigetti.com/careers",
+   "students": null,
+   "jobs": 13,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Fremont": 7,
+    "Berkeley": 6,
+    "United States": 1,
+    "Remote": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "riverlane": {
+   "careers": "https://www.riverlane.com/culture-careers",
+   "students": null,
+   "jobs": 30,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Cambridge": 17,
+    "College Park": 6,
+    "Boston": 5,
+    "Delft": 2
+   },
+   "checked": "2026-12-19"
+  },
+  "sandboxaq": {
+   "careers": "https://www.sandboxaq.com/careers",
+   "students": null,
+   "jobs": 26,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "United States": 22,
+    "Canada": 4
+   },
+   "checked": "2026-12-19"
+  },
+  "seeqc": {
+   "careers": "https://seeqc.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "silicon-quantum-computing": {
+   "careers": "https://sqc.com/careers",
+   "students": null,
+   "jobs": 12,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Sydney": 12
+   },
+   "checked": "2026-12-14"
+  },
+  "sparrow-quantum": {
+   "careers": "https://sparrowquantum.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "spinq": {
+   "careers": "https://spinq.zhiye.com/",
+   "students": null,
+   "jobs": 27,
+   "early": 16,
+   "via": "zhiye (Beisen)",
+   "cities": {
+    "Shenzhen": 22,
+    "Chengdu": 7
+   },
+   "checked": "2026-12-22"
+  },
+  "sygaldry-technologies": {
+   "careers": "https://sygaldry.com/careers/",
+   "students": null,
+   "jobs": 19,
+   "early": 2,
+   "via": "ashby",
+   "cities": {
+    "Ann Arbor": 13,
+    "San Francisco": 4,
+    "Copenhagen": 2
+   },
+   "checked": "2026-12-19"
+  },
+  "toshiba-quantum-technology": {
+   "careers": "https://www.toshiba.eu/quantum/careers/",
+   "students": null,
+   "jobs": 1,
+   "early": null,
+   "via": "own page",
+   "checked": "2026-12-14"
+  },
+  "turingq": {
+   "careers": "https://www.turingq.com/joinus",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "universal-quantum": {
+   "careers": null,
+   "students": null,
+   "jobs": 40,
+   "early": null,
+   "via": "workable",
+   "cities": {
+    "Haywards Heath": 25,
+    "Hamburg": 7,
+    "Singapore": 4,
+    "Tokyo": 3,
+    "London": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "xanadu": {
+   "careers": "https://www.xanadu.ai/careers/",
+   "students": null,
+   "jobs": 82,
+   "early": null,
+   "via": "hibob",
+   "cities": {
+    "Toronto": 68,
+    "United States": 13,
+    "Remote": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "zurich-instruments": {
+   "careers": "https://www.zhinst.com/en/company/careers/",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Zurich": 3,
+    "Munich": 1,
+    "Boston": 1,
+    "Japan": 1,
+    "India": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "zuriq": {
+   "careers": "https://zuriq.com/team",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-22"
+  }
+ }
+}

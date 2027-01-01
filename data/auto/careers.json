@@ -1,5 +1,797 @@
 {
- "checked": "",
- "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday).",
- "firms": {}
+ "checked": "2027-01-01",
+ "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday) or the total its own results page prints.",
+ "firms": {
+  "advics": {
+   "careers": "https://advics-saiyou.com/",
+   "students": "https://advics-saiyou.com/top.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "agco": {
+   "careers": "https://careers.agcocorp.com/",
+   "students": null,
+   "jobs": 285,
+   "early": null,
+   "via": "successfactors"
+  },
+  "ahresty": {
+   "careers": "https://www.ahresty.co.jp/recruit",
+   "students": "https://www.ahresty.co.jp/recruit/entry/newgrads/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aisin": {
+   "careers": "https://www.aisin.com/jp/recruit/",
+   "students": "https://www.aisin.com/jp/recruit/entry/office-technical/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "allison-transmission": {
+   "careers": "https://www.allisontransmission.com/careers",
+   "students": "https://www.allisontransmission.com/careers/find-your-job-at-allison/internships--co-op-opportunities",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aoyama-seisakusho": {
+   "careers": "https://www.asj-fasteners.co.jp/recruit/",
+   "students": "https://www.asj-fasteners.co.jp/recruit/fresh/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "apollo-tyres": {
+   "careers": "https://corporate.apollotyres.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ashok-leyland": {
+   "careers": "https://www.ashokleyland.com/in/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aston-martin": {
+   "careers": "https://astonmartincareers.com/",
+   "students": "https://astonmartincareers.com/graduates",
+   "jobs": 18,
+   "early": null,
+   "via": "unknown"
+  },
+  "audi": {
+   "careers": "https://www.audi.com/en/careers-at-audidriven-by-tech-driven-by-people-17124",
+   "students": "https://www.audi.com/en/students-17141",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "autoliv": {
+   "careers": "https://www.autoliv.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "autoneum": {
+   "careers": "https://autoneum.com/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "avis-budget-group": {
+   "careers": "https://www.avisbudgetgroup.jobs",
+   "students": null,
+   "jobs": 313,
+   "early": null,
+   "via": "workday"
+  },
+  "bajaj-auto": {
+   "careers": "https://www.bajajauto.com/careers/why-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bajaj-mobility": {
+   "careers": "https://www.bajajmobility.com/unternehmen/karriere",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bharat-forge": {
+   "careers": "https://www.bharatforge.com/careers/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "borgwarner": {
+   "careers": "https://www.borgwarner.com/careers",
+   "students": "https://www.borgwarner.com/careers/students-graduates",
+   "jobs": 346,
+   "early": null,
+   "via": "unknown"
+  },
+  "bosch": {
+   "careers": "https://www.bosch.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cie-automotive": {
+   "careers": "https://www.cieautomotive.com/en/web/guest/join-our-team",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "claas": {
+   "careers": "https://www.claas.com/en-us/career",
+   "students": "https://www.claas.com/en-us/career/apprenticeships-and-internships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cnh": {
+   "careers": "https://join.cnh.com/",
+   "students": "https://join.cnh.com/content/early-careers/?locale=en_US",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "continental": {
+   "careers": "https://www.continental.com/en/career/",
+   "students": "https://www.continental.com/en/career/your-career-level/students-and-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "daihatsu": {
+   "careers": "https://www.daihatsu.com/jp/recruit/",
+   "students": "https://www.daihatsu.com/jp/recruit/gradu/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "daikyonishikawa": {
+   "careers": "https://www.daikyonishikawa.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "daimler-truck": {
+   "careers": "https://www.daimlertruck.com/en/career",
+   "students": "https://www.daimlertruck.com/en/career/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "deere-company": {
+   "careers": "https://www.deere.com/en-us/our-company/careers",
+   "students": "https://www.deere.com/en-us/our-company/careers/students-and-recent-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "deutz": {
+   "careers": "https://www.deutz.com/en/company/career/",
+   "students": null,
+   "jobs": 42,
+   "early": null,
+   "via": "successfactors"
+  },
+  "eberspacher": {
+   "careers": "https://www.eberspaecher-career.com/",
+   "students": "https://www.eberspaecher-career.com/studies-internships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "elringklinger": {
+   "careers": "https://elringklinger.de/en/career",
+   "students": "https://elringklinger.de/en/career/areas-of-work/young-talents",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "exedy": {
+   "careers": "https://www.exedy.com/ja/recruit/",
+   "students": "https://www.exedy.com/internship/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "f-tech": {
+   "careers": "https://www.ftech.co.jp/en/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "futaba-industrial": {
+   "careers": "https://futabasangyo.com/recruit/",
+   "students": "https://recruit.futabasangyo.com/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "general-motors": {
+   "careers": "https://search-careers.gm.com/en/working-at-gm/",
+   "students": "https://search-careers.gm.com/en/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gentex": {
+   "careers": "https://careers.gentex.com/",
+   "students": "https://careers.gentex.com/jobs/internship/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gestamp": {
+   "careers": "https://jobs.gestamp.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "grammer": {
+   "careers": "https://www.grammer.com/en/career/",
+   "students": "https://www.grammer.com/en/career/career-start-at-grammer/students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gs-yuasa": {
+   "careers": "https://www.gs-yuasa.com/jp/saiyo/",
+   "students": "https://www.gs-yuasa.com/jp/saiyo/newgrad/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "h-one": {
+   "careers": "https://www.h1-co.jp/recruit/",
+   "students": "https://www.h1-co.jp/recruit/newgraduate.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hankook-tire-technology": {
+   "careers": "https://www.hankooktire.com/us/en/company/career.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "harbinger": {
+   "careers": "https://harbingermotors.com/careers/",
+   "students": null,
+   "jobs": 76,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Garden Grove": 74
+   }
+  },
+  "hero-motocorp": {
+   "careers": "https://jobs.heromotocorp.com/viewalljobs",
+   "students": null,
+   "jobs": 52,
+   "early": null,
+   "via": "successfactors"
+  },
+  "hino-motors": {
+   "careers": "https://www.hino.co.jp/corp/recruit/",
+   "students": "https://www.hino.co.jp/recruit/fresh/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ichikoh-industries": {
+   "careers": "https://www.ichikoh.com/en/employ/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "iseki": {
+   "careers": "https://recruit.iseki.co.jp/",
+   "students": "https://recruit.iseki.co.jp/newgraduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "isuzu": {
+   "careers": "https://www.recruit.isuzu.co.jp/",
+   "students": "https://www.recruit.isuzu.co.jp/shinsotsu/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jatco": {
+   "careers": "https://www.jatco.co.jp/employment/",
+   "students": "https://www.jatco.co.jp/employment/newgraduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jlr": {
+   "careers": "https://careers.jlr.com/",
+   "students": "https://careers.jlr.com/early-careers/early-careers/our-guide-to-early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kasai-kogyo": {
+   "careers": "http://recruit.kasai.co.jp/",
+   "students": "http://recruit.kasai.co.jp/guideline/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "koito": {
+   "careers": "https://recruit.koito.co.jp/en/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "komatsu": {
+   "careers": "https://globalcareers.komatsu",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "krone": {
+   "careers": "https://krone-group.com/en/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kubota": {
+   "careers": "https://www.kubota.com/corporate/careers/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kyb": {
+   "careers": "https://www.kyb.co.jp/recruit/",
+   "students": "https://www.kyb.co.jp/recruit/fresh/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kyokuto-kaihatsu-kogyo": {
+   "careers": "https://www.kyokuto.com/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lear": {
+   "careers": "https://www.lear.com/careers",
+   "students": null,
+   "jobs": 252,
+   "early": null,
+   "via": "successfactors"
+  },
+  "lg-energy-solution": {
+   "careers": "https://www.lgensol.com/kr/career/procedure-tab1",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "liebherr": {
+   "careers": "https://www.liebherr.com/en-us/careers/careers-4294637",
+   "students": "https://www.liebherr.com/en-us/careers/young-professionals-4294668",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "linamar": {
+   "careers": "https://www.linamar.com/career-development/",
+   "students": "https://www.linamar.com/students-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mabuchi-motor": {
+   "careers": "https://www.mabuchi-motor.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "magna": {
+   "careers": "https://www.magna.com/careers",
+   "students": "https://www.magna.com/careers/students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mahindra-mahindra": {
+   "careers": "https://www.mahindra.com/career",
+   "students": null,
+   "jobs": 379,
+   "early": null,
+   "via": "successfactors"
+  },
+  "mahle": {
+   "careers": "https://www.jobs.mahle.com/usa/en/",
+   "students": "https://www.jobs.mahle.com/usa/en/your-future-at-mahle/students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mann-hummel": {
+   "careers": "https://www.mann-hummel.com/en/career.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "maruti-suzuki": {
+   "careers": "https://www.marutisuzuki.com/corporate/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "maruyasu-industries": {
+   "careers": "https://www.maruyasu.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mazda": {
+   "careers": "https://www.mazda.com/ja/careers/",
+   "students": "https://www.mazda.com/ja/careers/newgraduate-1/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "minebea-accesssolutions": {
+   "careers": "https://minebea-as-recruit.com/",
+   "students": "https://minebea-as-recruit.com/newgraduate",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "minth-group": {
+   "careers": "https://www.minthgroup.com/eng/channels/careers.html",
+   "students": "https://www.minthgroup.com/ENG/channels/internship.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mitsuba": {
+   "careers": "https://www.mitsuba.co.jp/en/recruit/index.html",
+   "students": "https://www.mitsuba.co.jp/mitsubarec/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "moriroku": {
+   "careers": "https://www.moriroku.co.jp/english/recruit/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "musashi-seimitsu-industry": {
+   "careers": "https://www.musashi.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nhk-spring": {
+   "careers": "https://www.nhkspg.co.jp/recruit",
+   "students": "https://www.nhkspg.co.jp/recruit/fresh",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nippon-seiki": {
+   "careers": "https://recruit.nippon-seiki.co.jp/",
+   "students": "https://recruit.nippon-seiki.co.jp/newgrad/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "niterra": {
+   "careers": "https://www.niterragroup.com/recruit/",
+   "students": "https://www.niterragroup.com/recruit/newgraduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nokian-tyres": {
+   "careers": "https://company.nokiantyres.com/careers/",
+   "students": null,
+   "jobs": 33,
+   "early": null,
+   "via": "unknown"
+  },
+  "nsk": {
+   "careers": "https://www.nsk.com/company/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "piaggio": {
+   "careers": "https://www.piaggiogroup.com/en/work-us/why-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "pirelli": {
+   "careers": "https://corporate.pirelli.com/corporate/en-ww/careers/careers",
+   "students": "https://corporate.pirelli.com/corporate/en-ww/careers/graduate-opportunities",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "saf-holland": {
+   "careers": "https://corporate.safholland.com/en/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sailun-group": {
+   "careers": "https://www.sailungroup.com/talent/hire.html",
+   "students": "https://sailuntire.zhiye.com/campus/jobs",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "samsung-sdi": {
+   "careers": "https://www.samsungsdi.com/career/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sanden": {
+   "careers": "https://www.sanden.co.jp/recruit/",
+   "students": "https://www.sanden.co.jp/recruit/graduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sango": {
+   "careers": "https://www.sango-saiyo.jp/",
+   "students": "https://www.sango-saiyo.jp/information/new-graduate",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sany-heavy-industry": {
+   "careers": "https://www.sanyglobal.com/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "scania": {
+   "careers": "https://www.scania.com/career.html",
+   "students": "https://www.scania.com/group/en/home/career/students-and-graduates.html",
+   "jobs": 674,
+   "early": null,
+   "via": "successfactors"
+  },
+  "sixt": {
+   "careers": "https://www.sixt.jobs/us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "skoda-auto": {
+   "careers": "https://www.skoda-career.com/",
+   "students": "https://www.skoda-career.com/studenti-a-absolventi",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "stanley-electric": {
+   "careers": "https://www.stanley-electric.com/jp/recruit/",
+   "students": "https://saiyo-stanley.com/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sumitomo-riko": {
+   "careers": "https://www.sumitomoriko.co.jp/recruit/",
+   "students": "https://www.sumitomoriko.co.jp/recruit/shinsotsu/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sumitomo-rubber-industries": {
+   "careers": "https://www.srigroup.co.jp/saiyou/",
+   "students": "https://www.srigroup.co.jp/saiyou/internship/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sumitomo-wiring-systems": {
+   "careers": "https://www.sws.co.jp/en/recruitment/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "t-rad": {
+   "careers": "https://www.trad.co.jp/en/recruit_en/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tachi-s": {
+   "careers": "https://www.tachi-s.co.jp/en/recruit/",
+   "students": "https://www.tachi-s.co.jp/en/recruit/recruitmentdetails/newgraduate.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tbk": {
+   "careers": "https://tbk-jp.com/en/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "topre": {
+   "careers": "https://www.topre.co.jp/recruit/",
+   "students": "https://topre-recruit.com/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "toyoda-gosei": {
+   "careers": "https://www.toyoda-gosei.co.jp/recruit/info/",
+   "students": "https://www.toyoda-gosei.co.jp/recruit/rec_graduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "toyota-auto-body": {
+   "careers": "https://www.toyota-body.co.jp/recruit",
+   "students": "https://www.toyota-body.co.jp/recruit/newgrad",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "toyota-battery": {
+   "careers": "https://www.toyota-battery.com/jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "toyota-motor-kyushu": {
+   "careers": "https://www.toyota-kyushu.com/recruit/",
+   "students": "http://www.recruit.toyota-kyushu.com/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "traton": {
+   "careers": "https://traton.com/en/career.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ts-tech": {
+   "careers": "https://www.tstech.co.jp/recruit/",
+   "students": "https://www.tstech.co.jp/recruit/graduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tvs-motor-company": {
+   "careers": "https://www.tvsmotor.com/about-us/careers/overview",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "uno-minda": {
+   "careers": "https://www.unominda.com/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "verkor": {
+   "careers": "https://verkor.com/en/join-our-team/",
+   "students": null,
+   "jobs": 43,
+   "early": 2,
+   "via": "lever",
+   "cities": {
+    "Bourbourg": 27,
+    "Grenoble": 16
+   }
+  },
+  "volkswagen": {
+   "careers": "https://www.volkswagen-group.com/en/careers-with-the-group-16105",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "volvo-group": {
+   "careers": "https://jobs.volvogroup.com/?locale=en_US",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vuteq": {
+   "careers": "https://www.vuteq.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "wacker-neuson": {
+   "careers": "https://wackerneusongroup.com/en/careers/we-as-an-employer",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "yamaha-motor": {
+   "careers": "https://global.yamaha-motor.com/jp/recruit/",
+   "students": "https://global.yamaha-motor.com/jp/recruit/graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "yokohama-rubber": {
+   "careers": "https://www.y-yokohama.com/recruit/",
+   "students": "https://www.y-yokohama.com/recruit/graduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "yorozu": {
+   "careers": "https://www.yorozu-corp.co.jp/en/careers/",
+   "students": "https://www.yorozu-corp.co.jp/en/careers/newgradsindex/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "zoomlion": {
+   "careers": "https://en.zoomlion.com/about/career.htm",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  }
+ }
 }

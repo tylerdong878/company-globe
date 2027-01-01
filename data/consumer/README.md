@@ -1,6 +1,6 @@
 # Consumer goods and retail dataset
 
-**335 companies · 1,085 offices · 421 cities · 65 countries** (2 research rounds, 2027-01-01)
+**335 companies · 1,085 offices · 421 cities · 65 countries** (3 research rounds, 2027-01-01)
 
 Food, drink and tobacco makers, household, personal care and beauty, apparel, footwear and luxury, retailers and
 supermarkets, restaurants and hospitality groups, and travel, leisure, toys and home goods. `SCHEMA.md` has the
@@ -26,3 +26,7 @@ Four agents. 228 firms: 82 food and drink makers, 76 retailers, 30 in fashion an
 ## Round 2 (2027-01-01, wave 72)
 
 Three agents. 107 more firms, 60 in retail, food, personal care and fashion (AB InBev, Ingka, Decathlon, Lidl, JYSK, Bestseller, Dr. Oetker, Savencia, Südzucker, Keurig Dr Pepper, Constellation Brands, Cencosud, Lawson, Kosé and others) and 47 in hospitality and leisure (Elior, SSP, TUI, Groupe SEB, Merlin, Vorwerk, Thule, Husqvarna, McDonald's Japan, Saizeriya, Bandai Namco, Yamaha Corporation, JTB, Kokuyo and others). 395 offices for 45 firms we held: Kao, Beiersdorf and FrieslandCampina +25 each, Kewpie +19, Arla +18. Held: Amer Sports, Carnival, NCLH, Albertsons, Macy's and Walmex (no usable HQ source), Greggs, Salling, Morrisons and Sanrio (no dated exact headcount), and Pop Mart. More than 50 sites refused us, among them Primark, Boots, Swarovski, Gucci, Louis Vuitton, Rolex and Japan Tobacco. Left for a person: whether CHS and Lantmännen (farm cooperatives) and Husqvarna, Voltas and V-Guard belong here.
+
+## Round 3 (2027-01-01, wave 73)
+
+One agent, no new firms: careers links and missing facts. 283 firms now have a careers link taken from their own homepage, and 14 an open-role count (a job board's, or the total the firm's own results page prints). Products, founders, founding years or headcounts for 76 firms. Some counts include shop or restaurant jobs (Wetherspoon, SSP, Lululemon, Kering, Richemont). Walmart, Costco, Accor and Estée Lauder have no link yet.

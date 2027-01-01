@@ -20,8 +20,15 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (AOS)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Charles J. Smith"
+   ],
+   "products": [
+    "State",
+    "Lochinvar",
+    "Takagi",
+    "Reliance Water Heaters"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -39,7 +46,9 @@
    "sources": [
     "https://www.aosmith.com",
     "https://companiesmarketcap.com/ao-smith/marketcap/",
-    "https://www.aosmith.com/about-us.html"
+    "https://www.aosmith.com/about-us.html",
+    "https://www.aosmith.com/about-us/our-story.html",
+    "https://www.aosmith.com/brands.html"
    ],
    "confidence": "high",
    "id": "a-o-smith",
@@ -66,7 +75,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Euronext Amsterdam (AALB)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Jan Aalberts"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -85,7 +96,8 @@
    "sources": [
     "https://aalberts.com/contact",
     "https://s3.eu-west-1.amazonaws.com/aalberts-website-myu/media/App/Models/Download/000/000/619/attachment/original/Aalberts%20annual%20report%202025.pdf",
-    "https://en.wikipedia.org/wiki/Aalberts"
+    "https://en.wikipedia.org/wiki/Aalberts",
+    "https://aalberts.com"
    ],
    "confidence": "high",
    "id": "aalberts",
@@ -111,8 +123,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq (AAON)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Norman H. Asbjornson"
+   ],
+   "products": [
+    "RQ Series",
+    "RN Series",
+    "RZ Series",
+    "SA Series",
+    "SB Series"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -130,7 +150,9 @@
    "sources": [
     "https://www.aaon.com/",
     "https://companiesmarketcap.com/aaon/marketcap/",
-    "https://en.wikipedia.org/wiki/AAON"
+    "https://en.wikipedia.org/wiki/AAON",
+    "https://www.aaon.com/about",
+    "https://www.aaon.com/products/rq-series"
    ],
    "confidence": "high",
    "id": "aaon",
@@ -243,7 +265,7 @@
     "steel",
     "public"
    ],
-   "founded": null,
+   "founded": 1970,
    "hq_city": "Madrid",
    "hq_country": "Spain",
    "description": "Makes stainless steel and high-performance alloys in flat and long products at works in Spain, the United States, South Africa and Germany.",
@@ -252,7 +274,10 @@
    "funding_note": "Listed on the Spanish stock exchanges (ACX)",
    "employees": 9139,
    "founders": [],
-   "products": [],
+   "products": [
+    "EcoACX",
+    "Roldamax"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -271,7 +296,9 @@
     "https://www.acerinox.com/en/acerinox/our-company/acerinox-in-figures/",
     "https://www.acerinox.com/en/",
     "https://www.acerinox.com/en/acerinox/our-company/about-us/",
-    "https://companiesmarketcap.com/acerinox/marketcap/"
+    "https://companiesmarketcap.com/acerinox/marketcap/",
+    "https://www.acerinox.com",
+    "https://en.wikipedia.org/wiki/Acerinox"
    ],
    "confidence": "high",
    "id": "acerinox",
@@ -394,7 +421,7 @@
     "state_owned",
     "public"
    ],
-   "founded": null,
+   "founded": 2006,
    "hq_city": "Abu Dhabi",
    "hq_country": "United Arab Emirates",
    "description": "Runs ports, economic zones, shipping and freight services in the United Arab Emirates and abroad.",
@@ -421,7 +448,8 @@
    "sources": [
     "https://www.adportsgroup.com/investors/ir-contact/",
     "https://www.adportsgroup.com/investors/about-us/overview/",
-    "https://companiesmarketcap.com/abu-dhabi-ports/marketcap/"
+    "https://companiesmarketcap.com/abu-dhabi-ports/marketcap/",
+    "https://www.adportsgroup.com/about-us"
    ],
    "confidence": "high",
    "id": "ad-ports-group",
@@ -588,7 +616,7 @@
     "drainage",
     "public"
    ],
-   "founded": null,
+   "founded": 1966,
    "hq_city": "Hilliard",
    "hq_country": "United States",
    "description": "Makes plastic pipe, stormwater chambers and on-site septic products for construction and farming.",
@@ -596,8 +624,17 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (WMS)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Ron Martin",
+    "Marty Sixt"
+   ],
+   "products": [
+    "StormTech",
+    "Nyloplast",
+    "Inserta Tee",
+    "Duraslot",
+    "EcoStream BioFilter"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -615,7 +652,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/6QQTOZ5MF5DHM7K92I60",
     "https://www.adspipe.com",
-    "https://companiesmarketcap.com/advanced-drainage-systems/marketcap/"
+    "https://companiesmarketcap.com/advanced-drainage-systems/marketcap/",
+    "https://en.wikipedia.org/wiki/Advanced_Drainage_Systems"
    ],
    "confidence": "high",
    "id": "advanced-drainage-systems",
@@ -688,7 +726,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Oslo Børs (AFG)",
    "employees": 5805,
-   "founders": [],
+   "founders": [
+    "Leif Jørgen Moger",
+    "Per Aftreth"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -707,7 +748,8 @@
    "sources": [
     "https://www.afgruppen.com/kontakt-oss/",
     "https://www.afgruppen.com/4b0ce3/siteassets/investor-en-dokumenter/annual-reports/af-annual-report-2025.pdf",
-    "https://en.wikipedia.org/wiki/AF_Gruppen"
+    "https://en.wikipedia.org/wiki/AF_Gruppen",
+    "https://www.afgruppen.com/about-af/var-historie/"
    ],
    "confidence": "high",
    "id": "af-gruppen",
@@ -736,7 +778,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Tokyo Stock Exchange (5201)",
    "employees": 52896,
-   "founders": [],
+   "founders": [
+    "Toshiya Iwasaki"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -945,7 +989,8 @@
     "https://www.agc.com/company/group/america.html",
     "https://www.agc.com/company/group/asia.html",
     "https://www.agc.com/company/group/europe.html",
-    "https://www.agc.com/ir/library/outline/pdf/gaiyou.pdf"
+    "https://www.agc.com/ir/library/outline/pdf/gaiyou.pdf",
+    "https://www.agc.com/company/history/index.html"
    ],
    "confidence": "high",
    "id": "agc",
@@ -973,7 +1018,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE and Toronto (AEM)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Paul Penna"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -1025,7 +1072,8 @@
    "sources": [
     "https://www.agnicoeagle.com/English/contact-us/contact-us/default.aspx",
     "https://www.agnicoeagle.com/English/home/default.aspx",
-    "https://companiesmarketcap.com/agnico-eagle-mines/marketcap/"
+    "https://companiesmarketcap.com/agnico-eagle-mines/marketcap/",
+    "https://www.agnicoeagle.com/English/who-we-are/overview/default.aspx"
    ],
    "confidence": "high",
    "id": "agnico-eagle",
@@ -1266,7 +1314,7 @@
     "gold",
     "public"
    ],
-   "founded": null,
+   "founded": 2003,
    "hq_city": "Toronto",
    "hq_country": "Canada",
    "description": "Mines gold in Canada and Mexico.",
@@ -1274,7 +1322,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE and Toronto (AGI)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "John McCluskey",
+    "Chester Millar"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -1293,7 +1344,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/894500GIHFJZW7YS9660",
     "https://www.alamosgold.com/home/default.aspx",
-    "https://companiesmarketcap.com/alamos-gold/marketcap/"
+    "https://companiesmarketcap.com/alamos-gold/marketcap/",
+    "https://www.alamosgold.com/about/default.aspx"
    ],
    "confidence": "high",
    "id": "alamos-gold",
@@ -1528,7 +1580,7 @@
     "aluminium",
     "public"
    ],
-   "founded": null,
+   "founded": 1888,
    "hq_city": "Pittsburgh",
    "hq_country": "United States",
    "description": "Mines bauxite, refines alumina and makes primary aluminium.",
@@ -1536,7 +1588,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (AA)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Charles Martin Hall"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -1567,7 +1621,8 @@
     "https://api.gleif.org/api/v1/lei-records/549300T12EZ1F6PWWU29",
     "https://www.alcoa.com/global/en/home/",
     "https://companiesmarketcap.com/alcoa/marketcap/",
-    "https://www.alcoa.com/global/en/who-we-are/locations"
+    "https://www.alcoa.com/global/en/who-we-are/locations",
+    "https://www.alcoa.com/global/en/who-we-are/history"
    ],
    "confidence": "high",
    "id": "alcoa",
@@ -1646,7 +1701,13 @@
    "funding_note": "Listed on the New York Stock Exchange (ALLE)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Schlage",
+    "Von Duprin",
+    "LCN",
+    "SimonsVoss",
+    "Steelcraft"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -1688,7 +1749,8 @@
     "https://www.allegion.com/en/about.html",
     "https://api.gleif.org/api/v1/lei-records/984500560CAC2E6FB757",
     "https://companiesmarketcap.com/allegion/marketcap/",
-    "https://www.allegion.com/en/about/locations.html"
+    "https://www.allegion.com/en/about/locations.html",
+    "https://www.allegion.com/en/solutions/our-brands.html"
    ],
    "confidence": "high",
    "id": "allegion",
@@ -1718,7 +1780,9 @@
    "funding_note": "Listed on Nasdaq Stockholm (ALLEI)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Sanicro"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -1737,7 +1801,8 @@
     "https://www.alleima.com/en/about-us/",
     "https://www.alleima.com/siteassets/documents/ir/2025-ar/alleima-arsredovisning_2025.pdf",
     "https://api.gleif.org/api/v1/lei-records/529900EBHTYGLA6PGP77",
-    "https://en.wikipedia.org/wiki/Alleima"
+    "https://en.wikipedia.org/wiki/Alleima",
+    "https://www.alleima.com/en/careers/"
    ],
    "confidence": "high",
    "id": "alleima",
@@ -1767,7 +1832,13 @@
    "funding_note": "Listed on NYSE (ALH)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Speed Queen",
+    "UniMac",
+    "Huebsch",
+    "IPSO",
+    "Primus"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2695,7 +2766,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Tokyo Stock Exchange (6113)",
    "employees": 9872,
-   "founders": [],
+   "founders": [
+    "Isamu Amada"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -2889,7 +2962,8 @@
     "https://www.amada.co.jp:443/asean/sg/corporate/",
     "https://www.amada.co.jp:443/asean/vn/corporate/",
     "https://www.amada.eu/de-de/kontakt/amada-gmbh",
-    "https://www.amada.eu/dk-dk/kontakter"
+    "https://www.amada.eu/dk-dk/kontakter",
+    "https://www.amada.co.jp/ja/corporate/history/"
    ],
    "confidence": "high",
    "id": "amada",
@@ -2922,7 +2996,10 @@
     "Suresh Kumar Neotia",
     "Narotam Sekhsaria"
    ],
-   "products": [],
+   "products": [
+    "Ambuja Kawach",
+    "Ambuja Plus"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2940,7 +3017,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/335800NT6LQHR1428E20",
     "https://en.wikipedia.org/wiki/Ambuja_Cements",
-    "https://companiesmarketcap.com/ambuja-cements/marketcap/"
+    "https://companiesmarketcap.com/ambuja-cements/marketcap/",
+    "https://www.ambujahelp.in/all-products"
    ],
    "confidence": "high",
    "id": "ambuja-cements",
@@ -2960,7 +3038,7 @@
     "packaging",
     "public"
    ],
-   "founded": null,
+   "founded": 1896,
    "hq_city": "Zurich",
    "hq_country": "Switzerland",
    "description": "Makes flexible and rigid plastic packaging for food, drink, healthcare, home and personal-care products.",
@@ -2968,7 +3046,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the New York Stock Exchange (AMCR)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Samuel Ramsden"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -2987,7 +3067,8 @@
    "sources": [
     "https://www.amcor.com/",
     "https://www.amcor.com/contact-us",
-    "https://companiesmarketcap.com/amcor/marketcap/"
+    "https://companiesmarketcap.com/amcor/marketcap/",
+    "https://en.wikipedia.org/wiki/Amcor"
    ],
    "confidence": "high",
    "id": "amcor",
@@ -3267,7 +3348,7 @@
    "tags": [
     "public"
    ],
-   "founded": null,
+   "founded": 1852,
    "hq_city": "Graz",
    "hq_country": "Austria",
    "description": "Supplies plants, machinery and services for pulp and paper, metals, hydropower and separation processes.",
@@ -3296,7 +3377,8 @@
     "https://www.andritz.com/group-en/about-us/andritz-worldwide",
     "https://www.andritz.com/group-en/about-us/andritz-worldwide?location_continent=66&location_country=64&location_city=",
     "https://api.gleif.org/api/v1/lei-records/549300VZKC61IR5U8G96",
-    "https://companiesmarketcap.com/andritz/marketcap/"
+    "https://companiesmarketcap.com/andritz/marketcap/",
+    "https://www.andritz.com/group-en/about-us"
    ],
    "confidence": "high",
    "id": "andritz",
@@ -4096,7 +4178,10 @@
    "founders": [
     "Shitagau Noguchi"
    ],
-   "products": [],
+   "products": [
+    "Saran Wrap",
+    "Hebel"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4182,7 +4267,8 @@
     "https://www.asahi-kasei.com/company/about",
     "https://en.wikipedia.org/wiki/Asahi_Kasei",
     "https://companiesmarketcap.com/asahi-kasei/marketcap/",
-    "https://www.asahi-kasei.com/content/dam/asahi-kasei/us/en/company/pdf/brochure.pdf"
+    "https://www.asahi-kasei.com/content/dam/asahi-kasei/us/en/company/pdf/brochure.pdf",
+    "https://www.asahi-kasei.com/company/history"
    ],
    "confidence": "high",
    "id": "asahi-kasei",
@@ -4217,7 +4303,11 @@
     "Suryakant Dani",
     "Arvind Vakil"
    ],
-   "products": [],
+   "products": [
+    "Royale Glitz",
+    "Apcolite",
+    "Tractor Emulsion"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4235,7 +4325,8 @@
    "sources": [
     "https://www.asianpaints.com/contact-us.html",
     "https://en.wikipedia.org/wiki/Asian_Paints",
-    "https://companiesmarketcap.com/asian-paints/marketcap/"
+    "https://companiesmarketcap.com/asian-paints/marketcap/",
+    "https://www.asianpaints.com/paint-products/interior-wall-paints/plain-finishes.html"
    ],
    "confidence": "high",
    "id": "asian-paints",
@@ -4310,8 +4401,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq Stockholm (ATCO A)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Edvard Fränckel"
+   ],
+   "products": [
+    "Atlas Copco",
+    "Chicago Pneumatic",
+    "Desoutter",
+    "Edwards",
+    "Leybold"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4497,7 +4596,7 @@
     "public",
     "state_owned"
    ],
-   "founded": null,
+   "founded": 1999,
    "hq_city": "Vienna",
    "hq_country": "Austria",
    "description": "Delivers letters, parcels and direct mail in Austria and parcels in Türkiye and Central and Eastern Europe.",
@@ -4524,7 +4623,8 @@
    "sources": [
     "https://assets.post.at/-/media/Dokumente/En/Investor-Relations/Geschaefts--und-Nachhaltigkeitsberichte/AustrianPost_Annual_Report_2025.pdf",
     "https://api.gleif.org/api/v1/lei-records/529900MVUWACNUTK8467",
-    "https://www.post.at/en/ir/c/investor-relations"
+    "https://www.post.at/en/ir/c/investor-relations",
+    "https://en.wikipedia.org/wiki/Österreichische_Post"
    ],
    "confidence": "high",
    "id": "austrian-post",
@@ -4786,7 +4886,7 @@
     "coatings",
     "public"
    ],
-   "founded": null,
+   "founded": 1866,
    "hq_city": "Philadelphia",
    "hq_country": "United States",
    "description": "Makes coatings for vehicle makers, collision-repair shops and industrial customers.",
@@ -4813,7 +4913,8 @@
    "sources": [
     "https://ir.axalta.com/",
     "https://www.axalta.com/corporate/en_US.html",
-    "https://companiesmarketcap.com/axalta/marketcap/"
+    "https://companiesmarketcap.com/axalta/marketcap/",
+    "https://en.wikipedia.org/wiki/Axalta"
    ],
    "confidence": "high",
    "id": "axalta",
@@ -4843,7 +4944,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Tokyo Stock Exchange (6845)",
    "employees": 9170,
-   "founders": [],
+   "founders": [
+    "Takehiko Yamaguchi"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -5006,7 +5109,8 @@
     "https://www.azbil.com/corporate/globalnetwork/asiapacific/japan.html",
     "https://www.azbil.com/corporate/globalnetwork/contact_ia.html",
     "https://www.azbil.com/corporate/company/data.html",
-    "https://companiesmarketcap.com/azbil-corporation/marketcap/"
+    "https://companiesmarketcap.com/azbil-corporation/marketcap/",
+    "https://www.azbil.com/corporate/company/history.html"
    ],
    "confidence": "high",
    "id": "azbil",
@@ -5026,7 +5130,7 @@
     "gold",
     "public"
    ],
-   "founded": null,
+   "founded": 2007,
    "hq_city": "Vancouver",
    "hq_country": "Canada",
    "description": "Mines gold in Mali, Namibia, the Philippines and Canada.",
@@ -5098,7 +5202,8 @@
     "https://api.gleif.org/api/v1/lei-records/549300F7OK456M5NLM05",
     "https://www.b2gold.com/overview/default.aspx",
     "https://companiesmarketcap.com/b2gold/marketcap/",
-    "https://www.b2gold.com/contact/contact-us/default.aspx"
+    "https://www.b2gold.com/contact/contact-us/default.aspx",
+    "https://www.b2gold.com/about/about-us/default.aspx"
    ],
    "confidence": "high",
    "id": "b2gold",
@@ -5128,7 +5233,9 @@
    "funding_note": "Listed on Nasdaq (BCPC)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Metalosate"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -5246,7 +5353,8 @@
     "https://balchem.com/",
     "https://companiesmarketcap.com/balchem/marketcap/",
     "https://balchem.com/about-us/",
-    "https://balchem.com/about-us/locations/"
+    "https://balchem.com/about-us/locations/",
+    "https://www.balchem.com"
    ],
    "confidence": "high",
    "id": "balchem",
@@ -5569,7 +5677,7 @@
     "copper",
     "public"
    ],
-   "founded": null,
+   "founded": 1983,
    "hq_city": "Toronto",
    "hq_country": "Canada",
    "description": "Mines gold and copper in the Americas, Africa, the Middle East and the Asia-Pacific region.",
@@ -5577,7 +5685,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE and Toronto (B)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Peter Munk"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -5751,7 +5861,8 @@
     "https://api.gleif.org/api/v1/lei-records/0O4KBQCJZX82UKGCBV73",
     "https://www.barrick.com/English/home/default.aspx",
     "https://companiesmarketcap.com/barrick-gold/marketcap/",
-    "https://www.barrick.com/English/about/contact-us/default.aspx"
+    "https://www.barrick.com/English/about/contact-us/default.aspx",
+    "https://en.wikipedia.org/wiki/Barrick_Mining_Corporation"
    ],
    "confidence": "high",
    "id": "barrick-mining",
@@ -5779,7 +5890,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Frankfurt Stock Exchange (BAS)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Friedrich Engelhorn"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -5930,7 +6043,7 @@
     "hvac",
     "public"
    ],
-   "founded": null,
+   "founded": 1866,
    "hq_city": "Malmö",
    "hq_country": "Sweden",
    "description": "Wholesaler of refrigeration, air-conditioning and heating equipment to installers and industrial customers.",
@@ -5938,8 +6051,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq Stockholm (BEIJ B)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Gottfried Beijer"
+   ],
+   "products": [
+    "Freddox",
+    "Sinclair",
+    "Azuri",
+    "SCM",
+    "CUBO"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -5958,7 +6079,9 @@
     "https://www.beijerref.com/",
     "https://www.beijerref.com/contact",
     "https://www.beijerref.com/about",
-    "https://companiesmarketcap.com/beijer-ref/marketcap/"
+    "https://companiesmarketcap.com/beijer-ref/marketcap/",
+    "https://www.beijerref.com/about/history",
+    "https://www.beijerref.com/operations/our-own-brands"
    ],
    "confidence": "high",
    "id": "beijer-ref",
@@ -5979,7 +6102,7 @@
     "refractories",
     "public"
    ],
-   "founded": null,
+   "founded": 2000,
    "hq_city": "Beijing",
    "hq_country": "China",
    "description": "Makes refractory bricks and linings that protect steel furnaces, ladles and kilns from heat.",
@@ -6005,7 +6128,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-10/1225089442.PDF",
-    "https://www.bjlirr.com/"
+    "https://www.bjlirr.com/",
+    "https://www.bjlirr.com/About.html"
    ],
    "confidence": "high",
    "id": "beijing-lirr",
@@ -6082,8 +6206,14 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Euronext Brussels (BEKB)",
    "employees": 18421,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Leo Leander Bekaert"
+   ],
+   "products": [
+    "Dramix",
+    "Motto",
+    "Gaucho"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6101,7 +6231,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/5493008SR6XZECH6BN71",
     "https://www.bekaert.com/content/dam/corporate/investors/ar25/Bekaert%20Annual%20Report%202025%20Document%20(19).pdf",
-    "https://en.wikipedia.org/wiki/Bekaert"
+    "https://en.wikipedia.org/wiki/Bekaert",
+    "https://www.bekaert.com/en/about-us/history"
    ],
    "confidence": "high",
    "id": "bekaert",
@@ -6272,7 +6403,11 @@
    "founders": [
     "Paul Bilfinger"
    ],
-   "products": [],
+   "products": [
+    "Industrial Projects",
+    "Asset Maintenance",
+    "Plant Turnarounds"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6291,7 +6426,8 @@
     "https://www.bilfinger.com/en/investors/service-contact/faq/",
     "https://api.gleif.org/api/v1/lei-records/529900H0HULEN2BZ4604",
     "https://www.bilfinger.com/fileadmin/One_Global_Website/Investors/IRgemListe/Publikationen/Quartalsberichtserstattung/2025/Q4/GB25_e_gesamt.pdf",
-    "https://en.wikipedia.org/wiki/Bilfinger"
+    "https://en.wikipedia.org/wiki/Bilfinger",
+    "https://www.bilfinger.com/en/products/overview/"
    ],
    "confidence": "high",
    "id": "bilfinger",
@@ -6321,7 +6457,13 @@
    "funding_note": "Listed on Nasdaq Stockholm (BILL)",
    "employees": 5626,
    "founders": [],
-   "products": [],
+   "products": [
+    "Cartonboard",
+    "Containerboard",
+    "Sack paper",
+    "Kraft paper",
+    "Liquid packaging board"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6340,7 +6482,8 @@
     "https://www.billerud.com/",
     "https://api.gleif.org/api/v1/lei-records/549300YJUYJ9A24RXL71",
     "https://www.billerud.com/globalassets/cision/documents/2026/20260401-billerud-publishes-annual-report-2025-en-0-5335990.pdf",
-    "https://en.wikipedia.org/wiki/Billerud"
+    "https://en.wikipedia.org/wiki/Billerud",
+    "https://www.billerud.com/products"
    ],
    "confidence": "high",
    "id": "billerud",
@@ -6370,7 +6513,13 @@
    "funding_note": "Listed on the Australian Securities Exchange (BSL)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "COLORBOND",
+    "TRUECORE",
+    "ZINCALUME",
+    "LYSAGHT",
+    "BUTLER"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6388,7 +6537,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300FGZXD9XKS08M40",
     "https://en.wikipedia.org/wiki/BlueScope",
-    "https://companiesmarketcap.com/bluescope-steel/marketcap/"
+    "https://companiesmarketcap.com/bluescope-steel/marketcap/",
+    "https://www.bluescope.com"
    ],
    "confidence": "high",
    "id": "bluescope",
@@ -6419,7 +6569,12 @@
    "founders": [
     "Julius Blum"
    ],
-   "products": [],
+   "products": [
+    "AVENTOS",
+    "CLIP top BLUMOTION",
+    "EXPANDO T",
+    "REVEGO"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6438,7 +6593,8 @@
     "https://www.blum.com/us/en/company/facts-figures/",
     "https://www.blum.com/us/en/company/company-history/",
     "https://api.gleif.org/api/v1/lei-records/529900ALAAK3RM57YF71",
-    "https://en.wikipedia.org/wiki/Julius_Blum"
+    "https://en.wikipedia.org/wiki/Julius_Blum",
+    "https://www.blum.com/us/en/products/"
    ],
    "confidence": "high",
    "id": "blum",
@@ -6461,7 +6617,7 @@
     "state_owned",
     "public"
    ],
-   "founded": null,
+   "founded": 1979,
    "hq_city": "Beijing",
    "hq_country": "China",
    "description": "Makes plasterboard, steel framing, waterproofing and coatings for buildings.",
@@ -6487,7 +6643,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-26/1225031937.PDF",
-    "https://www.bnbm.com.cn/"
+    "https://www.bnbm.com.cn/",
+    "https://www.bnbm.com.cn/category/profile.html"
    ],
    "confidence": "high",
    "id": "bnbm",
@@ -6514,7 +6671,10 @@
    "funding_note": "Listed on London Stock Exchange (BOY)",
    "employees": 4127,
    "founders": [],
-   "products": [],
+   "products": [
+    "Densal",
+    "Corr-I-Dur"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6532,7 +6692,9 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/213800V93QFW53NB7Y29",
     "https://www.bodycote.com/wp-content/uploads/2026/04/Bodycote-plc_AR25_Interactive.pdf",
-    "https://en.wikipedia.org/wiki/Bodycote"
+    "https://en.wikipedia.org/wiki/Bodycote",
+    "https://www.bodycote.com",
+    "https://www.bodycote.com/history-of-metal/"
    ],
    "confidence": "high",
    "id": "bodycote",
@@ -6939,7 +7101,7 @@
     "automation",
     "public"
    ],
-   "founded": null,
+   "founded": 2001,
    "hq_city": "Suzhou",
    "hq_country": "China",
    "description": "Makes automated assembly and testing lines for consumer electronics, electric-car battery and chip-packaging makers.",
@@ -7585,7 +7747,7 @@
     "chemicals",
     "public"
    ],
-   "founded": null,
+   "founded": 1996,
    "hq_city": "Shenzhen",
    "hq_country": "China",
    "description": "Makes battery electrolytes, capacitor chemicals, fluorochemicals and chemicals for chip makers.",
@@ -7611,7 +7773,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-24/1225026296.PDF",
-    "https://www.capchem.com/"
+    "https://www.capchem.com/",
+    "https://www.capchem.com/Company.html"
    ],
    "confidence": "high",
    "id": "capchem",
@@ -7678,7 +7841,7 @@
     "insulation",
     "public"
    ],
-   "founded": null,
+   "founded": 1917,
    "hq_city": "Scottsdale",
    "hq_country": "United States",
    "description": "Makes roofing, insulation and weatherproofing products for commercial and residential buildings.",
@@ -7705,7 +7868,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/XR64VGX1ZPX6G7ZN7Z11",
     "https://www.carlisle.com/home/default.aspx",
-    "https://companiesmarketcap.com/carlisle-companies/marketcap/"
+    "https://companiesmarketcap.com/carlisle-companies/marketcap/",
+    "https://en.wikipedia.org/wiki/Carlisle_Companies"
    ],
    "confidence": "high",
    "id": "carlisle-companies",
@@ -7735,7 +7899,13 @@
    "funding_note": "Listed on NYSE (CARR)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Carrier",
+    "Toshiba",
+    "Viessmann",
+    "Bryant",
+    "CIAT"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7753,7 +7923,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300JE3W6CWY2NAN77",
     "https://www.carrier.com/us/en/",
-    "https://companiesmarketcap.com/carrier/marketcap/"
+    "https://companiesmarketcap.com/carrier/marketcap/",
+    "https://www.carrier.com/us/en/our-brands/"
    ],
    "confidence": "high",
    "id": "carrier-global",
@@ -7774,7 +7945,7 @@
     "air_cargo",
     "public"
    ],
-   "founded": null,
+   "founded": 1946,
    "hq_city": "Hong Kong",
    "hq_country": "Hong Kong",
    "description": "Flies passengers and cargo from Hong Kong and owns the low-cost carrier HK Express.",
@@ -7800,7 +7971,8 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/EQNZNT235RBOJ6LJQZ02",
-    "https://companiesmarketcap.com/cathay-pacific/marketcap/"
+    "https://companiesmarketcap.com/cathay-pacific/marketcap/",
+    "https://www.cathaypacific.com/cx/en_US/about-us/about-our-airline/history.html"
    ],
    "confidence": "high",
    "id": "cathay-pacific",
@@ -7829,7 +8001,10 @@
    "funding_note": "Listed on Toronto (CCL-B)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Avery",
+    "Checkpoint"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8032,7 +8207,7 @@
     "battery_materials",
     "public"
    ],
-   "founded": null,
+   "founded": 2001,
    "hq_city": "Shenzhen",
    "hq_country": "China",
    "description": "Mines lithium ore in Sichuan and Zimbabwe and makes lithium carbonate, hydroxide and metal for batteries.",
@@ -8058,7 +8233,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-28/1225044105.PDF",
-    "https://www.cxlithium.com/"
+    "https://www.cxlithium.com/",
+    "https://www.cxlithium.com/about/6.html"
    ],
    "confidence": "high",
    "id": "chengxin-lithium",
@@ -8518,7 +8694,7 @@
     "state_owned",
     "public"
    ],
-   "founded": null,
+   "founded": 1953,
    "hq_city": "Beijing",
    "hq_country": "China",
    "description": "Designs, makes and installs signalling and train control systems for railways and metros.",
@@ -8544,7 +8720,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-25/1225029523.PDF",
-    "https://www.crsc.cn/"
+    "https://www.crsc.cn/",
+    "https://www.crsc.cn/crsc/gywm/qyjj/A167002001Gone1.html"
    ],
    "confidence": "high",
    "id": "china-railway-signal-communication",
@@ -8614,7 +8791,7 @@
     "state_owned",
     "public"
    ],
-   "founded": null,
+   "founded": 1982,
    "hq_city": "Beijing",
    "hq_country": "China",
    "description": "Builds housing, offices, roads, railways and other infrastructure in China and abroad, and develops property.",
@@ -8640,7 +8817,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-18/1225123321.PDF",
-    "https://www.cscec.com/"
+    "https://www.cscec.com/",
+    "https://www.cscec.com/gyzj/gsjj_new/"
    ],
    "confidence": "high",
    "id": "china-state-construction-engineering",
@@ -8708,7 +8886,7 @@
     "state_owned",
     "public"
    ],
-   "founded": null,
+   "founded": 1997,
    "hq_city": "Chongqing",
    "hq_country": "China",
    "description": "Makes steel plate, hot-rolled coil and rebar in south-west China; part of China Baowu.",
@@ -8734,7 +8912,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-31/1225053872.PDF",
-    "https://www.cqgt.cn/"
+    "https://www.cqgt.cn/",
+    "https://www.cqgt.cn/about.thtml?t=10939"
    ],
    "confidence": "high",
    "id": "chongqing-iron-steel",
@@ -8756,7 +8935,7 @@
     "trailers",
     "public"
    ],
-   "founded": null,
+   "founded": 1980,
    "hq_city": "Shenzhen",
    "hq_country": "China",
    "description": "Makes shipping containers, road trailers, and tanks and equipment for energy, chemicals and liquid food.",
@@ -8782,7 +8961,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-26/1225038667.PDF",
-    "https://www.cimc.com/"
+    "https://www.cimc.com/",
+    "https://www.cimc.com/about/index.html"
    ],
    "confidence": "high",
    "id": "cimc",
@@ -8895,7 +9075,7 @@
     "iron_ore",
     "public"
    ],
-   "founded": null,
+   "founded": 1847,
    "hq_city": "Cleveland",
    "hq_country": "United States",
    "description": "Mines iron ore and makes flat-rolled steel in North America, largely for carmakers.",
@@ -8922,7 +9102,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300TM2WLI2BJMDD86",
     "https://www.clevelandcliffs.com",
-    "https://companiesmarketcap.com/cleveland-cliffs/marketcap/"
+    "https://companiesmarketcap.com/cleveland-cliffs/marketcap/",
+    "https://www.clevelandcliffs.com/about"
    ],
    "confidence": "high",
    "id": "cleveland-cliffs",
@@ -9103,7 +9284,7 @@
     "steel",
     "public"
    ],
-   "founded": null,
+   "founded": 1915,
    "hq_city": "Irving",
    "hq_country": "United States",
    "description": "Recycles scrap and makes reinforcing bar, merchant bar and construction reinforcement products in the United States and Poland.",
@@ -9112,7 +9293,11 @@
    "funding_note": "Listed on NYSE (CMC)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "ChromX",
+    "CryoSteel",
+    "GalvaBar"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9129,7 +9314,8 @@
    ],
    "sources": [
     "https://www.cmc.com",
-    "https://companiesmarketcap.com/commercial-metals-company/marketcap/"
+    "https://companiesmarketcap.com/commercial-metals-company/marketcap/",
+    "https://www.cmc.com/careers"
    ],
    "confidence": "high",
    "id": "commercial-metals",
@@ -9160,7 +9346,12 @@
    "funding_note": "Listed on Euronext Amsterdam (CRBN)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "PURASOLV",
+    "PURASORB",
+    "AlgaPrime DHA",
+    "AlgaVia"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9189,7 +9380,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/724500BKS1TSAVLTWG46",
     "https://www.corbion.com/-/media/corbion/files/eu-public-country-by-country-report/corbion-public-cbcr-2025.pdf",
-    "https://en.wikipedia.org/wiki/Corbion"
+    "https://en.wikipedia.org/wiki/Corbion",
+    "https://www.corbion.com/en/about-us"
    ],
    "confidence": "high",
    "id": "corbion",
@@ -9432,7 +9624,7 @@
     "defence_line",
     "public"
    ],
-   "founded": null,
+   "founded": 1855,
    "hq_city": "Stamford",
    "hq_country": "United States",
    "description": "Makes aerospace components and valves, pumps and process-flow products for industrial users.",
@@ -9440,8 +9632,13 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (CR)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Richard Teller Crane"
+   ],
+   "products": [
+    "Aerospace & Advanced Technologies",
+    "Process Flow Technologies"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9459,7 +9656,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/5493000CQRQOTHUODL75",
     "https://www.craneco.com",
-    "https://companiesmarketcap.com/crane/marketcap/"
+    "https://companiesmarketcap.com/crane/marketcap/",
+    "https://www.craneco.com/about/"
    ],
    "confidence": "high",
    "id": "crane-company",
@@ -9587,7 +9785,10 @@
     "George William Crowe",
     "Henry James Dawe"
    ],
-   "products": [],
+   "products": [
+    "KeraBio",
+    "Silverfree"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9786,7 +9987,9 @@
     "https://www.croda.com/en-gb/about-us/where-we-operate/latin-america/mexico",
     "https://www.croda.com/en-gb/about-us/where-we-operate/latin-america/colombia",
     "https://www.croda.com/en-gb/about-us/where-we-operate/latin-america/chile",
-    "https://www.croda.com/en-gb/about-us/where-we-operate/north-america/usa"
+    "https://www.croda.com/en-gb/about-us/where-we-operate/north-america/usa",
+    "https://www.croda.com",
+    "https://www.croda.com/en-gb/careers"
    ],
    "confidence": "high",
    "id": "croda",
@@ -9812,7 +10015,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (CCK)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "William Painter"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -9853,7 +10058,8 @@
    "sources": [
     "https://www.crowncork.com/about/global-locations",
     "https://companiesmarketcap.com/crown-holdings/marketcap/",
-    "https://www.crowncork.com/about/facts-and-figures"
+    "https://www.crowncork.com/about/facts-and-figures",
+    "https://www.crowncork.com/about/history"
    ],
    "confidence": "high",
    "id": "crown-holdings",
@@ -9979,7 +10185,12 @@
    "founders": [
     "Thomas Dachser"
    ],
-   "products": [],
+   "products": [
+    "Retail Logistics",
+    "Contract Logistics",
+    "Digital Logistics Solutions",
+    "Customs & Global Trade"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9998,7 +10209,8 @@
     "https://www.dachser.com/en",
     "https://www.dachser.com/en/legal/imprint",
     "https://www.dachser.com/en/about-us/corporate-dachser/company-history",
-    "https://api.gleif.org/api/v1/lei-records/5299001BQ6XO74NE5R93"
+    "https://api.gleif.org/api/v1/lei-records/5299001BQ6XO74NE5R93",
+    "https://www.dachser.com/en/services"
    ],
    "confidence": "high",
    "id": "dachser",
@@ -10572,7 +10784,7 @@
     "metallurgical_equipment",
     "public"
    ],
-   "founded": null,
+   "founded": 1914,
    "hq_city": "Dalian",
    "hq_country": "China",
    "description": "Makes bulk-handling machines, cranes, metallurgical equipment and large castings for ports, steel mills and wind turbines.",
@@ -10668,7 +10880,7 @@
     "pumps",
     "public"
    ],
-   "founded": null,
+   "founded": 1990,
    "hq_city": "Taizhou",
    "hq_country": "China",
    "description": "Makes household water pumps, canned-motor pumps for heating and chemicals, and liquid-cooling pumps.",
@@ -10694,7 +10906,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-24/1225160127.PDF",
-    "https://www.dayuan.com/"
+    "https://www.dayuan.com/",
+    "https://www.dayuan.com/TheCourseOfDevelopment/list.aspx"
    ],
    "confidence": "high",
    "id": "dayuan-pumps",
@@ -10959,7 +11172,7 @@
     "battery_materials",
     "public"
    ],
-   "founded": null,
+   "founded": 1999,
    "hq_city": "Jiaozuo",
    "hq_country": "China",
    "description": "Makes aluminium fluoride, lithium hexafluorophosphate, electronic chemicals and lithium batteries.",
@@ -10985,7 +11198,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-16/1225107815.pdf",
-    "https://www.dfdchem.com/"
+    "https://www.dfdchem.com/",
+    "https://www.dfdchem.com/about_home.html"
    ],
    "confidence": "high",
    "id": "do-fluoride",
@@ -11014,8 +11228,15 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (DCI)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Frank Donaldson Sr."
+   ],
+   "products": [
+    "PowerCore",
+    "Synteq XP",
+    "RadialSeal",
+    "Ultra-Web"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11033,7 +11254,9 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/OZE6KXY9QQPR8EJ8WL20",
     "https://www.donaldson.com/en/",
-    "https://companiesmarketcap.com/donaldson/marketcap/"
+    "https://companiesmarketcap.com/donaldson/marketcap/",
+    "https://www.donaldson.com/en/company/who-we-are/",
+    "https://www.donaldson.com/en/company/careers/"
    ],
    "confidence": "high",
    "id": "donaldson",
@@ -11054,7 +11277,7 @@
     "packaging_machinery",
     "public"
    ],
-   "founded": null,
+   "founded": 1996,
    "hq_city": "Foshan",
    "hq_country": "China",
    "description": "Makes corrugated-board lines and box-printing machines, including Fosber, and outboard boat engines.",
@@ -11062,7 +11285,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Shenzhen Stock Exchange (002611)",
    "employees": 2406,
-   "founders": [],
+   "founders": [
+    "Tang Zhuolin"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -11092,7 +11317,8 @@
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-24/1225026136.PDF",
     "https://www.df-global.cn/",
-    "https://www.df-global.cn/about-us/contact-us"
+    "https://www.df-global.cn/about-us/contact-us",
+    "https://www.df-global.cn/about-us/company"
    ],
    "confidence": "high",
    "id": "dongfang-precision",
@@ -11317,7 +11543,13 @@
    "funding_note": "State-owned; revenue of $24.4bn in fiscal 2025",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Freight Forwarding",
+    "Contract Logistics",
+    "Market Access",
+    "Economic Zones",
+    "Trade Finance"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11336,7 +11568,8 @@
     "https://www.dpworld.com/en/investors/annual-report-2025",
     "https://www.dpworld.com/en/about-us",
     "https://en.wikipedia.org/wiki/DP_World",
-    "https://api.gleif.org/api/v1/lei-records/549300M3U2DNF4QVSS04"
+    "https://api.gleif.org/api/v1/lei-records/549300M3U2DNF4QVSS04",
+    "https://www.dpworld.com"
    ],
    "confidence": "high",
    "id": "dp-world",
@@ -11413,7 +11646,12 @@
    "funding_note": "Listed on Euronext Amsterdam (DSFIR)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Hedione",
+    "Ambrox",
+    "Firgood",
+    "Furaneol"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11511,7 +11749,8 @@
     "https://api.gleif.org/api/v1/lei-records/506700G44V67MPM4BI12",
     "https://companiesmarketcap.com/dsm-firmenich/marketcap/",
     "https://en.wikipedia.org/wiki/DSM-Firmenich",
-    "https://www.dsm-firmenich.com/en/our-company/locations.html"
+    "https://www.dsm-firmenich.com/en/our-company/locations.html",
+    "https://our-company.dsm-firmenich.com/en/our-company/history.html"
    ],
    "confidence": "high",
    "id": "dsm-firmenich",
@@ -11539,7 +11778,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq Copenhagen (DSV)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Leif Tullberg",
+    "and others"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -11559,7 +11801,8 @@
     "https://www.dsv.com/en",
     "https://api.gleif.org/api/v1/lei-records/529900X41C0BSLK67H70",
     "https://companiesmarketcap.com/dsv/marketcap/",
-    "https://en.wikipedia.org/wiki/DSV_%28company%29"
+    "https://en.wikipedia.org/wiki/DSV_%28company%29",
+    "https://www.dsv.com/en/about-dsv/history"
    ],
    "confidence": "high",
    "id": "dsv",
@@ -11796,7 +12039,7 @@
     "plastics",
     "public"
    ],
-   "founded": null,
+   "founded": 1920,
    "hq_city": "Kingsport",
    "hq_country": "United States",
    "description": "Makes specialty plastics, additives, fibres and chemical intermediates.",
@@ -11804,7 +12047,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (EMN)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "George Eastman"
+   ],
    "products": [
     "Tritan"
    ],
@@ -11991,7 +12236,8 @@
     "https://api.gleif.org/api/v1/lei-records/FDPVHDGJ1IQZFK9KH630",
     "https://www.eastman.com/en",
     "https://companiesmarketcap.com/eastman-chemical/marketcap/",
-    "https://www.eastman.com/en/who-we-are/locations"
+    "https://www.eastman.com/en/who-we-are/locations",
+    "https://www.eastman.com/en/who-we-are/history"
    ],
    "confidence": "high",
    "id": "eastman-chemical",
@@ -12154,7 +12400,7 @@
     "resins",
     "public"
    ],
-   "founded": null,
+   "founded": 1994,
    "hq_city": "Chengdu",
    "hq_country": "China",
    "description": "Makes electrical insulation, optical films, flame retardants and resins for circuit boards.",
@@ -12180,7 +12426,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-23/1225148116.PDF",
-    "https://www.emtco.cn/"
+    "https://www.emtco.cn/",
+    "https://www.emtco.cn/history/"
    ],
    "confidence": "high",
    "id": "em-technology",
@@ -12300,7 +12547,7 @@
     "plastics",
     "public"
    ],
-   "founded": null,
+   "founded": 1936,
    "hq_city": "Domat/Ems",
    "hq_country": "Switzerland",
    "description": "Makes high-performance polyamide plastics and specialty chemicals, mainly for car makers and industrial customers.",
@@ -12308,7 +12555,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on SIX Swiss Exchange (EMSN)",
    "employees": 2657,
-   "founders": [],
+   "founders": [
+    "Werner Oswald"
+   ],
    "products": [
     "Grilamid",
     "Grilon",
@@ -12367,7 +12616,8 @@
     "https://companiesmarketcap.com/ems-chemie/marketcap/",
     "https://www.ems-group.com/en/career/ems-at-a-glance/",
     "https://www.ems-group.com/en/about-ems/contact/locations-worldwide/locations-asia/",
-    "https://www.ems-group.com/en/about-ems/contact/locations-worldwide/locations-europe/"
+    "https://www.ems-group.com/en/about-ems/contact/locations-worldwide/locations-europe/",
+    "https://www.ems-group.com/en/about-ems/about-ems/company-history/"
    ],
    "confidence": "high",
    "id": "ems-chemie",
@@ -12594,7 +12844,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE American and Toronto (EQX)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Ross Beaty"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -12612,7 +12864,8 @@
    ],
    "sources": [
     "https://www.equinoxgold.com",
-    "https://companiesmarketcap.com/equinox-gold/marketcap/"
+    "https://companiesmarketcap.com/equinox-gold/marketcap/",
+    "https://www.equinoxgold.com/about/"
    ],
    "confidence": "high",
    "id": "equinox-gold",
@@ -12735,8 +12988,13 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (ESAB)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Oscar Kjellberg"
+   ],
+   "products": [
+    "Victor",
+    "GCE"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -12755,7 +13013,8 @@
     "https://api.gleif.org/api/v1/lei-records/549300ZNV0SWBXEIWT04",
     "https://esabcorporation.com/",
     "https://companiesmarketcap.com/esab/marketcap/",
-    "https://esabcorporation.com/company/esab/"
+    "https://esabcorporation.com/company/esab/",
+    "https://esabcorporation.com/careers/"
    ],
    "confidence": "high",
    "id": "esab",
@@ -12845,7 +13104,13 @@
    "funding_note": "Listed on the Frankfurt Stock Exchange (EVK)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "ROHACELL",
+    "VESTENAMER",
+    "POLYVEST",
+    "DEGACRYL",
+    "ROHACRYL"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -12998,7 +13263,8 @@
     "https://api.gleif.org/api/v1/lei-records/41GUOJQTALQHLF39XJ34",
     "https://companiesmarketcap.com/evonik-industries/marketcap/",
     "https://en.wikipedia.org/wiki/Evonik_Industries",
-    "https://www.evonik.com/en/company/worldwide-locations.html"
+    "https://www.evonik.com/en/company/worldwide-locations.html",
+    "https://www.evonik.com/en/company/history.html"
    ],
    "confidence": "high",
    "id": "evonik",
@@ -13113,7 +13379,7 @@
     "air_cargo",
     "public"
    ],
-   "founded": null,
+   "founded": 1971,
    "hq_city": "Memphis",
    "hq_country": "United States",
    "description": "Delivers parcels and freight by air and road and provides logistics services worldwide.",
@@ -13121,8 +13387,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (FDX)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Frederick W. Smith"
+   ],
+   "products": [
+    "Federal Express",
+    "FedEx Office",
+    "FedEx Logistics",
+    "FedEx Supply Chain",
+    "FedEx Dataworks"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -13140,7 +13414,9 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300E707U7WNPZN687",
     "https://www.fedex.com/global/choose-location.html",
-    "https://companiesmarketcap.com/fedex/marketcap/"
+    "https://companiesmarketcap.com/fedex/marketcap/",
+    "https://www.fedex.com/en-us/about/history.html",
+    "https://www.fedex.com/en-us/about/company-structure.html"
    ],
    "confidence": "high",
    "id": "fedex",
@@ -13226,7 +13502,9 @@
    "founders": [
     "Giuseppe Antonio Fedrigoni"
    ],
-   "products": [],
+   "products": [
+    "Fabriano"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -13256,7 +13534,8 @@
     "https://api.gleif.org/api/v1/lei-records/8156004CE82074779D19",
     "https://fedrigoni.com/en/contacts/",
     "https://fedrigoni.com/en/news-topic/group/",
-    "https://en.wikipedia.org/wiki/Fedrigoni"
+    "https://en.wikipedia.org/wiki/Fedrigoni",
+    "https://fedrigoni.com"
    ],
    "confidence": "high",
    "id": "fedrigoni",
@@ -13401,7 +13680,7 @@
     "state_owned",
     "public"
    ],
-   "founded": null,
+   "founded": 1943,
    "hq_city": "Kochi",
    "hq_country": "India",
    "description": "Makes ammonium phosphate and sulphate fertilisers and caprolactam in Kerala, India.",
@@ -13427,7 +13706,8 @@
    ],
    "sources": [
     "https://fact.co.in/home/Dynamicpages?MenuId=6",
-    "https://companiesmarketcap.com/the-fertilisers-and-chemicals-travancore/marketcap/"
+    "https://companiesmarketcap.com/the-fertilisers-and-chemicals-travancore/marketcap/",
+    "https://fact.co.in/home/Dynamicpages?MenuId=10"
    ],
    "confidence": "high",
    "id": "fertilisers-and-chemicals-travancore",
@@ -13495,7 +13775,7 @@
     "gold",
     "public"
    ],
-   "founded": null,
+   "founded": 2002,
    "hq_city": "Vancouver",
    "hq_country": "Canada",
    "description": "Mines silver and gold, chiefly in Mexico.",
@@ -13503,7 +13783,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE and Toronto (AG)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Keith Neumeyer"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -13522,7 +13804,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/529900PWCU5DUH1DYR51",
     "https://www.firstmajestic.com",
-    "https://companiesmarketcap.com/first-majestic-silver/marketcap/"
+    "https://companiesmarketcap.com/first-majestic-silver/marketcap/",
+    "https://www.firstmajestic.com/corporate/about-us/"
    ],
    "confidence": "high",
    "id": "first-majestic-silver",
@@ -13542,7 +13825,7 @@
     "copper",
     "public"
    ],
-   "founded": null,
+   "founded": 1996,
    "hq_city": "Vancouver",
    "hq_country": "Canada",
    "description": "Mines copper, with nickel and gold, chiefly in Zambia and Panama.",
@@ -13603,7 +13886,8 @@
     "https://api.gleif.org/api/v1/lei-records/549300I7UVBGWRYMYZ18",
     "https://www.first-quantum.com",
     "https://companiesmarketcap.com/first-quantum-minerals/marketcap/",
-    "https://www.first-quantum.com/contact/"
+    "https://www.first-quantum.com/contact/",
+    "https://www.first-quantum.com/about-us/at-a-glance/"
    ],
    "confidence": "high",
    "id": "first-quantum-minerals",
@@ -13634,7 +13918,13 @@
    "funding_note": "Listed on NYSE (FLS)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Argus",
+    "Automax",
+    "Byron Jackson",
+    "Durco",
+    "Edward"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -13652,7 +13942,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/6Y0GK87T6V7NJKZJVM41",
     "https://www.flowserve.com",
-    "https://companiesmarketcap.com/flowserve/marketcap/"
+    "https://companiesmarketcap.com/flowserve/marketcap/",
+    "https://www.flowserve.com/products/products-catalog/"
    ],
    "confidence": "high",
    "id": "flowserve",
@@ -13674,7 +13965,7 @@
     "defence_line",
     "public"
    ],
-   "founded": null,
+   "founded": 1912,
    "hq_city": "Irving",
    "hq_country": "United States",
    "description": "Engineers, procures and builds large projects for energy, mining, life-science, infrastructure and government clients.",
@@ -13682,8 +13973,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (FLR)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "John Simon Fluor"
+   ],
+   "products": [
+    "Engineering & Design",
+    "Procurement",
+    "Fabrication",
+    "Construction",
+    "Maintenance"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -13867,7 +14166,9 @@
     "https://api.gleif.org/api/v1/lei-records/CQ7WZ4NOFWT7FAE6Q943",
     "https://www.fluor.com",
     "https://companiesmarketcap.com/fluor-corporation/marketcap/",
-    "https://www.fluor.com/about-fluor/locations"
+    "https://www.fluor.com/about-fluor/locations",
+    "https://www.fluor.com/about-fluor/timeline",
+    "https://www.fluor.com/"
    ],
    "confidence": "high",
    "id": "fluor",
@@ -13980,7 +14281,7 @@
     "locks",
     "public"
    ],
-   "founded": null,
+   "founded": 2011,
    "hq_city": "Deerfield",
    "hq_country": "United States",
    "description": "Makes faucets, doors, decking, locks and other home and security products.",
@@ -14010,7 +14311,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/54930032LHW54PQUJD44",
     "https://www.fbin.com",
-    "https://companiesmarketcap.com/fortune-brands-innovations/marketcap/"
+    "https://companiesmarketcap.com/fortune-brands-innovations/marketcap/",
+    "https://www.fbin.com/our-story/history/"
    ],
    "confidence": "high",
    "id": "fortune-brands-innovations",
@@ -14031,7 +14333,7 @@
     "gold",
     "public"
    ],
-   "founded": null,
+   "founded": 1988,
    "hq_city": "Phoenix",
    "hq_country": "United States",
    "description": "Mines copper, gold and molybdenum in North America, South America and Indonesia.",
@@ -14079,7 +14381,8 @@
    ],
    "sources": [
     "https://www.fcx.com/contact",
-    "https://companiesmarketcap.com/freeport-mcmoran/marketcap/"
+    "https://companiesmarketcap.com/freeport-mcmoran/marketcap/",
+    "https://www.fcx.com/about/history"
    ],
    "confidence": "high",
    "id": "freeport-mcmoran",
@@ -14110,7 +14413,10 @@
    "founders": [
     "Carl Johann Freudenberg"
    ],
-   "products": [],
+   "products": [
+    "Vileda",
+    "O-Cedar"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -14188,7 +14494,8 @@
     "https://www.freudenberg.com/en/company/locations/freudenberg-in-china",
     "https://www.freudenberg.com/en/company/locations/freudenberg-in-india",
     "https://www.freudenberg.com/en/company/locations/freudenberg-in-japan",
-    "https://www.freudenberg.com/en/company/locations/freudenberg-in-mexico"
+    "https://www.freudenberg.com/en/company/locations/freudenberg-in-mexico",
+    "https://www.freudenberg.com/en/careers/why-freudenberg"
    ],
    "confidence": "high",
    "id": "freudenberg",
@@ -14365,7 +14672,7 @@
     "chemicals",
     "public"
    ],
-   "founded": null,
+   "founded": 1931,
    "hq_city": "Mannheim",
    "hq_country": "Germany",
    "description": "Makes lubricants and related specialties for vehicles, machinery, metalworking and mining.",
@@ -14373,7 +14680,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Frankfurt Stock Exchange (FPE3)",
    "employees": 6879,
-   "founders": [],
+   "founders": [
+    "Rudolf Fuchs"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -14450,7 +14759,8 @@
     "https://api.gleif.org/api/v1/lei-records/529900SNF9E1P5ZO4P98",
     "https://companiesmarketcap.com/fuchs-petrolub/marketcap/",
     "https://www.fuchs.com/group/the-company/company/fuchs-worldwide/",
-    "https://www.fuchs.com/group/investor-relations/service-contact/key-figures/"
+    "https://www.fuchs.com/group/investor-relations/service-contact/key-figures/",
+    "https://en.wikipedia.org/wiki/Fuchs_SE"
    ],
    "confidence": "high",
    "id": "fuchs",
@@ -14477,7 +14787,7 @@
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on Toronto (GMIN)",
-   "employees": null,
+   "employees": 1903,
    "founders": [],
    "products": [],
    "notable_models": [],
@@ -14519,7 +14829,8 @@
    "sources": [
     "https://gmin.gold/",
     "https://companiesmarketcap.com/g-mining-ventures/marketcap/",
-    "https://gmin.gold/contact-us/"
+    "https://gmin.gold/contact-us/",
+    "https://gmin.gold/our-company/"
    ],
    "confidence": "high",
    "id": "g-mining-ventures",
@@ -15048,7 +15359,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on SIX Swiss Exchange (GF)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Johann Conrad Fischer"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -15069,7 +15382,8 @@
     "https://www.georgfischer.com/en/about-gf.html",
     "https://www.georgfischer.com/en/about-gf/history.html",
     "https://api.gleif.org/api/v1/lei-records/529900CMRQYW4U1W2456",
-    "https://companiesmarketcap.com/georg-fischer/marketcap/"
+    "https://companiesmarketcap.com/georg-fischer/marketcap/",
+    "https://www.georgfischer.com/en/about-gf/history/pioneers.html"
    ],
    "confidence": "high",
    "id": "georg-fischer",
@@ -15089,7 +15403,7 @@
     "steel",
     "public"
    ],
-   "founded": null,
+   "founded": 1901,
    "hq_city": "São Paulo",
    "hq_country": "Brazil",
    "description": "Makes long, flat and specialty steel in Brazil and North America.",
@@ -15097,7 +15411,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on B3 and NYSE (GGB)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "João Gerdau"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -15116,7 +15432,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/254900YDV6SEQQPZVG24",
     "https://www2.gerdau.com/",
-    "https://companiesmarketcap.com/gerdau/marketcap/"
+    "https://companiesmarketcap.com/gerdau/marketcap/",
+    "https://en.wikipedia.org/wiki/Gerdau"
    ],
    "confidence": "high",
    "id": "gerdau",
@@ -15196,7 +15513,11 @@
     "Léon Givaudan",
     "Xavier Givaudan"
    ],
-   "products": [],
+   "products": [
+    "TasteSolutions",
+    "TasteEssentials",
+    "TasteCollections"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -15383,7 +15704,8 @@
     "https://api.gleif.org/api/v1/lei-records/213800SVRMQA1TD91D41",
     "https://companiesmarketcap.com/givaudan/marketcap/",
     "https://en.wikipedia.org/wiki/Givaudan",
-    "https://www.givaudan.com/locations"
+    "https://www.givaudan.com/locations",
+    "https://www.givaudan.com/our-company/rich-heritage"
    ],
    "confidence": "high",
    "id": "givaudan",
@@ -15597,7 +15919,7 @@
     "aggregates",
     "public"
    ],
-   "founded": null,
+   "founded": 1922,
    "hq_city": "Watsonville",
    "hq_country": "United States",
    "description": "Builds roads, bridges, tunnels and other infrastructure and produces aggregates and asphalt in the United States.",
@@ -15789,7 +16111,8 @@
    "sources": [
     "https://www.graniteconstruction.com/company/contact-us",
     "https://companiesmarketcap.com/granite-construction/marketcap/",
-    "https://www.graniteconstruction.com/our-offices"
+    "https://www.graniteconstruction.com/our-offices",
+    "https://www.graniteconstruction.com/history"
    ],
    "confidence": "high",
    "id": "granite-construction",
@@ -15820,7 +16143,9 @@
    "funding_note": "Listed on the National Stock Exchange of India (GRASIM)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Liva"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -15838,7 +16163,8 @@
    "sources": [
     "https://www.grasim.com/contact-us",
     "https://www.grasim.com/",
-    "https://companiesmarketcap.com/grasim-industries/marketcap/"
+    "https://companiesmarketcap.com/grasim-industries/marketcap/",
+    "https://www.grasim.com"
    ],
    "confidence": "high",
    "id": "grasim-industries",
@@ -15858,7 +16184,7 @@
     "industrial_distribution",
     "electrical"
    ],
-   "founded": null,
+   "founded": 1869,
    "hq_city": "St. Louis",
    "hq_country": "United States",
    "description": "Employee-owned distributor of electrical, communications and data-networking products in North America.",
@@ -15866,7 +16192,10 @@
    "funding_usd_bn": null,
    "funding_note": "Private, employee-owned; revenue of $12.9bn in fiscal 2025",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Elisha Gray",
+    "Enos M. Barton"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -15884,7 +16213,8 @@
    ],
    "sources": [
     "https://www.graybar.com/contact-us",
-    "https://tedmag.com/graybar-reports-record-net-sales-in-2025/"
+    "https://tedmag.com/graybar-reports-record-net-sales-in-2025/",
+    "https://www.graybar.com"
    ],
    "confidence": "high",
    "id": "graybar",
@@ -15906,7 +16236,7 @@
     "power_tools",
     "public"
    ],
-   "founded": null,
+   "founded": 1993,
    "hq_city": "Hangzhou",
    "hq_country": "China",
    "description": "Makes hand tools, power tools, tool storage and laser measuring tools for home-improvement and industrial distributors.",
@@ -15915,7 +16245,10 @@
    "funding_note": "Listed on the Shenzhen Stock Exchange (002444)",
    "employees": 13632,
    "founders": [],
-   "products": [],
+   "products": [
+    "ARROW",
+    "SK"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -15932,7 +16265,9 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-29/1225224529.PDF",
-    "https://www.greatstartools.com/"
+    "https://www.greatstartools.com/",
+    "https://www.greatstartools.com/index.php/about.html",
+    "https://www.greatstartools.com/index.php/brands.html?ccid=2"
    ],
    "confidence": "high",
    "id": "great-star",
@@ -15963,7 +16298,12 @@
     "Carlos Slim",
     "Soumaya Domit"
    ],
-   "products": [],
+   "products": [
+    "Grupo Sanborns",
+    "Grupo Condumex",
+    "Carso Infraestructura y Construcción",
+    "Carso Energy"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -15981,7 +16321,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/5493007R35VF4W6YVW92",
     "https://companiesmarketcap.com/grupo-carso/marketcap/",
-    "https://en.wikipedia.org/wiki/Grupo_Carso"
+    "https://en.wikipedia.org/wiki/Grupo_Carso",
+    "https://www.carso.com.mx/"
    ],
    "confidence": "high",
    "id": "grupo-carso",
@@ -16011,7 +16352,11 @@
    "funding_note": "Listed on the National Stock Exchange of India (FLUOROCHEM)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "INOFLON",
+    "FLUONOX",
+    "INOFLAR"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -16117,7 +16462,8 @@
    "sources": [
     "https://gfl.co.in/Global_Presence.php",
     "https://gfl.co.in/Gfl_History.php",
-    "https://companiesmarketcap.com/gujarat-fluorochemicals/marketcap/"
+    "https://companiesmarketcap.com/gujarat-fluorochemicals/marketcap/",
+    "https://gfl.co.in/Businesses_Products.php"
    ],
    "confidence": "high",
    "id": "gujarat-fluorochemicals",
@@ -16146,7 +16492,13 @@
    "funding_note": "Private; revenue of €3.0bn in 2025",
    "employees": 12800,
    "founders": [],
-   "products": [],
+   "products": [
+    "Hager",
+    "Advizeo",
+    "Eficia",
+    "E3/DC",
+    "Pmflex"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -16165,7 +16517,8 @@
     "https://hagergroup.com/global/en/about-us",
     "https://hagergroup.com/en",
     "https://hager.com/global/en/about-us",
-    "https://api.gleif.org/api/v1/lei-records/529900TVS7JQY1E72426"
+    "https://api.gleif.org/api/v1/lei-records/529900TVS7JQY1E72426",
+    "https://hager.com/global/en/brands"
    ],
    "confidence": "high",
    "id": "hager-group",
@@ -16193,7 +16546,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the London Stock Exchange (HLMA)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "David Barber",
+    "Mike Arthur"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -16248,7 +16604,8 @@
     "https://www.halma.com/site-services/contact-us",
     "https://api.gleif.org/api/v1/lei-records/2138007FRGLUR9KGBT40",
     "https://companiesmarketcap.com/halma/marketcap/",
-    "https://en.wikipedia.org/wiki/Halma_plc"
+    "https://en.wikipedia.org/wiki/Halma_plc",
+    "https://www.halma.com/who-we-are/our-history"
    ],
    "confidence": "high",
    "id": "halma",
@@ -16269,7 +16626,7 @@
     "factory_automation",
     "public"
    ],
-   "founded": null,
+   "founded": 1996,
    "hq_city": "Shenzhen",
    "hq_country": "China",
    "description": "Makes laser marking, cutting and welding machines and equipment for electronics, circuit board and battery makers.",
@@ -16494,7 +16851,8 @@
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-17/1225114033.PDF",
     "https://www.hanslaser.com/",
-    "https://www.hanslaser.com/globalnetwork.html"
+    "https://www.hanslaser.com/globalnetwork.html",
+    "https://www.hanslaser.com/about.html"
    ],
    "confidence": "high",
    "id": "han-s-laser",
@@ -16515,7 +16873,7 @@
     "forklifts",
     "public"
    ],
-   "founded": null,
+   "founded": 1956,
    "hq_city": "Hangzhou",
    "hq_country": "China",
    "description": "Makes forklifts, warehouse trucks, automated guided vehicles and aerial platforms.",
@@ -16541,7 +16899,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-22/1225137889.PDF",
-    "https://www.zjhc.cn/"
+    "https://www.zjhc.cn/",
+    "https://www.zjhc.cn/about.html"
    ],
    "confidence": "high",
    "id": "hangcha-group",
@@ -16609,7 +16968,7 @@
     "steel_structures",
     "public"
    ],
-   "founded": null,
+   "founded": 1985,
    "hq_city": "Hangzhou",
    "hq_country": "China",
    "description": "Makes and erects steel structures for towers, housing and factories.",
@@ -16635,7 +16994,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-17/1225113797.PDF",
-    "https://www.hxss.com.cn/"
+    "https://www.hxss.com.cn/",
+    "https://www.hxss.com.cn/about.html"
    ],
    "confidence": "high",
    "id": "hangxiao-steel-structure",
@@ -16759,8 +17119,16 @@
    "funding_usd_bn": null,
    "funding_note": "Private, family-owned; revenue of €4.07bn in 2025",
    "employees": 21255,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Jan Willem Noot"
+   ],
+   "products": [
+    "BauWatch",
+    "BekaertDeslee",
+    "CWS",
+    "ROVEMA",
+    "TAKKT"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -16777,7 +17145,8 @@
    ],
    "sources": [
     "https://www.haniel.de/en/about-haniel/",
-    "https://en.wikipedia.org/wiki/Franz_Haniel_%26_Cie."
+    "https://en.wikipedia.org/wiki/Franz_Haniel_%26_Cie.",
+    "https://www.haniel.de/investments/"
    ],
    "confidence": "high",
    "id": "haniel",
@@ -16799,7 +17168,7 @@
     "metering",
     "public"
    ],
-   "founded": null,
+   "founded": 1998,
    "hq_city": "Zhengzhou",
    "hq_country": "China",
    "description": "Makes gas and flexible sensors, smart gas meters and gas detectors, and runs monitoring systems for cities.",
@@ -16825,7 +17194,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-18/1225118947.PDF",
-    "https://www.hanwei.cn/"
+    "https://www.hanwei.cn/",
+    "https://hanwei.cn/overview.html"
    ],
    "confidence": "high",
    "id": "hanwei-electronics",
@@ -17093,7 +17463,7 @@
    "tags": [
     "freight_forwarding"
    ],
-   "founded": null,
+   "founded": 1871,
    "hq_city": "Osnabrück",
    "hq_country": "Germany",
    "description": "German freight forwarder offering air, sea, road and rail transport and contract logistics.",
@@ -17101,8 +17471,15 @@
    "funding_usd_bn": null,
    "funding_note": "Private company; revenue of EUR 3.7 billion in 2025",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Carl Heinrich Hellmann"
+   ],
+   "products": [
+    "Airfreight",
+    "Seafreight",
+    "Road & Rail",
+    "Contract Logistics"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -17120,7 +17497,8 @@
    "sources": [
     "https://www.hellmann.com/en/about-us/company",
     "https://www.hellmann.com/en",
-    "https://api.gleif.org/api/v1/lei-records/529900S63XEIXIXTJV36"
+    "https://api.gleif.org/api/v1/lei-records/529900S63XEIXIXTJV36",
+    "https://www.hellmann.com/en/products/airfreight"
    ],
    "confidence": "high",
    "id": "hellmann-worldwide-logistics",
@@ -17189,7 +17567,7 @@
     "coal",
     "public"
    ],
-   "founded": null,
+   "founded": 2000,
    "hq_city": "Suzhou",
    "hq_country": "China",
    "description": "Mines coking and thermal coal in northern Anhui.",
@@ -17215,7 +17593,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-28/1225047673.PDF",
-    "https://www.ahhymd.cn/"
+    "https://www.ahhymd.cn/",
+    "https://www.ahhymd.cn/info.php?class_id=101"
    ],
    "confidence": "high",
    "id": "hengyuan-coal",
@@ -17234,7 +17613,7 @@
    "tags": [
     "family_owned"
    ],
-   "founded": null,
+   "founded": 1851,
    "hq_city": "Hanau",
    "hq_country": "Germany",
    "description": "Family-owned technology group trading and processing precious metals and making metal, quartz-glass, electronics and medical components.",
@@ -17242,7 +17621,9 @@
    "funding_usd_bn": null,
    "funding_note": "Private; revenue of €43.2bn in 2025",
    "employees": 15115,
-   "founders": [],
+   "founders": [
+    "Wilhelm Carl Heraeus"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -17438,7 +17819,8 @@
     "https://www.heraeus.com/en/about-heraeus/facts-and-figures/",
     "https://www.heraeus.com/en/",
     "https://www.heraeus.com/en/about-heraeus/heraeus-worldwide/",
-    "https://api.gleif.org/api/v1/lei-records/5493007EO7JOPWXHBJ27"
+    "https://api.gleif.org/api/v1/lei-records/5493007EO7JOPWXHBJ27",
+    "https://en.wikipedia.org/wiki/Heraeus"
    ],
    "confidence": "high",
    "id": "heraeus",
@@ -17555,7 +17937,7 @@
    "tags": [
     "family_owned"
    ],
-   "founded": null,
+   "founded": 1941,
    "hq_city": "Schaan",
    "hq_country": "Liechtenstein",
    "description": "Makes power tools, anchors and fastening systems, firestop products and software for construction professionals.",
@@ -17563,8 +17945,17 @@
    "funding_usd_bn": null,
    "funding_note": "Private",
    "employees": 34195,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Martin Hilti",
+    "Eugen Hilti"
+   ],
+   "products": [
+    "Anchor Systems",
+    "Cordless Systems",
+    "Firestop",
+    "Measuring Systems",
+    "Modular Support Systems"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -17582,7 +17973,9 @@
    "sources": [
     "https://www.hilti.group/content/hilti/CP/XX/en/company/media-relations/media-releases/2026-1-8-sales.html",
     "https://www.hilti.group/content/hilti/CP/XX/en.html",
-    "https://api.gleif.org/api/v1/lei-records/529900J9F41PU70ANE36"
+    "https://api.gleif.org/api/v1/lei-records/529900J9F41PU70ANE36",
+    "https://www.hilti.group/content/hilti/CP/XX/en/company/corporate-information/company-profile.html",
+    "https://www.hilti.group/content/hilti/CP/XX/en/products/product-overview/product-overview.html"
    ],
    "confidence": "high",
    "id": "hilti",
@@ -17884,7 +18277,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Frankfurt Stock Exchange (HOT)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Balthasar Helfmann",
+    "Philipp Helfmann"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -18402,7 +18798,7 @@
     "electrical",
     "public"
    ],
-   "founded": null,
+   "founded": 1984,
    "hq_city": "Xiamen",
    "hq_country": "China",
    "description": "Makes relays, low-voltage switches and other electrical components for appliances, cars, meters and industry.",
@@ -18411,7 +18807,13 @@
    "funding_note": "Listed on the Shanghai Stock Exchange (600885)",
    "employees": 18190,
    "founders": [],
-   "products": [],
+   "products": [
+    "Power relays",
+    "Automotive relays",
+    "High-voltage DC relays",
+    "Signal relays",
+    "Solid-state relays"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -18517,7 +18919,9 @@
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-02/1225071093.PDF",
     "https://www.hongfa.cn/",
-    "https://www.hongfa.cn/Aboutus/Network"
+    "https://www.hongfa.cn/Aboutus/Network",
+    "https://www.hongfa.cn/product/relays",
+    "https://www.hongfa.cn/Aboutus/Introduce"
    ],
    "confidence": "high",
    "id": "hongfa",
@@ -18633,7 +19037,7 @@
     "gold",
     "public"
    ],
-   "founded": null,
+   "founded": 1927,
    "hq_city": "Toronto",
    "hq_country": "Canada",
    "description": "Mines copper, gold, zinc and molybdenum in Peru, Canada and the United States.",
@@ -18660,7 +19064,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/894500LX3TMESP27BE29",
     "https://www.hudbayminerals.com",
-    "https://companiesmarketcap.com/hudbay-minerals/marketcap/"
+    "https://companiesmarketcap.com/hudbay-minerals/marketcap/",
+    "https://hudbayminerals.com/about-us/history/default.aspx"
    ],
    "confidence": "high",
    "id": "hudbay-minerals",
@@ -18688,7 +19093,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq Helsinki (HUH1V)",
    "employees": 17540,
-   "founders": [],
+   "founders": [
+    "Heikki Huhtamäki"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -18707,7 +19114,8 @@
    "sources": [
     "https://www.huhtamaki.com/en/about/contact-us/",
     "https://www.huhtamaki.com/globalassets/global/investors/reports-and-presentations/en/2025/huhtamaki-interim-report-q3-2025.pdf",
-    "https://en.wikipedia.org/wiki/Huhtamaki"
+    "https://en.wikipedia.org/wiki/Huhtamaki",
+    "https://www.huhtamaki.com/en/about/our-history/"
    ],
    "confidence": "high",
    "id": "huhtamaki",
@@ -19348,7 +19756,7 @@
     "pumps",
     "public"
    ],
-   "founded": null,
+   "founded": 1988,
    "hq_city": "Northbrook",
    "hq_country": "United States",
    "description": "Makes pumps, flow meters, fluidic components and fire and safety equipment for specialised industrial uses.",
@@ -19430,7 +19838,8 @@
    "sources": [
     "https://idexcorp.com/contact",
     "https://companiesmarketcap.com/idex/marketcap/",
-    "https://idexcorp.com/idex-global"
+    "https://idexcorp.com/idex-global",
+    "https://idexcorp.com/about-idex/who-we-are"
    ],
    "confidence": "high",
    "id": "idex",
@@ -19504,7 +19913,13 @@
    "founders": [
     "Günter Blase"
    ],
-   "products": [],
+   "products": [
+    "chainflex",
+    "readychain",
+    "e-chain",
+    "dryspin",
+    "triflex R"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -20065,7 +20480,7 @@
     "pumps",
     "public"
    ],
-   "founded": null,
+   "founded": 1977,
    "hq_city": "Sant'Ilario d'Enza",
    "hq_country": "Italy",
    "description": "Makes high-pressure water pumps and hydraulic components such as power take-offs, valves and cylinders.",
@@ -20073,7 +20488,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Borsa Italiana (IP)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Fulvio Montipò"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -20092,7 +20509,8 @@
    "sources": [
     "https://www.interpumpgroup.it/en",
     "https://api.gleif.org/api/v1/lei-records/815600C79D0F31F4D395",
-    "https://companiesmarketcap.com/interpump-group/marketcap/"
+    "https://companiesmarketcap.com/interpump-group/marketcap/",
+    "https://www.interpumpgroup.it/en/about-us/profile"
    ],
    "confidence": "high",
    "id": "interpump",
@@ -20772,7 +21190,7 @@
     "sewing_machines",
     "public"
    ],
-   "founded": null,
+   "founded": 1995,
    "hq_city": "Taizhou",
    "hq_country": "China",
    "description": "Makes industrial sewing machines, cutting beds and automated garment-making equipment; owns Bullmer.",
@@ -20798,7 +21216,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-23/1225153178.PDF",
-    "https://cn.chinajack.com/"
+    "https://cn.chinajack.com/",
+    "https://cn.chinajack.com/web/company/index?categoryId=28"
    ],
    "confidence": "high",
    "id": "jack-technology",
@@ -20827,8 +21246,14 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Australian Securities Exchange (JHX) and New York (JHX)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "James Hardie"
+   ],
+   "products": [
+    "Hardie",
+    "AZEK",
+    "TimberTech"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -20845,7 +21270,9 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/635400NSGXKTVOO7JU45",
-    "https://companiesmarketcap.com/james-hardie-industries/marketcap/"
+    "https://companiesmarketcap.com/james-hardie-industries/marketcap/",
+    "https://www.jameshardie.com/all-about-james-hardie/careers-james-hardie/",
+    "https://www.jameshardie.com/all-about-james-hardie/"
    ],
    "confidence": "high",
    "id": "james-hardie",
@@ -21173,7 +21600,7 @@
     "phosphate",
     "public"
    ],
-   "founded": null,
+   "founded": 1997,
    "hq_city": "Beijing",
    "hq_country": "China",
    "description": "Builds and operates underground mines under contract for other miners, and produces copper and phosphate from its own mines.",
@@ -21199,7 +21626,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-28/1225201125.PDF",
-    "https://www.jchxmc.com/"
+    "https://www.jchxmc.com/",
+    "https://www.jchxmc.com/about/history"
    ],
    "confidence": "high",
    "id": "jchx-mining",
@@ -21268,7 +21696,7 @@
     "aluminium",
     "public"
    ],
-   "founded": null,
+   "founded": 1993,
    "hq_city": "Jiaozuo",
    "hq_country": "China",
    "description": "Makes primary aluminium and aluminium alloys and generates its own power.",
@@ -21294,7 +21722,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-14/1225009217.PDF",
-    "https://www.jzwfal.com/"
+    "https://www.jzwfal.com/",
+    "https://www.jzwfal.com/aboutus.html"
    ],
    "confidence": "high",
    "id": "jiaozuo-wanfang-aluminium",
@@ -21582,7 +22011,7 @@
     "copper",
     "public"
    ],
-   "founded": null,
+   "founded": 1986,
    "hq_city": "Ningbo",
    "hq_country": "China",
    "description": "Makes copper rod, wire, strip, tube and rare earth magnets from refined and recycled copper.",
@@ -21590,7 +22019,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Shanghai Stock Exchange (601609)",
    "employees": 8340,
-   "founders": [],
+   "founders": [
+    "Lou Guoqiang"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -21608,7 +22039,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-24/1225158123.PDF",
-    "https://www.jtgroup.com.cn/"
+    "https://www.jtgroup.com.cn/",
+    "https://www.jtgroup.com.cn/index.php/about.html"
    ],
    "confidence": "high",
    "id": "jintian-copper",
@@ -21735,7 +22167,13 @@
    "founders": [
     "John Holland"
    ],
-   "products": [],
+   "products": [
+    "Rail infrastructure",
+    "Transport infrastructure",
+    "Utilities infrastructure",
+    "Building",
+    "Tunnelling"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -21753,7 +22191,8 @@
    "sources": [
     "https://johnholland.com.au/contact-us",
     "https://johnholland.com.au/who-we-are",
-    "https://en.wikipedia.org/wiki/John_Holland_Group"
+    "https://en.wikipedia.org/wiki/John_Holland_Group",
+    "https://johnholland.com.au/what-we-do"
    ],
    "confidence": "high",
    "id": "john-holland",
@@ -21993,7 +22432,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Frankfurt Stock Exchange (JUN3)",
    "employees": 21438,
-   "founders": [],
+   "founders": [
+    "Friedrich Jungheinrich"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -22013,7 +22454,8 @@
     "https://api.gleif.org/api/v1/lei-records/529900PHZORTU6FSXE73",
     "https://www.jungheinrich.com/en/about-us",
     "https://companiesmarketcap.com/jungheinrich/marketcap/",
-    "https://en.wikipedia.org/wiki/Jungheinrich"
+    "https://en.wikipedia.org/wiki/Jungheinrich",
+    "https://www.jungheinrich.com/en/about-us/our-story-1616702"
    ],
    "confidence": "high",
    "id": "jungheinrich",
@@ -22035,7 +22477,7 @@
     "coal",
     "public"
    ],
-   "founded": null,
+   "founded": 2003,
    "hq_city": "Wuhai",
    "hq_country": "China",
    "description": "Makes PVC, caustic soda, ferrosilicon and coal chemicals and ships liquid chemicals in tank containers.",
@@ -22061,7 +22503,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-25/1225178905.PDF",
-    "https://www.junzhenggroup.com/"
+    "https://www.junzhenggroup.com/",
+    "https://www.junzhenggroup.com/about/index"
    ],
    "confidence": "high",
    "id": "junzheng-energy-chemical",
@@ -22132,7 +22575,7 @@
     "compressors",
     "public"
    ],
-   "founded": null,
+   "founded": 1956,
    "hq_city": "Shanghai",
    "hq_country": "China",
    "description": "Makes screw air compressors, refrigeration compressors and geothermal power modules and runs geothermal plants.",
@@ -22280,7 +22723,8 @@
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-22/1225141572.PDF",
     "https://www.kaishancomp.com/",
-    "https://www.kaishancomp.com/world.html"
+    "https://www.kaishancomp.com/world.html",
+    "https://www.kaishancomp.com/kaishan.html"
    ],
    "confidence": "high",
    "id": "kaishan-group",
@@ -22695,7 +23139,7 @@
     "battery_materials",
     "public"
    ],
-   "founded": null,
+   "founded": 1992,
    "hq_city": "Foshan",
    "hq_country": "China",
    "description": "Makes ceramic tiles and glass in Africa, ceramic-making machinery in China, and lithium battery anode materials.",
@@ -22721,7 +23165,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-28/1225046387.PDF",
-    "https://www.kedachina.com.cn/"
+    "https://www.kedachina.com.cn/",
+    "https://www.kedachina.com.cn/about/"
    ],
    "confidence": "high",
    "id": "keda-industrial",
@@ -22749,7 +23194,9 @@
    "funding_note": "Listed on Nasdaq Helsinki (KEMIRA)",
    "employees": 4911,
    "founders": [],
-   "products": [],
+   "products": [
+    "KemAlpha"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -22768,7 +23215,8 @@
     "https://www.kemira.com/investors/investor-relations/",
     "https://www.kemira.com/app/uploads/2026/02/kemira-full-annual-report-2025.pdf",
     "https://api.gleif.org/api/v1/lei-records/74370031Y7RK5H88CQ48",
-    "https://en.wikipedia.org/wiki/Kemira"
+    "https://en.wikipedia.org/wiki/Kemira",
+    "https://www.kemira.com"
    ],
    "confidence": "high",
    "id": "kemira",
@@ -23026,7 +23474,7 @@
     "waterproofing",
     "public"
    ],
-   "founded": null,
+   "founded": 1996,
    "hq_city": "Foshan",
    "hq_country": "China",
    "description": "Makes waterproofing membranes and coatings for roofs, basements and tunnels, and does installation work.",
@@ -23052,7 +23500,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-24/1225172695.PDF",
-    "https://www.keshun.com.cn/"
+    "https://www.keshun.com.cn/",
+    "https://www.keshun.com.cn/Mobile/Home/Index"
    ],
    "confidence": "high",
    "id": "keshun-waterproof",
@@ -23325,7 +23774,13 @@
    "funding_note": "Listed on London Stock Exchange (KIE)",
    "employees": 10452,
    "founders": [],
-   "products": [],
+   "products": [
+    "Kier Design",
+    "Kier Places",
+    "Building Solutions",
+    "Residential Solutions",
+    "Workplace Solutions"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -23344,7 +23799,8 @@
     "https://api.gleif.org/api/v1/lei-records/2138002RKCU2OM4Y7O48",
     "https://www.kier.co.uk/investors/ir-contacts/",
     "https://www.kier.co.uk/media/ucmeyvy4/kier-group-plc-annual-report-and-accounts-2026.pdf",
-    "https://en.wikipedia.org/wiki/Kier_Group"
+    "https://en.wikipedia.org/wiki/Kier_Group",
+    "https://www.kier.co.uk"
    ],
    "confidence": "high",
    "id": "kier",
@@ -23373,7 +23829,9 @@
    "funding_usd_bn": null,
    "funding_note": "Private; revenue of $18.2bn in fiscal 2025",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Peter Kiewit"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -23392,7 +23850,8 @@
    "sources": [
     "https://www.kiewit.com/",
     "https://api.gleif.org/api/v1/lei-records/549300VUN7SFD1WZ8W09",
-    "https://en.wikipedia.org/wiki/Kiewit_Corporation"
+    "https://en.wikipedia.org/wiki/Kiewit_Corporation",
+    "https://www.kiewit.com/about-us/"
    ],
    "confidence": "high",
    "id": "kiewit",
@@ -23681,7 +24140,7 @@
     "building_hardware",
     "public"
    ],
-   "founded": null,
+   "founded": 2003,
    "hq_city": "Dongguan",
    "hq_country": "China",
    "description": "Makes door, window and curtain-wall hardware, smart locks and other building fittings, sold through its own sales offices.",
@@ -23707,7 +24166,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-11/1225093625.PDF",
-    "https://www.kinlong.com/"
+    "https://www.kinlong.com/",
+    "https://www.kinlong.com/about.html"
    ],
    "confidence": "high",
    "id": "kinlong-hardware",
@@ -23938,7 +24398,7 @@
     "packaging",
     "public"
    ],
-   "founded": null,
+   "founded": 1899,
    "hq_city": "São Paulo",
    "hq_country": "Brazil",
    "description": "Makes pulp, packaging paper, corrugated boxes and industrial bags in Brazil.",
@@ -23946,7 +24406,12 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on B3 (KLBN11)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Maurício Freeman Klabin",
+    "Salomão Klabin",
+    "Hessel Klabin",
+    "Miguel Lafer"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -23965,7 +24430,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/254900C8UYA6YUPSDU10",
     "https://klabin.com.br/",
-    "https://companiesmarketcap.com/klabin/marketcap/"
+    "https://companiesmarketcap.com/klabin/marketcap/",
+    "https://en.wikipedia.org/wiki/Klabin"
    ],
    "confidence": "high",
    "id": "klabin",
@@ -24041,7 +24507,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Frankfurt Stock Exchange (KBX)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Georg Knorr"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -24063,7 +24531,8 @@
     "https://www.knorr-bremse.com/en/footer/contact/",
     "https://api.gleif.org/api/v1/lei-records/5299001GRRO0Z25YZT52",
     "https://companiesmarketcap.com/knorr-bremse/marketcap/",
-    "https://en.wikipedia.org/wiki/Knorr-Bremse"
+    "https://en.wikipedia.org/wiki/Knorr-Bremse",
+    "https://www.knorr-bremse.com/en/company/history/"
    ],
    "confidence": "high",
    "id": "knorr-bremse",
@@ -24213,7 +24682,7 @@
     "lifts",
     "public"
    ],
-   "founded": null,
+   "founded": 1910,
    "hq_city": "Espoo",
    "hq_country": "Finland",
    "description": "Makes, installs, maintains and modernises lifts, escalators and automatic building doors.",
@@ -24310,7 +24779,8 @@
     "https://api.gleif.org/api/v1/lei-records/2138001CNF45JP5XZK38",
     "https://companiesmarketcap.com/kone/marketcap/",
     "https://www.kone.com/en-us/contact/branch-offices.html",
-    "https://www.kone.com/en-us/contact.html"
+    "https://www.kone.com/en-us/contact.html",
+    "https://www.kone.com/global/en/company.html"
    ],
    "confidence": "high",
    "id": "kone",
@@ -24616,7 +25086,11 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Frankfurt Stock Exchange (KSB); sales of EUR 3,035 million in 2025",
    "employees": 16838,
-   "founders": [],
+   "founders": [
+    "Johannes Klein",
+    "Friedrich Schanzlin",
+    "Jakob Becker"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -24635,7 +25109,8 @@
    "sources": [
     "https://www.ksb.com/en-global/company/company-at-a-glance",
     "https://www.ksb.com/en-global",
-    "https://api.gleif.org/api/v1/lei-records/529900BVAET534PD7C28"
+    "https://api.gleif.org/api/v1/lei-records/529900BVAET534PD7C28",
+    "https://www.ksb.com/en-global/company/history"
    ],
    "confidence": "high",
    "id": "ksb",
@@ -24656,7 +25131,7 @@
     "rail_equipment",
     "public"
    ],
-   "founded": null,
+   "founded": 1988,
    "hq_city": "Changzhou",
    "hq_country": "China",
    "description": "Makes train interiors, doors, seats and electrical cabinets for high-speed trains and metros.",
@@ -24664,7 +25139,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Shanghai Stock Exchange (603680)",
    "employees": 5425,
-   "founders": [],
+   "founders": [
+    "Yu Jinkun"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -24682,7 +25159,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-21/1225126825.PDF",
-    "https://www.ktk.com.cn/"
+    "https://www.ktk.com.cn/",
+    "https://www.ktk.com.cn/aboutus.html"
    ],
    "confidence": "high",
    "id": "ktk-group",
@@ -24710,7 +25188,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on SIX Swiss Exchange (KNIN)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "August Kuehne",
+    "Friedrich Nagel"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -24751,7 +25232,7 @@
    "tags": [
     "family_owned"
    ],
-   "founded": null,
+   "founded": 1935,
    "hq_city": "Winnenden",
    "hq_country": "Germany",
    "description": "Makes high-pressure washers, floor cleaners, vacuum cleaners and other cleaning machines for homes and businesses.",
@@ -24759,7 +25240,9 @@
    "funding_usd_bn": null,
    "funding_note": "Family-owned; revenue of EUR 3.483 billion in 2025",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Alfred Kärcher"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -24779,7 +25262,8 @@
     "https://www.kaercher.com/int/inside-kaercher/company/about-kaercher.html",
     "https://www.kaercher.com/int/",
     "https://www.kaercher.com/int/inside-kaercher/sustainability/sustainability-facts-figures.html",
-    "https://api.gleif.org/api/v1/lei-records/5299001537PU7RGC0E80"
+    "https://api.gleif.org/api/v1/lei-records/5299001537PU7RGC0E80",
+    "https://www.kaercher.com/int/inside-kaercher/company.html"
    ],
    "confidence": "high",
    "id": "karcher",
@@ -24799,7 +25283,7 @@
     "packaging_machinery",
     "warehouse_automation"
    ],
-   "founded": null,
+   "founded": 1946,
    "hq_city": "Hamburg",
    "hq_country": "Germany",
    "description": "Technology group making pharmaceutical inspection and packaging machines, tobacco machinery and supply-chain automation and software.",
@@ -25102,7 +25586,8 @@
     "https://www.koerber.com/en/about-us/key-figures",
     "https://www.koerber.com/en",
     "https://api.gleif.org/api/v1/lei-records/5299005GRLP3J8KQO006",
-    "https://www.koerber.com/en/about-us/our-locations"
+    "https://www.koerber.com/en/about-us/our-locations",
+    "https://www.koerber.com/en/about-us"
    ],
    "confidence": "high",
    "id": "korber",
@@ -25129,7 +25614,13 @@
    "funding_note": "Listed on Frankfurt Stock Exchange (LXS)",
    "employees": 11709,
    "founders": [],
-   "products": [],
+   "products": [
+    "Bayferrox",
+    "Additin",
+    "Disflamoll",
+    "Bayoxide",
+    "Hatcol"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -25412,7 +25903,8 @@
     "https://lanxess.com/en/company/organization/locations/locations-worldwide",
     "https://api.gleif.org/api/v1/lei-records/529900PTLRE72EMYIJ77",
     "https://lanxess.com/-/media/project/lanxess/corporate-internet/investors/reporting/2025/q4/2025-ar-lxs-web.pdf",
-    "https://en.wikipedia.org/wiki/Lanxess"
+    "https://en.wikipedia.org/wiki/Lanxess",
+    "https://lanxess.com/en/products/brands"
    ],
    "confidence": "high",
    "id": "lanxess",
@@ -25592,7 +26084,9 @@
    "funding_note": "Listed on the Korea Exchange (051910)",
    "employees": 17389,
    "founders": [],
-   "products": [],
+   "products": [
+    "LETZero"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -25833,7 +26327,8 @@
     "https://www.lgchem.com/company/company-information/global-network-copy.ajax?oId=biz-list&continentType=1",
     "https://www.lgchem.com/company/company-information/global-network-copy.ajax?oId=biz-list&continentType=2",
     "https://www.lgchem.com/company/company-information/global-network-copy.ajax?oId=biz-list&continentType=4",
-    "https://www.lgchem.com/company/company-information/global-network-copy.ajax?oId=biz-list&continentType=6"
+    "https://www.lgchem.com/company/company-information/global-network-copy.ajax?oId=biz-list&continentType=6",
+    "https://www.lgchem.com"
    ],
    "confidence": "high",
    "id": "lg-chem",
@@ -26347,7 +26842,13 @@
    "funding_note": null,
    "employees": 10691,
    "founders": [],
-   "products": [],
+   "products": [
+    "Mitsubishi Forklift Trucks",
+    "UniCarriers",
+    "Nichiyu",
+    "Cat Lift Trucks",
+    "TCM"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -26507,7 +27008,8 @@
    ],
    "sources": [
     "https://www.logisnext.com/en/coporate/profile/",
-    "https://www.logisnext.com/en/network/"
+    "https://www.logisnext.com/en/network/",
+    "https://www.logisnext.com/en/product/"
    ],
    "confidence": "medium",
    "id": "logisnext",
@@ -26579,7 +27081,7 @@
     "sputtering_targets",
     "public"
    ],
-   "founded": null,
+   "founded": 1995,
    "hq_city": "Luoyang",
    "hq_country": "China",
    "description": "Makes industrial cooling and heat-exchange equipment, sputtering targets for displays, and foam and composite materials.",
@@ -26605,7 +27107,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-23/1225145062.PDF",
-    "https://www.lhkjjt.com/"
+    "https://www.lhkjjt.com/",
+    "https://www.lhkjjt.com/d/jianjie.html"
    ],
    "confidence": "high",
    "id": "longhua-technology",
@@ -26681,7 +27184,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Toronto (LUN)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Lukas Lundin",
+    "Adolf Lundin"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -26700,7 +27206,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300FQDIM6C8HTN269",
     "https://www.lundinmining.com",
-    "https://companiesmarketcap.com/lundin-mining/marketcap/"
+    "https://companiesmarketcap.com/lundin-mining/marketcap/",
+    "https://www.lundinmining.com/about/history/"
    ],
    "confidence": "high",
    "id": "lundin-mining",
@@ -26731,7 +27238,9 @@
    "funding_note": "Listed on NYSE (LYB)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "MoReTec"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -26761,7 +27270,8 @@
     "https://api.gleif.org/api/v1/lei-records/BN6WCCZ8OVP3ITUUVN49",
     "https://www.lyondellbasell.com/en/locations/europe/",
     "https://companiesmarketcap.com/lyondellbasell/marketcap/",
-    "https://en.wikipedia.org/wiki/LyondellBasell"
+    "https://en.wikipedia.org/wiki/LyondellBasell",
+    "https://www.lyondellbasell.com/en/who-we-are/history/"
    ],
    "confidence": "high",
    "id": "lyondellbasell",
@@ -26784,7 +27294,7 @@
     "state_owned",
     "public"
    ],
-   "founded": null,
+   "founded": 1997,
    "hq_city": "Riyadh",
    "hq_country": "Saudi Arabia",
    "description": "Mines gold, phosphate and bauxite and makes phosphate fertilisers and aluminium in Saudi Arabia.",
@@ -26810,7 +27320,8 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/254900R4HAVLB4GY9713",
-    "https://companiesmarketcap.com/maaden/marketcap/"
+    "https://companiesmarketcap.com/maaden/marketcap/",
+    "https://www.maaden.com/discover-us/our-story"
    ],
    "confidence": "high",
    "id": "ma-aden",
@@ -26886,7 +27397,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq Copenhagen (MAERSK B)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Arnold Peter Møller",
+    "Peter Mærsk Møller"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -26939,7 +27453,11 @@
    "founders": [
     "Bruce Plested"
    ],
-   "products": [],
+   "products": [
+    "Transport",
+    "Warehousing",
+    "Air and Ocean"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -26959,7 +27477,8 @@
     "https://www.mainfreight.com/getcontentasset/9f6d081f-03d5-4e1d-a2be-992dd1ca826c/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/mainfreight-2026-annual-report.pdf?language=en",
     "https://en.wikipedia.org/wiki/Mainfreight",
     "https://api.gleif.org/api/v1/lei-records/5493007BE0VNXX7RYQ88",
-    "https://companiesmarketcap.com/mainfreight/marketcap/"
+    "https://companiesmarketcap.com/mainfreight/marketcap/",
+    "https://www.mainfreight.com"
    ],
    "confidence": "high",
    "id": "mainfreight",
@@ -26990,7 +27509,9 @@
    "founders": [
     "Mosaburo Makita"
    ],
-   "products": [],
+   "products": [
+    "40Vmax"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -27020,7 +27541,8 @@
     "https://www.makita.biz/company/about/data/",
     "https://en.wikipedia.org/wiki/Makita",
     "https://companiesmarketcap.com/makita/marketcap/",
-    "https://www.makita.biz/company/location/domestic/"
+    "https://www.makita.biz/company/location/domestic/",
+    "https://www.makita.biz/company/about/history/"
    ],
    "confidence": "high",
    "id": "makita",
@@ -27039,7 +27561,7 @@
    "tags": [
     "airport_operator"
    ],
-   "founded": null,
+   "founded": 2001,
    "hq_city": "Manchester",
    "hq_country": "United Kingdom",
    "description": "Owns and runs Manchester, London Stansted and East Midlands airports in England.",
@@ -27065,7 +27587,8 @@
    ],
    "sources": [
     "https://assets.live.dxp.maginfrastructure.com/f/73114/x/e9e84c94f9/mag_2026-annual-report-accessible-version.pdf",
-    "https://www.magairports.com/work-with-us/investor-relations/"
+    "https://www.magairports.com/work-with-us/investor-relations/",
+    "https://en.wikipedia.org/wiki/Manchester_Airports_Group"
    ],
    "confidence": "medium",
    "id": "manchester-airports-group",
@@ -27095,7 +27618,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Euronext Paris (MTU)",
    "employees": 6101,
-   "founders": [],
+   "founders": [
+    "Marcel Braud"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -27113,7 +27638,8 @@
    ],
    "sources": [
     "https://www.manitou-group.com/wp-content/uploads/2026/06/20260611_URD_2025_EN.pdf",
-    "https://www.manitou-group.com/en/group/profile/"
+    "https://www.manitou-group.com/en/group/profile/",
+    "https://www.manitou-group.com/en/group/history/"
    ],
    "confidence": "high",
    "id": "manitou-group",
@@ -27188,7 +27714,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Tokyo Stock Exchange (8002)",
    "employees": 52658,
-   "founders": [],
+   "founders": [
+    "Chubei Itoh"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -27758,7 +28286,8 @@
     "https://www.marubeni.com/en/company/network/japan/",
     "https://www.marubeni.com/en/company/network/",
     "https://www.marubeni.com/en/company/profile/",
-    "https://companiesmarketcap.com/marubeni/marketcap/"
+    "https://companiesmarketcap.com/marubeni/marketcap/",
+    "https://www.marubeni.com/en/company/history/"
    ],
    "confidence": "high",
    "id": "marubeni",
@@ -27787,8 +28316,17 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (MAS)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Alex Manoogian",
+    "and others"
+   ],
+   "products": [
+    "Behr",
+    "Kilz",
+    "Delta Faucet",
+    "Hansgrohe",
+    "Brizo"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -27807,7 +28345,10 @@
     "https://api.gleif.org/api/v1/lei-records/5GCSNMQXHEYA1JO8QN11",
     "https://masco.com/",
     "https://companiesmarketcap.com/masco/marketcap/",
-    "https://masco.com/about-us/"
+    "https://masco.com/about-us/",
+    "https://masco.com/about-us/historical-timeline/",
+    "https://masco.com/our-products/plumbing/",
+    "https://masco.com/our-products/architectural/"
    ],
    "confidence": "high",
    "id": "masco",
@@ -27825,7 +28366,7 @@
     "air_cargo",
     "ground_handling"
    ],
-   "founded": null,
+   "founded": 1833,
    "hq_city": "London",
    "hq_country": "United Kingdom",
    "description": "Handles aircraft, baggage, cargo and fuel for airlines and airports.",
@@ -27871,7 +28412,7 @@
    "tags": [
     "public"
    ],
-   "founded": null,
+   "founded": 1999,
    "hq_city": "Espoo",
    "hq_country": "Finland",
    "description": "Makes crushing, screening, grinding and mineral-processing equipment and services for aggregates producers and mining companies.",
@@ -28064,7 +28605,8 @@
     "https://www.metso.com/",
     "https://api.gleif.org/api/v1/lei-records/549300R0VN9C371W0E07",
     "https://companiesmarketcap.com/metso/marketcap/",
-    "https://www.metso.com/contact/locations/"
+    "https://www.metso.com/contact/locations/",
+    "https://www.metso.com"
    ],
    "confidence": "high",
    "id": "metso",
@@ -28623,7 +29165,7 @@
     "lithium",
     "public"
    ],
-   "founded": null,
+   "founded": 2006,
    "hq_city": "Perth",
    "hq_country": "Australia",
    "description": "Mines iron ore and lithium and provides contract crushing and mining services in Western Australia.",
@@ -28631,7 +29173,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Australian Securities Exchange (MIN)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Chris Ellison"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -28649,7 +29193,8 @@
    ],
    "sources": [
     "https://www.mineralresources.com.au/get-in-touch/",
-    "https://companiesmarketcap.com/mineral-resources/marketcap/"
+    "https://companiesmarketcap.com/mineral-resources/marketcap/",
+    "https://en.wikipedia.org/wiki/Mineral_Resources"
    ],
    "confidence": "high",
    "id": "mineral-resources",
@@ -28814,7 +29359,7 @@
     "industrial_distribution",
     "public"
    ],
-   "founded": null,
+   "founded": 1963,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Makes and sells made-to-order mechanical components and dies for factory automation through catalogues and online shops.",
@@ -28920,7 +29465,8 @@
    "sources": [
     "https://www.misumi.co.jp/about/company/summary",
     "https://www.misumi.co.jp/about/company/global",
-    "https://companiesmarketcap.com/misumi-group/marketcap/"
+    "https://companiesmarketcap.com/misumi-group/marketcap/",
+    "https://www.misumi.co.jp/about/company/history"
    ],
    "confidence": "high",
    "id": "misumi-group",
@@ -29803,7 +30349,7 @@
     "copper",
     "public"
    ],
-   "founded": null,
+   "founded": 1950,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Smelts zinc, lead and copper and makes copper foil, catalysts and electronic materials.",
@@ -29898,7 +30444,8 @@
     "https://www.mitsui-kinzoku.com/en/company/c_gaiyo/",
     "https://companiesmarketcap.com/mitsui-mining-smelting/marketcap/",
     "https://www.mitsui-kinzoku.com/company/c_kyoten/japan/",
-    "https://www.mitsui-kinzoku.com/company/c_kyoten/world/"
+    "https://www.mitsui-kinzoku.com/company/c_kyoten/world/",
+    "https://www.mitsui-kinzoku.com/company/c_gaiyo/"
    ],
    "confidence": "high",
    "id": "mitsui-kinzoku",
@@ -30397,7 +30944,10 @@
    "funding_note": "Listed on NYSE (MHK)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "SmartStrand",
+    "SolidTech R"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -30414,7 +30964,8 @@
    ],
    "sources": [
     "https://www.mohawkind.com/contact/",
-    "https://companiesmarketcap.com/mohawk-industries/marketcap/"
+    "https://companiesmarketcap.com/mohawk-industries/marketcap/",
+    "https://www.mohawkind.com/products/"
    ],
    "confidence": "high",
    "id": "mohawk-industries",
@@ -30676,7 +31227,11 @@
    "funding_note": "Listed on London Stock Exchange (MGAM)",
    "employees": 8360,
    "founders": [],
-   "products": [],
+   "products": [
+    "Thermal Products",
+    "Performance Carbon",
+    "Technical Ceramics"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -30739,7 +31294,8 @@
     "https://api.gleif.org/api/v1/lei-records/I4K14LL95N2PHDL7EG85",
     "https://www.morganadvancedmaterials.com/media/tznobfqa/morgan-advanced-materials_annual-report-2025.pdf",
     "https://en.wikipedia.org/wiki/Morgan_Advanced_Materials",
-    "https://www.morganadvancedmaterials.com/en-gb/who-we-are/locations/"
+    "https://www.morganadvancedmaterials.com/en-gb/who-we-are/locations/",
+    "https://www.morganadvancedmaterials.com"
    ],
    "confidence": "high",
    "id": "morgan-advanced-materials",
@@ -30767,8 +31323,17 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on London Stock Exchange (MGNS)",
    "employees": 8511,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "John Morgan",
+    "Jack Lovell"
+   ],
+   "products": [
+    "Lovell",
+    "Muse Places",
+    "Morgan Lovell",
+    "Overbury",
+    "BakerHicks"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -30787,7 +31352,8 @@
     "https://www.morgansindall.com/contact",
     "https://api.gleif.org/api/v1/lei-records/2138008339ULDGZRB345",
     "https://d3s3eeezfmyz8l.cloudfront.net/pdfs/Morgan_Sindall_AR25-Interactive.pdf",
-    "https://en.wikipedia.org/wiki/Morgan_Sindall_Group"
+    "https://en.wikipedia.org/wiki/Morgan_Sindall_Group",
+    "https://www.morgansindall.com/businesses"
    ],
    "confidence": "high",
    "id": "morgan-sindall",
@@ -31062,7 +31628,7 @@
     "rare_earths",
     "public"
    ],
-   "founded": null,
+   "founded": 2017,
    "hq_city": "Las Vegas",
    "hq_country": "United States",
    "description": "Mines and processes rare earths in the United States and makes magnets from them.",
@@ -31070,7 +31636,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (MP)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "James Litinsky",
+    "Michael Rosenthal"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -31089,7 +31658,9 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/89450063PHPS61USMT84",
     "https://www.mpmaterials.com",
-    "https://companiesmarketcap.com/mp-materials/marketcap/"
+    "https://companiesmarketcap.com/mp-materials/marketcap/",
+    "https://www.mpmaterials.com/history/",
+    "https://en.wikipedia.org/wiki/MP_Materials"
    ],
    "confidence": "high",
    "id": "mp-materials",
@@ -31169,7 +31740,9 @@
    "founders": [
     "Carl Georg Munters"
    ],
-   "products": [],
+   "products": [
+    "DryCool"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -31187,7 +31760,8 @@
    "sources": [
     "https://www.munters.com/en-us/contact/",
     "https://www.munters.com/globalassets/story-page-import-images/munters-annual-and-sustainability-report-20252.pdf?v=639087336670000000",
-    "https://en.wikipedia.org/wiki/Munters"
+    "https://en.wikipedia.org/wiki/Munters",
+    "https://www.munters.com/en-us/about-us/munters-history/"
    ],
    "confidence": "high",
    "id": "munters",
@@ -31398,7 +31972,7 @@
     "contractor",
     "public"
    ],
-   "founded": null,
+   "founded": 1988,
    "hq_city": "Solna",
    "hq_country": "Sweden",
    "description": "Nordic construction company building offices, schools, hospitals, roads and other infrastructure and producing asphalt and stone aggregates.",
@@ -31549,7 +32123,8 @@
     "https://www.ncc.com/contact-us/",
     "https://www.ncc.com/about-ncc/work-at-ncc/this-is-ncc/",
     "https://api.gleif.org/api/v1/lei-records/213800WRGLW3CY4MHW53",
-    "https://www.ncc.com/contact-us/?filterby=offices"
+    "https://www.ncc.com/contact-us/?filterby=offices",
+    "https://www.ncc.com/about-ncc/about-the-group/history/"
    ],
    "confidence": "high",
    "id": "ncc",
@@ -31672,7 +32247,7 @@
     "chemicals",
     "public"
    ],
-   "founded": null,
+   "founded": 1887,
    "hq_city": "Richmond",
    "hq_country": "United States",
    "description": "Parent of Afton Chemical and Ethyl, which make petroleum additives, and of specialty-materials makers.",
@@ -31699,7 +32274,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/54930082CG88ERDREQ47",
     "https://www.newmarket.com",
-    "https://companiesmarketcap.com/newmarket/marketcap/"
+    "https://companiesmarketcap.com/newmarket/marketcap/",
+    "https://www.newmarket.com/about-newmarket/"
    ],
    "confidence": "high",
    "id": "newmarket",
@@ -31728,7 +32304,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (NEM)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "William Boyce Thompson"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -32407,7 +32985,10 @@
    "funding_note": "Listed on the Tokyo Stock Exchange (5401)",
    "employees": 138453,
    "founders": [],
-   "products": [],
+   "products": [
+    "NSCarbolex",
+    "ZAM"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -32525,7 +33106,9 @@
     "https://api.gleif.org/api/v1/lei-records/35380065QWQ4U2V3PA33",
     "https://www.nipponsteel.com/company/location/oversea.html",
     "https://www.nipponsteel.com/company/about/",
-    "https://companiesmarketcap.com/nippon-steel/marketcap/"
+    "https://companiesmarketcap.com/nippon-steel/marketcap/",
+    "https://www.nipponsteel.com",
+    "https://www.nipponsteel.com/company/history/"
    ],
    "confidence": "high",
    "id": "nippon-steel",
@@ -32701,7 +33284,7 @@
     "warehouse_automation",
     "public"
    ],
-   "founded": null,
+   "founded": 2000,
    "hq_city": "Changxing",
    "hq_country": "China",
    "description": "Makes pallet trucks, electric forklifts and automated warehouse systems.",
@@ -32727,7 +33310,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-26/1225030863.PDF",
-    "https://www.noblelift.com/"
+    "https://www.noblelift.com/",
+    "https://www.noblelift.com/gsjj/index.aspx"
    ],
    "confidence": "high",
    "id": "noblelift",
@@ -33080,7 +33664,9 @@
    "funding_note": "Listed on Nasdaq Copenhagen (NSIS B)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "BB-12"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -33265,7 +33851,8 @@
     "https://www.novonesis.com/en/contact",
     "https://companiesmarketcap.com/novozymes/marketcap/",
     "https://en.wikipedia.org/wiki/Novonesis",
-    "https://www.novonesis.com/en/about-us/subsidiaries"
+    "https://www.novonesis.com/en/about-us/subsidiaries",
+    "https://www.novonesis.com"
    ],
    "confidence": "high",
    "id": "novonesis",
@@ -33294,7 +33881,12 @@
    "funding_note": "Listed on NYSE (NUE)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Aeos",
+    "Econiq",
+    "Elcyon",
+    "Invincia"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -33312,7 +33904,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300GGJCRSI2TIEJ46",
     "https://nucor.com",
-    "https://companiesmarketcap.com/nucor/marketcap/"
+    "https://companiesmarketcap.com/nucor/marketcap/",
+    "https://nucor.com/products/"
    ],
    "confidence": "high",
    "id": "nucor",
@@ -34320,7 +34913,7 @@
     "surface_treatment",
     "public"
    ],
-   "founded": null,
+   "founded": 1906,
    "hq_city": "Pfäffikon",
    "hq_country": "Switzerland",
    "description": "Provides thin-film and thermal-spray coatings, coating equipment and metal powders for tools, aircraft engines, cars and industrial components.",
@@ -34329,7 +34922,10 @@
    "funding_note": "Listed on SIX Swiss Exchange (OERL)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "BALINIT",
+    "BALIMED"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -34346,7 +34942,9 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/529900I8VLAZR2FJ0M10",
-    "https://www.oerlikon.com/ecoma/files/Oerlikon_Annual_Report_2025.pdf?download=true"
+    "https://www.oerlikon.com/ecoma/files/Oerlikon_Annual_Report_2025.pdf?download=true",
+    "https://www.oerlikon.com/de/ueber-uns/geschichte/",
+    "https://www.oerlikon.com"
    ],
    "confidence": "high",
    "id": "oc-oerlikon",
@@ -34513,7 +35111,7 @@
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on the Tokyo Stock Exchange (3861)",
-   "employees": null,
+   "employees": 38757,
    "founders": [
     "Shibusawa Eiichi"
    ],
@@ -34535,7 +35133,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/529900LVC9GIIYUGE243",
     "https://en.wikipedia.org/wiki/Oji_Paper_Company",
-    "https://companiesmarketcap.com/oji-holdings/marketcap/"
+    "https://companiesmarketcap.com/oji-holdings/marketcap/",
+    "https://www.ojiholdings.co.jp/group/about.html"
    ],
    "confidence": "high",
    "id": "oji-holdings",
@@ -34553,7 +35152,7 @@
     "trucking",
     "public"
    ],
-   "founded": null,
+   "founded": 1934,
    "hq_city": "Thomasville",
    "hq_country": "United States",
    "description": "Carries less-than-truckload freight across the United States.",
@@ -34561,8 +35160,17 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq (ODFL)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Earl Congdon Sr.",
+    "Lillian Congdon"
+   ],
+   "products": [
+    "OD Domestic LTL",
+    "OD Expedited LTL",
+    "OD Global",
+    "OD Truckload",
+    "OD Container Drayage"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -34579,7 +35187,9 @@
    ],
    "sources": [
     "https://www.odfl.com",
-    "https://companiesmarketcap.com/old-dominion-freight-line/marketcap/"
+    "https://companiesmarketcap.com/old-dominion-freight-line/marketcap/",
+    "https://www.odfl.com/us/en/careers.html",
+    "https://en.wikipedia.org/wiki/Old_Dominion_Freight_Line"
    ],
    "confidence": "high",
    "id": "old-dominion-freight-line",
@@ -34600,7 +35210,7 @@
     "packaging",
     "public"
    ],
-   "founded": null,
+   "founded": 1994,
    "hq_city": "Beijing",
    "hq_country": "China",
    "description": "Makes metal cans and lids for drinks and food brands and runs filling services; owns can maker COFCO Packaging.",
@@ -34647,7 +35257,7 @@
     "coatings",
     "public"
    ],
-   "founded": null,
+   "founded": 1995,
    "hq_city": "Beijing",
    "hq_country": "China",
    "description": "Makes waterproofing membranes and coatings, mortar powder and other building materials, and installs them.",
@@ -34673,7 +35283,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-17/1225114217.PDF",
-    "https://www.yuhong.com.cn/"
+    "https://www.yuhong.com.cn/",
+    "https://www.yuhong.com.cn"
    ],
    "confidence": "high",
    "id": "oriental-yuhong",
@@ -34693,7 +35304,7 @@
     "lifts",
     "public"
    ],
-   "founded": null,
+   "founded": 1853,
    "hq_city": "Farmington",
    "hq_country": "United States",
    "description": "Makes, installs and services lifts, escalators and moving walkways for buildings and transport systems.",
@@ -34701,7 +35312,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (OTIS)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Elisha Graves Otis"
+   ],
    "products": [
     "Gen2"
    ],
@@ -34721,7 +35334,8 @@
    ],
    "sources": [
     "https://www.otis.com/en/us",
-    "https://companiesmarketcap.com/otis-worldwide/marketcap/"
+    "https://companiesmarketcap.com/otis-worldwide/marketcap/",
+    "https://www.otis.com/en/company/about-us/history"
    ],
    "confidence": "high",
    "id": "otis-worldwide",
@@ -34787,7 +35401,7 @@
    "tags": [
     "public"
    ],
-   "founded": null,
+   "founded": 1910,
    "hq_city": "Helsinki",
    "hq_country": "Finland",
    "description": "Makes stainless steel and ferrochrome for building, transport, appliance and process-industry customers.",
@@ -34796,7 +35410,13 @@
    "funding_note": "Listed on Nasdaq Helsinki (OUT1V)",
    "employees": 8605,
    "founders": [],
-   "products": [],
+   "products": [
+    "Moda",
+    "Core",
+    "Supra",
+    "Forta",
+    "Circle Green"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -34816,7 +35436,8 @@
     "https://www.outokumpu.com/en",
     "https://www.outokumpu.com/en/about",
     "https://api.gleif.org/api/v1/lei-records/5493009YRUJJDCFF0R80",
-    "https://companiesmarketcap.com/outokumpu/marketcap/"
+    "https://companiesmarketcap.com/outokumpu/marketcap/",
+    "https://www.outokumpu.com/en/about/history"
    ],
    "confidence": "high",
    "id": "outokumpu",
@@ -34835,7 +35456,7 @@
     "roofing",
     "public"
    ],
-   "founded": null,
+   "founded": 1938,
    "hq_city": "Toledo",
    "hq_country": "United States",
    "description": "Makes roofing, insulation and doors for homes and commercial buildings.",
@@ -34844,7 +35465,9 @@
    "funding_note": "Listed on NYSE (OC)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Thermafiber"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -34862,7 +35485,9 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/JO5M6676RDJIZ2U8X907",
     "https://www.owenscorning.com/en-us",
-    "https://companiesmarketcap.com/owens-corning/marketcap/"
+    "https://companiesmarketcap.com/owens-corning/marketcap/",
+    "https://www.owenscorning.com",
+    "https://en.wikipedia.org/wiki/Owens_Corning"
    ],
    "confidence": "high",
    "id": "owens-corning",
@@ -34881,7 +35506,7 @@
     "paper",
     "public"
    ],
-   "founded": null,
+   "founded": 1867,
    "hq_city": "Lake Forest",
    "hq_country": "United States",
    "description": "Makes containerboard, corrugated packaging and uncoated paper in the United States.",
@@ -34907,7 +35532,8 @@
    ],
    "sources": [
     "https://www.packagingcorp.com",
-    "https://companiesmarketcap.com/packaging-corporation-of-america/marketcap/"
+    "https://companiesmarketcap.com/packaging-corporation-of-america/marketcap/",
+    "https://www.packagingcorp.com/our-company/"
    ],
    "confidence": "high",
    "id": "packaging-corporation-of-america",
@@ -34928,7 +35554,7 @@
     "gold",
     "public"
    ],
-   "founded": null,
+   "founded": 1994,
    "hq_city": "Vancouver",
    "hq_country": "Canada",
    "description": "Mines silver and gold across Latin America and Canada.",
@@ -34936,7 +35562,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE and Toronto (PAAS)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Ross Beaty"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -34978,7 +35606,8 @@
     "https://api.gleif.org/api/v1/lei-records/549300MKTF5851TYIB83",
     "https://panamericansilver.com/",
     "https://companiesmarketcap.com/pan-american-silvera/marketcap/",
-    "https://panamericansilver.com/about/contact/"
+    "https://panamericansilver.com/about/contact/",
+    "https://panamericansilver.com/about/"
    ],
    "confidence": "high",
    "id": "pan-american-silver",
@@ -35508,7 +36137,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (PPG)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "John B. Ford",
+    "John Pitcairn"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -35548,7 +36180,7 @@
     "aluminium",
     "public"
    ],
-   "founded": null,
+   "founded": 1986,
    "hq_city": "Shah Alam",
    "hq_country": "Malaysia",
    "description": "Smelts aluminium in Sarawak and makes extruded aluminium products.",
@@ -35574,7 +36206,8 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/254900RO5GQ4M0YV5S47",
-    "https://companiesmarketcap.com/pmetal-press-metal-aluminium/marketcap/"
+    "https://companiesmarketcap.com/pmetal-press-metal-aluminium/marketcap/",
+    "https://www.pressmetal.com/"
    ],
    "confidence": "high",
    "id": "press-metal",
@@ -35594,7 +36227,7 @@
     "contractor",
     "public"
    ],
-   "founded": null,
+   "founded": 1960,
    "hq_city": "Dallas",
    "hq_country": "United States",
    "description": "Builds and maintains utility, energy, pipeline and renewable-power infrastructure in North America.",
@@ -35655,7 +36288,9 @@
     "https://api.gleif.org/api/v1/lei-records/549300UF3OLBJ8D5K349",
     "https://www.prim.com",
     "https://companiesmarketcap.com/primoris-services-corporation/marketcap/",
-    "https://www.prim.com/contact"
+    "https://www.prim.com/contact",
+    "https://www.prim.com/about/history",
+    "https://en.wikipedia.org/wiki/Primoris_Services_Corporation"
    ],
    "confidence": "high",
    "id": "primoris",
@@ -35854,7 +36489,7 @@
     "battery_machinery",
     "public"
    ],
-   "founded": null,
+   "founded": 2012,
    "hq_city": "Shanghai",
    "hq_country": "China",
    "description": "Makes coated separators, graphite anodes and coating machines for lithium battery makers.",
@@ -35880,7 +36515,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-06/1224998510.PDF",
-    "https://www.putailai.com/"
+    "https://www.putailai.com/",
+    "https://www.putailai.com/about/introduction"
    ],
    "confidence": "high",
    "id": "putailai",
@@ -35948,7 +36584,7 @@
     "plastics",
     "public"
    ],
-   "founded": null,
+   "founded": 2000,
    "hq_city": "Qingdao",
    "hq_country": "China",
    "description": "Makes modified plastics and composites for home appliances and cars, polystyrene, artificial turf and gelatine.",
@@ -35974,7 +36610,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-31/1225060051.PDF",
-    "https://www.qdgon.com/"
+    "https://www.qdgon.com/",
+    "https://www.qdgon.com/about.html"
    ],
    "confidence": "high",
    "id": "qingdao-gon",
@@ -36134,7 +36771,7 @@
    "tags": [
     "public"
    ],
-   "founded": null,
+   "founded": 1973,
    "hq_city": "Landsberg am Lech",
    "hq_country": "Germany",
    "description": "Makes combi-steamers and multifunctional cooking systems for commercial kitchens.",
@@ -36142,7 +36779,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Frankfurt Stock Exchange (RAA)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Siegfried Meister"
+   ],
    "products": [
     "iCombi Pro"
    ],
@@ -36329,7 +36968,8 @@
     "https://www.rational-online.com/en_xx/home/",
     "https://api.gleif.org/api/v1/lei-records/529900K139N6UFJ1A758",
     "https://companiesmarketcap.com/rational-ag/marketcap/",
-    "https://www.rational-online.com/en_us/company/locations/"
+    "https://www.rational-online.com/en_us/company/locations/",
+    "https://www.rational-online.com/en_us/company/history/"
    ],
    "confidence": "high",
    "id": "rational",
@@ -36350,7 +36990,7 @@
     "electrical",
     "public"
    ],
-   "founded": null,
+   "founded": 1967,
    "hq_city": "Paris",
    "hq_country": "France",
    "description": "Distributes electrical supplies, lighting, cables and energy-efficiency products to electricians and industrial customers.",
@@ -36377,7 +37017,8 @@
    "sources": [
     "https://www.rexel.com/en",
     "https://api.gleif.org/api/v1/lei-records/969500N6AVPA51648T62",
-    "https://companiesmarketcap.com/rexel/marketcap/"
+    "https://companiesmarketcap.com/rexel/marketcap/",
+    "https://www.rexel.com/fr/a-propos/histoire"
    ],
    "confidence": "high",
    "id": "rexel",
@@ -36408,7 +37049,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the London Stock Exchange (RIO) and ASX (RIO)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Hugh Matheson"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -36594,7 +37237,8 @@
     "https://api.gleif.org/api/v1/lei-records/213800YOEO5OQ72G2R82",
     "https://companiesmarketcap.com/rio-tinto/marketcap/",
     "https://en.wikipedia.org/wiki/Rio_Tinto_%28corporation%29",
-    "https://www.riotinto.com/en/utility/contact/offices"
+    "https://www.riotinto.com/en/utility/contact/offices",
+    "https://www.riotinto.com/en/about/history"
    ],
    "confidence": "high",
    "id": "rio-tinto",
@@ -36622,7 +37266,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq Copenhagen (ROCK B)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Henrik Johan Henriksen",
+    "Valdemar Kähler"
+   ],
    "products": [
     "Rockfon",
     "Rockpanel",
@@ -36668,7 +37315,7 @@
     "battery_materials",
     "public"
    ],
-   "founded": null,
+   "founded": 2014,
    "hq_city": "Yuyao",
    "hq_country": "China",
    "description": "Makes high-nickel ternary cathode materials and precursors for lithium batteries in China and South Korea.",
@@ -36694,7 +37341,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-11/1225095564.PDF",
-    "https://www.ronbaymat.com/"
+    "https://www.ronbaymat.com/",
+    "https://www.ronbaymat.com"
    ],
    "confidence": "high",
    "id": "ronbay",
@@ -36714,7 +37362,7 @@
     "valves",
     "public"
    ],
-   "founded": null,
+   "founded": 1957,
    "hq_city": "Bath",
    "hq_country": "United Kingdom",
    "description": "Makes valve actuators, gearboxes and instruments that control the flow of liquids and gases in industry.",
@@ -36743,7 +37391,8 @@
     "https://www.rotork.com/en/about-us",
     "https://www.rotork.com/en/about-us/patents",
     "https://api.gleif.org/api/v1/lei-records/213800AH5RZIHGWRJ718",
-    "https://companiesmarketcap.com/rotork/marketcap/"
+    "https://companiesmarketcap.com/rotork/marketcap/",
+    "https://www.rotork.com/en/about-us/our-history"
    ],
    "confidence": "high",
    "id": "rotork",
@@ -36772,7 +37421,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Euronext Amsterdam (BAMNB)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Adam van der Wal"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -36792,7 +37443,8 @@
     "https://www.bam.com/en/contact/information-about-bam-offices",
     "https://www.bam.com/en/investors/key-figures",
     "https://api.gleif.org/api/v1/lei-records/724500V38C5KTDY5BS93",
-    "https://en.wikipedia.org/wiki/Royal_BAM_Group"
+    "https://en.wikipedia.org/wiki/Royal_BAM_Group",
+    "https://www.bam.com/en/about-bam/history"
    ],
    "confidence": "high",
    "id": "royal-bam-group",
@@ -36813,7 +37465,7 @@
     "adhesives",
     "public"
    ],
-   "founded": null,
+   "founded": 1947,
    "hq_city": "Medina",
    "hq_country": "United States",
    "description": "Makes coatings, sealants, roofing and building materials sold to industrial, construction and consumer users.",
@@ -36821,8 +37473,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (RPM)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Frank C. Sullivan"
+   ],
+   "products": [
+    "Dri-Eaz",
+    "Dryvit",
+    "Euclid Chemical",
+    "Flowcrete",
+    "Nullifire"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -36839,7 +37499,9 @@
    ],
    "sources": [
     "https://www.rpminc.com",
-    "https://companiesmarketcap.com/rpm-international/marketcap/"
+    "https://companiesmarketcap.com/rpm-international/marketcap/",
+    "https://www.rpminc.com/about-rpm/our-history/",
+    "https://www.rpminc.com/sustainability/our-products/"
    ],
    "confidence": "high",
    "id": "rpm-international",
@@ -37098,7 +37760,7 @@
     "contractor",
     "public"
    ],
-   "founded": null,
+   "founded": 1986,
    "hq_city": "Madrid",
    "hq_country": "Spain",
    "description": "Builds and operates motorways, hospitals, water plants and other infrastructure under concessions in Europe and the Americas.",
@@ -37127,7 +37789,8 @@
     "https://sacyr.com/en/",
     "https://sacyr.com/en/contact",
     "https://api.gleif.org/api/v1/lei-records/959800XKAB9VNAVN9425",
-    "https://companiesmarketcap.com/sacyr/marketcap/"
+    "https://companiesmarketcap.com/sacyr/marketcap/",
+    "https://en.wikipedia.org/wiki/Sacyr"
    ],
    "confidence": "high",
    "id": "sacyr",
@@ -37201,7 +37864,7 @@
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on the Korea Exchange (028260)",
-   "employees": null,
+   "employees": 9261,
    "founders": [
     "Lee Byung-chul"
    ],
@@ -37389,7 +38052,8 @@
     "https://api.gleif.org/api/v1/lei-records/988400GFRE4IDFPE9E64",
     "https://en.wikipedia.org/wiki/Samsung_C%26T_Corporation",
     "https://companiesmarketcap.com/samsung-ct-corporation/marketcap/",
-    "https://www.secc.co.kr/ko/company/global-network"
+    "https://www.secc.co.kr/ko/company/global-network",
+    "https://www.samsungcnt.com/about-us/overview.do"
    ],
    "confidence": "high",
    "id": "samsung-c-t",
@@ -37416,7 +38080,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq Stockholm (SAND)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Göran Fredrik Göransson"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -37438,7 +38104,8 @@
     "https://www.home.sandvik/en/",
     "https://www.home.sandvik/en/about-us/sandvik-at-a-glance/",
     "https://api.gleif.org/api/v1/lei-records/5299008ZUAXN43LVZF54",
-    "https://companiesmarketcap.com/sandvik/marketcap/"
+    "https://companiesmarketcap.com/sandvik/marketcap/",
+    "https://www.home.sandvik/en/about-us/sandvik-at-a-glance/history/"
    ],
    "confidence": "high",
    "id": "sandvik",
@@ -37881,7 +38548,9 @@
     "Carl Zeiss",
     "Roderich Zeiss"
    ],
-   "products": [],
+   "products": [
+    "FIOLAX"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -37977,7 +38646,8 @@
     "https://www.schott.com/en-gb",
     "https://api.gleif.org/api/v1/lei-records/5299009QTM3SJL9BNR19",
     "https://en.wikipedia.org/wiki/Schott_AG",
-    "https://www.schott.com/en-gb/about-us/company/regions-and-locations"
+    "https://www.schott.com/en-gb/about-us/company/regions-and-locations",
+    "https://www.schott.com/en-gb/about-us"
    ],
    "confidence": "high",
    "id": "schott",
@@ -38441,7 +39111,7 @@
     "colours",
     "public"
    ],
-   "founded": null,
+   "founded": 1882,
    "hq_city": "Milwaukee",
    "hq_country": "United States",
    "description": "Makes colours, flavours and extracts for food, drink, cosmetic and pharmaceutical makers.",
@@ -38450,7 +39120,10 @@
    "funding_note": "Listed on NYSE (SXT)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Sensient Colors",
+    "Sensient Flavors"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -38491,7 +39164,9 @@
     "https://api.gleif.org/api/v1/lei-records/CMMZHMFZQG86EI7WZU92",
     "https://www.sensient.com",
     "https://companiesmarketcap.com/sensient-technologies/marketcap/",
-    "https://www.sensient.com/contact-us/"
+    "https://www.sensient.com/contact-us/",
+    "https://www.sensient.com/about-us/our-history/",
+    "https://www.sensient.com/product-solutions/"
    ],
    "confidence": "high",
    "id": "sensient",
@@ -38510,7 +39185,7 @@
    "tags": [
     "public"
    ],
-   "founded": null,
+   "founded": 1928,
    "hq_city": "Heerbrugg",
    "hq_country": "Switzerland",
    "description": "Makes precision components and fastening systems and distributes tools and fasteners for industry and construction.",
@@ -38537,7 +39212,8 @@
    "sources": [
     "https://www.sfs.com/ch/en",
     "https://api.gleif.org/api/v1/lei-records/391200RQ38WAM4BJBO16",
-    "https://companiesmarketcap.com/sfs-group/marketcap/"
+    "https://companiesmarketcap.com/sfs-group/marketcap/",
+    "https://en.wikipedia.org/wiki/SFS_Group"
    ],
    "confidence": "high",
    "id": "sfs-group",
@@ -38567,7 +39243,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Tokyo Stock Exchange (9143)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Kiyoshi Sagawa"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -38620,7 +39298,8 @@
     "https://www.sg-hldgs.co.jp/company/access/",
     "https://www.sg-hldgs.co.jp/company/outline/",
     "https://companiesmarketcap.com/sg-holdings/marketcap/",
-    "https://www.sg-hldgs.co.jp/company/group/"
+    "https://www.sg-hldgs.co.jp/company/group/",
+    "https://www.sg-hldgs.co.jp/company/history/"
    ],
    "confidence": "high",
    "id": "sg-holdings",
@@ -38653,7 +39332,12 @@
    "founders": [
     "Kerry Stokes"
    ],
-   "products": [],
+   "products": [
+    "WesTrac",
+    "Boral",
+    "Coates",
+    "SGH Energy"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -38671,7 +39355,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/254900DME8O9GCK94794",
     "https://en.wikipedia.org/wiki/Seven_Group_Holdings",
-    "https://companiesmarketcap.com/seven-group-holdings/marketcap/"
+    "https://companiesmarketcap.com/seven-group-holdings/marketcap/",
+    "https://sghl.com.au/our-businesses/"
    ],
    "confidence": "high",
    "id": "sgh",
@@ -38692,7 +39377,7 @@
     "state_owned",
     "public"
    ],
-   "founded": null,
+   "founded": 2008,
    "hq_city": "Xi'an",
    "hq_country": "China",
    "description": "Mines and sells thermal coal from Shaanxi province and runs power plants.",
@@ -38718,7 +39403,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-25/1225178190.PDF",
-    "https://www.shxcoal.com/"
+    "https://www.shxcoal.com/",
+    "https://www.shxcoal.com/about"
    ],
    "confidence": "high",
    "id": "shaanxi-coal-industry",
@@ -38740,7 +39426,7 @@
     "state_owned",
     "public"
    ],
-   "founded": null,
+   "founded": 1950,
    "hq_city": "Xi'an",
    "hq_country": "China",
    "description": "Builds housing, public buildings, roads and petrochemical installations, mainly in Shaanxi.",
@@ -38766,7 +39452,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-30/1225262130.PDF",
-    "https://www.sxjgkg.com/"
+    "https://www.sxjgkg.com/",
+    "https://www.sxjgkg.com/about_us/1.html"
    ],
    "confidence": "high",
    "id": "shaanxi-construction-engineering",
@@ -38884,7 +39571,7 @@
     "state_owned",
     "public"
    ],
-   "founded": null,
+   "founded": 1965,
    "hq_city": "Shanghai",
    "hq_country": "China",
    "description": "Builds tunnels, metro lines, roads and bridges, designs them and operates toll infrastructure.",
@@ -38910,7 +39597,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-23/1225144064.PDF",
-    "https://www.stec.net/"
+    "https://www.stec.net/",
+    "https://www.stec.net/site/aboutushistory"
    ],
    "confidence": "high",
    "id": "shanghai-tunnel-engineering",
@@ -38980,7 +39668,7 @@
     "coal",
     "public"
    ],
-   "founded": null,
+   "founded": 2009,
    "hq_city": "Taiyuan",
    "hq_country": "China",
    "description": "Mines thermal and coking coal in Shanxi and trades coal through ports and rail depots.",
@@ -39006,7 +39694,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-24/1225169637.PDF",
-    "https://www.smgjny.com/"
+    "https://www.smgjny.com/",
+    "https://www.smgjny.com/gklist/48.html"
    ],
    "confidence": "high",
    "id": "shanxi-coal-international",
@@ -39076,7 +39765,7 @@
     "circuit_board_materials",
     "public"
    ],
-   "founded": null,
+   "founded": 1985,
    "hq_city": "Dongguan",
    "hq_country": "China",
    "description": "Makes copper-clad laminates and prepreg for printed circuit boards, and circuit boards themselves.",
@@ -39102,7 +39791,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-25/1225195409.PDF",
-    "https://www.syst.com.cn/"
+    "https://www.syst.com.cn/",
+    "https://www.syst.com.cn/cn/jtjs/index_29.aspx"
    ],
    "confidence": "high",
    "id": "shengyi-technology",
@@ -39133,7 +39823,13 @@
    "funding_note": "Listed on the Shanghai Stock Exchange (600810)",
    "employees": 8310,
    "founders": [],
-   "products": [],
+   "products": [
+    "Nylon 66 industrial filament",
+    "Nylon 66 dipped fabric",
+    "Nylon 66 chips",
+    "Adipic acid",
+    "Caprolactam"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -39150,7 +39846,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-22/1225143104.PDF",
-    "https://www.shenma.com/"
+    "https://www.shenma.com/",
+    "https://en.shenma.com/products/1.html"
    ],
    "confidence": "high",
    "id": "shenma-industry",
@@ -39554,7 +40251,13 @@
    "funding_note": "Listed on the National Stock Exchange of India (SHREECEM)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Shree Jung Rodhak",
+    "Roofon",
+    "Bangur Cement",
+    "Bangur Power",
+    "Rockstrong"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -39616,7 +40319,8 @@
    "sources": [
     "https://www.shreecement.com/contact-us",
     "https://www.shreecement.com/about-us",
-    "https://companiesmarketcap.com/shree-cement/marketcap/"
+    "https://companiesmarketcap.com/shree-cement/marketcap/",
+    "https://www.shreecement.com/our-business"
    ],
    "confidence": "high",
    "id": "shree-cement",
@@ -39688,7 +40392,7 @@
     "defence_line",
     "public"
    ],
-   "founded": null,
+   "founded": 2000,
    "hq_city": "Shenyang",
    "hq_country": "China",
    "description": "Makes industrial and mobile robots, automated warehouses, assembly lines and special robots.",
@@ -39714,7 +40418,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-24/1225170932.PDF",
-    "https://www.siasun.com/"
+    "https://www.siasun.com/",
+    "https://www.siasun.com/about.html"
    ],
    "confidence": "high",
    "id": "siasun",
@@ -39798,7 +40503,11 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on SIX Swiss Exchange (SIGN)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Friedrich Peyer im Hof",
+    "Heinrich Moser",
+    "Johann Conrad Neher"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -39818,7 +40527,8 @@
     "https://www.sig.biz/en",
     "https://www.sig.biz/en/about-sig",
     "https://api.gleif.org/api/v1/lei-records/5493004Z6P7TSVB1L042",
-    "https://companiesmarketcap.com/sig-combibloc/marketcap/"
+    "https://companiesmarketcap.com/sig-combibloc/marketcap/",
+    "https://www.sig.biz/en/about-sig/history"
    ],
    "confidence": "high",
    "id": "sig-group",
@@ -39890,7 +40600,7 @@
     "packaging",
     "public"
    ],
-   "founded": null,
+   "founded": 1987,
    "hq_city": "Norwalk",
    "hq_country": "United States",
    "description": "Makes metal food cans, dispensing systems, closures and plastic containers for consumer goods.",
@@ -39898,8 +40608,15 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (SLGN)",
    "employees": 17200,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Phil Silver",
+    "Greg Horrigan"
+   ],
+   "products": [
+    "Dispensing and Specialty Closures",
+    "Metal Containers",
+    "Custom Containers"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -39915,7 +40632,9 @@
     }
    ],
    "sources": [
-    "https://www.silganholdings.com/home/default.aspx"
+    "https://www.silganholdings.com/home/default.aspx",
+    "https://www.silganholdings.com/about-silgan/company-profile/default.aspx",
+    "https://www.silganholdings.com"
    ],
    "confidence": "high",
    "id": "silgan-holdings",
@@ -39935,7 +40654,7 @@
     "fasteners",
     "public"
    ],
-   "founded": null,
+   "founded": 1956,
    "hq_city": "Pleasanton",
    "hq_country": "United States",
    "description": "Makes structural connectors, anchors, fasteners and related products for wood, concrete and steel buildings.",
@@ -39944,7 +40663,10 @@
    "funding_note": "Listed on NYSE (SSD)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Strong-Wall",
+    "Strong-Drive"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -40007,7 +40729,8 @@
     "https://api.gleif.org/api/v1/lei-records/529900EJUNNL15LZ8056",
     "https://www.strongtie.com",
     "https://companiesmarketcap.com/simpson-manufacturing-company/marketcap/",
-    "https://www.strongtie.com/about/locations"
+    "https://www.strongtie.com/about/locations",
+    "https://en.wikipedia.org/wiki/Simpson_Manufacturing_Company"
    ],
    "confidence": "high",
    "id": "simpson-manufacturing",
@@ -40225,7 +40948,7 @@
     "state_owned",
     "public"
    ],
-   "founded": null,
+   "founded": 2001,
    "hq_city": "Nanjing",
    "hq_country": "China",
    "description": "Makes glass fibre, wind turbine blades and lithium battery separators; part of CNBM.",
@@ -40251,7 +40974,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-20/1225018612.PDF",
-    "https://www.sinomatech.com/"
+    "https://www.sinomatech.com/",
+    "https://www.sinomatech.com/cn/qyxx"
    ],
    "confidence": "high",
    "id": "sinoma-science-technology",
@@ -40375,8 +41099,15 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq Stockholm (SKA B)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Rudolf Fredrik Berg"
+   ],
+   "products": [
+    "Construction",
+    "Residential Development",
+    "Commercial Property Development",
+    "Investment Properties"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -40569,7 +41300,9 @@
     "https://www.skanska.com/dk/en/contact",
     "https://www.skanska.com/hu/en/contact",
     "https://www.skanska.com/pl/en/about-us/contact",
-    "https://www.skanska.com/ro/en/contact"
+    "https://www.skanska.com/ro/en/contact",
+    "https://www.skanska.com/group/en/about-us/our-history",
+    "https://group.skanska.com"
    ],
    "confidence": "high",
    "id": "skanska",
@@ -40643,7 +41376,7 @@
     "adhesives",
     "public"
    ],
-   "founded": null,
+   "founded": 2002,
    "hq_city": "Putian",
    "hq_country": "China",
    "description": "Makes wall paint, wood coatings, waterproofing and adhesives for homes and building projects.",
@@ -40669,7 +41402,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-23/1225148788.PDF",
-    "https://www.3treesgroup.com/"
+    "https://www.3treesgroup.com/",
+    "https://www.3treesgroup.com/about.html"
    ],
    "confidence": "high",
    "id": "skshu-paint",
@@ -40700,7 +41434,10 @@
    "funding_note": "Listed on the New York Stock Exchange (SW)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Bag-in-Box",
+    "Pouch-Up"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -40830,7 +41567,8 @@
     "https://www.smurfitwestrock.com/locations",
     "https://api.gleif.org/api/v1/lei-records/635400EGSEOPDW2EXS14",
     "https://companiesmarketcap.com/smurfit-westrock/marketcap/",
-    "https://en.wikipedia.org/wiki/Smurfit_Westrock"
+    "https://en.wikipedia.org/wiki/Smurfit_Westrock",
+    "https://www.smurfitwestrock.com"
    ],
    "confidence": "high",
    "id": "smurfit-westrock",
@@ -40858,8 +41596,15 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (SNA)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Joseph Johnson"
+   ],
+   "products": [
+    "Bahco",
+    "John Bean",
+    "Hofmann",
+    "Mitchell1"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -40878,7 +41623,8 @@
     "https://api.gleif.org/api/v1/lei-records/HHWAT5TDOYZMM26KKQ73",
     "https://www.snapon.com",
     "https://companiesmarketcap.com/snap-on/marketcap/",
-    "https://www.snapon.com/EN/Our-Company"
+    "https://www.snapon.com/EN/Our-Company",
+    "https://www.snapon.com/EN/Our-Company/History"
    ],
    "confidence": "high",
    "id": "snap-on",
@@ -41284,7 +42030,10 @@
    "funding_usd_bn": null,
    "funding_note": "Private; revenue of €33.6bn in fiscal 2025",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Henri Coisne",
+    "and others"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -41304,7 +42053,9 @@
     "https://www.sonepar.com/",
     "https://www.sonepar.com/fr/mentions-legales",
     "https://api.gleif.org/api/v1/lei-records/969500VEVOWR22R2YR86",
-    "https://en.wikipedia.org/wiki/Sonepar"
+    "https://en.wikipedia.org/wiki/Sonepar",
+    "https://www.sonepar.com/en/about/history",
+    "https://www.sonepar.com/en/about"
    ],
    "confidence": "high",
    "id": "sonepar",
@@ -41326,7 +42077,7 @@
     "fibres",
     "public"
    ],
-   "founded": null,
+   "founded": 1984,
    "hq_city": "Hangzhou",
    "hq_country": "China",
    "description": "Designs and builds steel-framed stadiums, airports and hospitals, and makes polyester yarn.",
@@ -41352,7 +42103,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-28/1225216720.PDF",
-    "https://www.dongnanwangjia.com/"
+    "https://www.dongnanwangjia.com/",
+    "https://www.dongnanwangjia.com/jtjj.html"
    ],
    "confidence": "high",
    "id": "southeast-space-frame",
@@ -41475,7 +42227,11 @@
    "funding_note": "Listed on the London Stock Exchange (SPX)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Steam Thermal Solutions",
+    "Electric Thermal Solutions",
+    "Watson-Marlow Fluid Technology Solutions"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -41494,7 +42250,8 @@
     "https://www.spiraxgroup.com/en",
     "https://api.gleif.org/api/v1/lei-records/213800WFVZQMHOZP2W17",
     "https://companiesmarketcap.com/spirax-sarco-engineering/marketcap/",
-    "https://en.wikipedia.org/wiki/Spirax_Group"
+    "https://en.wikipedia.org/wiki/Spirax_Group",
+    "https://www.spiraxgroup.com/en/about-us"
    ],
    "confidence": "high",
    "id": "spirax-group",
@@ -41525,7 +42282,9 @@
    "funding_note": "Listed on the National Stock Exchange of India (SRF)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "FLORON"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -41554,7 +42313,8 @@
    "sources": [
     "https://www.srf.com/contact-us/our-locations",
     "https://en.wikipedia.org/wiki/SRF_Limited",
-    "https://companiesmarketcap.com/srf-ltd/marketcap/"
+    "https://companiesmarketcap.com/srf-ltd/marketcap/",
+    "https://www.srf.com/about-us/who-we-are"
    ],
    "confidence": "high",
    "id": "srf",
@@ -42111,8 +42871,16 @@
    "funding_usd_bn": null,
    "funding_note": "Private, family-owned; revenue of SEK 44.2bn in fiscal 2025/26",
    "employees": 4424,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Sten Allan Olsson"
+   ],
+   "products": [
+    "Stena Recycling",
+    "Stena Aluminium",
+    "Stena Stål",
+    "Stena Oil",
+    "Stena Confidential"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -42130,7 +42898,9 @@
    "sources": [
     "https://www.stenametall.com/contact-us/",
     "https://www.stenametall.com/investor-relations/our-investor-relations/key-facts-and-figures/",
-    "https://en.wikipedia.org/wiki/Stena_Metall"
+    "https://en.wikipedia.org/wiki/Stena_Metall",
+    "https://www.stenametall.com/about-us/history/",
+    "https://www.stenametall.com/what-we-do/our-businesses/"
    ],
    "confidence": "high",
    "id": "stena-metall",
@@ -42153,7 +42923,7 @@
     "drives",
     "public"
    ],
-   "founded": null,
+   "founded": 1995,
    "hq_city": "Shanghai",
    "hq_country": "China",
    "description": "Makes lift controllers, drives, motion-control parts and industrial robots.",
@@ -42202,7 +42972,8 @@
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-15/1225101828.PDF",
     "https://www.stepelectric.com/",
-    "https://www.stepelectric.com/lxwm.html"
+    "https://www.stepelectric.com/lxwm.html",
+    "https://www.stepelectric.com/Introduction.html"
    ],
    "confidence": "high",
    "id": "step-electric",
@@ -42229,7 +43000,11 @@
    "funding_note": "Listed on Nasdaq (STRL)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "E-Infrastructure Solutions",
+    "Transportation Solutions",
+    "Building Solutions"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -42246,7 +43021,8 @@
    ],
    "sources": [
     "https://www.strlco.com/contact-us/",
-    "https://companiesmarketcap.com/sterling-construction/marketcap/"
+    "https://companiesmarketcap.com/sterling-construction/marketcap/",
+    "https://www.strlco.com"
    ],
    "confidence": "high",
    "id": "sterling-infrastructure",
@@ -42315,7 +43091,7 @@
     "pumps",
     "public"
    ],
-   "founded": null,
+   "founded": 1834,
    "hq_city": "Winterthur",
    "hq_country": "Switzerland",
    "description": "Makes pumps, agitators and mass-transfer equipment and services rotating machinery for energy, water, chemical and industrial customers.",
@@ -42342,7 +43118,8 @@
    "sources": [
     "https://www.sulzer.com/en/",
     "https://api.gleif.org/api/v1/lei-records/529900NZ6MAST5IJF669",
-    "https://companiesmarketcap.com/sulzer/marketcap/"
+    "https://companiesmarketcap.com/sulzer/marketcap/",
+    "https://www.sulzer.com/en/about-us/our-company"
    ],
    "confidence": "high",
    "id": "sulzer",
@@ -42839,7 +43616,9 @@
    "funding_note": "Listed on the Tokyo Stock Exchange (5713)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "SOLAMENT"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -42935,7 +43714,8 @@
     "https://api.gleif.org/api/v1/lei-records/353800CF81IXL9974H84",
     "https://www.smm.co.jp/corp_info/location/overseas_group/",
     "https://en.wikipedia.org/wiki/Sumitomo_Metal_Mining",
-    "https://companiesmarketcap.com/sumitomo-metal-mining/marketcap/"
+    "https://companiesmarketcap.com/sumitomo-metal-mining/marketcap/",
+    "https://www.smm.co.jp"
    ],
    "confidence": "high",
    "id": "sumitomo-metal-mining",
@@ -43158,7 +43938,7 @@
     "paper",
     "public"
    ],
-   "founded": null,
+   "founded": 1924,
    "hq_city": "Salvador",
    "hq_country": "Brazil",
    "description": "Makes eucalyptus pulp, paper and tissue in Brazil for customers worldwide.",
@@ -43166,7 +43946,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on B3 and NYSE (SUZ)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Leon Feffer"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -43284,7 +44066,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/391200AW174YQSDMGG41",
     "https://www.suzano.com.br/en/suzano/where-we-are",
-    "https://companiesmarketcap.com/suzano/marketcap/"
+    "https://companiesmarketcap.com/suzano/marketcap/",
+    "https://www.suzano.com.br/suzano/historia"
    ],
    "confidence": "medium",
    "id": "suzano",
@@ -43304,7 +44087,7 @@
     "airport_operator",
     "state_owned"
    ],
-   "founded": null,
+   "founded": 2010,
    "hq_city": "Stockholm",
    "hq_country": "Sweden",
    "description": "State-owned company that owns and runs ten Swedish airports, including Stockholm Arlanda and Göteborg Landvetter.",
@@ -43330,7 +44113,8 @@
    ],
    "sources": [
     "https://www.swedavia.com/globalassets/ahr/2025/annual-sustainability-report-2025-printable.pdf",
-    "https://api.gleif.org/api/v1/lei-records/529900ZERGNJBEQEX179"
+    "https://api.gleif.org/api/v1/lei-records/529900ZERGNJBEQEX179",
+    "https://en.wikipedia.org/wiki/Swedavia"
    ],
    "confidence": "medium",
    "id": "swedavia",
@@ -43359,7 +44143,13 @@
    "funding_note": "Private; revenue of €3.9bn in fiscal 2025",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Passenger services",
+    "Ramp handling",
+    "Air cargo services",
+    "Lounge hospitality",
+    "Executive aviation"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -43377,7 +44167,8 @@
    "sources": [
     "https://www.swissport.com/en/about-us",
     "https://www.swissport.com/en/content/download/136838/file/2025%20Swissport%20Fact%20Sheet.pdf",
-    "https://api.gleif.org/api/v1/lei-records/529900ASP3J9RJTQLI53"
+    "https://api.gleif.org/api/v1/lei-records/529900ASP3J9RJTQLI53",
+    "https://www.swissport.com/en/our-services"
    ],
    "confidence": "high",
    "id": "swissport",
@@ -43398,7 +44189,7 @@
     "robots",
     "public"
    ],
-   "founded": null,
+   "founded": 2007,
    "hq_city": "Wilmington",
    "hq_country": "United States",
    "description": "Makes robotic warehouse automation systems for retailers and wholesalers.",
@@ -43406,8 +44197,12 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq (SYM)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Rick Cohen"
+   ],
+   "products": [
+    "SymMicro"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -43458,7 +44253,8 @@
    "sources": [
     "https://www.symbotic.com",
     "https://companiesmarketcap.com/symbotic/marketcap/",
-    "https://www.symbotic.com/company/locations/"
+    "https://www.symbotic.com/company/locations/",
+    "https://www.symbotic.com/company/"
    ],
    "confidence": "high",
    "id": "symbotic",
@@ -43849,7 +44645,13 @@
     "Jamsetji Tata",
     "Dorabji Tata"
    ],
-   "products": [],
+   "products": [
+    "Tata Tiscon",
+    "Tata Shaktee",
+    "Tata Astrum",
+    "Tata Structura",
+    "Tata Steelium"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -44022,7 +44824,8 @@
     "https://api.gleif.org/api/v1/lei-records/335800E6C75YGSGD5T66",
     "https://www.tatasteel.com/contact-us/",
     "https://en.wikipedia.org/wiki/Tata_Steel",
-    "https://companiesmarketcap.com/tata-steel/marketcap/"
+    "https://companiesmarketcap.com/tata-steel/marketcap/",
+    "https://www.tatasteel.com"
    ],
    "confidence": "high",
    "id": "tata-steel",
@@ -44045,7 +44848,7 @@
     "spandex",
     "public"
    ],
-   "founded": null,
+   "founded": 1987,
    "hq_city": "Yantai",
    "hq_country": "China",
    "description": "Makes spandex and aramid fibres for clothing, protective wear, cables and insulation paper.",
@@ -44054,7 +44857,13 @@
    "funding_note": "Listed on the Shenzhen Stock Exchange (002254)",
    "employees": 3171,
    "founders": [],
-   "products": [],
+   "products": [
+    "Newstar",
+    "Tametar",
+    "Taparan",
+    "Metastar",
+    "LITME"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -44071,7 +44880,9 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-14/1225099123.PDF",
-    "https://www.tayho.com.cn/"
+    "https://www.tayho.com.cn/",
+    "https://www.tayho.com.cn/about/qi-ye-jie-shao.htm",
+    "https://www.tayho.com.cn/product/pro-list-819157.htm"
    ],
    "confidence": "high",
    "id": "tayho-advanced-materials",
@@ -44196,7 +45007,7 @@
     "zinc",
     "public"
    ],
-   "founded": null,
+   "founded": 1913,
    "hq_city": "Vancouver",
    "hq_country": "Canada",
    "description": "Mines copper and zinc in the Americas.",
@@ -44279,7 +45090,8 @@
     "https://api.gleif.org/api/v1/lei-records/T8KI5SQ2JRWHL7XY0E11",
     "https://www.teck.com",
     "https://companiesmarketcap.com/teck-resources/marketcap/",
-    "https://www.teck.com/about/contact/"
+    "https://www.teck.com/about/contact/",
+    "https://en.wikipedia.org/wiki/Teck_Resources"
    ],
    "confidence": "high",
    "id": "teck-resources",
@@ -44402,7 +45214,7 @@
     "defence_line",
     "public"
    ],
-   "founded": null,
+   "founded": 1899,
    "hq_city": "North Canton",
    "hq_country": "United States",
    "description": "Makes bearings and industrial motion products such as drives, belts, couplings and lubrication systems.",
@@ -44410,8 +45222,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (TKR)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Henry Timken"
+   ],
+   "products": [
+    "Philadelphia Gear",
+    "Lovejoy",
+    "Rollon",
+    "GGB",
+    "Nadella"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -44551,7 +45371,9 @@
     "https://api.gleif.org/api/v1/lei-records/B0I35MLPFXZSE70ASS73",
     "https://www.timken.com",
     "https://companiesmarketcap.com/timken-company/marketcap/",
-    "https://www.timken.com/zh-hans/china-sales-offices/"
+    "https://www.timken.com/zh-hans/china-sales-offices/",
+    "https://en.wikipedia.org/wiki/Timken_Company",
+    "https://www.timken.com/careers/"
    ],
    "confidence": "high",
    "id": "timken",
@@ -44754,7 +45576,7 @@
     "industrial_distribution",
     "public"
    ],
-   "founded": null,
+   "founded": 1961,
    "hq_city": "Concord",
    "hq_country": "Canada",
    "description": "Sells, rents and services Caterpillar equipment in eastern Canada and makes industrial refrigeration systems.",
@@ -44781,7 +45603,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/5493008W5EPRSLQ0B737",
     "https://www.toromont.com",
-    "https://companiesmarketcap.com/toromont/marketcap/"
+    "https://companiesmarketcap.com/toromont/marketcap/",
+    "https://www.toromont.com/about/history/"
    ],
    "confidence": "high",
    "id": "toromont",
@@ -45842,7 +46665,10 @@
    "funding_note": "Listed on NYSE (TT)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Trane",
+    "Thermo King"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -45894,7 +46720,8 @@
     "https://www.tranetechnologies.com/en/index/contact-us.html",
     "https://www.tranetechnologies.com/en/index/company.html",
     "https://companiesmarketcap.com/trane-technologies/marketcap/",
-    "https://en.wikipedia.org/wiki/Trane_Technologies"
+    "https://en.wikipedia.org/wiki/Trane_Technologies",
+    "https://www.tranetechnologies.com/en/index/brands.html"
    ],
    "confidence": "high",
    "id": "trane-technologies",
@@ -45914,7 +46741,7 @@
     "railway",
     "bus_operator"
    ],
-   "founded": null,
+   "founded": 1954,
    "hq_city": "Issy-les-Moulineaux",
    "hq_country": "France",
    "description": "Runs bus, coach, tram, metro and rail networks for cities and regions under public contracts.",
@@ -45941,7 +46768,8 @@
    "sources": [
     "https://www.transdev.com/uploads/2026/04/financial-report-2025.pdf",
     "https://www.transdev.com/en/group/investor-relations/financial-results",
-    "https://api.gleif.org/api/v1/lei-records/969500LMWJBG5RHVJV88"
+    "https://api.gleif.org/api/v1/lei-records/969500LMWJBG5RHVJV88",
+    "https://www.transdev.com/en/group/heritage/our-group-our-history"
    ],
    "confidence": "high",
    "id": "transdev",
@@ -46232,7 +47060,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the NYSE (UHAL)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "L.S. \"Sam\" Shoen",
+    "Anna Mary Carty Shoen"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -46279,7 +47110,12 @@
    "funding_note": "Listed on the National Stock Exchange of India (ULTRACEMCO)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "UltraTech Cement",
+    "UltraTech Weather Plus",
+    "UltraTech Building Solutions",
+    "Birla Shakti"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -46297,7 +47133,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/335800PC9O9B4BQHG814",
     "https://en.wikipedia.org/wiki/UltraTech_Cement",
-    "https://companiesmarketcap.com/ultratech-cement/marketcap/"
+    "https://companiesmarketcap.com/ultratech-cement/marketcap/",
+    "https://www.ultratechcement.com"
    ],
    "confidence": "high",
    "id": "ultratech-cement",
@@ -46587,7 +47424,9 @@
    "founders": [
     "Rajnikant Shroff"
    ],
-   "products": [],
+   "products": [
+    "ProNutiva"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -46627,7 +47466,8 @@
    "sources": [
     "https://www.upl-ltd.com/contact-us",
     "https://en.wikipedia.org/wiki/UPL_%28company%29",
-    "https://companiesmarketcap.com/upl/marketcap/"
+    "https://companiesmarketcap.com/upl/marketcap/",
+    "https://www.upl-ltd.com/about-us"
    ],
    "confidence": "high",
    "id": "upl",
@@ -46752,7 +47592,11 @@
    "funding_note": "Listed on Nasdaq Helsinki (VALMT)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Valmet DNA",
+    "Valmet DNAe",
+    "Valmet D3"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -46939,7 +47783,8 @@
     "https://api.gleif.org/api/v1/lei-records/213800D9O7FUQDH83V62",
     "https://companiesmarketcap.com/valmet/marketcap/",
     "https://en.wikipedia.org/wiki/Valmet",
-    "https://www.valmet.com/contact/valmet-locations/"
+    "https://www.valmet.com/contact/valmet-locations/",
+    "https://www.valmet.com/careers/"
    ],
    "confidence": "high",
    "id": "valmet",
@@ -47078,7 +47923,12 @@
    "funding_note": "Listed on Oslo Børs (VEI)",
    "employees": 7763,
    "founders": [],
-   "products": [],
+   "products": [
+    "Construction",
+    "Civil engineering and infrastructure",
+    "Asphalt",
+    "Environmental work"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -47096,7 +47946,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/5967007LIEEXZXHF4O96",
     "https://mb.cision.com/Main/17348/4328063/4012434.pdf",
-    "https://en.wikipedia.org/wiki/Veidekke"
+    "https://en.wikipedia.org/wiki/Veidekke",
+    "https://www.veidekke.com"
    ],
    "confidence": "high",
    "id": "veidekke",
@@ -47116,7 +47967,7 @@
    "tags": [
     "glass"
    ],
-   "founded": null,
+   "founded": 1941,
    "hq_city": "Hørsholm",
    "hq_country": "Denmark",
    "description": "Makes roof windows, skylights, blinds and shutters that bring daylight and air into buildings.",
@@ -47124,7 +47975,9 @@
    "funding_usd_bn": null,
    "funding_note": "Private, owned by VKR Holding; revenue of EUR 2.97 billion in 2025",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Villum Kann Rasmussen"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -47451,7 +48304,7 @@
     "aggregates",
     "public"
    ],
-   "founded": null,
+   "founded": 1909,
    "hq_city": "Birmingham",
    "hq_country": "United States",
    "description": "Produces crushed stone, sand, gravel, asphalt and ready-mixed concrete in the United States.",
@@ -47459,7 +48312,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (VMC)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Solon Jacobs",
+    "Henry Badham"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -47478,7 +48334,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300Q8LSNHAVWBNI21",
     "https://www.vulcanmaterials.com",
-    "https://companiesmarketcap.com/vulcan-materials/marketcap/"
+    "https://companiesmarketcap.com/vulcan-materials/marketcap/",
+    "https://en.wikipedia.org/wiki/Vulcan_Materials_Company"
    ],
    "confidence": "high",
    "id": "vulcan-materials",
@@ -47554,7 +48411,11 @@
    "founders": [
     "Alexander Wacker"
    ],
-   "products": [],
+   "products": [
+    "VINNAPAS",
+    "HDK",
+    "SILRES"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -47877,7 +48738,13 @@
    "funding_note": "Listed on Oslo Børs (WAWI)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Ocean transportation",
+    "Vehicle processing",
+    "Equipment processing",
+    "Inland transportation",
+    "Terminal services"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -48039,7 +48906,8 @@
     "https://www.walleniuswilhelmsen.com/",
     "https://api.gleif.org/api/v1/lei-records/549300NBN0URT3RA3Y54",
     "https://companiesmarketcap.com/wallenius-wilhelmsen/marketcap/",
-    "https://www.walleniuswilhelmsen.com/where-you-find-us/all-locations-list"
+    "https://www.walleniuswilhelmsen.com/where-you-find-us/all-locations-list",
+    "https://www.walleniuswilhelmsen.com/what-we-do"
    ],
    "confidence": "high",
    "id": "wallenius-wilhelmsen",
@@ -48060,7 +48928,7 @@
     "plastics",
     "public"
    ],
-   "founded": null,
+   "founded": 1998,
    "hq_city": "Yantai",
    "hq_country": "China",
    "description": "Makes polyurethane raw materials such as MDI, petrochemicals and specialty chemicals for manufacturers.",
@@ -48086,7 +48954,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-21/1225130793.PDF",
-    "https://www.whchem.com/"
+    "https://www.whchem.com/",
+    "https://www.whchem.com/column/79/"
    ],
    "confidence": "high",
    "id": "wanhua-chemical",
@@ -48108,7 +48977,7 @@
     "concrete",
     "public"
    ],
-   "founded": null,
+   "founded": 1958,
    "hq_city": "Nanchang",
    "hq_country": "China",
    "description": "Makes cement, ready-mixed concrete and bricks, mainly in Jiangxi.",
@@ -48134,7 +49003,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-27/1225035202.PDF",
-    "https://www.wnq.com.cn/"
+    "https://www.wnq.com.cn/",
+    "https://www.wnq.com.cn/about_detail/3.html"
    ],
    "confidence": "high",
    "id": "wannianqing-cement",
@@ -48162,7 +49032,9 @@
    "funding_usd_bn": null,
    "funding_note": "Private; revenue of £2.56bn in fiscal 2025",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Edward Wates"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -48181,7 +49053,8 @@
    "sources": [
     "https://www.wates.co.uk/about-wates/financial-information/",
     "https://api.gleif.org/api/v1/lei-records/213800J8HRJXXIR8Y259",
-    "https://en.wikipedia.org/wiki/Wates_Group"
+    "https://en.wikipedia.org/wiki/Wates_Group",
+    "https://www.wates.co.uk/about-wates/history/"
    ],
    "confidence": "high",
    "id": "wates",
@@ -48370,9 +49243,11 @@
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Private; revenue of €6.6bn in fiscal 2024/25",
-   "employees": null,
+   "employees": 10279,
    "founders": [],
-   "products": [],
+   "products": [
+    "K65"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -48391,7 +49266,9 @@
     "https://www.wieland.com/",
     "https://www.wieland.com/company/locations/wieland-ulm-global-headquarters",
     "https://api.gleif.org/api/v1/lei-records/529900JCYKRPZDL5OB80",
-    "https://en.wikipedia.org/wiki/Wieland_Group"
+    "https://en.wikipedia.org/wiki/Wieland_Group",
+    "https://www.wieland.com",
+    "https://www.wieland.com/products/rods/profile-rods"
    ],
    "confidence": "high",
    "id": "wieland",
@@ -48410,7 +49287,7 @@
    "tags": [
     "pumps"
    ],
-   "founded": null,
+   "founded": 1872,
    "hq_city": "Dortmund",
    "hq_country": "Germany",
    "description": "Makes pumps and pump systems for building heating and cooling, water supply, wastewater and industry.",
@@ -48418,7 +49295,9 @@
    "funding_usd_bn": null,
    "funding_note": "Private company; revenue of EUR 1,918.7 million in 2025",
    "employees": 8910,
-   "founders": [],
+   "founders": [
+    "Caspar Ludwig Opländer"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -48460,7 +49339,8 @@
     "https://wilo-group.com/en/Company/Annual-and-sustainability-report/Numbers-Facts/",
     "https://wilo-group.com/en/",
     "https://wilo-group.com/en/Company/",
-    "https://api.gleif.org/api/v1/lei-records/529900SJXW8MHENANT58"
+    "https://api.gleif.org/api/v1/lei-records/529900SJXW8MHENANT58",
+    "https://en.wikipedia.org/wiki/Wilo"
    ],
    "confidence": "high",
    "id": "wilo",
@@ -48483,7 +49363,7 @@
     "crop_protection",
     "public"
    ],
-   "founded": null,
+   "founded": 1965,
    "hq_city": "Jiande",
    "hq_country": "China",
    "description": "Makes silicone materials and crop-protection chemicals, including glyphosate.",
@@ -48509,7 +49389,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-22/1225137318.PDF",
-    "https://www.wynca.com/"
+    "https://www.wynca.com/",
+    "https://www.wynca.com/index.php/abouts.html"
    ],
    "confidence": "high",
    "id": "wynca-group",
@@ -48528,7 +49409,7 @@
    "tags": [
     "public"
    ],
-   "founded": null,
+   "founded": 1834,
    "hq_city": "Helsinki",
    "hq_country": "Finland",
    "description": "Makes and services engines and propulsion systems for ships and engine power plants for electricity producers.",
@@ -48556,7 +49437,8 @@
     "https://www.wartsila.com/",
     "https://www.wartsila.com/contact",
     "https://api.gleif.org/api/v1/lei-records/743700G7A9J1PHM3X223",
-    "https://companiesmarketcap.com/wartsila/marketcap/"
+    "https://companiesmarketcap.com/wartsila/marketcap/",
+    "https://en.wikipedia.org/wiki/Wärtsilä"
    ],
    "confidence": "high",
    "id": "wartsila",
@@ -48625,7 +49507,7 @@
     "chemicals",
     "public"
    ],
-   "founded": null,
+   "founded": 2000,
    "hq_city": "Tongxiang",
    "hq_country": "China",
    "description": "Makes polyester filament yarn, staple fibre and PTA for textile makers.",
@@ -48634,7 +49516,13 @@
    "funding_note": "Listed on the Shanghai Stock Exchange (603225)",
    "employees": 18136,
    "founders": [],
-   "products": [],
+   "products": [
+    "FDY series",
+    "DTY series",
+    "POY composite series",
+    "Staple fiber series",
+    "PTA series"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -48651,7 +49539,9 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-17/1225109967.PDF",
-    "https://www.xinfengming.com/"
+    "https://www.xinfengming.com/",
+    "https://www.xinfengming.com/en/about",
+    "https://www.xinfengming.com/en/product"
    ],
    "confidence": "high",
    "id": "xinfengming",
@@ -48674,7 +49564,7 @@
     "state_owned",
     "public"
    ],
-   "founded": null,
+   "founded": 1994,
    "hq_city": "Yichang",
    "hq_country": "China",
    "description": "Mines phosphate and makes phosphates, glyphosate, silicone and electronic chemicals.",
@@ -48700,7 +49590,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-04/1225080143.PDF",
-    "https://www.xingfagroup.com/"
+    "https://www.xingfagroup.com/",
+    "https://www.xingfagroup.com/index.php/About/index1"
    ],
    "confidence": "high",
    "id": "xingfa-chemicals",
@@ -48871,7 +49762,13 @@
    "funding_note": "Listed on NYSE (XYL)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Flygt",
+    "Godwin",
+    "Goulds Water Technology",
+    "Lowara",
+    "Leopold"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -48889,7 +49786,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300DF5MV96DRYLQ48",
     "https://www.xylem.com/en-us/",
-    "https://companiesmarketcap.com/xylem/marketcap/"
+    "https://companiesmarketcap.com/xylem/marketcap/",
+    "https://www.xylem.com"
    ],
    "confidence": "high",
    "id": "xylem",
@@ -48919,7 +49817,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Tokyo Stock Exchange (9064)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Yasuomi Ogura"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -49027,7 +49927,8 @@
     "https://www.yamato-hd.co.jp/company/information.html",
     "https://www.yamato-hd.co.jp/",
     "https://companiesmarketcap.com/yamato-holdings/marketcap/",
-    "https://www.yamato-hd.co.jp/overseas/base/"
+    "https://www.yamato-hd.co.jp/overseas/base/",
+    "https://www.yamato-hd.co.jp/100th-anniversary/"
    ],
    "confidence": "high",
    "id": "yamato-holdings",
@@ -49145,7 +50046,7 @@
     "state_owned",
     "public"
    ],
-   "founded": null,
+   "founded": 1999,
    "hq_city": "Yangzhou",
    "hq_country": "China",
    "description": "Makes pyrethroid insecticides, glyphosate, dicamba and other crop-protection chemicals; part of Syngenta Group.",
@@ -49171,7 +50072,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-31/1225056792.PDF",
-    "https://www.yangnongchem.com/"
+    "https://www.yangnongchem.com/",
+    "https://www.yangnongchem.com/yangnongchem/gywm/qyjj/A158002001Gone1.html"
    ],
    "confidence": "high",
    "id": "yangnong-chemical",
@@ -49194,7 +50096,7 @@
     "state_owned",
     "public"
    ],
-   "founded": null,
+   "founded": 1997,
    "hq_city": "Zoucheng",
    "hq_country": "China",
    "description": "Mines coal in China and Australia and makes coal-based chemicals.",
@@ -49220,7 +50122,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-27/1225049178.PDF",
-    "https://www.ykenergy.com/"
+    "https://www.ykenergy.com/",
+    "https://www.ykenergy.com/451525"
    ],
    "confidence": "high",
    "id": "yankuang-energy",
@@ -49301,7 +50204,7 @@
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on the Tokyo Stock Exchange (6506)",
-   "employees": null,
+   "employees": 12483,
    "founders": [
     "Keiichiro Yasukawa"
    ],
@@ -49459,7 +50362,8 @@
     "https://www.yaskawa-global.com/company/profile/network",
     "https://www.yaskawa-global.com/company/profile/global",
     "https://en.wikipedia.org/wiki/Yaskawa_Electric_Corporation",
-    "https://companiesmarketcap.com/yaskawa/marketcap/"
+    "https://companiesmarketcap.com/yaskawa/marketcap/",
+    "https://www.yaskawa-global.com/company/profile/data"
    ],
    "confidence": "high",
    "id": "yaskawa-electric",
@@ -49527,7 +50431,7 @@
     "steel",
     "public"
    ],
-   "founded": null,
+   "founded": 2000,
    "hq_city": "Tianjin",
    "hq_country": "China",
    "description": "Makes welded, galvanised, square and plastic-lined steel pipe for construction, gas and water supply.",
@@ -49553,7 +50457,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-23/1225157466.PDF",
-    "https://www.yfgg.com/"
+    "https://www.yfgg.com/",
+    "https://www.yfgg.com/About.html"
    ],
    "confidence": "high",
    "id": "youfa-steel-pipe",
@@ -49719,7 +50624,7 @@
     "paper",
     "public"
    ],
-   "founded": null,
+   "founded": 1996,
    "hq_city": "Shenzhen",
    "hq_country": "China",
    "description": "Designs and makes paper boxes, cartons and labels for electronics, drinks, tobacco and cosmetics brands.",
@@ -49728,7 +50633,13 @@
    "funding_note": "Listed on the Shenzhen Stock Exchange (002831)",
    "employees": 21079,
    "founders": [],
-   "products": [],
+   "products": [
+    "Rigid Box",
+    "Folding Box",
+    "Inner Tray",
+    "Label",
+    "Plant Fiber Packaging"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -49745,7 +50656,9 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-28/1225239696.pdf",
-    "https://www.szyuto.com/"
+    "https://www.szyuto.com/",
+    "https://www.szyuto.com/about",
+    "https://www.szyuto.com/product"
    ],
    "confidence": "high",
    "id": "yuto",
@@ -49817,7 +50730,7 @@
     "plastics",
     "public"
    ],
-   "founded": null,
+   "founded": 1999,
    "hq_city": "Xinchang",
    "hq_country": "China",
    "description": "Makes vitamins, amino acids, aroma chemicals and engineering plastics for feed, food and consumer goods makers.",
@@ -49826,7 +50739,13 @@
    "funding_note": "Listed on the Shenzhen Stock Exchange (002001)",
    "employees": 11508,
    "founders": [],
-   "products": [],
+   "products": [
+    "Animal nutrition",
+    "Human nutrition",
+    "Aroma chemicals",
+    "New materials",
+    "API"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -49843,7 +50762,9 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-04-16/1225106221.PDF",
-    "https://www.cnhu.com/"
+    "https://www.cnhu.com/",
+    "https://www.cnhu.com/about/en",
+    "https://www.cnhu.com/product/en"
    ],
    "confidence": "high",
    "id": "zhejiang-nhu",
@@ -49865,7 +50786,7 @@
     "magnets",
     "public"
    ],
-   "founded": null,
+   "founded": 1999,
    "hq_city": "Beijing",
    "hq_country": "China",
    "description": "Makes sintered and bonded neodymium magnets for electric cars, motors, electronics and appliances.",
@@ -49874,7 +50795,9 @@
    "funding_note": "Listed on the Shenzhen Stock Exchange (000970)",
    "employees": 5197,
    "founders": [],
-   "products": [],
+   "products": [
+    "SANMAG"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -49891,7 +50814,8 @@
    ],
    "sources": [
     "https://static.cninfo.com.cn/finalpage/2026-03-28/1225043199.PDF",
-    "https://www.san-huan.com.cn/"
+    "https://www.san-huan.com.cn/",
+    "https://www.san-huan.com.cn/About/Company"
    ],
    "confidence": "high",
    "id": "zhong-ke-san-huan",
@@ -50057,7 +50981,7 @@
     "gold",
     "public"
    ],
-   "founded": null,
+   "founded": 2007,
    "hq_city": "Hong Kong",
    "hq_country": "Hong Kong",
    "description": "Holds and runs the gold mines of Zijin Mining outside China, in South America, Central Asia, Africa and Oceania.",
@@ -50083,7 +51007,8 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/254900FINUJR4MZ8A417",
-    "https://companiesmarketcap.com/zijin-gold-international-company-limited/marketcap/"
+    "https://companiesmarketcap.com/zijin-gold-international-company-limited/marketcap/",
+    "https://www.zijingoldintl.com/about/about-us.htm"
    ],
    "confidence": "high",
    "id": "zijin-gold-international",

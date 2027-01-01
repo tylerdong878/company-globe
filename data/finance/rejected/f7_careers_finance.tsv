@@ -1,0 +1,90 @@
+name	reason
+Invesco	careers: no careers link in the HTML of the homepage
+L&G Asset Management	careers: no careers link in the HTML of the homepage
+Natixis Investment Managers	careers: no careers link in the HTML of the homepage or about page
+Affiliated Managers Group	careers: careers page https://www.amg.com/?page_id=2684 answered 404
+Industrial Bank of Korea	careers: no careers link in the HTML of the homepage or about page
+E Fund Management	careers: no careers link in the HTML of the homepage
+Santander Asset Management	careers: no careers link in the HTML of the homepage or about page
+Lord Abbett	careers: careers page redirects to itself (301 loop)
+Eastspring Investments	careers: no careers link in the HTML of the homepage or about page
+GQG Partners	careers: careers page loaded (200) but the domain then answered 403, so the whole domain is refused
+Thoma Bravo	careers: no careers link in the HTML of the homepage
+Pinnacle Investment Management	careers: about page links straight to https://ats.rippling.com/en-GB/pinnacle-investment-management/jobs (off-limits board, not loaded)
+Advent International	careers: no careers link in the HTML of the homepage or about page
+Hartford Funds	careers: homepage 'Careers' link leads to Wellington Management's careers page (redirect loop), not its own
+Cerberus Capital Management	careers: homepage links straight to https://cerberus.wd1.myworkdayjobs.com/CerberusCareers (off-limits board, not loaded)
+Oak Hill Advisors	careers: no careers link in the HTML of the homepage
+Andreessen Horowitz	careers: homepage 'Jobs' link is a board for its portfolio companies, not its own jobs
+GoldenTree Asset Management	careers: no careers link in the HTML of the homepage or about page
+Hellman & Friedman	careers: no careers link in the HTML of the homepage or about page
+Investcorp	careers: no careers link in the HTML of the homepage or about page
+Scotiabank	careers: no careers link in the HTML of the homepage or about page
+SEB	careers: no careers link on the homepage, only a recruitment privacy notice
+Sumitomo Mitsui Financial Group	careers: no careers link in the HTML of the homepage
+Agricultural Bank of China	careers: no careers link in the HTML of the homepage or about page
+Elliott Investment Management	careers: no careers link in the HTML of the homepage or about page
+Sumitomo Mitsui Trust Group	careers: no careers link on the homepage
+New Mountain Capital	careers: no careers link on the homepage
+Ameriprise Financial	careers: no careers link in the HTML of the homepage
+Leonard Green & Partners	careers: no careers link in the HTML of the homepage or about page
+General Catalyst	careers: no careers link in the HTML of the homepage
+TJC	careers: no careers link in the HTML of the homepage or about page
+Industrial Securities	careers: homepage gave no answer (robots.txt or page unreachable)
+L Catterton	careers: no careers link in the HTML of the homepage or about page
+Veritas Capital	careers: no careers link in the HTML of the homepage or about page
+360 ONE	careers: no careers link in the HTML of the homepage or about page
+Alinma Bank	careers: no careers link in the HTML of the homepage
+Arab National Bank	careers: homepage gave no answer (robots.txt or page unreachable)
+B3	careers: homepage answered BLOCKED
+Bank Albilad	careers: homepage gave no answer (robots.txt or page unreachable)
+Bank of America	careers: no careers link in the HTML of the homepage
+Bank of Beijing	careers: no careers link in the HTML of the homepage
+Bank of Communications	careers: no careers link in the HTML of the homepage
+Bankinter	careers: no careers link found on the homepage or sitemap
+Banque Saudi Fransi	careers: homepage gave no answer (robots.txt or page unreachable)
+BAWAG Group	careers: no careers link in the HTML of the homepage or about page
+BOC Hong Kong	careers: no careers link in the HTML of the homepage
+Bradesco	careers: no careers link in the HTML of the homepage
+China Merchants Bank	careers: no careers link in the HTML of the homepage
+Columbia Banking System	careers: careers page on columbiabank.com answered 403: domain refused
+Commerzbank	careers: homepage redirects off site or more than twice: https://kunden.commerzbank.de/lp/login
+Credicorp	careers: no careers link on the homepage
+CSC Financial	careers: no careers link in the HTML of the homepage
+Fifth Third Bancorp	careers: no careers link in the HTML of the homepage
+FirstRand	careers: careers page https://www.firstrand.co.za/careers/ barred: ROBOTS_DENY(200) (robots.txt disallows or host unreachable)
+Franklin Templeton	careers: no careers link in the HTML of the homepage
+Garanti BBVA	careers: no careers link in the HTML of the homepage
+Grupo Financiero Galicia	careers: no careers link in the HTML of the homepage
+Grupo Financiero Inbursa	careers: careers page https://bolsadetrabajogfi.inbursa.com/ barred: ROBOTS_DENY(0) (robots.txt disallows or host unreachable)
+Guotai Haitong Securities	careers: no careers link in the HTML of the homepage
+HDBank	careers: careers page https://career.hdbank.com.vn/ barred: ROBOTS_DENY(0) (robots.txt disallows or host unreachable)
+Huatai Securities	careers: no careers link in the HTML of the homepage
+ICICI Bank	careers: careers page https://www.icicicareers.com/CareerApplicant/Career/Home barred: ROBOTS_DENY(0) (robots.txt disallows or host unreachable)
+Japan Post Bank	careers: no careers link in the HTML of the homepage
+Jyske Bank	careers: homepage answered 403
+Lloyds Banking Group	careers: homepage links straight to https://lbg.wd3.myworkdayjobs.com/lbg_Careers (off-limits board, not loaded)
+Mega Financial Holding	careers: no careers link in the HTML of the homepage or about page
+Millennium bcp	careers: no careers link in the HTML of the homepage or about page
+National Bank of Greece	careers: no careers link in the HTML of the homepage
+Popular, Inc.	careers: careers page https://www.popular.com/sobre-popular/empleos/ answered 404
+Postal Savings Bank of China	careers: no careers link in the HTML of the homepage or about page
+RAKBANK	careers: careers page https://careers.rakbank.ae/en/login/ barred: ROBOTS_DENY(0) (robots.txt disallows or host unreachable)
+Shanghai Pudong Development Bank	careers: robots.txt bars the homepage
+United Bankshares	careers: no careers link in the HTML of the homepage or about page
+United Overseas Bank	careers: no careers link in the HTML of the homepage
+VPBank	careers: no careers link in the HTML of the homepage
+Westpac	careers: no careers link in the HTML of the homepage
+Yapı Kredi	careers: no careers link in the HTML of the homepage
+Yokohama Financial Group	careers: careers page redirects twice
+Strategic Value Partners	careers: no careers link in the HTML of the homepage
+TA Realty	careers: homepage links straight to https://ats.rippling.com/ta-realty-llc/jobs (off-limits board, not loaded)
+Diameter Capital Partners	careers: no careers link in the HTML of the homepage
+TCV	careers: no careers link in the HTML of the homepage
+Madison Realty Capital	careers: no careers link in the HTML of the homepage or about page
+Perceptive Advisors	careers: no careers link in the HTML of the homepage or about page
+Egerton Capital	careers: no careers link in the HTML of the homepage
+Whale Rock Capital Management	careers: careers page https://www.whalerockcapital.com/careers/ answered 404
+Saba Capital Management	careers: no careers link in the HTML of the homepage or about page
+Redwood Capital Management	careers: no careers link in the HTML of the homepage or about page
+Harvest Partners	careers: no careers link in the HTML of the homepage or about page

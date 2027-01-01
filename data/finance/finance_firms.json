@@ -174,7 +174,9 @@
    "funding_note": "Listed on LSE (ABDN)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "interactive investor"
+   ],
    "notable_models": [],
    "aum_usd_bn": 769.2,
    "aum_note": "GBP 578.9bn in assets under management and administration at 30 Sep 2026 (Aberdeen home page), converted at the ECB reference rates of that date",
@@ -226,7 +228,9 @@
    "funding_note": "Listed on Euronext Amsterdam (ABN)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Tikkie"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -413,7 +417,8 @@
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
     "https://www.abnamro.com/en/about-abn-amro/information/our-locations",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=175%20West%20Jackson%20Boulevard%2C%20Chicago%2C%20IL%2060604&benchmark=Public_AR_Current&format=json",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=250%20Park%20Avenue%2C%20New%20York%2C%20NY%2010177&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=250%20Park%20Avenue%2C%20New%20York%2C%20NY%2010177&benchmark=Public_AR_Current&format=json",
+    "https://www.abnamro.com/nl/home"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -543,7 +548,11 @@
    "funding_note": "Listed on ADX (ADIB)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "ADIB Mobile",
+    "Amwali",
+    "Ghina"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -574,7 +583,8 @@
     "https://api.gleif.org/api/v1/lei-records/549300FMPETKV5WPMW57",
     "https://www.adib.ae/en/corporate/commercial-banking",
     "https://en.wikipedia.org/wiki/Abu_Dhabi_Islamic_Bank",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2",
+    "https://www.adib.ae/"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -1061,7 +1071,7 @@
    "tags": [
     "real_estate"
    ],
-   "founded": null,
+   "founded": 1981,
    "hq_city": "Boston",
    "hq_country": "United States",
    "description": "Real estate investment manager running private equity, debt and listed property strategies in North America, Europe and Asia Pacific.",
@@ -1253,7 +1263,8 @@
    "sources": [
     "https://www.aew.com/",
     "https://www.aew.com/about/contact",
-    "https://api.gleif.org/api/v1/lei-records/3B5ZL2FZXBHXIJJQRR52"
+    "https://api.gleif.org/api/v1/lei-records/3B5ZL2FZXBHXIJJQRR52",
+    "https://www.aew.com/about/history"
    ],
    "confidence": "high",
    "aum_usd_bn": 82.4,
@@ -1570,7 +1581,12 @@
    "funding_note": "Listed on Borsa Istanbul (AKBNK)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Axess",
+    "Wings",
+    "Juzdan",
+    "Akbank Mobil"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -1588,7 +1604,8 @@
    "sources": [
     "https://search.gleif.org/#/record/789000CG96X4JAW7NP35",
     "https://en.wikipedia.org/wiki/Akbank",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3",
+    "https://www.akbank.com/"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -1674,7 +1691,9 @@
    "founders": [
     "Sanford C. Bernstein"
    ],
-   "products": [],
+   "products": [
+    "Bernstein Private Wealth"
+   ],
    "notable_models": [],
    "aum_usd_bn": 839.0,
    "aum_note": "USD 839bn at 31 Mar 2026, AllianceBernstein About us page",
@@ -1861,7 +1880,8 @@
     "https://www.alliancebernstein.com/corporate/en/home/locations.html",
     "https://www.alliancebernstein.com/corporate/en/contact-us.html",
     "https://en.wikipedia.org/wiki/AllianceBernstein",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress",
+    "https://www.alliancebernstein.com/"
    ],
    "confidence": "high",
    "id": "alliancebernstein",
@@ -2543,7 +2563,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (AMP)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "John Tappan",
+    "J.R. Ridgway"
+   ],
    "products": [],
    "notable_models": [],
    "aum_usd_bn": null,
@@ -2812,7 +2835,10 @@
    "funding_note": "Listed on Euronext Paris (AMUN)",
    "employees": 5400,
    "founders": [],
-   "products": [],
+   "products": [
+    "CPR AM",
+    "Amundi Technology"
+   ],
    "notable_models": [],
    "aum_usd_bn": 2928.5,
    "aum_note": "EUR 2,579bn at 30 Sep 2026 (Amundi Who we are page), converted at the ECB reference rate of that date",
@@ -3593,7 +3619,10 @@
     "Marc Rowan",
     "Tony Ressler"
    ],
-   "products": [],
+   "products": [
+    "Athene",
+    "MidCap Financial"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3783,7 +3812,8 @@
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=7700%20Mills%20Civic%20Parkway%2C%20West%20Des%20Moines%2C%20IA%2050266&benchmark=Public_AR_Current&format=json",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2121%20Rosecrans%20Avenue%2C%20El%20Segundo%2C%20CA%2090245&benchmark=Public_AR_Current&format=json",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=609%20Main%20Street%2C%20Houston%2C%20TX%2077002&benchmark=Public_AR_Current&format=json",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=701%20Brickell%20Ave%2C%20Miami%2C%20FL%2033131&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=701%20Brickell%20Ave%2C%20Miami%2C%20FL%2033131&benchmark=Public_AR_Current&format=json",
+    "https://www.apollo.com/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -3806,7 +3836,7 @@
     "corporate_banking",
     "public"
    ],
-   "founded": null,
+   "founded": 1979,
    "hq_city": "Riyadh",
    "hq_country": "Saudi Arabia",
    "description": "Saudi bank providing retail, corporate and treasury banking in Saudi Arabia.",
@@ -3832,7 +3862,8 @@
    ],
    "sources": [
     "https://search.gleif.org/#/record/213800CYWGYQVT1ZBQ57",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2",
+    "https://en.wikipedia.org/wiki/Arab_National_Bank"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -4086,7 +4117,9 @@
    "funding_note": null,
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "AssetMark Trust"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4136,7 +4169,8 @@
    ],
    "sources": [
     "https://www.assetmark.com/about",
-    "https://api.gleif.org/api/v1/lei-records/549300I37LWKSDSJ5585"
+    "https://api.gleif.org/api/v1/lei-records/549300I37LWKSDSJ5585",
+    "https://www.assetmark.com/"
    ],
    "confidence": "high",
    "aum_usd_bn": 180,
@@ -4160,7 +4194,7 @@
     "wealth_management",
     "public"
    ],
-   "founded": null,
+   "founded": 1902,
    "hq_city": "Richmond",
    "hq_country": "United States",
    "description": "Holding company for Atlantic Union Bank, a commercial bank serving consumers and businesses in Virginia, Maryland, North Carolina and Washington, DC.",
@@ -4187,7 +4221,8 @@
    "sources": [
     "https://investors.atlanticunionbank.com/",
     "https://www.atlanticunionbank.com/",
-    "https://companiesmarketcap.com/atlantic-union-bankshares/marketcap/"
+    "https://companiesmarketcap.com/atlantic-union-bankshares/marketcap/",
+    "https://www.atlanticunionbank.com/about/aub-history"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -4271,7 +4306,12 @@
    "funding_note": "Listed on NSE (AXISBANK) and BSE (532215)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Burgundy Private",
+    "open by Axis",
+    "Axis Mobile",
+    "Freecharge"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4289,7 +4329,8 @@
    "sources": [
     "https://www.axis.bank.in/contact-us",
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
-    "https://en.wikipedia.org/wiki/Axis_Bank"
+    "https://en.wikipedia.org/wiki/Axis_Bank",
+    "https://www.axis.bank.in/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -4771,7 +4812,9 @@
    "funding_note": "Listed on Borsa Italiana (BMPS)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Widiba"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4788,7 +4831,8 @@
    ],
    "sources": [
     "https://search.gleif.org/#/record/J4CP7MHCXR8DAQMKIL78",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
+    "https://www.gruppomps.it/gruppo/storia.html"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -4874,7 +4918,9 @@
    "funding_note": "Listed on Santiago Stock Exchange (BCI)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "MACHBANK"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4892,7 +4938,8 @@
    "sources": [
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/ (market cap USD 13.32bn, 2026-12)",
     "https://api.gleif.org/api/v1/lei-records/549300E9E5Y3PKW24142 (GLEIF LEI record, headquarters address: Avenida El Golf 125, Las Condes, Santiago)",
-    "https://en.wikipedia.org/wiki/Banco_de_Crédito_e_Inversiones (founded 1937)"
+    "https://en.wikipedia.org/wiki/Banco_de_Crédito_e_Inversiones (founded 1937)",
+    "https://www.bci.cl/personas"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -5130,7 +5177,11 @@
    "funding_note": "Listed on WSE (MIL)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Konto 360",
+    "Millenet",
+    "goodie"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -5996,7 +6047,12 @@
    "funding_note": "Listed on Philippine Stock Exchange (BPI)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "VYBE",
+    "BPI Wealth",
+    "BPI Trade",
+    "BanKo"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6014,7 +6070,9 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300UW4UH6XT2X8C50",
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3",
-    "https://en.wikipedia.org/wiki/Bank_of_the_Philippine_Islands"
+    "https://en.wikipedia.org/wiki/Bank_of_the_Philippine_Islands",
+    "https://www.bpi.com.ph/",
+    "https://www.bpi.com.ph/about-bpi/overview"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -6048,7 +6106,11 @@
    "funding_note": "Listed on Warsaw Stock Exchange (PEO)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "PeoPay",
+    "Konto Przekorzystne",
+    "Pekao24"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6066,7 +6128,8 @@
    "sources": [
     "https://search.gleif.org/#/record/5493000LKS7B3UTF7H35",
     "https://en.wikipedia.org/wiki/Bank_Pekao",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2",
+    "https://www.pekao.com.pl/"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -6099,7 +6162,10 @@
    "funding_note": "Listed on BME (BKT)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Cuenta Digital",
+    "Bankinter Investment"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6117,7 +6183,8 @@
    "sources": [
     "https://search.gleif.org/#/record/529900H11LEUBMTAMY36",
     "https://en.wikipedia.org/wiki/Bankinter",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2",
+    "https://www.bankinter.com/banca/inicio"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -6192,7 +6259,7 @@
     "corporate_banking",
     "public"
    ],
-   "founded": null,
+   "founded": 1977,
    "hq_city": "Riyadh",
    "hq_country": "Saudi Arabia",
    "description": "Saudi bank providing retail, corporate and investment banking in Saudi Arabia.",
@@ -6218,7 +6285,8 @@
    ],
    "sources": [
     "https://search.gleif.org/#/record/558600N07EDF4ATYR106",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2",
+    "https://en.wikipedia.org/wiki/Banque_Saudi_Fransi"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -6254,7 +6322,13 @@
    "funding_note": "Listed on LSE (BARC) and NYSE (BCS)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Barclays UK",
+    "Barclays UK Corporate Bank",
+    "Barclays Private Bank",
+    "Barclays Investment Bank",
+    "Barclays US Consumer Bank"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6443,7 +6517,8 @@
     "https://home.barclays/contact-us/africa-and-middle-east/",
     "https://en.wikipedia.org/wiki/Barclays",
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=1",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=745%20Seventh%20Avenue%2C%20New%20York%2C%20NY%2010019&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=745%20Seventh%20Avenue%2C%20New%20York%2C%20NY%2010019&benchmark=Public_AR_Current&format=json",
+    "https://home.barclays/"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -6696,7 +6771,11 @@
    "funding_note": "Listed on Vienna Stock Exchange (BG)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "easybank",
+    "bfl",
+    "easyleasing"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7954,7 +8033,7 @@
     "wealth_management",
     "public"
    ],
-   "founded": null,
+   "founded": 1910,
    "hq_city": "Tulsa",
    "hq_country": "United States",
    "description": "US financial services holding company offering commercial and consumer banking, wealth management and energy lending in the southern and western United States.",
@@ -7963,7 +8042,13 @@
    "funding_note": "Listed on Nasdaq (BOKF)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Bank of Oklahoma",
+    "Bank of Texas",
+    "Bank of Albuquerque",
+    "TransFund",
+    "Cavanal Hill"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7980,7 +8065,9 @@
    ],
    "sources": [
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/ (market cap USD 6.76bn, 2026-12)",
-    "https://api.gleif.org/api/v1/lei-records/GRI2NT5QHYW751NMR949 (GLEIF LEI record, headquarters address: 124 East Fourth Street, Tulsa, OK 74103)"
+    "https://api.gleif.org/api/v1/lei-records/GRI2NT5QHYW751NMR949 (GLEIF LEI record, headquarters address: 124 East Fourth Street, Tulsa, OK 74103)",
+    "https://en.wikipedia.org/wiki/BOK_Financial_Corporation",
+    "https://jobs.bokf.com/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -8084,7 +8171,7 @@
    "tags": [
     "long_short_equity"
    ],
-   "founded": null,
+   "founded": 1995,
    "hq_city": "Boston",
    "hq_country": "United States",
    "description": "Value equity manager running US, global and long/short equity strategies for institutions and fund investors, including the WPG Partners small-cap team.",
@@ -8154,7 +8241,8 @@
    ],
    "sources": [
     "https://www.boston-partners.com/about-us/",
-    "https://www.bostonpartners.com/contact/"
+    "https://www.bostonpartners.com/contact/",
+    "https://www.bostonpartners.com/about-us/"
    ],
    "confidence": "high",
    "aum_usd_bn": 149.3,
@@ -8793,8 +8881,15 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on JSE (CPI)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Jannie Mouton",
+    "Michiel Le Roux",
+    "Riaan Stassen"
+   ],
+   "products": [
+    "Capitec Connect",
+    "Capitec Pay"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8812,7 +8907,8 @@
    "sources": [
     "https://search.gleif.org/#/record/37890032C55A8C635825",
     "https://en.wikipedia.org/wiki/Capitec_Bank",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2",
+    "https://www.capitecbank.co.za/"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -8840,7 +8936,7 @@
     "index_provider",
     "public"
    ],
-   "founded": null,
+   "founded": 1973,
    "hq_city": "Chicago",
    "hq_country": "United States",
    "description": "Exchange operator running options, equities, futures and FX markets in North America, Europe and Asia-Pacific, with clearing, market data and index services including the VIX.",
@@ -8869,7 +8965,8 @@
    "sources": [
     "https://ir.cboe.com/resources/investor-contacts/default.aspx",
     "https://www.cboe.com/",
-    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=2"
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=2",
+    "https://en.wikipedia.org/wiki/Chicago_Board_Options_Exchange"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -8950,7 +9047,10 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Jeffrey Aronson",
+    "Mark Gallogly"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -9003,7 +9103,8 @@
     "https://www.centerbridge.com/",
     "https://www.centerbridge.com/contact",
     "https://www.centerbridge.com/our-firm",
-    "https://api.gleif.org/api/v1/lei-records/549300ZL7JBNXD8MIL95"
+    "https://api.gleif.org/api/v1/lei-records/549300ZL7JBNXD8MIL95",
+    "https://en.wikipedia.org/wiki/Centerbridge_Partners"
    ],
    "confidence": "high",
    "aum_usd_bn": 52,
@@ -9084,8 +9185,13 @@
    "funding_usd_bn": null,
    "funding_note": "Private partnership",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Steve Feinberg",
+    "William L. Richter"
+   ],
+   "products": [
+    "Cerberus Business Finance"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9271,7 +9377,8 @@
     "https://www.cerberus.com/our-firm/locations/",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2000%20K%20St%20NW%2C%20Washington%2C%20DC%2020006&benchmark=Public_AR_Current&format=json",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=580%20California%20Street%2C%20San%20Francisco%2C%20CA%2094104&benchmark=Public_AR_Current&format=json",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2850%20Tigertail%20Ave%2C%20Miami%2C%20FL%2033133&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2850%20Tigertail%20Ave%2C%20Miami%2C%20FL%2033133&benchmark=Public_AR_Current&format=json",
+    "https://en.wikipedia.org/wiki/Cerberus_Capital_Management"
    ],
    "confidence": "medium",
    "aum_usd_bn": 70,
@@ -9674,7 +9781,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Shanghai Stock Exchange (600016) and HKEX (1988)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Jing Shuping"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -9776,7 +9885,13 @@
    "funding_note": null,
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "CI Global Asset Management",
+    "CI Assante Wealth Management",
+    "CI Direct Investing",
+    "CI Investment Services",
+    "CI Private Wealth"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11224,7 +11339,11 @@
    "funding_note": "Listed on NYSE (BAP) and Lima Stock Exchange",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Yape",
+    "Tenpo",
+    "Culqi"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11242,7 +11361,8 @@
    "sources": [
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/ (market cap USD 27.28bn, 2026-12)",
     "https://api.gleif.org/api/v1/lei-records/529900UYAEYQCQ2BKB17 (GLEIF LEI record, headquarters address: Calle Centenario 156, La Molina, Lima 15026)",
-    "https://grupocredicorp.com/ (operations in Peru, Chile, Colombia, Panama, Bolivia and Miami)"
+    "https://grupocredicorp.com/ (operations in Peru, Chile, Colombia, Panama, Bolivia and Miami)",
+    "https://grupocredicorp.com/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -11707,7 +11827,11 @@
    "funding_note": "Listed on NYSE (CFR)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Frost Brokerage",
+    "Frost Insurance",
+    "Frost App"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11724,7 +11848,8 @@
    ],
    "sources": [
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/ (market cap USD 7.86bn, 2026-12)",
-    "https://api.gleif.org/api/v1/lei-records/529900V2E9G9AY665O34 (GLEIF LEI record, headquarters address: 100 West Houston Street, San Antonio, TX 78205)"
+    "https://api.gleif.org/api/v1/lei-records/529900V2E9G9AY665O34 (GLEIF LEI record, headquarters address: 100 West Houston Street, San Antonio, TX 78205)",
+    "https://www.frostbank.com/"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -11977,7 +12102,11 @@
    "funding_note": "Listed on Nasdaq Copenhagen (DANSKE)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "District",
+    "Realkredit Danmark",
+    "Danica"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -12073,7 +12202,8 @@
     "https://danskebank.com/about-us",
     "https://danskebank.com/about-us/our-history",
     "https://en.wikipedia.org/wiki/Danske_Bank",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
+    "https://danskebank.com/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -12108,7 +12238,12 @@
    "funding_note": "Listed on SGX (D05)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "digibank",
+    "POSB",
+    "DBS Treasures",
+    "DBS Vickers"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -12294,7 +12429,8 @@
     "https://en.wikipedia.org/wiki/DBS_Bank",
     "https://www.dbs.com/about-us/our-global-offices/default.page",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=777%20Third%20Ave%2C%20New%20York%2C%20NY%2010017&benchmark=Public_AR_Current&format=json",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=300%20South%20Grand%20Ave%2C%20Los%20Angeles%2C%20CA%2090071&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=300%20South%20Grand%20Ave%2C%20Los%20Angeles%2C%20CA%2090071&benchmark=Public_AR_Current&format=json",
+    "https://www.dbs.com/default.page"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -12381,8 +12517,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on FWB (DBK)",
    "employees": 95980,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Ludwig Bamberger",
+    "Adelbert Delbrück"
+   ],
+   "products": [
+    "Postbank",
+    "norisbank",
+    "BHW",
+    "DWS"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -12892,7 +13036,9 @@
     "https://country.db.com/netherlands/contact/directions",
     "https://country.db.com/switzerland/?language_id=1",
     "https://investor-relations.db.com/files/documents/other-presentations-and-events/2025/Annual-Report-2025.pdf",
-    "https://country.db.com/switzerland/company/contacts"
+    "https://country.db.com/switzerland/company/contacts",
+    "https://www.db.com/who-we-are/",
+    "https://www.db.com/what-we-do/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -13516,7 +13662,10 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Van Duyn Dodge",
+    "E. Morris Cox"
+   ],
    "products": [
     "Dodge & Cox Stock Fund",
     "Dodge & Cox Income Fund"
@@ -13573,7 +13722,8 @@
     "https://www.dodgeandcox.com/content/dam/dc/us/en/pdf/fact-sheets/Dodge_Cox_Firm_Fact_Sheet.pdf",
     "https://api.gleif.org/api/v1/lei-records/549300SV2HIB7EJR0U84",
     "https://api.gleif.org/api/v1/lei-records/254900C9WPBIYLK9A079",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=555%20California%20Street%2C%2040th%20Floor%2C%20San%20Francisco%2C%20CA%2094104&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=555%20California%20Street%2C%2040th%20Floor%2C%20San%20Francisco%2C%20CA%2094104&benchmark=Public_AR_Current&format=json",
+    "https://en.wikipedia.org/wiki/Dodge_%26_Cox"
    ],
    "confidence": "high",
    "aum_usd_bn": 467,
@@ -13854,7 +14004,7 @@
     "wealth_management",
     "public"
    ],
-   "founded": null,
+   "founded": 1973,
    "hq_city": "Pasadena",
    "hq_country": "United States",
    "description": "US bank holding company of East West Bank, providing commercial and personal banking with a focus on cross-border business between the US and Greater China.",
@@ -13863,7 +14013,10 @@
    "funding_note": "Listed on Nasdaq (EWBC)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Velo",
+    "businessBridge"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -13880,7 +14033,9 @@
    ],
    "sources": [
     "https://companiesmarketcap.com/east-west-bancorp/marketcap/ (market cap USD 15.37bn, 2026-12)",
-    "https://api.gleif.org/api/v1/lei-records/254900O4X656YXFOYB11 (GLEIF LEI record, headquarters address: 135 N. Los Robles Avenue, Pasadena, CA 91101)"
+    "https://api.gleif.org/api/v1/lei-records/254900O4X656YXFOYB11 (GLEIF LEI record, headquarters address: 135 N. Los Robles Avenue, Pasadena, CA 91101)",
+    "https://en.wikipedia.org/wiki/East_West_Bank",
+    "https://www.eastwestbank.com/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -13953,7 +14108,7 @@
     "mutual_funds",
     "private_credit"
    ],
-   "founded": null,
+   "founded": 1953,
    "hq_city": "Geneva",
    "hq_country": "Switzerland",
    "description": "Family-owned private banking and asset management group serving private clients, families and institutions.",
@@ -13961,7 +14116,9 @@
    "funding_usd_bn": null,
    "funding_note": "Private company (family-owned)",
    "employees": 2800,
-   "founders": [],
+   "founders": [
+    "Edmond de Rothschild"
+   ],
    "products": [],
    "notable_models": [],
    "aum_usd_bn": null,
@@ -14162,7 +14319,8 @@
     "https://www.edmond-de-rothschild.com/en/at-the-heart-of-the-world/country?country=monaco",
     "https://www.edmond-de-rothschild.com/en/at-the-heart-of-the-world/country?country=portugal",
     "https://www.edmond-de-rothschild.com/en/at-the-heart-of-the-world/country?country=united%20arab%20emirates",
-    "https://en.wikipedia.org/wiki/Monaco"
+    "https://en.wikipedia.org/wiki/Monaco",
+    "https://en.wikipedia.org/wiki/Edmond_de_Rothschild_Group"
    ],
    "confidence": "medium",
    "id": "edmond-de-rothschild",
@@ -14522,7 +14680,10 @@
    "funding_note": "Listed on Wiener Börse (EBS)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "George",
+    "Erste Group Research"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -14540,7 +14701,9 @@
    "sources": [
     "https://search.gleif.org/#/record/PQOH26KWDF7CG10L6792",
     "https://en.wikipedia.org/wiki/Erste_Group",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
+    "https://www.erstegroup.com/en/career",
+    "https://www.erstegroup.com/en/home"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -15215,7 +15378,10 @@
    "funding_note": "Listed on NYSE (FNB)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "eStore",
+    "FNB Direct"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -15232,7 +15398,8 @@
    ],
    "sources": [
     "https://companiesmarketcap.com/fnb-corp/marketcap/ (market cap USD 5.19bn, 2026-12)",
-    "https://api.gleif.org/api/v1/lei-records/PCYSKIGYNYFDTBLVZU83 (GLEIF LEI record, headquarters address: 626 Washington Place, Pittsburgh, PA 15219)"
+    "https://api.gleif.org/api/v1/lei-records/PCYSKIGYNYFDTBLVZU83 (GLEIF LEI record, headquarters address: 626 Washington Place, Pittsburgh, PA 15219)",
+    "https://www.fnb-online.com/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -15561,7 +15728,7 @@
    "tags": [
     "public"
    ],
-   "founded": null,
+   "founded": 2003,
    "hq_city": "Montreal",
    "hq_country": "Canada",
    "description": "Canadian asset manager offering public-market and private-market strategies to institutional, private-wealth and retail investors.",
@@ -15569,7 +15736,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on TSX (FSZ)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Jean-Guy Desjardins"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -15724,7 +15893,8 @@
     "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=477%20Madison%20Avenue%2C%20Suite%20720%2C%20New%20York%2C%20NY%2010022&benchmark=Public_AR_Current&format=json",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=200%20State%20Street%2C%20Suite%20405%2C%20Boston%2C%20MA%2002109&benchmark=Public_AR_Current&format=json",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10050%20Innovation%20Drive%2C%20Suite%20120%2C%20Dayton%2C%20OH%2045342&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10050%20Innovation%20Drive%2C%20Suite%20120%2C%20Dayton%2C%20OH%2045342&benchmark=Public_AR_Current&format=json",
+    "https://en.wikipedia.org/wiki/Fiera_Capital"
    ],
    "confidence": "medium",
    "aum_usd_bn": 106.7,
@@ -15810,7 +15980,12 @@
    "funding_note": "Listed on ADX (FAB)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "FABeAccess",
+    "FAB Mobile",
+    "FAB Islamic",
+    "FAB Rewards"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -15935,7 +16110,8 @@
     "https://www.bankfab.com/en-hk/contact-us",
     "https://www.bankfab.com/en-bh/contact-us",
     "https://www.bankfab.com/en-sa/contact-us",
-    "https://en.wikipedia.org/wiki/Khobar"
+    "https://en.wikipedia.org/wiki/Khobar",
+    "https://www.bankfab.com/en-ae/personal"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -15970,7 +16146,11 @@
    "funding_note": "Listed on Nasdaq (FCNCA)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Silicon Valley Bank",
+    "First Citizens Wealth",
+    "First Citizens Rewards"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -15988,7 +16168,9 @@
    "sources": [
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/ (market cap USD 21.74bn, 2026-12)",
     "https://api.gleif.org/api/v1/lei-records/549300N3Z00ZHE2XC526 (GLEIF LEI record, headquarters address: 4300 Six Forks Road, Raleigh, NC 27609)",
-    "https://en.wikipedia.org/wiki/First_Citizens_BancShares (founded 1898)"
+    "https://en.wikipedia.org/wiki/First_Citizens_BancShares (founded 1898)",
+    "https://www.firstcitizens.com/about-us",
+    "https://www.firstcitizens.com/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -16320,7 +16502,10 @@
    "funding_note": null,
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "FS KKR",
+    "FS Specialty Lending"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -16515,7 +16700,10 @@
    "funding_note": "Listed on Borsa Istanbul (GARAN)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "BonusFlaş",
+    "Garanti BBVA Mobil"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -16534,7 +16722,8 @@
     "https://api.gleif.org/api/v1/lei-records/789000KLRNUNKUCKO273",
     "https://www.garantibbva.com.tr/",
     "https://en.wikipedia.org/wiki/Garanti_BBVA",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2",
+    "https://www.garantibbva.com.tr/hakkimizda"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -16707,7 +16896,10 @@
    "founders": [
     "Charles F. Feeney"
    ],
-   "products": [],
+   "products": [
+    "BeyondNetZero",
+    "Actis"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -16904,7 +17096,7 @@
     "venture",
     "growth_equity"
    ],
-   "founded": null,
+   "founded": 2000,
    "hq_city": "Cambridge",
    "hq_country": "United States",
    "description": "Venture capital firm that invests in and incubates technology companies.",
@@ -16912,7 +17104,10 @@
    "funding_usd_bn": null,
    "funding_note": "Private partnership",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Joel Cutler",
+    "David Fialkow"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -17025,7 +17220,8 @@
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=148%20Lafayette%20Street%2C%20New%20York%2C%20NY%2010013&benchmark=Public_AR_Current&format=json",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=800%20Connecticut%20Ave%20NW%2C%20Washington%2C%20DC%2020006&benchmark=Public_AR_Current&format=json",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=172%20Center%20Street%2C%20Jackson%2C%20WY%2083001&benchmark=Public_AR_Current&format=json",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=500%20108th%20Ave%20NE%2C%20Bellevue%2C%20WA%2098004&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=500%20108th%20Ave%20NE%2C%20Bellevue%2C%20WA%2098004&benchmark=Public_AR_Current&format=json",
+    "https://en.wikipedia.org/wiki/General_Catalyst"
    ],
    "confidence": "medium",
    "aum_usd_bn": 43,
@@ -17207,7 +17403,9 @@
    "funding_usd_bn": null,
    "funding_note": "Private, employee-owned",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Steven Tananbaum"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -17347,7 +17545,8 @@
    "sources": [
     "https://www.goldentree.com/",
     "https://www.goldentree.com/contact-us",
-    "https://api.gleif.org/api/v1/lei-records/PUBZ8X9O2VZN0WHEH824"
+    "https://api.gleif.org/api/v1/lei-records/PUBZ8X9O2VZN0WHEH824",
+    "https://www.goldentree.com/about-us"
    ],
    "confidence": "high",
    "aum_usd_bn": 75,
@@ -17657,7 +17856,13 @@
    "funding_note": "Listed on BYMA and Nasdaq (GGAL)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Banco Galicia",
+    "Naranja X",
+    "Galicia Seguros",
+    "Inviu",
+    "Nera"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -17674,7 +17879,8 @@
    ],
    "sources": [
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/ (market cap USD 5.23bn, 2026-12)",
-    "https://api.gleif.org/api/v1/lei-records/5299008H3AXIXV5G3C23 (GLEIF LEI record, headquarters address: Tte. Gral. Perón 430, 25th Floor, Buenos Aires C1038AAJ)"
+    "https://api.gleif.org/api/v1/lei-records/5299008H3AXIXV5G3C23 (GLEIF LEI record, headquarters address: Tte. Gral. Perón 430, 25th Floor, Buenos Aires C1038AAJ)",
+    "https://www.gfgsa.com/es/quienes-somos"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -17751,7 +17957,7 @@
     "mutual_funds",
     "m_and_a"
    ],
-   "founded": null,
+   "founded": 1999,
    "hq_city": "Chicago",
    "hq_country": "United States",
    "description": "Investment and advisory firm combining asset management (Guggenheim Investments) with investment banking, sales and trading (Guggenheim Securities).",
@@ -17759,7 +17965,13 @@
    "funding_usd_bn": null,
    "funding_note": "Private",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Mark Walter",
+    "Tom Irvin",
+    "J. Todd Morley",
+    "Dominic Curcio",
+    "Peter Lawson-Johnston II"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -17933,7 +18145,8 @@
     "https://www.guggenheimpartners.com/contact",
     "https://www.guggenheimpartners.com/firm",
     "https://www.guggenheiminvestments.com/",
-    "https://api.gleif.org/api/v1/lei-records/549300GOPVLTY8C8IN16"
+    "https://api.gleif.org/api/v1/lei-records/549300GOPVLTY8C8IN16",
+    "https://en.wikipedia.org/wiki/Guggenheim_Partners"
    ],
    "confidence": "high",
    "aum_usd_bn": 237.6,
@@ -18405,7 +18618,7 @@
     "private_credit",
     "infrastructure"
    ],
-   "founded": null,
+   "founded": 1982,
    "hq_city": "Boston",
    "hq_country": "United States",
    "description": "Private markets investment firm investing in primary funds, secondaries and direct co-investments across private equity, private credit, real assets and infrastructure.",
@@ -18586,7 +18799,8 @@
    "sources": [
     "https://www.harbourvest.com/",
     "https://www.harbourvest.com/us/en/about-harbourvest/our-locations/",
-    "https://api.gleif.org/api/v1/lei-records/549300BMEV72ZM4F7W62"
+    "https://api.gleif.org/api/v1/lei-records/549300BMEV72ZM4F7W62",
+    "https://en.wikipedia.org/wiki/HarbourVest_Partners"
    ],
    "confidence": "high",
    "aum_usd_bn": 167.9,
@@ -18928,7 +19142,7 @@
     "buyout",
     "private_credit"
    ],
-   "founded": null,
+   "founded": 1981,
    "hq_city": "New York",
    "hq_country": "United States",
    "description": "US private equity firm that invests in mid-sized businesses through buyout, structured capital and credit funds.",
@@ -18936,7 +19150,10 @@
    "funding_usd_bn": null,
    "funding_note": "Private partnership",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Harvey Mallement",
+    "Harvey Wertheim"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -18955,7 +19172,9 @@
    "sources": [
     "https://www.harvestpartners.com/",
     "https://harvestpartners.com/connect/ (headquarters)",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=280%20Park%20Avenue%2C%20New%20York%2C%20NY%2010017&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=280%20Park%20Avenue%2C%20New%20York%2C%20NY%2010017&benchmark=Public_AR_Current&format=json",
+    "https://harvestpartners.com/about/",
+    "https://en.wikipedia.org/wiki/Harvest_Partners"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -19232,7 +19451,13 @@
    "funding_note": "Listed on NSE (HDFCBANK), BSE (500180) and NYSE (HDB)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "PayZapp",
+    "SmartBuy",
+    "SmartHub",
+    "MoneyBack",
+    "Regalia Gold"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -19251,7 +19476,8 @@
     "https://api.gleif.org/api/v1/lei-records/335800ZQ6I4E2JXENC50",
     "https://www.hdfc.bank.in/about-us",
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
-    "https://en.wikipedia.org/wiki/HDFC_Bank"
+    "https://en.wikipedia.org/wiki/HDFC_Bank",
+    "https://www.hdfc.bank.in/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -19471,8 +19697,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Bursa Malaysia (5819)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Lam Tee Chew",
+    "Lam Song Khee"
+   ],
+   "products": [
+    "HLB Connect",
+    "HLB ConnectFirst",
+    "HLB Pocket Connect",
+    "3-in-1 Junior"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -19490,7 +19724,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300BUPYUQGB5BFX94",
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2",
-    "https://en.wikipedia.org/wiki/Hong_Leong_Bank"
+    "https://en.wikipedia.org/wiki/Hong_Leong_Bank",
+    "https://www.hlb.com.my/en/personal-banking/home.html"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -19527,7 +19762,9 @@
    "founders": [
     "Thomas Sutherland"
    ],
-   "products": [],
+   "products": [
+    "HSBC Private Bank"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -20065,7 +20302,8 @@
     "https://en.wikipedia.org/wiki/HSBC",
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
     "https://www.hsbc.com/contact-us",
-    "https://www.hsbc.com/-/files/hsbc/investors/hsbc-results/2025/annual/pdfs/hsbc-holdings-plc/260225-annual-report-and-accounts-2025.pdf"
+    "https://www.hsbc.com/-/files/hsbc/investors/hsbc-results/2025/annual/pdfs/hsbc-holdings-plc/260225-annual-report-and-accounts-2025.pdf",
+    "https://www.hsbc.com/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -20566,9 +20804,15 @@
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on NSE (IDFCFIRSTB) and BSE (539437)",
-   "employees": null,
+   "employees": 45401,
    "founders": [],
-   "products": [],
+   "products": [
+    "FIRST WOW",
+    "FIRST Millennia",
+    "FIRST Private",
+    "FIRST SWYP",
+    "Mayura"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -20587,7 +20831,8 @@
     "https://api.gleif.org/api/v1/lei-records/335800SBNAPYVT1D2K13",
     "https://www.idfcfirst.bank.in/",
     "https://en.wikipedia.org/wiki/IDFC_First_Bank",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3",
+    "https://careers.idfcfirst.bank.in/in/en/home?utm_source=website&utm_medium=L1TheBankCareers&utm_campaign=Careers"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -20781,7 +21026,7 @@
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on LSE (IGG)",
-   "employees": null,
+   "employees": 2416,
    "founders": [],
    "products": [
     "IG.com",
@@ -20973,7 +21218,8 @@
     "https://www.iggroup.com/contact-page (offices; 88 Wood Street marked headquarters)",
     "https://www.iggroup.com/about-us",
     "https://companiesmarketcap.com/ig-group/marketcap/ (USD 6.02bn at end 2025)",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1300%20W.%20Fulton%20Market%2C%20Chicago%2C%20IL%2060607&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1300%20W.%20Fulton%20Market%2C%20Chicago%2C%20IL%2060607&benchmark=Public_AR_Current&format=json",
+    "https://www.iggroup.com/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -21383,7 +21629,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the New York Stock Exchange (ICE)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Jeffrey Sprecher"
+   ],
    "products": [
     "NYSE",
     "ICE Futures Europe",
@@ -21573,7 +21821,8 @@
     "https://www.ice.com/about/offices",
     "https://ir.theice.com/governance/executive-management-team/default.aspx",
     "https://www.ice.com/about/exchanges-clearing",
-    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/"
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/",
+    "https://en.wikipedia.org/wiki/Intercontinental_Exchange"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -22270,7 +22519,12 @@
    "founders": [
     "Mustafa Kemal Atatürk"
    ],
-   "products": [],
+   "products": [
+    "Maximum",
+    "Maximiles",
+    "İşCep",
+    "Privia"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -22288,7 +22542,8 @@
    "sources": [
     "https://search.gleif.org/#/record/789000FIRX9MDN0KTM91",
     "https://en.wikipedia.org/wiki/T%C3%BCrkiye_%C4%B0%C5%9F_Bankas%C4%B1",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3",
+    "https://www.isbank.com.tr/"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -22491,7 +22746,7 @@
     "prime_brokerage",
     "public"
    ],
-   "founded": null,
+   "founded": 1962,
    "hq_city": "New York",
    "hq_country": "United States",
    "description": "Investment banking and capital markets firm offering M&A and restructuring advice, equity and debt underwriting, research, sales and trading, and prime brokerage.",
@@ -22499,7 +22754,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (JEF)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Boyd Jefferies"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -22684,7 +22941,8 @@
     "https://www.jefferies.com/global-locations/",
     "https://www.jefferies.com/about/",
     "https://en.wikipedia.org/wiki/Jefferies_Financial_Group",
-    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=4"
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=4",
+    "https://en.wikipedia.org/wiki/Jefferies_Group"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -22869,7 +23127,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the London Stock Exchange (JUP)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "John Duffield"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -22890,7 +23150,8 @@
     "https://www.jupiteram.com/global/en/corporate/about-jupiter/",
     "https://www.jupiteram.com/global/en/corporate/contact/",
     "https://www.federalreserve.gov/releases/h10/hist/dat00_uk.htm",
-    "https://companiesmarketcap.com/jupiter-fund-management/marketcap/"
+    "https://companiesmarketcap.com/jupiter-fund-management/marketcap/",
+    "https://en.wikipedia.org/wiki/Jupiter_Fund_Management"
    ],
    "confidence": "high",
    "aum_usd_bn": 100.7,
@@ -22972,7 +23233,10 @@
    "funding_note": "Listed on Korea Exchange (105560) and NYSE (KB)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "KB Pay",
+    "Liiv"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -22990,7 +23254,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/529900TKE4MXG3Q6GW86",
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
-    "https://en.wikipedia.org/wiki/KB_Financial_Group"
+    "https://en.wikipedia.org/wiki/KB_Financial_Group",
+    "https://www.kbfg.com/kor/about/group/history/jump.htm"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -23024,7 +23289,10 @@
    "funding_note": "Listed on Euronext Brussels (KBC)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "ČSOB",
+    "UBB"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -23042,7 +23310,8 @@
    "sources": [
     "https://www.kbc.com/en/about-us/contacts-and-head-office.html",
     "https://search.gleif.org/#/record/213800X3Q9LSAKRUWY91",
-    "https://companiesmarketcap.com/belgium/largest-companies-in-belgium-by-market-cap/"
+    "https://companiesmarketcap.com/belgium/largest-companies-in-belgium-by-market-cap/",
+    "https://www.kbc.com/en/about-us/our-history/brief-history-of-the-kbc-group.html?zone=topnav"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -23253,7 +23522,10 @@
    "funding_usd_bn": null,
    "funding_note": "Private, partner-owned",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Brian J. Higgins",
+    "Francis Biondi Jr."
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -23339,7 +23611,8 @@
     "https://www.kingstreet.com/",
     "https://www.kingstreet.com/Contact",
     "https://www.kingstreet.com/About",
-    "https://api.gleif.org/api/v1/lei-records/549300WNZDVOEJ4VSJ62"
+    "https://api.gleif.org/api/v1/lei-records/549300WNZDVOEJ4VSJ62",
+    "https://en.wikipedia.org/wiki/King_Street_Capital_Management"
    ],
    "confidence": "high",
    "aum_usd_bn": 30,
@@ -23588,7 +23861,7 @@
     "corporate_banking",
     "public"
    ],
-   "founded": null,
+   "founded": 1990,
    "hq_city": "Prague",
    "hq_country": "Czech Republic",
    "description": "Czech bank providing retail, corporate and investment banking in the Czech Republic and Slovakia; majority-owned by Société Générale.",
@@ -23597,7 +23870,9 @@
    "funding_note": "Listed on Prague Stock Exchange (KOMB)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "KB+"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -23614,7 +23889,9 @@
    ],
    "sources": [
     "https://search.gleif.org/#/record/IYKCAVNFR8QGF00HV840",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3",
+    "https://www.kb.cz/cs/obcane",
+    "https://en.wikipedia.org/wiki/Komer%C4%8Dn%C3%AD_banka"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -23649,7 +23926,10 @@
    "founders": [
     "Uday Kotak"
    ],
-   "products": [],
+   "products": [
+    "Kotak811",
+    "Privy League"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -23668,7 +23948,8 @@
     "https://www.kotak.bank.in/en/customer-service/contact-us.html",
     "https://www.kotak.bank.in/en/about-us.html",
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
-    "https://en.wikipedia.org/wiki/Kotak_Mahindra_Bank"
+    "https://en.wikipedia.org/wiki/Kotak_Mahindra_Bank",
+    "https://www.kotak.bank.in/en/home.html"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -23700,7 +23981,9 @@
    "funding_note": "Listed on Stock Exchange of Thailand (BAY)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "krungsri app"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -23718,7 +24001,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300I1B1U1HB4HRH77",
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3",
-    "https://en.wikipedia.org/wiki/Bank_of_Ayudhya"
+    "https://en.wikipedia.org/wiki/Bank_of_Ayudhya",
+    "https://www.krungsri.com/th/personal"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -23751,7 +24035,9 @@
    "funding_note": "Listed on Boursa Kuwait (KFH)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "KFHOnline"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -23769,7 +24055,8 @@
    "sources": [
     "https://search.gleif.org/#/record/2549007KX0N057S9BC98",
     "https://en.wikipedia.org/wiki/Kuwait_Finance_House",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
+    "https://www.kfh.com/"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -23801,7 +24088,11 @@
    "funding_usd_bn": null,
    "funding_note": "Private partnership",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "J. Michael Chu",
+    "Frank Vest",
+    "William E. Simon"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -23855,7 +24146,8 @@
     "https://2025-year-in-review.lcatterton.com/",
     "https://www.lcatterton.com/Aboutus.html",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=599%20West%20Putnam%20Avenue%2C%20Greenwich%2C%20CT%2006830&benchmark=Public_AR_Current&format=json",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=610%205th%20Avenue%2C%20New%20York%2C%20NY%2010020&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=610%205th%20Avenue%2C%20New%20York%2C%20NY%2010020&benchmark=Public_AR_Current&format=json",
+    "https://en.wikipedia.org/wiki/L_Catterton"
    ],
    "confidence": "medium",
    "aum_usd_bn": 40,
@@ -23993,7 +24285,9 @@
    "funding_usd_bn": null,
    "funding_note": "Private partnership",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Leonard I. Green"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -24012,7 +24306,8 @@
    "sources": [
     "https://www.leonardgreen.com/",
     "https://www.leonardgreen.com/about-lgp/",
-    "https://www.leonardgreen.com/contact/"
+    "https://www.leonardgreen.com/contact/",
+    "https://en.wikipedia.org/wiki/Leonard_Green_%26_Partners"
    ],
    "confidence": "high",
    "aum_usd_bn": 85,
@@ -24095,7 +24390,7 @@
    "parent": "Natixis Investment Managers",
    "funding_usd_bn": null,
    "funding_note": null,
-   "employees": null,
+   "employees": 842,
    "founders": [],
    "products": [],
    "notable_models": [],
@@ -24799,7 +25094,12 @@
    "funding_note": "Listed on ASX (MQG)",
    "employees": 19735,
    "founders": [],
-   "products": [],
+   "products": [
+    "Macquarie Asset Management",
+    "Banking and Financial Services",
+    "Commodities and Global Markets",
+    "Macquarie Capital"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -25082,7 +25382,8 @@
     "https://www.macquarie.com/au/en/about/contact/locations.html",
     "https://www.macquarie.com/assets/macq/investor/reports/2025/report-assets/sections/macquarie-group-fy25-about-macquarie.pdf",
     "https://www.macquarie.com/us/en/about/company.html",
-    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/"
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/",
+    "https://www.macquarie.com/us/en.html"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -25113,7 +25414,10 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Josh Zegen",
+    "and others"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -25175,7 +25479,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq (MKTX)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Rick McVey"
+   ],
    "products": [
     "Open Trading",
     "Axess All",
@@ -25332,7 +25638,8 @@
    "sources": [
     "https://www.marketaxess.com/careers/locations",
     "https://www.marketaxess.com/about-us",
-    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=4"
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=4",
+    "https://www.marketaxess.com/timeline_milestone"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -25544,7 +25851,12 @@
    "funding_note": "Listed on Euronext Milan (MB)",
    "employees": 5443,
    "founders": [],
-   "products": [],
+   "products": [
+    "Mediobanca Premier",
+    "Compass",
+    "Mediobanca Private Banking",
+    "CMB Monaco"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -25642,7 +25954,8 @@
     "https://www.mediobanca.com/en/our-group/our-structure/our-offices-and-subsidiaries.html",
     "https://companiesmarketcap.com/italy/largest-companies-in-italy-by-market-cap/?page=1",
     "https://api.gleif.org/api/v1/lei-records/PSNL19R2RXX5U3QWHI44",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1450%20Broadway%2C%20New%20York%2C%20NY%2010018&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1450%20Broadway%2C%20New%20York%2C%20NY%2010018&benchmark=Public_AR_Current&format=json",
+    "https://www.mediobanca.com/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -25942,7 +26255,12 @@
    "funding_note": "Listed on Euronext Lisbon (BCP)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "App Millennium",
+    "M Contabilidade",
+    "M Empresas",
+    "ActivoBank"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -25961,7 +26279,8 @@
     "https://api.gleif.org/api/v1/lei-records/JU1U6S0DG9YLT7N8ZV32",
     "https://www.millenniumbcp.pt/",
     "https://en.wikipedia.org/wiki/Millennium_bcp",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2",
+    "https://ind.millenniumbcp.pt/pt/Institucional/quemsomos/Pages/historia.aspx"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -27204,7 +27523,7 @@
    "tags": [
     "private_credit"
    ],
-   "founded": null,
+   "founded": 2004,
    "hq_city": "Chicago",
    "hq_country": "United States",
    "description": "Private credit manager lending to middle-market companies in the United States and Canada, an affiliate of the Wendel Group.",
@@ -27330,7 +27649,8 @@
    "sources": [
     "https://www.monroecap.com/",
     "https://www.monroecap.com/about-us-2/",
-    "https://www.monroecap.com/contact"
+    "https://www.monroecap.com/contact",
+    "https://monroecap.com/about-us-2/"
    ],
    "confidence": "medium",
    "aum_usd_bn": 23.6,
@@ -27355,7 +27675,7 @@
     "market_data",
     "public"
    ],
-   "founded": null,
+   "founded": 1909,
    "hq_city": "New York",
    "hq_country": "United States",
    "description": "Credit rating agency and risk data company: Moody's Ratings rates debt issuers and securities, and Moody's Analytics sells data, analytics and software including Bureau van Dijk's Orbis company database.",
@@ -27363,7 +27683,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the New York Stock Exchange (MCO)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "John Moody"
+   ],
    "products": [
     "Moody's Ratings",
     "Orbis"
@@ -27552,7 +27874,8 @@
     "https://www.moodys.com/sites/products/ProductAttachments/CSR/Moodys_2019_SASB_Index.pdf",
     "https://www.moodys.com/web/en/us/help-support/offices.html",
     "https://www.moodys.com/web/en/us/about-us.html",
-    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/"
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/",
+    "https://en.wikipedia.org/wiki/Moody%27s_Corporation"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -27959,7 +28282,9 @@
    "funding_note": "Listed on Athens Exchange (ETE)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Go For More"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -27977,7 +28302,8 @@
    "sources": [
     "https://search.gleif.org/#/record/5UMCZOEYKCVFAW8ZLO05",
     "https://en.wikipedia.org/wiki/National_Bank_of_Greece",
-    "https://companiesmarketcap.com/greece/largest-companies-in-greece-by-market-cap/"
+    "https://companiesmarketcap.com/greece/largest-companies-in-greece-by-market-cap/",
+    "https://www.nbg.gr/el/omilos"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -28011,7 +28337,9 @@
    "funding_note": "Listed on Boursa Kuwait (NBK)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "NBK Wealth"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -28164,7 +28492,8 @@
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2",
     "https://www.nbk.com/about-nbk-group/our-network.html",
     "https://en.wikipedia.org/wiki/Beirut",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=299%20Park%20Avenue%2C%20New%20York%2C%20NY%2010171&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=299%20Park%20Avenue%2C%20New%20York%2C%20NY%2010171&benchmark=Public_AR_Current&format=json",
+    "https://www.nbk.com/"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -28414,7 +28743,13 @@
    "funding_note": "Listed on LSE (NWG)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Royal Bank of Scotland",
+    "Ulster Bank",
+    "Coutts",
+    "Lombard",
+    "FreeAgent"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -28579,7 +28914,8 @@
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
     "https://www.natwestgroup.com/who-we-are/board-and-governance/our-subsidiaries/natwest-markets-plc/locations.html",
     "https://www.natwestgroup.com/who-we-are/about-natwest-group/worldwide-locations/natwest-group-india.html",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=600%20Washington%20Boulevard%2C%20Stamford%2C%20CT%2006901&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=600%20Washington%20Boulevard%2C%20Stamford%2C%20CT%2006901&benchmark=Public_AR_Current&format=json",
+    "https://www.natwestgroup.com/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -28612,7 +28948,12 @@
    "funding_note": "Listed on JSE (NED)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Avo",
+    "Greenbacks",
+    "MobiMoney",
+    "Nedbank Private Wealth"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -28631,7 +28972,9 @@
     "https://group.nedbank.co.za/home/contact-us.html",
     "https://search.gleif.org/#/record/3789009E42FA3CB31065",
     "https://en.wikipedia.org/wiki/Nedbank",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3",
+    "https://group.nedbank.co.za/home/heritage.html",
+    "https://group.nedbank.co.za/home/about-us.html"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -28662,7 +29005,9 @@
    "funding_usd_bn": null,
    "funding_note": "Private partnership",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Steven Klinsky"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -28757,7 +29102,8 @@
    ],
    "sources": [
     "https://www.newmountaincapital.com/",
-    "https://www.newmountaincapital.com/contact/"
+    "https://www.newmountaincapital.com/contact/",
+    "https://en.wikipedia.org/wiki/New_Mountain_Capital"
    ],
    "confidence": "medium",
    "aum_usd_bn": 60,
@@ -28902,7 +29248,9 @@
    "funding_note": "Listed on Nasdaq Helsinki (NDA FI)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Nordea Finance"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -28958,7 +29306,8 @@
     "https://www.nordea.com/en/our-services/nordea-in-london",
     "https://www.nordea.com/en/our-services/nordea-in-new-york",
     "https://www.nordea.com/en/our-services/nordea-in-shanghai",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1211%20Avenue%20of%20the%20Americas%2C%20New%20York%2C%20NY%2010036&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1211%20Avenue%20of%20the%20Americas%2C%20New%20York%2C%20NY%2010036&benchmark=Public_AR_Current&format=json",
+    "https://www.nordea.com/en"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -29377,7 +29726,12 @@
    "funding_note": "Listed on SGX (O39)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Bank of Singapore",
+    "Great Eastern",
+    "Lion Global",
+    "OCBC Securities"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -29562,7 +29916,8 @@
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
     "https://en.wikipedia.org/wiki/OCBC_Bank",
     "https://www.ocbc.com/group/about-us/international-network",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=801%20South%20Figueroa%20Street%2C%20Los%20Angeles%2C%20CA%2090017&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=801%20South%20Figueroa%20Street%2C%20Los%20Angeles%2C%20CA%2090017&benchmark=Public_AR_Current&format=json",
+    "https://www.ocbc.com/group/about-us/group-business.page"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -29878,7 +30233,11 @@
    "funding_note": null,
    "employees": 2700,
    "founders": [],
-   "products": [],
+   "products": [
+    "Osaic Wealth",
+    "Osaic Institutions",
+    "Osaic Advisory"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -29920,7 +30279,7 @@
     "wealth_management",
     "public"
    ],
-   "founded": null,
+   "founded": 1949,
    "hq_city": "Budapest",
    "hq_country": "Hungary",
    "description": "Hungarian banking group providing retail and corporate banking in Hungary and through subsidiary banks in other countries of Central and Eastern Europe.",
@@ -30074,7 +30433,7 @@
     "infrastructure",
     "private_credit"
    ],
-   "founded": null,
+   "founded": 1982,
    "hq_city": "London",
    "hq_country": "United Kingdom",
    "description": "Private markets investment manager investing in primary funds, secondaries and co-investments across private equity, infrastructure and private credit.",
@@ -30694,7 +31053,9 @@
    "funding_usd_bn": null,
    "funding_note": "Private, 100% employee-owned",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Joan A. Payden"
+   ],
    "products": [
     "Payden Funds"
    ],
@@ -31122,7 +31483,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the ASX (PNI)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Ian Macoun"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -31693,7 +32056,7 @@
     "wealth_management",
     "public"
    ],
-   "founded": null,
+   "founded": 1893,
    "hq_city": "San Juan",
    "hq_country": "Puerto Rico",
    "description": "Puerto Rico-based bank holding company offering retail, commercial and mortgage banking in Puerto Rico and the US mainland.",
@@ -31702,7 +32065,10 @@
    "funding_note": "Listed on Nasdaq (BPOP)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Mi Banco",
+    "PREMIA"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -31719,7 +32085,9 @@
    ],
    "sources": [
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/ (market cap USD 8.15bn, 2026-12)",
-    "https://api.gleif.org/api/v1/lei-records/5493008CARDZMVQ3LO89 (GLEIF LEI record, headquarters address: Popular Center Building, 209 Muñoz Rivera Avenue, San Juan, PR 00918)"
+    "https://api.gleif.org/api/v1/lei-records/5493008CARDZMVQ3LO89 (GLEIF LEI record, headquarters address: Popular Center Building, 209 Muñoz Rivera Avenue, San Juan, PR 00918)",
+    "https://en.wikipedia.org/wiki/Popular,_Inc.",
+    "https://www.popular.com/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -32134,7 +32502,7 @@
     "corporate_banking",
     "public"
    ],
-   "founded": null,
+   "founded": 1982,
    "hq_city": "Doha",
    "hq_country": "Qatar",
    "description": "Qatari Islamic bank providing retail, corporate and private banking in Qatar.",
@@ -32143,7 +32511,11 @@
    "funding_note": "Listed on Qatar Stock Exchange (QIBK)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "QIB Mobile",
+    "QIB Junior",
+    "Bedaya"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -32160,7 +32532,9 @@
    ],
    "sources": [
     "https://search.gleif.org/#/record/254900CFGPXJI71OHT95",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=2",
+    "https://www.qib.com.qa/en/about-us/our-story",
+    "https://www.qib.com.qa/en/personal"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -32183,7 +32557,7 @@
     "long_short_equity",
     "venture"
    ],
-   "founded": null,
+   "founded": 2002,
    "hq_city": "Boston",
    "hq_country": "United States",
    "description": "Investment manager backing public and private healthcare, life sciences and planetary health companies, with an in-house incubator called Raven.",
@@ -32191,7 +32565,10 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Richard Aldrich",
+    "Peter Kolchinsky"
+   ],
    "products": [
     "Raven",
     "Blackbird",
@@ -32247,7 +32624,8 @@
    "sources": [
     "https://www.racap.com/about",
     "https://www.racap.com/contact",
-    "https://api.gleif.org/api/v1/lei-records/549300I8JEUGT6FRA214"
+    "https://api.gleif.org/api/v1/lei-records/549300I8JEUGT6FRA214",
+    "https://en.wikipedia.org/wiki/RA_Capital_Management"
    ],
    "confidence": "high",
    "aum_usd_bn": 14.4,
@@ -32510,7 +32888,7 @@
     "mutual_funds",
     "public"
    ],
-   "founded": null,
+   "founded": 1742,
    "hq_city": "London",
    "hq_country": "United Kingdom",
    "description": "UK wealth manager providing investment management, financial planning and tax and trust services to individuals, charities and advisers' clients, with a funds arm.",
@@ -32692,7 +33070,8 @@
     "https://www.rathbones.com/",
     "https://www.rathbones.com/en-gb/wealth-management/about-us/offices",
     "https://api.gleif.org/api/v1/lei-records/213800MBTHM6UE8ZQP29",
-    "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip"
+    "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
+    "https://www.rathbones.com/en-gb/wealth-management/about-us/our-story"
    ],
    "confidence": "medium",
    "aum_usd_bn": 160.9,
@@ -32773,7 +33152,12 @@
    "funding_note": "Listed on Bursa Malaysia (1066)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "RHB Mobile",
+    "RHB Reflex",
+    "RHB Islamic",
+    "RHB Insurance"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -32791,7 +33175,9 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/2549002ZJFR82IL68010",
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3",
-    "https://en.wikipedia.org/wiki/RHB_Bank"
+    "https://en.wikipedia.org/wiki/RHB_Bank",
+    "https://www.rhbgroup.com/index.html",
+    "https://www.rhbgroup.com/others/about-us/who-we-are/index.html"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -32813,7 +33199,7 @@
     "mutual_funds",
     "fixed_income"
    ],
-   "founded": null,
+   "founded": 1929,
    "hq_city": "Rotterdam",
    "hq_country": "Netherlands",
    "description": "Rotterdam-based asset manager offering fundamental, quantitative and sustainable equity and fixed income strategies to institutional and retail clients.",
@@ -32953,7 +33339,8 @@
     "https://www.robeco.com/en-int/about-us",
     "https://www.robeco.com/en-int/about-us/contact",
     "https://www.robeco.com/en-au/about-us",
-    "https://api.gleif.org/api/v1/lei-records/IS8DZW1TZSQ8YPXVRC46"
+    "https://api.gleif.org/api/v1/lei-records/IS8DZW1TZSQ8YPXVRC46",
+    "https://en.wikipedia.org/wiki/Robeco"
    ],
    "confidence": "medium",
    "id": "robeco",
@@ -33052,7 +33439,7 @@
     "mutual_funds",
     "fixed_income"
    ],
-   "founded": null,
+   "founded": 1936,
    "hq_city": "Seattle",
    "hq_country": "United States",
    "description": "Investment firm offering multi-asset and multi-manager solutions, outsourced CIO services and implementation (trading) services to institutions, advisers and individuals.",
@@ -33466,7 +33853,7 @@
     "credit",
     "public"
    ],
-   "founded": null,
+   "founded": 1972,
    "hq_city": "Newark",
    "hq_country": "United States",
    "description": "US bank group focused on private student loans, college savings accounts and education-planning services.",
@@ -33475,7 +33862,9 @@
    "funding_note": "Listed on Nasdaq (SLM)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Scholly"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -33538,7 +33927,9 @@
     "https://www.salliemae.com/careers/",
     "https://companiesmarketcap.com/sallie-mae/marketcap/",
     "https://en.wikipedia.org/wiki/Newton,_Massachusetts",
-    "https://en.wikipedia.org/wiki/Newark"
+    "https://en.wikipedia.org/wiki/Newark",
+    "https://www.salliemae.com/",
+    "https://en.wikipedia.org/wiki/Sallie_Mae"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -33573,7 +33964,10 @@
    "funding_note": "Listed on BME (SAN)",
    "employees": 186151,
    "founders": [],
-   "products": [],
+   "products": [
+    "Openbank",
+    "Santander Consumer"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -33985,7 +34379,13 @@
    "funding_note": "Listed on the Stock Exchange of Thailand (SCB)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "CardX",
+    "AutoX",
+    "InnovestX",
+    "MONIX",
+    "Token X"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -34003,7 +34403,8 @@
    "sources": [
     "https://www.scbx.com/en/contact-us/",
     "https://www.scbx.com/en/about-scbx/company/",
-    "https://companiesmarketcap.com/thailand/largest-companies-in-thailand-by-market-cap/?page=1"
+    "https://companiesmarketcap.com/thailand/largest-companies-in-thailand-by-market-cap/?page=1",
+    "https://www.scbx.com/th/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -34249,7 +34650,7 @@
     "sales_trading",
     "public"
    ],
-   "founded": null,
+   "founded": 1832,
    "hq_city": "Toronto",
    "hq_country": "Canada",
    "description": "Canadian bank providing personal, commercial, wealth and corporate and investment banking in Canada, the US, Mexico and Latin America.",
@@ -34441,7 +34842,8 @@
    "sources": [
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/ (market cap USD 96.3bn, 2026-12-31)",
     "https://www.scotiabank.com/ca/en/about/contact-us/investor-relations.html (Corporate Headquarters, 40 Temperance Street, Toronto)",
-    "https://www.gbm.scotiabank.com/en/about-overview/our-global-presence.html"
+    "https://www.gbm.scotiabank.com/en/about-overview/our-global-presence.html",
+    "https://en.wikipedia.org/wiki/Scotiabank"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -35043,7 +35445,10 @@
    "funding_note": "Listed on Euronext Paris (GLE)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "BoursoBank",
+    "Ayvens"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -35186,7 +35591,8 @@
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=245%20Park%20Avenue%2C%20New%20York%2C%20NY%2010167",
     "https://www.als.gov.hk/lookup?q=Three%20Pacific%20Place%201%20Queen%27s%20Road%20East",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E4%B8%B8%E3%81%AE%E5%86%85%E4%B8%80%E4%B8%81%E7%9B%AE1%E7%95%AA1%E5%8F%B7"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E4%B8%B8%E3%81%AE%E5%86%85%E4%B8%80%E4%B8%81%E7%9B%AE1%E7%95%AA1%E5%8F%B7",
+    "https://www.societegenerale.com/fr/groupe/presentation/histoire"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -35269,7 +35675,10 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Stephen Ketchum",
+    "and others"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -35356,7 +35765,7 @@
     "wealth_management",
     "public"
    ],
-   "founded": null,
+   "founded": 1991,
    "hq_city": "Cirencester",
    "hq_country": "United Kingdom",
    "description": "UK wealth management group whose advisers give financial advice to individuals and businesses, investing client money in its own funds and pensions.",
@@ -35364,7 +35773,11 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the London Stock Exchange (STJ)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Mike Wilson",
+    "Mark Weinberg",
+    "Jacob Rothschild"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -35395,7 +35808,8 @@
     "https://www.sjp.co.uk/",
     "https://www.sjp.co.uk/help-centre/locations/",
     "https://api.gleif.org/api/v1/lei-records/213800M993ICXOMBCP87",
-    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=4"
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=4",
+    "https://en.wikipedia.org/wiki/St._James%27s_Place_plc"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -35427,7 +35841,12 @@
    "funding_note": "Listed on JSE (SBK)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Stanbic",
+    "Liberty",
+    "Shyft",
+    "Melville Douglas"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -35495,7 +35914,8 @@
     "https://corporateandinvestment.standardbank.com/cib/global/who-we-are/about-us/our-footprint/asia/china",
     "https://corporateandinvestment.standardbank.com/cib/global/who-we-are/about-us/our-footprint/asia/united-arab-emirates",
     "https://corporateandinvestment.standardbank.com/cib/global/who-we-are/about-us/our-footprint/europe/united-kingdom",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=540%20Madison%20Avenue%2C%20New%20York%2C%20NY%2010022&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=540%20Madison%20Avenue%2C%20New%20York%2C%20NY%2010022&benchmark=Public_AR_Current&format=json",
+    "https://www.standardbank.com/sbg/standard-bank-group/our-group/about-us/our-journey"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -35688,8 +36108,16 @@
    "funding_usd_bn": null,
    "funding_note": "Private company",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Barry Sternlicht"
+   ],
+   "products": [
+    "Starwood Property Trust",
+    "Starwood Real Estate Income Trust",
+    "Starwood Hotels",
+    "1 Hotels",
+    "Baccarat Hotels"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -35872,7 +36300,8 @@
    "sources": [
     "https://www.starwoodcapital.com/",
     "https://www.starwoodcapital.com/who-we-are",
-    "https://www.starwoodcapital.com/contact-us/"
+    "https://www.starwoodcapital.com/contact-us/",
+    "https://www.starwoodcapital.com/who-we-are/our-firms-history/"
    ],
    "confidence": "high",
    "aum_usd_bn": 130,
@@ -35904,7 +36333,13 @@
    "funding_note": "Listed on NSE (SBIN) and BSE (500112)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "YONO",
+    "SBI Card",
+    "SBI Life",
+    "SBI Mutual Fund",
+    "SBI General"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -35922,7 +36357,8 @@
    "sources": [
     "https://sbi.bank.in/web/about-us",
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
-    "https://en.wikipedia.org/wiki/State_Bank_of_India"
+    "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "https://sbi.bank.in/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -36179,7 +36615,11 @@
    "funding_note": "Listed on NYSE (SF)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Stifel Bank",
+    "KBW",
+    "Stifel Wealth Tracker"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -36286,7 +36726,9 @@
     "https://www.stifel.com/contact-us",
     "https://www.stifel.com/home/aboutstifel",
     "https://en.wikipedia.org/wiki/Stifel",
-    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=4"
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=4",
+    "https://www.stifel.com/careers",
+    "https://www.stifel.com/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -36309,7 +36751,7 @@
     "real_estate",
     "private_credit"
    ],
-   "founded": null,
+   "founded": 2011,
    "hq_city": "New York",
    "hq_country": "United States",
    "description": "Alternative investment firm specialising in infrastructure and real assets, providing growth capital alongside management teams.",
@@ -36317,7 +36759,10 @@
    "funding_usd_bn": null,
    "funding_note": "Private partnership",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Michael Dorrell",
+    "Trent Vichie"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -36435,7 +36880,8 @@
    "sources": [
     "https://stonepeak.com/",
     "https://stonepeak.com/about",
-    "https://stonepeak.com/contacts"
+    "https://stonepeak.com/contacts",
+    "https://en.wikipedia.org/wiki/Stonepeak"
    ],
    "confidence": "high",
    "aum_usd_bn": 98,
@@ -36987,7 +37433,9 @@
    "funding_note": "Listed on Nasdaq Stockholm (SWED A)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Swedbank Robur"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -37005,7 +37453,8 @@
    "sources": [
     "https://www.swedbank.com/about-swedbank/contact-us.html",
     "https://en.wikipedia.org/wiki/Swedbank",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/",
+    "https://www.swedbank.com/about-swedbank/our-history.html"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -37093,7 +37542,7 @@
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq (TROW)",
-   "employees": null,
+   "employees": 7773,
    "founders": [
     "Thomas Rowe Price Jr."
    ],
@@ -37706,7 +38155,9 @@
    "funding_note": "Listed on the Ho Chi Minh City Stock Exchange (TCB)",
    "employees": 12705,
    "founders": [],
-   "products": [],
+   "products": [
+    "Techcombank Mobile"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -37735,7 +38186,8 @@
    "sources": [
     "https://techcombank.com/en/about-us/about-techcombank",
     "https://techcombank.com/en/about-us",
-    "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-2025-annual-report-eng-vf.pdf"
+    "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-2025-annual-report-eng-vf.pdf",
+    "https://techcombank.com/ve-chung-toi"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -38089,7 +38541,7 @@
    "tags": [
     "buyout"
    ],
-   "founded": null,
+   "founded": 1982,
    "hq_city": "New York",
    "hq_country": "United States",
    "description": "Middle-market private equity firm investing in industrials, industrial technology, logistics and business services, digital and power infrastructure, healthcare and consumer companies.",
@@ -38097,7 +38549,9 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": null,
-   "founders": [],
+   "founders": [
+    "John W. Jordan II"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -38149,7 +38603,9 @@
    "sources": [
     "https://tjclp.com/wp-content/uploads/2026/11/2026-11-19_HMP-Global-Enters-Into-Definitive-Agreement-to-Be-Acquired-by-TJC.pdf",
     "https://tjclp.com/contact/",
-    "https://api.gleif.org/api/v1/lei-records/549300ODMUP72VWG6L35"
+    "https://api.gleif.org/api/v1/lei-records/549300ODMUP72VWG6L35",
+    "https://tjclp.com/our-firm/",
+    "https://en.wikipedia.org/wiki/The_Jordan_Company"
    ],
    "confidence": "high",
    "aum_usd_bn": 41.9,
@@ -38182,7 +38638,11 @@
    "funding_note": "Listed on Stock Exchange of Thailand (TTB)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "ttb touch",
+    "ttb business",
+    "ttb spark"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -38200,7 +38660,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300WKGLXEV3DB7I54",
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3",
-    "https://en.wikipedia.org/wiki/TMBThanachart_Bank"
+    "https://en.wikipedia.org/wiki/TMBThanachart_Bank",
+    "https://www.ttbbank.com/th/"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -38568,8 +39029,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq (TW)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Lee Olesky",
+    "Jim Toffey"
+   ],
+   "products": [
+    "ICD Portal",
+    "Dealerweb",
+    "Tradeweb Direct",
+    "AiEX"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -38730,7 +39199,9 @@
    "sources": [
     "https://www.tradeweb.com/who-we-are/locations/",
     "https://www.tradeweb.com/who-we-are/history/",
-    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=2"
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=2",
+    "https://en.wikipedia.org/wiki/Tradeweb",
+    "https://www.tradeweb.com/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -38874,7 +39345,9 @@
    "funding_note": "Listed on Nasdaq (UMBF)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "UMB Direct"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -38892,7 +39365,8 @@
    "sources": [
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/ (market cap USD 8.53bn, 2026-12)",
     "https://api.gleif.org/api/v1/lei-records/549300MGEH3N3CUCV828 (GLEIF LEI record, headquarters address: 1010 Grand Boulevard, Kansas City, MO 64106)",
-    "https://www.umb.com/about-umb/our-history (a Kansas City bank since 1913)"
+    "https://www.umb.com/about-umb/our-history (a Kansas City bank since 1913)",
+    "https://www.umb.com/"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -38923,7 +39397,9 @@
    "funding_usd_bn": null,
    "funding_note": "Private company (family-owned, not listed)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Edgar de Picciotto"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -39098,7 +39574,8 @@
     "https://www.ubp.com/en/contact/our-offices",
     "https://www.ubp.com/en/contact/our-offices/ubp-geneva",
     "https://www.ubp.com/en/news-insights/newsroom/first-half-year-results-2026",
-    "https://www.ubp.com/en/news-insights/newsroom/annual-results-2025"
+    "https://www.ubp.com/en/news-insights/newsroom/annual-results-2025",
+    "https://en.wikipedia.org/wiki/Union_Bancaire_Priv%C3%A9e"
    ],
    "confidence": "high",
    "aum_usd_bn": 239.8,
@@ -39287,7 +39764,10 @@
    "funding_note": "Listed on Euronext Amsterdam (VLK)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Evi",
+    "Mercier Vanderlinden"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -39339,7 +39819,9 @@
     "https://www.vanlanschotkempen.com/en-nl/contact",
     "https://www.vanlanschotkempen.com/en-nl/about-us",
     "https://api.gleif.org/api/v1/lei-records/724500D8WOYCL1BUCB80",
-    "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm"
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm",
+    "https://www.vanlanschotkempen.com/en-nl",
+    "https://www.vanlanschotkempen.com/en-nl/about-us/who-we-are/history"
    ],
    "confidence": "high",
    "aum_usd_bn": 186.6,
@@ -39416,7 +39898,7 @@
     "buyout",
     "private_credit"
    ],
-   "founded": null,
+   "founded": 1992,
    "hq_city": "New York",
    "hq_country": "United States",
    "description": "Investment firm investing in technology companies that serve government and commercial customers, through private equity and credit strategies.",
@@ -39424,7 +39906,9 @@
    "funding_usd_bn": null,
    "funding_note": "Private partnership",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Robert B. McKeon"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -39443,7 +39927,8 @@
    "sources": [
     "https://www.veritascapital.com/",
     "https://www.veritascapital.com/about",
-    "https://www.veritascapital.com/contact/"
+    "https://www.veritascapital.com/contact/",
+    "https://en.wikipedia.org/wiki/Veritas_Capital"
    ],
    "confidence": "high",
    "aum_usd_bn": 55,
@@ -39813,7 +40298,10 @@
     "Matthias Reinhart",
     "Max Bolanz"
    ],
-   "products": [],
+   "products": [
+    "VZ Depotbank",
+    "VZ Finanzportal"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -39834,7 +40322,8 @@
     "https://api.gleif.org/api/v1/lei-records/529900JMJUZCFUVQ0Q82",
     "https://en.wikipedia.org/wiki/VZ_Holding",
     "https://companiesmarketcap.com/switzerland/largest-companies-in-switzerland-by-market-cap/?page=1",
-    "https://www.federalreserve.gov/releases/h10/hist/dat00_sz.htm"
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_sz.htm",
+    "https://www.vermoegenszentrum.ch/"
    ],
    "confidence": "medium",
    "aum_usd_bn": 83.8,
@@ -39859,7 +40348,7 @@
     "wealth_management",
     "public"
    ],
-   "founded": null,
+   "founded": 1935,
    "hq_city": "Stamford",
    "hq_country": "United States",
    "description": "US bank holding company of Webster Bank, providing commercial banking, consumer banking and health savings accounts through HSA Bank.",
@@ -39867,8 +40356,13 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (WBS)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Harold Webster Smith"
+   ],
+   "products": [
+    "HSA Bank",
+    "Webster Investments"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -39885,7 +40379,9 @@
    ],
    "sources": [
     "https://companiesmarketcap.com/webster-financial/marketcap/ (market cap USD 12.56bn, 2026-12)",
-    "https://api.gleif.org/api/v1/lei-records/KMRURHT0VWKYS6Z5KU67 (GLEIF LEI record, headquarters address: 200 Elm Street, Stamford, CT 06902)"
+    "https://api.gleif.org/api/v1/lei-records/KMRURHT0VWKYS6Z5KU67 (GLEIF LEI record, headquarters address: 200 Elm Street, Stamford, CT 06902)",
+    "https://www.websterbank.com/",
+    "https://en.wikipedia.org/wiki/Webster_Bank"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -40185,7 +40681,7 @@
     "wealth_management",
     "public"
    ],
-   "founded": null,
+   "founded": 1994,
    "hq_city": "Phoenix",
    "hq_country": "United States",
    "description": "US bank holding company of Western Alliance Bank, focused on commercial banking for businesses through specialised national and regional divisions.",
@@ -40211,7 +40707,8 @@
    ],
    "sources": [
     "https://companiesmarketcap.com/western-alliance-bancorporation/marketcap/ (market cap USD 6.58bn, 2026-12)",
-    "https://api.gleif.org/api/v1/lei-records/5493003VJXZ5JXT9S762 (GLEIF LEI record, headquarters address: One East Washington Street, Suite 1400, Phoenix, AZ 85004)"
+    "https://api.gleif.org/api/v1/lei-records/5493003VJXZ5JXT9S762 (GLEIF LEI record, headquarters address: One East Washington Street, Suite 1400, Phoenix, AZ 85004)",
+    "https://en.wikipedia.org/wiki/Western_Alliance_Bancorporation"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -40338,7 +40835,7 @@
     "wealth_management",
     "public"
    ],
-   "founded": null,
+   "founded": 1991,
    "hq_city": "Rosemont",
    "hq_country": "United States",
    "description": "US financial holding company operating community banks in the Chicago area and Wisconsin, with commercial, consumer and wealth management services.",
@@ -40346,8 +40843,14 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq (WTFC)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Edward J. Wehmer"
+   ],
+   "products": [
+    "Wintrust Mortgage",
+    "Wintrust Wealth",
+    "Tricom"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -40365,7 +40868,10 @@
    "sources": [
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/ (market cap USD 8.64bn, 2026-12)",
     "https://api.gleif.org/api/v1/lei-records/Q774KI4AW80FHFW33O61 (GLEIF LEI record, headquarters address: 9700 W Higgins Road, Suite 800, Rosemont, IL 60018)",
-    "https://www.wintrust.com/our-story/who-we-are.html (based in Rosemont, Illinois)"
+    "https://www.wintrust.com/our-story/who-we-are.html (based in Rosemont, Illinois)",
+    "https://en.wikipedia.org/wiki/Wintrust_Financial",
+    "https://www.wintrust.com/",
+    "https://www.wintrust.com/our-story.html"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -40389,7 +40895,7 @@
     "wealth_management",
     "public"
    ],
-   "founded": null,
+   "founded": 1944,
    "hq_city": "Istanbul",
    "hq_country": "Turkey",
    "description": "Turkish bank providing retail, commercial, corporate and private banking in Turkey.",
@@ -40397,8 +40903,14 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Borsa Istanbul (YKBNK)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Kazım Taşkent"
+   ],
+   "products": [
+    "World",
+    "Yapı Kredi Mobil",
+    "World Pay"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -40415,7 +40927,9 @@
    ],
    "sources": [
     "https://search.gleif.org/#/record/B85ZYWEZ5IZCZ2WNIO12",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=3",
+    "https://en.wikipedia.org/wiki/Yap%C4%B1_ve_Kredi_Bankas%C4%B1",
+    "https://www.yapikredi.com.tr/"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -40491,7 +41005,7 @@
     "wealth_management",
     "public"
    ],
-   "founded": null,
+   "founded": 1873,
    "hq_city": "Salt Lake City",
    "hq_country": "United States",
    "description": "US bank operating regional bank brands in the western United States, offering commercial, small business, consumer and wealth banking.",
@@ -40517,7 +41031,8 @@
    ],
    "sources": [
     "https://companiesmarketcap.com/zions/marketcap/ (market cap USD 7.99bn, 2026-12)",
-    "https://api.gleif.org/api/v1/lei-records/8WH0EE09O9V05QJZ3V89 (GLEIF LEI record, headquarters address: One South Main Street, Salt Lake City, UT 84133)"
+    "https://api.gleif.org/api/v1/lei-records/8WH0EE09O9V05QJZ3V89 (GLEIF LEI record, headquarters address: One South Main Street, Salt Lake City, UT 84133)",
+    "https://en.wikipedia.org/wiki/Zions_Bancorporation"
    ],
    "confidence": "high",
    "aum_usd_bn": null,

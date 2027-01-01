@@ -1,6 +1,6 @@
 # Automotive and mobility dataset
 
-**139 companies · 899 offices** (6 research rounds, 2026-12-31 to 2027-01-01)
+**139 companies · 899 offices** (7 research rounds, 2026-12-31 to 2027-01-01)
 
 Automakers, EV and new-energy makers, parts and systems suppliers, batteries and charging, trucks and off-highway
 machinery, and autonomy and mobility. `SCHEMA.md` has the inclusion rule. In short, a company must be in one of six
@@ -42,3 +42,7 @@ Two agents. 38 more firms, mostly Japanese and German suppliers with a dated hea
 ## Round 6 (2027-01-01, wave 70)
 
 One agent, plus a shared offices agent. 36 more firms: Audi, JLR, Gestamp, Linamar, CIE Automotive, NHK Spring, MANN+HUMMEL, Mabuchi Motor, Apollo Tyres, Advics, Nippon Seiki, Grammer, CLAAS, Toyota Motor Kyushu and others. 152 offices and plants for 13 firms we held: Mahle +50, Vuteq +15, Kasai Kogyo +14, Ahresty and Aoyama Seisakusho +12 each. Logisnext and Manitou went to the industrial dataset and BRP is a consumer lead. Toyoda Iron Works refused us.
+
+## Round 7 (2027-01-01, wave 73)
+
+One agent, no new firms: careers links and missing facts. 112 firms now have a careers link taken from their own homepage, and 12 an open-role count (a job board's, or the total the firm's own results page prints). Products, founders, founding years or headcounts for 78 firms. Toyota, Honda, Hyundai and Kia link no careers page in their homepage's HTML. BYD and JTEKT refused us.

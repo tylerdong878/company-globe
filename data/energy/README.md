@@ -1,6 +1,6 @@
 # Energy and climate dataset
 
-**269 companies · 887 offices · 409 cities · 74 countries** (5 research rounds, 2027-01-01)
+**269 companies · 887 offices · 409 cities · 74 countries** (6 research rounds, 2027-01-01)
 
 Oil, gas and integrated energy, utilities and power, renewables developers and manufacturers, nuclear and fusion,
 grid, storage and electrification, and climate tech and carbon. `SCHEMA.md` has the inclusion rule. In short, a
@@ -41,3 +41,7 @@ Three agents, plus one shared with auto, finance and medtech that looked for off
 ## Round 5 (2027-01-01, wave 72)
 
 One agent. 10 more firms, all with a dated headcount: Energie AG Oberösterreich, Energie Steiermark, Salzburg AG, enercity, Eneco, Netze BW, swb, ENTEGA, TEAG and Andel. 172 offices for 28 firms we held, among them Statkraft, Urenco, Petronas, EDP, ČEZ, APA, Repsol and six Japanese utilities. Two wrong pins fixed (Vestas in Portland, Oregon and Nebraska Public Power District). Left for a person: Gaon Cable's head office (Anyang or Gunpo) and NTPC Green Energy's (Greater Noida or New Delhi).
+
+## Round 6 (2027-01-01, wave 73)
+
+One agent, no new firms: careers links and missing facts. 217 firms now have a careers link taken from their own homepage, and 38 an open-role count (a job board's, or the total the firm's own results page prints). Products, founders, founding years or headcounts for 103 firms.

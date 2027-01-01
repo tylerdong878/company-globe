@@ -1,5 +1,314 @@
 {
- "checked": "",
- "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday).",
- "firms": {}
+ "checked": "2027-01-01",
+ "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday) or the total its own results page prints.",
+ "firms": {
+  "accenture": {
+   "careers": "https://www.accenture.com/us-en/careers",
+   "students": "https://www.accenture.com/us-en/careers/life-at-accenture/internships-students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aecom": {
+   "careers": "https://aecom.com/careers/",
+   "students": "https://aecom.com/careers/graduates-and-early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "afry": {
+   "careers": "https://afry.com/en/careers",
+   "students": "https://afry.com/en/careers/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "analysis-group": {
+   "careers": "https://www.analysisgroup.com/careers/",
+   "students": "https://www.analysisgroup.com/careers/career-path/summer-analyst-intern/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ankura": {
+   "careers": "https://ankura.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "atkinsrealis": {
+   "careers": "https://careers.atkinsrealis.com/en",
+   "students": "https://careers.atkinsrealis.com/en/early-careers/asia",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bain-company": {
+   "careers": "https://www.bain.com/careers/",
+   "students": "https://www.bain.com/careers/work-with-us/students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "baycurrent": {
+   "careers": "https://www.baycurrent.co.jp/en/careers/",
+   "students": "https://www.baycurrent.co.jp/en/careers/newgraduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bdo": {
+   "careers": "https://www.bdo.global/en-gb/microsites/bdo-pvp/working-at-bdo",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "biprogy": {
+   "careers": "https://www.biprogy.com/recruit/",
+   "students": "https://www.biprogy.com/recruit/recruiting/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "birlasoft": {
+   "careers": "https://www.birlasoft.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "booz-allen-hamilton": {
+   "careers": "https://www.boozallen.com/careers.html",
+   "students": "https://www.boozallen.com/careers/internships-and-early-careers.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "capgemini": {
+   "careers": "https://www.capgemini.com/careers/",
+   "students": "https://www.capgemini.com/careers/career-paths/students-and-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cgi": {
+   "careers": "https://www.cgi.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cognizant": {
+   "careers": "https://careers.cognizant.com/global-en/",
+   "students": "https://careers.cognizant.com/global-en/pathways-to-cognizant/students-and-new-grads/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dentsu-soken": {
+   "careers": "https://www.dentsusoken.com/recruit",
+   "students": "https://www.dentsusoken.com/saiyo/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fuji-soft": {
+   "careers": "https://www.fsi.co.jp/recruit/",
+   "students": "https://www.fsi.co.jp/recruit/recruit/info7.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "genpact": {
+   "careers": "https://www.genpact.com/careers",
+   "students": "https://www.genpact.com/careers/campus",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gft-technologies": {
+   "careers": "https://www.gft.com/us/en/career",
+   "students": null,
+   "jobs": 317,
+   "early": null,
+   "via": "successfactors"
+  },
+  "hcltech": {
+   "careers": "https://careers.hcltech.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hexaware-technologies": {
+   "careers": "https://jobs.hexaware.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "huron": {
+   "careers": "https://www.huronconsultinggroup.com/en/careers",
+   "students": "https://www.huronconsultinggroup.com/en/careers/entry-level-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "inetum": {
+   "careers": "https://www.inetum.com/global/en/careers/why-join-us.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "itochu-techno-solutions": {
+   "careers": "https://www.ctc-g.co.jp/recruit/",
+   "students": "https://www.ctc-g.co.jp/recruit/newgrads/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ltm": {
+   "careers": "https://www.ltm.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mphasis": {
+   "careers": "https://careers.mphasis.com/home.html",
+   "students": "https://careers.mphasis.com/home/hot-jobs/category/campus-programs.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nagarro": {
+   "careers": "https://www.nagarro.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "netcompany": {
+   "careers": "https://netcompany.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ns-solutions": {
+   "careers": "https://www.nssol.nipponsteel.com/recruiting/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ntt-data": {
+   "careers": "https://careers.nttdata.com/global/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "rejlers": {
+   "careers": "https://www.rejlers.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "reply": {
+   "careers": "https://www.reply.com/en/about/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "roland-berger": {
+   "careers": "https://www.rolandberger.com/en/join/join-us/overview",
+   "students": null,
+   "jobs": 177,
+   "early": 63,
+   "via": "unknown"
+  },
+  "simon-kucher": {
+   "careers": "https://www.simon-kucher.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sopra-steria": {
+   "careers": "https://careers.soprasteria.com/",
+   "students": "https://careers.soprasteria.com/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sweco": {
+   "careers": "https://www.swecogroup.com/careers/",
+   "students": "https://www.swecogroup.com/careers/students-internship-programs/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tata-elxsi": {
+   "careers": "https://www.tataelxsi.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tech-mahindra": {
+   "careers": "https://www.techmahindra.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tetra-tech": {
+   "careers": "https://www.tetratech.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tieto": {
+   "careers": "https://careers.tieto.com/",
+   "students": "https://careers.tieto.com/early-careers-at-tieto",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tisi": {
+   "careers": "https://www.tisi.jp/saiyo.html",
+   "students": "https://www.tisi.jp/group_recruit/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "wavestone": {
+   "careers": "https://www.wavestone.com/en/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "wipro": {
+   "careers": "https://careers.wipro.com/",
+   "students": "https://careers.wipro.com/content/Early-Careers/?locale=en_US",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "wsp-global": {
+   "careers": "https://www.wsp.com/en-us/careers",
+   "students": "https://www.wsp.com/en-us/careers/internship-and-early-career",
+   "jobs": null,
+   "early": null,
+   "via": null
+  }
+ }
 }

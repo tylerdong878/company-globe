@@ -78,6 +78,13 @@ const BOARDS: Record<string, string> = {
   icims: 'iCIMS',
   personio: 'Personio',
   moka: 'Moka',
+  successfactors: 'SAP SuccessFactors',
+  'sap successfactors': 'SAP SuccessFactors',
+  phenom: 'Phenom',
+  eightfold: 'Eightfold',
+  oracle: 'Oracle',
+  taleo: 'Taleo',
+  teamtailor: 'Teamtailor',
 };
 
 /** Where a role count came from, for the snapshot line. */

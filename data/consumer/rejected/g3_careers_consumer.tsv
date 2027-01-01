@@ -1,0 +1,52 @@
+name	reason
+H&M Group	careers link https://career.hm.com/: HTTP 403, domain refused
+Decathlon	no careers link in the HTML of https://www.decathlon.com/
+Jumbo	no careers link in the HTML of https://jumborapportage.com/
+Ajinomoto	no careers link in the HTML of https://www.ajinomoto.com/
+Robinsons Retail	no careers link in the HTML of https://www.robinsonsretailholdings.com.ph/
+Kosé	no careers link, only a sustainability page
+Lion	no careers link in the HTML of https://www.lion.co.jp/en/
+Ito En	no careers link in the HTML of https://www.itoen-global.com/
+Joshin Denki	homepage https://www.joshin.co.jp/ (301) -> http://www.joshin.co.jp/ja/index.html (301); second redirect not followed
+Marston's	homepage "People" page is not a careers page
+Autobacs Seven	homepage https://www.autobacs.co.jp/en/ (301) -> http://www.autobacs.co.jp/en/index.html (301); second redirect not followed
+DyDo Group	no careers link in the HTML of https://holdings.dydo.co.jp/
+KT&G	no careers link in the HTML of https://en.ktng.com/
+Pigeon	careers link http://www.pigeon.com/sustainability/social_top/self_fulfillment_growth/: answered 301 (second or off-site redirect, not followed)
+Yellow Hat	job site saiyo-job.jp answered a bot check, domain refused
+Nagatanien Holdings	no careers link in the HTML of https://www.nagatanien-hd.co.jp/
+Stripe International	stripe-intl.com answered 202, domain refused
+Estee Lauder	homepage https://www.elcompanies.com/ (301) -> https://www.elcompanies.com/en (301); second redirect not followed
+Adidas	careers link https://careers.adidas-group.com/brands/adidas?locale=en: robots.txt unreachable, host left alone
+Inditex	careers link https://www.inditexpeople.com?utm_source=inditex.com&utm_medium=corporate&utm_campaign=brands-work-with-us: HTTP 403, domain refused
+Anta Sports	no careers link in the HTML of https://ir.anta.com/en/
+Ross Stores	homepage https://corp.rossstores.com/ (302) -> https://corp.rossstores.com/contact-us/ (301); second redirect not followed
+Whitbread	careers link https://www.premierinncareers.com: robots.txt unreachable, host left alone
+Accor	homepage https://all.accor.com/ (301) -> https://all.accor.com/index.jsp (302); second redirect not followed
+Avenue Supermarts	no careers link in the HTML of https://www.dmartindia.com/
+Best Buy	only candidate link was a press item
+Bidcorp	homepage link "People" is an ESG page, no careers page
+BİM	no careers link in the HTML of https://english.bim.com.tr/
+Brunello Cucinelli	no careers link in the HTML of https://investor.brunellocucinelli.com/en
+Celsius Holdings	careers link https://www.celsius.com/careers: answered 301 (second or off-site redirect, not followed)
+China Resources Beer	homepage https://www.crbeer.com.hk/en/ (ROBOTS_DENY(522)); not loaded
+Costco	careers redirects twice; the other page found is Costco Japan only
+CP Axtra	homepage link is "Our People", no careers page
+Dino Polska	no careers link in the HTML of https://grupadino.pl/
+Grupo Bimbo	homepage shows no careers link, only a press release
+Isetan Mitsukoshi	homepage https://www.imhds.co.jp/corporate/ (301) -> http://www.imhds.co.jp/corporate/index.html (301); second redirect not followed
+Lamb Weston	www.lambweston.com answered 403, whole domain refused
+Metro Inc.	homepage https://corpo.metro.ca/ (301) -> http://corpo.metro.ca/fr/accueil.html (301); second redirect not followed
+Murphy USA	no careers link in the HTML of https://www.murphyusa.com/driverewards/home
+Nike	no careers link in the HTML of https://about.nike.com/en/
+Restaurant Brands International	careers link https://careers.rbi.com/: answered 303 (second or off-site redirect, not followed)
+Sonae	homepage https://www.sonae.pt/ (247); not loaded
+Sprouts Farmers Market	careers link https://jobs.sprouts.com/: answered 303 (second or off-site redirect, not followed)
+Thai Beverage	no careers link in the HTML of https://www.thaibev.com/
+Ulta Beauty	careers.ulta.com served an apology page in place of content
+Voltas	no careers link in the HTML of https://www.voltas.com/
+Walmart	careers link https://careers.walmart.com/: answered 308 (second or off-site redirect, not followed)
+Woolworths Group	careers link https://careers.woolworthsgroup.com.au/: answered 301 (second or off-site redirect, not followed)
+Zensho Holdings	no careers link in the HTML of https://www.zensho.co.jp/en/
+Associated Wholesale Grocers	homepage https://www.awginc.com/ (301) -> http://awginc.com/ (301); second redirect not followed
+NorgesGruppen	no careers link in the HTML of https://www.norgesgruppen.no/

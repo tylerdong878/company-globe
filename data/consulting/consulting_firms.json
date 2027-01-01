@@ -17,7 +17,7 @@
     "cloud",
     "public"
    ],
-   "founded": null,
+   "founded": 1989,
    "hq_city": "Dublin",
    "hq_country": "Ireland",
    "description": "Accenture is a professional services company offering strategy, technology, data and AI consulting, managed services and operations to large companies and governments.",
@@ -26,7 +26,9 @@
    "funding_note": "Listed on NYSE (ACN)",
    "employees": 815000,
    "founders": [],
-   "products": [],
+   "products": [
+    "Reinvention Services"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -44,7 +46,9 @@
    "sources": [
     "https://newsroom.accenture.com/fact-sheet",
     "https://www.accenture.com/content/dam/accenture/final/accenture-com/document-2/Accenture-Certificate-UKAS.pdf",
-    "https://companiesmarketcap.com/accenture/marketcap/"
+    "https://companiesmarketcap.com/accenture/marketcap/",
+    "https://en.wikipedia.org/wiki/Accenture",
+    "https://www.accenture.com/en/about/company-index"
    ],
    "confidence": "high",
    "id": "accenture",
@@ -74,7 +78,10 @@
    "funding_note": "Publicly listed company",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "AECOM Hunt",
+    "AECOM Tishman"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -193,7 +200,8 @@
     "https://companiesmarketcap.com/aecom/marketcap/",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=13355%20Noel%20Rd%2C%20Dallas%2C%20TX%2075240&benchmark=Public_AR_Current&format=json",
     "https://aecom.com/offices/",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=300%20South%20Grand%20Avenue%2C%20Los%20Angeles%2C%20CA%2090071&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=300%20South%20Grand%20Avenue%2C%20Los%20Angeles%2C%20CA%2090071&benchmark=Public_AR_Current&format=json",
+    "https://aecom.com/about-us/brands/"
    ],
    "confidence": "high",
    "id": "aecom",
@@ -218,7 +226,7 @@
     "project_management",
     "public"
    ],
-   "founded": null,
+   "founded": 1895,
    "hq_city": "Stockholm",
    "hq_country": "Sweden",
    "description": "AFRY is a Swedish engineering, design and advisory company working on energy, industry and infrastructure projects, mainly in the Nordic countries and Europe.",
@@ -245,7 +253,8 @@
    "sources": [
     "https://afry.com/sites/default/files/2026-10/afry_interim_report_january-september_2026.pdf",
     "https://afry.com/en/about-us",
-    "https://api.gleif.org/api/v1/lei-records/549300Q87LKPPD4X9R30"
+    "https://api.gleif.org/api/v1/lei-records/549300Q87LKPPD4X9R30",
+    "https://afry.com/en/about-us/history"
    ],
    "confidence": "high",
    "id": "afry",
@@ -275,8 +284,16 @@
    "funding_usd_bn": null,
    "funding_note": "Private company",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Bruce E. Stangle",
+    "Michael F. Koehn"
+   ],
+   "products": [
+    "Antitrust",
+    "Intellectual Property",
+    "Securities",
+    "Health Economics"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -449,7 +466,9 @@
     "https://api.gleif.org/api/v1/lei-records/549300NZ46OY4YL0LN14",
     "https://www.analysisgroup.com/about/",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=111%20Huntington%20Avenue%2C%20Boston%2C%20MA%2002199&benchmark=Public_AR_Current&format=json",
-    "https://www.analysisgroup.com/about/locations/"
+    "https://www.analysisgroup.com/about/locations/",
+    "https://en.wikipedia.org/wiki/Analysis_Group",
+    "https://www.analysisgroup.com/"
    ],
    "confidence": "high",
    "id": "analysis-group",
@@ -482,7 +501,12 @@
    "funding_note": "Private company",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Disputes",
+    "Investigations",
+    "Turnaround",
+    "Restructuring"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -673,7 +697,8 @@
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=425%20California%20Street%2C%20San%20Francisco%2C%20CA%2094104&benchmark=Public_AR_Current&format=json",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2021%20McKinney%20Avenue%2C%20Dallas%2C%20TX%2075201&benchmark=Public_AR_Current&format=json",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=909%20Fannin%20Street%2C%20Houston%2C%20TX%2077010&benchmark=Public_AR_Current&format=json",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1180%20West%20Peachtree%20Street%20NW%2C%20Atlanta%2C%20GA%2030309&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1180%20West%20Peachtree%20Street%20NW%2C%20Atlanta%2C%20GA%2030309&benchmark=Public_AR_Current&format=json",
+    "https://ankura.com/about"
    ],
    "confidence": "high",
    "id": "ankura",
@@ -695,7 +720,7 @@
     "project_management",
     "public"
    ],
-   "founded": null,
+   "founded": 1911,
    "hq_city": "Montreal",
    "hq_country": "Canada",
    "description": "AtkinsRéalis is a Canadian engineering services and nuclear company that designs and manages transport, building, water and power infrastructure projects and provides nuclear reactor technology and services.",
@@ -703,8 +728,12 @@
    "funding_usd_bn": null,
    "funding_note": "Publicly listed (ticker ATRL.TO)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Arthur Surveyer"
+   ],
+   "products": [
+    "CANDU"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -888,7 +917,10 @@
     "https://api.gleif.org/api/v1/lei-records/UL01OYG5OMLM5G6CFM03",
     "https://companiesmarketcap.com/atkinsrealis/marketcap/",
     "https://www.geolocator.api.geo.ca/geolocation/en/locate?q=455%20Boulevard%20Ren%C3%A9-L%C3%A9vesque%20Ouest%2C%20Montr%C3%A9al%2C%20QC%20H2Z%201Z3",
-    "https://www.atkinsrealis.com/en/contact"
+    "https://www.atkinsrealis.com/en/contact",
+    "https://www.atkinsrealis.com/en/about",
+    "https://en.wikipedia.org/wiki/AtkinsR%C3%A9alis",
+    "https://www.atkinsrealis.com/en/about/our-history"
    ],
    "confidence": "medium",
    "id": "atkinsrealis",
@@ -920,7 +952,11 @@
    "funding_usd_bn": null,
    "funding_note": "Private company",
    "employees": 19000,
-   "founders": [],
+   "founders": [
+    "William W. Bain Jr.",
+    "Patrick F. Graham",
+    "and others"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -1216,7 +1252,8 @@
     "https://api.gleif.org/api/v1/lei-records/5493001J35BUFVBYEB57",
     "https://www.bain.com/about/",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=131%20Dartmouth%20Street%2C%20Boston%2C%20MA%2002116&benchmark=Public_AR_Current&format=json",
-    "https://en.wikipedia.org/wiki/Stockholm"
+    "https://en.wikipedia.org/wiki/Stockholm",
+    "https://en.wikipedia.org/wiki/Bain_%26_Company"
    ],
    "confidence": "high",
    "id": "bain-company",
@@ -1311,7 +1348,7 @@
     "risk_advisory",
     "partnership"
    ],
-   "founded": null,
+   "founded": 1963,
    "hq_city": "Zaventem",
    "hq_country": "Belgium",
    "description": "BDO is an international network of independent public accounting, tax and advisory firms working under the BDO name in 172 countries and territories, coordinated from the BDO Global Office in Zaventem, Belgium.",
@@ -1912,7 +1949,8 @@
     "https://www.bdo.com.au/en-au/locations",
     "https://www.bdo.nz/en-nz/locations",
     "https://www.bdo.ae/en-gb/locations",
-    "https://www.bdo.co.za/en-za/locations"
+    "https://www.bdo.co.za/en-za/locations",
+    "https://en.wikipedia.org/wiki/BDO_Global"
    ],
    "confidence": "high",
    "id": "bdo",
@@ -1945,7 +1983,11 @@
    "funding_note": "Publicly listed company",
    "employees": 8801,
    "founders": [],
-   "products": [],
+   "products": [
+    "BankVision",
+    "Resonatex",
+    "CADCEUS"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2062,7 +2104,8 @@
    "sources": [
     "https://www.biprogy.com/e/about/profile.html",
     "https://companiesmarketcap.com/biprogy/marketcap/",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B1%9F%E6%9D%B1%E5%8C%BA%E8%B1%8A%E6%B4%B2%E4%B8%80%E4%B8%81%E7%9B%AE1-1"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B1%9F%E6%9D%B1%E5%8C%BA%E8%B1%8A%E6%B4%B2%E4%B8%80%E4%B8%81%E7%9B%AE1-1",
+    "https://www.biprogy.com/e/about/history.html"
    ],
    "confidence": "high",
    "id": "biprogy",
@@ -2085,7 +2128,7 @@
     "cloud",
     "public"
    ],
-   "founded": null,
+   "founded": 1990,
    "hq_city": "Pune",
    "hq_country": "India",
    "description": "Birlasoft is an Indian IT services company in the CKA Birla Group that provides enterprise applications, cloud, data and digital services to manufacturers, banks, energy and life-science companies.",
@@ -2094,7 +2137,9 @@
    "funding_note": "Publicly listed company",
    "employees": 11142,
    "founders": [],
-   "products": [],
+   "products": [
+    "Birlasoft Cogito"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2278,7 +2323,8 @@
     "https://www.birlasoft.com/contact-us",
     "https://www.birlasoft.com/about-us",
     "https://www.birlasoft.com/sites/default/files/resources/downloads/investors/investor-update/q2-fy27-investor-update.pdf",
-    "https://api.gleif.org/api/v1/lei-records/335800287UMX47DWBF82"
+    "https://api.gleif.org/api/v1/lei-records/335800287UMX47DWBF82",
+    "https://en.wikipedia.org/wiki/Birlasoft"
    ],
    "confidence": "high",
    "id": "birlasoft",
@@ -2303,7 +2349,7 @@
     "public",
     "consulting"
    ],
-   "founded": null,
+   "founded": 1914,
    "hq_city": "McLean",
    "hq_country": "United States",
    "description": "Booz Allen Hamilton is a US consulting firm providing consulting, analytics, engineering and digital modernization services to defense, intelligence and civil government agencies.",
@@ -2311,8 +2357,14 @@
    "funding_usd_bn": null,
    "funding_note": "Publicly listed (ticker BAH)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Edwin G. Booz",
+    "James L. Allen",
+    "Carl L. Hamilton"
+   ],
+   "products": [
+    "Vellox"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2332,7 +2384,8 @@
     "https://www.boozallen.com/about.html",
     "https://companiesmarketcap.com/booz-allen-hamilton/marketcap/",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8283%20Greensboro%20Drive%2C%20McLean%2C%20VA%2022102&benchmark=Public_AR_Current&format=json",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8283%20Greensboro%20Dr%2C%20McLean%2C%20VA%2022102&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8283%20Greensboro%20Dr%2C%20McLean%2C%20VA%2022102&benchmark=Public_AR_Current&format=json",
+    "https://en.wikipedia.org/wiki/Booz_Allen_Hamilton"
    ],
    "confidence": "high",
    "id": "booz-allen-hamilton",
@@ -2366,7 +2419,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Euronext Paris (CAP)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Serge Kampf"
+   ],
    "products": [
     "Capgemini Invent",
     "Capgemini Engineering"
@@ -3491,7 +3546,8 @@
     "https://companiesmarketcap.com/capgemini/marketcap/",
     "https://data.geopf.fr/geocodage/search?q=11%20rue%20de%20Tilsitt%2075017%20Paris&limit=1",
     "https://www.capgemini.com/about-us/locations/",
-    "https://investors.capgemini.com/en/publication/q3-2026-revenues/"
+    "https://investors.capgemini.com/en/publication/q3-2026-revenues/",
+    "https://en.wikipedia.org/wiki/Capgemini"
    ],
    "confidence": "high",
    "id": "capgemini",
@@ -3524,8 +3580,17 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (GIB) and TSX (GIB.A)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Serge Godin",
+    "André Imbeau"
+   ],
+   "products": [
+    "CGI Trade360",
+    "CGI All Payments",
+    "CGI OpenGrid",
+    "CGI Credit Studio",
+    "PulseAI"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3713,7 +3778,10 @@
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=11325%20Random%20Hills%20Rd%2C%20Fairfax%2C%20VA%2022030&benchmark=Public_AR_Current&format=json",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=102%20Versailles%20Blvd%2C%20Lafayette%2C%20LA%2070501&benchmark=Public_AR_Current&format=json",
     "https://api.postcodes.io/postcodes/EC3M3BY",
-    "https://data.geopf.fr/geocodage/search?q=10%20cours%20Michelet%2092800%20Puteaux&limit=1"
+    "https://data.geopf.fr/geocodage/search?q=10%20cours%20Michelet%2092800%20Puteaux&limit=1",
+    "https://en.wikipedia.org/wiki/CGI_Inc.",
+    "https://www.cgi.com/en/50-years",
+    "https://www.cgi.com/en"
    ],
    "confidence": "high",
    "id": "cgi",
@@ -3736,7 +3804,7 @@
     "cloud",
     "public"
    ],
-   "founded": null,
+   "founded": 1992,
    "hq_city": "Gurugram",
    "hq_country": "India",
    "description": "Coforge is an Indian IT services company providing AI-led software engineering, cloud, data and IT services, mainly to banking, insurance, travel and public-sector clients.",
@@ -4041,7 +4109,8 @@
     "https://www.coforge.com/who-we-are",
     "https://companiesmarketcap.com/coforge/marketcap/",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=250%20W%2034th%20St%2C%20New%20York%2C%20NY%2010119&benchmark=Public_AR_Current&format=json",
-    "https://investors.coforge.com"
+    "https://investors.coforge.com",
+    "https://en.wikipedia.org/wiki/Coforge"
    ],
    "confidence": "medium",
    "id": "coforge",
@@ -4066,7 +4135,7 @@
     "cloud",
     "public"
    ],
-   "founded": null,
+   "founded": 1994,
    "hq_city": "Teaneck",
    "hq_country": "United States",
    "description": "Cognizant is an IT services company providing consulting, software engineering, systems integration and business process services to large enterprises.",
@@ -4074,7 +4143,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq (CTSH)",
    "employees": 359900,
-   "founders": [],
+   "founders": [
+    "Kumar Mahadeva"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -4105,7 +4176,8 @@
     "https://careers.cognizant.com/us-en/locations/",
     "https://www.cognizant.com/en_us/about/documents/cognizant-q3-2026-corporate-factsheet.pdf",
     "https://www.cognizant.com/us/en/about-cognizant",
-    "https://companiesmarketcap.com/wipro/marketcap/"
+    "https://companiesmarketcap.com/wipro/marketcap/",
+    "https://en.wikipedia.org/wiki/Cognizant"
    ],
    "confidence": "high",
    "id": "cognizant",
@@ -4137,7 +4209,13 @@
    "funding_note": null,
    "employees": 4618,
    "founders": [],
-   "products": [],
+   "products": [
+    "POSITIVE",
+    "STRAVIS",
+    "Ci*X Expense",
+    "iQUAVIS",
+    "BANK R"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4197,7 +4275,8 @@
     }
    ],
    "sources": [
-    "https://www.dentsusoken.com/english/dentsusoken/company"
+    "https://www.dentsusoken.com/english/dentsusoken/company",
+    "https://www.dentsusoken.com/english/dentsusoken/history"
    ],
    "confidence": "medium",
    "id": "dentsu-soken",
@@ -4419,7 +4498,7 @@
     "digital",
     "public"
    ],
-   "founded": null,
+   "founded": 1997,
    "hq_city": "New York",
    "hq_country": "United States",
    "description": "Genpact is a professional services firm that runs and transforms business processes for large companies, providing data, AI, technology and operations services from delivery centres worldwide.",
@@ -4428,7 +4507,10 @@
    "funding_note": "Publicly listed company",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "AP Suite",
+    "Record to Report Suite"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4613,7 +4695,9 @@
     "https://www.genpact.com/about-us",
     "https://companiesmarketcap.com/genpact/marketcap/",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=521%205th%20Ave%2C%20New%20York%2C%20NY%2010175&benchmark=Public_AR_Current&format=json",
-    "https://api.postcodes.io/postcodes/EC2N4AY"
+    "https://api.postcodes.io/postcodes/EC2N4AY",
+    "https://en.wikipedia.org/wiki/Genpact",
+    "https://www.genpact.com/"
    ],
    "confidence": "high",
    "id": "genpact",
@@ -4644,7 +4728,9 @@
    "funding_usd_bn": null,
    "funding_note": "Publicly listed company",
    "employees": 11884,
-   "founders": [],
+   "founders": [
+    "Ulrich Dietz"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -4938,7 +5024,8 @@
    "sources": [
     "https://www.gft.com/int/en/about-us/locations",
     "https://www.gft.com/int/en/about-us/investor-relations",
-    "https://www.gft.com/dam/jcr:2285ea8c-1426-49e1-b29b-6ee5580e358a/gft-financial-report-integrated-annual-report-2025.pdf"
+    "https://www.gft.com/dam/jcr:2285ea8c-1426-49e1-b29b-6ee5580e358a/gft-financial-report-integrated-annual-report-2025.pdf",
+    "https://de.wikipedia.org/wiki/GFT_Technologies"
    ],
    "confidence": "high",
    "id": "gft-technologies",
@@ -5091,8 +5178,15 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NSE (HCLTECH)",
    "employees": 227181,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Shiv Nadar"
+   ],
+   "products": [
+    "AI Force",
+    "HCLSoftware",
+    "HCL BigFix",
+    "CloudSMART"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -5408,7 +5502,9 @@
     "https://www.hcltech.com/about-us",
     "https://companiesmarketcap.com/hcl-technologies/marketcap/",
     "https://www.hcltech.com/global-presence",
-    "https://www.hcltech.com/sites/default/files/documents/investor-reports/hcltech-q4-fy26-investor-release.pdf"
+    "https://www.hcltech.com/sites/default/files/documents/investor-reports/hcltech-q4-fy26-investor-release.pdf",
+    "https://en.wikipedia.org/wiki/HCLTech",
+    "https://www.hcltech.com/"
    ],
    "confidence": "high",
    "id": "hcltech",
@@ -5441,7 +5537,11 @@
    "funding_note": "Listed on NSE (HEXT)",
    "employees": 33844,
    "founders": [],
-   "products": [],
+   "products": [
+    "RapidX",
+    "Tensai",
+    "Amaze"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -5767,7 +5867,7 @@
     "digital",
     "public"
    ],
-   "founded": null,
+   "founded": 2002,
    "hq_city": "Chicago",
    "hq_country": "United States",
    "description": "Huron is a global professional services firm that helps private- and public-sector organisations improve performance, carry out transformation and pursue growth, combining industry expertise with analytics and technology.",
@@ -5776,7 +5876,13 @@
    "funding_note": "Publicly listed company",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Financial crimes and fraud",
+    "Managed services",
+    "Real estate advisory",
+    "Human capital and people strategy",
+    "Finance transformation and advisory"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -5965,7 +6071,9 @@
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1800%20M%20Street%20NW%2C%20Washington%2C%20DC%2020036&benchmark=Public_AR_Current&format=json",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2651%20N%20Harwood%20St%2C%20Dallas%2C%20TX%2075201&benchmark=Public_AR_Current&format=json",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1331%2017th%20Street%2C%20Denver%2C%20CO%2080202&benchmark=Public_AR_Current&format=json",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=375%20N%20Front%20Street%2C%20Columbus%2C%20OH%2043215&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=375%20N%20Front%20Street%2C%20Columbus%2C%20OH%2043215&benchmark=Public_AR_Current&format=json",
+    "https://en.wikipedia.org/wiki/Huron_Consulting_Group",
+    "https://www.huronconsultinggroup.com/en/services"
    ],
    "confidence": "medium",
    "id": "huron",
@@ -5994,7 +6102,13 @@
    "funding_note": "Private; revenue of EUR 2.2bn in 2025",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Application Services",
+    "Cloud Services",
+    "Cybersecurity",
+    "Data & AI",
+    "Digital Workplace"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6166,7 +6280,8 @@
    "sources": [
     "https://www.inetum.com/global/en/about-us/company-overview.html",
     "https://www.inetum.com/global/en/locations.html",
-    "https://api.gleif.org/api/v1/lei-records/969500HBVVT5X7A8MC60"
+    "https://api.gleif.org/api/v1/lei-records/969500HBVVT5X7A8MC60",
+    "https://www.inetum.com/global/en.html"
    ],
    "confidence": "medium",
    "id": "inetum",
@@ -6199,7 +6314,9 @@
    "funding_note": null,
    "employees": 12862,
    "founders": [],
-   "products": [],
+   "products": [
+    "CUVICmc2"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6238,7 +6355,8 @@
    ],
    "sources": [
     "https://www.ctc-g.co.jp/en/company/about/corporate/profile.html",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E8%99%8E%E3%83%8E%E9%96%80%E5%9B%9B%E4%B8%81%E7%9B%AE1-1"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E8%99%8E%E3%83%8E%E9%96%80%E5%9B%9B%E4%B8%81%E7%9B%AE1-1",
+    "https://www.ctc-g.co.jp/en/"
    ],
    "confidence": "medium",
    "id": "itochu-techno-solutions",
@@ -6263,7 +6381,7 @@
     "environmental",
     "public"
    ],
-   "founded": null,
+   "founded": 1947,
    "hq_city": "Dallas",
    "hq_country": "United States",
    "description": "Jacobs is an engineering and consulting company that plans, designs and manages infrastructure, water, transportation and advanced manufacturing projects for public and private clients.",
@@ -6271,7 +6389,9 @@
    "funding_usd_bn": null,
    "funding_note": "Publicly listed (ticker J)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Joseph J. Jacobs"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -6463,7 +6583,8 @@
     "https://www.jacobs.com/locations/europe/ireland",
     "https://www.jacobs.com/locations/asia-pacific/australia",
     "https://www.jacobs.com/locations/asia-pacific/singapore",
-    "https://www.jacobs.com/locations/asia-pacific/india"
+    "https://www.jacobs.com/locations/asia-pacific/india",
+    "https://en.wikipedia.org/wiki/Jacobs_Solutions"
    ],
    "confidence": "high",
    "id": "jacobs",
@@ -6497,7 +6618,9 @@
    "funding_note": "Listed on NSE (LTM)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "BlueVerse"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6547,7 +6670,13 @@
    "funding_note": "Listed on NSE (MPHASIS)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "NeoIP",
+    "NeoZeta",
+    "NeoCrux",
+    "DeepInsights",
+    "Mphasis.ai"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6720,7 +6849,8 @@
     "https://api.gleif.org/api/v1/lei-records/335800NSYTIQLQKUYP62",
     "https://www.mphasis.com/home/corporate/contactus.html",
     "https://companiesmarketcap.com/mphasis/marketcap/",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=41%20Madison%20Ave%2C%20New%20York%2C%20NY%2010010&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=41%20Madison%20Ave%2C%20New%20York%2C%20NY%2010010&benchmark=Public_AR_Current&format=json",
+    "https://www.mphasis.com/home/corporate/about-mphasis.html"
    ],
    "confidence": "medium",
    "id": "mphasis",
@@ -6792,7 +6922,7 @@
     "cloud",
     "public"
    ],
-   "founded": null,
+   "founded": 1996,
    "hq_city": "Munich",
    "hq_country": "Germany",
    "description": "Nagarro is a German digital engineering company that builds software and runs technology projects for companies in automotive, financial services, retail, travel and other industries.",
@@ -6800,7 +6930,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on the Frankfurt Stock Exchange",
    "employees": 18003,
-   "founders": [],
+   "founders": [
+    "Manas Fuloria",
+    "and others"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -7095,7 +7228,8 @@
     "https://www.nagarro.com/en/contact-us",
     "https://www.nagarro.com/en/investor-relations",
     "https://www.nagarro.com/hubfs/Investors/InvestorDocuments/Annual_Report_2025/Annual_report_2025_en.pdf",
-    "https://api.gleif.org/api/v1/lei-records/9845008396BA67DA9B37"
+    "https://api.gleif.org/api/v1/lei-records/9845008396BA67DA9B37",
+    "https://en.wikipedia.org/wiki/Nagarro"
    ],
    "confidence": "high",
    "id": "nagarro",
@@ -7126,8 +7260,16 @@
    "funding_usd_bn": null,
    "funding_note": "Publicly listed company",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "André Rogaczewski",
+    "Claus Jørgensen",
+    "Carsten Gomard"
+   ],
+   "products": [
+    "AMPLIO",
+    "PULSE",
+    "Feniks"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7310,7 +7452,9 @@
    "sources": [
     "https://netcompany.com/contact/",
     "https://netcompany.com/about-us/",
-    "https://netcompany.com/wp-content/uploads/2026/02/Netcompany-Annual-Report-2025.pdf"
+    "https://netcompany.com/wp-content/uploads/2026/02/Netcompany-Annual-Report-2025.pdf",
+    "https://en.wikipedia.org/wiki/Netcompany",
+    "https://netcompany.com/platforms/"
    ],
    "confidence": "high",
    "id": "netcompany",
@@ -7747,7 +7891,9 @@
    "funding_usd_bn": null,
    "funding_note": "Publicly listed company",
    "employees": 3383,
-   "founders": [],
+   "founders": [
+    "Gunnar Rejler"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -7765,7 +7911,8 @@
    ],
    "sources": [
     "https://www.rejlers.com/contact-us/",
-    "https://www.rejlers.com/app/uploads/2026/04/Rejlers_AR25_ENG.pdf"
+    "https://www.rejlers.com/app/uploads/2026/04/Rejlers_AR25_ENG.pdf",
+    "https://www.rejlers.com/this-is-rejlers/history/"
    ],
    "confidence": "high",
    "id": "rejlers",
@@ -7788,7 +7935,7 @@
     "cloud",
     "public"
    ],
-   "founded": null,
+   "founded": 1996,
    "hq_city": "Turin",
    "hq_country": "Italy",
    "description": "Reply is an Italian group of specialised technology consulting companies that help large companies build business models and systems based on AI, cloud, data, digital media and the Internet of Things.",
@@ -7796,8 +7943,15 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Euronext Milan (REY)",
    "employees": 16624,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Mario Rizzante"
+   ],
+   "products": [
+    "Brick",
+    "Silicon Shoring",
+    "LEA Reply",
+    "GaliLEA"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8096,7 +8250,10 @@
     "https://data.geopf.fr/geocodage/search?q=33%20Rue%20de%20Chateaudun%2075009%20Paris&limit=1",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=71%20S%20Wacker%20Dr%2C%20Chicago%2C%20IL%2060606&benchmark=Public_AR_Current&format=json",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3500%20Lenox%20Rd%20NE%2C%20Atlanta%2C%20GA%2030326&benchmark=Public_AR_Current&format=json",
-    "https://www.reply.com/en/investors/financial-highlights"
+    "https://www.reply.com/en/investors/financial-highlights",
+    "https://en.wikipedia.org/wiki/Reply_%28company%29",
+    "https://www.reply.com/en/company-profile",
+    "https://www.reply.com/en"
    ],
    "confidence": "medium",
    "id": "reply",
@@ -8126,8 +8283,15 @@
    "funding_usd_bn": null,
    "funding_note": "Private company",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Roland Berger"
+   ],
+   "products": [
+    "Restructuring & Turnaround",
+    "Mergers & Acquisitions",
+    "Interim Management",
+    "CRO Management"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8275,7 +8439,9 @@
     "https://www.rolandberger.com/en/locations/netherlands",
     "https://www.rolandberger.com/en/locations/romania",
     "https://www.rolandberger.com/en/locations/singapore",
-    "https://www.rolandberger.com/en/locations/sweden"
+    "https://www.rolandberger.com/en/locations/sweden",
+    "https://en.wikipedia.org/wiki/Roland_Berger_%28company%29",
+    "https://www.rolandberger.com/en?country=US"
    ],
    "confidence": "high",
    "id": "roland-berger",
@@ -8298,7 +8464,7 @@
     "risk_advisory",
     "partnership"
    ],
-   "founded": null,
+   "founded": 1964,
    "hq_city": "London",
    "hq_country": "United Kingdom",
    "description": "RSM is a global network of independent audit, tax and consulting firms with member firms in 120 countries, administered by RSM International Limited in London.",
@@ -8307,7 +8473,13 @@
    "funding_note": "Network of independent member firms",
    "employees": 56000,
    "founders": [],
-   "products": [],
+   "products": [
+    "Audit and assurance",
+    "Tax",
+    "Consulting",
+    "Digital services",
+    "Outsourcing"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8326,7 +8498,9 @@
     "https://www.rsm.global/office/global-executive-office",
     "https://www.rsm.global/global-annual-review-2025",
     "https://www.rsm.global/about-us",
-    "https://api.gleif.org/api/v1/lei-records/213800RNXPUKSPZ2MA41"
+    "https://api.gleif.org/api/v1/lei-records/213800RNXPUKSPZ2MA41",
+    "https://en.wikipedia.org/wiki/RSM_International",
+    "https://www.rsm.global/"
    ],
    "confidence": "high",
    "id": "rsm",
@@ -8356,7 +8530,9 @@
    "funding_note": null,
    "employees": 21015,
    "founders": [],
-   "products": [],
+   "products": [
+    "ProActive"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8467,7 +8643,8 @@
     "https://www.scsk.jp/corp_en/history.html",
     "https://www.scsk.jp/index_en.html",
     "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B1%9F%E6%9D%B1%E5%8C%BA%E8%B1%8A%E6%B4%B2%E4%B8%89%E4%B8%81%E7%9B%AE2-20",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%85%AB%E9%87%8D%E6%B4%B2%E4%BA%8C%E4%B8%81%E7%9B%AE2-1"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%85%AB%E9%87%8D%E6%B4%B2%E4%BA%8C%E4%B8%81%E7%9B%AE2-1",
+    "https://www.scsk.jp/corp_en/activities/index.html"
    ],
    "confidence": "high",
    "id": "scsk",
@@ -8502,7 +8679,10 @@
     "Eckhard Kucher",
     "Karl-Heinz Sebastian"
    ],
-   "products": [],
+   "products": [
+    "Simon-Kucher Engine",
+    "Simon-Kucher Elevate"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8695,7 +8875,8 @@
     "https://www.simon-kucher.com/en/country/germany",
     "https://www.simon-kucher.com/en/country/japan",
     "https://www.simon-kucher.com/en/country/singapore",
-    "https://www.simon-kucher.com/en/country/australia"
+    "https://www.simon-kucher.com/en/country/australia",
+    "https://www.simon-kucher.com/en/who-we-are/our-story"
    ],
    "confidence": "high",
    "id": "simon-kucher",
@@ -8729,7 +8910,11 @@
    "funding_note": "Listed on Euronext Paris (SOP)",
    "employees": 52814,
    "founders": [],
-   "products": [],
+   "products": [
+    "Consulting",
+    "Systems Integration",
+    "Cybersecurity"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9154,7 +9339,8 @@
    "sources": [
     "https://www.soprasteria.com/about-us/our-offices",
     "https://www.soprasteria.com/docs/librariesprovider2/sopra-steria-corporate/finance/rapports-financiers/sopra_steria_rfs_2026_en_assemblage_mel.pdf?sfvrsn=46f219db_2",
-    "https://www.soprasteria.com/docs/librariesprovider2/sopra-steria-corporate/finance/cp-fi/29102026_sop_q326-revenues_eng.pdf?sfvrsn=f3e417db_8"
+    "https://www.soprasteria.com/docs/librariesprovider2/sopra-steria-corporate/finance/cp-fi/29102026_sop_q326-revenues_eng.pdf?sfvrsn=f3e417db_8",
+    "https://www.soprasteria.com/who-are-we"
    ],
    "confidence": "high",
    "id": "sopra-steria",
@@ -9186,7 +9372,12 @@
    "funding_note": "Listed on Nasdaq Stockholm",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Architecture",
+    "Transportation infrastructure",
+    "Buildings and urban areas",
+    "Water, energy and industry"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9227,7 +9418,7 @@
     "digital",
     "public"
    ],
-   "founded": null,
+   "founded": 1989,
    "hq_city": "Bengaluru",
    "hq_country": "India",
    "description": "Tata Elxsi is an Indian design and technology services firm that provides product engineering and software for automotive, media, communications and healthcare companies.",
@@ -9425,7 +9616,8 @@
    "sources": [
     "https://www.tataelxsi.com/contact-us",
     "https://www.tataelxsi.com/investors",
-    "https://d1y69b020rytqm.cloudfront.net/PDF/Annual-Reports/June2026/Annual-Report-FY-2025-26.pdf"
+    "https://d1y69b020rytqm.cloudfront.net/PDF/Annual-Reports/June2026/Annual-Report-FY-2025-26.pdf",
+    "https://www.tataelxsi.com/about-us"
    ],
    "confidence": "high",
    "id": "tata-elxsi",
@@ -9449,7 +9641,7 @@
     "digital",
     "public"
    ],
-   "founded": null,
+   "founded": 1986,
    "hq_city": "Pune",
    "hq_country": "India",
    "description": "Tech Mahindra is an Indian IT consulting and systems integration company, part of the Mahindra Group, providing digital, network, cloud, AI and business process services in over 90 countries.",
@@ -9457,8 +9649,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NSE (TECHM)",
    "employees": 152206,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Anand Mahindra"
+   ],
+   "products": [
+    "Comviva",
+    "Pininfarina",
+    "BORN",
+    "Business Process Services",
+    "Network Services"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -10515,7 +10715,8 @@
     "https://api.postcodes.io/postcodes/EC4N4UA",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=530%207th%20Ave%2C%20New%20York%2C%20NY%2010018&benchmark=Public_AR_Current&format=json",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=179%20Lincoln%20St%2C%20Boston%2C%20MA%2002111&benchmark=Public_AR_Current&format=json",
-    "https://insights.techmahindra.com/investors/tml-q2-fy-27-press-release.pdf"
+    "https://insights.techmahindra.com/investors/tml-q2-fy-27-press-release.pdf",
+    "https://en.wikipedia.org/wiki/Tech_Mahindra"
    ],
    "confidence": "medium",
    "id": "tech-mahindra",
@@ -10537,7 +10738,7 @@
     "infrastructure",
     "public"
    ],
-   "founded": null,
+   "founded": 1966,
    "hq_city": "Pasadena",
    "hq_country": "United States",
    "description": "Tetra Tech is a US consulting and engineering firm providing technical services in water, the environment and sustainable infrastructure for government and commercial clients worldwide.",
@@ -10545,8 +10746,15 @@
    "funding_usd_bn": null,
    "funding_note": "Publicly listed (ticker TTEK)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Nicholas Boratynski",
+    "Henri Hodara",
+    "Bernard LeMéhauté",
+    "Don Stern"
+   ],
+   "products": [
+    "Tetra Tech Delta"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -10731,7 +10939,9 @@
     "https://www.tetratech.com/about/",
     "https://companiesmarketcap.com/tetra-tech/marketcap/",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3475%20East%20Foothill%20Boulevard%2C%20Pasadena%2C%20CA%2091107&benchmark=Public_AR_Current&format=json",
-    "https://www.tetratech.com/locations/"
+    "https://www.tetratech.com/locations/",
+    "https://www.tetratech.com/about/our-company/",
+    "https://en.wikipedia.org/wiki/Tetra_Tech"
    ],
    "confidence": "high",
    "id": "tetra-tech",
@@ -10764,7 +10974,11 @@
    "funding_note": "Listed on Nasdaq Helsinki",
    "employees": 14966,
    "founders": [],
-   "products": [],
+   "products": [
+    "Tieto Banktech",
+    "Tieto Caretech",
+    "Tieto Indtech"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11012,7 +11226,8 @@
    ],
    "sources": [
     "https://www.tieto.com/en/contact-us/locations/",
-    "https://www.tieto.com/siteassets/01-group/investor/files/2025/tieto_annual_report_2025.pdf"
+    "https://www.tieto.com/siteassets/01-group/investor/files/2025/tieto_annual_report_2025.pdf",
+    "https://careers.tieto.com/"
    ],
    "confidence": "high",
    "id": "tieto",
@@ -11046,7 +11261,9 @@
    "funding_note": "Listed on Tokyo Stock Exchange Prime (3626)",
    "employees": 21598,
    "founders": [],
-   "products": [],
+   "products": [
+    "SCORE LINK"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11121,7 +11338,8 @@
     "https://www.tisi.jp/en/company/network/index.html",
     "https://www.tisi.jp/documents/en/news/2026/20260714_1.pdf",
     "https://companiesmarketcap.com/tis/marketcap/",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF%E5%85%AB%E4%B8%81%E7%9B%AE17-1"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF%E5%85%AB%E4%B8%81%E7%9B%AE17-1",
+    "https://www.tisi.jp/en/services/"
    ],
    "confidence": "high",
    "id": "tisi",
@@ -11141,7 +11359,7 @@
     "cybersecurity",
     "public"
    ],
-   "founded": null,
+   "founded": 1990,
    "hq_city": "Puteaux",
    "hq_country": "France",
    "description": "Wavestone is a French consulting firm that advises large companies and public bodies on business transformation, technology, data and cybersecurity.",
@@ -11149,8 +11367,17 @@
    "funding_usd_bn": null,
    "funding_note": "Publicly listed company",
    "employees": 6365,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Michel Dancoisne",
+    "Pascal Imbert"
+   ],
+   "products": [
+    "SAP Consulting",
+    "IT Strategy & CTO Advisory",
+    "Cybersecurity",
+    "Artificial Intelligence & Data",
+    "Industry 5.0 & IoT"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11335,7 +11562,9 @@
     "https://www.wavestone.com/en/location/france/",
     "https://www.wavestone.com/en/location/germany/",
     "https://www.wavestone.com/en/locations/",
-    "https://api.gleif.org/api/v1/lei-records/969500GSN25I3B3X6F94"
+    "https://api.gleif.org/api/v1/lei-records/969500GSN25I3B3X6F94",
+    "https://fr.wikipedia.org/wiki/Wavestone",
+    "https://www.wavestone.com/en/"
    ],
    "confidence": "high",
    "id": "wavestone",
@@ -11359,7 +11588,7 @@
     "cloud",
     "public"
    ],
-   "founded": null,
+   "founded": 1945,
    "hq_city": "Bengaluru",
    "hq_country": "India",
    "description": "Wipro is an Indian IT services company providing consulting, cloud, cybersecurity, data, engineering and business process services to large companies worldwide.",
@@ -11367,8 +11596,12 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on NYSE (WIT) and in India",
    "employees": 236328,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "M. H. Hasham Premji"
+   ],
+   "products": [
+    "Wipro Intelligence"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -12268,7 +12501,8 @@
     "https://www.wipro.com/about-us/",
     "https://companiesmarketcap.com/wipro/marketcap/",
     "https://www.wipro.com/locations/",
-    "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2026-2027/q2fy27/datasheet-q2fy27.pdf"
+    "https://www.wipro.com/content/dam/nexus/en/investor/quarterly-results/2026-2027/q2fy27/datasheet-q2fy27.pdf",
+    "https://en.wikipedia.org/wiki/Wipro"
    ],
    "confidence": "high",
    "id": "wipro",
@@ -12300,7 +12534,11 @@
    "funding_note": "Publicly listed (ticker WSP.TO)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Project and Program Management",
+    "Built Ecology",
+    "Acoustics and Vibration"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -12485,7 +12723,8 @@
     "https://www.wsp.com/en-gl/who-we-are",
     "https://companiesmarketcap.com/wsp-global/marketcap/",
     "https://www.geolocator.api.geo.ca/geolocation/en/locate?q=1600%20boul%20Ren%C3%A9-L%C3%A9vesque%20Ouest%2C%20Montr%C3%A9al",
-    "https://www.wsp.com/en-gl/contact-us/offices"
+    "https://www.wsp.com/en-gl/contact-us/offices",
+    "https://www.wsp.com/en-us"
    ],
    "confidence": "high",
    "id": "wsp-global",

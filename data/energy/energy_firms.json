@@ -267,7 +267,7 @@
     "electricity",
     "public"
    ],
-   "founded": null,
+   "founded": 1909,
    "hq_city": "Rome",
    "hq_country": "Italy",
    "description": "Italian multi-utility based in Rome that distributes electricity, supplies water and treats waste.",
@@ -294,7 +294,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300Q3448N041CTH56",
     "https://www.acea.it/en/contacts",
-    "https://companiesmarketcap.com/acea/marketcap/"
+    "https://companiesmarketcap.com/acea/marketcap/",
+    "https://www.acea.it/nostra-storia"
    ],
    "confidence": "medium",
    "id": "acea",
@@ -316,7 +317,7 @@
     "hydrogen",
     "public"
    ],
-   "founded": null,
+   "founded": 2004,
    "hq_city": "Riyadh",
    "hq_country": "Saudi Arabia",
    "description": "Saudi developer, investor and operator of power generation, water desalination and green hydrogen projects.",
@@ -324,7 +325,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Saudi Exchange (2082)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Mohammad Abunayyan"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -342,7 +345,8 @@
    ],
    "sources": [
     "https://www.acwapower.com/en/contact-us/",
-    "https://companiesmarketcap.com/acwa-power/marketcap/"
+    "https://companiesmarketcap.com/acwa-power/marketcap/",
+    "https://www.acwapower.com/en/who-we-are/about-us/"
    ],
    "confidence": "medium",
    "id": "acwa-power",
@@ -804,7 +808,7 @@
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on Oslo Børs (AKRBP)",
-   "employees": null,
+   "employees": 3108,
    "founders": [],
    "products": [],
    "notable_models": [],
@@ -859,7 +863,8 @@
     "https://akerbp.com/en/contact/",
     "https://api.gleif.org/api/v1/lei-records/549300NFTY73920OYK69",
     "https://companiesmarketcap.com/aker-bp/marketcap/",
-    "https://en.wikipedia.org/wiki/Aker_BP"
+    "https://en.wikipedia.org/wiki/Aker_BP",
+    "https://akerbp.com/en/sustainability/"
    ],
    "confidence": "high",
    "id": "aker-bp",
@@ -1039,7 +1044,7 @@
     "midstream",
     "public"
    ],
-   "founded": null,
+   "founded": 1994,
    "hq_city": "Calgary",
    "hq_country": "Canada",
    "description": "Canadian energy infrastructure company that runs US natural gas utilities and a midstream business exporting propane and butane to Asia.",
@@ -1066,7 +1071,8 @@
    "sources": [
     "https://www.altagas.ca/contact",
     "https://www.altagas.ca/newsroom/news-releases/altagas-reports-strong-fourth-quarter-and-full-year-2025-results",
-    "https://companiesmarketcap.com/altagas/marketcap/"
+    "https://companiesmarketcap.com/altagas/marketcap/",
+    "https://en.wikipedia.org/wiki/AltaGas"
    ],
    "confidence": "high",
    "id": "altagas",
@@ -1136,7 +1142,7 @@
     "transmission",
     "public"
    ],
-   "founded": null,
+   "founded": 1906,
    "hq_city": "Columbus",
    "hq_country": "United States",
    "description": "US electric utility holding company whose regulated subsidiaries generate, transmit and distribute electricity.",
@@ -1163,7 +1169,8 @@
    "sources": [
     "https://www.aep.com/about/",
     "https://api.gleif.org/api/v1/lei-records/1B4S6S7G0TW5EE83BO58",
-    "https://companiesmarketcap.com/american-electric-power/marketcap/"
+    "https://companiesmarketcap.com/american-electric-power/marketcap/",
+    "https://en.wikipedia.org/wiki/American_Electric_Power"
    ],
    "confidence": "medium",
    "id": "american-electric-power",
@@ -1372,7 +1379,11 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq (APA)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Truman Anderson",
+    "Raymond Plank",
+    "Charles Arnao"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -1426,7 +1437,8 @@
     "https://api.gleif.org/api/v1/lei-records/549300VCIWLRHYVSHC79",
     "https://companiesmarketcap.com/apache-corporation/marketcap/",
     "https://en.wikipedia.org/wiki/APA_Corporation",
-    "https://apacorp.com/contact-us/"
+    "https://apacorp.com/contact-us/",
+    "https://apacorp.com/about/history/"
    ],
    "confidence": "medium",
    "id": "apa-corporation",
@@ -1531,7 +1543,7 @@
     "upstream",
     "public"
    ],
-   "founded": null,
+   "founded": 1996,
    "hq_city": "Calgary",
    "hq_country": "Canada",
    "description": "Canadian natural gas and condensate producer with operations in the Montney region of Alberta and British Columbia.",
@@ -1539,7 +1551,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Toronto Stock Exchange (ARX)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "John Dielwart"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -1557,7 +1571,9 @@
    ],
    "sources": [
     "https://www.arcresources.com/contact-us/",
-    "https://companiesmarketcap.com/arc-resources/marketcap/"
+    "https://companiesmarketcap.com/arc-resources/marketcap/",
+    "https://www.arcresources.com/who-we-are/",
+    "https://www.arcresources.com/who-we-are/our-story/"
    ],
    "confidence": "medium",
    "id": "arc-resources",
@@ -1630,7 +1646,7 @@
     "gas_utility",
     "public"
    ],
-   "founded": null,
+   "founded": 1906,
    "hq_city": "Dallas",
    "hq_country": "United States",
    "description": "US natural gas distribution and pipeline company that supplies gas to homes and businesses in several southern and midwestern states.",
@@ -1656,7 +1672,8 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/QVLWEGTD2S8GJMO8D383",
-    "https://companiesmarketcap.com/atmos-energy/marketcap/"
+    "https://companiesmarketcap.com/atmos-energy/marketcap/",
+    "https://en.wikipedia.org/wiki/Atmos_Energy"
    ],
    "confidence": "medium",
    "id": "atmos-energy",
@@ -1953,7 +1970,10 @@
    "funding_usd_bn": 2.5,
    "funding_note": "$2.5bn raised to date, as stated on its careers page; includes a $1bn Series C",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Zach Dell",
+    "Justin Lopas"
+   ],
    "products": [
     "Base Core"
    ],
@@ -2111,7 +2131,7 @@
     "downstream",
     "public"
    ],
-   "founded": null,
+   "founded": 1976,
    "hq_city": "Mumbai",
    "hq_country": "India",
    "description": "Indian oil company that refines crude oil and markets petroleum fuels, LPG and lubricants in India.",
@@ -2120,7 +2140,13 @@
    "funding_note": "Listed on National Stock Exchange of India (BPCL)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Bharatgas",
+    "MAK Lubricants",
+    "UFill",
+    "Speed",
+    "BeCafe"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2137,7 +2163,9 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/8GRDBX1TJ0PU5NCSHT72",
-    "https://companiesmarketcap.com/bharat-petroleum/marketcap/"
+    "https://companiesmarketcap.com/bharat-petroleum/marketcap/",
+    "https://en.wikipedia.org/wiki/Bharat_Petroleum",
+    "https://www.bharatpetroleum.in/index"
    ],
    "confidence": "medium",
    "id": "bharat-petroleum",
@@ -2160,7 +2188,7 @@
     "state_owned",
     "public"
    ],
-   "founded": null,
+   "founded": 1964,
    "hq_city": "New Delhi",
    "hq_country": "India",
    "description": "Indian state-owned maker of power-generation and transmission equipment, such as turbines, boilers, generators and transformers, for utilities and industry.",
@@ -2187,7 +2215,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/3358007X5FQ2R445Z747",
     "https://companiesmarketcap.com/bharat-heavy-electricals-limited/marketcap/",
-    "https://www.bhel.com/"
+    "https://www.bhel.com/",
+    "https://www.bhel.com/about-us"
    ],
    "confidence": "medium",
    "id": "bhel",
@@ -2324,7 +2353,7 @@
     "hydrogen",
     "public"
    ],
-   "founded": null,
+   "founded": 2001,
    "hq_city": "San Jose",
    "hq_country": "United States",
    "description": "US maker of solid-oxide fuel-cell systems that generate electricity on site.",
@@ -2332,8 +2361,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (BE)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "K.R. Sridhar",
+    "John Finn",
+    "Matthias Gottmann",
+    "James McElroy",
+    "Dien Nguyen"
+   ],
+   "products": [
+    "Bloom Energy Server"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2352,7 +2389,9 @@
     "https://www.bloomenergy.com/about/",
     "https://api.gleif.org/api/v1/lei-records/549300XB5J9BFW5JXV97",
     "https://companiesmarketcap.com/bloom-energy/marketcap/",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4353%20N%201st%20Street%2C%20San%20Jose%2C%20CA%2095134&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4353%20N%201st%20Street%2C%20San%20Jose%2C%20CA%2095134&benchmark=Public_AR_Current&format=json",
+    "https://en.wikipedia.org/wiki/Bloom_Energy",
+    "https://www.bloomenergy.com/company/"
    ],
    "confidence": "high",
    "id": "bloom-energy",
@@ -2528,7 +2567,7 @@
     "electricity",
     "public"
    ],
-   "founded": null,
+   "founded": 2009,
    "hq_city": "Edmonton",
    "hq_country": "Canada",
    "description": "Canadian independent power producer that develops, owns and runs natural gas and renewable power plants in Canada and the United States.",
@@ -2589,7 +2628,8 @@
     "https://www.capitalpower.com/",
     "https://api.gleif.org/api/v1/lei-records/549300QRKTEXGXYVPO80",
     "https://companiesmarketcap.com/capital-power/marketcap/",
-    "https://www.capitalpower.com/contact/"
+    "https://www.capitalpower.com/contact/",
+    "https://en.wikipedia.org/wiki/Capital_Power"
    ],
    "confidence": "medium",
    "id": "capital-power",
@@ -2780,7 +2820,7 @@
     "retail_energy",
     "public"
    ],
-   "founded": null,
+   "founded": 1997,
    "hq_city": "Windsor",
    "hq_country": "United Kingdom",
    "description": "UK energy services company that owns British Gas and runs energy trading, gas storage and power generation businesses.",
@@ -2833,7 +2873,8 @@
     "https://api.gleif.org/api/v1/lei-records/E26EDV109X6EEPBKVH76",
     "https://companiesmarketcap.com/centrica/marketcap/",
     "https://api.postcodes.io/postcodes/SL45GD",
-    "https://centricaenergy.com/contact/"
+    "https://centricaenergy.com/contact/",
+    "https://en.wikipedia.org/wiki/Centrica"
    ],
    "confidence": "medium",
    "id": "centrica",
@@ -3408,7 +3449,9 @@
     "Christoph Gebald",
     "Jan Wurzbacher"
    ],
-   "products": [],
+   "products": [
+    "Climeworks Solutions"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3785,7 +3828,11 @@
    "funding_note": "Listed on London Stock Exchange (DCC)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Flogas",
+    "Certas",
+    "Butagaz"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3803,7 +3850,9 @@
    "sources": [
     "https://www.dccenergy.com/site-services/contact-us",
     "https://api.gleif.org/api/v1/lei-records/213800UPS1QEE4TD3T45",
-    "https://companiesmarketcap.com/dcc-plc/marketcap/"
+    "https://companiesmarketcap.com/dcc-plc/marketcap/",
+    "https://www.dccenergy.com/about-us/our-history",
+    "https://www.dccenergy.com/what-we-do"
    ],
    "confidence": "medium",
    "id": "dcc-energy",
@@ -3832,7 +3881,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (DVN)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "John Nichols",
+    "J. Larry Nichols"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -3917,7 +3969,7 @@
     "electricity",
     "public"
    ],
-   "founded": null,
+   "founded": 1983,
    "hq_city": "Richmond",
    "hq_country": "United States",
    "description": "US energy company whose regulated utilities supply electricity to customers in Virginia, North Carolina and South Carolina.",
@@ -3944,7 +3996,8 @@
    "sources": [
     "https://www.dominionenergy.com/about",
     "https://api.gleif.org/api/v1/lei-records/ILUL7B6Z54MRYCF6H308",
-    "https://companiesmarketcap.com/dominion-energy/marketcap/"
+    "https://companiesmarketcap.com/dominion-energy/marketcap/",
+    "https://en.wikipedia.org/wiki/Dominion_Energy"
    ],
    "confidence": "medium",
    "id": "dominion-energy",
@@ -4095,7 +4148,7 @@
     "transmission",
     "public"
    ],
-   "founded": null,
+   "founded": 1904,
    "hq_city": "Charlotte",
    "hq_country": "United States",
    "description": "US energy holding company whose electric utilities serve 8.7 million customers in North Carolina, South Carolina, Florida, Indiana, Ohio and Kentucky; its natural gas utilities serve 1.6 million customers.",
@@ -4103,7 +4156,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (DUK)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "James Buchanan Duke",
+    "Benjamin Newton Duke"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -4122,7 +4178,8 @@
    "sources": [
     "https://www.duke-energy.com/our-company/about-us",
     "https://api.gleif.org/api/v1/lei-records/I1BZKREC126H0VB1BL91",
-    "https://companiesmarketcap.com/duke-energy/marketcap/"
+    "https://companiesmarketcap.com/duke-energy/marketcap/",
+    "https://en.wikipedia.org/wiki/Duke_Energy"
    ],
    "confidence": "high",
    "id": "duke-energy",
@@ -4146,7 +4203,7 @@
     "public",
     "state_owned"
    ],
-   "founded": null,
+   "founded": 1951,
    "hq_city": "Bogotá",
    "hq_country": "Colombia",
    "description": "Colombian state-controlled oil and gas company active in exploration and production, refining, pipelines and electricity transmission.",
@@ -4173,7 +4230,8 @@
    "sources": [
     "https://www.ecopetrol.com.co/",
     "https://api.gleif.org/api/v1/lei-records/254900IDGKCJICKBPA66",
-    "https://companiesmarketcap.com/ecopetrol/marketcap/"
+    "https://companiesmarketcap.com/ecopetrol/marketcap/",
+    "https://www.ecopetrol.com.co/wps/portal/Home/es/NuestraEmpresa/QuienesSomos/NuestraHistoria/nuestrahistoria/!ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zi_YzMnA09TQwDDFyMLQ0CXd2cjdzMLYz8nYz0C7IdFQHZ09OT/"
    ],
    "confidence": "medium",
    "id": "ecopetrol",
@@ -4196,7 +4254,7 @@
     "hydro",
     "state_owned"
    ],
-   "founded": null,
+   "founded": 1946,
    "hq_city": "Paris",
    "hq_country": "France",
    "description": "French state-owned power group that generates electricity, mainly from nuclear and hydro plants, and sells electricity and gas to customers in France and abroad.",
@@ -4416,7 +4474,8 @@
     "https://www.edf.fr/en/the-edf-group/innovating-for-the-future/rd-global-expertise/edf-rd-research-areas/industry-world/eifer-edf-s-french-german-hydrogen-expertise/eifer-research-centre",
     "https://www.edf-innovation-lab.com/contact/",
     "https://www.edf-re.com/contact/",
-    "https://www.edftrading.com/contact"
+    "https://www.edftrading.com/contact",
+    "https://www.edf.fr/en/the-edf-group/the-edf-group/history"
    ],
    "confidence": "high",
    "id": "edf",
@@ -4856,7 +4915,9 @@
    "funding_note": null,
    "employees": 31078,
    "founders": [],
-   "products": [],
+   "products": [
+    "EnBW mobility+"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4873,7 +4934,8 @@
    ],
    "sources": [
     "https://www.enbw.com/company/who-we-are/",
-    "https://api.gleif.org/api/v1/lei-records/529900JSFZ4TS59HKD79"
+    "https://api.gleif.org/api/v1/lei-records/529900JSFZ4TS59HKD79",
+    "https://www.enbw.com/"
    ],
    "confidence": "high",
    "id": "enbw",
@@ -4895,7 +4957,7 @@
     "retail_energy",
     "public"
    ],
-   "founded": null,
+   "founded": 1944,
    "hq_city": "Madrid",
    "hq_country": "Spain",
    "description": "Spanish electricity and gas company, majority-owned by Enel, that generates, distributes and sells electricity and sells gas in Spain and Portugal.",
@@ -4922,7 +4984,8 @@
    "sources": [
     "https://www.endesa.com/en",
     "https://api.gleif.org/api/v1/lei-records/549300LHK07F2CHV4X31",
-    "https://companiesmarketcap.com/endesa/marketcap/"
+    "https://companiesmarketcap.com/endesa/marketcap/",
+    "https://www.endesa.com/en/about-endesa/who-we-are/our-history"
    ],
    "confidence": "medium",
    "id": "endesa",
@@ -4996,7 +5059,7 @@
     "retail_energy",
     "public"
    ],
-   "founded": null,
+   "founded": 1962,
    "hq_city": "Rome",
    "hq_country": "Italy",
    "description": "Italian electricity and gas company that generates, distributes and sells power, with renewable-generation, grid and retail businesses in Europe and the Americas.",
@@ -5133,7 +5196,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/WOCMU6HCI0OJWNPRZS33",
     "https://companiesmarketcap.com/enel/marketcap/",
-    "https://www.enelgreenpower.com/contacts"
+    "https://www.enelgreenpower.com/contacts",
+    "https://www.enel.com/company/about-us/our-story"
    ],
    "confidence": "medium",
    "id": "enel",
@@ -5209,7 +5273,7 @@
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (5020)",
-   "employees": null,
+   "employees": 34099,
    "founders": [],
    "products": [],
    "notable_models": [],
@@ -5228,7 +5292,8 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/3538001KQ5SAOZSQTT44",
-    "https://companiesmarketcap.com/eneos-holdings/marketcap/"
+    "https://companiesmarketcap.com/eneos-holdings/marketcap/",
+    "https://www.hd.eneos.co.jp/english/about/quick_facts/"
    ],
    "confidence": "medium",
    "id": "eneos-holdings",
@@ -5683,7 +5748,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Borsa Italiana (ENI)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Enrico Mattei"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -5726,7 +5793,8 @@
     "https://api.gleif.org/api/v1/lei-records/BUCRF72VH5RBN7X3VL35",
     "https://companiesmarketcap.com/eni/marketcap/",
     "https://en.wikipedia.org/wiki/Eni",
-    "https://www.eni.com/en-IT/contacts.html"
+    "https://www.eni.com/en-IT/contacts.html",
+    "https://www.eni.com/it-IT/azienda/la-nostra-storia.html"
    ],
    "confidence": "medium",
    "id": "eni",
@@ -5795,7 +5863,7 @@
     "electricity",
     "public"
    ],
-   "founded": null,
+   "founded": 1913,
    "hq_city": "New Orleans",
    "hq_country": "United States",
    "description": "US electric utility holding company with more than 3 million electric customers and 24,600 megawatts of generating capacity.",
@@ -5822,7 +5890,8 @@
    "sources": [
     "https://www.entergy.com/about",
     "https://api.gleif.org/api/v1/lei-records/4XM3TW50JULSLG8BNC79",
-    "https://companiesmarketcap.com/entergy/marketcap/"
+    "https://companiesmarketcap.com/entergy/marketcap/",
+    "https://en.wikipedia.org/wiki/Entergy"
    ],
    "confidence": "high",
    "id": "entergy",
@@ -6168,7 +6237,7 @@
     "retail_energy",
     "state_owned"
    ],
-   "founded": null,
+   "founded": 1927,
    "hq_city": "Dublin",
    "hq_country": "Ireland",
    "description": "Irish electricity company that generates power, owns and runs electricity networks in Ireland and Northern Ireland, and supplies homes and businesses.",
@@ -6195,7 +6264,8 @@
    "sources": [
     "https://esb.ie/who-we-are/contact-us",
     "https://cdn.esb.ie/media/docs/default-source/investor-relations-documents/esb-annual-report-and-financial-statements-2025462b391a-8f8b-48d8-b770-ce225c33ea36.pdf?sfvrsn=204734a1_5",
-    "https://api.gleif.org/api/v1/lei-records/635400UFHDIQCDZ6JK11"
+    "https://api.gleif.org/api/v1/lei-records/635400UFHDIQCDZ6JK11",
+    "https://esb.ie/who-we-are/our-story"
    ],
    "confidence": "high",
    "id": "esb",
@@ -6216,7 +6286,7 @@
     "transmission",
     "state_owned"
    ],
-   "founded": null,
+   "founded": 1923,
    "hq_city": "Sandton",
    "hq_country": "South Africa",
    "description": "South African state-owned electricity utility that generates, transmits and distributes power to homes, municipalities, mines and industry.",
@@ -6242,7 +6312,8 @@
    ],
    "sources": [
     "https://www.eskom.co.za/about-eskom/contact-information/",
-    "https://www.eskom.co.za/wp-content/uploads/2025/10/Eskom-integrated-report-2025.pdf"
+    "https://www.eskom.co.za/wp-content/uploads/2025/10/Eskom-integrated-report-2025.pdf",
+    "https://www.eskom.co.za/heritage/"
    ],
    "confidence": "medium",
    "id": "eskom",
@@ -6519,7 +6590,7 @@
     "solar",
     "public"
    ],
-   "founded": null,
+   "founded": 1999,
    "hq_city": "Phoenix",
    "hq_country": "United States",
    "description": "US maker of thin-film solar PV modules.",
@@ -6583,7 +6654,8 @@
     "https://api.gleif.org/api/v1/lei-records/549300NPYMLM4NHTOF27",
     "https://companiesmarketcap.com/first-solar/marketcap/",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4300%20E%20Camelback%20Road%2C%20Phoenix%2C%20AZ%2085018&benchmark=Public_AR_Current&format=json",
-    "https://www.firstsolar.com/About-Us/Locations"
+    "https://www.firstsolar.com/About-Us/Locations",
+    "https://www.firstsolar.com/About-Us/Overview"
    ],
    "confidence": "high",
    "id": "first-solar",
@@ -6615,7 +6687,12 @@
    "funding_note": "Listed on New York Stock Exchange (FPS)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "MGM",
+    "VanTran",
+    "States",
+    "PwrQ"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6655,7 +6732,7 @@
     "transmission",
     "public"
    ],
-   "founded": null,
+   "founded": 1987,
    "hq_city": "St. John's",
    "hq_country": "Canada",
    "description": "Canadian utility holding company with regulated electric and gas utilities in Canada, the United States and the Caribbean.",
@@ -6663,7 +6740,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Toronto Stock Exchange and New York Stock Exchange (FTS)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Angus Bruneau"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -6761,7 +6840,8 @@
     "https://api.gleif.org/api/v1/lei-records/549300MQYQ9Y065XPR71",
     "https://companiesmarketcap.com/fortis/marketcap/",
     "https://en.wikipedia.org/wiki/Fort_Erie",
-    "https://en.wikipedia.org/wiki/Surrey,_British_Columbia"
+    "https://en.wikipedia.org/wiki/Surrey,_British_Columbia",
+    "https://en.wikipedia.org/wiki/Fortis_Inc."
    ],
    "confidence": "medium",
    "id": "fortis",
@@ -6843,7 +6923,11 @@
    "funding_note": "Listed on Euronext Lisbon (GALP)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Evologic",
+    "Mundo Galp",
+    "Galp Solar"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6862,7 +6946,8 @@
     "https://www.galp.com/",
     "https://api.gleif.org/api/v1/lei-records/2138003319Y7NM75FG53",
     "https://companiesmarketcap.com/galp-energia/marketcap/",
-    "https://en.wikipedia.org/wiki/Galp_Energia"
+    "https://en.wikipedia.org/wiki/Galp_Energia",
+    "https://www.galp.com/es/"
    ],
    "confidence": "medium",
    "id": "galp",
@@ -6882,7 +6967,7 @@
     "cables",
     "public"
    ],
-   "founded": null,
+   "founded": 1947,
    "hq_city": "Gunpo",
    "hq_country": "South Korea",
    "description": "South Korean maker of power cables and communication cables for utilities, construction and industry.",
@@ -7009,7 +7094,8 @@
     "https://api.gleif.org/api/v1/lei-records/549300ODJOPK4IFL1Q15",
     "https://www.gaoncable.com/eng/",
     "https://companiesmarketcap.com/gaon-cable/marketcap/",
-    "https://www.gaoncable.com/en/company/office"
+    "https://www.gaoncable.com/en/company/office",
+    "https://www.gaoncable.com/company/summary/"
    ],
    "confidence": "medium",
    "id": "gaon-cable",
@@ -7031,7 +7117,7 @@
     "electrification",
     "public"
    ],
-   "founded": null,
+   "founded": 2024,
    "hq_city": "Cambridge",
    "hq_country": "United States",
    "description": "US maker of gas, steam and wind turbines, grid equipment and electrification software for power generators and utilities.",
@@ -7057,7 +7143,8 @@
    ],
    "sources": [
     "https://www.gevernova.com/company/about",
-    "https://companiesmarketcap.com/ge-vernova/marketcap/"
+    "https://companiesmarketcap.com/ge-vernova/marketcap/",
+    "https://en.wikipedia.org/wiki/GE_Vernova"
    ],
    "confidence": "high",
    "id": "ge-vernova",
@@ -7176,7 +7263,7 @@
    "tags": [
     "fusion"
    ],
-   "founded": null,
+   "founded": 2013,
    "hq_city": "Everett",
    "hq_country": "United States",
    "description": "US developer of pulsed magneto-inertial fusion machines designed to generate electricity directly; it has agreed to supply fusion power to Microsoft.",
@@ -7190,7 +7277,10 @@
     "John Slough",
     "George Votroubek"
    ],
-   "products": [],
+   "products": [
+    "Polaris",
+    "Orion"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7239,7 +7329,10 @@
    "funding_note": "Listed on New York Stock Exchange (HP)",
    "employees": 15700,
    "founders": [],
-   "products": [],
+   "products": [
+    "FlexRig",
+    "AutoSlide"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7267,7 +7360,8 @@
    ],
    "sources": [
     "https://www.hpinc.com/contact",
-    "https://www.hpinc.com/wp-content/uploads/2026/02/HP-2025-Sustainability-Report.pdf"
+    "https://www.hpinc.com/wp-content/uploads/2026/02/HP-2025-Sustainability-Report.pdf",
+    "https://www.hpinc.com/"
    ],
    "confidence": "medium",
    "id": "helmerich-payne",
@@ -7686,7 +7780,7 @@
     "transmission",
     "public"
    ],
-   "founded": null,
+   "founded": 1888,
    "hq_city": "Shelton",
    "hq_country": "United States",
    "description": "US maker of electrical and utility products, including grid infrastructure components, connectors and wiring devices.",
@@ -7694,7 +7788,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (HUBB)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Harvey Hubbell II"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -7760,7 +7856,8 @@
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=40%20Waterview%20Drive%2C%20Shelton%2C%20CT%2006484&benchmark=Public_AR_Current&format=json",
     "https://www.hubbell.com/hubbellpowersystems/en/office-and-plants/st-louis",
     "https://www.hubbell.com/hubbellpowersystems/en/office-and-plants/shanghai-china",
-    "https://www.hubbell.com/gai-tronics/en/our-locations"
+    "https://www.hubbell.com/gai-tronics/en/our-locations",
+    "https://www.hubbell.com/hubbell/en/about-hubbell"
    ],
    "confidence": "high",
    "id": "hubbell",
@@ -7877,16 +7974,18 @@
     "switchgear",
     "public"
    ],
-   "founded": null,
+   "founded": 1962,
    "hq_city": "Seoul",
    "hq_country": "South Korea",
    "description": "South Korean maker of power transformers, switchgear and other heavy electrical equipment, with a construction business.",
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on Korea Exchange",
-   "employees": null,
+   "employees": 3266,
    "founders": [],
-   "products": [],
+   "products": [
+    "ARMOUR"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7981,7 +8080,9 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/988400IDLF9EQ95M0928",
     "https://companiesmarketcap.com/hyosung-heavy-industries-corporation/marketcap/",
-    "https://www.hyosungheavyindustries.com/kr/company/info/global-network"
+    "https://www.hyosungheavyindustries.com/kr/company/info/global-network",
+    "https://www.hyosungheavyindustries.com/kr/company/info/intro",
+    "https://www.hyosungheavyindustries.com/kr"
    ],
    "confidence": "medium",
    "id": "hyosung-heavy-industries",
@@ -8003,7 +8104,7 @@
     "hydro",
     "public"
    ],
-   "founded": null,
+   "founded": 1998,
    "hq_city": "Boise",
    "hq_country": "United States",
    "description": "Holding company of Idaho Power, an electric utility that generates and delivers electricity to customers in southern Idaho and eastern Oregon.",
@@ -8029,7 +8130,8 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/N134NUJDWN8UEFA8B673",
-    "https://companiesmarketcap.com/idacorp/marketcap/"
+    "https://companiesmarketcap.com/idacorp/marketcap/",
+    "https://www.idacorpinc.com/about-us/at-a-glance/default.aspx"
    ],
    "confidence": "medium",
    "id": "idacorp",
@@ -8050,7 +8152,7 @@
     "downstream",
     "public"
    ],
-   "founded": null,
+   "founded": 1911,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese oil company that refines crude oil and sells fuels, lubricants and petrochemicals.",
@@ -8058,7 +8160,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (5019)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Sazō Idemitsu"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -8176,7 +8280,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300P0R46FF6DUA630",
     "https://companiesmarketcap.com/idemitsu-kosan/marketcap/",
-    "https://www.idemitsu.com/en/company/network/"
+    "https://www.idemitsu.com/en/company/network/",
+    "https://en.wikipedia.org/wiki/Idemitsu_Kosan"
    ],
    "confidence": "medium",
    "id": "idemitsu-kosan",
@@ -8472,7 +8577,7 @@
     "gas_utility",
     "public"
    ],
-   "founded": null,
+   "founded": 1837,
    "hq_city": "Milan",
    "hq_country": "Italy",
    "description": "Italian natural gas distribution company that builds and runs local gas networks in Italy and Greece.",
@@ -8499,7 +8604,8 @@
    "sources": [
     "https://www.italgas.it/en/",
     "https://api.gleif.org/api/v1/lei-records/815600F25FF44EF1FA76",
-    "https://companiesmarketcap.com/italgas/marketcap/"
+    "https://companiesmarketcap.com/italgas/marketcap/",
+    "https://en.wikipedia.org/wiki/Italgas"
    ],
    "confidence": "medium",
    "id": "italgas",
@@ -8571,7 +8677,7 @@
     "transmission",
     "public"
    ],
-   "founded": null,
+   "founded": 1952,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese wholesale electricity company that runs coal, hydro and wind power stations and transmission lines and sells power to utilities, with generation projects abroad.",
@@ -8598,7 +8704,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300KMHPUAQI8VEH90",
     "https://www.jpower.co.jp/english/ir/financial/capacity_sales_employees.html",
-    "https://companiesmarketcap.com/electric-power-development/marketcap/"
+    "https://companiesmarketcap.com/electric-power-development/marketcap/",
+    "https://www.jpower.co.jp/company_info/history/"
    ],
    "confidence": "medium",
    "id": "j-power",
@@ -8676,7 +8783,7 @@
     "electricity",
     "public"
    ],
-   "founded": null,
+   "founded": 1994,
    "hq_city": "Mumbai",
    "hq_country": "India",
    "description": "Indian power company that generates and sells electricity from thermal, hydro, wind and solar plants.",
@@ -8703,7 +8810,8 @@
    "sources": [
     "https://www.jswenergy.in/contact-us",
     "https://api.gleif.org/api/v1/lei-records/3358001ZFBW2VIMBMI85",
-    "https://companiesmarketcap.com/jsw-energy/marketcap/"
+    "https://companiesmarketcap.com/jsw-energy/marketcap/",
+    "https://www.jswenergy.in/about-us"
    ],
    "confidence": "medium",
    "id": "jsw-energy",
@@ -8882,7 +8990,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (KMI)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Richard D. Kinder",
+    "William V. Morgan"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -8923,7 +9034,7 @@
     "electricity",
     "public"
    ],
-   "founded": null,
+   "founded": 1951,
    "hq_city": "Fukuoka",
    "hq_country": "Japan",
    "description": "Japanese electric utility that generates, transmits and sells electricity in the Kyushu region of Japan.",
@@ -9038,7 +9149,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300BYNZPLKQVQH430",
     "https://companiesmarketcap.com/kyushu-electric-power-company/marketcap/",
-    "https://www.kyuden.co.jp/company/outline/branch.html"
+    "https://www.kyuden.co.jp/company/outline/branch.html",
+    "https://www.kyuden.co.jp/company/outline.html"
    ],
    "confidence": "medium",
    "id": "kyushu-electric-power",
@@ -9059,7 +9171,7 @@
     "electrification",
     "public"
    ],
-   "founded": null,
+   "founded": 1904,
    "hq_city": "Limoges",
    "hq_country": "France",
    "description": "French maker of electrical and digital building infrastructure, including wiring devices, power distribution and data-centre power equipment.",
@@ -9068,7 +9180,11 @@
    "funding_note": "Listed on Euronext Paris",
    "employees": 35967,
    "founders": [],
-   "products": [],
+   "products": [
+    "BTicino",
+    "Pass & Seymour",
+    "Wiremold"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9363,7 +9479,8 @@
     "https://api.gleif.org/api/v1/lei-records/969500XXRPGD7HCAFA90",
     "https://companiesmarketcap.com/legrand/marketcap/",
     "https://www.legrand.com/en/world-presence",
-    "https://www.legrand.com/sites/default/files/Documents_PDF_Legrand/Finance/2026/autre/DUE/Legrand_URD_2025_ENGLISH_1782480263.pdf"
+    "https://www.legrand.com/sites/default/files/Documents_PDF_Legrand/Finance/2026/autre/DUE/Legrand_URD_2025_ENGLISH_1782480263.pdf",
+    "https://www.legrand.com/en/group/our-history"
    ],
    "confidence": "medium",
    "id": "legrand",
@@ -9621,7 +9738,7 @@
   },
   {
    "native_name": null,
-   "founded": null,
+   "founded": 1998,
    "parent": null,
    "funding_usd_bn": null,
    "employees": null,
@@ -9685,7 +9802,8 @@
     "https://www.meridianenergy.co.nz/about-us",
     "https://api.gleif.org/api/v1/lei-records/254900IFKXIGNCY3A092",
     "https://companiesmarketcap.com/meridian-energy/marketcap/",
-    "https://www.meridianenergy.co.nz/careers/locations"
+    "https://www.meridianenergy.co.nz/careers/locations",
+    "https://en.wikipedia.org/wiki/Meridian_Energy"
    ],
    "id": "meridian-energy",
    "segments": [
@@ -9716,7 +9834,10 @@
    "funding_note": "Listed on Budapest Stock Exchange (MOL)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "EVO Fuels",
+    "Fresh Corner"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9756,7 +9877,7 @@
     "downstream",
     "public"
    ],
-   "founded": null,
+   "founded": 1970,
    "hq_city": "Marousi",
    "hq_country": "Greece",
    "description": "Greek oil refiner that produces and sells fuels, lubricants and other petroleum products.",
@@ -9783,7 +9904,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/213800U3Y9UL7Y4QVM11",
     "https://www.moh.gr/en/",
-    "https://companiesmarketcap.com/motor-oil-hellas-corinth-refineries/marketcap/"
+    "https://companiesmarketcap.com/motor-oil-hellas-corinth-refineries/marketcap/",
+    "https://en.wikipedia.org/wiki/Motor_Oil_Hellas"
    ],
    "confidence": "medium",
    "id": "motor-oil-hellas",
@@ -9954,7 +10076,7 @@
     "gas_utility",
     "public"
    ],
-   "founded": null,
+   "founded": 1902,
    "hq_city": "Williamsville",
    "hq_country": "United States",
    "description": "US natural gas company that produces and gathers gas in Appalachia, runs pipelines and storage, and supplies utility customers in New York and Pennsylvania.",
@@ -9981,7 +10103,8 @@
    "sources": [
     "https://investor.nationalfuelgas.com/home/default.aspx",
     "https://api.gleif.org/api/v1/lei-records/8JB38FFW1Y3C1HM8E841",
-    "https://companiesmarketcap.com/national-fuel-gas/marketcap/"
+    "https://companiesmarketcap.com/national-fuel-gas/marketcap/",
+    "https://www.nationalfuel.com/corporate/history/"
    ],
    "confidence": "medium",
    "id": "national-fuel-gas",
@@ -10194,7 +10317,7 @@
     "sustainable_fuels",
     "public"
    ],
-   "founded": null,
+   "founded": 1948,
    "hq_city": "Espoo",
    "hq_country": "Finland",
    "description": "Finnish oil refiner that produces petroleum fuels, renewable diesel and sustainable aviation fuel and sells them worldwide.",
@@ -10375,7 +10498,7 @@
     "solar",
     "public"
    ],
-   "founded": null,
+   "founded": 1981,
    "hq_city": "Wall Township",
    "hq_country": "United States",
    "description": "US energy company that distributes natural gas in New Jersey and also runs gas storage, pipeline, energy services and solar businesses.",
@@ -10403,7 +10526,8 @@
     "https://investor.njresources.com/home/default.aspx",
     "https://www.njresources.com/contact-us/index.aspx",
     "https://api.gleif.org/api/v1/lei-records/549300QKBSQBIX4DQ583",
-    "https://companiesmarketcap.com/new-jersey-resources/marketcap/"
+    "https://companiesmarketcap.com/new-jersey-resources/marketcap/",
+    "https://en.wikipedia.org/wiki/New_Jersey_Resources"
    ],
    "confidence": "high",
    "id": "new-jersey-resources",
@@ -10432,7 +10556,10 @@
    "funding_note": "Listed on Euronext Paris (NEX)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "MOBIWAY",
+    "CableLoop"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -10461,7 +10588,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/96950015FU78G84UIV14",
     "https://companiesmarketcap.com/nexans/marketcap/",
-    "https://www.nexans.ca/en/About-Us/Locations.html"
+    "https://www.nexans.ca/en/About-Us/Locations.html",
+    "https://www.nexans.com/"
    ],
    "confidence": "high",
    "id": "nexans",
@@ -10718,7 +10846,7 @@
     "transmission",
     "public"
    ],
-   "founded": null,
+   "founded": 1891,
    "hq_city": "Copenhagen",
    "hq_country": "Denmark",
    "description": "Danish maker of power cables and cable systems, including high-voltage onshore and submarine cables for grids and offshore wind.",
@@ -10726,7 +10854,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq Copenhagen",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Hans Peter Prior"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -10911,7 +11041,8 @@
     "https://api.gleif.org/api/v1/lei-records/529900197LKWCEQ0NL18",
     "https://companiesmarketcap.com/nkt/marketcap/",
     "https://www.nkt.com/",
-    "https://www.nkt.com/contact?tab=locations"
+    "https://www.nkt.com/contact?tab=locations",
+    "https://en.wikipedia.org/wiki/NKT_A/S"
    ],
    "confidence": "high",
    "id": "nkt",
@@ -11047,7 +11178,10 @@
    "funding_note": "Listed on Frankfurt Stock Exchange (NDX1)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Delta4000 Series",
+    "Delta Series"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11220,7 +11354,8 @@
     "https://www.nordex-online.com/en/south-africa/",
     "https://www.nordex-online.com/en/spain/",
     "https://www.nordex-online.com/en/turkey/",
-    "https://www.nordex-online.com/en/uk-ireland/"
+    "https://www.nordex-online.com/en/uk-ireland/",
+    "https://www.nordex-online.com/en/"
    ],
    "confidence": "high",
    "id": "nordex",
@@ -11411,7 +11546,13 @@
    "funding_note": "Valued at $9bn in May 2024",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Intelligent Octopus",
+    "Cosy",
+    "Electroverse",
+    "Octoplus",
+    "Zero Bills"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11429,7 +11570,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/213800Q9ZJB7ZIT7WN80",
     "https://octopus.energy/press/Octopus-Energy-valuation-increases-to-9bn-following-further-commitments-from-existing-investors/",
-    "https://octopus.energy/about-us/"
+    "https://octopus.energy/about-us/",
+    "https://octopus.energy/"
    ],
    "confidence": "high",
    "id": "octopus-energy",
@@ -11619,7 +11761,10 @@
    "funding_note": "Listed on Vienna Stock Exchange (OMV)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "ReOil",
+    "OMV SmartPass"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11824,7 +11969,7 @@
     "gas_utility",
     "public"
    ],
-   "founded": null,
+   "founded": 2014,
    "hq_city": "Tulsa",
    "hq_country": "United States",
    "description": "US natural gas utility that distributes gas to homes and businesses in Kansas, Oklahoma and Texas.",
@@ -11850,7 +11995,8 @@
    ],
    "sources": [
     "https://www.onegas.com/about-one-gas/default.aspx",
-    "https://companiesmarketcap.com/one-gas/marketcap/"
+    "https://companiesmarketcap.com/one-gas/marketcap/",
+    "https://en.wikipedia.org/wiki/One_Gas"
    ],
    "confidence": "high",
    "id": "one-gas",
@@ -11920,7 +12066,7 @@
     "national_oil_company",
     "public"
    ],
-   "founded": null,
+   "founded": 1956,
    "hq_city": "New Delhi",
    "hq_country": "India",
    "description": "Indian oil and gas company that explores for and produces crude oil and natural gas in India and abroad.",
@@ -12046,7 +12192,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/335800FPDZ9MRSNO7N41",
     "https://companiesmarketcap.com/oil-and-natural-gas/marketcap/",
-    "https://ongcindia.com/web/eng/about-ongc/contact-us-1"
+    "https://ongcindia.com/web/eng/about-ongc/contact-us-1",
+    "https://en.wikipedia.org/wiki/Oil_and_Natural_Gas_Corporation"
    ],
    "confidence": "medium",
    "id": "ongc",
@@ -12117,7 +12264,7 @@
     "gas_utility",
     "public"
    ],
-   "founded": null,
+   "founded": 2000,
    "hq_city": "Sydney",
    "hq_country": "Australia",
    "description": "Australian energy company that generates electricity and sells electricity, gas and LPG to homes and businesses.",
@@ -12143,7 +12290,8 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/ZSN2LWNPYW6ISMRUC664",
-    "https://companiesmarketcap.com/origin-energy/marketcap/"
+    "https://companiesmarketcap.com/origin-energy/marketcap/",
+    "https://en.wikipedia.org/wiki/Origin_Energy"
    ],
    "confidence": "medium",
    "id": "origin-energy",
@@ -12165,7 +12313,7 @@
     "energy_storage",
     "public"
    ],
-   "founded": null,
+   "founded": 1965,
    "hq_city": "Reno",
    "hq_country": "United States",
    "description": "US developer and operator of geothermal power plants that also makes geothermal power equipment and runs battery-storage projects.",
@@ -12173,7 +12321,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Lucien Y. Bronicki",
+    "Dita Bronicki"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -12192,7 +12343,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/5493000TSHHWY24VHM09",
     "https://companiesmarketcap.com/ormat-technologies/marketcap/",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6140%20Plumas%20Street%2C%20Reno%2C%20NV%2089519&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=6140%20Plumas%20Street%2C%20Reno%2C%20NV%2089519&benchmark=Public_AR_Current&format=json",
+    "https://www.ormat.com/en/company/welcome/history/"
    ],
    "confidence": "medium",
    "id": "ormat-technologies",
@@ -12285,7 +12437,7 @@
     "downstream",
     "public"
    ],
-   "founded": null,
+   "founded": 2008,
    "hq_city": "Parsippany",
    "hq_country": "United States",
    "description": "US independent oil refiner that supplies transportation fuels, heating oil, lubricants and petrochemical feedstocks.",
@@ -12323,7 +12475,8 @@
    "sources": [
     "https://www.pbfenergy.com/contact-us/",
     "https://api.gleif.org/api/v1/lei-records/2549003PBEDCSZMZIY02",
-    "https://companiesmarketcap.com/pbf-energy/marketcap/"
+    "https://companiesmarketcap.com/pbf-energy/marketcap/",
+    "https://en.wikipedia.org/wiki/PBF_Energy"
    ],
    "confidence": "high",
    "id": "pbf-energy",
@@ -12585,7 +12738,7 @@
     "downstream",
     "state_owned"
    ],
-   "founded": null,
+   "founded": 1974,
    "hq_city": "Kuala Lumpur",
    "hq_country": "Malaysia",
    "description": "Malaysian state oil and gas company that explores for and produces oil and gas, sells liquefied natural gas, refines oil, and makes petrochemicals and lubricants.",
@@ -12678,7 +12831,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/5493003RZQYJM7QGNE15",
     "https://www.petronas.com/global-directory-contact-us",
-    "https://www.petronas.com/integrated-report-2024/assets/pdf/by-section/6.%20PIR24_Sustainability%20Performance%20Review.pdf"
+    "https://www.petronas.com/integrated-report-2024/assets/pdf/by-section/6.%20PIR24_Sustainability%20Performance%20Review.pdf",
+    "https://en.wikipedia.org/wiki/Petronas"
    ],
    "confidence": "medium",
    "id": "petronas",
@@ -12761,7 +12915,7 @@
     "downstream",
     "state_owned"
    ],
-   "founded": null,
+   "founded": 1969,
    "hq_city": "Lima",
    "hq_country": "Peru",
    "description": "Peruvian state oil company that refines crude oil and distributes and sells fuels, and runs the country's northern crude oil pipeline.",
@@ -12788,7 +12942,8 @@
    "sources": [
     "https://www.petroperu.com.pe/contactanos/",
     "https://www.petroperu.com.pe/Storage/tbl_documentos_varios/fld_1160_Documento_file/676-w8Nt7Tg4Ow0If3M.pdf",
-    "https://api.gleif.org/api/v1/lei-records/549300ZMGDLC9JT2OR80"
+    "https://api.gleif.org/api/v1/lei-records/549300ZMGDLC9JT2OR80",
+    "https://www.petroperu.com.pe/acerca-de-petroperu/historia/"
    ],
    "confidence": "high",
    "id": "petroperu",
@@ -12906,7 +13061,7 @@
     "downstream",
     "public"
    ],
-   "founded": null,
+   "founded": 2012,
    "hq_city": "Houston",
    "hq_country": "United States",
    "description": "American downstream and midstream energy company that refines crude oil, transports and processes natural gas liquids, and markets fuels and lubricants.",
@@ -12915,7 +13070,11 @@
    "funding_note": "Listed on New York Stock Exchange (PSX)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Phillips 66",
+    "Conoco",
+    "76"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -12978,7 +13137,8 @@
     "https://www.phillips66.com/",
     "https://www.phillips66.com/corporate-locations/",
     "https://en.wikipedia.org/wiki/Bartlesville%2C_Oklahoma",
-    "https://companiesmarketcap.com/phillips-66/marketcap/"
+    "https://companiesmarketcap.com/phillips-66/marketcap/",
+    "https://www.phillips66.com/history/"
    ],
    "confidence": "high",
    "id": "phillips-66",
@@ -13000,7 +13160,7 @@
     "electricity",
     "public"
    ],
-   "founded": null,
+   "founded": 1985,
    "hq_city": "Phoenix",
    "hq_country": "United States",
    "description": "Holding company of Arizona Public Service, an electric utility that generates and delivers electricity to customers in Arizona.",
@@ -13027,7 +13187,8 @@
    "sources": [
     "https://www.pinnaclewest.com/about-us/",
     "https://api.gleif.org/api/v1/lei-records/TWSEY0NEDUDCKS27AH81",
-    "https://companiesmarketcap.com/pinnacle-west-capital/marketcap/"
+    "https://companiesmarketcap.com/pinnacle-west-capital/marketcap/",
+    "https://en.wikipedia.org/wiki/Pinnacle_West_Capital"
    ],
    "confidence": "medium",
    "id": "pinnacle-west-capital",
@@ -13209,15 +13370,18 @@
     "electricity",
     "public"
    ],
-   "founded": null,
+   "founded": 1888,
    "hq_city": "Portland",
    "hq_country": "United States",
    "description": "Oregon electric utility that generates, transmits and distributes electricity to customers in the Portland area and the Willamette Valley.",
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (POR)",
-   "employees": null,
-   "founders": [],
+   "employees": 2877,
+   "founders": [
+    "Parker F. Morey",
+    "Edward L. Eastham"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -13236,7 +13400,9 @@
    "sources": [
     "https://portlandgeneral.com/about",
     "https://api.gleif.org/api/v1/lei-records/GJOUP9M7C39GLSK9R870",
-    "https://companiesmarketcap.com/portland-general-electric/marketcap/"
+    "https://companiesmarketcap.com/portland-general-electric/marketcap/",
+    "https://en.wikipedia.org/wiki/Portland_General_Electric",
+    "https://portlandgeneral.com/about/info/quick-facts"
    ],
    "confidence": "medium",
    "id": "portland-general-electric",
@@ -13413,7 +13579,10 @@
     "Martin Kubie",
     "Jonathan Schilling"
    ],
-   "products": [],
+   "products": [
+    "Stellaris",
+    "Alpha"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -13453,7 +13622,8 @@
    "sources": [
     "https://www.proximafusion.com/about",
     "https://www.proximafusion.com/legal/imprint",
-    "https://api.gleif.org/api/v1/lei-records/3912006JENIXRJ4ROT37"
+    "https://api.gleif.org/api/v1/lei-records/3912006JENIXRJ4ROT37",
+    "https://www.proximafusion.com/"
    ],
    "confidence": "high",
    "id": "proxima-fusion",
@@ -13484,7 +13654,9 @@
    "funding_note": "Listed on Borsa Italiana",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "P-Laser"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -13597,7 +13769,8 @@
     "https://fr.prysmian.com/nous-contacter",
     "https://tr.prysmian.com/tr/iletisim",
     "https://mx.prysmian.com/es/contact-us",
-    "https://in.prysmian.com/contact-us"
+    "https://in.prysmian.com/contact-us",
+    "https://www.prysmian.com/en"
    ],
    "confidence": "high",
    "id": "prysmian",
@@ -13619,7 +13792,7 @@
     "gas_utility",
     "public"
    ],
-   "founded": null,
+   "founded": 1903,
    "hq_city": "Newark",
    "hq_country": "United States",
    "description": "US energy company whose utility PSE&G delivers electricity and natural gas in New Jersey and whose PSEG Power unit generates electricity.",
@@ -13646,7 +13819,8 @@
    "sources": [
     "https://corporate.pseg.com/aboutpseg",
     "https://api.gleif.org/api/v1/lei-records/PUSS41EMO3E6XXNV3U28",
-    "https://companiesmarketcap.com/pseg/marketcap/"
+    "https://companiesmarketcap.com/pseg/marketcap/",
+    "https://corporate.pseg.com/aboutpseg/companyinformation/factsandfigures"
    ],
    "confidence": "medium",
    "id": "pseg",
@@ -13667,7 +13841,7 @@
     "upstream",
     "public"
    ],
-   "founded": null,
+   "founded": 1985,
    "hq_city": "Bangkok",
    "hq_country": "Thailand",
    "description": "Thai oil and gas company that explores for and produces petroleum in Thailand and abroad.",
@@ -13693,7 +13867,8 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/2549001O8YYGP5N7Q076",
-    "https://companiesmarketcap.com/ptt-exploration-and-production/marketcap/"
+    "https://companiesmarketcap.com/ptt-exploration-and-production/marketcap/",
+    "https://www.pttep.com/en/our-company/our-journey"
    ],
    "confidence": "medium",
    "id": "pttep",
@@ -13716,7 +13891,7 @@
     "electricity",
     "public"
    ],
-   "founded": null,
+   "founded": 1985,
    "hq_city": "Alcobendas",
    "hq_country": "Spain",
    "description": "Spanish group that runs Spain's high-voltage electricity transmission grid through Red Eléctrica and also owns telecommunications and satellite businesses.",
@@ -13743,7 +13918,8 @@
    "sources": [
     "https://www.redeia.com/en/about-us",
     "https://api.gleif.org/api/v1/lei-records/5493009HMD0C90GUV498",
-    "https://companiesmarketcap.com/red-electrica/marketcap/"
+    "https://companiesmarketcap.com/red-electrica/marketcap/",
+    "https://www.redeia.com/en/about-us/who-we-are"
    ],
    "confidence": "medium",
    "id": "redeia",
@@ -13772,8 +13948,12 @@
    "funding_usd_bn": null,
    "funding_note": "Raised $425M in a Series E round that closed in January 2026",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "JB Straubel"
+   ],
+   "products": [
+    "Redwood Energy"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -13827,16 +14007,21 @@
     "upstream",
     "public"
    ],
-   "founded": null,
+   "founded": 1958,
    "hq_city": "Mumbai",
    "hq_country": "India",
    "description": "Indian conglomerate whose largest business refines crude oil and makes fuels and petrochemicals; it also runs retail stores, telecoms and oil and gas production.",
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on National Stock Exchange of India (RELIANCE)",
-   "employees": null,
-   "founders": [],
-   "products": [],
+   "employees": 419911,
+   "founders": [
+    "Dhirubhai Ambani"
+   ],
+   "products": [
+    "Jio",
+    "Reliance Retail"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -13855,7 +14040,11 @@
     "https://www.ril.com/contact-us",
     "https://api.gleif.org/api/v1/lei-records/5493003UOETFYRONLG31",
     "https://www.ril.com/sites/default/files/2026-04/24042026_Media_Release_RIL_Q4_FY2025-26_Financial_and_Operational_Performance.pdf",
-    "https://companiesmarketcap.com/reliance-industries/marketcap/"
+    "https://companiesmarketcap.com/reliance-industries/marketcap/",
+    "https://en.wikipedia.org/wiki/Reliance_Industries",
+    "https://www.ril.com/about/our-history",
+    "https://www.ril.com/careers",
+    "https://www.ril.com/"
    ],
    "confidence": "high",
    "id": "reliance-industries",
@@ -13886,7 +14075,11 @@
    "funding_note": "Listed on Bolsa de Madrid (REP)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Waylet",
+    "Vivit",
+    "WiBLE"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -13951,7 +14144,8 @@
     "https://companiesmarketcap.com/repsol/marketcap/",
     "https://en.wikipedia.org/wiki/Repsol",
     "https://www.repsol.com/en/products-and-services/trading/our-offices/index.cshtml",
-    "https://www.repsol.com/en/about-us/where-we-work/repsol-worldwide/europe/index.cshtml"
+    "https://www.repsol.com/en/about-us/where-we-work/repsol-worldwide/europe/index.cshtml",
+    "https://www.repsol.com/es/index.cshtml"
    ],
    "confidence": "high",
    "id": "repsol",
@@ -14045,7 +14239,7 @@
     "hvdc",
     "division"
    ],
-   "founded": null,
+   "founded": 2000,
    "hq_city": "Puteaux",
    "hq_country": "France",
    "description": "French transmission system operator that runs, maintains and expands the country's high-voltage and extra-high-voltage electricity grid.",
@@ -14071,7 +14265,8 @@
    ],
    "sources": [
     "https://www.rte-france.com/contacter-rte",
-    "https://assets.rte-france.com/prod/public/2026-04/2026-04-01-rapport-de-gestion-2025.pdf"
+    "https://assets.rte-france.com/prod/public/2026-04/2026-04-01-rapport-de-gestion-2025.pdf",
+    "https://www.rte-france.com/decouvrir-rte/histoire"
    ],
    "confidence": "high",
    "id": "rte",
@@ -14095,7 +14290,7 @@
     "solar",
     "public"
    ],
-   "founded": null,
+   "founded": 1898,
    "hq_city": "Essen",
    "hq_country": "Germany",
    "description": "German power company that generates electricity from wind, solar, hydro, gas and other sources and trades electricity, gas and emission allowances through RWE Supply & Trading.",
@@ -14288,7 +14483,8 @@
     "https://www.rwe.com/en/the-group/",
     "https://api.gleif.org/api/v1/lei-records/529900GB7KCA94ACC940",
     "https://companiesmarketcap.com/rwe/marketcap/",
-    "https://www.rwe.com/en/rwe-careers-portal/why-work-here/global-presence/"
+    "https://www.rwe.com/en/rwe-careers-portal/why-work-here/global-presence/",
+    "https://www.rwe.com/en/the-group/history/"
    ],
    "confidence": "medium",
    "id": "rwe",
@@ -14364,7 +14560,11 @@
    "funding_note": "Listed on Borsa Italiana (SPM)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Snamprogetti Urea",
+    "Bluenzyme",
+    "Hydrone"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -14549,7 +14749,8 @@
     "https://www.saipem.com/en/offices-contacts",
     "https://api.gleif.org/api/v1/lei-records/549300PHV8MBDHWB8X12",
     "https://companiesmarketcap.com/saipem/marketcap/",
-    "https://en.wikipedia.org/wiki/Saipem"
+    "https://en.wikipedia.org/wiki/Saipem",
+    "https://www.saipem.com/en/about-us/saipem-history"
    ],
    "confidence": "high",
    "id": "saipem",
@@ -14733,7 +14934,12 @@
    "funding_note": "Listed on Euronext Amsterdam (SBMO)",
    "employees": 6851,
    "founders": [],
-   "products": [],
+   "products": [
+    "Fast4Ward",
+    "SBM+ Platform",
+    "CALM Buoy Mooring System",
+    "Tower Loading Unit"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -14861,7 +15067,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300RDGCRYZ5QE6513",
     "https://www.sbmoffshore.com/contact-us/",
-    "https://www.sbmoffshore.com/wp-content/uploads/2026/02/SBM-Offshore-Annual-Report-2025.pdf"
+    "https://www.sbmoffshore.com/wp-content/uploads/2026/02/SBM-Offshore-Annual-Report-2025.pdf",
+    "https://www.sbmoffshore.com/"
    ],
    "confidence": "high",
    "id": "sbm-offshore",
@@ -14882,7 +15089,7 @@
     "switchgear",
     "public"
    ],
-   "founded": null,
+   "founded": 1836,
    "hq_city": "Rueil-Malmaison",
    "hq_country": "France",
    "description": "French maker of electrical distribution and energy-management equipment, industrial automation products and related software.",
@@ -14890,8 +15097,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Euronext Paris (SU)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Eugène Schneider",
+    "Adolphe Schneider"
+   ],
+   "products": [
+    "EcoStruxure",
+    "Square D",
+    "APC",
+    "Modicon"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -14999,7 +15214,9 @@
     "https://companiesmarketcap.com/schneider-electric/marketcap/",
     "https://www.se.com/ww/en/about-us/",
     "https://www.se.com/ae/en/work/support/offices/offices/",
-    "https://www.se.com/au/en/about-us/office-locations/"
+    "https://www.se.com/au/en/about-us/office-locations/",
+    "https://en.wikipedia.org/wiki/Schneider_Electric",
+    "https://www.se.com/ww/en/about-us/company-profile/history/schneider-electric-history/"
    ],
    "confidence": "high",
    "id": "schneider-electric",
@@ -15352,7 +15569,7 @@
     "oilfield_services",
     "public"
    ],
-   "founded": null,
+   "founded": 1926,
    "hq_city": "Houston",
    "hq_country": "United States",
    "description": "Oilfield services and technology company supplying reservoir characterization, drilling, production and digital services and equipment to oil and gas operators.",
@@ -15360,8 +15577,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (SLB)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Conrad Schlumberger",
+    "Marcel Schlumberger"
+   ],
+   "products": [
+    "Delfi",
+    "Lumi",
+    "Tela",
+    "OneSubsea"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -15403,7 +15628,8 @@
     "https://api.gleif.org/api/v1/lei-records/213800ZUA17OK3QLGM62",
     "https://companiesmarketcap.com/schlumberger/marketcap/",
     "https://www.slb.com/zh-cn/about/who-we-are/our-global-presence/slb-china/chg-locations",
-    "https://www.slb.com/newsroom/updates/2023/slb-opens-new-regional-office-in-lagos"
+    "https://www.slb.com/newsroom/updates/2023/slb-opens-new-regional-office-in-lagos",
+    "https://en.wikipedia.org/wiki/SLB"
    ],
    "confidence": "medium",
    "id": "slb",
@@ -15516,7 +15742,7 @@
     "midstream",
     "public"
    ],
-   "founded": null,
+   "founded": 1941,
    "hq_city": "Milan",
    "hq_country": "Italy",
    "description": "Italian gas infrastructure company that runs natural gas transport, storage and regasification networks.",
@@ -15542,7 +15768,8 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/8156002278562044AF79",
-    "https://companiesmarketcap.com/snam/marketcap/"
+    "https://companiesmarketcap.com/snam/marketcap/",
+    "https://en.wikipedia.org/wiki/Snam"
    ],
    "confidence": "medium",
    "id": "snam",
@@ -15617,7 +15844,7 @@
     "downstream",
     "state_owned"
    ],
-   "founded": null,
+   "founded": 1976,
    "hq_city": "Luanda",
    "hq_country": "Angola",
    "description": "Angolan state oil company that explores for and produces oil and gas, refines crude oil and distributes fuels in Angola.",
@@ -15643,7 +15870,8 @@
    ],
    "sources": [
     "https://www.sonangol.co.ao/contactos/",
-    "https://www.sonangol.co.ao/wp-content/uploads/2026/10/Relatorio-Anual-e-Contas-2025.pdf"
+    "https://www.sonangol.co.ao/wp-content/uploads/2026/10/Relatorio-Anual-e-Contas-2025.pdf",
+    "https://www.sonangol.co.ao/quem-somos/a-nossa-historia/"
    ],
    "confidence": "medium",
    "id": "sonangol",
@@ -15771,7 +15999,7 @@
     "gas_utility",
     "public"
    ],
-   "founded": null,
+   "founded": 1945,
    "hq_city": "Atlanta",
    "hq_country": "United States",
    "description": "US energy company headquartered in Atlanta that supplies electricity and natural gas to 9 million customers through its utilities.",
@@ -15799,7 +16027,8 @@
     "https://www.southerncompany.com/about.html",
     "https://www.southerncompany.com/contact-us.html",
     "https://api.gleif.org/api/v1/lei-records/549300FC3G3YU2FBZD92",
-    "https://companiesmarketcap.com/southern-company/marketcap/"
+    "https://companiesmarketcap.com/southern-company/marketcap/",
+    "https://en.wikipedia.org/wiki/Southern_Company"
    ],
    "confidence": "high",
    "id": "southern-company",
@@ -16524,7 +16753,9 @@
    "funding_note": "Listed on Shenzhen Stock Exchange (300274)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "iSolarCloud"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -16707,7 +16938,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/30030052IWC7RGVFG505",
     "https://companiesmarketcap.com/sungrow-power-supply/marketcap/",
-    "https://www.sungrowpower.com/en/about-us/contact-us"
+    "https://www.sungrowpower.com/en/about-us/contact-us",
+    "https://www.sungrowpower.com/en"
    ],
    "confidence": "high",
    "id": "sungrow",
@@ -16737,7 +16969,10 @@
    "funding_note": "Listed on New York Stock Exchange (SUN)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Sunoco",
+    "Aloha"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -16754,7 +16989,8 @@
    ],
    "sources": [
     "https://www.sunocolp.com/contact-us",
-    "https://companiesmarketcap.com/sunoco/marketcap/"
+    "https://companiesmarketcap.com/sunoco/marketcap/",
+    "https://www.sunocolp.com/about-us/history"
    ],
    "confidence": "high",
    "id": "sunoco-lp",
@@ -17129,7 +17365,7 @@
     "retail_energy",
     "public"
    ],
-   "founded": null,
+   "founded": 2006,
    "hq_city": "Katowice",
    "hq_country": "Poland",
    "description": "Polish energy group that generates, distributes and sells electricity and heat, mainly to homes and businesses in southern Poland.",
@@ -17156,7 +17392,8 @@
    "sources": [
     "https://www.tauron.pl/-/media/offer-documents/tauron/raporty-okresowe/2026/iii-kwartal/pozostale-informacje-do-raportu-za-iii-kwartal-2026-r.ashx",
     "https://www.tauron.pl/-/media/offer-documents/tauron/raporty-okresowe/2025/i-polrocze/sprawozdanie-zarzadu-z-dzialalnosci-gk-tpe-za-i-polrocze-2025.ashx",
-    "https://companiesmarketcap.com/poland/largest-companies-in-poland-by-market-cap/"
+    "https://companiesmarketcap.com/poland/largest-companies-in-poland-by-market-cap/",
+    "https://en.wikipedia.org/wiki/Tauron_Polska_Energia"
    ],
    "confidence": "high",
    "id": "tauron",
@@ -17288,7 +17525,9 @@
    "funding_note": "Listed on Euronext Paris (TE)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Capture.Now"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -17472,7 +17711,8 @@
     "https://www.ten.com/en/contact",
     "https://www.ten.com/en/about/technip-energies-at-a-glance",
     "https://api.gleif.org/api/v1/lei-records/724500FLODI49NSCIP70",
-    "https://companiesmarketcap.com/technip-energies/marketcap/"
+    "https://companiesmarketcap.com/technip-energies/marketcap/",
+    "https://www.ten.com/en"
    ],
    "confidence": "high",
    "id": "technip-energies",
@@ -17759,7 +17999,7 @@
     "electricity",
     "public"
    ],
-   "founded": null,
+   "founded": 1999,
    "hq_city": "Rome",
    "hq_country": "Italy",
    "description": "Italian transmission system operator that owns and runs the national high-voltage electricity grid.",
@@ -17786,7 +18026,8 @@
    "sources": [
     "https://www.terna.it/en/about-us",
     "https://api.gleif.org/api/v1/lei-records/8156009E94ED54DE7C31",
-    "https://companiesmarketcap.com/terna/marketcap/"
+    "https://companiesmarketcap.com/terna/marketcap/",
+    "https://en.wikipedia.org/wiki/Terna_-_Rete_Elettrica_Nazionale"
    ],
    "confidence": "medium",
    "id": "terna",
@@ -17805,7 +18046,7 @@
    "tags": [
     "advanced_reactor"
    ],
-   "founded": null,
+   "founded": 2008,
    "hq_city": "Bellevue",
    "hq_country": "United States",
    "description": "US company developing the Natrium sodium-cooled reactor with molten-salt energy storage, and producing medical isotopes.",
@@ -17813,7 +18054,11 @@
    "funding_usd_bn": null,
    "funding_note": "Raised $650m in June 2025 and at least $750m in August 2022",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Bill Gates",
+    "Nathan Myhrvold",
+    "John Gilleland"
+   ],
    "products": [
     "Natrium"
    ],
@@ -17834,7 +18079,8 @@
    "sources": [
     "https://www.terrapower.com/contact/",
     "https://www.terrapower.com/terrapower-announces-650-million-fundraise",
-    "https://www.terrapower.com/fundraise"
+    "https://www.terrapower.com/fundraise",
+    "https://www.terrapower.com/about/"
    ],
    "confidence": "high",
    "id": "terrapower",
@@ -17904,14 +18150,14 @@
     "retail_energy",
     "public"
    ],
-   "founded": null,
+   "founded": 1885,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese city-gas utility that supplies natural gas and electricity to homes and businesses in and around Tokyo.",
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (9531)",
-   "employees": null,
+   "employees": 16001,
    "founders": [],
    "products": [],
    "notable_models": [],
@@ -17930,7 +18176,9 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/353800678EIJLOQSWZ83",
-    "https://companiesmarketcap.com/tokyo-gas/marketcap/"
+    "https://companiesmarketcap.com/tokyo-gas/marketcap/",
+    "https://www.tokyo-gas.co.jp/about/history/index.html",
+    "https://www.tokyo-gas.co.jp/about/profile/index.html"
    ],
    "confidence": "medium",
    "id": "tokyo-gas",
@@ -18185,7 +18433,7 @@
     "gas_utility",
     "public"
    ],
-   "founded": null,
+   "founded": 1862,
    "hq_city": "Hong Kong",
    "hq_country": "Hong Kong",
    "description": "Hong Kong gas utility that produces and supplies town gas in Hong Kong and invests in gas distribution and other energy businesses in mainland China.",
@@ -18194,7 +18442,9 @@
    "funding_note": "Listed on Hong Kong Stock Exchange (0003)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Mia Cucina"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -18211,7 +18461,8 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/254900P7BETXGC7YU827",
-    "https://companiesmarketcap.com/hong-kong-and-china-gas/marketcap/"
+    "https://companiesmarketcap.com/hong-kong-and-china-gas/marketcap/",
+    "https://www.towngas.com/en"
    ],
    "confidence": "medium",
    "id": "towngas",
@@ -18244,7 +18495,12 @@
    "founders": [
     "Gao Jifan"
    ],
-   "products": [],
+   "products": [
+    "Vertex N",
+    "Vertex S+",
+    "TrinaTracker Vanguard",
+    "Elementa"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -18306,7 +18562,8 @@
    "sources": [
     "https://www.trinasolar.com/en-glb/about-us",
     "https://api.gleif.org/api/v1/lei-records/30030040IFQ4UMZDUU48",
-    "https://companiesmarketcap.com/trina-solar/marketcap/"
+    "https://companiesmarketcap.com/trina-solar/marketcap/",
+    "https://www.trinasolar.com/en-glb/"
    ],
    "confidence": "high",
    "id": "trina-solar",
@@ -18587,7 +18844,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (VLO)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "William Greehey"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -18680,7 +18939,12 @@
    "funding_note": "Listed on Euronext Paris (VK)",
    "employees": 12269,
    "founders": [],
-   "products": [],
+   "products": [
+    "VAM",
+    "CLEANWELL",
+    "Delphy",
+    "Smartengo"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -18766,7 +19030,8 @@
     "https://www.vallourec.com/app/uploads/2026/03/VALLOUREC-DEU-2025-ENG-MEL.pdf",
     "https://africa.vallourec.com/",
     "https://asia-pacific.vallourec.com/",
-    "https://north-sea.vallourec.com/"
+    "https://north-sea.vallourec.com/",
+    "https://www.vallourec.com/"
    ],
    "confidence": "high",
    "id": "vallourec",
@@ -18975,7 +19240,7 @@
     "transmission",
     "public"
    ],
-   "founded": null,
+   "founded": 1947,
    "hq_city": "Vienna",
    "hq_country": "Austria",
    "description": "Austrian electricity company that generates most of its power from hydropower, trades and sells electricity, and runs Austria's high-voltage grid through Austrian Power Grid.",
@@ -19001,7 +19266,8 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/5299006UDSEJCTTEJS30",
-    "https://companiesmarketcap.com/verbund/marketcap/"
+    "https://companiesmarketcap.com/verbund/marketcap/",
+    "https://www.verbund.com/en/group/company/history"
    ],
    "confidence": "medium",
    "id": "verbund",
@@ -19032,7 +19298,12 @@
    "funding_note": "Listed on Nasdaq Copenhagen (VWS)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "EnVentus platform",
+    "4 MW platform",
+    "2 MW platform",
+    "V236-15.0 MW"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -19218,7 +19489,8 @@
     "https://www.vestas.com/en/about/this-is-vestas",
     "https://www.vestas.com/en/about/our-locations/sales-and-service",
     "https://www.vestas.com/en/about/our-locations/research",
-    "https://geocoding.geo.census.gov/"
+    "https://geocoding.geo.census.gov/",
+    "https://www.vestas.com/en"
    ],
    "confidence": "high",
    "id": "vestas",
@@ -19249,7 +19521,11 @@
    "funding_note": "Listed on Euronext Paris (VIRI)",
    "employees": 3136,
    "founders": [],
-   "products": [],
+   "products": [
+    "GeoVerse",
+    "Marlin",
+    "Geovation"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -19420,7 +19696,8 @@
    ],
    "sources": [
     "https://www.viridiengroup.com/company/about-viridien/locations",
-    "https://www.viridiengroup.com/sites/default/files/2026-04/viridien_urd_2025_en.pdf"
+    "https://www.viridiengroup.com/sites/default/files/2026-04/viridien_urd_2025_en.pdf",
+    "https://www.viridiengroup.com/"
    ],
    "confidence": "high",
    "id": "viridien",
@@ -19441,7 +19718,7 @@
     "retail_energy",
     "public"
    ],
-   "founded": null,
+   "founded": 2016,
    "hq_city": "Irving",
    "hq_country": "United States",
    "description": "US power producer and retail electricity provider that generates electricity and sells it to homes and businesses.",
@@ -19468,7 +19745,8 @@
    "sources": [
     "https://vistracorp.com/",
     "https://api.gleif.org/api/v1/lei-records/549300KP43CPCUJOOG15",
-    "https://companiesmarketcap.com/vistra/marketcap/"
+    "https://companiesmarketcap.com/vistra/marketcap/",
+    "https://en.wikipedia.org/wiki/Vistra_Corp"
    ],
    "confidence": "medium",
    "id": "vistra",
@@ -19657,7 +19935,7 @@
     "upstream",
     "public"
    ],
-   "founded": null,
+   "founded": 2009,
    "hq_city": "Calgary",
    "hq_country": "Canada",
    "description": "Canadian oil and gas producer with operations in Western Canada.",
@@ -19684,7 +19962,8 @@
    "sources": [
     "https://www.wcap.ca/about/corporate-information",
     "https://api.gleif.org/api/v1/lei-records/894500UA4G4BTB67II45",
-    "https://companiesmarketcap.com/whitecap-resources/marketcap/"
+    "https://companiesmarketcap.com/whitecap-resources/marketcap/",
+    "https://en.wikipedia.org/wiki/Whitecap_Resources"
    ],
    "confidence": "high",
    "id": "whitecap-resources",
@@ -19713,7 +19992,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (WMB)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "David Williams",
+    "Miller Williams"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -20014,8 +20296,13 @@
    "funding_usd_bn": null,
    "funding_note": "More than £850m of equity raised by September 2023, including about £600m from KKR and about £270m from Infracapital",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "James Basden",
+    "Steven Meersman"
+   ],
+   "products": [
+    "ETaaS"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -20089,7 +20376,9 @@
     "https://www.zenobe.com/our-story",
     "https://www.zenobe.com/contact",
     "https://www.zenobe.com/news-and-events/zenobe-new-investment-kkr-infracapital/",
-    "https://api.gleif.org/api/v1/lei-records/213800NXBP2YE1MS1660"
+    "https://api.gleif.org/api/v1/lei-records/213800NXBP2YE1MS1660",
+    "https://www.zenobe.com/our-story/",
+    "https://www.zenobe.com/"
    ],
    "confidence": "high",
    "id": "zenobe",

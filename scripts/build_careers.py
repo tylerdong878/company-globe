@@ -107,7 +107,7 @@ def main() -> int:
         "checked": checked,
         "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board "
         + ("(Greenhouse, Lever or Ashby) or Kadoa's open quant jobs dataset (MIT licence), whichever lists more."
-           if VERTICAL == "quant" else "(Greenhouse, Lever, Ashby or Workday)."),
+           if VERTICAL == "quant" else "(Greenhouse, Lever, Ashby or Workday) or the total its own results page prints."),
         "firms": dict(sorted(out.items())),
     }
     (DATA / "careers.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

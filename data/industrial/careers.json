@@ -1,5 +1,3079 @@
 {
- "checked": "",
- "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday).",
- "firms": {}
+ "checked": "2027-01-01",
+ "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday) or the total its own results page prints.",
+ "firms": {
+  "a-o-smith": {
+   "careers": "https://www.aosmith.com/about-us/careers.html",
+   "students": null,
+   "jobs": 92,
+   "early": 10,
+   "via": "successfactors"
+  },
+  "aalberts": {
+   "careers": "https://aalberts.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aaon": {
+   "careers": "https://www.aaon.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "accelleron": {
+   "careers": "https://accelleron.com/careers",
+   "students": "https://accelleron.com/careers/students-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "acerinox": {
+   "careers": "https://www.acerinox.com/empleo/talento/ofertas-de-empleo/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ackermans-van-haaren": {
+   "careers": "https://ackermansvanhaaren.recruitee.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "acs": {
+   "careers": "https://www.grupoacs.com/conozca-acs/unete-a-nosotros",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ad-ports-group": {
+   "careers": "https://www.adportsgroup.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "adani-enterprises": {
+   "careers": "https://www.adanienterprises.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "adani-ports-and-sez": {
+   "careers": "https://careers.adani.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "addtech": {
+   "careers": "https://www.addtech.com/this-is-addtech/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "advanced-drainage-systems": {
+   "careers": "https://www.adspipe.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "af-gruppen": {
+   "careers": "https://www.afgruppen.com/careers/",
+   "students": "https://www.afgruppen.com/careers/studenter/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "agc": {
+   "careers": "https://www.agc.com/careers/index.html",
+   "students": "https://www.agc.com/recruiting/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "agnico-eagle": {
+   "careers": "https://www.agnicoeagle.com/English/careers/overview/default.aspx",
+   "students": "https://www.agnicoeagle.com/English/careers/student-experiences/default.aspx",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ahlstrom": {
+   "careers": "https://www.ahlstrom.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "airports-of-thailand": {
+   "careers": "https://www.airportthai.co.th/en/jobs-at-aot/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "akzonobel": {
+   "careers": "https://www.akzonobel.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "alamos-gold": {
+   "careers": "https://www.alamosgold.com/careers/default.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "alcoa": {
+   "careers": "https://www.alcoa.com/careers/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "allegion": {
+   "careers": "https://www.allegion.com/en/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "alleima": {
+   "careers": "https://www.alleima.com/en/careers/",
+   "students": "https://www.alleima.com/en/careers/students/",
+   "jobs": 42,
+   "early": null,
+   "via": "workday"
+  },
+  "alliance-laundry": {
+   "careers": "https://alliancelaundry.com/careers-at-alliance/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "alpla": {
+   "careers": "https://career.alpla.com/en",
+   "students": "https://career.alpla.com/en/career-level/student",
+   "jobs": 460,
+   "early": null,
+   "via": null
+  },
+  "alstom": {
+   "careers": "https://www.alstom.com/careers",
+   "students": "https://www.alstom.com/careers/students-graduates",
+   "jobs": 1671,
+   "early": null,
+   "via": "successfactors"
+  },
+  "altana": {
+   "careers": "https://www.altanagroup-careers.com/",
+   "students": "https://www.altanagroup-careers.com/entry-opportunities/entry-levels/students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "amada": {
+   "careers": "https://www.amada.co.jp/ja/recruit/",
+   "students": "https://www.amada.co.jp/ja/recruit/newgrads/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "amcor": {
+   "careers": "https://www.amcor.com/careers",
+   "students": "https://www.amcor.com/careers/graduate-programs",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "amrize": {
+   "careers": "https://www.amrize.com/us/en/careers.html",
+   "students": null,
+   "jobs": 576,
+   "early": null,
+   "via": "successfactors"
+  },
+  "an-post": {
+   "careers": "https://www.anpost.com/Working-with-An-Post",
+   "students": "https://www.anpost.com/Working-with-An-Post/Graduate-Positions",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "andritz": {
+   "careers": "https://www.andritz.com/careers-en",
+   "students": "https://www.andritz.com/careers-en/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "anglo-american": {
+   "careers": "https://www.angloamerican.com/careers",
+   "students": "https://www.angloamerican.com/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "anglogold-ashanti": {
+   "careers": "https://www.anglogoldashanti.com/careers/",
+   "students": "https://www.anglogoldashanti.com/careers/graduates-students/",
+   "jobs": 107,
+   "early": null,
+   "via": "successfactors"
+  },
+  "anhui-heli": {
+   "careers": "https://www.helichina.com/contact/job/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "antofagasta": {
+   "careers": "https://www.antofagasta.co.uk/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aptargroup": {
+   "careers": "https://www.aptar.com/en-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ardagh-group": {
+   "careers": "https://jobs.ardaghgroup.com/global/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "arkema": {
+   "careers": "https://www.arkema.com/global/en/careers/",
+   "students": "https://www.arkema.com/global/en/careers/future-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "armstrong-world-industries": {
+   "careers": "https://www.armstrong.com/en-us/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "atlas-copco": {
+   "careers": "https://www.atlascopcogroup.com/en/careers",
+   "students": "https://www.atlascopcogroup.com/en/careers/student-opportunities",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aura-minerals": {
+   "careers": "https://www.auraminerals.com/carreira/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aurizon": {
+   "careers": "https://www.aurizon.com.au/careers/working-at-aurizon",
+   "students": "https://www.aurizon.com.au/careers/working-at-aurizon/graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aurubis": {
+   "careers": "https://www.aurubis.com/en/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "austrian-post": {
+   "careers": "https://karriere.post.at/",
+   "students": "https://karriere.post.at/go/Berufseinsteiger_Trainees/3227701/",
+   "jobs": 446,
+   "early": null,
+   "via": "successfactors"
+  },
+  "autostore": {
+   "careers": "https://www.autostoresystem.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "avery-dennison": {
+   "careers": "https://www.averydennison.com/en/home/careers/overview.html",
+   "students": "https://www.averydennison.com/en/home/careers/early-career-opportunities.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "avinor": {
+   "careers": "https://om.avinor.no/en/career/work-Avinor/",
+   "students": "https://om.avinor.no/en/career/student/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "b2gold": {
+   "careers": "https://www.b2gold.com/careers/careers/default.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "balchem": {
+   "careers": "https://balchem.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "balfour-beatty": {
+   "careers": "https://www.balfourbeatty.com/careers/careers-at-balfour-beatty/",
+   "students": "https://www.balfourbeatty.com/careers/early-careers/explore-early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bane-nor": {
+   "careers": "https://www.banenor.no/jobb-og-karriere/",
+   "students": "https://www.banenor.no/jobb-og-karriere/traineeprogram/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "barrick-mining": {
+   "careers": "https://www.barrick.com/English/careers/default.aspx",
+   "students": "https://www.barrick.com/English/careers/students-and-new-grads/default.aspx",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "basf": {
+   "careers": "https://karriere.basf.com/de/de",
+   "students": "https://karriere.basf.com/de/de/einstieg/studierende",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "beijing-lirr": {
+   "careers": "https://www.bjlirr.com/job_zhuye.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bekaert": {
+   "careers": "https://www.bekaert.com/en/careers",
+   "students": "https://www.bekaert.com/en/careers/early-careers",
+   "jobs": 97,
+   "early": null,
+   "via": "successfactors"
+  },
+  "berger-paints-india": {
+   "careers": "https://www.bergerpaints.com/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "besix": {
+   "careers": "https://www.besix.com/en/careers",
+   "students": "https://www.besix.com/en/careers/internships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bilfinger": {
+   "careers": "https://www.bilfinger.com/en/careers/",
+   "students": "https://www.bilfinger.com/en/careers/career-starters/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "billerud": {
+   "careers": "https://www.billerud.com/career",
+   "students": "https://www.billerud.com/career/student",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bluescope": {
+   "careers": "https://www.bluescope.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "blum": {
+   "careers": "https://www.blum.com/us/en/company/career/openings/",
+   "students": "https://www.blum.com/us/en/company/apprenticeship/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bnbm": {
+   "careers": "https://www.bnbm.com.cn/category/talent_strategy.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "boliden": {
+   "careers": "https://www.boliden.com/english/career",
+   "students": "https://www.boliden.com/english/career/boliden-graduate-program",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "borouge": {
+   "careers": "https://www.borouge.com/en/careers/Pages/home.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "boskalis": {
+   "careers": "https://careers.boskalis.com/vacancies?utm_source=globalcorporatesite&utm_medium=referral&utm_campaign=headerlinkglobal",
+   "students": "https://careers.boskalis.com/student-starter",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bozhon-precision": {
+   "careers": "https://www.bozhon.com/about/join",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bpost": {
+   "careers": "https://bnode.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "brenntag": {
+   "careers": "https://corporate.brenntag.com/en/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "capchem": {
+   "careers": "https://www.capchem.com/rcln.html",
+   "students": "https://www.capchem.com/campus.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "capstone-copper": {
+   "careers": "https://capstonecopper.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "carrier-global": {
+   "careers": "https://jobs.carrier.com/en",
+   "students": "https://jobs.carrier.com/en/earlycareerjobs",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cathay-pacific": {
+   "careers": "https://careers.cathaypacific.com/en",
+   "students": "https://careers.cathaypacific.com/en/careers/our-teams/early-careers-students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ceske-drahy": {
+   "careers": "https://ceskedrahy.jobs.cz/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "chandra-asri": {
+   "careers": "https://careers.chandra-asri.com/",
+   "students": "https://careers.chandra-asri.com/content/GDP-Program/?locale=en_GB",
+   "jobs": 10,
+   "early": null,
+   "via": "successfactors"
+  },
+  "chengxin-lithium": {
+   "careers": "https://www.cxlithium.com/JobPosting.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "chifeng-gold": {
+   "careers": "https://www.cfgold.com/col96/index",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "china-jushi": {
+   "careers": "https://www.jushi.com/recruit",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "china-northern-rare-earth": {
+   "careers": "https://www.reht.com:443/index/Lxwm.do?TYPE_CODE=020901&LB=1",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "china-railway-hi-tech-industry": {
+   "careers": "https://www.crhic.cn/ztgycn/rlzy/rczp/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "china-railway-signal-communication": {
+   "careers": "https://www.crsc.cn/crsc/gywm/rlzy/A167002008Gone1.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "china-state-construction-engineering": {
+   "careers": "https://www.cscec.com/rlzy_new/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "chongqing-construction-engineering": {
+   "careers": "https://www.ccegc.cn/jjjg/zpxx/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "chongqing-iron-steel": {
+   "careers": "https://www.cqgt.cn/resources.thtml?t=10959",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cimc": {
+   "careers": "https://cimc.hotjob.cn/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ck-hutchison": {
+   "careers": "https://www.ckh.com.hk/en/about/career.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cleveland-cliffs": {
+   "careers": "https://careers.clevelandcliffs.com/",
+   "students": "https://careers.clevelandcliffs.com/career-paths/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "coal-india": {
+   "careers": "https://www.coalindia.in/career-cil/",
+   "students": "https://www.coalindia.in/career-cil/internship-opportunities-cil/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "codelco": {
+   "careers": "https://www.codelco.com/trabaja-en-codelco",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "commercial-metals": {
+   "careers": "https://www.cmc.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "corbion": {
+   "careers": "https://www.corbion.com/about-us/our-company/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "coromandel-international": {
+   "careers": "https://www.coromandel.biz/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "covestro": {
+   "careers": "https://www.covestro.com/en/career",
+   "students": "https://www.covestro.com/en/career/students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "crane-company": {
+   "careers": "https://www.craneco.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "create-century": {
+   "careers": "https://www.gdcci.com/join/index/",
+   "students": "https://www.gdcci.com/join/campus/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "crh": {
+   "careers": "https://www.crh.com/careers/",
+   "students": "https://www.crh.com/careers/europe-finance-graduate-program/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "croda": {
+   "careers": "https://www.croda.com/en-gb/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "crown-holdings": {
+   "careers": "https://www.crowncork.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "csx": {
+   "careers": "https://csx.com/working-at-csx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "daa": {
+   "careers": "https://www.daa.ie/careers/careers-at-daa",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dachser": {
+   "careers": "https://www.dachser.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "daifuku": {
+   "careers": "https://www.daifuku.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "daikin": {
+   "careers": "https://www.daikin.com/careers",
+   "students": "https://www.daikin.com/careers/internship",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dalian-huarui-heavy-industry": {
+   "careers": "https://www.dhidcw.com/talent4.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dangote-cement": {
+   "careers": "https://cement.dangote.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dayuan-pumps": {
+   "careers": "https://www.dayuan.com/TalentConcept/index.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "deutsche-bahn": {
+   "careers": "https://db.jobs/de-de?utm_source=deutschebahn.com&utm_content=header",
+   "students": "https://db.jobs/de-de/dein-einstieg/studierende",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dfds": {
+   "careers": "https://dfdsglobal.teamtailor.com",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "diploma": {
+   "careers": "https://www.diplomaplc.com/people/",
+   "students": "https://www.diplomaplc.com/people/graduate-programme/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dmg-mori-ag": {
+   "careers": "https://en.dmgmori-career.com/?utm_source=referral&utm_medium=dmgmori-ag&utm_campaign=dmgmori_career&utm_content=homepage",
+   "students": "https://en.dmgmori-career.com/your-entry/secondary-school-and-university-students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "do-fluoride": {
+   "careers": "https://www.dfdchem.com/recruitment.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "donaldson": {
+   "careers": "https://www.donaldson.com/en/company/careers/",
+   "students": "https://www.donaldson.com/en/company/careers/recent-graduates-students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dongfang-precision": {
+   "careers": "https://www.df-global.cn/join-us/choose",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dp-world": {
+   "careers": "https://www.dpworld.com/en/careers",
+   "students": null,
+   "jobs": 844,
+   "early": null,
+   "via": "oracle"
+  },
+  "dpm-metals": {
+   "careers": "https://dpmmetals.com/careers/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dsm-firmenich": {
+   "careers": "https://careers.dsm-firmenich.com/en/careers.html",
+   "students": "https://careers.dsm-firmenich.com/en/careers/early-career.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dsv": {
+   "careers": "https://www.dsv.com/en/careers",
+   "students": "https://www.dsv.com/en/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dupont": {
+   "careers": "https://careers.dupont.com/us/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "eastman-chemical": {
+   "careers": "https://www.eastman.com/en/careers",
+   "students": null,
+   "jobs": 71,
+   "early": null,
+   "via": null
+  },
+  "eiffage": {
+   "careers": "https://www.eiffage.com/carrieres",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "eldorado-gold": {
+   "careers": "https://www.eldoradogold.com/careers/life-eldorado",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "em-technology": {
+   "careers": "https://www.emtco.cn/jobs/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "emcor": {
+   "careers": "https://emcorgroup.com/careers",
+   "students": "https://emcorgroup.com/careers/trade-apprenticeships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "emerson-electric": {
+   "careers": "https://www.emerson.com/en/corporate/careers",
+   "students": "https://www.emerson.com/en/corporate/careers/students-and-graduate-programs",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ems-chemie": {
+   "careers": "https://www.ems-group.com/en/career/job-vacancies/",
+   "students": "https://www.ems-group.com/en/career/the-start-at-ems/young-professionals/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "endeavour-mining": {
+   "careers": "https://www.endeavourmining.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "enka": {
+   "careers": "https://www.enka.com/career/",
+   "students": "https://www.enka.com/corporate-groups/human-resources/career-development/student-internship-program/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "equinox-gold": {
+   "careers": "https://www.equinoxgold.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "erdemir": {
+   "careers": "https://www.erdemir.com.tr/kariyer",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "esab": {
+   "careers": "https://esabcorporation.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "evolution-mining": {
+   "careers": "https://evolutionmining.com/careers/",
+   "students": "https://evolutionmining.com/careers/early-careers-program/",
+   "jobs": 91,
+   "early": null,
+   "via": "successfactors"
+  },
+  "evonik": {
+   "careers": "https://www.evonik.com/en/careers.html",
+   "students": "https://www.evonik.com/en/careers/opportunities/graduates.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fedex": {
+   "careers": "https://careers.fedex.com/",
+   "students": "https://careers.fedex.com/career-areas/student-programs/",
+   "jobs": 2680,
+   "early": null,
+   "via": null
+  },
+  "fedrigoni": {
+   "careers": "https://fedrigoni.com/persone/lavora-con-noi/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ferrovial": {
+   "careers": "https://www.ferrovial.com/en/careers/",
+   "students": "https://www.ferrovial.com/en/careers/graduate-program/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ferrovie-dello-stato-italiane": {
+   "careers": "https://www.fsitaliane.it/it/carriere.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fertilisers-and-chemicals-travancore": {
+   "careers": "https://fact.co.in/home/Dynamicpages?MenuId=90",
+   "students": "https://fact.co.in/home/Dynamicpages?MenuId=909",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "first-majestic-silver": {
+   "careers": "https://www.firstmajestic.com/contact/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "first-quantum-minerals": {
+   "careers": "https://www.first-quantum.com/careers/",
+   "students": "https://www.first-quantum.com/careers/graduates-and-students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "flowserve": {
+   "careers": "https://careers.flowserve.com/?utm_source=flowserve.com&utm_medium=referral&utm_campaign=careerssite&vs=4263",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fluor": {
+   "careers": "https://www.fluor.com/careers",
+   "students": "https://www.fluor.com/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fortive": {
+   "careers": "https://careers.fortive.com/",
+   "students": "https://careers.fortive.com/students-early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fortune-brands-innovations": {
+   "careers": "https://www.fbin.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "freeport-mcmoran": {
+   "careers": "https://www.fcx.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "freudenberg": {
+   "careers": "https://www.freudenberg.com/en/careers/why-freudenberg",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "g-mining-ventures": {
+   "careers": "https://gmin.gold/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gansu-energy-chemical": {
+   "careers": "https://www.gsnhgf.cn/lxwm/zpln.htm",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gea-group": {
+   "careers": "https://www.gea.com/en/careers/",
+   "students": "https://www.gea.com/en/careers/school-students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "genesis-minerals": {
+   "careers": "https://genesisminerals.com.au/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "geodis": {
+   "careers": "https://geodis.com/us-en/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "georg-fischer": {
+   "careers": "https://www.georgfischer.com/en/about-gf/career.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gerdau": {
+   "careers": "https://careers.gerdau.com/",
+   "students": "https://careers.gerdau.com/department-tags/internship",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "getlink": {
+   "careers": "https://jobs.getlinkgroup.com/?locale=fr_FR",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "givaudan": {
+   "careers": "https://www.givaudan.com/careers",
+   "students": "https://careers.givaudan.com/global/en/trainee-programmes",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "glencore": {
+   "careers": "https://www.glencore.com/en/careers",
+   "students": "https://www.glencore.com/en/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gold-fields": {
+   "careers": "https://careers.goldfields.com/utm_source=corpsite",
+   "students": null,
+   "jobs": 24,
+   "early": null,
+   "via": "successfactors"
+  },
+  "granite-construction": {
+   "careers": "https://www.graniteconstruction.com/careers",
+   "students": "https://www.graniteconstruction.com/careers/internships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "graybar": {
+   "careers": "https://www.graybar.com/careers",
+   "students": "https://www.graybar.com/internships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gujarat-fluorochemicals": {
+   "careers": "https://gfl.co.in/Our_People.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hager-group": {
+   "careers": "https://careers.hager.com/en?utm_source=hager_group&utm_medium=referral&utm_campaign=header&utm_term=en",
+   "students": "https://careers.hager.com/en/interns",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "halma": {
+   "careers": "https://www.halma.com/careers",
+   "students": "https://www.halma.com/our-people-and-culture/working-at-halma/catalyst-programme",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hangke-technology": {
+   "careers": "https://www.chr-group.net/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hangxiao-steel-structure": {
+   "careers": "https://www.hxss.com.cn/job.html",
+   "students": "https://www.hxss.com.cn/sociology.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "haniel": {
+   "careers": "https://www.haniel.de/karriere/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hanwei-electronics": {
+   "careers": "https://hanwei.cn/join_us.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "haohua-chemical": {
+   "careers": "https://haohua.sinochem.com/haohua/jrwm/rczl/A173008001Gone1.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "heathrow-airport": {
+   "careers": "https://www.heathrow.com/company/careers",
+   "students": "https://www.heathrow.com/company/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "heidelberg-materials": {
+   "careers": "https://career.heidelbergmaterials.com/?utm_source=corporate-en&utm_medium=topnavi",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hellmann-worldwide-logistics": {
+   "careers": "https://www.hellmann.com/en/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hempel": {
+   "careers": "https://www.hempel.com/about-us/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "heraeus": {
+   "careers": "https://jobs.heraeus.com/en/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "herc-rentals": {
+   "careers": "https://careers.hercrentals.com/",
+   "students": "https://careers.hercrentals.com/go/Campus/7129800/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hhla": {
+   "careers": "https://hhla.de/karriere",
+   "students": "https://hhla.de/karriere/berufseinsteiger/ausbildung",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hindalco-industries": {
+   "careers": "https://www.hindalco.com/work-with-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hindustan-zinc": {
+   "careers": "https://www.hzlindia.com/careers/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hitachi": {
+   "careers": "https://careers.hitachi.com/",
+   "students": null,
+   "jobs": 3407,
+   "early": null,
+   "via": "workday"
+  },
+  "hochtief": {
+   "careers": "https://www.hochtief.com/careers",
+   "students": "https://www.hochtief.com/careers/students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "holcim": {
+   "careers": "https://www.holcim.com/careers",
+   "students": "https://www.holcim.com/careers/early-careers",
+   "jobs": 398,
+   "early": null,
+   "via": "successfactors"
+  },
+  "holmen": {
+   "careers": "https://www.holmen.com/en/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "honeywell": {
+   "careers": "https://www.honeywell.com/us/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hongfa": {
+   "careers": "https://www.hongfa.cn/Aboutus/Join",
+   "students": "https://hongfa.zhiye.com/Campus",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hudbay-minerals": {
+   "careers": "https://hudbayminerals.com/careers/default.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "huhtamaki": {
+   "careers": "https://www.huhtamaki.com/en/careers/",
+   "students": "https://www.huhtamaki.com/en/careers/students--graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hunan-yuneng": {
+   "careers": "https://www.hunanyuneng.com/rlzy/1.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hyundai-engineering-construction": {
+   "careers": "https://recruit.hdec.co.kr/?directpage_id=english",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "iag": {
+   "careers": "https://www.iairgroup.com/people-and-careers/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "iamgold": {
+   "careers": "https://www.iamgold.com/English/careers/default.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "icl-group": {
+   "careers": "https://www.icl-group.com/career/",
+   "students": null,
+   "jobs": 91,
+   "early": null,
+   "via": "successfactors"
+  },
+  "ictsi": {
+   "careers": "https://www.ictsi.com/our-people/current-vacancies",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "idex": {
+   "careers": "https://idexcorp.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ies-holdings": {
+   "careers": "https://www.ies-co.com/Careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "igus": {
+   "careers": "https://www.igus.com/company/careers",
+   "students": "https://www.igus.com/company/yes/students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "impala-platinum": {
+   "careers": "https://www.implats.co.za/careers.php",
+   "students": "https://www.implats.co.za/young-talent.php",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "implenia": {
+   "careers": "https://implenia.com/karriere/",
+   "students": "https://implenia.com/karriere/studierende/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "indutrade": {
+   "careers": "https://www.indutrade.com/about-indutrade/people--career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "international-paper": {
+   "careers": "https://www.internationalpaper.com/working-ip",
+   "students": "https://www.internationalpaper.com/students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "international-seaways": {
+   "careers": "https://www.intlseas.com/careers-1/default.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ivanhoe-mines": {
+   "careers": "https://ivanhoemines.simplify.hr/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jack-technology": {
+   "careers": "https://cn.chinajack.com/web/job/index?categoryId=75",
+   "students": "https://chinajack.zhiye.com/Campus",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "james-hardie": {
+   "careers": "https://www.jameshardie.com/all-about-james-hardie/careers-james-hardie/",
+   "students": null,
+   "jobs": 71,
+   "early": null,
+   "via": "successfactors"
+  },
+  "jan-de-nul": {
+   "careers": "https://jobs.jandenul.com/jobs?page=1",
+   "students": "https://jobs.jandenul.com/young-professionals",
+   "jobs": 95,
+   "early": null,
+   "via": null
+  },
+  "jchx-mining": {
+   "careers": "https://www.jchxmc.com/jobs/social-recruitment",
+   "students": "https://www.jchxmc.com/jobs/campus-recruitment",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jiangxi-copper": {
+   "careers": "https://www.jxcc.com/join/shJoinList.html",
+   "students": "https://www.jxcc.com/join/xyJoinList.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jiaozuo-wanfang-aluminium": {
+   "careers": "https://www.jzwfal.com/news/6/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jindal-stainless": {
+   "careers": "https://www.jindalstainless.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jindal-steel": {
+   "careers": "https://www.jindalsteel.in/career-opportunity",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jintian-copper": {
+   "careers": "https://wecruit.hotjob.cn/SU61d79b670dcad45571bada7b/pb/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "john-holland": {
+   "careers": "https://johnholland.com.au/join-us",
+   "students": "https://johnholland.com.au/join-us/graduate-program",
+   "jobs": 69,
+   "early": null,
+   "via": "successfactors"
+  },
+  "jsw-steel": {
+   "careers": "https://www.jswsteel.in/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jungheinrich": {
+   "careers": "https://www.jungheinrich.com/en/career",
+   "students": "https://www.jungheinrich.com/en/career/your-jungheinrich-international-graduate-programme",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "junzheng-energy-chemical": {
+   "careers": "https://junzhenggroup.zhiye.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "k-line": {
+   "careers": "https://www.kline.co.jp/ja/recruit.html",
+   "students": "https://www.kline.co.jp/ja/recruit/fresh.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kajima": {
+   "careers": "https://www.kajima.co.jp/recruit/",
+   "students": "https://www.kajima.co.jp/prof/recruit/new/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kandenko": {
+   "careers": "https://www.kandenko.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "karcher": {
+   "careers": "https://www.kaercher.com/int/inside-kaercher/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "keda-industrial": {
+   "careers": "https://www.kedachina.com.cn/job/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kemira": {
+   "careers": "https://www.kemira.com/careers/",
+   "students": null,
+   "jobs": 25,
+   "early": null,
+   "via": "successfactors"
+  },
+  "kenya-airways": {
+   "careers": "https://careers.kenya-airways.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "keolis": {
+   "careers": "https://careers.keolis.com/?locale=en_US",
+   "students": null,
+   "jobs": 359,
+   "early": null,
+   "via": "successfactors"
+  },
+  "keshun-waterproof": {
+   "careers": "https://www.keshun.com.cn/Mobile/Join/Join",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "keyence": {
+   "careers": "https://www.keyence.com/ss/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kier": {
+   "careers": "https://jobs.kier.co.uk/",
+   "students": "https://jobs.kier.co.uk/graduates",
+   "jobs": 326,
+   "early": null,
+   "via": null
+  },
+  "kiewit": {
+   "careers": "https://www.kiewit.com/careers/",
+   "students": "https://www.kiewit.com/careers/students-and-recent-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kinden": {
+   "careers": "https://www.kinden.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kingspan": {
+   "careers": "https://www.kingspan.com/en/careers/experienced-professionals",
+   "students": "https://www.kingspan.com/en/careers/graduate-programme",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kinlong-hardware": {
+   "careers": "https://www.kinlong.com/career.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kinross-gold": {
+   "careers": "https://www.kinross.com/English/careers/default.aspx",
+   "students": "https://www.kinross.com/English/careers/student-programs/default.aspx",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kion-group": {
+   "careers": "https://www.kiongroup.com/en/Careers/Career-Home/",
+   "students": "https://www.kiongroup.com/en/Careers/Career-paths/Trainees/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "klabin": {
+   "careers": "https://carreira.klabin.com.br",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "klockner-co": {
+   "careers": "https://www.kloeckner.com/karriere/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "knorr-bremse": {
+   "careers": "https://careers.knorr-bremse.com/?locale=en_US",
+   "students": "https://careers.knorr-bremse.com/content/content-ex-students/?locale=en_US",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kobe-steel": {
+   "careers": "https://www.kobelco.co.jp/recruit/",
+   "students": "https://www.kobelco-gr.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "koc-holding": {
+   "careers": "https://www.kockariyerim.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kone": {
+   "careers": "https://www.kone.com/global/en/careers.html",
+   "students": "https://www.kone.com/global/en/careers/teams/students-and-graduates.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "konecranes": {
+   "careers": "https://konecranes.careers/",
+   "students": "https://konecranes.careers/trainees-apprentices",
+   "jobs": 382,
+   "early": null,
+   "via": null
+  },
+  "korber": {
+   "careers": "https://www.koerber.com/en/careers",
+   "students": "https://jobs.koerber.com/go/Graduate-Jobs/3925801/",
+   "jobs": 239,
+   "early": 46,
+   "via": "successfactors"
+  },
+  "korea-zinc": {
+   "careers": "https://careers.koreazinc.co.kr/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ksb": {
+   "careers": "https://www.ksb.com:443/en-global/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ktk-group": {
+   "careers": "https://www.ktk.com.cn/shzp.html",
+   "students": "https://www.ktk.com.cn/xyzp.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kuehne-nagel": {
+   "careers": "https://jobs.kuehne-nagel.com/global/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lanxess": {
+   "careers": "https://career.lanxess.com/us/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "larsen-toubro": {
+   "careers": "https://www.larsentoubro.com/careers",
+   "students": "https://www.larsentoubro.com/careers/campus-engage/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lb-group": {
+   "careers": "https://www.lomonbillions.com/jobs/10921",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lg-chem": {
+   "careers": "https://www.lgchem.com:443/career/index",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lier-chemical": {
+   "careers": "https://www.lierchem.com/hr/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "linde": {
+   "careers": "https://www.lindecareers.com/en/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lixil": {
+   "careers": "https://www.lixil.com/en/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "logista": {
+   "careers": "https://www.logista.com/en/home/join-us/our-values.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "longhua-technology": {
+   "careers": "https://www.lhkjjt.com/d/rencai.html",
+   "students": "https://www.lhkjjt.com/d/xyzp.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lundin-gold": {
+   "careers": "https://lundingold.com/careers/available-positions/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lundin-mining": {
+   "careers": "https://www.lundinmining.com/careers/",
+   "students": null,
+   "jobs": 17,
+   "early": null,
+   "via": "successfactors"
+  },
+  "lyondellbasell": {
+   "careers": "https://www.lyondellbasell.com/en/careers/",
+   "students": "https://www.lyondellbasell.com/en/careers/students-graduates/",
+   "jobs": 153,
+   "early": null,
+   "via": null
+  },
+  "ma-aden": {
+   "careers": "https://careers.maaden.com/gb/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mainfreight": {
+   "careers": "https://www.mainfreight.com/mainfreight-careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "manchester-airports-group": {
+   "careers": "https://mag-careers.com/",
+   "students": "https://mag-careers.com/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "manitou-group": {
+   "careers": "https://careers.manitou-group.com/",
+   "students": "https://careers.manitou-group.com/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "martin-marietta": {
+   "careers": "https://www.martinmarietta.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "masco": {
+   "careers": "https://jobs.masco.com/us/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "menzies-aviation": {
+   "careers": "https://menziesaviation.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "metsa-group": {
+   "careers": "https://www.metsagroup.com/careers/",
+   "students": "https://www.metsagroup.com/careers/students-and-graduates/summer-jobs/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "metso": {
+   "careers": "https://www.metso.com/corporate/careers/working-at-metso/",
+   "students": "https://www.metso.com/corporate/careers/students-and-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "minebeamitsumi": {
+   "careers": "https://www.minebeamitsumi.com/recruit/",
+   "students": "https://www.minebeamitsumi.com/recruit/recruitment/new_graduate/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mineral-resources": {
+   "careers": "https://www.mineralresources.com.au/careers/",
+   "students": "https://www.mineralresources.com.au/careers/early-career-pathways/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "miracle-automation": {
+   "careers": "https://www.chinaconveyor.com/Join/1.html",
+   "students": "https://www.chinaconveyor.com/Join/2.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "misc": {
+   "careers": "https://www.miscgroup.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "misumi-group": {
+   "careers": "https://www.misumi.co.jp/recruit",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mitsubishi-chemical-group": {
+   "careers": "https://www.mcgc.com/recruit.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mitsui-co": {
+   "careers": "https://www.mitsui.com/jp/en/careers/index.html",
+   "students": "https://career.mitsui.com/recruit/recruit/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mitsui-kinzoku": {
+   "careers": "https://www.mitsui-kinzoku.com/recruit/",
+   "students": "https://www.mitsui-kinzoku.com/recruit/infofresh/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mitsui-o-s-k-lines": {
+   "careers": "https://www.mol.co.jp/recruit/",
+   "students": "https://www.mol.co.jp/saiyou/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mm-group": {
+   "careers": "https://mm.group/people/job-mm/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mmg": {
+   "careers": "https://www.mmg.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mohawk-industries": {
+   "careers": "https://careers.mohawkind.com/",
+   "students": null,
+   "jobs": 486,
+   "early": null,
+   "via": "successfactors"
+  },
+  "mondi": {
+   "careers": "https://www.mondigroup.com/careers/",
+   "students": "https://www.mondigroup.com/careers/international-graduate-programme/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "moon-environment-technology": {
+   "careers": "https://www.moon-tech.com/job/talents.htm",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "morgan-advanced-materials": {
+   "careers": "https://www.morganadvancedmaterials.com/en-gb/careers-at-morgan/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mota-engil": {
+   "careers": "https://www.mota-engil.com/en/careers/",
+   "students": null,
+   "jobs": 226,
+   "early": null,
+   "via": "successfactors"
+  },
+  "mp-materials": {
+   "careers": "https://www.mpmaterials.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "munters": {
+   "careers": "https://www.munters.com/en-us/careers/",
+   "students": "https://www.munters.com/en-us/careers/students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nakilat": {
+   "careers": "https://www.nakilat.com/careers/",
+   "students": null,
+   "jobs": 22,
+   "early": null,
+   "via": "successfactors"
+  },
+  "national-aluminium-company": {
+   "careers": "https://nalcoindia.com/career/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ncc": {
+   "careers": "https://www.ncc.com/about-ncc/work-at-ncc/",
+   "students": "https://www.ncc.com/about-ncc/work-at-ncc/students-and-trainees/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "neway-valve": {
+   "careers": "https://www.newayvalve.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "newmarket": {
+   "careers": "https://www.newmarket.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "newmont": {
+   "careers": "https://jobs.newmont.com/us/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nidec": {
+   "careers": "https://www.nidec.com/jp/recruit/",
+   "students": "https://www.nidec.com/jp/recruit/fresh-recruit/requirements",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nippon-paint-holdings": {
+   "careers": "https://recruit.nipponpaint-holdings.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nippon-sanso-holdings": {
+   "careers": "https://jp.nipponsanso.com/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nippon-steel": {
+   "careers": "https://www.nipponsteel.com/recruit/",
+   "students": "https://www.nipponsteel.com/recruit/newgraduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nissan-chemical": {
+   "careers": "https://www.nissanchem.co.jp/saiyo/",
+   "students": "https://www.nissanchem.co.jp/saiyo/recruit/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "norfolk-southern": {
+   "careers": "https://www.norfolksouthern.com/en/careers/find-your-future",
+   "students": "https://www.norfolksouthern.com/en/careers/find-your-future/internships",
+   "jobs": 71,
+   "early": null,
+   "via": "successfactors"
+  },
+  "norsk-hydro": {
+   "careers": "https://www.hydro.com/en/global/careers/",
+   "students": "https://www.hydro.com/en/global/careers/students-and-graduates/",
+   "jobs": 247,
+   "early": null,
+   "via": "successfactors"
+  },
+  "northern-star-resources": {
+   "careers": "https://www.nsrltd.com/join-our-team/",
+   "students": "https://www.nsrltd.com/join-our-team/early-career-pathways/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "novelis": {
+   "careers": "https://novelis.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "novonesis": {
+   "careers": "https://www.novonesis.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nucor": {
+   "careers": "https://nucor.com/careers/",
+   "students": null,
+   "jobs": 304,
+   "early": null,
+   "via": "successfactors"
+  },
+  "nutrien": {
+   "careers": "https://www.nutrien.com/careers",
+   "students": "https://jobs.nutrien.com/North-America/go/Students-and-Early-Careers-BU-US-NA/2654717/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nx-group": {
+   "careers": "https://www.nipponexpress-holdings.com/ja/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nyk-line": {
+   "careers": "https://www.nyk.com/recruit/",
+   "students": "https://www.nyk.com/recruit/newgraduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "obayashi": {
+   "careers": "https://www.obayashi.co.jp/recruit/",
+   "students": "https://www.obayashi.co.jp/recruit/graduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "obb": {
+   "careers": "https://karriere.oebb.at/de/",
+   "students": "https://karriere.oebb.at/de/karriereperspektiven/studentinnen",
+   "jobs": 351,
+   "early": null,
+   "via": null
+  },
+  "oc-oerlikon": {
+   "careers": "https://www.oerlikon.com/de/karriere/",
+   "students": "https://www.oerlikon.com/de/karriere/ausbildung/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "oceanagold": {
+   "careers": "https://oceanagold.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "odakyu-electric-railway": {
+   "careers": "https://www.odakyu.jp/recruit/",
+   "students": "https://www.odakyu.jp/recruit/shinsotsu/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "oji-holdings": {
+   "careers": "https://www.ojiholdings.co.jp/ojigroup_saiyo/",
+   "students": "https://www.saiyo.ojiholdings.co.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "old-dominion-freight-line": {
+   "careers": "https://www.odfl.com/us/en/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "org-technology": {
+   "careers": "https://www.orgtech.cn/index.php?m=content&c=index&a=lists&catid=99",
+   "students": "https://www.orgtech.cn/index.php?m=content&c=index&a=lists&catid=101",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "oriental-yuhong": {
+   "careers": "https://yuhongzp.zhiye.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "otis-worldwide": {
+   "careers": "https://www.otis.com/en/us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "outokumpu": {
+   "careers": "https://www.outokumpu.com/en/careers",
+   "students": "https://www.outokumpu.com/en/careers/students-and-graduates",
+   "jobs": 73,
+   "early": null,
+   "via": null
+  },
+  "owens-corning": {
+   "careers": "https://careers.owenscorning.com/",
+   "students": "https://careers.owenscorning.com/content/Student/?locale=en_US",
+   "jobs": 193,
+   "early": null,
+   "via": "successfactors"
+  },
+  "packaging-corporation-of-america": {
+   "careers": "https://careers.packagingcorp.com/",
+   "students": "https://careers.packagingcorp.com/students-recent-grads/",
+   "jobs": 323,
+   "early": null,
+   "via": null
+  },
+  "pan-american-silver": {
+   "careers": "https://panamericansilver.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "peri": {
+   "careers": "https://www.peri.com/en/career.html",
+   "students": "https://www.peri.com/en/career/students.html",
+   "jobs": 157,
+   "early": null,
+   "via": "successfactors"
+  },
+  "perseus-mining": {
+   "careers": "https://perseusmining.com/people-careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "pidilite-industries": {
+   "careers": "https://www.pidilite.com/careers/working-with-us",
+   "students": "https://www.pidilite.com/careers/young-talent-management",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "porr": {
+   "careers": "https://career.porr-group.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "posti": {
+   "careers": "https://www.posti.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ppg-industries": {
+   "careers": "https://www.ppg.com/en-US/about-ppg/careers-at-ppg",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "primoris": {
+   "careers": "https://www.prim.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ptt-global-chemical": {
+   "careers": "https://www.pttgcgroup.com/en/people/career-opportunities",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "putailai": {
+   "careers": "https://www.putailai.com/about/join",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "qingdao-gon": {
+   "careers": "https://www.qdgon.com/jobs.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "quanta-services": {
+   "careers": "https://www.quantaservices.com/careers",
+   "students": "https://www.quantaservices.com/internship-programs",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ralliant": {
+   "careers": "https://careers.ralliant.com",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "rexel": {
+   "careers": "https://www.rexel.com/fr/carrieres",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "rio-tinto": {
+   "careers": "https://www.riotinto.com/en/careers",
+   "students": "https://www.riotinto.com/en/careers/graduates-interns",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "rockwool": {
+   "careers": "https://www.rockwool.com/north-america/about-us/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "rotork": {
+   "careers": "https://www.rotork.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "royal-bam-group": {
+   "careers": "https://www.bam.com/en/working-at-bam",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "rpm-international": {
+   "careers": "https://hcwx.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_8/jobs?mode=location",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ryanair": {
+   "careers": "https://careers.ryanair.com/",
+   "students": "https://careers.ryanair.com/graduate-programmes/",
+   "jobs": 322,
+   "early": null,
+   "via": "successfactors"
+  },
+  "ryder": {
+   "careers": "https://www.ryder.com/en-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sacmi": {
+   "careers": "https://careers.sacmi.com/en-US/",
+   "students": "https://careers.sacmi.com/en-US/Studenti/Area-Studenti",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sacyr": {
+   "careers": "https://sacyr.com/empleo",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "salzgitter": {
+   "careers": "https://www.salzgitter-ag.com/de/jobs-karriere.html",
+   "students": "https://www.salzgitter-ag.com/de/jobs-karriere/studenten.html",
+   "jobs": 256,
+   "early": null,
+   "via": "successfactors"
+  },
+  "samsung-c-t": {
+   "careers": "https://www.samsungcnt.com/about-us/careers.do",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sandvik": {
+   "careers": "https://www.home.sandvik/en/careers/",
+   "students": "https://www.home.sandvik/en/careers/students-and-graduates/",
+   "jobs": 361,
+   "early": null,
+   "via": "workday"
+  },
+  "sanwa-holdings": {
+   "careers": "https://www.sanwa-hldgs.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sca": {
+   "careers": "https://jobs.sca.com/search/?locale=sv_SE",
+   "students": null,
+   "jobs": 27,
+   "early": null,
+   "via": "successfactors"
+  },
+  "schindler": {
+   "careers": "https://group.schindler.com/en/careers.html",
+   "students": "https://group.schindler.com/en/careers/who-we-look-for/students-and-graduates.html",
+   "jobs": 947,
+   "early": null,
+   "via": "successfactors"
+  },
+  "schott": {
+   "careers": "https://www.schott.com/en-gb/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sekisui-house": {
+   "careers": "https://www.sekisuihouse.co.jp/recruit/",
+   "students": "https://www.saiyo-sekisuihouse.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sensient": {
+   "careers": "https://careers.sensient.com/en",
+   "students": null,
+   "jobs": 60,
+   "early": null,
+   "via": "oracle"
+  },
+  "sfs-group": {
+   "careers": "https://join.sfs.com/ch/en/",
+   "students": "https://join.sfs.com/ch/en/students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sg-holdings": {
+   "careers": "https://www.sg-hldgs.co.jp/recruit/",
+   "students": "https://www.sg-hldgs.co.jp/recruit/group-recruit/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sgh": {
+   "careers": "https://sghl.com.au/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "shaanxi-construction-engineering": {
+   "careers": "https://www.sxjgkg.com/news/33/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "shanghai-tunnel-engineering": {
+   "careers": "https://www.stec.net/site/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "shanjin-international-gold": {
+   "careers": "https://www.sji-gold.com/join-us.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "shengyi-technology": {
+   "careers": "https://www.syst.com.cn/cn/rczp/index_34.aspx",
+   "students": "https://www.syst.com.cn/cn/zwztc/index_77.aspx",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "shimizu": {
+   "careers": "https://www.shimz.co.jp/recruit/",
+   "students": "https://www.shimz.co.jp/saiyou/recruitment/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "shree-cement": {
+   "careers": "https://www.shreecement.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "siasun": {
+   "careers": "https://www.siasun.com/join.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "siemens": {
+   "careers": "https://www.siemens.com/en-us/company/jobs/",
+   "students": "https://www.siemens.com/en-us/company/jobs/growth-careers/siemens-graduate-program/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sig-group": {
+   "careers": "https://www.sig.biz/en/careers",
+   "students": "https://www.sig.biz/en/careers/students-interns-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sika": {
+   "careers": "https://www.sika.com/en/career.html",
+   "students": "https://www.sika.com/en/career/grow-with-us/graduate-takeoff.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "simpson-manufacturing": {
+   "careers": "https://www.strongtie.com/about/jobs",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "singapore-post": {
+   "careers": "https://www.singpost.com/corporate/careers",
+   "students": "https://www.singpost.com/corporate/careers/early-career-internships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sinochem-international": {
+   "careers": "https://www.sinochemintl.com/sinochemintl/jrwm/A138008Gone1.html",
+   "students": "https://www.sinochemintl.com/sinochemintl/jrwm/gzjh/xyzp/A138008002003Gone1.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sinoma-science-technology": {
+   "careers": "https://www.sinomatech.com/?m=home&c=Lists&a=index&tid=28",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sj": {
+   "careers": "https://jobb.sj.se/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "skanska": {
+   "careers": "https://www.skanska.com/group/en/careers",
+   "students": "https://www.skanska.com/group/en/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "skshu-paint": {
+   "careers": "https://www.3treesgroup.com/recruit.html",
+   "students": "https://www.3treesgroup.com/about/campus.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "smurfit-westrock": {
+   "careers": "https://www.smurfitwestrock.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "snap-on": {
+   "careers": "https://www.snapon.com/EN/Careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sojitz": {
+   "careers": "https://www.sojitz.com/jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sol-group": {
+   "careers": "https://www.solgroup.com/it/lavora-con-noi",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sonepar": {
+   "careers": "https://www.sonepar.com/en/careers",
+   "students": null,
+   "jobs": 881,
+   "early": null,
+   "via": "successfactors"
+  },
+  "spirax-group": {
+   "careers": "https://www.spiraxgroup.com/en/life-at-spirax/careers",
+   "students": "https://www.spiraxgroup.com/en/life-at-spirax/careers/early-careers-at-spirax-group",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "srf": {
+   "careers": "https://career.srf.com/Joblisting",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ssab": {
+   "careers": "https://www.ssab.com/en/company/careers",
+   "students": "https://www.ssab.com/en/company/careers/explore-our-programs",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "steel-dynamics": {
+   "careers": "https://www.steeldynamics.com/careersnew/",
+   "students": "https://www.steeldynamics.com/internships/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "stena-metall": {
+   "careers": "https://www.stenametall.com/career/vacancies/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "step-electric": {
+   "careers": "https://www.stepelectric.com/join.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sterling-infrastructure": {
+   "careers": "https://www.strlco.com/join-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "stihl": {
+   "careers": "https://corporate.stihl.com/en/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sulzer": {
+   "careers": "https://www.sulzer.com/en/about-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sumitomo-chemical": {
+   "careers": "https://www.sumitomo-chem.co.jp/recruit/",
+   "students": "http://www.saiyo-sc.com/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sumitomo-heavy-industries": {
+   "careers": "https://www.shi.co.jp/saiyo/",
+   "students": "https://www.shi.co.jp/saiyo/new/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sumitomo-metal-mining": {
+   "careers": "https://www.smm.co.jp/r_info/",
+   "students": "https://www.smm.co.jp/r_info/saiyo/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "supcon-technology": {
+   "careers": "https://www.supcon.com/join",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "suzano": {
+   "careers": "https://www.suzano.com.br/trabalhe-conosco",
+   "students": "https://www.suzano.com.br/trabalhe-conosco/trainee",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "symbotic": {
+   "careers": "https://www.symbotic.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "symrise": {
+   "careers": "https://www.symrise.com/careers/",
+   "students": "https://www.symrise.com/careers/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "taisei": {
+   "careers": "https://www.taisei.co.jp/saiyo/",
+   "students": "https://www.taisei-saiyo-new.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tata-steel": {
+   "careers": "https://www.tatasteel.com/careers/",
+   "students": "https://www.tatasteel.com/careers/campus-connect/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tayho-advanced-materials": {
+   "careers": "https://tayho.zhiye.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "techtronic-industries": {
+   "careers": "https://www.ttigroup.com/careers/us",
+   "students": "https://ldp.ttigroup.com/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "teck-resources": {
+   "careers": "https://www.teck.com/careers/",
+   "students": "https://www.teck.com/careers/students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "terex": {
+   "careers": "https://www.terex.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "thyssenkrupp": {
+   "careers": "https://jobs.thyssenkrupp.com/de",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "timken": {
+   "careers": "https://www.timken.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "toshiba": {
+   "careers": "https://www.global.toshiba/jp/recruit/corporate.html",
+   "students": "https://www.global.toshiba/jp/recruit/corporate/newgraduates.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "toto": {
+   "careers": "https://jp.toto.com/career/",
+   "students": "https://jp.toto.com/career/graduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "toyota-tsusho": {
+   "careers": "https://www.toyota-tsusho-recruit.com/",
+   "students": "https://www.toyota-tsusho-recruit.com/intern/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "trane-technologies": {
+   "careers": "https://www.tranetechnologies.com/en/index/careers.html",
+   "students": "https://careers.tranetechnologies.com/global/en/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "transdev": {
+   "careers": "https://www.transdev.com/en/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "trelleborg": {
+   "careers": "https://www.trelleborg.com/en/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "trex": {
+   "careers": "https://careers.trex.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tutor-perini": {
+   "careers": "https://www.tutorperini.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ultratech-cement": {
+   "careers": "https://www.ultratechcement.com/corporate/career/overview",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "umicore": {
+   "careers": "https://www.umicore.com/en/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "union-pacific": {
+   "careers": "https://up.jobs/",
+   "students": "https://up.jobs/content/Students/?locale=en_US",
+   "jobs": 66,
+   "early": 15,
+   "via": "successfactors"
+  },
+  "upl": {
+   "careers": "https://careers.upl-ltd.com",
+   "students": null,
+   "jobs": 102,
+   "early": null,
+   "via": "successfactors"
+  },
+  "upm": {
+   "careers": "https://www.upm.com/people-and-careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vale": {
+   "careers": "https://www.vale.com/career-opportunities",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "valmet": {
+   "careers": "https://www.valmet.com/careers/",
+   "students": "https://www.valmet.com/careers/careers-at-valmet/students-and-recent-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vdl-groep": {
+   "careers": "https://www.werkenbijvdl.nl/vacatures?utm_source=vdlgroep&utm_medium=footer&utm_campaign=werkenbij",
+   "students": "https://www.werkenbijvdl.nl/stage-en-afstuderen",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "veidekke": {
+   "careers": "https://www.veidekke.com/work-and-career/",
+   "students": "https://www.veidekke.com/work-and-career/student/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "velux": {
+   "careers": "https://www.velux.com/company/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "veralto": {
+   "careers": "https://jobs.veralto.com/global/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vienna-airport": {
+   "careers": "https://karriere.viennaairport.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vinci-2": {
+   "careers": "https://www.vinci.com/nous-rejoindre/votre-carriere-chez-vinci",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "voestalpine": {
+   "careers": "https://www.voestalpine.com/group/en/jobs/",
+   "students": "https://www.voestalpine.com/group/en/jobs/students-pupils/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vossloh": {
+   "careers": "https://www.vossloh.com/en/career",
+   "students": "https://www.vossloh.com/en/students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vulcan-materials": {
+   "careers": "https://www.vulcanmaterials.com/careers",
+   "students": "https://www.vulcanmaterials.com/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "wacker-chemie": {
+   "careers": "https://www.wacker.com/cms/en-us/careers/overview.html",
+   "students": "https://www.wacker.com/cms/en-us/careers/job-levels/university-and-college-students.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "wanhua-chemical": {
+   "careers": "https://whchem.hotjob.cn/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "wartsila": {
+   "careers": "https://www.wartsila.com/careers",
+   "students": "https://www.wartsila.com/careers/career-areas/students-graduates",
+   "jobs": 107,
+   "early": null,
+   "via": "successfactors"
+  },
+  "wates": {
+   "careers": "https://careers.wates.co.uk/",
+   "students": "https://careers.wates.co.uk/early-careers/",
+   "jobs": 142,
+   "early": null,
+   "via": null
+  },
+  "west-japan-railway-company": {
+   "careers": "https://www.westjr.co.jp/company/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "wieland": {
+   "careers": "https://www.wieland.com/en/career",
+   "students": "https://www.wieland.com/en/career/entry-options/students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "wynca-group": {
+   "careers": "https://www.wynca.com/index.php/joins.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "xingfa-chemicals": {
+   "careers": "https://www.xingfagroup.com/index.php/Join",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "xinyangfeng": {
+   "careers": "https://www.yonfer.com/hr",
+   "students": "https://www.yonfer.com/hr/school",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "xinyu-iron-steel": {
+   "careers": "https://www.xinsteel.com.cn/join/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "xylem": {
+   "careers": "https://www.xylem.com/en-us/careers/",
+   "students": "https://www.xylem.com/en-us/careers/students-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "yamato-holdings": {
+   "careers": "https://www.yamato-hd.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "yancoal": {
+   "careers": "https://www.yancoal.com.au/careers/",
+   "students": "https://www.yancoal.com.au/graduates-and-students/",
+   "jobs": 14,
+   "early": null,
+   "via": "successfactors"
+  },
+  "yangnong-chemical": {
+   "careers": "https://www.yangnongchem.com/yangnongchem/jrwm/zxns/A158008001Gone1.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "yara-international": {
+   "careers": "https://www.yara.com/careers/",
+   "students": "https://www.yara.com/careers/students-and-graduates/students/",
+   "jobs": 93,
+   "early": null,
+   "via": "successfactors"
+  },
+  "yaskawa-electric": {
+   "careers": "https://www.yaskawa-global.com/jobs",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "yizumi": {
+   "careers": "https://www.yizumi.com/en/about/join",
+   "students": "https://yizumi.zhiye.com/campus",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "yuto": {
+   "careers": "https://www.szyuto.com/about/join_us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "zangge-mining": {
+   "careers": "https://www.zanggekuangye.com/careers/index.html",
+   "students": "https://www.zanggekuangye.com/careers/campus/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "zhejiang-nhu": {
+   "careers": "https://www.cnhu.com/careers/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "zijin-mining": {
+   "careers": "https://www.zijinmining.com/join/join-us.htm",
+   "students": "https://www.zijinmining.com/join/xiao-yuan-zhao-pin.htm",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "zurich-airport": {
+   "careers": "https://www.flughafen-zuerich.ch/en/company/jobs/careers/job-vacancies",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "zurn-elkay": {
+   "careers": "https://zurnelkay.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  }
+ }
 }

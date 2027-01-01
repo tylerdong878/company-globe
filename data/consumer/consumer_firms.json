@@ -204,7 +204,7 @@
    "tags": [
     "food"
    ],
-   "founded": null,
+   "founded": 1948,
    "hq_city": "Suita",
    "hq_country": "Japan",
    "description": "Makes instant noodles and soups in Japan and Vietnam.",
@@ -849,7 +849,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (2802)",
    "employees": 34787,
-   "founders": [],
+   "founders": [
+    "Saburosuke Suzuki II"
+   ],
    "products": [
     "AJI-NO-MOTO",
     "HONDASHI"
@@ -916,7 +918,8 @@
     "https://www.ajinomoto.com/aboutus/overview",
     "https://www.ajinomoto.com/aboutus/global_network",
     "https://api.gleif.org/api/v1/lei-records/353800UT0TLROREPIC92",
-    "https://companiesmarketcap.com/ajinomoto/marketcap/"
+    "https://companiesmarketcap.com/ajinomoto/marketcap/",
+    "https://www.ajinomoto.com/aboutus"
    ],
    "confidence": "high",
    "id": "ajinomoto",
@@ -1039,7 +1042,7 @@
     "food",
     "public"
    ],
-   "founded": null,
+   "founded": 1977,
    "hq_city": "Riyadh",
    "hq_country": "Saudi Arabia",
    "description": "Saudi maker of fresh milk, yoghurt, cheese, juice, bakery goods and poultry sold across the Gulf and the wider Middle East.",
@@ -1080,7 +1083,8 @@
    "sources": [
     "https://www.almarai.com/en/contact-us/locations",
     "https://api.gleif.org/api/v1/lei-records/549300B4EDUXYD2G6098",
-    "https://companiesmarketcap.com/almarai/marketcap/"
+    "https://companiesmarketcap.com/almarai/marketcap/",
+    "https://www.almarai.com/en/corporate"
    ],
    "confidence": "high",
    "id": "almarai",
@@ -1294,7 +1298,7 @@
     "apparel",
     "public"
    ],
-   "founded": null,
+   "founded": 1991,
    "hq_city": "Jinjiang",
    "hq_country": "China",
    "description": "Chinese maker and retailer of sports shoes and clothing under the Anta brand and, in China, Fila, Descente and Kolon Sport.",
@@ -1344,7 +1348,8 @@
    ],
    "sources": [
     "https://ir.anta.com/en/about_info.php",
-    "https://companiesmarketcap.com/anta-sports/marketcap/"
+    "https://companiesmarketcap.com/anta-sports/marketcap/",
+    "https://ir.anta.com/en/about.php"
    ],
    "confidence": "medium",
    "id": "anta-sports",
@@ -1782,7 +1787,7 @@
     "food",
     "public"
    ],
-   "founded": null,
+   "founded": 1889,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese brewer and drinks group with beer, spirits, soft-drink and food businesses in Japan, Europe, Oceania and Southeast Asia.",
@@ -1843,7 +1848,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (7936)",
    "employees": 9455,
-   "founders": [],
+   "founders": [
+    "Kihachiro Onitsuka"
+   ],
    "products": [
     "Onitsuka Tiger"
    ],
@@ -2029,7 +2036,8 @@
    "sources": [
     "https://corp.asics.com/en/about_asics/practical_information",
     "https://corp.asics.com/en/about_asics/location",
-    "https://companiesmarketcap.com/asics-corporation/marketcap/"
+    "https://companiesmarketcap.com/asics-corporation/marketcap/",
+    "https://corp.asics.com/en/"
    ],
    "confidence": "high",
    "id": "asics",
@@ -2164,7 +2172,7 @@
     "franchise",
     "public"
    ],
-   "founded": null,
+   "founded": 1947,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese franchisor and operator of Autobacs shops, which sell tyres, car parts and accessories and service cars.",
@@ -2172,7 +2180,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (9832)",
    "employees": 5617,
-   "founders": [],
+   "founders": [
+    "Toshio Sumino"
+   ],
    "products": [
     "AUTOBACS"
    ],
@@ -2191,7 +2201,8 @@
     }
    ],
    "sources": [
-    "https://www.autobacs.co.jp/en/company/company_guide/company_profile.html"
+    "https://www.autobacs.co.jp/en/company/company_guide/company_profile.html",
+    "https://en.wikipedia.org/wiki/Autobacs_Seven_Co."
    ],
    "confidence": "high",
    "id": "autobacs-seven",
@@ -2869,7 +2880,9 @@
    "funding_note": "Listed on Tokyo Stock Exchange (9974)",
    "employees": 2914,
    "founders": [],
-   "products": [],
+   "products": [
+    "kurabelc"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2885,7 +2898,8 @@
     }
    ],
    "sources": [
-    "https://www.belc.jp/company/about/overview"
+    "https://www.belc.jp/company/about/overview",
+    "https://www.belc.jp/product"
    ],
    "confidence": "high",
    "id": "belc",
@@ -3130,7 +3144,13 @@
    "funding_note": "Listed on Borsa Istanbul (BIMAS)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Dost",
+    "Binvezir",
+    "Efsane",
+    "Le Cola",
+    "Buono"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3148,7 +3168,8 @@
    "sources": [
     "https://english.bim.com.tr/",
     "https://api.gleif.org/api/v1/lei-records/7890001GCDJQD8DJKE29",
-    "https://companiesmarketcap.com/bim-magazalar/marketcap/"
+    "https://companiesmarketcap.com/bim-magazalar/marketcap/",
+    "https://english.bim.com.tr/Categories/102/product-range.aspx"
    ],
    "confidence": "high",
    "id": "bim",
@@ -3310,7 +3331,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Euronext Milan (BC)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Brunello Cucinelli"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -3750,7 +3773,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (2229)",
    "employees": 6974,
-   "founders": [],
+   "founders": [
+    "Takashi Matsuo"
+   ],
    "products": [
     "Jagarico",
     "Kappa Ebisen",
@@ -3772,7 +3797,8 @@
     }
    ],
    "sources": [
-    "https://www.calbee.co.jp/en/corporate/overview/"
+    "https://www.calbee.co.jp/en/corporate/overview/",
+    "https://www.calbee.co.jp/en/corporate/history/"
    ],
    "confidence": "high",
    "id": "calbee",
@@ -4982,7 +5008,7 @@
     "food",
     "public"
    ],
-   "founded": null,
+   "founded": 1884,
    "hq_city": "Ghaziabad",
    "hq_country": "India",
    "description": "Indian maker of hair oil, toothpaste, skin care, home care, fruit juice and ayurvedic consumer products.",
@@ -4990,7 +5016,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on National Stock Exchange of India (DABUR)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "S. K. Burman"
+   ],
    "products": [
     "Dabur Amla",
     "Dabur Red Paste",
@@ -5104,7 +5132,8 @@
     "https://www.dabur.com/",
     "https://api.gleif.org/api/v1/lei-records/335800MJPUA2E1FSFL38",
     "https://companiesmarketcap.com/dabur/marketcap/",
-    "https://www.dabur.com/contact-information"
+    "https://www.dabur.com/contact-information",
+    "https://en.wikipedia.org/wiki/Dabur"
    ],
    "confidence": "high",
    "id": "dabur",
@@ -5133,7 +5162,9 @@
    "funding_usd_bn": null,
    "funding_note": "Private; revenue of ¥771.0 billion in fiscal 2026 (year to February 2026)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Hirotake Yano"
+   ],
    "products": [
     "DAISO",
     "Standard Products",
@@ -5154,7 +5185,8 @@
     }
    ],
    "sources": [
-    "https://www.daiso-sangyo.co.jp/company/prof_hist"
+    "https://www.daiso-sangyo.co.jp/company/prof_hist",
+    "https://en.wikipedia.org/wiki/Daiso"
    ],
    "confidence": "high",
    "id": "daiso",
@@ -5505,7 +5537,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (DRI)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Bill Darden"
+   ],
    "products": [
     "Olive Garden",
     "LongHorn Steakhouse",
@@ -5550,7 +5584,7 @@
     "agribusiness",
     "public"
    ],
-   "founded": null,
+   "founded": 1882,
    "hq_city": "Irving",
    "hq_country": "United States",
    "description": "Collects animal by-products and used cooking oil and turns them into feed, gelatine, fats and fuel ingredients.",
@@ -5559,7 +5593,13 @@
    "funding_note": "Listed on New York Stock Exchange (DAR)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Rousselot",
+    "DAR PRO Solutions",
+    "EnviroFlight",
+    "Nature Safe",
+    "Sonac"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -5577,7 +5617,9 @@
    "sources": [
     "https://www.darlingii.com/about/contact",
     "https://www.darlingii.com/",
-    "https://companiesmarketcap.com/darling-ingredients/marketcap/"
+    "https://companiesmarketcap.com/darling-ingredients/marketcap/",
+    "https://www.darlingii.com/about",
+    "https://www.darlingii.com/about/brands"
    ],
    "confidence": "high",
    "id": "darling-ingredients",
@@ -5860,7 +5902,9 @@
    "funding_usd_bn": null,
    "funding_note": "Private; revenue of about €8.9bn in fiscal 2025",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Heinrich Deichmann"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -5880,7 +5924,8 @@
     "https://corpsite.deichmann.com/de-DE",
     "https://api.gleif.org/api/v1/lei-records/529900C99QCDL4XM6V30",
     "https://corpsite.deichmann.com/de-DE/newsroom/pressemitteilungen/neues-entree-fur-den-deichmann-campus",
-    "https://en.wikipedia.org/wiki/Deichmann_SE"
+    "https://en.wikipedia.org/wiki/Deichmann_SE",
+    "https://corpsite.deichmann.com/de-DE/unternehmen/geschichte"
    ],
    "confidence": "high",
    "id": "deichmann",
@@ -5901,7 +5946,7 @@
     "sportswear",
     "apparel"
    ],
-   "founded": null,
+   "founded": 1935,
    "hq_city": "Osaka",
    "hq_country": "Japan",
    "description": "Makes and sells sports clothing and equipment.",
@@ -5909,8 +5954,16 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": 2346,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Takeo Ishimoto"
+   ],
+   "products": [
+    "Descente",
+    "Le Coq Sportif",
+    "Arena",
+    "Munsingwear",
+    "Umbro"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -5938,7 +5991,9 @@
    ],
    "sources": [
     "https://www.descente.co.jp/jp/company/group/",
-    "https://www.descente.co.jp/jp/company/profile/"
+    "https://www.descente.co.jp/jp/company/profile/",
+    "https://en.wikipedia.org/wiki/Descente",
+    "https://www.descente.co.jp/jp/company/brand/"
    ],
    "confidence": "high",
    "id": "descente",
@@ -6844,7 +6899,11 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Euronext Paris (ELIOR)",
    "employees": 132375,
-   "founders": [],
+   "founders": [
+    "Francis Markus",
+    "Robert Zolade",
+    "and others"
+   ],
    "products": [
     "Elior",
     "Derichebourg Multiservices"
@@ -6866,7 +6925,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/969500LYSYS0E800SQ95",
     "https://www.eliorgroup.com/sites/www.eliorgroup.com/files/2026-12/urd_elior_group_2025-2026_en__0.pdf",
-    "https://en.wikipedia.org/wiki/Elior_Group"
+    "https://en.wikipedia.org/wiki/Elior_Group",
+    "https://www.eliorgroup.com/our-group/history"
    ],
    "confidence": "high",
    "id": "elior-group",
@@ -7255,7 +7315,7 @@
     "dairy",
     "public"
    ],
-   "founded": null,
+   "founded": 1922,
    "hq_city": "Osaka",
    "hq_country": "Japan",
    "description": "Japanese maker of chocolate snacks, biscuits, ice cream, dairy products and ready foods.",
@@ -7263,7 +7323,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (2206)",
    "employees": 5588,
-   "founders": [],
+   "founders": [
+    "Riichi Ezaki"
+   ],
    "products": [
     "Pocky",
     "PRETZ",
@@ -7376,7 +7438,8 @@
     "https://www.glico.com/global/about/company/",
     "https://api.gleif.org/api/v1/lei-records/3538001RG4BHKDFV6G61",
     "https://companiesmarketcap.com/ezaki-glico/marketcap/",
-    "https://www.glico.com/global/access/?category=global"
+    "https://www.glico.com/global/access/?category=global",
+    "https://en.wikipedia.org/wiki/Ezaki_Glico"
    ],
    "confidence": "high",
    "id": "ezaki-glico",
@@ -7453,8 +7516,11 @@
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (9983)",
-   "employees": null,
-   "founders": [],
+   "employees": 60935,
+   "founders": [
+    "Hitoshi Yanai",
+    "Tadashi Yanai"
+   ],
    "products": [
     "Uniqlo",
     "GU"
@@ -7486,7 +7552,8 @@
    ],
    "sources": [
     "https://www.fastretailing.com/eng/about/company/",
-    "https://companiesmarketcap.com/fast-retailing/marketcap/"
+    "https://companiesmarketcap.com/fast-retailing/marketcap/",
+    "https://en.wikipedia.org/wiki/Fast_Retailing"
    ],
    "confidence": "high",
    "id": "fast-retailing",
@@ -7960,7 +8027,13 @@
    "founders": [
     "Günther Fielmann"
    ],
-   "products": [],
+   "products": [
+    "Fielmann",
+    "Optika Clarus",
+    "Medical Óptica Audición",
+    "SVS Vision",
+    "Shopko Optical"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7980,7 +8053,8 @@
     "https://api.gleif.org/api/v1/lei-records/529900BU5B7N9GE4XU15",
     "https://www.fielmann-group.com/fileadmin/fielmann/Dokumente/Hauptversammlung/2026/EN/Fielmann_Annual_Report_2025.pdf",
     "https://companiesmarketcap.com/fielmann/marketcap/",
-    "https://en.wikipedia.org/wiki/Fielmann"
+    "https://en.wikipedia.org/wiki/Fielmann",
+    "https://www.fielmann-group.com/ueber-uns/unsere-marken/"
    ],
    "confidence": "high",
    "id": "fielmann",
@@ -8152,7 +8226,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Australian Securities Exchange (FLT)",
    "employees": 12411,
-   "founders": [],
+   "founders": [
+    "Graham Turner"
+   ],
    "products": [
     "Flight Centre",
     "FCM",
@@ -8187,7 +8263,8 @@
     "https://api.gleif.org/api/v1/lei-records/254900BGNUI78EKEJY68",
     "https://www.fctgl.com/global-locations",
     "https://cdn.prod.website-files.com/643e6b4601023f66d9745f21/69fac05bd44d2721f0b5a1ef_FY25%20Responsible%20Business%20Report-compressed.pdf",
-    "https://en.wikipedia.org/wiki/Flight_Centre"
+    "https://en.wikipedia.org/wiki/Flight_Centre",
+    "https://www.fctgl.com/about"
    ],
    "confidence": "high",
    "id": "flight-centre-travel-group",
@@ -8267,7 +8344,11 @@
    "funding_note": "Listed on NZX (FCG); farmer-owned cooperative",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Anchor Food Professionals",
+    "NZMP",
+    "Farm Source"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8296,7 +8377,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300NCQQ9E4O5JX172",
     "https://www.fonterra.com/nz/en/contact-us.html",
-    "https://companiesmarketcap.com/fonterra/marketcap/"
+    "https://companiesmarketcap.com/fonterra/marketcap/",
+    "https://www.fonterra.com/nz/en/our-co-operative/our-brands.html"
    ],
    "confidence": "high",
    "id": "fonterra",
@@ -8710,7 +8792,12 @@
    "funding_note": null,
    "employees": 6681,
    "founders": [],
-   "products": [],
+   "products": [
+    "Fuji Grand",
+    "MaxValu",
+    "Marunaka",
+    "The Big"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8726,7 +8813,8 @@
     }
    ],
    "sources": [
-    "https://www.the-fuji.com/company/about/"
+    "https://www.the-fuji.com/company/about/",
+    "https://www.the-fuji.com/fuji/service/"
    ],
    "confidence": "high",
    "id": "fuji-supermarkets",
@@ -9194,7 +9282,7 @@
     "sportswear",
     "apparel"
    ],
-   "founded": null,
+   "founded": 1950,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Makes and sells outdoor and sports clothing in Japan and abroad.",
@@ -9202,8 +9290,16 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": 3055,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Tosaku Nishida"
+   ],
+   "products": [
+    "Goldwin",
+    "The North Face",
+    "Helly Hansen",
+    "Speedo",
+    "Canterbury"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9231,7 +9327,9 @@
    ],
    "sources": [
     "https://about.goldwin.co.jp/about/company",
-    "https://about.goldwin.co.jp/about/group/"
+    "https://about.goldwin.co.jp/about/group/",
+    "https://about.goldwin.co.jp/about/history",
+    "https://about.goldwin.co.jp/brands"
    ],
    "confidence": "high",
    "id": "goldwin",
@@ -9607,7 +9705,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (9603)",
    "employees": 12936,
-   "founders": [],
+   "founders": [
+    "Hideo Sawada"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -9624,7 +9724,8 @@
     }
    ],
    "sources": [
-    "https://www.his.co.jp/company/about_us/"
+    "https://www.his.co.jp/company/about_us/",
+    "https://www.his.co.jp/company/history/"
    ],
    "confidence": "high",
    "id": "h-i-s",
@@ -10176,7 +10277,12 @@
    "funding_note": null,
    "employees": 6921,
    "founders": [],
-   "products": [],
+   "products": [
+    "GLACIER",
+    "CINEMA CLUB",
+    "C.O.L.Z.A",
+    "GLACIER lusso"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -10192,7 +10298,8 @@
     }
    ],
    "sources": [
-    "https://www.honeys.co.jp/company/outline"
+    "https://www.honeys.co.jp/company/outline",
+    "https://www.honeys.co.jp/brand"
    ],
    "confidence": "high",
    "id": "honeys",
@@ -10277,7 +10384,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (2810)",
    "employees": 6564,
-   "founders": [],
+   "founders": [
+    "Seisuke Urakami"
+   ],
    "products": [
     "Vermont Curry",
     "Java Curry"
@@ -10308,7 +10417,8 @@
     }
    ],
    "sources": [
-    "https://housefoods-group.com/company/information.html"
+    "https://housefoods-group.com/company/information.html",
+    "https://en.wikipedia.org/wiki/House_Foods"
    ],
    "confidence": "high",
    "id": "house-foods-group",
@@ -11657,7 +11767,7 @@
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on Euronext Lisbon (JMT)",
-   "employees": null,
+   "employees": 147709,
    "founders": [
     "Jerónimo Martins"
    ],
@@ -11688,7 +11798,8 @@
     "https://www.jeronimomartins.com/en/contacts/",
     "https://www.jeronimomartins.com/en/about-us/what-we-do/",
     "https://companiesmarketcap.com/jeronimo-martins/marketcap/",
-    "https://en.wikipedia.org/wiki/Jer%C3%B3nimo_Martins"
+    "https://en.wikipedia.org/wiki/Jer%C3%B3nimo_Martins",
+    "https://www.jeronimomartins.com/en/about-us/who-we-are/company-profile/"
    ],
    "confidence": "high",
    "id": "jeronimo-martins",
@@ -11753,7 +11864,7 @@
    "tags": [
     "tour_operator"
    ],
-   "founded": null,
+   "founded": 1912,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese travel group that sells tours, business travel and events to consumers, companies and local governments.",
@@ -11778,7 +11889,8 @@
     }
    ],
    "sources": [
-    "https://www.jtbcorp.jp/jp/corporate/profile/"
+    "https://www.jtbcorp.jp/jp/corporate/profile/",
+    "https://www.jtbcorp.jp/jp/our-story/"
    ],
    "confidence": "high",
    "id": "jtb",
@@ -12128,7 +12240,12 @@
    "funding_note": "Listed on National Stock Exchange of India (KALYANKJIL)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Mudhra",
+    "Rang",
+    "Candere",
+    "Muhurat"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -12180,7 +12297,8 @@
     "https://www.kalyanjewellers.net/contact-us.php",
     "https://www.kalyanjewellers.net/about-us.php",
     "https://api.gleif.org/api/v1/lei-records/335800EP35CO1QHM9P33",
-    "https://companiesmarketcap.com/kalyan-jewellers-india/marketcap/"
+    "https://companiesmarketcap.com/kalyan-jewellers-india/marketcap/",
+    "https://www.kalyanjewellers.net/brands.php"
    ],
    "confidence": "high",
    "id": "kalyan-jewellers",
@@ -12272,7 +12390,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (4452)",
    "employees": 31514,
-   "founders": [],
+   "founders": [
+    "Tomiro Nagase"
+   ],
    "products": [
     "Attack",
     "Bioré",
@@ -12575,7 +12695,8 @@
     "https://companiesmarketcap.com/kao/marketcap/",
     "https://www.kao.com/global/en/corporate/outline/group-companies/europe/",
     "https://www.kao.com/global/en/corporate/outline/group-companies/asea-oceania/",
-    "https://www.kao.com/global/en/corporate/outline/group-companies/america/"
+    "https://www.kao.com/global/en/corporate/outline/group-companies/america/",
+    "https://en.wikipedia.org/wiki/Kao_Corporation"
    ],
    "confidence": "high",
    "id": "kao",
@@ -13199,7 +13320,7 @@
     "soft_drinks",
     "public"
    ],
-   "founded": null,
+   "founded": 1907,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese brewer and drinks group with soft-drink, health-science and pharmaceutical businesses.",
@@ -13239,7 +13360,8 @@
    "sources": [
     "https://www.kirinholdings.com/en/company/overview/",
     "https://api.gleif.org/api/v1/lei-records/353800GBVL72LLMTYM96",
-    "https://companiesmarketcap.com/kirin-holdings/marketcap/"
+    "https://companiesmarketcap.com/kirin-holdings/marketcap/",
+    "https://www.kirinholdings.com/en/company/history/"
    ],
    "confidence": "high",
    "id": "kirin",
@@ -13312,7 +13434,7 @@
     "franchise",
     "public"
    ],
-   "founded": null,
+   "founded": 1985,
    "hq_city": "Kakogawa",
    "hq_country": "Japan",
    "description": "Japanese operator of the Gyomu Super chain of discount food stores, which also makes and imports its own food products.",
@@ -13364,7 +13486,8 @@
     "https://api.gleif.org/api/v1/lei-records/353800CJIFNHN2DXRD59",
     "https://www.kobebussan.co.jp/english/company/company.php",
     "https://www.kobebussan.co.jp/english/company/location.php",
-    "https://companiesmarketcap.com/kobe-bussan/marketcap/"
+    "https://companiesmarketcap.com/kobe-bussan/marketcap/",
+    "https://www.kobebussan.co.jp/english/company/"
    ],
    "confidence": "high",
    "id": "kobe-bussan",
@@ -13393,7 +13516,11 @@
    "funding_note": "Listed on Tokyo Stock Exchange (7516)",
    "employees": 5244,
    "founders": [],
-   "products": [],
+   "products": [
+    "Home Center Kohnan",
+    "Kohnan PRO",
+    "CAMP DEPOT"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -13410,7 +13537,8 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/353800Z44MNXZ33L2N11",
-    "https://www.hc-kohnan.com/corporate/profile/corprate_overview/"
+    "https://www.hc-kohnan.com/corporate/profile/corprate_overview/",
+    "https://www.hc-kohnan.com/corporate/"
    ],
    "confidence": "high",
    "id": "kohnan-shoji",
@@ -13611,7 +13739,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (7984)",
    "employees": 8079,
-   "founders": [],
+   "founders": [
+    "Zentaro Kuroda"
+   ],
    "products": [
     "Campus"
    ],
@@ -13641,7 +13771,8 @@
     }
    ],
    "sources": [
-    "https://www.kokuyo.com/about/corporate/"
+    "https://www.kokuyo.com/about/corporate/",
+    "https://www.kokuyo.com/about/history/"
    ],
    "confidence": "medium",
    "id": "kokuyo",
@@ -13731,7 +13862,13 @@
    "founders": [
     "Kozaburo Kobayashi"
    ],
-   "products": [],
+   "products": [
+    "DECORTÉ",
+    "SEKKISEI",
+    "ADDICTION",
+    "ESPRIQUE",
+    "Visée"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -13748,7 +13885,8 @@
    ],
    "sources": [
     "https://koseholdings.co.jp/en/info/outline/",
-    "https://en.wikipedia.org/wiki/Kosé"
+    "https://en.wikipedia.org/wiki/Kosé",
+    "https://koseholdings.co.jp/en/info/business/"
    ],
    "confidence": "high",
    "id": "kose",
@@ -14152,7 +14290,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (9616)",
    "employees": 6614,
-   "founders": [],
+   "founders": [
+    "Haruhisa Ishizuka"
+   ],
    "products": [
     "Dormy Inn"
    ],
@@ -14250,7 +14390,8 @@
    "sources": [
     "https://www.kyoritsugroup.co.jp/company/profile/",
     "https://www.kyoritsugroup.co.jp/company/office/",
-    "https://ja.wikipedia.org/wiki/%E5%85%B1%E7%AB%8B%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9"
+    "https://ja.wikipedia.org/wiki/%E5%85%B1%E7%AB%8B%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9",
+    "https://www.kyoritsugroup.co.jp/en/company/history/"
    ],
    "confidence": "high",
    "id": "kyoritsu-maintenance",
@@ -14371,7 +14512,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (LW)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Gilbert Lamb"
+   ],
    "products": [
     "Lamb Weston",
     "Alexia",
@@ -14464,7 +14607,7 @@
     "coffee",
     "family_owned"
    ],
-   "founded": null,
+   "founded": 1895,
    "hq_city": "Turin",
    "hq_country": "Italy",
    "description": "Roasts and sells coffee for homes, offices and cafes, with capsule systems and vending.",
@@ -14472,7 +14615,9 @@
    "funding_usd_bn": null,
    "funding_note": "Private; revenue of €3.9bn in 2025",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Luigi Lavazza"
+   ],
    "products": [
     "Lavazza",
     "Carte Noire",
@@ -14497,7 +14642,8 @@
     "https://www.lavazzagroup.com/it.html",
     "https://www.lavazzagroup.com/it/contatti.html",
     "https://www.lavazzagroup.com/it/chi-siamo/risultati.html",
-    "https://www.lavazzagroup.com/it/i-nostri-brand.html"
+    "https://www.lavazzagroup.com/it/i-nostri-brand.html",
+    "https://en.wikipedia.org/wiki/Lavazza"
    ],
    "confidence": "high",
    "id": "lavazza",
@@ -14619,7 +14765,12 @@
    "funding_note": null,
    "employees": 32891,
    "founders": [],
-   "products": [],
+   "products": [
+    "Life Premium",
+    "BIO-RAL",
+    "Star Select",
+    "Smile Life"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -14646,7 +14797,8 @@
     }
    ],
    "sources": [
-    "https://www.lifecorp.jp/company/info/about.html"
+    "https://www.lifecorp.jp/company/info/about.html",
+    "https://www.lifecorp.jp/pb/"
    ],
    "confidence": "medium",
    "id": "life-corporation",
@@ -15047,7 +15199,7 @@
     "confectionery",
     "snacks"
    ],
-   "founded": null,
+   "founded": 1948,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese maker of chewing gum, chocolate, biscuits and ice cream, part of the Lotte group.",
@@ -15157,7 +15309,8 @@
    "sources": [
     "https://www.lotte.co.jp/english/outline/",
     "https://www.lotte.co.jp/corporate/about/outline/",
-    "https://www.lotte.co.jp/corporate/about/outline/list.html"
+    "https://www.lotte.co.jp/corporate/about/outline/list.html",
+    "https://www.lotte.co.jp/"
    ],
    "confidence": "high",
    "id": "lotte-japan",
@@ -15318,7 +15471,11 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Warsaw Stock Exchange (LPP)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Jerzy Lubianiec",
+    "Marek Piechocki",
+    "and others"
+   ],
    "products": [
     "Reserved",
     "Sinsay",
@@ -15390,7 +15547,8 @@
     "https://www.lpp.com/en/about-us/headquarters-offices-and-logistics/",
     "https://companiesmarketcap.com/lpp/marketcap/",
     "https://en.wikipedia.org/wiki/LPP_(company)",
-    "https://www.lpp.com/en/"
+    "https://www.lpp.com/en/",
+    "https://www.lpp.com/o-nas/historia-lpp/"
    ],
    "confidence": "high",
    "id": "lpp",
@@ -15533,7 +15691,9 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": 2493,
-   "founders": [],
+   "founders": [
+    "Shinpachiro Nishimura"
+   ],
    "products": [
     "GATSBY",
     "Bifesta",
@@ -15676,7 +15836,8 @@
    ],
    "sources": [
     "https://www.mandom.co.jp/en/company/basicinfo.html",
-    "https://www.mandom.co.jp/en/company/basicinfo_oversea.html"
+    "https://www.mandom.co.jp/en/company/basicinfo_oversea.html",
+    "https://en.wikipedia.org/wiki/Mandom"
    ],
    "confidence": "high",
    "id": "mandom",
@@ -15749,7 +15910,7 @@
     "household",
     "public"
    ],
-   "founded": null,
+   "founded": 1990,
    "hq_city": "Mumbai",
    "hq_country": "India",
    "description": "Indian maker of hair oils, edible oils, foods and skin-care products sold in India, Bangladesh, Southeast Asia, the Middle East and Africa.",
@@ -15757,7 +15918,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on National Stock Exchange of India (MARICO)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Harsh Mariwala"
+   ],
    "products": [
     "Parachute",
     "Saffola",
@@ -15780,7 +15943,8 @@
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/3358003SFDQFGJPC5O84",
-    "https://companiesmarketcap.com/marico/marketcap/"
+    "https://companiesmarketcap.com/marico/marketcap/",
+    "https://en.wikipedia.org/wiki/Marico"
    ],
    "confidence": "high",
    "id": "marico",
@@ -16295,7 +16459,11 @@
    "funding_note": "Listed on Tokyo Stock Exchange (2270)",
    "employees": 5844,
    "founders": [],
-   "products": [],
+   "products": [
+    "Nature Megumi",
+    "Mainichi Honebuto",
+    "Yukijirushi Coffee"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -16312,7 +16480,8 @@
    ],
    "sources": [
     "https://www.meg-snow.com/corporate/data/outline/",
-    "https://en.wikipedia.org/wiki/Megmilk_Snow_Brand"
+    "https://en.wikipedia.org/wiki/Megmilk_Snow_Brand",
+    "https://www.meg-snow.com/products/"
    ],
    "confidence": "high",
    "id": "megmilk-snow-brand",
@@ -17015,7 +17184,7 @@
     "food",
     "public"
    ],
-   "founded": null,
+   "founded": 1964,
    "hq_city": "Bergen",
    "hq_country": "Norway",
    "description": "Farms and processes Atlantic salmon and sells it, with other seafood, to retailers and food service.",
@@ -17088,7 +17257,8 @@
     "https://api.gleif.org/api/v1/lei-records/549300W1OGQF5LZIH349",
     "https://mowi.com/wp-content/uploads/2025/05/Mowi-Annual-Report-2025.pdf",
     "https://mowi.com/about-us/global-presence/",
-    "https://companiesmarketcap.com/mowi/marketcap/"
+    "https://companiesmarketcap.com/mowi/marketcap/",
+    "https://mowi.com/about-us/our-history/"
    ],
    "confidence": "high",
    "id": "mowi",
@@ -17637,7 +17807,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (2002)",
    "employees": 9624,
-   "founders": [],
+   "founders": [
+    "Teiichiro Shoda"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -17677,7 +17849,7 @@
     "snacks",
     "public"
    ],
-   "founded": null,
+   "founded": 1948,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese maker of instant noodles, chilled and frozen foods, snacks and confectionery.",
@@ -17685,7 +17857,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (2897)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Momofuku Ando"
+   ],
    "products": [
     "Cup Noodles",
     "Chicken Ramen"
@@ -17794,7 +17968,8 @@
    ],
    "sources": [
     "https://www.nissin.com/en_jp/network/",
-    "https://companiesmarketcap.com/nissin-foods/marketcap/"
+    "https://companiesmarketcap.com/nissin-foods/marketcap/",
+    "https://en.wikipedia.org/wiki/Nissin_Foods"
    ],
    "confidence": "high",
    "id": "nissin-foods",
@@ -18056,7 +18231,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (1332)",
    "employees": 11526,
-   "founders": [],
+   "founders": [
+    "Ichiro Tamura"
+   ],
    "products": [
     "Gorton’s"
    ],
@@ -18154,7 +18331,8 @@
    "sources": [
     "https://www.nissui.co.jp/english/corporate/index.html",
     "https://www.nissui.co.jp/english/corporate/office/index.html",
-    "https://www.nissui.co.jp/english/corporate/group/overseas.html"
+    "https://www.nissui.co.jp/english/corporate/group/overseas.html",
+    "https://en.wikipedia.org/wiki/Nissui"
    ],
    "confidence": "high",
    "id": "nissui",
@@ -18433,7 +18611,7 @@
     "apparel",
     "public"
    ],
-   "founded": null,
+   "founded": 1927,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese clothing group that designs and sells women’s, men’s and children’s wear under brands such as Nijyusanku, ICB and Kashiyama.",
@@ -18441,7 +18619,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (8016)",
    "employees": 6527,
-   "founders": [],
+   "founders": [
+    "Junzo Kashiyama"
+   ],
    "products": [
     "Nijyusanku",
     "ICB",
@@ -18462,7 +18642,8 @@
     }
    ],
    "sources": [
-    "https://www.onward-hd.co.jp/en/company/overview.html"
+    "https://www.onward-hd.co.jp/en/company/overview.html",
+    "https://www.onward-hd.co.jp/en/company/history/"
    ],
    "confidence": "high",
    "id": "onward-holdings",
@@ -19725,7 +19906,7 @@
     "spirits",
     "public"
    ],
-   "founded": null,
+   "founded": 1943,
    "hq_city": "New Delhi",
    "hq_country": "India",
    "description": "Indian maker of whisky, vodka, rum, gin and brandy.",
@@ -19756,7 +19937,8 @@
    ],
    "sources": [
     "https://radicokhaitan.com/contact-us/",
-    "https://companiesmarketcap.com/radico-khaitan/marketcap/"
+    "https://companiesmarketcap.com/radico-khaitan/marketcap/",
+    "https://radicokhaitan.com/"
    ],
    "confidence": "medium",
    "id": "radico-khaitan",
@@ -20302,7 +20484,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (5947)",
    "employees": 11328,
-   "founders": [],
+   "founders": [
+    "Hidejiro Naito",
+    "Kanekichi Hayashi"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -20353,7 +20538,8 @@
    ],
    "sources": [
     "https://www.rinnai.co.jp/corp/outline/",
-    "https://www.rinnai.co.jp/corp/office/"
+    "https://www.rinnai.co.jp/corp/office/",
+    "https://en.wikipedia.org/wiki/Rinnai"
    ],
    "confidence": "high",
    "id": "rinnai",
@@ -20751,7 +20937,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (8179)",
    "employees": 2383,
-   "founders": [],
+   "founders": [
+    "Kyoichi Egashira"
+   ],
    "products": [
     "Royal Host",
     "Tenya",
@@ -20784,7 +20972,8 @@
    ],
    "sources": [
     "https://www.royal-holdings.co.jp/co/outline/",
-    "https://ja.wikipedia.org/wiki/ロイヤルホールディングス"
+    "https://ja.wikipedia.org/wiki/ロイヤルホールディングス",
+    "https://www.royal-holdings.co.jp/co/history/"
    ],
    "confidence": "high",
    "id": "royal-holdings",
@@ -21016,7 +21205,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (7581)",
    "employees": 2302,
-   "founders": [],
+   "founders": [
+    "Yasuhiko Shogaki"
+   ],
    "products": [
     "Saizeriya"
    ],
@@ -21036,7 +21227,8 @@
    ],
    "sources": [
     "https://www.saizeriya.co.jp/corporate/information/outline/",
-    "https://en.wikipedia.org/wiki/Saizeriya"
+    "https://en.wikipedia.org/wiki/Saizeriya",
+    "https://www.saizeriya.co.jp/concept/founding/"
    ],
    "confidence": "high",
    "id": "saizeriya",
@@ -21106,7 +21298,7 @@
     "soft_drinks",
     "public"
    ],
-   "founded": null,
+   "founded": 1876,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese brewer that also makes wine, spirits, soft drinks and packaged food and runs beer halls.",
@@ -21136,7 +21328,8 @@
    "sources": [
     "https://www.sapporobreweries.com/en/who-we-are/company/overview/",
     "https://api.gleif.org/api/v1/lei-records/353800ITDYV3AD2X5M34",
-    "https://companiesmarketcap.com/sapporo/marketcap/"
+    "https://companiesmarketcap.com/sapporo/marketcap/",
+    "https://en.wikipedia.org/wiki/Sapporo_Breweries"
    ],
    "confidence": "high",
    "id": "sapporo",
@@ -21326,7 +21519,7 @@
     "jewellery",
     "restaurants"
    ],
-   "founded": null,
+   "founded": 1972,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese group that runs fashion, accessories, homeware and cafe brands through its own shops.",
@@ -21334,7 +21527,9 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": 3646,
-   "founders": [],
+   "founders": [
+    "Rikuzo Suzuki"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -21351,7 +21546,8 @@
     }
    ],
    "sources": [
-    "https://www.sazaby-league.co.jp/company/outline/"
+    "https://www.sazaby-league.co.jp/company/outline/",
+    "https://www.sazaby-league.co.jp/company/history/"
    ],
    "confidence": "medium",
    "id": "sazaby-league",
@@ -21425,7 +21621,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (8050)",
    "employees": 11326,
-   "founders": [],
+   "founders": [
+    "Kintaro Hattori"
+   ],
    "products": [
     "Grand Seiko",
     "Seiko Prospex",
@@ -21528,7 +21726,8 @@
     "https://www.seiko.co.jp/en/group/information/",
     "https://api.gleif.org/api/v1/lei-records/529900UXKCNCMYX20S74",
     "https://www.seiko.co.jp/en/group/global_network/",
-    "https://www.seiko.co.jp/en/group/list/"
+    "https://www.seiko.co.jp/en/group/list/",
+    "https://en.wikipedia.org/wiki/Seiko"
    ],
    "confidence": "high",
    "id": "seiko-group",
@@ -21608,7 +21807,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (4911)",
    "employees": 26330,
-   "founders": [],
+   "founders": [
+    "Arinobu Fukuhara"
+   ],
    "products": [
     "SHISEIDO",
     "Clé de Peau Beauté",
@@ -21632,7 +21833,8 @@
    ],
    "sources": [
     "https://corp.shiseido.com/en/company/info/",
-    "https://companiesmarketcap.com/shiseido/marketcap/"
+    "https://companiesmarketcap.com/shiseido/marketcap/",
+    "https://en.wikipedia.org/wiki/Shiseido"
    ],
    "confidence": "high",
    "id": "shiseido",
@@ -21651,7 +21853,7 @@
     "agribusiness",
     "public"
    ],
-   "founded": null,
+   "founded": 1936,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese maker of wheat flour, cooking oil, sweeteners, tempura and pancake mixes and animal feed.",
@@ -21659,7 +21861,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (2004)",
    "employees": 2927,
-   "founders": [],
+   "founders": [
+    "Hideo Ito"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -21678,7 +21882,8 @@
    "sources": [
     "https://www.showa-sangyo.co.jp/corporate/outline/about/",
     "https://www.showa-sangyo.co.jp/en/outline/about/",
-    "https://companiesmarketcap.com/showa-sangyo/marketcap/"
+    "https://companiesmarketcap.com/showa-sangyo/marketcap/",
+    "https://www.showa-sangyo.co.jp/en/outline/history/chronology/"
    ],
    "confidence": "high",
    "id": "showa-sangyo",
@@ -22613,7 +22818,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (8233)",
    "employees": 10556,
-   "founders": [],
+   "founders": [
+    "Shinshichi Iida"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -22632,7 +22839,8 @@
    "sources": [
     "https://www.takashimaya.co.jp/corp/info/outline/",
     "https://api.gleif.org/api/v1/lei-records/353800IFO566STDN4V78",
-    "https://companiesmarketcap.com/takashimaya-company/marketcap/"
+    "https://companiesmarketcap.com/takashimaya-company/marketcap/",
+    "https://en.wikipedia.org/wiki/Takashimaya"
    ],
    "confidence": "high",
    "id": "takashimaya",
@@ -22959,7 +23167,12 @@
    "funding_note": "Private cooperative; revenue of EUR 5.13bn in fiscal 2025/26",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Béghin Say",
+    "La Perruche",
+    "TTD",
+    "Guarani"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -22978,7 +23191,8 @@
     "https://api.gleif.org/api/v1/lei-records/9695003FV2AYJQ4ETG94",
     "https://www.tereos.com/app/uploads/2026/05/tereos-communique-de-presse-resultats-financiers-2025-26.pdf",
     "https://tereos.com/fr/groupe/presence-mondiale/",
-    "https://en.wikipedia.org/wiki/Tereos"
+    "https://en.wikipedia.org/wiki/Tereos",
+    "https://tereos.com/fr/activites-et-produits/nos-marques-grand-public/"
    ],
    "confidence": "high",
    "id": "tereos",
@@ -23143,7 +23357,7 @@
     "recreational_vehicles",
     "public"
    ],
-   "founded": null,
+   "founded": 1980,
    "hq_city": "Elkhart",
    "hq_country": "United States",
    "description": "Maker of caravans and motorhomes under brands such as Airstream, Jayco, Keystone and Hymer, sold through dealers in North America and Europe.",
@@ -23151,7 +23365,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (THO)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Wade F. B. Thompson",
+    "Peter Orthwein"
+   ],
    "products": [
     "Airstream",
     "Jayco",
@@ -23175,7 +23392,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/254900XZO1228PDSG060",
     "https://www.thorindustries.com/contact-us",
-    "https://companiesmarketcap.com/thor-industries/marketcap/"
+    "https://companiesmarketcap.com/thor-industries/marketcap/",
+    "https://www.thorindustries.com/history"
    ],
    "confidence": "high",
    "id": "thor-industries",
@@ -23203,7 +23421,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq Stockholm",
    "employees": 3038,
-   "founders": [],
+   "founders": [
+    "Erik Thulin"
+   ],
    "products": [
     "Thule",
     "Case Logic",
@@ -23227,7 +23447,8 @@
     "https://www.thulegroup.com/en/contact",
     "https://www.thulegroup.com/sites/thulegroup/files/pr/20260414-20843e5a-a811-4133-8363-2953374c1f64-1.pdf",
     "https://api.gleif.org/api/v1/lei-records/549300XHHOGBOERKU333",
-    "https://en.wikipedia.org/wiki/Thule_Group"
+    "https://en.wikipedia.org/wiki/Thule_Group",
+    "https://www.thulegroup.com/en/history-of-thule-group"
    ],
    "confidence": "high",
    "id": "thule-group",
@@ -23259,7 +23480,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on National Stock Exchange of India (TITAN)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Xerxes Desai"
+   ],
    "products": [
     "Tanishq",
     "Titan",
@@ -23317,7 +23540,8 @@
     "https://www.titancompany.in/contact-us",
     "https://www.titancompany.in/about-us",
     "https://api.gleif.org/api/v1/lei-records/549300RO9VJWPK37FE54",
-    "https://companiesmarketcap.com/titan-company/marketcap/"
+    "https://companiesmarketcap.com/titan-company/marketcap/",
+    "https://en.wikipedia.org/wiki/Titan_Company"
    ],
    "confidence": "high",
    "id": "titan-company",
@@ -23346,7 +23570,11 @@
    "funding_note": null,
    "employees": 2152,
    "founders": [],
-   "products": [],
+   "products": [
+    "Tokyu Store",
+    "Precce",
+    "toks"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -23362,7 +23590,8 @@
     }
    ],
    "sources": [
-    "https://www.tokyu-store.co.jp/company/outline.html"
+    "https://www.tokyu-store.co.jp/company/outline.html",
+    "https://www.tokyu-store.co.jp/type/toks.html"
    ],
    "confidence": "high",
    "id": "tokyu-store",
@@ -23391,7 +23620,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (7867)",
    "employees": 2496,
-   "founders": [],
+   "founders": [
+    "Eiichiro Tomiyama"
+   ],
    "products": [
     "Tomica",
     "Plarail",
@@ -23413,7 +23644,8 @@
     }
    ],
    "sources": [
-    "https://www.takaratomy.co.jp/english/company/about.html"
+    "https://www.takaratomy.co.jp/english/company/about.html",
+    "https://www.takaratomy.co.jp/company/history.html"
    ],
    "confidence": "high",
    "id": "tomy",
@@ -23741,7 +23973,7 @@
    "tags": [
     "coffee"
    ],
-   "founded": null,
+   "founded": 1933,
    "hq_city": "Kobe",
    "hq_country": "Japan",
    "description": "Roasts and sells coffee and tea for homes, shops and cafes.",
@@ -23749,7 +23981,9 @@
    "funding_usd_bn": null,
    "funding_note": "Private; group revenue of JPY 471.0bn in 2025",
    "employees": 5183,
-   "founders": [],
+   "founders": [
+    "Tadao Ueshima"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -23778,7 +24012,8 @@
    ],
    "sources": [
     "https://www.ucc.co.jp/company/outline/index.html",
-    "https://www.ucc.co.jp/company/outline/group.html"
+    "https://www.ucc.co.jp/company/outline/group.html",
+    "https://en.wikipedia.org/wiki/UCC_Ueshima_Coffee_Co.,_Ltd."
    ],
    "confidence": "high",
    "id": "ucc-ueshima-coffee",
@@ -23853,7 +24088,7 @@
     "pet_food",
     "public"
    ],
-   "founded": null,
+   "founded": 1961,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese maker of nappies, sanitary pads, adult incontinence products, wipes and pet food and pet-care goods.",
@@ -23861,7 +24096,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (8113)",
    "employees": 16542,
-   "founders": [],
+   "founders": [
+    "Keiichiro Takahara"
+   ],
    "products": [
     "MamyPoko",
     "Moony",
@@ -23972,7 +24209,8 @@
    "sources": [
     "https://www.unicharm.co.jp/en/company/overview.html",
     "https://www.unicharm.co.jp/en/company/office.html",
-    "https://companiesmarketcap.com/unicharm/marketcap/"
+    "https://companiesmarketcap.com/unicharm/marketcap/",
+    "https://en.wikipedia.org/wiki/Unicharm"
    ],
    "confidence": "high",
    "id": "unicharm",
@@ -24190,7 +24428,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (MTN)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Pete Seibert",
+    "Earl Eaton"
+   ],
    "products": [
     "Epic Pass"
    ],
@@ -24210,7 +24451,8 @@
    ],
    "sources": [
     "https://www.vailresorts.com/contact/",
-    "https://companiesmarketcap.com/vail-resorts/marketcap/"
+    "https://companiesmarketcap.com/vail-resorts/marketcap/",
+    "https://en.wikipedia.org/wiki/Vail_Resorts"
    ],
    "confidence": "medium",
    "id": "vail-resorts",
@@ -24232,7 +24474,7 @@
     "drugstores",
     "home_improvement"
    ],
-   "founded": null,
+   "founded": 1958,
    "hq_city": "Tajimi",
    "hq_country": "Japan",
    "description": "Holding company for supermarkets, drugstores and home centres in central Japan.",
@@ -24302,7 +24544,8 @@
    ],
    "sources": [
     "https://valorholdings.co.jp/corporate/access.html",
-    "https://valorholdings.co.jp/corporate/"
+    "https://valorholdings.co.jp/corporate/",
+    "https://valorholdings.co.jp/corporate/history.html"
    ],
    "confidence": "high",
    "id": "valor-holdings",
@@ -24524,7 +24767,13 @@
    "funding_note": "Private; revenue of EUR 4.17bn in 2025",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "De Groene Weg",
+    "Food Family",
+    "Robusto",
+    "ME-AT",
+    "Encebe"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -24542,7 +24791,8 @@
    "sources": [
     "https://www.vionfoodgroup.com/en/contact",
     "https://www.vionfoodgroup.com/en/about-vion",
-    "https://www.vionfoodgroup.com/en/vion-strengthens-its-transformation-with-operating-progress-new-three-year-financing-and-german-divestment-nearing-completion"
+    "https://www.vionfoodgroup.com/en/vion-strengthens-its-transformation-with-operating-progress-new-three-year-financing-and-german-divestment-nearing-completion",
+    "https://www.vionfoodgroup.com/en/products-and-brands/brands"
    ],
    "confidence": "high",
    "id": "vion-food-group",
@@ -24894,7 +25144,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (WSM)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Chuck Williams"
+   ],
    "products": [
     "Pottery Barn",
     "West Elm",
@@ -24931,7 +25183,8 @@
     "https://www.williams-sonomainc.com/contact-us/",
     "https://www.williams-sonomainc.com/",
     "https://en.wikipedia.org/wiki/Williams-Sonoma%2C_Inc.",
-    "https://companiesmarketcap.com/williams-sonoma/marketcap/"
+    "https://companiesmarketcap.com/williams-sonoma/marketcap/",
+    "https://www.williams-sonomainc.com/company-overview/"
    ],
    "confidence": "high",
    "id": "williams-sonoma",
@@ -25057,7 +25310,7 @@
    "tags": [
     "apparel"
    ],
-   "founded": null,
+   "founded": 1959,
    "hq_city": "Kobe",
    "hq_country": "Japan",
    "description": "Japanese clothing group that plans, makes and sells fashion brands through shops and online.",
@@ -25093,7 +25346,8 @@
     }
    ],
    "sources": [
-    "https://corp.world.co.jp/company/about/info/"
+    "https://corp.world.co.jp/company/about/info/",
+    "https://corp.world.co.jp/company/"
    ],
    "confidence": "high",
    "id": "world",
@@ -25320,7 +25574,12 @@
    "funding_note": "Listed on Tokyo Stock Exchange (8279)",
    "employees": 19183,
    "founders": [],
-   "products": [],
+   "products": [
+    "Yes! Everyday",
+    "Yes! Premium",
+    "Yes! Happiness",
+    "star select"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -25336,7 +25595,8 @@
     }
    ],
    "sources": [
-    "https://www.yaoko-net.com/corporate/profile.html"
+    "https://www.yaoko-net.com/corporate/profile.html",
+    "https://www.yaoko-net.com/product/"
    ],
    "confidence": "high",
    "id": "yaoko",
@@ -25643,7 +25903,7 @@
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (7550)",
-   "employees": null,
+   "employees": 20626,
    "founders": [],
    "products": [
     "Sukiya",
@@ -25668,7 +25928,8 @@
     "https://api.gleif.org/api/v1/lei-records/353800DYF3UDM49ITT03",
     "https://www.zensho.co.jp/en/company/",
     "https://companiesmarketcap.com/zensho-holdings/marketcap/",
-    "https://en.wikipedia.org/wiki/Zensho_Holdings"
+    "https://en.wikipedia.org/wiki/Zensho_Holdings",
+    "https://www.zensho.co.jp/jp/company/outline/"
    ],
    "confidence": "high",
    "id": "zensho-holdings",

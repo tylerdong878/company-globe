@@ -1,6 +1,6 @@
 # Consulting and professional services dataset
 
-**51 companies · 941 offices** (6 research rounds, 2026-12-31 to 2027-01-01)
+**51 companies · 941 offices** (7 research rounds, 2026-12-31 to 2027-01-01)
 
 Management and strategy consultancies, the Big Four and other audit and advisory networks, technology consulting and
 IT services firms, economic and litigation consultancies, engineering and design consultancies, and HR, actuarial and
@@ -46,3 +46,7 @@ One agent. 15 more firms: Sopra Steria, Nagarro, GFT Technologies, Tieto, Netcom
 ## Round 6 (2027-01-01, wave 70)
 
 One agent, no new firms. 228 offices for ten firms we held: Tech Mahindra +81, BDO +50 (its larger cities), Hexaware +25, Coforge +19, AtkinsRéalis and Tetra Tech +15 each, Reply +12. Left for a person: Ankura's head office (New York or Washington).
+
+## Round 7 (2027-01-01, wave 73)
+
+One agent shared with medtech, no new firms: careers links and missing facts. 44 firms now have a careers link taken from their own homepage, and 2 an open-role count (a job board's, or the total the firm's own results page prints). Products, founders or founding years for 44 firms. Coforge and Jacobs refused us.

@@ -1,6 +1,6 @@
 # Medical devices and healthtech dataset
 
-**79 companies · 606 offices · 379 cities · 55 countries** (5 research rounds, 2027-01-01)
+**79 companies · 606 offices · 379 cities · 55 countries** (6 research rounds, 2027-01-01)
 
 Large diversified device makers, cardio, surgical and orthopaedic devices and surgical robots, imaging and diagnostic
 equipment, digital health and health IT, consumables and hospital supplies, and wearables, diabetes and neurotech.
@@ -43,3 +43,7 @@ One agent, plus a shared offices agent. 15 more firms, eleven of them Chinese: I
 ## Round 5 (2027-01-01, wave 72)
 
 One agent. 9 more firms: Mölnlycke, Cegedim, Lohmann & Rauscher, GVS, Weigao Blood Purification, B-Soft, Lyra Health, Thyme Care and Transcarent. 132 offices for 20 firms we held: Nipro +24, Elekta, MiniMed and Nakanishi +13 each, Philips +11. GE HealthCare's site refused us, so its new offices were dropped. Mindray's largest line is in-vitro diagnostics, which puts it in the biotech dataset.
+
+## Round 6 (2027-01-01, wave 73)
+
+One agent shared with consulting, no new firms: careers links and missing facts. 66 firms now have a careers link taken from their own homepage, and 11 an open-role count (a job board's, or the total the firm's own results page prints). Products, founders or founding years for 57 firms.

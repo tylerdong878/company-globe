@@ -64,7 +64,8 @@ export function createArcFx(map: MlMap, opts: { reduced: boolean; paused: () => 
     raf = requestAnimationFrame(frame);
     if (now - last < FRAME_MS || opts.paused()) return;
     last = now;
-    const el = now - t0;
+    // A frame's timestamp is when it began, which on a slow frame can be before t0.
+    const el = Math.max(0, now - t0);
     if (!introDone) {
       const p = Math.min(1, el / INTRO_MS);
       arcSrc()?.setData(arcsAt(easeOut(p)));

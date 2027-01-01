@@ -1,0 +1,26 @@
+name	reason
+Toyota	no careers link in the HTML of the homepage or the company, history and product pages read
+Honda	no careers link in the HTML of the homepage or the company, history and product pages read
+Bridgestone	careers link (bridgestone.com/jobs/) redirects back to the homepage
+JTEKT	careers link redirected to the homepage; the domain later answered HTTP 403 (refused)
+Mitsubishi Motors	no careers link in the HTML of the homepage or the company, history and product pages read
+Tokai Rika	no careers link in the HTML of the homepage or the company, history and product pages read
+Suzuki	no careers link in the HTML of the homepage or the company, history and product pages read
+Aisan Industry	no careers link in the HTML of the homepage or the company, history and product pages read
+Toyo Tire	no careers link in the HTML of the homepage or the company, history and product pages read
+Kawasaki Motors	no careers link in the HTML of the homepage or the company, history and product pages read
+Daido Metal	no careers link in the HTML of the homepage or the company, history and product pages read
+Kobelco Construction Machinery	no careers link in the HTML of the homepage or the company, history and product pages read
+Press Kogyo	no careers link in the HTML of the homepage or the company, history and product pages read
+Pioneer	no careers link on the English site; the Japanese site is barred by robots.txt
+Exide Industries	careers.exideindustries.com redirects to itself
+Nidec Mobility	no careers link in the HTML of the homepage or the company, history and product pages read
+BYD	job.byd.com returned an empty script shell (11 characters of text), treated as near-empty; not requested again
+Rivian	careers link redirects to an interim events page on another domain
+Ather Energy	no careers link in the HTML of the homepage or the company, history and product pages read
+CATL	careers link redirects to itself without loading
+Hyundai Motor Company	no careers link in the HTML of the homepage or the company, history and product pages read
+Kia	no careers link in the HTML of the homepage or the company, history and product pages read
+Michelin	no careers link on the homepage; the Talents page is about training, not hiring
+MRF	the careers link (mrfconnect.mrfindia.net) returned a loading shell with 25 characters of text, treated as near-empty
+Dongfeng Motor Corporation	careers link goes to mokahr.com, which is on the barred-hosts list

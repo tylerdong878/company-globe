@@ -1,5 +1,1987 @@
 {
- "checked": "",
- "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday).",
- "firms": {}
+ "checked": "2027-01-01",
+ "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday) or the total its own results page prints.",
+ "firms": {
+  "ab-inbev": {
+   "careers": "https://www.ab-inbev.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "abercrombie-fitch": {
+   "careers": "https://corporate.abercrombie.com/careers/",
+   "students": "https://corporate.abercrombie.com/careers/students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "acecook": {
+   "careers": "https://www.acecook.co.jp/recruit/",
+   "students": "https://recruit-acecook.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "adm": {
+   "careers": "https://www.adm.com/en-us/culture-and-careers/",
+   "students": "https://www.adm.com/en-us/culture-and-careers/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aeon-hokkaido": {
+   "careers": "https://www.aeon-hokkaido.jp/recruit/",
+   "students": "https://www.aeon-hokkaido.jp/recruit/new-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "agropur": {
+   "careers": "https://www.agropur.com/en/join-our-team",
+   "students": "https://www.agropur.com/en/careers/internships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ahold-delhaize": {
+   "careers": "https://aholddelhaize.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aim-services": {
+   "careers": "https://www.aimservices.co.jp/recruit/",
+   "students": "https://www.aimservices.co.jp/recruit/sougou/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "akachan-honpo": {
+   "careers": "https://www.akachan.jp/company/recruit/",
+   "students": "https://www.akachan.jp/recruit/fresh/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "alimentation-couche-tard": {
+   "careers": "https://workwithus.circlek.com/global/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "almarai": {
+   "careers": "https://www.almarai.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "altria": {
+   "careers": "https://www.altria.com/people-and-careers/careers?src=topnav",
+   "students": "https://www.altria.com/people-and-careers/careers/open-jobs-portal/internships-and-co-ops?src=topnav",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "americana-restaurants": {
+   "careers": "https://www.americanarestaurants.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "amrest": {
+   "careers": "https://careeratamrest.com/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aoyama-trading": {
+   "careers": "https://www.aoyama-syouji.co.jp/recruit/",
+   "students": "https://www.aoyama-syouji.co.jp/recruit/new/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "arca-continental": {
+   "careers": "https://www.arcacontal.com/es/empleo/trabaja-en-arca-continental",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "arcs": {
+   "careers": "https://www.arcs-g.co.jp/recruit/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "arla-foods": {
+   "careers": "https://www.arla.com/company/job-and-career/",
+   "students": "https://www.arla.com/company/job-and-career/arla-futures/graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "asahi-group": {
+   "careers": "https://www.asahigroup-holdings.com/en/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "asics": {
+   "careers": "https://corp.asics.com/en/career",
+   "students": "https://corp.asics.com/en/career/job_and_people/newgrad",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "atria": {
+   "careers": "https://www.atria.com/en/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "avolta": {
+   "careers": "https://www.avoltaworld.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "axfood": {
+   "careers": "https://www.axfood.com/career/",
+   "students": "https://www.axfood.com/career/student/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bandai-namco": {
+   "careers": "https://www.bandainamco.co.jp/recruit/",
+   "students": "https://www.bandainamco.co.jp/recruit/newgraduate/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "beiersdorf": {
+   "careers": "https://www.beiersdorf.com/career/overview",
+   "students": "https://www.beiersdorf.com/career/students/overview",
+   "jobs": 160,
+   "early": null,
+   "via": null
+  },
+  "beisia": {
+   "careers": "https://recruit.beisia.co.jp/",
+   "students": "https://recruit.beisia.co.jp/freshers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bel-group": {
+   "careers": "https://www.groupe-bel.com/en/talent/recruitment-and-onboarding/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "belc": {
+   "careers": "https://recruit.belc.jp/employment/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bell-food-group": {
+   "careers": "https://career.bellfoodgroup.com/en",
+   "students": "https://career.bellfoodgroup.com/en/apprenticeship",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bestseller": {
+   "careers": "https://bestseller.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "brown-forman": {
+   "careers": "https://careers.brown-forman.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bsh-home-appliances": {
+   "careers": "https://www.bsh-group.com/career/our-jobs/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bunge": {
+   "careers": "https://www.bunge.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cainz": {
+   "careers": "https://recruit.cainz.com/",
+   "students": "https://recruit.cainz.com/newgraduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "calbee": {
+   "careers": "https://www.calbee.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "campbell-s": {
+   "careers": "https://careers.thecampbellscompany.com/",
+   "students": "https://careers.thecampbellscompany.com/early-careers",
+   "jobs": 228,
+   "early": null,
+   "via": "Workday"
+  },
+  "canadian-tire": {
+   "careers": "https://corp.canadiantire.ca/English/careers/default.aspx",
+   "students": "https://corp.canadiantire.ca/English/careers/campus/default.aspx",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cencosud": {
+   "careers": "https://empleos.cencosud.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "chobani": {
+   "careers": "https://chobani.com/pages/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "chs": {
+   "careers": "https://jobs.chsinc.com/",
+   "students": "https://jobs.chsinc.com/interns",
+   "jobs": 290,
+   "early": null,
+   "via": "SAP SuccessFactors"
+  },
+  "church-dwight": {
+   "careers": "https://careers.churchdwight.com/",
+   "students": "https://careers.churchdwight.com/students/",
+   "jobs": 91,
+   "early": null,
+   "via": "Workday"
+  },
+  "citizen-watch": {
+   "careers": "https://www.citizen.co.jp/global/recruit/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "clorox": {
+   "careers": "https://www.thecloroxcompany.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "coca-cola": {
+   "careers": "https://www.coca-colacompany.com/careers",
+   "students": "https://www.coca-colacompany.com/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "coca-cola-bottlers-japan": {
+   "careers": "https://en.ccbji.co.jp/recruit/",
+   "students": "https://www.ccbji.co.jp/recruit/newgraduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "coca-cola-consolidated": {
+   "careers": "https://www.work4coke.com",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "coca-cola-femsa": {
+   "careers": "https://coca-colafemsa.com/trabaja-con-nosotros/por-que-trabajar-en-coca-cola-femsa.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "colruyt-group": {
+   "careers": "https://jobs.colruytgroup.com/nl",
+   "students": "https://jobs.colruytgroup.com/nl/student-starter",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "constellation-brands": {
+   "careers": "https://www.cbrands.com/pages/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "create-restaurants-holdings": {
+   "careers": "https://www.createrestaurants.com/recruit/",
+   "students": "https://www.createrestaurants.com/recruit/graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dabur": {
+   "careers": "https://www.dabur.com/life-at-dabur",
+   "students": "https://www.dabur.com/dabur-campus-bridge",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "daiso": {
+   "careers": "https://daiso-recruit.com/",
+   "students": "https://daiso-recruit.com/recruit/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "danish-crown": {
+   "careers": "https://www.danishcrown.com/global/job-and-career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "danone": {
+   "careers": "https://www.danone.com/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "darden-restaurants": {
+   "careers": "https://www.darden.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "darling-ingredients": {
+   "careers": "https://www.darlingii.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "de-longhi": {
+   "careers": "https://www.delonghigroup.com/en/people/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "deckers-brands": {
+   "careers": "https://www.deckers.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "deichmann": {
+   "careers": "https://www.deichmann-karriere.de/",
+   "students": "https://www.deichmann-karriere.de/schueler/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "descente": {
+   "careers": "https://www.descente.co.jp/jp/recruit/",
+   "students": "https://www.descente.co.jp/jp/recruit/new_graduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dfi-retail-group": {
+   "careers": "https://www.dfiretailgroup.com/en/careers-at-dfi/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "diageo": {
+   "careers": "https://www.diageo.com/en/careers",
+   "students": "https://www.diageo.com/en/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dollar-general": {
+   "careers": "https://careers.dollargeneral.com/",
+   "students": "https://careers.dollargeneral.com/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dollar-tree": {
+   "careers": "https://careers.dollartree.com/us/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dollarama": {
+   "careers": "https://www.dollarama.com/en-CA/corp/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "domino-s-pizza-group": {
+   "careers": "https://corporate.dominos.co.uk/careers",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": null
+  },
+  "doutor-nichires-holdings": {
+   "careers": "https://www.dnh.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dr-oetker": {
+   "careers": "https://www.oetker.com/careers/work-with-us",
+   "students": "https://www.oetker.com/careers/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "drugstore-mori": {
+   "careers": "https://www.doramori.co.jp/recruit/",
+   "students": "https://www.doramori.co.jp/recruit/new/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "e-l-f-beauty": {
+   "careers": "https://www.elfbeauty.com/work-with-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "earth-corporation": {
+   "careers": "https://corp.earth.jp/jp/recruit/index.html",
+   "students": "https://corp.earth.jp/jp/recruit/graduate/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "elior-group": {
+   "careers": "https://www.eliorgroup.com/career/job-offers",
+   "students": "https://www.eliorgroup.com/careers/apprenticeship",
+   "jobs": 1911,
+   "early": null,
+   "via": null
+  },
+  "emmi": {
+   "careers": "https://group.emmi.com/che/en/working-at-emmi/why-emmi",
+   "students": "https://group.emmi.com/che/en/working-at-emmi/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "essity": {
+   "careers": "https://www.essity.com/careers",
+   "students": "https://www.essity.com/careers/experience-levels/early-career-professionals",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ezaki-glico": {
+   "careers": "https://www.glicocareers.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "familymart": {
+   "careers": "https://www.family.co.jp/company/saiyou.html",
+   "students": "https://recruit-student.family.co.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fast-retailing": {
+   "careers": "https://www.fastretailing.com/employment/en/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "femsa": {
+   "careers": "https://careers.femsa.com?locale=es_MX",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fenaco": {
+   "careers": "https://www.fenaco.com/karriere",
+   "students": "https://www.fenaco.com/karriere/durchstarten-nach-der-ausbildung",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ferrero": {
+   "careers": "https://www.ferrerocareers.com/int/en/",
+   "students": "https://www.ferrerocareers.com/int/en/early-careers",
+   "jobs": 396,
+   "early": null,
+   "via": "SAP SuccessFactors"
+  },
+  "ferretti-group": {
+   "careers": "https://www.ferrettigroup.com/en-us/Careers/Working-at-ferretti-group",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fielmann": {
+   "careers": "https://career.fielmann.com/",
+   "students": "https://career.fielmann.com/ausbildung/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fiskars-group": {
+   "careers": "https://fiskarsgroup.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "flight-centre-travel-group": {
+   "careers": "https://www.fctgcareers.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "floor-decor": {
+   "careers": "https://careers.flooranddecor.com/us/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fonterra": {
+   "careers": "https://careers.fonterra.com/careers",
+   "students": "https://careers.fonterra.com/careers/EarlyCareers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "food-life-companies": {
+   "careers": "http://akindo-sushiro.biz/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "frieslandcampina": {
+   "careers": "https://careers.frieslandcampina.com/",
+   "students": "https://careers.frieslandcampina.com/global/en/page/global-traineeship-frieslandcampina",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fuji-supermarkets": {
+   "careers": "https://www.fuji-recruit.com/",
+   "students": "https://new.fuji-recruit.com/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fuji-yakuhin": {
+   "careers": "https://www.fujiyakuhin.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gamestop": {
+   "careers": "https://www.gamestop.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gap-inc": {
+   "careers": "https://www.gapinc.com/en-us/careers",
+   "students": "https://www.gapinc.com/en-us/careers/student-and-recent-grads/rotational-management-program",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "general-mills": {
+   "careers": "https://www.careers.generalmills.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gildan": {
+   "careers": "https://gildancorp.com/fr/carrieres/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "globeride": {
+   "careers": "https://recruit.globeride.co.jp/",
+   "students": "https://recruit.globeride.co.jp/recruitments/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "godrej-consumer-products": {
+   "careers": "https://www.godrejcp.com/careers",
+   "students": "https://www.godrejcp.com/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "goldwin": {
+   "careers": "https://about.goldwin.co.jp/recruit",
+   "students": "https://about.goldwin.co.jp/recruit/freshers_second",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "group-1-automotive": {
+   "careers": "https://www.group1careers.com/",
+   "students": "https://www.group1careers.com/step1",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "groupe-partouche": {
+   "careers": "https://groupe.partouche.com/carrieres",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "groupe-seb": {
+   "careers": "https://www.groupeseb.com/en/contact-careers",
+   "students": "https://www.groupeseb.com/en/graduate-program-groupe-seb",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gruma": {
+   "careers": "https://www.gruma.com/es/unete-a-nosotros/por-que-trabajar-en-gruma.aspx?sec=1114",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "h-i-s": {
+   "careers": "https://recruit.his.co.jp/",
+   "students": "https://recruit.his.co.jp/recruit/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "heineken": {
+   "careers": "https://careers.theheinekencompany.com",
+   "students": "https://careers.theheinekencompany.com/Early-Careers",
+   "jobs": 645,
+   "early": null,
+   "via": "SAP SuccessFactors"
+  },
+  "hershey": {
+   "careers": "https://careers.thehersheycompany.com/",
+   "students": "https://careers.thehersheycompany.com/go/Interns/9002600/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hilton-foods": {
+   "careers": "https://www.hiltonfoods.com/join-us/",
+   "students": "https://www.hiltonfoods.com/join-us/why-hilton-foods/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "home-depot": {
+   "careers": "https://careers.homedepot.com/",
+   "students": "https://careers.homedepot.com/students-internships/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "honeys": {
+   "careers": "https://www.honeys.co.jp/recruit",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hormel-foods": {
+   "careers": "https://www.hormelfoods.com/careers/",
+   "students": "https://www.hormelfoods.com/careers/career-center/internship-opportunities/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "house-foods-group": {
+   "careers": "https://housefoods-group.com/saiyo/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hugo-boss": {
+   "careers": "https://careers.hugoboss.com/global/en?utm_source=corporate",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "husqvarna-group": {
+   "careers": "https://www.husqvarnagroup.com/en/join-us",
+   "students": "https://www.husqvarnagroup.com/en/meet-our-trainees",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "indofood-cbp": {
+   "careers": "https://career.indofood.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ingka-group": {
+   "careers": "https://www.ingka.com/this-is-ingka-group/work-with-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "intercontinental-hotels-group": {
+   "careers": "https://www.ihgplc.com/en/contact-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "itc": {
+   "careers": "https://itcportal.com/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "itoham-yonekyu": {
+   "careers": "https://www.itoham-yonekyu-holdings.com/LinkClick.aspx?fileticket=ruChB%2biNEow%3d&tabid=347",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "itoki": {
+   "careers": "https://www.itoki.jp/company/recruit/",
+   "students": "https://itoki-recruit.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "j-d-wetherspoon": {
+   "careers": "https://www.jdwetherspooncareers.com/",
+   "students": "https://www.jdwetherspooncareers.com/apprenticeships/",
+   "jobs": 290,
+   "early": null,
+   "via": null
+  },
+  "j-front-retailing": {
+   "careers": "https://www.j-front-retailing.com/recruit/",
+   "students": "https://www.daimaru-matsuzakaya.com/recruit/newgraduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "j-m-smucker": {
+   "careers": "https://www.jmsmucker.com/careers",
+   "students": "https://www.jmsmucker.com/careers/internships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jbs": {
+   "careers": "https://www.jbsglobal.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jde-peet-s": {
+   "careers": "https://www.jdepeets.com/careers/exploreopportunities/",
+   "students": "https://www.jdepeets.com/careers/global-management-trainee-program/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jeronimo-martins": {
+   "careers": "https://www.jeronimomartins.com/en/careers/",
+   "students": "https://www.jeronimomartins.com/en/careers/students-and-recent-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jtb": {
+   "careers": "https://www.jtbcorp.jp/jp/job_offer/recruit/",
+   "students": "https://www.jtbcorp.jp/jp/job_offer/recruit/newgraduate/recruit/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jysk": {
+   "careers": "https://jysk.com/career-opportunities",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kalyan-jewellers": {
+   "careers": "https://careers.kalyanjewellers.company/explore",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kameda-seika": {
+   "careers": "https://www.kamedaseika.co.jp/company/recruit/",
+   "students": "https://www.kamedaseika-saiyo.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kao": {
+   "careers": "https://www.kao.com/global/en/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kering": {
+   "careers": "https://www.kering.com/en/talent/",
+   "students": null,
+   "jobs": 1593,
+   "early": null,
+   "via": "Workday"
+  },
+  "kesko": {
+   "careers": "https://www.kesko.fi/tyopaikat/",
+   "students": "https://www.kesko.fi/tyopaikat/k-trainee--ohjelma/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "keurig-dr-pepper": {
+   "careers": "https://careers.keurigdrpepper.com/en",
+   "students": "https://careers.keurigdrpepper.com/en/campusrelations",
+   "jobs": 727,
+   "early": null,
+   "via": "Eightfold"
+  },
+  "kewpie": {
+   "careers": "https://www.kewpie.com/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kikkoman": {
+   "careers": "https://www.kikkoman.com/jp/works/",
+   "students": "https://www.kikkoman.com/jp/works/freshers.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kingfisher": {
+   "careers": "https://careers.kingfisher.com",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kirin": {
+   "careers": "https://www.kirinholdings.com/en/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "knaus-tabbert": {
+   "careers": "https://www.knaustabbert.de/karriere/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kobe-bussan": {
+   "careers": "https://www.kobebussan.co.jp/recruit/",
+   "students": "https://www.kobebussan.co.jp/recruit/entry/newgraduate.php",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kohnan-shoji": {
+   "careers": "https://recruit-kohnan.com/",
+   "students": "https://recruit-kohnan.com/new-graduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kokubu-group": {
+   "careers": "https://www.kokubu.co.jp/saiyo/",
+   "students": "https://www.kokubu.co.jp/saiyo/message01/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kokuyo": {
+   "careers": "https://www.kokuyo.com/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "koshidaka-holdings": {
+   "careers": "https://www.koshidakaholdings.co.jp/ja/recruit.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kroger": {
+   "careers": "https://www.krogerfamilycareers.com/en/sites/CX_2001",
+   "students": "https://www.krogerfamilycareers.com/en/sites/CX_2001/pages/5015",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kura-sushi": {
+   "careers": "https://www.kurasushi.co.jp/company/recruit/",
+   "students": "https://www.kurasushi.co.jp/company/recruit/graduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kusuri-no-aoki": {
+   "careers": "https://www.kusuri-aoki-recruit.jp/",
+   "students": "https://www.kusuri-aoki-recruit.jp/sougou/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kyoritsu-maintenance": {
+   "careers": "https://www.kyoritsugroup.co.jp/recruit/",
+   "students": "https://job.kyoritsugroup.co.jp/newgraduate/?utm_source=www.kyoritsugroup.co.jp&utm_medium=referral&utm_campaign=jp",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "l-oreal": {
+   "careers": "https://www.loreal.com/en/careers/limitless-opportunities-for-you/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lantmannen": {
+   "careers": "https://www.lantmannen.com/career/",
+   "students": "https://www.lantmannen.com/career/students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lavazza": {
+   "careers": "https://www.lavazzagroup.com/it/lavora-con-noi/lavora-con-noi.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lawson": {
+   "careers": "https://www.lawson.co.jp/company/recruit/",
+   "students": "https://www.lawson.co.jp/company/recruit/new/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lidl": {
+   "careers": "https://careers.lidl",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "life-corporation": {
+   "careers": "https://www.lifecorp.jp/company/recruit/",
+   "students": "https://www.lifecorp.jp/company/recruit/new_gra/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lindt-sprungli": {
+   "careers": "https://www.lindt-spruengli.com/careers/",
+   "students": "https://www.lindt-spruengli.com/careers/graduate-programs/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "loblaw": {
+   "careers": "https://careers.loblaw.ca/",
+   "students": "https://careers.loblaw.ca/corporate/emerging-talent",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lotte-japan": {
+   "careers": "https://www.lotte.co.jp/recruit/",
+   "students": "https://www.i-note.jp/lotte/internship/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lotus-bakeries": {
+   "careers": "https://www.lotusbakeriesjobs.com/en/home",
+   "students": "https://www.lotusbakeriesjobs.com/en/young-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lowe-s": {
+   "careers": "https://talent.lowes.com/us/en/home",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lpp": {
+   "careers": "https://www.lpp.com/kariera/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lululemon": {
+   "careers": "https://corporate.lululemon.com/careers",
+   "students": null,
+   "jobs": 871,
+   "early": null,
+   "via": null
+  },
+  "lvmh": {
+   "careers": "https://www.lvmh.com/en/join-us/work-at-lvmh",
+   "students": "https://www.lvmh.com/en/join-us/lvmh-graduate-programs",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mandom": {
+   "careers": "https://www.mandom.co.jp/careers/",
+   "students": "https://www.mandom.co.jp/careers/new.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mango": {
+   "careers": "https://mangofashiongroup.com/talento",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "marico": {
+   "careers": "https://marico.com/global/careers/life-at-marico",
+   "students": "https://marico.com/global/careers/campus-programs",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "marks-spencer": {
+   "careers": "https://jobs.marksandspencer.com/",
+   "students": "https://jobs.marksandspencer.com/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mars": {
+   "careers": "https://careers.mars.com/us/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "marudai-food": {
+   "careers": "https://www.i-note.jp/marudai/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "matsuya-foods": {
+   "careers": "https://www.matsuyafoods-holdings.co.jp/recruit/",
+   "students": "https://www.matsuyafoods.co.jp/recruit/new/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "maxima-grupe": {
+   "careers": "https://www.maximagrupe.eu/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mbrf": {
+   "careers": "https://www.mbrf.com/vagas/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mccormick": {
+   "careers": "https://careers.mccormick.com/",
+   "students": "https://careers.mccormick.com/go/Internships/8556900/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mcdonald-s-japan": {
+   "careers": "https://www.mcdonalds.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "megmilk-snow-brand": {
+   "careers": "https://www.meg-snow.com/recruit/",
+   "students": "https://www.meg-snow.com/recruit/newgraduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "merlin-entertainments": {
+   "careers": "https://merlincareers.com/en?utm_source=website&utm_medium=banner&utm_campaign=Careersclick_MerlinEnts_11%2F22",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mitsubishi-shokuhin": {
+   "careers": "https://www.mitsubishi-shokuhin.com/recruit/",
+   "students": "http://mitsubishi-shokuhin-recruit.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mizuno": {
+   "careers": "https://corp.mizuno.com/jp/recruit",
+   "students": "https://corp.mizuno.com/jp/recruit/graduate2028",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mondelez-international": {
+   "careers": "https://www.mondelezinternational.com/careers/career-areas/",
+   "students": "https://www.mondelezinternational.com/careers/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "morinaga-milk-industry": {
+   "careers": "https://www.morinagamilk.co.jp/mn-recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mowi": {
+   "careers": "https://mowi.com/careers/",
+   "students": "https://mowi.com/careers/trainee-internship/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "muller-group": {
+   "careers": "https://careers.muellergroup.com/Mueller_CE/go/All-Jobs/4444401/?locale=de_DE",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "next": {
+   "careers": "https://careers.next.co.uk/",
+   "students": "https://careers.next.co.uk/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nichirei": {
+   "careers": "https://www.nichirei.co.jp/saiyo/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nippon-access": {
+   "careers": "https://www.nippon-access.co.jp/saiyo/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nippon-travel-agency": {
+   "careers": "https://www.nta.co.jp/nippon/saiyo/",
+   "students": "https://nta-saiyo.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nisshin-oillio": {
+   "careers": "https://www.nisshin-oillio.com/company/recruit/",
+   "students": "https://www.nisshin-oillio.com/company/recruit/shinsotu/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nisshin-seifun-group": {
+   "careers": "https://www.nisshin-recruit.com/",
+   "students": "https://www.nisshin-recruit.com/internship/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nissin-foods": {
+   "careers": "https://www.nissin.com/jp/recruit/",
+   "students": "https://www.nissin.com/jp/recruit/nissinfoods/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nissin-healthcare-food-service": {
+   "careers": "https://www.nifs.co.jp/recruit/",
+   "students": "https://www.nifs.co.jp/recruit_sougou/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nissui": {
+   "careers": "https://www.nissui.co.jp/recruit/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nojima": {
+   "careers": "https://www.nojima.co.jp/recruit-entry/",
+   "students": "https://recruit.nojima.co.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "o-reilly-automotive": {
+   "careers": "https://careers.oreillyauto.com/us/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ohsho-food-service": {
+   "careers": "https://recruit.ohsho.co.jp/",
+   "students": "https://recruit.ohsho.co.jp/newgraduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "okamura-corporation": {
+   "careers": "https://saiyo.okamura.co.jp/",
+   "students": "https://saiyo.okamura.co.jp/graduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "onward-holdings": {
+   "careers": "https://www.onward-hd.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "orkla": {
+   "careers": "https://careers.orkla.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ornua": {
+   "careers": "https://www.ornua.com/careers/",
+   "students": "https://www.ornua.com/careers/graduate-programme/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "pan-pacific-international-holdings": {
+   "careers": "https://www.ppihgroup.jp/recruit/?pre=hd",
+   "students": "https://www.ppihgroup.jp/recruit/newgraduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "pandora": {
+   "careers": "https://careers.pandoragroup.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "pepco-group": {
+   "careers": "https://www.pepcogroup.eu/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "pepsico": {
+   "careers": "https://www.pepsico.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "performance-food-group": {
+   "careers": "https://www.pfgc.com/Careers/",
+   "students": "https://www.pfgc.com/Careers/internship-program/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "pernod-ricard": {
+   "careers": "https://www.pernod-ricard.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "philip-morris-international": {
+   "careers": "https://www.pmi.com/careers/overview",
+   "students": "https://join.pmicareers.com/earlycareers/gb/en",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "post-holdings": {
+   "careers": "https://www.postholdings.com/message/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "prada": {
+   "careers": "https://www.1913group.com/en/talents/job-opportunities.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "primo-brands": {
+   "careers": "https://www.primobrands.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "procter-gamble": {
+   "careers": "https://www.pgcareers.com/us/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "puig": {
+   "careers": "https://careers.puig.com/en",
+   "students": "https://careers.puig.com/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "radico-khaitan": {
+   "careers": "https://radicokhaitan.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "rank-group": {
+   "careers": "https://www.rank.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "reckitt": {
+   "careers": "https://www.reckitt.com/careers/",
+   "students": "https://www.reckitt.com/careers/students-and-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "resorttrust": {
+   "careers": "https://recruit.resorttrust.co.jp/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "richemont": {
+   "careers": "https://www.richemont.com/talent/career-areas/",
+   "students": "https://www.richemont.com/talent/students-graduates/",
+   "jobs": 1235,
+   "early": null,
+   "via": "Workday"
+  },
+  "rinnai": {
+   "careers": "https://www.rinnai.co.jp/recruit/",
+   "students": "https://www.rinnai.co.jp/recruit/graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "rossmann": {
+   "careers": "https://jobs.rossmann.de/",
+   "students": "https://jobs.rossmann.de/einstieg/schueler/moeglichkeiten-fuer-schuelerinnen.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "round-one": {
+   "careers": "https://recruit.round1.co.jp/recruit-portal.html",
+   "students": "https://recruit.round1.co.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "route-inn-group": {
+   "careers": "https://www.route-inn.co.jp/company/recruit/",
+   "students": "https://www.route-inn-recruit.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "royal-caribbean-group": {
+   "careers": "https://careers.royalcaribbeangroup.com/",
+   "students": "https://careers.royalcaribbeangroup.com/students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "royal-holdings": {
+   "careers": "https://www.royal-holdings.co.jp/recruit/",
+   "students": "https://royal-holdings-recruit.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "royal-unibrew": {
+   "careers": "https://www.royalunibrew.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "s-foods": {
+   "careers": "https://www.sfoods.co.jp/adoption/",
+   "students": "https://www.sfoods.co.jp/adoption/job-description/new-graduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "s-group": {
+   "careers": "https://s-ryhma.fi/tyopaikat",
+   "students": "https://s-ryhma.fi/tyopaikat/koululaiset-ja-opiskelijat/s-trainee",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sainsbury-s": {
+   "careers": "https://www.sainsburys.jobs/",
+   "students": "https://www.sainsburys.jobs/teams/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "saizeriya": {
+   "careers": "https://www.saizeriya.co.jp/corporate/recruitment-information/",
+   "students": "https://www.saizeriya.co.jp/recruit/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "salmar": {
+   "careers": "https://www.salmar.no/karriere/",
+   "students": "https://www.salmar.no/internship/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sapporo": {
+   "careers": "https://www.sapporobreweries.com/en/employment/",
+   "students": "https://www.sapporobreweries.com/employment/recruit/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "saputo": {
+   "careers": "https://www.saputo.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "satudora-holdings": {
+   "careers": "https://satudora-hd.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "savencia": {
+   "careers": "https://eoct.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/fr/sites/careers/jobs?mode=location",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sazaby-league": {
+   "careers": "https://www.sazaby-league.co.jp/recruit",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "seijo-ishii": {
+   "careers": "https://corporate.seijoishii.com/pages/recruit",
+   "students": "https://recruit.seijoishii.com/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "seiko-group": {
+   "careers": "https://www.seiko.co.jp/recruit/",
+   "students": "https://www.seiko.co.jp/recruit/graduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "seven-i-holdings": {
+   "careers": "https://www.7andi.com/recruit.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "shiseido": {
+   "careers": "https://corp.shiseido.com/en/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "showa-sangyo": {
+   "careers": "https://www.showa-sangyo.co.jp/saiyo/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "skylark-holdings": {
+   "careers": "https://recruit.skylark.co.jp/",
+   "students": "https://recruit.skylark.co.jp/newgrad/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "smithfield-foods": {
+   "careers": "https://www.smithfieldfoods.com/careers/why-smithfield",
+   "students": "https://www.smithfieldfoods.com/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sodexo": {
+   "careers": "https://www.sodexo.com/working-at-sodexo/find-a-job",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "somnigroup-international": {
+   "careers": "https://somnigroup.com/careers/default.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ssp-group": {
+   "careers": "https://careers.foodtravelexperts.com/",
+   "students": null,
+   "jobs": 356,
+   "early": null,
+   "via": "SAP SuccessFactors"
+  },
+  "starzen": {
+   "careers": "https://www.starzen.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sudzucker": {
+   "careers": "https://www.suedzuckergroup.com/en/careers/what-we-offer",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sugi-holdings": {
+   "careers": "https://www.sugi-hd.co.jp/recruit/",
+   "students": "https://www.sugi-recruit.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sundrug": {
+   "careers": "https://www.sundrug.co.jp/recruit/group",
+   "students": "https://www.sundrug.co.jp/recruit/info_ge_ng",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "takashimaya": {
+   "careers": "https://www.takashimaya.co.jp/corp/recruit/",
+   "students": "https://www.takashimaya.co.jp/corp/Saiyou/freshman/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tapestry": {
+   "careers": "https://www.tapestry.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "target": {
+   "careers": "https://corporate.target.com/careers",
+   "students": "https://corporate.target.com/careers/career-areas/intern-entry-level",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tata-consumer-products": {
+   "careers": "https://www.tataconsumer.com/people/careers-for-professionals",
+   "students": "https://www.tataconsumer.com/people/careers-for-students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tchibo": {
+   "careers": "https://www.tchibo-karriere.de/?utm_source=tchibo.com",
+   "students": "https://www.tchibo-karriere.de/deine-moeglichkeiten/studenten-und-absolventen",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tendam": {
+   "careers": "https://www.tendam.es/be-tendam/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tereos": {
+   "careers": "https://tereos.com/fr/carrieres/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "the-monogatari-corporation": {
+   "careers": "https://recruit.monogatari.co.jp/",
+   "students": "https://recruit.monogatari.co.jp/newgraduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "thor-industries": {
+   "careers": "https://www.thorindustries.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "thule-group": {
+   "careers": "https://www.thulegroup.com/en/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "titan-company": {
+   "careers": "https://www.titancompany.in/careers",
+   "students": "https://www.titancompany.in/careers/internship-at-titan-company-limited",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tokyu-store": {
+   "careers": "https://www.tokyu-store.co.jp/recruit/",
+   "students": "https://tokyu-store-saiyo.com",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tomy": {
+   "careers": "https://www.takaratomy.co.jp/company/recruit/index_select.html",
+   "students": "https://www.takaratomy.co.jp/company/recruit/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "toyoko-inn": {
+   "careers": "https://toyoko-inn-recruit.com/",
+   "students": "https://toyoko-inn-recruit.com/newgrad/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tractor-supply": {
+   "careers": "https://www.tractorsupply.careers/",
+   "students": "https://www.tractorsupply.careers/content/Early-Career/?locale=en_US",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "trent": {
+   "careers": "https://trentlimited.com/pages/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tsuruha": {
+   "careers": "https://www.tsuruha-hd-recruit.jp/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tui-group": {
+   "careers": "https://careers.tuigroup.com/en",
+   "students": "https://careers.tuigroup.com/en/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tyson-foods": {
+   "careers": "https://www.tysonfoods.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ucc-ueshima-coffee": {
+   "careers": "https://www.ucc.co.jp/company/recruit/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "unicharm": {
+   "careers": "https://www.unicharm.co.jp/ja/recruit/graduate.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "united-spirits": {
+   "careers": "https://www.diageoindia.com/en/careers",
+   "students": "https://www.diageoindia.com/en/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "us-foods": {
+   "careers": "https://careers.usfoods.com/us/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "v-guard-industries": {
+   "careers": "https://www.vguard.in/careers/message-from-the-hr-desk",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vail-resorts": {
+   "careers": "https://jobs.vailresortscareers.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "valor-holdings": {
+   "careers": "https://valorholdings.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "varun-beverages": {
+   "careers": "https://rjcorphcm-iacbiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vf-corporation": {
+   "careers": "https://www.vfc.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "villeroy-boch": {
+   "careers": "https://www.villeroyboch-group.com/de/karriere/karriere-bei-villeroy-boch.html",
+   "students": "https://www.villeroyboch-group.com/de/karriere/karriere-bei-villeroy-boch/ausbildung.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vion-food-group": {
+   "careers": "https://www.vionfoodgroup.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vorwerk": {
+   "careers": "https://www.vorwerk-group.com/de/karriere",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "wesfarmers": {
+   "careers": "https://www.wesfarmers.com.au/util/careers/working-at-wesfarmers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "williams-sonoma": {
+   "careers": "https://www.williams-sonomainc.com/careers/jobs/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "wilmar-international": {
+   "careers": "https://www.wilmar-international.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "world": {
+   "careers": "https://corp.world.co.jp/recruit/",
+   "students": "https://corp.world.co.jp/recruit/freshers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "wyndham-hotels-resorts": {
+   "careers": "https://careers.wyndhamhotels.com",
+   "students": "https://careers.wyndhamhotels.com/go/Students-&-Graduates/6666800/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "xebio": {
+   "careers": "https://www.xebio.co.jp/ja/recruit.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "yamaha-corporation": {
+   "careers": "https://www.yamaha.com/en/recruitment/",
+   "students": "https://www.yamaha.com/en/recruitment/new-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "yaoko": {
+   "careers": "https://www.yaoko-net.com/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "yonex": {
+   "careers": "https://www.yonex.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "yum-brands": {
+   "careers": "https://www.yum.com/wps/portal/yumbrands/Yumbrands/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  }
+ }
 }

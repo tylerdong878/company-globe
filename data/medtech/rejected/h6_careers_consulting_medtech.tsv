@@ -1,0 +1,18 @@
+name	reason
+RSM	no careers link in homepage or About HTML
+Coforge	careers page HTTP 403; domain refused
+SCSK	no careers link on the English homepage or outline page
+Nomura Research Institute	no careers link on the English homepage
+Happiest Minds Technologies	careers host barred by robots.txt
+Multiconsult	no careers link on homepage or About page
+Jacobs	careers domain answered HTTP 202 on its jobs page; domain refused
+Bluesail Medical	no careers link on homepage or About page
+Yuwell	robots.txt unreachable; host left alone
+Allmed Medical	careers link goes only to a 51job.com listing (not the firm's site); not loaded
+Menicon	no careers page linked from the English site; Japanese company page reached lists no separate recruiting link
+Double Medical	careers link goes only to a mokahr.com board; not loaded
+Weigao Blood Purification	robots.txt unreachable; host left alone
+B-Soft	robots.txt unreachable; host left alone
+Haier Biomedical	no careers link on homepage or About page
+Convatec	no careers link in homepage or overview HTML
+ResMed	linked careers page answered HTTP 504 twice

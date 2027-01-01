@@ -1,6 +1,6 @@
 # Finance dataset
 
-**361 companies · 2,304 offices · 314 cities · 79 countries** (6 research rounds, 2026-12-31 to 2027-01-01)
+**361 companies · 2,304 offices · 314 cities · 79 countries** (7 research rounds, 2026-12-31 to 2027-01-01)
 
 | Category | Companies |
 |---|---|
@@ -64,3 +64,7 @@ Two agents, plus a shared offices agent. 67 more firms, 39 of them American: 26 
 ## Round 6 (2027-01-01, wave 72)
 
 One agent. 13 more firms: IG Group, ODDO BHF, Clarion Partners, Kennedy Wilson, L Catterton, MEAG, Industrial Securities, Changjiang Securities, Soochow Securities, Hartford Funds, Achmea Investment Management, MN and Harvest Partners. 230 offices for 15 firms we held: Mizuho +46, Deutsche Bank and HSBC +41 each, Sumitomo Mitsui +15. Held: Cetera (its asset figure looks regulatory) and TP ICAP (its report names only a UK and EMEA headquarters), and Castlelake, PGIM and J. Safra Sarasin. One wrong pin fixed: Sallie Mae was in Newark, New Jersey.
+
+## Round 7 (2027-01-01, wave 73)
+
+One agent, no new firms: careers links and missing facts. 267 firms now have a careers link taken from their own homepage, and 13 an open-role count (a job board's, or the total the firm's own results page prints). Products, founders, founding years or headcounts for 125 firms. Synchrony's count is left blank: the 12 roles its page printed look too low.

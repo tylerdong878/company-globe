@@ -23,7 +23,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (ABT)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Wallace C. Abbott"
+   ],
    "products": [
     "FreeStyle Libre"
    ],
@@ -238,7 +240,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq (ALGN)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Zia Chishti",
+    "Kelsey Wirth"
+   ],
    "products": [
     "Invisalign System",
     "iTero"
@@ -315,7 +320,8 @@
    "sources": [
     "https://www.aligntech.com/contact_us",
     "https://www.aligntech.com/about",
-    "https://companiesmarketcap.com/align-technology/marketcap/"
+    "https://companiesmarketcap.com/align-technology/marketcap/",
+    "https://en.wikipedia.org/wiki/Align_Technology"
    ],
    "confidence": "high",
    "id": "align-technology",
@@ -408,7 +414,12 @@
    "founders": [
     "Holger Hesse"
    ],
-   "products": [],
+   "products": [
+    "aScope",
+    "BlueSensor",
+    "VivaSight",
+    "SPUR"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -775,7 +786,7 @@
     "ophthalmology",
     "public"
    ],
-   "founded": null,
+   "founded": 1853,
    "hq_city": "Vaughan",
    "hq_country": "Canada",
    "description": "Bausch + Lomb makes contact lenses and lens care products, eye-health consumer products, ophthalmic surgical equipment and eye medicines.",
@@ -784,7 +795,13 @@
    "funding_note": "Listed on New York Stock Exchange (BLCO)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "LUMIFY",
+    "PreserVision",
+    "Biotrue",
+    "enVista",
+    "MIEBO"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -913,7 +930,8 @@
     "https://www.bausch.com/about-bausch-lomb/contact-us/",
     "https://www.bausch.com/about-bausch-lomb/locations/",
     "https://api.gleif.org/api/v1/lei-records/549300NY6OZM39SO6475",
-    "https://companiesmarketcap.com/bausch-lomb/marketcap/"
+    "https://companiesmarketcap.com/bausch-lomb/marketcap/",
+    "https://www.bausch.com/about-bausch-lomb/history-heritage/"
    ],
    "confidence": "high",
    "id": "bausch-lomb",
@@ -936,7 +954,7 @@
     "stents",
     "public"
    ],
-   "founded": null,
+   "founded": 2002,
    "hq_city": "Zibo",
    "hq_country": "China",
    "description": "Chinese maker of disposable nitrile, PVC and latex gloves, with coronary stents and heart valves and first-aid kits as smaller lines.",
@@ -945,7 +963,9 @@
    "funding_note": "Listed on Shenzhen Stock Exchange (002382)",
    "employees": 8962,
    "founders": [],
-   "products": [],
+   "products": [
+    "BioFreedom"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -996,7 +1016,8 @@
    "sources": [
     "https://pdf.dfcfw.com/pdf/H2_AN202604281821705042_1.pdf",
     "http://www.bluesail.cn/",
-    "http://www.bluesail.cn/lxwm/index.htm"
+    "http://www.bluesail.cn/lxwm/index.htm",
+    "http://www.bluesail.cn/about/index.htm"
    ],
    "confidence": "high",
    "id": "bluesail-medical",
@@ -1019,7 +1040,7 @@
     "neurostimulation",
     "public"
    ],
-   "founded": null,
+   "founded": 1979,
    "hq_city": "Marlborough",
    "hq_country": "United States",
    "description": "Boston Scientific makes medical devices for cardiology, electrophysiology, peripheral interventions, endoscopy, urology and neuromodulation, sold to hospitals and physicians worldwide.",
@@ -1027,8 +1048,17 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (BSX)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "John Abele",
+    "Peter Nicholas"
+   ],
+   "products": [
+    "WATCHMAN",
+    "AVVIGO",
+    "Eluvia",
+    "Ranger",
+    "EKOS"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -1211,7 +1241,9 @@
    "sources": [
     "https://www.bostonscientific.com/en-US/about-us/locations.html",
     "https://companiesmarketcap.com/boston-scientific/marketcap/",
-    "https://api.gleif.org/api/v1/lei-records/Y6ZDD9FP4P8JSSJMW954"
+    "https://api.gleif.org/api/v1/lei-records/Y6ZDD9FP4P8JSSJMW954",
+    "https://en.wikipedia.org/wiki/Boston_Scientific",
+    "https://www.bostonscientific.com/en-US/medical-specialties/interventional-cardiology/products.html"
    ],
    "confidence": "high",
    "id": "boston-scientific",
@@ -1391,7 +1423,10 @@
    "founders": [
     "Jean-Claude Labrune"
    ],
-   "products": [],
+   "products": [
+    "Maiia",
+    "Claude Bernard"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -1508,7 +1543,9 @@
    "sources": [
     "https://www.cegedim.com/contact/Pages/contacts.aspx",
     "https://www.cegedim.com/contact/Pages/Contact-worldwide.aspx",
-    "https://www.cegedim.com/Docs_Communiques/CEGEDIM_URD_2025_ASSEMBLAGE_EN_HD.pdf"
+    "https://www.cegedim.com/Docs_Communiques/CEGEDIM_URD_2025_ASSEMBLAGE_EN_HD.pdf",
+    "https://www.cegedim.com/Pages/default.aspx",
+    "https://www.cegedim.com/finance/profile/Pages/key_dates.aspx"
    ],
    "confidence": "high",
    "id": "cegedim",
@@ -1642,7 +1679,7 @@
     "hearing",
     "public"
    ],
-   "founded": null,
+   "founded": 1981,
    "hq_city": "Sydney",
    "hq_country": "Australia",
    "description": "Australian maker of implantable hearing devices, including cochlear implants, bone conduction implants and sound processors.",
@@ -1651,7 +1688,12 @@
    "funding_note": "Listed on Australian Securities Exchange (COH)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Nucleus",
+    "Kanso",
+    "Osia",
+    "Baha"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -1693,7 +1735,8 @@
     "https://companiesmarketcap.com/cochlear/marketcap/",
     "https://www.cochlear.com/us/en/home",
     "https://www.cochlear.com/us/en/connect/contact-us",
-    "https://assets.cochlear.com/api/public/content/cbe04604245a4f1a925647f1c7b881f6?v=5002ca90"
+    "https://assets.cochlear.com/api/public/content/cbe04604245a4f1a925647f1c7b881f6?v=5002ca90",
+    "https://en.wikipedia.org/wiki/Cochlear_Limited"
    ],
    "confidence": "medium",
    "id": "cochlear",
@@ -1820,7 +1863,7 @@
     "infusion",
     "public"
    ],
-   "founded": null,
+   "founded": 1978,
    "hq_city": "London",
    "hq_country": "United Kingdom",
    "description": "Maker of medical products for chronic conditions: advanced wound care, ostomy care, continence care and infusion sets for insulin pumps.",
@@ -1829,7 +1872,12 @@
    "funding_note": "Listed on London Stock Exchange (CTEC)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "AQUACEL",
+    "Stomahesive",
+    "GentleCath",
+    "Esteem Body"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2015,7 +2063,9 @@
     "https://api.gleif.org/api/v1/lei-records/213800LS272L4FIDOH92",
     "https://companiesmarketcap.com/convatec-group/marketcap/",
     "https://api.postcodes.io/postcodes/W26LG",
-    "https://geocoding.geo.census.gov/geocoder/"
+    "https://geocoding.geo.census.gov/geocoder/",
+    "https://www.convatecgroup.com/about-us/our-history/",
+    "https://www.convatecgroup.com/"
    ],
    "confidence": "high",
    "id": "convatec",
@@ -2036,7 +2086,7 @@
     "ophthalmology",
     "public"
    ],
-   "founded": null,
+   "founded": 1958,
    "hq_city": "San Ramon",
    "hq_country": "United States",
    "description": "CooperCompanies makes contact lenses through CooperVision and fertility, contraception and women's health devices through CooperSurgical.",
@@ -2045,7 +2095,10 @@
    "funding_note": "Listed on Nasdaq (COO)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "CooperVision",
+    "CooperSurgical"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2086,7 +2139,9 @@
     "https://api.gleif.org/api/v1/lei-records/QJKMVPIGLH7530PCUE20",
     "https://www.coopercos.com/",
     "https://companiesmarketcap.com/cooper-companies/marketcap/",
-    "https://www.coopercos.com/contact/"
+    "https://www.coopercos.com/contact/",
+    "https://en.wikipedia.org/wiki/The_Cooper_Companies",
+    "https://www.coopercos.com/our-company/"
    ],
    "confidence": "medium",
    "id": "coopercompanies",
@@ -2115,8 +2170,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq Copenhagen (DEMANT)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Hans Demant"
+   ],
+   "products": [
+    "Oticon",
+    "Bernafon",
+    "Interacoustics",
+    "Audika",
+    "Maico"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2173,7 +2236,8 @@
     "https://en.wikipedia.org/wiki/Sm%C3%B8rumnedre",
     "https://assets-we.cas.dgs.com/-/media/demant/shared/new-library-2022/financial-reports/annual-report-english/demant-annual-report-2025.pdf?la=en&rev=AE32&hash=F68551D4B2CB09858AD389A748D55FF6",
     "https://www.demant.com/about/latest-news/2023-grand-opening-of-the-new-diagnostics-facility",
-    "https://www.demant.my/contact"
+    "https://www.demant.my/contact",
+    "https://en.wikipedia.org/wiki/Demant"
    ],
    "confidence": "high",
    "id": "demant",
@@ -2196,7 +2260,7 @@
     "wearables",
     "public"
    ],
-   "founded": null,
+   "founded": 1999,
    "hq_city": "San Diego",
    "hq_country": "United States",
    "description": "Maker of continuous glucose monitoring systems for people with diabetes, including wearable sensors read on phones and receivers.",
@@ -2204,7 +2268,13 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq (DXCM)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Scott Glenn",
+    "John Burd",
+    "Lauren Otsuki",
+    "Ellen Preston",
+    "Bret Megargel"
+   ],
    "products": [
     "Dexcom G7",
     "Stelo"
@@ -2327,7 +2397,8 @@
     "https://www.dexcom.com/",
     "https://companiesmarketcap.com/dexcom/marketcap/",
     "https://careers.dexcom.com/careers/north-america",
-    "https://careers.dexcom.com/careers/apac"
+    "https://careers.dexcom.com/careers/apac",
+    "https://en.wikipedia.org/wiki/Dexcom"
    ],
    "confidence": "high",
    "id": "dexcom",
@@ -2397,7 +2468,7 @@
     "structural_heart",
     "public"
    ],
-   "founded": null,
+   "founded": 1958,
    "hq_city": "Irvine",
    "hq_country": "United States",
    "description": "Edwards Lifesciences makes transcatheter and surgical heart valves and other structural-heart devices for people with cardiovascular disease.",
@@ -2405,8 +2476,15 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (EW)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Miles \"Lowell\" Edwards"
+   ],
+   "products": [
+    "SAPIEN",
+    "PASCAL",
+    "EVOQUE",
+    "RESILIA"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2589,7 +2667,10 @@
    "sources": [
     "https://www.edwards.com/careers/locations",
     "https://companiesmarketcap.com/edwards-lifesciences/marketcap/",
-    "https://www.edwards.com/about-us/global-locations"
+    "https://www.edwards.com/about-us/global-locations",
+    "https://www.edwards.com/about-us/who-we-are",
+    "https://en.wikipedia.org/wiki/Edwards_Lifesciences",
+    "https://www.edwards.com/patients-care-partners/clinical-research-trials"
    ],
    "confidence": "high",
    "id": "edwards-lifesciences",
@@ -2617,7 +2698,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq Stockholm (EKTA B)",
    "employees": 4353,
-   "founders": [],
+   "founders": [
+    "Lars Leksell",
+    "Laurent Leksell"
+   ],
    "products": [
     "Leksell Gamma Knife",
     "Elekta Unity"
@@ -2805,7 +2889,8 @@
     "https://ir.elekta.com/files/mfn/4fee6c42-f5eb-4dff-9601-c15ca8313eec/elekta-annual-report-2025-26.pdf",
     "https://www.elekta.com/company/",
     "https://companiesmarketcap.com/elekta/marketcap/",
-    "https://www.elekta.com/company/offices/"
+    "https://www.elekta.com/company/offices/",
+    "https://en.wikipedia.org/wiki/Elekta"
    ],
    "confidence": "high",
    "id": "elekta",
@@ -2837,8 +2922,14 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq Copenhagen (EMBLA)",
    "employees": 4328,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Össur Kristinsson"
+   ],
+   "products": [
+    "Össur",
+    "College Park",
+    "ForMotion"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2856,7 +2947,8 @@
    "sources": [
     "https://www.emblamedical.com/about-us",
     "https://media.ossur.com/image/upload/embla-investor-relations/financial-reports/2025/annual-report-2025/annual-report-2025.pdf",
-    "https://api.gleif.org/api/v1/lei-records/213800K2AVTAFWJ4DP64"
+    "https://api.gleif.org/api/v1/lei-records/213800K2AVTAFWJ4DP64",
+    "https://en.wikipedia.org/wiki/%C3%96ssur"
    ],
    "confidence": "high",
    "id": "embla-medical",
@@ -2887,7 +2979,13 @@
    "funding_note": "Listed on Shanghai Stock Exchange STAR Market (688050)",
    "employees": 2331,
    "founders": [],
-   "products": [],
+   "products": [
+    "普诺明",
+    "普诺瞳",
+    "龙晶",
+    "欣诺",
+    "依力施"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2971,7 +3069,8 @@
    "sources": [
     "https://pdf.dfcfw.com/pdf/H2_AN202604221821465044_1.pdf",
     "https://www.ebmedical.com/en/",
-    "https://www.ebmedical.com/about/"
+    "https://www.ebmedical.com/about/",
+    "https://www.ebmedical.com/"
    ],
    "confidence": "medium",
    "id": "eyebright-medical",
@@ -3001,7 +3100,12 @@
    "funding_note": "Listed on New York Stock Exchange (FMS)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "NxStage",
+    "Versi",
+    "6008",
+    "multiFiltrate"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3087,7 +3191,8 @@
     "https://freseniusmedicalcare.com/en/",
     "https://companiesmarketcap.com/fresenius-medical-care/marketcap/",
     "https://en.wikipedia.org/wiki/Bad_Homburg",
-    "https://freseniusmedicalcare.com/en/about-us/company-profile/"
+    "https://freseniusmedicalcare.com/en/about-us/company-profile/",
+    "https://freseniusmedicalcare.com/en/healthcare-professionals/healthcare-professionals-overview/"
    ],
    "confidence": "medium",
    "id": "fresenius-medical-care",
@@ -3118,7 +3223,9 @@
    "funding_note": "Listed on Tokyo Stock Exchange Standard Market (6960)",
    "employees": 3497,
    "founders": [],
-   "products": [],
+   "products": [
+    "VaSera"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3159,7 +3266,8 @@
     "https://www.fukuda.co.jp/company/information.html",
     "https://www.fukuda.co.jp/company/location.html",
     "https://companiesmarketcap.com/fukuda-denshi/marketcap/",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=東京都文京区本郷2-35-8"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=東京都文京区本郷2-35-8",
+    "https://www.fukuda.co.jp/company/history/"
    ],
    "confidence": "medium",
    "id": "fukuda-denshi",
@@ -3256,7 +3364,7 @@
    "tags": [
     "public"
    ],
-   "founded": null,
+   "founded": 1904,
    "hq_city": "Gothenburg",
    "hq_country": "Sweden",
    "description": "Getinge makes intensive-care and cardiovascular equipment such as ventilators and heart-lung machines, operating-room products and sterile reprocessing equipment for hospitals and life-science labs.",
@@ -3264,8 +3372,14 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Nasdaq Stockholm (GETI B)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Olander Larsson"
+   ],
+   "products": [
+    "Maquet",
+    "Servo",
+    "Atrium"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3349,7 +3463,9 @@
    "sources": [
     "https://www.getinge.com/us/contact/",
     "https://companiesmarketcap.com/getinge/marketcap/",
-    "https://www.getinge.com/int/contact/find-manufacturing/"
+    "https://www.getinge.com/int/contact/find-manufacturing/",
+    "https://www.getinge.com/us/company/history/",
+    "https://www.getinge.com/us/"
    ],
    "confidence": "high",
    "id": "getinge",
@@ -3369,7 +3485,7 @@
     "ophthalmology",
     "public"
    ],
-   "founded": null,
+   "founded": 1998,
    "hq_city": "Aliso Viejo",
    "hq_country": "United States",
    "description": "Glaukos makes micro-invasive glaucoma surgery devices and therapies for corneal disorders and other chronic eye diseases, used by ophthalmologists.",
@@ -3378,7 +3494,13 @@
    "funding_note": "Listed on New York Stock Exchange (GKOS)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "iStent",
+    "iDose",
+    "Epioxa",
+    "iLink",
+    "iAccess"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3417,7 +3539,8 @@
    ],
    "sources": [
     "https://www.glaukos.com/contact-us/",
-    "https://companiesmarketcap.com/glaukos/marketcap/"
+    "https://companiesmarketcap.com/glaukos/marketcap/",
+    "https://www.glaukos.com/about-us/"
    ],
    "confidence": "high",
    "id": "glaukos",
@@ -3439,7 +3562,7 @@
     "surgical_robotics",
     "public"
    ],
-   "founded": null,
+   "founded": 2003,
    "hq_city": "Audubon",
    "hq_country": "United States",
    "description": "Globus Medical makes spine and orthopaedic implants and enabling technology, including surgical navigation and robotics, for spine and orthopaedic surgeons.",
@@ -3447,8 +3570,14 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (GMED)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "David C. Paul"
+   ],
+   "products": [
+    "ExcelsiusGPS",
+    "Excelsius3D",
+    "XLIF"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3542,7 +3671,10 @@
    ],
    "sources": [
     "https://www.globusmedical.com/about/contact/",
-    "https://companiesmarketcap.com/globus-medical/marketcap/"
+    "https://companiesmarketcap.com/globus-medical/marketcap/",
+    "https://www.globusmedical.com/about/management-team/",
+    "https://en.wikipedia.org/wiki/Globus_Medical",
+    "https://www.globusmedical.com/about/"
    ],
    "confidence": "high",
    "id": "globus-medical",
@@ -3652,8 +3784,13 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Euronext Milan (GVS)",
    "employees": 3973,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Grazia Valentini"
+   ],
+   "products": [
+    "RPB",
+    "Haemotronic"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3727,7 +3864,8 @@
     "https://www.gvs.com/en/contact-us/",
     "https://www.gvs.com/en/company/who-we-are/",
     "https://static.gvs.com/investor-relations/documents/202604231632-1001f5ad1767c858/Annual-Financial-Report-2025.pdf",
-    "https://en.wikipedia.org/wiki/Zola_Predosa"
+    "https://en.wikipedia.org/wiki/Zola_Predosa",
+    "https://www.gvs.com/en/company/history/"
    ],
    "confidence": "high",
    "id": "gvs",
@@ -3754,8 +3892,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (HAE)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Allen Latham"
+   ],
+   "products": [
+    "NexSys",
+    "TEG",
+    "Cell Saver",
+    "VASCADE",
+    "SavvyWire"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3938,7 +4084,8 @@
    "sources": [
     "https://www.haemonetics.com/contact-support",
     "https://www.haemonetics.com/about-us",
-    "https://companiesmarketcap.com/haemonetics/marketcap/"
+    "https://companiesmarketcap.com/haemonetics/marketcap/",
+    "https://en.wikipedia.org/wiki/Haemonetics"
    ],
    "confidence": "high",
    "id": "haemonetics",
@@ -4016,7 +4163,12 @@
    "funding_note": "Listed on New York Stock Exchange (HNGE)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Enso",
+    "HingeSelect",
+    "HingeConnect",
+    "TrueMotion"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4056,7 +4208,8 @@
    "sources": [
     "https://www.hingehealth.com/resources/press-releases/hinge-health-reports-third-quarter-2026-financial-results/",
     "https://www.hingehealth.com/about/",
-    "https://companiesmarketcap.com/hinge-health/marketcap/"
+    "https://companiesmarketcap.com/hinge-health/marketcap/",
+    "https://www.hingehealth.com/"
    ],
    "confidence": "high",
    "id": "hinge-health",
@@ -4080,7 +4233,7 @@
     "dosimetry",
     "public"
    ],
-   "founded": null,
+   "founded": 1986,
    "hq_city": "Louvain-la-Neuve",
    "hq_country": "Belgium",
    "description": "Belgian maker of proton therapy systems for cancer treatment, radiation dosimetry tools, and particle accelerators for medical imaging and industrial use.",
@@ -4088,8 +4241,13 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Euronext Brussels (IBAB)",
    "employees": 2290,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Yves Jongen"
+   ],
+   "products": [
+    "Proteus",
+    "Rhodotron"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4142,7 +4300,9 @@
     "https://www.iba-worldwide.com/sites/default/files/2026-04/iba_5009_ra_2025_coulage_en-web2.pdf",
     "https://api.gleif.org/api/v1/lei-records/5493002RVRZ1S3CPUI26",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=470%20Spring%20Park%20Place,%20Herndon,%20VA%2020170&benchmark=Public_AR_Current&format=json",
-    "https://www.iba-dosimetry.com/contact"
+    "https://www.iba-dosimetry.com/contact",
+    "https://en.wikipedia.org/wiki/Ion_Beam_Applications",
+    "https://www.iba-worldwide.com/"
    ],
    "confidence": "high",
    "id": "iba",
@@ -4236,7 +4396,10 @@
    "funding_note": "Listed on Shenzhen Stock Exchange (300677)",
    "employees": 10982,
    "founders": [],
-   "products": [],
+   "products": [
+    "Synmax",
+    "Syntex"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4342,7 +4505,7 @@
     "x_ray_detectors",
     "public"
    ],
-   "founded": null,
+   "founded": 2011,
    "hq_city": "Shanghai",
    "hq_country": "China",
    "description": "Chinese maker of digital X-ray detectors, generators and X-ray tubes used in medical, dental, veterinary and industrial imaging systems.",
@@ -4351,7 +4514,12 @@
    "funding_note": "Listed on Shanghai Stock Exchange STAR Market (688301)",
    "employees": 2292,
    "founders": [],
-   "products": [],
+   "products": [
+    "Mars",
+    "Luna",
+    "Mercu",
+    "Gemini"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4435,7 +4603,8 @@
    "sources": [
     "https://pdf.dfcfw.com/pdf/H2_AN202603301820878716_1.pdf",
     "https://www.iraygroup.com/",
-    "https://www.iraygroup.com/site/company"
+    "https://www.iraygroup.com/site/company",
+    "https://www.iraygroup.com/site/productList?nid=15&lang=EN"
    ],
    "confidence": "medium",
    "id": "iray-group",
@@ -4680,7 +4849,13 @@
    "funding_note": "Privately held",
    "employees": 5990,
    "founders": [],
-   "products": [],
+   "products": [
+    "Suprasorb",
+    "Debrisoft",
+    "Rosidal",
+    "Kitpack",
+    "Cellona"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4708,7 +4883,8 @@
    ],
    "sources": [
     "https://www.lohmann-rauscher.com/en/company/who-we-are/facts-figures/",
-    "https://www.lohmann-rauscher.com/fileadmin/upload_lr-de/nh26/LOH_Sustainability_Report_2025_EN.pdf"
+    "https://www.lohmann-rauscher.com/fileadmin/upload_lr-de/nh26/LOH_Sustainability_Report_2025_EN.pdf",
+    "https://www.lohmann-rauscher.com/en/company/who-we-are/history/"
    ],
    "confidence": "high",
    "id": "lohmann-rauscher",
@@ -4736,8 +4912,15 @@
    "funding_usd_bn": null,
    "funding_note": "Valued at $5.58bn in January 2022",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "David Ebersman",
+    "Bob Kocher",
+    "and others"
+   ],
+   "products": [
+    "Lyra Empower",
+    "Lyra AI"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4754,7 +4937,9 @@
    ],
    "sources": [
     "https://www.lyrahealth.com/contact-us/",
-    "https://www.fiercehealthcare.com/digital-health/lyra-health-gets-235m-soars-to-5-85b-valuation-new-acquisition-for-global-expansion"
+    "https://www.fiercehealthcare.com/digital-health/lyra-health-gets-235m-soars-to-5-85b-valuation-new-acquisition-for-global-expansion",
+    "https://en.wikipedia.org/wiki/David_Ebersman",
+    "https://www.lyrahealth.com/about/"
    ],
    "confidence": "high",
    "id": "lyra-health",
@@ -4914,7 +5099,10 @@
    "founders": [
     "Alberto Siccardi"
    ],
-   "products": [],
+   "products": [
+    "AMIS",
+    "GMK"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -5089,7 +5277,8 @@
     "https://www.medacta.com/EN/about-us",
     "https://api.gleif.org/api/v1/lei-records/506700P2PFU3A3DROC14",
     "https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=Strada%20Regina%20Castel%20San%20Pietro&type=locations&origins=address&sr=4326",
-    "https://www.medacta.com/EN/locations"
+    "https://www.medacta.com/EN/locations",
+    "https://www.medacta.com/EN/history"
    ],
    "confidence": "high",
    "id": "medacta",
@@ -5117,8 +5306,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange",
    "employees": 4493,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Kyoichi Tanaka"
+   ],
+   "products": [
+    "Miru",
+    "Magic",
+    "Menicon Z",
+    "PremiO",
+    "MELS"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -5285,7 +5482,8 @@
     "https://www.menicon.com/corporate/about/corporate-information",
     "https://www.menicon.com/corporate/about/global-presence",
     "https://www.menicon.com/hubfs/00%20Global%20official%20website/Corporate%20website/4%20Social%20Contribution%20and%20Sustainability/Sustainability%20reports/%E7%B5%B1%E5%90%88%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%882026_1030.pdf?hsLang=en",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E5%8C%BA%E8%91%B5%E4%B8%89%E4%B8%81%E7%9B%AE21%E7%95%AA19%E5%8F%B7"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E5%8C%BA%E8%91%B5%E4%B8%89%E4%B8%81%E7%9B%AE21%E7%95%AA19%E5%8F%B7",
+    "https://www.menicon.com/corporate/about/history"
    ],
    "confidence": "medium",
    "id": "menicon",
@@ -5317,7 +5515,11 @@
    "funding_note": "Valued at an enterprise value of $6.6bn in July 2025, when the Abu Dhabi Investment Authority agreed to buy a stake of about 3%",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Myval",
+    "Octacor",
+    "MIZZO"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -5504,7 +5706,8 @@
     "https://api.gleif.org/api/v1/lei-records/335800BQF88HD5GUIB49",
     "https://en.wikipedia.org/wiki/Vapi",
     "https://www.outlookindia.com/hub4business/abu-dhabi-investment-authority-adia-to-invest-usd-200-million-in-meril",
-    "https://en.wikipedia.org/wiki/Bethlehem%2C_Pennsylvania"
+    "https://en.wikipedia.org/wiki/Bethlehem%2C_Pennsylvania",
+    "https://www.merillife.com/"
    ],
    "confidence": "high",
    "id": "meril-life-sciences",
@@ -5864,7 +6067,12 @@
    "funding_note": null,
    "employees": 8315,
    "founders": [],
-   "products": [],
+   "products": [
+    "Mepilex",
+    "Mepitel",
+    "Biogel",
+    "BARRIER"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6038,7 +6246,8 @@
     "https://www.molnlycke.com/corporate/contact-us/our-locations/",
     "https://www.molnlycke.com/globalassets/global/annual-reports/molnlycke-annual-report-2024-digital.pdf",
     "https://www.investorab.com/sites/investorab/files/pr/202610164292-1.pdf",
-    "https://en.wikipedia.org/wiki/M%C3%B6lndal"
+    "https://en.wikipedia.org/wiki/M%C3%B6lndal",
+    "https://www.molnlycke.com/corporate/about/molnlycke-story/"
    ],
    "confidence": "high",
    "id": "molnlycke",
@@ -6068,7 +6277,10 @@
    "funding_note": "Listed on Tokyo Stock Exchange Standard Market (7716)",
    "employees": 2204,
    "founders": [],
-   "products": [],
+   "products": [
+    "NSK",
+    "Ti-Max"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6255,7 +6467,8 @@
     "https://msearch.gsi.go.jp/address-search/AddressSearch?q=東京都台東区東上野4-8-1",
     "https://msearch.gsi.go.jp/address-search/AddressSearch?q=大阪市北区曽根崎2-12-7",
     "https://companiesmarketcap.com/nakanishi/marketcap/",
-    "https://www.nakanishi-inc.jp/company/global/"
+    "https://www.nakanishi-inc.jp/company/global/",
+    "https://www.nakanishi-inc.jp/company/history/"
    ],
    "confidence": "high",
    "id": "nakanishi",
@@ -6275,7 +6488,7 @@
     "patient_monitoring",
     "public"
    ],
-   "founded": null,
+   "founded": 1951,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese maker of patient monitors, electroencephalographs, electrocardiographs, defibrillators and other medical electronic equipment for hospitals.",
@@ -6283,8 +6496,12 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange Prime Market (6849)",
    "employees": 6116,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Yoshio Ogino"
+   ],
+   "products": [
+    "cardiolife"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6360,7 +6577,10 @@
     "https://www.nihonkohden.com/en/information/company/office.html",
     "https://companiesmarketcap.com/nihon-kohden-corporation/marketcap/",
     "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E8%90%BD%E5%90%881-31-4",
-    "https://geocoding.geo.census.gov/geocoder/locations/address"
+    "https://geocoding.geo.census.gov/geocoder/locations/address",
+    "https://www.nihonkohden.com/en/information.html",
+    "https://en.wikipedia.org/wiki/Nihon_Kohden",
+    "https://www.nihonkohden.com/index.html"
    ],
    "confidence": "high",
    "id": "nihon-kohden",
@@ -6390,8 +6610,12 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange Prime Market",
    "employees": 38593,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Minoru Sano"
+   ],
+   "products": [
+    "STEMIRAC"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6675,7 +6899,9 @@
     "https://www.nipro.co.jp/en/ir/stock/overview.html",
     "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E6%91%82%E6%B4%A5%E5%B8%82%E5%8D%83%E9%87%8C%E4%B8%98%E6%96%B0%E7%94%BA3-26",
     "https://www.nipro.co.jp/en/corporate/network/",
-    "https://www.nipro.co.jp/en/corporate/rd-production/"
+    "https://www.nipro.co.jp/en/corporate/rd-production/",
+    "https://www.nipro.co.jp/en/corporate/biography/",
+    "https://www.nipro.co.jp/en/"
    ],
    "confidence": "medium",
    "id": "nipro",
@@ -6695,7 +6921,7 @@
     "endoscopy",
     "public"
    ],
-   "founded": null,
+   "founded": 1919,
    "hq_city": "Hachioji",
    "hq_country": "Japan",
    "description": "Olympus makes medical endoscopes and endoscopy systems, surgical devices and related services for hospitals and physicians.",
@@ -6703,8 +6929,13 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (7733)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Takeshi Yamashita"
+   ],
+   "products": [
+    "EVIS X1",
+    "CADDIE"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6802,7 +7033,9 @@
     "https://www.olympus-global.com/company/base/office.html?page=company",
     "https://www.olympus-global.com/company/base/grouplist/europe.html?page=company",
     "https://www.olympus-global.com/company/base/grouplist/asia.html?page=company",
-    "https://companiesmarketcap.com/olympus/marketcap/"
+    "https://companiesmarketcap.com/olympus/marketcap/",
+    "https://www.olympus-global.com/company/milestones/?page=company",
+    "https://www.olympus-global.com/products/medical/index.html"
    ],
    "confidence": "high",
    "id": "olympus",
@@ -6834,8 +7067,17 @@
    "funding_usd_bn": null,
    "funding_note": "Listed in Frankfurt (OBCK)",
    "employees": 10365,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Otto Bock",
+    "and others"
+   ],
+   "products": [
+    "C-Leg",
+    "Genium",
+    "C-Brace",
+    "Kenevo",
+    "Paexo"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7020,7 +7262,8 @@
     "https://corporate.ottobock.com/en/company/locations",
     "https://assets.ctfassets.net/6ip7bnhvpajs/5iwhNLif4o4EfrOnUrcR75/dec7cf448ce1e1698e25e7949c5605b1/2026_03_19_Ottobock_GB25_EN_NFR_FINAL.pdf",
     "https://companiesmarketcap.com/ottobock/marketcap/",
-    "https://en.wikipedia.org/wiki/Duderstadt"
+    "https://en.wikipedia.org/wiki/Duderstadt",
+    "https://corporate.ottobock.com/en/company/history"
    ],
    "confidence": "high",
    "id": "ottobock",
@@ -7038,7 +7281,7 @@
    "website": "https://www.paramountbed-hd.co.jp",
    "category": "hospital_supplies",
    "tags": [],
-   "founded": null,
+   "founded": 1947,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese maker of hospital and nursing-care beds, mattresses and patient-monitoring bed systems, which also runs a care-equipment rental wholesale business.",
@@ -7047,7 +7290,10 @@
    "funding_note": "Delisted from the Tokyo Stock Exchange in February 2026",
    "employees": 4555,
    "founders": [],
-   "products": [],
+   "products": [
+    "Active Sleep",
+    "INTIME"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7144,7 +7390,8 @@
     "https://www.paramount.co.jp/company/outline",
     "https://www.paramountbed-hd.co.jp/ir/",
     "https://msearch.gsi.go.jp/address-search/AddressSearch?q=東京都江東区東砂2-14-5",
-    "https://www.paramountbed-hd.co.jp/company/group/"
+    "https://www.paramountbed-hd.co.jp/company/group/",
+    "https://www.paramountbed-hd.co.jp/about/history/"
    ],
    "confidence": "high",
    "id": "paramount-bed",
@@ -7173,7 +7420,13 @@
    "funding_note": "Listed on New York Stock Exchange (PEN)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "BENCHMARK",
+    "ACE",
+    "ACCESS25",
+    "Artemis",
+    "3D Revascularization Device"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7257,7 +7510,8 @@
    "sources": [
     "https://www.penumbrainc.com/contact-us/",
     "https://www.penumbrainc.com/about-us/",
-    "https://companiesmarketcap.com/penumbra/marketcap/"
+    "https://companiesmarketcap.com/penumbra/marketcap/",
+    "https://www.penumbrainc.com/products/"
    ],
    "confidence": "high",
    "id": "penumbra",
@@ -7281,7 +7535,7 @@
     "sleep_apnea",
     "public"
    ],
-   "founded": null,
+   "founded": 1891,
    "hq_city": "Amsterdam",
    "hq_country": "Netherlands",
    "description": "Dutch maker of diagnostic imaging, ultrasound, image-guided therapy and patient-monitoring systems for hospitals, with a personal health business in oral care, grooming and mother and child care.",
@@ -7289,8 +7543,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Euronext Amsterdam (PHIA) and New York Stock Exchange (PHG)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Gerard Philips",
+    "Frederik Philips"
+   ],
+   "products": [
+    "Sonicare",
+    "Avent",
+    "OneBlade",
+    "Lumea"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7476,7 +7738,9 @@
     "https://www.philips.com/about",
     "https://companiesmarketcap.com/philips/marketcap/",
     "https://www.careers.philips.com/global/en/search-results",
-    "https://www.philips.com/about/news-and-insights/press-release/philips-named-a-clarivate-top-100-global-innovator-for-the-13th-consecutive-year"
+    "https://www.philips.com/about/news-and-insights/press-release/philips-named-a-clarivate-top-100-global-innovator-for-the-13th-consecutive-year",
+    "https://en.wikipedia.org/wiki/Philips",
+    "https://www.usa.philips.com/"
    ],
    "confidence": "high",
    "id": "philips",
@@ -7510,7 +7774,13 @@
    "founders": [
     "Peter Farrell"
    ],
-   "products": [],
+   "products": [
+    "AirFit",
+    "AirMini",
+    "myAir",
+    "AirView",
+    "MatrixCare"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7719,7 +7989,12 @@
    "funding_usd_bn": 0.9,
    "funding_note": "More than $900m raised in total after a $400m Series D in November 2026",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Max Hodak",
+    "Alan Mardinly",
+    "Emma Zhou",
+    "and others"
+   ],
    "products": [
     "PRIMA"
    ],
@@ -7792,7 +8067,9 @@
    "funding_note": "Listed on Nasdaq Stockholm (SECT B)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Sectra One"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7859,7 +8136,8 @@
     "https://companiesmarketcap.com/sectra-ab/marketcap/",
     "https://medical.sectra.com/sectra-in-the-uk/",
     "https://medical.sectra.com/sectra-dach-deutschland-schweiz-und-osterreich/",
-    "https://medical.sectra.com/about-sectra/sectra-around-the-world/sectra-em-portugal/"
+    "https://medical.sectra.com/about-sectra/sectra-around-the-world/sectra-em-portugal/",
+    "https://sectra.com/"
    ],
    "confidence": "high",
    "id": "sectra",
@@ -7891,7 +8169,12 @@
    "funding_note": "Listed on Frankfurt Stock Exchange (SHL)",
    "employees": 74634,
    "founders": [],
-   "products": [],
+   "products": [
+    "Varian",
+    "Magnetom",
+    "Atellica",
+    "Ethos"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8033,7 +8316,8 @@
     "https://companiesmarketcap.com/siemens-healthineers/marketcap/",
     "https://en.wikipedia.org/wiki/Forchheim",
     "https://en.wikipedia.org/wiki/Erlangen",
-    "https://en.wikipedia.org/wiki/Kemnath"
+    "https://en.wikipedia.org/wiki/Kemnath",
+    "https://www.siemens-healthineers.com/company"
    ],
    "confidence": "high",
    "id": "siemens-healthineers",
@@ -8055,7 +8339,7 @@
     "wound_care",
     "public"
    ],
-   "founded": null,
+   "founded": 1856,
    "hq_city": "Watford",
    "hq_country": "United Kingdom",
    "description": "Smith & Nephew makes orthopaedic implants and robotics, sports medicine and ear, nose and throat devices, and advanced wound management products for surgeons and hospitals.",
@@ -8063,8 +8347,15 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on London Stock Exchange (SN.) and New York Stock Exchange (SNN)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Thomas James Smith"
+   ],
+   "products": [
+    "PICO",
+    "REGENETEN",
+    "JOURNEY",
+    "OXINIUM"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8201,7 +8492,9 @@
     "https://www.smith-nephew.com/en/contact-us/countries/switzerland",
     "https://www.smith-nephew.com/en/contact-us/countries/japan",
     "https://www.smith-nephew.com/en/contact-us/countries/singapore",
-    "https://www.smith-nephew.com/en/contact-us/countries/australia"
+    "https://www.smith-nephew.com/en/contact-us/countries/australia",
+    "https://en.wikipedia.org/wiki/Smith_%26_Nephew",
+    "https://www.smith-nephew.com/en-us/who-we-are"
    ],
    "confidence": "medium",
    "id": "smith-nephew",
@@ -8232,7 +8525,13 @@
    "funding_note": "Listed on New York Stock Exchange (SOLV)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "V.A.C.",
+    "Prevena",
+    "Filtek",
+    "Bair Hugger",
+    "Cavilon"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8284,7 +8583,8 @@
     "https://api.gleif.org/api/v1/lei-records/254900I70403OSGY4M28",
     "https://www.solventum.com/en-us/home/our-company/contact-us/",
     "https://companiesmarketcap.com/solventum/marketcap/",
-    "https://www.solventum.com/content/dam/public/language-masters/en/entp/document/2026/sustainability-social-impact-2025-report-entp-en-us.pdf"
+    "https://www.solventum.com/content/dam/public/language-masters/en/entp/document/2026/sustainability-social-impact-2025-report-entp-en-us.pdf",
+    "https://www.solventum.com/en-us/home/our-company/"
    ],
    "confidence": "medium",
    "id": "solventum",
@@ -8314,7 +8614,13 @@
    "funding_note": "Listed on SIX Swiss Exchange (SOON)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Phonak",
+    "Unitron",
+    "Advanced Bionics",
+    "AudioNova",
+    "Hansaton"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8499,7 +8805,8 @@
     "https://www.sonova.com/",
     "https://api.gleif.org/api/v1/lei-records/5299004A0QNX7FBNHS61",
     "https://companiesmarketcap.com/sonova/marketcap/",
-    "https://www.sonova.com/wp-content/uploads/2026/05/08_Sonova_AR_25-26_Finance_en.pdf"
+    "https://www.sonova.com/wp-content/uploads/2026/05/08_Sonova_AR_25-26_Finance_en.pdf",
+    "https://www.sonova.com/company/"
    ],
    "confidence": "high",
    "id": "sonova",
@@ -8527,8 +8834,14 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (STE)",
    "employees": 17937,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Raymond Kralovic"
+   ],
+   "products": [
+    "SYSTEM 1",
+    "AMSCO",
+    "Key Surgical"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8669,7 +8982,7 @@
     "endoscopy",
     "public"
    ],
-   "founded": null,
+   "founded": 1941,
    "hq_city": "Portage",
    "hq_country": "United States",
    "description": "Stryker makes orthopaedic implants, surgical equipment, neurotechnology, endoscopy and hospital beds and emergency-care products for hospitals and surgeons; it reported $25.1bn in global sales in 2025.",
@@ -8677,7 +8990,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (SYK)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Homer Stryker"
+   ],
    "products": [
     "Mako"
    ],
@@ -8863,7 +9178,8 @@
    "sources": [
     "https://www.stryker.com/us/en/about/contact.html",
     "https://www.stryker.com/us/en/about.html",
-    "https://companiesmarketcap.com/stryker-corporation/marketcap/"
+    "https://companiesmarketcap.com/stryker-corporation/marketcap/",
+    "https://www.stryker.com/us/en/about/history.html"
    ],
    "confidence": "high",
    "id": "stryker",
@@ -8883,7 +9199,7 @@
     "cardiovascular",
     "public"
    ],
-   "founded": null,
+   "founded": 1943,
    "hq_city": "Wayne",
    "hq_country": "United States",
    "description": "Teleflex makes single-use medical devices, including vascular access, interventional, anaesthesia, surgical and urology products, for hospitals and clinicians.",
@@ -8988,7 +9304,8 @@
     "https://api.gleif.org/api/v1/lei-records/UUL85LWXB4NGSWWXIQ25",
     "https://www.teleflex.com/usa/en/",
     "https://companiesmarketcap.com/teleflex/marketcap/",
-    "https://www.teleflex.com/global/about-us/csr/Teleflex_Global_Impact_Report_2025.pdf"
+    "https://www.teleflex.com/global/about-us/csr/Teleflex_Global_Impact_Report_2025.pdf",
+    "https://en.wikipedia.org/wiki/Teleflex"
    ],
    "confidence": "medium",
    "id": "teleflex",
@@ -9021,7 +9338,11 @@
     "Robin Shah",
     "Bobby Green"
    ],
-   "products": [],
+   "products": [
+    "Thyme Care Oncology Partners",
+    "Thyme Care Connect",
+    "Thyme Box"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9066,8 +9387,15 @@
    "funding_usd_bn": null,
    "funding_note": "Valued at $1.62bn in January 2022",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Glen Tullman"
+   ],
+   "products": [
+    "WayFinding",
+    "Surgery Care",
+    "Cancer Care",
+    "Pharmacy Care"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9118,7 +9446,8 @@
    "sources": [
     "https://transcarent.com/about-us",
     "https://www.fiercehealthcare.com/digital-health/tullman-s-transcarent-confirms-1-62b-valuation-200m-series-c-looks-to-expand-into",
-    "https://en.wikipedia.org/wiki/Plymouth_Meeting%2C_Pennsylvania"
+    "https://en.wikipedia.org/wiki/Plymouth_Meeting%2C_Pennsylvania",
+    "https://en.wikipedia.org/wiki/Glen_Tullman"
    ],
    "confidence": "high",
    "id": "transcarent",
@@ -9143,7 +9472,7 @@
     "radiotherapy",
     "public"
    ],
-   "founded": null,
+   "founded": 2011,
    "hq_city": "Shanghai",
    "hq_country": "China",
    "description": "Chinese maker of medical imaging and radiotherapy equipment, including molecular imaging, MRI, CT, digital radiography, angiography and ultrasound systems, plus imaging software, for hospitals.",
@@ -9151,8 +9480,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Shanghai Stock Exchange STAR Market (688271)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Xue Min",
+    "Zhang Qiang"
+   ],
+   "products": [
+    "uMI Panorama",
+    "uEXPLORER",
+    "uPMR 790",
+    "uMI Panvivo"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9170,7 +9507,9 @@
    "sources": [
     "https://www.united-imaging.com/en/contact-us",
     "https://www.united-imaging.com/en/about-united-imaging",
-    "https://companiesmarketcap.com/shanghai-united-imaging-healthcare/marketcap/"
+    "https://companiesmarketcap.com/shanghai-united-imaging-healthcare/marketcap/",
+    "https://en.wikipedia.org/wiki/United_Imaging",
+    "https://www.united-imaging.com/en/product-service/products/mi"
    ],
    "confidence": "medium",
    "id": "united-imaging-healthcare",
@@ -9324,7 +9663,7 @@
     "urology",
     "public"
    ],
-   "founded": null,
+   "founded": 1998,
    "hq_city": "Guangzhou",
    "hq_country": "China",
    "description": "Chinese maker of urinary catheters, anaesthesia airway tubes, urological stone-surgery tools, respiratory and haemodialysis consumables.",
@@ -9364,7 +9703,8 @@
    "sources": [
     "https://pdf.dfcfw.com/pdf/H2_AN202604221821449125_1.pdf",
     "https://www.wellead.com/en/",
-    "https://www.wellead.com/en/contact"
+    "https://www.wellead.com/en/contact",
+    "https://www.wellead.com/en/about/history"
    ],
    "confidence": "high",
    "id": "well-lead-medical",
@@ -9396,7 +9736,12 @@
    "funding_note": null,
    "employees": 12867,
    "founders": [],
-   "products": [],
+   "products": [
+    "Signia",
+    "Widex",
+    "Rexton",
+    "Vibe"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9624,7 +9969,13 @@
    "funding_note": "Listed on New York Stock Exchange (ZBH)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "ROSA",
+    "Persona",
+    "Oxford",
+    "mymobility",
+    "ZBEdge"
+   ],
    "notable_models": [],
    "offices": [
     {

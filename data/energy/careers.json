@@ -1,5 +1,1531 @@
 {
- "checked": "",
- "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday).",
- "firms": {}
+ "checked": "2027-01-01",
+ "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday) or the total its own results page prints.",
+ "firms": {
+  "a2a": {
+   "careers": "https://www.gruppoa2a.it/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aalo-atomics": {
+   "careers": "https://www.aalo.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "acea": {
+   "careers": "https://www.acea.it/opportunita-carriera",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "acwa-power": {
+   "careers": "https://careers.acwapower.com/",
+   "students": null,
+   "jobs": 71,
+   "early": null,
+   "via": "successfactors"
+  },
+  "adani-energy-solutions": {
+   "careers": "https://careers.adani.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "adani-green-energy": {
+   "careers": "https://www.adanigreenenergy.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "adani-total-gas": {
+   "careers": "https://careers.adani.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ades-holding": {
+   "careers": "https://adesgroup.com/our-people/careers-at-ades/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aes": {
+   "careers": "https://www.aes.com/about-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aker-bp": {
+   "careers": "https://akerbp.com/en/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "alliander": {
+   "careers": "https://werkenbij.alliander.com/",
+   "students": "https://werkenbij.alliander.com/opleiding-en-ontwikkeling/traineeships",
+   "jobs": 149,
+   "early": null,
+   "via": null
+  },
+  "altagas": {
+   "careers": "https://www.altagas.ca/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ameren": {
+   "careers": "https://www.ameren.com/career",
+   "students": "https://www.ameren.com/career/paths/internships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "american-electric-power": {
+   "careers": "https://www.aep.com/careers/",
+   "students": "https://www.aep.com/careers/students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "andel": {
+   "careers": "https://andel.dk/karriere/",
+   "students": "https://andel.dk/karriere/graduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "antero-resources": {
+   "careers": "https://www.anteroresources.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "apa-corporation": {
+   "careers": "https://apacorp.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "arc-resources": {
+   "careers": "https://careers.arcresources.com/",
+   "students": null,
+   "jobs": 14,
+   "early": null,
+   "via": "successfactors"
+  },
+  "atmos-energy": {
+   "careers": "https://www.atmosenergy.com/careers/working-atmos-energy/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "axia-energia": {
+   "careers": "https://axia.com.br/carreiras",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "axpo": {
+   "careers": "https://www.axpo.com/group/en/people-and-careers/working-at-axpo.html",
+   "students": null,
+   "jobs": 441,
+   "early": null,
+   "via": "teamtailor"
+  },
+  "base-power": {
+   "careers": "https://www.basepowercompany.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bc-hydro": {
+   "careers": "https://www.bchydro.com/toolbar/careers.html",
+   "students": "https://www.bchydro.com/work-with-us/Careers/apprenticeships-training-coops/apprenticeships.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bharat-petroleum": {
+   "careers": "https://www.bharatpetroleum.in/careers/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bhel": {
+   "careers": "https://www.bhel.com/recruitment",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bkw": {
+   "careers": "https://www.bkw.com/en/career",
+   "students": "https://www.bkw.com/en/career/entry-opportunities-for-students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bloom-energy": {
+   "careers": "https://www.bloomenergy.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cadent": {
+   "careers": "https://careers.cadentgas.com/?org=all",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cameco": {
+   "careers": "https://www.cameco.com/careers",
+   "students": "https://www.cameco.com/careers/students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "canadian-natural-resources": {
+   "careers": "https://www.cnrl.com/careers/careers-with-canadian-natural/",
+   "students": "https://www.cnrl.com/careers/new-graduate-job-opportunities/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "capital-power": {
+   "careers": "https://www.capitalpower.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cenovus-energy": {
+   "careers": "https://www.cenovus.com/Careers",
+   "students": "https://www.cenovus.com/Careers/Students-and-new-grads",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "centerpoint-energy": {
+   "careers": "https://careers.centerpointenergy.com/",
+   "students": null,
+   "jobs": 20,
+   "early": null,
+   "via": "successfactors"
+  },
+  "centrica": {
+   "careers": "https://www.lifeatcentrica.com/",
+   "students": "https://www.lifeatcentrica.com/our-pathways/graduates/",
+   "jobs": 62,
+   "early": null,
+   "via": null
+  },
+  "cez-group": {
+   "careers": "https://kdejinde.jobs.cz/",
+   "students": "https://kdejinde.jobs.cz/studenti-a-absolventi",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cfe": {
+   "careers": "https://apps.cfe.mx/SolicitudesEmpleo/Solicitud/Inicio",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cheniere-energy": {
+   "careers": "https://www.cheniere.com/careers",
+   "students": "https://www.cheniere.com/careers/internship-program",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "china-oilfield-services": {
+   "careers": "https://cosl.zhiye.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "chord-energy": {
+   "careers": "https://www.chordenergy.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "chubu-electric-power": {
+   "careers": "https://www.chuden.co.jp/recruit/",
+   "students": "http://saiyo.chuden.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "chugoku-electric-power": {
+   "careers": "https://www.energia.co.jp/recruit/sin/index.html",
+   "students": "https://www.energia.co.jp/recruit/sin/internship/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "climeworks": {
+   "careers": "https://climeworks.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cms-energy": {
+   "careers": "https://www.cmsenergy.com/careers/default.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cnx-resources": {
+   "careers": "https://www.cnx.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "con-edison": {
+   "careers": "https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "conocophillips": {
+   "careers": "https://careers.conocophillips.com/",
+   "students": "https://careers.conocophillips.com/university-students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "contact-energy": {
+   "careers": "https://contact.co.nz/about-us/careers",
+   "students": "https://contact.co.nz/about-us/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dcc-energy": {
+   "careers": "https://www.dccenergy.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "devon-energy": {
+   "careers": "https://www.devonenergy.com/careers",
+   "students": "https://www.devonenergy.com/careers/interns-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dominion-energy": {
+   "careers": "https://careers.dominionenergy.com/",
+   "students": "https://careers.dominionenergy.com/go/Student-Employment/3372900/",
+   "jobs": 61,
+   "early": null,
+   "via": "successfactors"
+  },
+  "dt-midstream": {
+   "careers": "https://dtmidstream.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dte-energy": {
+   "careers": "https://www.dteenergy.com/us/en/business/about-dte/careers/careers.html",
+   "students": "https://careers.dteenergy.com/go/Student-Jobs/4476000/",
+   "jobs": 92,
+   "early": null,
+   "via": "successfactors"
+  },
+  "duke-energy": {
+   "careers": "https://www.duke-energy.com/our-company/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ecopetrol": {
+   "careers": "https://www.ecopetrol.com.co/wps/portal/Home/es/trabaje-con-nosotros",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "edf": {
+   "careers": "https://www.edf.fr/en/edf-join-us",
+   "students": "https://www.edf.fr/en/edf-join-us/being-a-student-at-edf",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "edison-international": {
+   "careers": "https://www.edisoncareers.com/",
+   "students": "https://www.edisoncareers.com/early-career/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "edp": {
+   "careers": "https://edp.com/en/careers",
+   "students": "https://edp.com/en/careers/job-opportunities/start-your-career",
+   "jobs": 37,
+   "early": null,
+   "via": null
+  },
+  "eesti-energia": {
+   "careers": "https://www.enefit.com/et/too-ja-praktika/tule-toole",
+   "students": "https://www.enefit.com/et/too-ja-praktika/tule-praktikale",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "emera": {
+   "careers": "https://www.emera.com/careers-notice",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "enap": {
+   "careers": "https://enap.trabajando.cl/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "enbridge": {
+   "careers": "https://www.enbridge.com/work-with-enbridge/careers",
+   "students": "https://www.enbridge.com/work-with-enbridge/careers/post-secondary-students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "enbw": {
+   "careers": "https://www.enbw.com/karriere/",
+   "students": "https://www.enbw.com/karriere/einstiege-aufstiege/studierende/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "endesa": {
+   "careers": "https://www.endesa.com/es/talento/que-supone-trabajar-endesa",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "eneco": {
+   "careers": "https://www.werkenbijeneco.nl/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "enel": {
+   "careers": "https://jobs.enel.com/en_US/careers/home",
+   "students": "https://jobs.enel.com/en_US/careers/Students",
+   "jobs": 79,
+   "early": null,
+   "via": null
+  },
+  "enel-americas": {
+   "careers": "https://www.enelamericas.com/en/work-with-us.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "eneos-holdings": {
+   "careers": "https://www.hd.eneos.co.jp/english/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "enercity": {
+   "careers": "https://www.enercity.de/karriere",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "energie-ag-oberosterreich": {
+   "careers": "https://karriere.energieag.at/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "energie-steiermark": {
+   "careers": "https://www.e-steiermark.com/ueber-uns/karriere/wir-als-arbeitgeber",
+   "students": "https://www.e-steiermark.com/ueber-uns/karriere/praktika-abschlussarbeiten",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "engie": {
+   "careers": "https://jobs.engie.com/",
+   "students": "https://jobs.engie.com/go/students-us/9419755/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "eni": {
+   "careers": "https://www.eni.com/it-IT/carriere.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "entega": {
+   "careers": "https://www.entega.ag/karriere/",
+   "students": "https://www.entega.ag/karriere/schuelerinnen-schueler/ausbildung/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "entergy": {
+   "careers": "https://jobs.entergy.com/",
+   "students": "https://jobs.entergy.com/go/All-Internships%2C-Co-ops-and-Apprenticeships/9906900/",
+   "jobs": 28,
+   "early": null,
+   "via": "successfactors"
+  },
+  "eog-resources": {
+   "careers": "https://www.eogresources.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "eqt-2": {
+   "careers": "https://www.eqt.com/careers",
+   "students": null,
+   "jobs": 28,
+   "early": 6,
+   "via": "greenhouse"
+  },
+  "equinor": {
+   "careers": "https://www.equinor.com/careers",
+   "students": "https://www.equinor.com/careers/graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "esb": {
+   "careers": "https://esb.ie/careers",
+   "students": "https://esb.ie/careers/esb-early-careers",
+   "jobs": 60,
+   "early": null,
+   "via": null
+  },
+  "eskom": {
+   "careers": "https://eskomcareers.ci.hr/applicant/index.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "evergy": {
+   "careers": "https://www.evergy.com/careers/careers-and-internships",
+   "students": "https://www.evergy.com/careers/internships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "evn": {
+   "careers": "https://karriere.evn.at/",
+   "students": "https://karriere.evn.at/home/praktikum",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ewe": {
+   "careers": "https://www.ewe.com/en/careers",
+   "students": "https://www.ewe.com/en/careers/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "expand-energy": {
+   "careers": "https://www.expandenergy.com/careers/",
+   "students": "https://www.expandenergy.com/careers/interns/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "first-solar": {
+   "careers": "https://www.firstsolar.com/Careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "forgent-power-solutions": {
+   "careers": "https://www.forgentpower.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fortis": {
+   "careers": "https://www.fortisinc.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gail": {
+   "careers": "https://www.gailonline.com/vacancies.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "galp": {
+   "careers": "https://jobs.galp.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ge-vernova": {
+   "careers": "https://careers.gevernova.com/",
+   "students": "https://careers.gevernova.com/early-careers",
+   "jobs": 1911,
+   "early": null,
+   "via": "workday"
+  },
+  "gulf-development": {
+   "careers": "https://www.gulf.co.th/en/life-at-gulf",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "helion": {
+   "careers": "https://www.helionenergy.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "helmerich-payne": {
+   "careers": "https://www.hpinc.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hep-group": {
+   "careers": "https://www.hep.hr/ljudski-potencijali/karijera/107",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hf-sinclair": {
+   "careers": "https://careers.hfsinclair.com/",
+   "students": "https://careers.hfsinclair.com/go/Early-Career/8762000/",
+   "jobs": 111,
+   "early": null,
+   "via": "successfactors"
+  },
+  "hokkaido-electric-power": {
+   "careers": "https://www.hepco.co.jp/corporate/recruit/recruit.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hokuriku-electric-power": {
+   "careers": "https://www.rikuden.co.jp/corporate/saiyou.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hubbell": {
+   "careers": "https://careers.hubbell.com/",
+   "students": "https://careers.hubbell.com/go/GRP-Internship/4281900/",
+   "jobs": 589,
+   "early": null,
+   "via": "successfactors"
+  },
+  "hyosung-heavy-industries": {
+   "careers": "https://hyosung.recruiter.co.kr/appsite/company/index",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "idemitsu-kosan": {
+   "careers": "https://www.idemitsu.com/jp/recruit/index.html",
+   "students": "https://www.idemitsu.com/jp/recruit/future/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "inpex": {
+   "careers": "https://www.inpex.com/english/career/",
+   "students": "https://www.inpex.com/recruit/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "intersect": {
+   "careers": "https://www.intersect.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "italgas": {
+   "careers": "https://www.italgas.it/people/entrare-in-italgas/opportunita-per-giovani-professionisti/",
+   "students": "https://www.italgas.it/people/entrare-in-italgas/igrow-graduate-program-di-italgas/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ithaca-energy": {
+   "careers": "https://www.ithacaenergy.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "j-power": {
+   "careers": "https://www.jpower.co.jp/recruit/",
+   "students": "https://www.jpower.co.jp/recruit/new/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jera": {
+   "careers": "https://www.jera.co.jp/en/recruitment",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jsw-energy": {
+   "careers": "https://www.jswenergy.in/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kazmunaygas": {
+   "careers": "https://www.kmg.kz/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "keyera": {
+   "careers": "https://www.keyera.com/careers/",
+   "students": "https://www.keyera.com/careers/student-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kinder-morgan": {
+   "careers": "https://www.kindermorgan.com/Careers/home",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kyushu-electric-power": {
+   "careers": "https://www.kyuden.co.jp/recruit/",
+   "students": "https://www.kyuden.co.jp/recruit/information/internship/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "legrand": {
+   "careers": "https://www.legrand.com/en/working-at-legrand",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "longi": {
+   "careers": "https://www.longi.com/en/jobs/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mainova": {
+   "careers": "https://www.mainova.de/de/ihre-mainova/karriere",
+   "students": "https://www.mainova.de/de/ihre-mainova/karriere/studierende/werkstudierende",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "manitoba-hydro": {
+   "careers": "https://www.hydro.mb.ca/careers/",
+   "students": "https://www.hydro.mb.ca/careers/streams/students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "meridian-energy": {
+   "careers": "https://www.meridianenergy.co.nz/careers",
+   "students": "https://www.meridianenergy.co.nz/careers/graduates-and-interns",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mol-group": {
+   "careers": "https://career.molgroup.info/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mvm-group": {
+   "careers": "https://mvm.karrierportal.hu/",
+   "students": "https://mvm.karrierportal.hu/campus-portfolio",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mvv-energie": {
+   "careers": "https://www.mvv.de/karriere",
+   "students": "https://www.mvv.de/karriere/ihr-einstieg/absolventinnen-studentinnen",
+   "jobs": 75,
+   "early": null,
+   "via": null
+  },
+  "n-ergie": {
+   "careers": "https://karriere.n-ergie.de/",
+   "students": "https://karriere.n-ergie.de/studierende",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "national-fuel-gas": {
+   "careers": "https://www.nationalfuel.com/corporate/work-at-national-fuel/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "natran": {
+   "careers": "https://www.natrangroupe.com/vous-etes/candidat/nos-offres",
+   "students": "https://www.natrangroupe.com/vous-etes/candidat/alternances-stages",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nebraska-public-power-district": {
+   "careers": "https://www.nppd.com/careers",
+   "students": "https://www.nppd.com/careers/internships",
+   "jobs": 17,
+   "early": null,
+   "via": null
+  },
+  "neste": {
+   "careers": "https://www.neste.com/about-neste/people-and-careers/work-with-us",
+   "students": null,
+   "jobs": 31,
+   "early": null,
+   "via": null
+  },
+  "netze-bw": {
+   "careers": "https://careers.netze-bw.de/de/de",
+   "students": "https://careers.netze-bw.de/de/de/studierende",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "new-jersey-resources": {
+   "careers": "https://www.njresources.com/about/careers/index.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nexans": {
+   "careers": "https://www.nexans.com/careers/",
+   "students": "https://www.nexans.com/careers/grow-at-nexans/students-and-graduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nextera-energy": {
+   "careers": "https://www.nexteraenergy.com/careers.html",
+   "students": "https://www.nexteraenergy.com/careers/join-our-team/internships.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nhpc": {
+   "careers": "https://www.nhpcindia.com/welcome/job",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nisource": {
+   "careers": "https://www.nisource.com/careers",
+   "students": "https://www.nisource.com/careers/internship-program",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nissin-electric": {
+   "careers": "https://nissin.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nkt": {
+   "careers": "https://www.nkt.com/career",
+   "students": "https://www.nkt.com/career/careers/graduate-programme",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "noble-corporation": {
+   "careers": "https://noblecorp.com/our-people/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nordex": {
+   "careers": "https://www.nordex-online.com/en/career/",
+   "students": null,
+   "jobs": 531,
+   "early": null,
+   "via": null
+  },
+  "ntpc-green-energy": {
+   "careers": "https://ngel.in/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "occidental-petroleum": {
+   "careers": "https://www.oxy.com/careers",
+   "students": "https://www.oxy.com/careers/explore-careers/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "octopus-energy": {
+   "careers": "https://octopus.energy/careers/",
+   "students": null,
+   "jobs": 168,
+   "early": 4,
+   "via": "lever",
+   "cities": {
+    "London": 33
+   }
+  },
+  "omterra": {
+   "careers": "https://www.omterra.com/global/en/home/careers/working-with-us.html",
+   "students": "https://www.omterra.com/global/en/home/careers/early-career-programs.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "omv": {
+   "careers": "https://careers.omv.com/",
+   "students": null,
+   "jobs": 64,
+   "early": null,
+   "via": "successfactors"
+  },
+  "one-gas": {
+   "careers": "https://jobs.onegas.com/",
+   "students": "https://jobs.onegas.com/internships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "oneok": {
+   "careers": "https://www.oneok.com/careers",
+   "students": "https://www.oneok.com/careers/internships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ongc": {
+   "careers": "https://ongcindia.com/web/eng/career/recruitment-notice",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "orano": {
+   "careers": "https://www.orano.group/jobs/en",
+   "students": "https://www.orano.group/jobs/en/vous-etes/if-you-are-a-student",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ormat-technologies": {
+   "careers": "https://www.ormat.com/en/company/careers/main/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ovintiv": {
+   "careers": "https://www.ovintiv.com/careers/",
+   "students": "https://www.ovintiv.com/students-grads/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "pbf-energy": {
+   "careers": "https://www.pbfenergy.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "pembina-pipeline": {
+   "careers": "https://www.pembina.com/careers/",
+   "students": null,
+   "jobs": 12,
+   "early": null,
+   "via": null
+  },
+  "permian-resources": {
+   "careers": "https://permianres.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "petrobras": {
+   "careers": "https://petrobras.com.br/quem-somos/como-trabalhamos",
+   "students": "https://petrobras.com.br/quem-somos/estagios",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "petronas": {
+   "careers": "https://www.petronas.com/careers/career-opportunities",
+   "students": "https://www.petronas.com/careers/students-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "petroperu": {
+   "careers": "https://bolsa.petroperu.com.pe/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "pg-e": {
+   "careers": "https://careers.pge.com/",
+   "students": "https://jobs.pge.com/university-programs",
+   "jobs": 98,
+   "early": null,
+   "via": "successfactors"
+  },
+  "pge-polska-grupa-energetyczna": {
+   "careers": "https://www.gkpge.pl/grupa-pge/kariera",
+   "students": "https://www.gkpge.pl/grupa-pge/kariera/studenci-i-absolwenci",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "phillips-66": {
+   "careers": "https://www.phillips66.com/careers/",
+   "students": null,
+   "jobs": 46,
+   "early": null,
+   "via": null
+  },
+  "pinnacle-west-capital": {
+   "careers": "https://www.aps.com/en/About/Careers/Working-at-APS",
+   "students": "https://www.aps.com/en/About/Careers/Internship-Programs",
+   "jobs": 86,
+   "early": null,
+   "via": null
+  },
+  "plains-all-american": {
+   "careers": "https://www.plains.com/careers/",
+   "students": "https://www.plains.com/careers/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "plenitude": {
+   "careers": "https://corporate.eniplenitude.com/it/chi-siamo/lavora-con-noi",
+   "students": "https://corporate.eniplenitude.com/it/chi-siamo/le-nostre-persone/graduate-program",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "portland-general-electric": {
+   "careers": "https://portlandgeneral.com/about/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "proxima-fusion": {
+   "careers": "https://www.proximafusion.com/careers/open-positions",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "prysmian": {
+   "careers": "https://www.prysmian.com/en/people-and-careers",
+   "students": "https://www.prysmian.com/en/people-and-careers/what-we-offer/graduate-program",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "pseg": {
+   "careers": "https://corporate.pseg.com/careers",
+   "students": "https://corporate.pseg.com/careers/careersatpseg/campusrecruiting",
+   "jobs": 27,
+   "early": null,
+   "via": null
+  },
+  "pttep": {
+   "careers": "https://careers.pttep.com/",
+   "students": null,
+   "jobs": 38,
+   "early": null,
+   "via": "successfactors"
+  },
+  "redeia": {
+   "careers": "https://talento.carrerasenred.com/",
+   "students": "https://talento.carrerasenred.com/content/Campus/?locale=es_ES",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "redwood-materials": {
+   "careers": "https://www.redwoodmaterials.com/join/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "reliance-industries": {
+   "careers": "https://www.ril.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "repsol": {
+   "careers": "https://www.repsol.com/es/empleo/index.cshtml",
+   "students": "https://www.repsol.com/es/empleo/practicas-y-programa-graduados/index.cshtml",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "romgaz": {
+   "careers": "https://www.romgaz.ro/en/careers",
+   "students": "https://www.romgaz.ro/en/romgaz-nextgen-internship",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "rte": {
+   "careers": "https://www.rte-france.com/carrieres/recrutement",
+   "students": "https://www.rte-france.com/carrieres/alternance-stage",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "rwe": {
+   "careers": "https://www.rwe.com/karriere-bei-rwe/",
+   "students": "https://www.rwe.com/karriere-bei-rwe/berufseinsteiger/werkstudierendenjobs-und-praktika/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sacramento-municipal-utility-district": {
+   "careers": "https://careers.smud.org/",
+   "students": "https://careers.smud.org/go/Student/9108000/",
+   "jobs": 16,
+   "early": null,
+   "via": "successfactors"
+  },
+  "saipem": {
+   "careers": "https://www.saipem.com/en/people/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "salzburg-ag": {
+   "careers": "https://www.salzburg-ag.at/karriere/wir-als-arbeitgeber.html",
+   "students": "https://www.salzburg-ag.at/karriere/praktikum.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "santos": {
+   "careers": "https://www.santos.com/careers/",
+   "students": "https://www.santos.com/careers/early-career-pathways/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sbm-offshore": {
+   "careers": "https://www.sbmoffshore.com/careers/",
+   "students": null,
+   "jobs": 256,
+   "early": null,
+   "via": null
+  },
+  "schneider-electric": {
+   "careers": "https://www.se.com/ww/en/about-us/careers/overview/",
+   "students": "https://careers.se.com/early-careers?lang=en-US",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sdic-power": {
+   "careers": "https://www.sdicpower.com/gtdln/rcfz/rcln/A900801index_1.htm",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "shikoku-electric-power": {
+   "careers": "https://www.yonden.co.jp/corporate/recruit/",
+   "students": "https://www.yonden.co.jp/corporate/recruit/shinsotsu/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sieyuan-electric": {
+   "careers": "https://www.sieyuan.com/join",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sk-innovation": {
+   "careers": "https://www.skinnovation.com/recruit/org_culture",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "slb": {
+   "careers": "https://careers.slb.com/",
+   "students": "https://careers.slb.com/job-categories/internships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sm-energy": {
+   "careers": "https://www.sm-energy.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "solaris-energy-infrastructure": {
+   "careers": "https://www.solaris-energy.com/company/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "south-bow": {
+   "careers": "https://www.southbow.com/careers-at-south-bow/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sse": {
+   "careers": "https://careers.sse.com/homepage",
+   "students": "https://careers.sse.com/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "stadtwerke-munchen": {
+   "careers": "https://www.swm.de/karriere",
+   "students": "https://www.swm.de/karriere/berufseinsteiger/studierende",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "statkraft": {
+   "careers": "https://www.statkraft.com/careers/",
+   "students": "https://www.statkraft.com/careers/students-and-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "statnett": {
+   "careers": "https://www.statnett.no/en/career/",
+   "students": "https://www.statnett.no/en/career/for-students-and-apprentices/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "stegra": {
+   "careers": "https://stegra.com/en/career",
+   "students": "https://stegra.com/en/students",
+   "jobs": 14,
+   "early": null,
+   "via": null
+  },
+  "sungrow": {
+   "careers": "https://www.sungrowpower.com/en/about/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sunoco-lp": {
+   "careers": "https://www.sunocolp.com/about-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "swb": {
+   "careers": "https://www.swb.de/ueber-swb/karriere",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "talen-energy": {
+   "careers": "https://www.talenenergy.com/our-people/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tamarack-valley-energy": {
+   "careers": "https://www.tamarackvalley.ca/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tata-power": {
+   "careers": "https://careers.tatapower.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_dept=&optionsFacetsDD_customfield1=&optionsFacetsDD_customfield2=",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tc-energy": {
+   "careers": "https://www.tcenergy.com/about/careers/",
+   "students": "https://www.tcenergy.com/about/careers/student-interns-and-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "teag-thuringer-energie": {
+   "careers": "https://www.teag.de/einblicke/karriere",
+   "students": "https://www.teag.de/ueber_uns/karriere/studierende",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "technip-energies": {
+   "careers": "https://www.ten.com/en/careers/discover-ten-inside",
+   "students": "https://www.ten.com/en/careers/join-graduate",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "technipfmc": {
+   "careers": "https://www.technipfmc.com/en/careers/",
+   "students": "https://www.technipfmc.com/en/careers/early-careers/",
+   "jobs": 263,
+   "early": null,
+   "via": null
+  },
+  "tenaga-nasional": {
+   "careers": "https://jobs.tnb.com.my/",
+   "students": "https://jobs.tnb.com.my/go/Internship-Application/2803901/",
+   "jobs": 10,
+   "early": null,
+   "via": "successfactors"
+  },
+  "terrapower": {
+   "careers": "https://www.terrapower.com/careers/",
+   "students": null,
+   "jobs": 93,
+   "early": 11,
+   "via": "greenhouse",
+   "cities": {
+    "Bellevue": 61
+   }
+  },
+  "tokyo-gas": {
+   "careers": "https://www.tokyo-gas.co.jp/recruit/index.html",
+   "students": "https://www.tokyo-gas.co.jp/recruit/newgrads/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "topsoe": {
+   "careers": "https://www.topsoe.com/careers",
+   "students": "https://www.topsoe.com/careers/students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tourmaline-oil": {
+   "careers": "https://www.tourmalineoil.com/careers",
+   "students": "https://www.tourmalineoil.com/students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tupras": {
+   "careers": "https://www.tupras.com.tr/en/talent-management",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "urenco": {
+   "careers": "https://www.urenco.com/careers",
+   "students": "https://www.urenco.com/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "valero-energy": {
+   "careers": "https://www.valero.com/careers",
+   "students": "https://www.valero.com/careers/university-recruiting",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vallourec": {
+   "careers": "https://www.vallourec.com/talent-room/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "var-energi": {
+   "careers": "https://varenergi.no/en/careers/",
+   "students": "https://varenergi.no/en/careers/graduates/",
+   "jobs": 27,
+   "early": null,
+   "via": null
+  },
+  "vattenfall": {
+   "careers": "https://careers.vattenfall.com/global/",
+   "students": "https://careers.vattenfall.com/global/early-careers",
+   "jobs": 367,
+   "early": null,
+   "via": null
+  },
+  "venture-global": {
+   "careers": "https://ventureglobal.com/careers/",
+   "students": null,
+   "jobs": 250,
+   "early": null,
+   "via": null
+  },
+  "verbund": {
+   "careers": "https://jobs.verbund.com/en",
+   "students": "https://jobs.verbund.com/en/students-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vestas": {
+   "careers": "https://careers.vestas.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "viridien": {
+   "careers": "https://www.viridiengroup.com/company/careers",
+   "students": "https://www.viridiengroup.com/company/careers/graduate-roles",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vistra": {
+   "careers": "https://vistracorp.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "whitecap-resources": {
+   "careers": "https://www.wcap.ca/careers/working-at-whitecap",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "williams-companies": {
+   "careers": "https://www.williams.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "woodside-energy": {
+   "careers": "https://www.woodside.com/careers",
+   "students": "https://www.woodside.com/careers/graduates-and-students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "zenobe": {
+   "careers": "https://careers.zenobe.com/",
+   "students": null,
+   "jobs": 16,
+   "early": null,
+   "via": "teamtailor"
+  }
+ }
 }

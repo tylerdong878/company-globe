@@ -1,5 +1,1918 @@
 {
- "checked": "",
- "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday).",
- "firms": {}
+ "checked": "2027-01-01",
+ "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday) or the total its own results page prints.",
+ "firms": {
+  "3i-group": {
+   "careers": "https://www.3i.com/about-us/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aberdeen-group": {
+   "careers": "https://www.aberdeenplc.com/en-gb/careers",
+   "students": "https://www.aberdeenplc.com/en-gb/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "abn-amro": {
+   "careers": "https://www.abnamro.com/nl/carriere",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "absa-group": {
+   "careers": "https://www.absa.africa/careers/",
+   "students": "https://www.absa.africa/careers/graduate-opportunities/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "abu-dhabi-islamic-bank": {
+   "careers": "https://www.adib.ae/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "achmea-investment-management": {
+   "careers": "https://www.achmeainvestmentmanagement.nl/wie-wij-zijn/bij-ons-werken",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "adams-street-partners": {
+   "careers": "https://www.adamsstreetpartners.com/careers/",
+   "students": "https://www.adamsstreetpartners.com/careers/students/",
+   "jobs": 10,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Chicago": 3,
+    "New York": 2,
+    "London": 1,
+    "Menlo Park": 1,
+    "Singapore": 1
+   }
+  },
+  "aew-capital-management": {
+   "careers": "https://www.aew.com/about/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "akbank": {
+   "careers": "https://www.akbank.com/insanvekultur/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "alliancebernstein": {
+   "careers": "https://www.alliancebernstein.com/corporate/en/careers.html",
+   "students": "https://www.alliancebernstein.com/corporate/en/careers/students.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "allianz-global-investors": {
+   "careers": "https://careers.allianz.com/global/en/search-results?keywords=Allianz%20Global%20Investors",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "allspring-global-investments": {
+   "careers": "https://www.allspringglobal.com/corporate/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "american-express": {
+   "careers": "https://www.americanexpress.com/en-us/careers/",
+   "students": "https://www.americanexpress.com/en-us/careers/student-programs/global-students-page.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "amova-asset-management": {
+   "careers": "https://www.amova-am.com/about/talent",
+   "students": "https://www.amova-am.com/about/talent/earlycareer",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "amundi": {
+   "careers": "https://about.amundi.com/join-us",
+   "students": "https://about.amundi.com/our-student-experience-amundi",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "antin-infrastructure-partners": {
+   "careers": "https://www.antin-ip.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "anz": {
+   "careers": "https://www.anz.com.au/careers/",
+   "students": "https://www.anz.com.au/careers/career-programs/graduate-program/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "apg": {
+   "careers": "https://werkenbij.apg.nl/vacatures/",
+   "students": "https://werkenbij.apg.nl/traineeships-bij-apg/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "apollo-global-management": {
+   "careers": "https://www.apollo.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ardian": {
+   "careers": "https://www.ardian.com/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "assetmark": {
+   "careers": "https://www.assetmark.com/about/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "atlantic-union-bankshares": {
+   "careers": "https://www.atlanticunionbank.com/about/careers",
+   "students": "https://www.atlanticunionbank.com/about/careers/internship",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "aviva-investors": {
+   "careers": "https://careers.avivainvestors.com/",
+   "students": "https://careers.avivainvestors.com/our-roles/graduates-and-trainees/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "axis-bank": {
+   "careers": "https://www.axis.bank.in/careers",
+   "students": "https://www.axis.bank.in/careers/campus-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "azimut-holding": {
+   "careers": "https://www.azimut-group.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "baillie-gifford": {
+   "careers": "https://www.bailliegifford.com/en/usa/institutional-investor/careers/",
+   "students": "https://www.bailliegifford.com/en/usa/institutional-investor/careers/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bain-capital": {
+   "careers": "https://www.baincapital.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "banca-generali": {
+   "careers": "https://www.bancagenerali.com/careers/work-with-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "banca-monte-dei-paschi-di-siena": {
+   "careers": "https://www.gruppomps.it/lavora-con-noi/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "banco-bpm": {
+   "careers": "https://gruppo.bancobpm.it/persone-e-valori/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "banco-de-credito-e-inversiones": {
+   "careers": "https://trabajaenbci.cl/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bank-central-asia": {
+   "careers": "https://karir.bca.co.id/",
+   "students": "https://karir.bca.co.id/karir?audience=fresh_graduate",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bank-hapoalim": {
+   "careers": "https://www.bankhapoalim.co.il/forms/he/jobs-site",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bank-millennium": {
+   "careers": "https://www.bankmillennium.pl/o-banku/kariera",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bank-muscat": {
+   "careers": "https://www.bankmuscat.om/en/about/humanresources/Pages/default.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bank-of-changsha": {
+   "careers": "https://cscb.zhiye.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bank-of-chengdu": {
+   "careers": "https://www.bocd.com.cn/zyxxfb/rczp/zhaopingonggao/list1.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bank-of-china": {
+   "careers": "https://www.boc.cn/en/bocinfo/bi7/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bank-of-hangzhou": {
+   "careers": "https://myjob.hzbank.com.cn/hzzp-apply-web/static/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bank-of-ireland": {
+   "careers": "https://careers.bankofireland.com/home",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bank-of-nanjing": {
+   "careers": "https://job.njcb.com.cn/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bank-of-ningbo": {
+   "careers": "https://zhaopin.nbcb.com.cn/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bank-of-shanghai": {
+   "careers": "https://bosc.zhiye.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bank-of-the-philippine-islands": {
+   "careers": "https://www.bpi.com.ph/about-bpi/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bank-pekao": {
+   "careers": "https://karieranabank.pl/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "banque-cantonale-vaudoise": {
+   "careers": "https://www.bcv.ch/fr/home/la-bcv/carrieres.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "barclays": {
+   "careers": "https://home.barclays/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "barings": {
+   "careers": "https://www.barings.com/en-us/guest/about/careers/professional",
+   "students": "https://www.barings.com/en-us/guest/about/careers/student",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bayview-asset-management": {
+   "careers": "https://bayview.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bbva": {
+   "careers": "https://www.bbva.com/en/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bgo": {
+   "careers": "https://bgo.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "blackrock": {
+   "careers": "https://careers.blackrock.com/",
+   "students": "https://careers.blackrock.com/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "blackstone": {
+   "careers": "https://www.blackstone.com/careers/careers-blackstone/",
+   "students": "https://www.blackstone.com/careers/students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "blue-owl-capital": {
+   "careers": "https://www.blueowl.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bok-financial": {
+   "careers": "https://jobs.bokf.com/",
+   "students": "https://jobs.bokf.com/go/University-Recruiting/1427600/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bosera-asset-management": {
+   "careers": "https://bosera.hotjob.cn/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "boston-partners": {
+   "careers": "https://www.bostonpartners.com/about-us/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "boubyan-bank": {
+   "careers": "https://www.bankboubyan.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bouwinvest": {
+   "careers": "https://www.werkenbijbouwinvest.nl/",
+   "students": "https://www.werkenbijbouwinvest.nl/werkstudenten",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bper-banca": {
+   "careers": "https://group.bper.it/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "brookfield-asset-management": {
+   "careers": "https://www.brookfield.com/careers/life-at-brookfield",
+   "students": "https://www.brookfield.com/careers/student-programs",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "candriam": {
+   "careers": "https://www.candriam.com/en-us/professional/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "capital-group": {
+   "careers": "https://www.capitalgroup.com/about-us/careers.html",
+   "students": "https://www.capitalgroup.com/about-us/careers/students.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "capital-one": {
+   "careers": "https://www.capitalonecareers.com/",
+   "students": "https://www.capitalonecareers.com/students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "capitec": {
+   "careers": "https://www.capitecbank.co.za/about-us/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cboe-global-markets": {
+   "careers": "https://careers.cboe.com/us/en",
+   "students": "https://careers.cboe.com/us/student",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cbre-investment-management": {
+   "careers": "https://www.cbreim.com/careers",
+   "students": "https://www.cbreim.com/careers/internship-and-graduate-opportunities",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "centerbridge-partners": {
+   "careers": "https://www.centerbridge.com/culture-and-careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "central-bancompany": {
+   "careers": "https://www.centralbank.net/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "changjiang-securities": {
+   "careers": "https://cjzq.zhiye.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "charter-hall": {
+   "careers": "https://www.charterhall.com.au/why-charter-hall/people-and-values/work-with-us",
+   "students": "https://www.charterhall.com.au/work-with-us/internship-program",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "chiba-bank": {
+   "careers": "https://www.chibabank.co.jp/recruit",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "china-citic-bank": {
+   "careers": "https://job.citicbank.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "china-galaxy-securities": {
+   "careers": "https://chinastock.zhiye.com/custom/social",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "china-minsheng-bank": {
+   "careers": "https://career.cmbc.com.cn/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "china-zheshang-bank": {
+   "careers": "https://zp.czbank.com.cn/zpweb/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ci-financial": {
+   "careers": "https://www.cifinancial.com/ci-financial/ca/en/about-us/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cibc": {
+   "careers": "https://www.cibc.com/en/about-cibc/careers.html",
+   "students": "https://www.cibc.com/en/about-cibc/careers/students-and-graduates.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cicc": {
+   "careers": "https://cicc.zhiye.com/custom/index",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "citic-securities": {
+   "careers": "https://careers.citics.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "citigroup": {
+   "careers": "https://jobs.citi.com/",
+   "students": "https://jobs.citi.com/early-career-programs",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "clarion-partners": {
+   "careers": "https://www.clarionpartners.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "commercial-bank-of-dubai": {
+   "careers": "https://www.cbd.ae/home/contact-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "commercial-bank-qatar": {
+   "careers": "https://www.cbq.com.qa/en/about-us/careers",
+   "students": "https://www.cbq.com.qa/en/about-us/careers/student-sponsorship",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "commonwealth-bank": {
+   "careers": "https://www.commbank.com.au/about-us/careers.html",
+   "students": "https://www.commbank.com.au/about-us/careers/graduate-intern-programs.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "conning": {
+   "careers": "https://www.conning.com/about-us/careers",
+   "students": "https://www.conning.com/about-us/careers/internships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "credem": {
+   "careers": "https://www.credem.it/content/credem/it/lavora-con-noi.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "credit-agricole": {
+   "careers": "https://www.credit-agricole.com/fr/travailler-au-credit-agricole",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "crescent-capital-group": {
+   "careers": "https://www.crescentcap.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ctbc-financial-holding": {
+   "careers": "https://www.ctbcholding.com/content/twhoo/zh_tw/Careers.html",
+   "students": "https://www.ctbcholding.com/content/twhoo/zh_tw/Careers/Internship/Internship_intro.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cullen-frost-bankers": {
+   "careers": "https://careers.frostbank.com/us/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "daiwa-securities-group": {
+   "careers": "https://www.daiwa-grp.jp/recruit/",
+   "students": "https://www.daiwa-grp.jp/recruit/newgraduate.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "danske-bank": {
+   "careers": "https://danskebank.com/careers",
+   "students": "https://danskebank.com/careers/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dbs-bank": {
+   "careers": "https://www.dbs.com/careers/default.page",
+   "students": "https://www.dbs.com/careers/internships/default.page",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dekabank": {
+   "careers": "https://karriere.deka.de/",
+   "students": "https://karriere.deka.de/content/Schulerinnen-and-Schuler/?locale=de_DE",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "deutsche-bank": {
+   "careers": "https://careers.db.com/index?language_id=1",
+   "students": "https://careers.db.com/students-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "deutsche-borse": {
+   "careers": "https://www.deutsche-boerse.com/dbg-de/group-careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dexus": {
+   "careers": "https://www.dexus.com/careers.html",
+   "students": "https://www.dexus.com/careers/graduate-program.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "digitalbridge": {
+   "careers": "https://www.digitalbridge.com/careers",
+   "students": null,
+   "jobs": 6,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Boca Raton": 4,
+    "New York": 3,
+    "Singapore": 2
+   }
+  },
+  "dnb": {
+   "careers": "https://www.dnb.no/om-oss/jobb-og-karriere",
+   "students": "https://www.dnb.no/om-oss/jobb-og-karriere/studenter-og-nyutdannede",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dodge-cox": {
+   "careers": "https://www.dodgeandcox.com/individual-investor/us/en/careers/overview.html",
+   "students": "https://www.dodgeandcox.com/individual-investor/us/en/careers/early-career-programs.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dubai-islamic-bank": {
+   "careers": "https://www.dib.ae/work-with-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dukhan-bank": {
+   "careers": "https://www.dukhanbank.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "dws-group": {
+   "careers": "https://www.deutsche-am.com/our-profile/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "e-sun-financial-holding": {
+   "careers": "https://recruit.esunbank.com.tw/Recruit/StaffAcquisition",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "east-west-bancorp": {
+   "careers": "https://www.eastwestbank.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "edmond-de-rothschild": {
+   "careers": "https://www.edmond-de-rothschild.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "eqt": {
+   "careers": "https://eqtgroup.com/about/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "erste-group": {
+   "careers": "https://www.erstegroup.com/en/career",
+   "students": "https://www.erstegroup.com/en/career/studierende-absolventinnen",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "esr-group": {
+   "careers": "https://www.esr.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "euronext": {
+   "careers": "https://www.euronext.com/en/about/careers",
+   "students": "https://www.euronext.com/en/about/careers/early-careers-euronext",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "evercore": {
+   "careers": "https://www.evercore.com/careers/",
+   "students": "https://www.evercore.com/careers/students-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "f-n-b-corporation": {
+   "careers": "https://www.fnb-online.com/about-us/careers",
+   "students": "https://www.fnb-online.com/about-us/careers/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "federated-hermes": {
+   "careers": "https://www.federatedhermes.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fidelity-investments": {
+   "careers": "https://jobs.fidelity.com/en/",
+   "students": "https://jobs.fidelity.com/en/students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fiera-capital": {
+   "careers": "https://careers.fieracapital.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "first-abu-dhabi-bank": {
+   "careers": "https://www.bankfab.com/en-ae/about-fab/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "first-citizens-bancshares": {
+   "careers": "https://www.firstcitizens.com/about-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "first-eagle-investments": {
+   "careers": "https://www.firsteagle.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "first-horizon": {
+   "careers": "https://www.firsthorizon.com/first-horizon-corporation/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "future-standard": {
+   "careers": "https://www.futurestandard.com/careers",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Philadelphia": 5,
+    "New York": 1,
+    "Bengaluru": 1
+   }
+  },
+  "gcm-grosvenor": {
+   "careers": "https://www.gcmgrosvenor.com/careers/",
+   "students": "https://www.gcmgrosvenor.com/campus-recruiting/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "general-atlantic": {
+   "careers": "https://www.generalatlantic.com/careers/",
+   "students": "https://www.generalatlantic.com/early-careers/",
+   "jobs": 13,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 7,
+    "London": 4,
+    "Singapore": 1,
+    "Mexico City": 1
+   }
+  },
+  "generali-investments": {
+   "careers": "https://www.generali-investments.com/global/en/institutional/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "goldman-sachs": {
+   "careers": "https://www.goldmansachs.com/careers",
+   "students": "https://www.goldmansachs.com/careers/students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "guggenheim-partners": {
+   "careers": "https://www.guggenheimpartners.com/firm/careers",
+   "students": "https://www.guggenheimpartners.com/firm/careers/internship-career-opportunities",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gunma-bank": {
+   "careers": "https://www.gunmabank.co.jp/rec/",
+   "students": "https://www.gunmabank.co.jp/recruit/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hamilton-lane": {
+   "careers": "https://www.hamiltonlane.com/en-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hancock-whitney": {
+   "careers": "https://www.hancockwhitney.com/careers-home",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "handelsbanken": {
+   "careers": "https://www.handelsbanken.com/en/vacancies",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "harbourvest-partners": {
+   "careers": "https://www.harbourvest.com/us/en/about-harbourvest/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "harris-associates": {
+   "careers": "https://harrisassoc.com/careers/",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Chicago": 8
+   }
+  },
+  "harrison-street-asset-management": {
+   "careers": "https://harrisonst.com/careers/",
+   "students": null,
+   "jobs": 10,
+   "early": 2,
+   "via": "lever",
+   "cities": {
+    "Chicago": 5,
+    "Toronto": 2,
+    "New York": 2,
+    "Luxembourg": 1
+   }
+  },
+  "hayfin-capital-management": {
+   "careers": "https://www.hayfin.com/people/working-at-hayfin/",
+   "students": "https://www.hayfin.com/?page_id=2630",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hdfc-bank": {
+   "careers": "https://www.hdfc.bank.in/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hong-kong-exchanges-and-clearing": {
+   "careers": "https://www.hkexgroup.com/About-HKEX/Careers-at-HKEX?sc_lang=en",
+   "students": "https://www.hkexgroup.com/About-HKEX/Careers-at-HKEX/Early-Careers?sc_lang=en",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hong-leong-bank": {
+   "careers": "https://www.hlb.com.my/en/personal-banking/about-us/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hsbc": {
+   "careers": "https://www.hsbc.com/careers",
+   "students": "https://www.hsbc.com/careers/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hua-xia-bank": {
+   "careers": "https://wecruit.hotjob.cn/SU645b0d18bef57c0907e9fbc8/pb/index.htm",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "icbc": {
+   "careers": "https://www.icbc-ltd.com/column/1438058326469787798.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "icg": {
+   "careers": "https://www.icgam.com/people-and-careers/careers/",
+   "students": "https://www.icgam.com/people-and-careers/careers/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "idbi-bank": {
+   "careers": "https://www.idbi.bank.in/idbi-bank-careers.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "idfc-first-bank": {
+   "careers": "https://careers.idfcfirst.bank.in/in/en/home",
+   "students": "https://careers.idfcfirst.bank.in/in/en/campus",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ifm-investors": {
+   "careers": "https://www.ifminvestors.com/about-us/careers-at-ifm/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ig-group": {
+   "careers": "https://www.iggroup.com/about-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "igm-financial": {
+   "careers": "https://www.igmfinancial.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "income-research-management": {
+   "careers": "https://www.incomeresearch.com/careers-culture/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "indian-bank": {
+   "careers": "https://indianbank.bank.in/en/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "indian-overseas-bank": {
+   "careers": "https://www.iob.bank.in/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ing": {
+   "careers": "https://careers.ing.com/en/working-at-ing",
+   "students": "https://careers.ing.com/en/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "intercontinental-exchange": {
+   "careers": "https://www.ice.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "intercorp-financial-services": {
+   "careers": "https://ifs.com.pe/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "intesa-sanpaolo": {
+   "careers": "https://group.intesasanpaolo.com/it/careers",
+   "students": "https://group.intesasanpaolo.com/it/careers/posizioni-aperte/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "isbank": {
+   "careers": "https://www.isbank.com.tr/bankamizi-taniyin/iste-kariyer",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "israel-discount-bank": {
+   "careers": "https://www.discountbank.co.il/jobs/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "japan-exchange-group": {
+   "careers": "https://www.jpx.co.jp/corporate/about-jpx/recruit/index.html",
+   "students": "https://www.jpx-recruit.jp/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jefferies": {
+   "careers": "https://www.jefferies.com/careers/",
+   "students": "https://www.jefferies.com/careers/students-and-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jpmorgan-chase": {
+   "careers": "https://www.jpmorganchase.com/careers",
+   "students": "https://www.jpmorganchase.com/careers/explore-opportunities/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jupiter-asset-management": {
+   "careers": "https://www.jupiteram.com/global/en/corporate/working-at-jupiter/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kb-financial-group": {
+   "careers": "https://www.kbfg.com/kbcareers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kbc-group": {
+   "careers": "https://www.kbc.com/en/working-at-kbc.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kennedy-wilson": {
+   "careers": "https://www.kennedywilson.com/careers",
+   "students": "https://www.kennedywilson.com/summer-internships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "king-street-capital-management": {
+   "careers": "https://www.kingstreet.com/Culture_Careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kkr": {
+   "careers": "https://www.kkr.com/careers",
+   "students": "https://www.kkr.com/careers/student-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "komercni-banka": {
+   "careers": "https://kariera.kb.cz/",
+   "students": "https://traineeprogram.kb.cz/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kotak-mahindra-bank": {
+   "careers": "https://www.kotak.bank.in/en/about-us/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "krungsri": {
+   "careers": "https://www.krungsri.com/th/careers/jobs-with-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "kuwait-finance-house": {
+   "careers": "https://www.kfh.com/home/Personal/aboutus/Career.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "la-francaise": {
+   "careers": "https://www.la-francaise.com/en-fr/career.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "loomis-sayles": {
+   "careers": "https://www.loomissayles.com/careers/",
+   "students": "https://www.loomissayles.com/internship-opportunities/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lseg": {
+   "careers": "https://www.lseg.com/en/careers",
+   "students": "https://www.lseg.com/en/careers/graduate-internship-programmes",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "luzerner-kantonalbank": {
+   "careers": "https://www.lukb.ch/ueber-uns/jobs",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "m-t-bank": {
+   "careers": "https://www.mtb.com/careers",
+   "students": "https://www.mtb.com/careers/campus-development-programs",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "macquarie-group": {
+   "careers": "https://www.macquarie.com/us/en/careers.html",
+   "students": "https://www.macquarie.com/us/en/careers/graduates-and-interns.html",
+   "jobs": 530,
+   "early": null,
+   "via": "unknown"
+  },
+  "marketaxess": {
+   "careers": "https://www.marketaxess.com/careers",
+   "students": "https://www.marketaxess.com/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mbank": {
+   "careers": "https://www.mbank.pl/kariera/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "meag": {
+   "careers": "https://careers.munichre.com/de/meag",
+   "students": "https://careers.munichre.com/de/meag-trainees-und-absolventen",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mediobanca": {
+   "careers": "https://www.mediobanca.com/en/work-with-us.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mfs-investment-management": {
+   "careers": "https://www.mfs.com/corporate/en/about-mfs/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mitsubishi-ufj-financial-group": {
+   "careers": "https://www.mufg.jp/english/careers/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mizrahi-tefahot": {
+   "careers": "https://www.mizrahi-tefahot.co.il/about-mizrahi-tefahot-he/career/open-jobs/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mizuho-financial-group": {
+   "careers": "https://www.mizuhogroup.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mn": {
+   "careers": "https://www.werkenbijmn.nl/vacatures",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "moelis-company": {
+   "careers": "https://www.moelis.com/careers/working-at-moelis/",
+   "students": "https://www.moelis.com/careers/explore-opportunities/?tab=students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "monarch-alternative-capital": {
+   "careers": "https://www.monarchlp.com/culture-and-careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "monroe-capital": {
+   "careers": "https://monroecap.com/careers-2/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "moody-s": {
+   "careers": "https://careers.moodys.com/en",
+   "students": "https://careers.moodys.com/en/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "morgan-stanley": {
+   "careers": "https://www.morganstanley.com/people",
+   "students": "https://www.morganstanley.com/people-opportunities/students-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "national-bank-of-canada": {
+   "careers": "https://emplois.bnc.ca/en_CA/careers",
+   "students": "https://emplois.bnc.ca/en_CA/careers/studentsandintership",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "national-bank-of-kuwait": {
+   "careers": "https://www.nbk.com/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "natwest-group": {
+   "careers": "https://www.natwestgroup.com/who-we-are/working-at-natwest-group.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nedbank": {
+   "careers": "https://group.nedbank.co.za/careers.html",
+   "students": "https://group.nedbank.co.za/careers/graduates-and-bursaries.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "new-york-life-investment-management": {
+   "careers": "https://careers.newyorklife.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nisa-investment-advisors": {
+   "careers": "https://www.nisa.com/our-firm/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nordea": {
+   "careers": "https://www.nordea.com/en/careers",
+   "students": "https://www.nordea.com/en/careers/students-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "northern-trust": {
+   "careers": "https://www.northerntrust.com/united-states/about-us/careers",
+   "students": "https://www.northerntrust.com/about-us/careers/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "oberbank": {
+   "careers": "https://www.oberbank.at/jobs",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ocbc-bank": {
+   "careers": "https://www.ocbc.com/group/careers/index.page",
+   "students": "https://www.ocbc.com/group/careers/students/index",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "oddo-bhf": {
+   "careers": "https://www.oddo-bhf.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "old-national-bancorp": {
+   "careers": "https://www.oldnational.com/about-us/careers/",
+   "students": "https://www.oldnational.com/about-us/careers/early-career-programs/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "osaic": {
+   "careers": "https://osaic.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "otp-bank": {
+   "careers": "https://www.otpbank.hu/karrier/hu/fooldal",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "oxford-properties-group": {
+   "careers": "https://www.oxfordproperties.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "pantheon": {
+   "careers": "https://www.pantheon.com/careers/",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "London": 2,
+    "New York": 1
+   }
+  },
+  "partners-group": {
+   "careers": "https://www.partnersgroup.com/en/careers/welcome",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "patrizia": {
+   "careers": "https://www.patrizia.ag/en/careers",
+   "students": "https://www.patrizia.ag/en/careers/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "payden-rygel": {
+   "careers": "https://www.payden.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "pictet": {
+   "careers": "https://www.pictet.com/us/en/careers",
+   "students": "https://www.pictet.com/us/en/careers/students-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ping-an-bank": {
+   "careers": "https://talent.pingan.com/recruit/social.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "piper-sandler": {
+   "careers": "https://www.pipersandler.com/careers",
+   "students": "https://www.pipersandler.com/careers/students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "pjt-partners": {
+   "careers": "https://www.pjtpartners.com/careers",
+   "students": "https://www.pjtpartners.com/careers/students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "pko-bank-polski": {
+   "careers": "https://www.pkobp.pl/kariera",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "praemia-reim": {
+   "careers": "https://www.praemiareim.com/fr/nos-talents",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "pretium": {
+   "careers": "https://pretium.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "principal-asset-management": {
+   "careers": "https://www.principal.com/about-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "qatar-islamic-bank": {
+   "careers": "https://www.qib.com.qa/en/about-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ra-capital-management": {
+   "careers": "https://www.racap.com/careers",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Boston": 3
+   }
+  },
+  "raiffeisen-bank-international": {
+   "careers": "https://www.rbinternational.com/de/raiffeisen/karriere.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "rathbones": {
+   "careers": "https://www.rathbones.com/en-gb/wealth-management/careers",
+   "students": "https://yourcareer.rathbones.com/content/Early-Careers/?locale=en_GB",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "rhb-bank": {
+   "careers": "https://www.rhbgroup.com/others/career/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "robeco": {
+   "careers": "https://www.robeco.com/en-int/careers",
+   "students": "https://www.robeco.com/en-int/careers/summer-internship",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "russell-investments": {
+   "careers": "https://russellinvestments.com/content/ri/us/en/about-us/careers.html",
+   "students": "https://russellinvestments.com/content/ri/us/en/about-us/careers/internships.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sagard": {
+   "careers": "https://www.sagard.com/pcareers2023/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sallie-mae": {
+   "careers": "https://www.salliemae.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "santander": {
+   "careers": "https://www.santander.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "savills-investment-management": {
+   "careers": "https://careers.savillsim.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "scb-x": {
+   "careers": "https://www.scbx.com/th/career/job-posting/",
+   "students": "https://www.scbx.com/th/career/internship/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "schroders": {
+   "careers": "https://www.schroders.com/en/global/individual/careers/",
+   "students": "https://www.schroders.com/en/global/individual/careers/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "shizuoka-financial-group": {
+   "careers": "https://www.shizuoka-fg.co.jp/recruitment/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "six-group": {
+   "careers": "https://www.six-group.com/en/careers.html",
+   "students": "https://www.six-group.com/en/careers/students-graduates.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sixth-street": {
+   "careers": "https://sixthstreet.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "societe-generale": {
+   "careers": "https://careers.societegenerale.com/",
+   "students": "https://careers.societegenerale.com/etudiants-jeunes-diplomes",
+   "jobs": 943,
+   "early": null,
+   "via": "taleo"
+  },
+  "soochow-securities": {
+   "careers": "https://www.dwzq.com.cn/main/talent/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sound-point-capital-management": {
+   "careers": "https://www.soundpointcap.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "st-james-s-place": {
+   "careers": "https://www.sjp.co.uk/careers/",
+   "students": "https://www.sjp.co.uk/careers/students-and-graduates/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "standard-bank": {
+   "careers": "https://www.standardbank.com/sbg/standard-bank-group/careers",
+   "students": "https://www.standardbank.com/sbg/standard-bank-group/careers/students-and-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "starwood-capital-group": {
+   "careers": "https://www.starwoodcapital.com/careers/",
+   "students": "https://www.starwoodcapital.com/careers/internship-program/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "state-bank-of-india": {
+   "careers": "https://sbi.bank.in/web/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "state-street": {
+   "careers": "https://careers.statestreet.com/global/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "stifel": {
+   "careers": "https://www.stifel.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "stonepeak": {
+   "careers": "https://stonepeak.com/life-at-stonepeak",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "swedbank": {
+   "careers": "https://www.swedbank.com/work-with-us.html",
+   "students": "https://www.swedbank.com/work-with-us/students-and-graduates.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "synchrony": {
+   "careers": "https://www.synchronycareers.com/",
+   "students": "https://www.synchronycareers.com/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "t-rowe-price": {
+   "careers": "https://www.troweprice.com/en/us/careers",
+   "students": "https://www.troweprice.com/en/us/careers/career-pathways/internships",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "td-bank-group": {
+   "careers": "https://careers.td.com/",
+   "students": "https://careers.td.com/student-new-grads",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "techcombank": {
+   "careers": "https://www.techcombankjobs.com/?locale=vi_VN",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tikehau-capital": {
+   "careers": "https://www.tikehaucapital.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tmbthanachart-bank": {
+   "careers": "https://www.ttbbank.com/th/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tmx-group": {
+   "careers": "https://www.tmx.com/en/careers",
+   "students": "https://www.tmx.com/en/careers/campus-recruitment",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "tpg": {
+   "careers": "https://www.tpg.com/careers/",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 7,
+    "Fort Worth": 1
+   }
+  },
+  "tradeweb": {
+   "careers": "https://www.tradeweb.com/who-we-are/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "truist": {
+   "careers": "https://careers.truist.com/us/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "u-s-bancorp": {
+   "careers": "https://careers.usbank.com/global/en",
+   "students": "https://careers.usbank.com/global/global-student",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "umb-financial": {
+   "careers": "https://www.umb.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "union-bancaire-privee": {
+   "careers": "https://www.ubp.com/en/about-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "union-bank-of-india": {
+   "careers": "https://www.unionbankofindia.bank.in/en/common/recruitment",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "van-lanschot-kempen": {
+   "careers": "https://careers.vanlanschotkempen.com/en-nl",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vanguard": {
+   "careers": "https://www.vanguardjobs.com/",
+   "students": "https://www.vanguardjobs.com/students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "victory-capital": {
+   "careers": "https://www.vcm.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vontobel": {
+   "careers": "https://www.vontobel.com/en-us/about-vontobel/careers/",
+   "students": "https://www.vontobel.com/en-us/about-vontobel/careers/internship/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "vz-holding": {
+   "careers": "https://www.vermoegenszentrum.ch/karriere/jobs-und-karriere",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "webster-financial": {
+   "careers": "https://www.websterbank.com/webster-bank-careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "wellington-management": {
+   "careers": "https://www.wellington.com/en/about-us/careers",
+   "students": "https://www.wellington.com/en/about-us/campus-programs",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "wells-fargo": {
+   "careers": "https://www.wellsfargojobs.com/",
+   "students": "https://www.wellsfargojobs.com/en/early-careers/",
+   "jobs": 1055,
+   "early": null,
+   "via": "unknown"
+  },
+  "western-alliance-bancorporation": {
+   "careers": "https://www.westernalliancebancorporation.com/about-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "wintrust-financial": {
+   "careers": "https://www.wintrust.com/careers.html",
+   "students": "https://www.wintrust.com/careers/students.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "zions-bancorporation": {
+   "careers": "https://careers.zionsbancorporation.com/",
+   "students": "https://careers.zionsbancorporation.com/early-career",
+   "jobs": 76,
+   "early": 3,
+   "via": "taleo"
+  }
+ }
 }

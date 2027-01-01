@@ -713,7 +713,13 @@
    "founders": [
     "James A. Allison"
    ],
-   "products": [],
+   "products": [
+    "3000 Series",
+    "4000 Series",
+    "eGen Flex",
+    "eGen Power",
+    "FracTran"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -731,7 +737,8 @@
    "sources": [
     "https://www.allisontransmission.com/company/history---heritage",
     "https://www.allisontransmission.com/",
-    "https://companiesmarketcap.com/allison-transmission/marketcap/"
+    "https://companiesmarketcap.com/allison-transmission/marketcap/",
+    "https://www.allisontransmission.com"
    ],
    "confidence": "high",
    "id": "allison-transmission",
@@ -939,7 +946,10 @@
    "funding_note": "Listed on NSE and BSE (APOLLOTYRE)",
    "employees": 15027,
    "founders": [],
-   "products": [],
+   "products": [
+    "Apollo",
+    "Vredestein"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -1010,7 +1020,8 @@
     }
    ],
    "sources": [
-    "https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/investors/financial-reporting/annual-report/2025-26/AGM%20Notice%20and%20Annual%20Report%20FY2026.pdf"
+    "https://corporate.apollotyres.com/content/dam/orbit/apollo-corporate/investors/financial-reporting/annual-report/2025-26/AGM%20Notice%20and%20Annual%20Report%20FY2026.pdf",
+    "https://corporate.apollotyres.com"
    ],
    "confidence": "high",
    "id": "apollo-tyres",
@@ -1031,7 +1042,7 @@
     "buses",
     "public"
    ],
-   "founded": null,
+   "founded": 1948,
    "hq_city": "Chennai",
    "hq_country": "India",
    "description": "Indian maker of trucks and buses, one of the largest bus makers in the world, with nine manufacturing plants.",
@@ -1040,7 +1051,13 @@
    "funding_note": "Listed on National Stock Exchange of India (ASHOKLEY)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "AVTR",
+    "BOSS",
+    "DOST",
+    "ecomet",
+    "MiTR"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -1057,7 +1074,9 @@
    ],
    "sources": [
     "https://www.ashokleyland.com/in/aboutus",
-    "https://companiesmarketcap.com/ashok-leyland/marketcap/"
+    "https://companiesmarketcap.com/ashok-leyland/marketcap/",
+    "https://en.wikipedia.org/wiki/Ashok_Leyland",
+    "https://www.ashokleyland.com"
    ],
    "confidence": "high",
    "id": "ashok-leyland",
@@ -1079,7 +1098,7 @@
     "sports_cars",
     "public"
    ],
-   "founded": null,
+   "founded": 1913,
    "hq_city": "Gaydon",
    "hq_country": "United Kingdom",
    "description": "British maker of luxury sports cars, grand tourers and SUVs, such as the Vantage, DB12 and DBX.",
@@ -1087,8 +1106,17 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on London Stock Exchange (AML)",
    "employees": 2906,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Lionel Martin",
+    "Robert Bamford"
+   ],
+   "products": [
+    "Vantage",
+    "DB12",
+    "DBX707",
+    "Vanquish",
+    "Valhalla"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -1105,7 +1133,9 @@
    ],
    "sources": [
     "https://www.astonmartin.com/-/media/corporate/corporatearchive/documents/annual-reports/aston-martin-lagonda-annual-report-2025.pdf?rev=481f11aaed454601b437f2d2730eb377",
-    "https://www.astonmartin.com/en/corporate/investors/annual-report"
+    "https://www.astonmartin.com/en/corporate/investors/annual-report",
+    "https://en.wikipedia.org/wiki/Aston_Martin",
+    "https://www.astonmartin.com/ja"
    ],
    "confidence": "high",
    "id": "aston-martin",
@@ -1194,7 +1224,12 @@
    "funding_note": null,
    "employees": 84184,
    "founders": [],
-   "products": [],
+   "products": [
+    "Q6 e-tron",
+    "A6 e-tron",
+    "Q4 e-tron",
+    "e-tron GT"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -1211,7 +1246,8 @@
    ],
    "sources": [
     "https://uploads.audi.com/system/production/uploaded_files/38673/file/5fb50bdad4110aa5733612e785caba3df33b8d55/audi-report-2025-en.pdf",
-    "https://www.audi.com/en/company-17125"
+    "https://www.audi.com/en/company-17125",
+    "https://www.audi.com/en"
    ],
    "confidence": "high",
    "id": "audi",
@@ -1295,7 +1331,12 @@
    "funding_note": "Listed on SIX Swiss Exchange (AUTN)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Ultra-Silent",
+    "Hybrid-Acoustics",
+    "Di-Light",
+    "Propylat"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -1312,7 +1353,9 @@
    ],
    "sources": [
     "https://autoneum.com/about-autoneum/global-network",
-    "https://autoneum.com/content/content-images/Documents/Documents/Investor-Relations/Reports/Autoneum-Annual_Report_2025.pdf"
+    "https://autoneum.com/content/content-images/Documents/Documents/Investor-Relations/Reports/Autoneum-Annual_Report_2025.pdf",
+    "https://autoneum.com/",
+    "https://autoneum.com/products-technologies"
    ],
    "confidence": "high",
    "id": "autoneum",
@@ -1400,7 +1443,13 @@
    "founders": [
     "Jamnalal Bajaj"
    ],
-   "products": [],
+   "products": [
+    "Pulsar",
+    "Chetak",
+    "Dominar",
+    "Platina",
+    "Avenger"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -1419,7 +1468,8 @@
     "https://api.gleif.org/api/v1/lei-records/335800DLAO5NCNN8G863",
     "https://companiesmarketcap.com/india/largest-companies-in-india-by-market-cap/",
     "https://en.wikipedia.org/wiki/Bajaj_Auto",
-    "https://www.bajajauto.com/"
+    "https://www.bajajauto.com/",
+    "https://www.bajajauto.com"
    ],
    "confidence": "high",
    "id": "bajaj-auto",
@@ -1496,7 +1546,7 @@
     "powertrain",
     "public"
    ],
-   "founded": null,
+   "founded": 1961,
    "hq_city": "Pune",
    "hq_country": "India",
    "description": "Indian maker of forged and machined components for the automotive and industrial sectors, including defence.",
@@ -1504,7 +1554,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on National Stock Exchange of India (BHARATFORG)",
    "employees": null,
-   "founders": [],
+   "founders": [
+    "Nilkanthrao A. Kalyani"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -1523,7 +1575,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/3358009U5Z2BU2X3L230",
     "https://www.bharatforge.com/company/office-overview",
-    "https://companiesmarketcap.com/bharat-forge/marketcap/"
+    "https://companiesmarketcap.com/bharat-forge/marketcap/",
+    "https://en.wikipedia.org/wiki/Bharat_Forge"
    ],
    "confidence": "high",
    "id": "bharat-forge",
@@ -1552,7 +1605,10 @@
    "funding_note": "Listed on New York Stock Exchange (BWA)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "eBooster",
+    "iDM"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -1709,7 +1765,8 @@
     "https://en.wikipedia.org/wiki/Arden,_North_Carolina",
     "https://en.wikipedia.org/wiki/Markdorf",
     "https://en.wikipedia.org/wiki/Brügg",
-    "https://en.wikipedia.org/wiki/Bascharage"
+    "https://en.wikipedia.org/wiki/Bascharage",
+    "https://www.borgwarner.com/technologies/light-vehicles"
    ],
    "confidence": "high",
    "id": "borgwarner",
@@ -2152,7 +2209,13 @@
    "founders": [
     "Robin Zeng"
    ],
-   "products": [],
+   "products": [
+    "Qilin",
+    "Shenxing",
+    "Freevoy",
+    "Naxtra",
+    "TENER"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2171,7 +2234,8 @@
     "https://www.catl.com/en/contactus/",
     "https://en.wikipedia.org/wiki/CATL",
     "https://en.wikipedia.org/wiki/Ningde",
-    "https://companiesmarketcap.com/catl/marketcap/"
+    "https://companiesmarketcap.com/catl/marketcap/",
+    "https://www.catl.com/about/profile/"
    ],
    "confidence": "high",
    "id": "catl",
@@ -2258,8 +2322,15 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": 11627,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "August Claas"
+   ],
+   "products": [
+    "TRION",
+    "JAGUAR",
+    "XERION",
+    "DISCO"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2529,7 +2600,9 @@
    ],
    "sources": [
     "https://annualreport.claas.com/2026/home/CLAAS_AR_2026.pdf",
-    "https://www.claas.com/en-gb/about-claas/locations"
+    "https://www.claas.com/en-gb/about-claas/locations",
+    "https://en.wikipedia.org/wiki/Claas",
+    "https://www.claas.com/en-us"
    ],
    "confidence": "high",
    "id": "claas",
@@ -2560,7 +2633,13 @@
    "funding_note": "Listed on New York Stock Exchange (CNH)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Case IH",
+    "New Holland",
+    "STEYR",
+    "Raven",
+    "Hemisphere"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2624,7 +2703,8 @@
     "https://www.cnh.com/Our-Company",
     "https://companiesmarketcap.com/cnh-industrial/marketcap/",
     "https://en.wikipedia.org/wiki/CNH_Industrial",
-    "https://www.cnh.com/Contact"
+    "https://www.cnh.com/Contact",
+    "https://www.cnh.com/Our-Company/Our-Brands"
    ],
    "confidence": "high",
    "id": "cnh",
@@ -2783,7 +2863,11 @@
    "funding_note": null,
    "employees": 13009,
    "founders": [],
-   "products": [],
+   "products": [
+    "Tanto",
+    "Rocky",
+    "Hijet"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -2882,7 +2966,8 @@
     "https://en.wikipedia.org/wiki/Kurume",
     "https://en.wikipedia.org/wiki/Ryūō,_Shiga",
     "https://en.wikipedia.org/wiki/Ōyamazaki,_Kyoto",
-    "https://en.wikipedia.org/wiki/Itami,_Hyōgo"
+    "https://en.wikipedia.org/wiki/Itami,_Hyōgo",
+    "https://www.daihatsu.com"
    ],
    "confidence": "high",
    "id": "daihatsu",
@@ -3038,7 +3123,13 @@
    "funding_note": "Listed on Frankfurt Stock Exchange (DTG)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Mercedes-Benz",
+    "Freightliner",
+    "FUSO",
+    "Western Star",
+    "Setra"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3058,7 +3149,9 @@
     "https://www.daimlertruck.com/en/company/locations",
     "https://companiesmarketcap.com/daimler-truck/marketcap/",
     "https://en.wikipedia.org/wiki/Daimler_Truck",
-    "https://en.wikipedia.org/wiki/Leinfelden-Echterdingen"
+    "https://en.wikipedia.org/wiki/Leinfelden-Echterdingen",
+    "https://www.daimlertruck.com/en",
+    "https://www.daimlertruck.com/en/company/history"
    ],
    "confidence": "high",
    "id": "daimler-truck",
@@ -3080,7 +3173,7 @@
     "construction",
     "public"
    ],
-   "founded": null,
+   "founded": 1837,
    "hq_city": "Moline",
    "hq_country": "United States",
    "description": "American maker of agricultural and construction machinery sold under the John Deere brand.",
@@ -3088,8 +3181,14 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on New York Stock Exchange (DE)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "John Deere"
+   ],
+   "products": [
+    "See & Spray",
+    "Gator",
+    "Operations Center"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3107,7 +3206,9 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/PWFTNG3EI0Y73OXWDH08",
     "https://companiesmarketcap.com/deere-company/marketcap/",
-    "https://en.wikipedia.org/wiki/Moline,_Illinois"
+    "https://en.wikipedia.org/wiki/Moline,_Illinois",
+    "https://en.wikipedia.org/wiki/John_Deere",
+    "https://www.deere.com/en-us/"
    ],
    "confidence": "high",
    "id": "deere-company",
@@ -3128,7 +3229,7 @@
     "powertrain",
     "public"
    ],
-   "founded": null,
+   "founded": 1864,
    "hq_city": "Cologne",
    "hq_country": "Germany",
    "description": "German maker of diesel, gas and hydrogen engines and electric drives for construction and farm machines and generators.",
@@ -3136,8 +3237,14 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Frankfurt Stock Exchange (DEZ)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Nicolaus August Otto",
+    "Eugen Langen"
+   ],
+   "products": [
+    "Xchange",
+    "Lifetime Parts"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3154,7 +3261,9 @@
    ],
    "sources": [
     "https://www.deutz.com/fileadmin/contents/global/investoren/financial_reports/2025/EN/20260326_DEUTZ_FY2025_Annual_Report_en_sec.pdf",
-    "https://www.deutz.com/en/investor-relations/"
+    "https://www.deutz.com/en/investor-relations/",
+    "https://www.deutz.com/en/company/our-history/milestones/",
+    "https://www.deutz.com/en/"
    ],
    "confidence": "high",
    "id": "deutz",
@@ -3188,7 +3297,13 @@
    "funding_note": null,
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Voyah",
+    "M-Hero",
+    "eπ",
+    "Aeolus",
+    "Forthing"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3205,7 +3320,9 @@
    ],
    "sources": [
     "https://www.dfmc.com.cn/dfmc/gywm/qygk/qyjs/index.html",
-    "https://en.wikipedia.org/wiki/Dongfeng_Motor_Corporation"
+    "https://en.wikipedia.org/wiki/Dongfeng_Motor_Corporation",
+    "https://www.dfmc.com.cn",
+    "https://www.dfmc.com.cn/uiFramework/commonResource/zip/zt_bjcz_line/zt_bjcz_line/www.dfmc.com.cn/zt/bjcz/brand.html"
    ],
    "confidence": "medium",
    "id": "dongfeng-motor-corporation",
@@ -3235,8 +3352,12 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": 10374,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Jakob Eberspächer"
+   ],
+   "products": [
+    "Purem"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3280,7 +3401,8 @@
     "https://www.eberspaecher.com/en/worldwide",
     "https://en.wikipedia.org/wiki/Esslingen_am_Neckar",
     "https://en.wikipedia.org/wiki/Renningen",
-    "https://en.wikipedia.org/wiki/Wilsdruff"
+    "https://en.wikipedia.org/wiki/Wilsdruff",
+    "https://www.eberspaecher.com/en"
    ],
    "confidence": "high",
    "id": "eberspacher",
@@ -3310,7 +3432,9 @@
    "funding_note": "Listed on Frankfurt Stock Exchange (ZIL2)",
    "employees": 8605,
    "founders": [],
-   "products": [],
+   "products": [
+    "ElroForm"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3405,7 +3529,8 @@
    "sources": [
     "https://elringklinger.de/fileadmin/user_upload/elringklinger-ar-2025-en-geschuetzt_rgb__1_.pdf",
     "https://elringklinger.de/en/company/about-elringklinger/facts-figures",
-    "https://elringklinger.de/en/company/locations"
+    "https://elringklinger.de/en/company/locations",
+    "https://elringklinger.de/en"
    ],
    "confidence": "high",
    "id": "elringklinger",
@@ -3432,7 +3557,9 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": 14137,
-   "founders": [],
+   "founders": [
+    "Kazuma Adachi"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -3585,7 +3712,8 @@
     "https://www.exedy.com/en/company/outline.html",
     "https://en.wikipedia.org/wiki/Neyagawa,_Osaka",
     "https://www.exedy.com/en/company/global.html",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8601%20Haggerty%20Road%2C%20Van%20Buren%20Township%2C%20MI%2048111&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8601%20Haggerty%20Road%2C%20Van%20Buren%20Township%2C%20MI%2048111&benchmark=Public_AR_Current&format=json",
+    "https://www.exedy.com/en/company/history.html"
    ],
    "confidence": "high",
    "id": "exedy",
@@ -3614,7 +3742,11 @@
    "funding_note": "Listed on NSE and BSE (EXIDEIND)",
    "employees": 5143,
    "founders": [],
-   "products": [],
+   "products": [
+    "Exide",
+    "Dynex",
+    "SF Sonic"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3632,7 +3764,8 @@
    "sources": [
     "https://docs.exideindustries.com/AnnualReport/13ffbe98-aae4-4dca-ba22-aaab9a9c8c1b.pdf",
     "https://www.exideindustries.com/about/about-exide.aspx",
-    "https://api.gleif.org/api/v1/lei-records/335800X6SNGIZCBA9V34"
+    "https://api.gleif.org/api/v1/lei-records/335800X6SNGIZCBA9V34",
+    "https://www.exideindustries.com"
    ],
    "confidence": "high",
    "id": "exide-industries",
@@ -3777,7 +3910,13 @@
    "founders": [
     "William C. Durant"
    ],
-   "products": [],
+   "products": [
+    "Chevrolet",
+    "GMC",
+    "Cadillac",
+    "Buick",
+    "OnStar"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -3795,7 +3934,9 @@
    "sources": [
     "https://www.gm.com/",
     "https://en.wikipedia.org/wiki/General_Motors",
-    "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/"
+    "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
+    "https://www.gm.com",
+    "https://search-careers.gm.com/en/"
    ],
    "confidence": "high",
    "id": "general-motors",
@@ -3866,7 +4007,7 @@
     "chassis",
     "public"
    ],
-   "founded": null,
+   "founded": 1997,
    "hq_city": "Madrid",
    "hq_country": "Spain",
    "description": "Spanish maker of stamped and hot-formed metal body, chassis and mechanism parts for carmakers.",
@@ -4145,7 +4286,8 @@
    ],
    "sources": [
     "https://www.gestamp.com/Gestamp11/media/GestampFiles/Sustainability/Sustainability%20Report/2025/Management-Report-Gestamp-2025_ENG.pdf?ext=.pdf",
-    "https://www.gestamp.com/About-Us/Gestamp-in-the-world"
+    "https://www.gestamp.com/About-Us/Gestamp-in-the-world",
+    "https://en.wikipedia.org/wiki/Gestamp_Automoci%C3%B3n"
    ],
    "confidence": "high",
    "id": "gestamp",
@@ -4166,7 +4308,7 @@
     "interiors",
     "public"
    ],
-   "founded": null,
+   "founded": 1954,
    "hq_city": "Ursensollen",
    "hq_country": "Germany",
    "description": "German maker of vehicle interior components and of driver and passenger seats for trucks, buses, trains and off-road machinery.",
@@ -4174,8 +4316,12 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Frankfurt Stock Exchange (GMM)",
    "employees": 11904,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Georg Grammer"
+   ],
+   "products": [
+    "Ubility"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4258,7 +4404,8 @@
    ],
    "sources": [
     "https://www.grammer.com/en/company/locations/",
-    "https://www.grammer.com/media/01_content/05_investor_relations/financial_publications/annual_reports/2026/260327_gb-grammer-2025_en_sec.pdf"
+    "https://www.grammer.com/media/01_content/05_investor_relations/financial_publications/annual_reports/2026/260327_gb-grammer-2025_en_sec.pdf",
+    "https://www.grammer.com/en/company/history/"
    ],
    "confidence": "high",
    "id": "grammer",
@@ -4520,7 +4667,13 @@
    "founders": [
     "Cho Hong-jai"
    ],
-   "products": [],
+   "products": [
+    "Ventus",
+    "Kinergy",
+    "Dynapro",
+    "iON",
+    "Laufenn"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4538,7 +4691,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/9884001BIEVM09M7AH02",
     "https://companiesmarketcap.com/hankook-tire/marketcap/",
-    "https://en.wikipedia.org/wiki/Hankook_Tire"
+    "https://en.wikipedia.org/wiki/Hankook_Tire",
+    "https://www.hankooktire.com/us/en/home.html"
    ],
    "confidence": "high",
    "id": "hankook-tire-technology",
@@ -4570,7 +4724,9 @@
     "John Harris",
     "Phillip Weicker"
    ],
-   "products": [],
+   "products": [
+    "HC Series"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4587,7 +4743,8 @@
    ],
    "sources": [
     "https://harbingermotors.com/our-company/",
-    "https://harbingermotors.com/newsroom/harbinger-raises-240-million-series-d-funding-round/"
+    "https://harbingermotors.com/newsroom/harbinger-raises-240-million-series-d-funding-round/",
+    "https://harbingermotors.com"
    ],
    "confidence": "high",
    "id": "harbinger",
@@ -4619,7 +4776,13 @@
    "founders": [
     "Brijmohan Lall Munjal"
    ],
-   "products": [],
+   "products": [
+    "Splendor",
+    "HF Deluxe",
+    "Xtreme",
+    "Xpulse",
+    "VIDA"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4671,7 +4834,9 @@
     "https://www.heromotocorp.com/en-in/company/contact-us.html",
     "https://api.gleif.org/api/v1/lei-records/335800Q49FBMZJTRLK49",
     "https://companiesmarketcap.com/india/largest-companies-in-india-by-market-cap/?page=2",
-    "https://en.wikipedia.org/wiki/Hero_MotoCorp"
+    "https://en.wikipedia.org/wiki/Hero_MotoCorp",
+    "https://www.heromotocorp.com/en-in/products.html",
+    "https://www.heromotocorp.com/en-in.html"
    ],
    "confidence": "high",
    "id": "hero-motocorp",
@@ -4694,7 +4859,7 @@
     "military_vehicles",
     "division"
    ],
-   "founded": null,
+   "founded": 1942,
    "hq_city": "Hino",
    "hq_country": "Japan",
    "description": "Japanese maker of trucks and buses; part of the ARCHION group.",
@@ -4703,7 +4868,11 @@
    "funding_note": null,
    "employees": 33608,
    "founders": [],
-   "products": [],
+   "products": [
+    "Profia",
+    "Ranger",
+    "Dutro"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -4722,7 +4891,9 @@
     "https://www.hino-global.com/corp/about_us/network/japan.html",
     "https://www.hino-global.com/corp/for_investors/pdf/integrated_report/integrated_report_2025_en.pdf",
     "https://companiesmarketcap.com/hino-motors/marketcap/",
-    "https://en.wikipedia.org/wiki/Hino,_Tokyo"
+    "https://en.wikipedia.org/wiki/Hino,_Tokyo",
+    "https://en.wikipedia.org/wiki/Hino_Motors",
+    "https://www.hino-global.com/corp/about_us/"
    ],
    "confidence": "medium",
    "id": "hino-motors",
@@ -5332,7 +5503,13 @@
    "founders": [
     "Chung Ju-yung"
    ],
-   "products": [],
+   "products": [
+    "IONIQ 5",
+    "TUCSON",
+    "NEXO",
+    "ELANTRA",
+    "SONATA"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -5679,7 +5856,13 @@
    "funding_note": "Listed on Tokyo Stock Exchange (7202)",
    "employees": 43005,
    "founders": [],
-   "products": [],
+   "products": [
+    "ELF",
+    "FORWARD",
+    "GIGA",
+    "D-MAX",
+    "MU-X"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -5721,7 +5904,8 @@
     "https://www.isuzu-global.com/en/company/profile.html",
     "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
     "https://en.wikipedia.org/wiki/Isuzu_Motors",
-    "https://companiesmarketcap.com/isuzu/marketcap/"
+    "https://companiesmarketcap.com/isuzu/marketcap/",
+    "https://www.isuzu-global.com/ja/index.html"
    ],
    "confidence": "high",
    "id": "isuzu",
@@ -5868,7 +6052,12 @@
    "funding_note": null,
    "employees": 40666,
    "founders": [],
-   "products": [],
+   "products": [
+    "Range Rover",
+    "Defender",
+    "Discovery",
+    "Jaguar"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -5974,7 +6163,8 @@
    "sources": [
     "https://www.jlr.com/annual-report-2026",
     "https://media.production.jlrms.com/2026-05-21/pdf/e14fd368-1ca6-4fbe-90d3-3c7ac8e669a0/JLR_AnnualReport_1305_lo_FINAL%201.pdf?VersionId=qbJ.q0ubLcO0KhfiLt1CDKygX1KO1HCE",
-    "https://api.gleif.org/api/v1/lei-records/529900L73GEWN1O5NH84"
+    "https://api.gleif.org/api/v1/lei-records/529900L73GEWN1O5NH84",
+    "https://www.jlr.com"
    ],
    "confidence": "high",
    "id": "jlr",
@@ -6264,7 +6454,10 @@
    "funding_note": null,
    "employees": 11329,
    "founders": [],
-   "products": [],
+   "products": [
+    "Ninja",
+    "Teryx"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6281,7 +6474,9 @@
    ],
    "sources": [
     "https://www.global-kawasaki-motors.com/en/company/",
-    "https://en.wikipedia.org/wiki/Akashi,_Hyōgo"
+    "https://en.wikipedia.org/wiki/Akashi,_Hyōgo",
+    "https://www.global-kawasaki-motors.com/en/kawasakiworld/",
+    "https://www.global-kawasaki-motors.com/en/"
    ],
    "confidence": "high",
    "id": "kawasaki-motors",
@@ -6360,7 +6555,10 @@
    "funding_note": null,
    "employees": 6872,
    "founders": [],
-   "products": [],
+   "products": [
+    "Acera",
+    "K-DIVE"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6410,7 +6608,9 @@
    ],
    "sources": [
     "https://www.kobelcocm-global.com/company/about",
-    "https://www.kobelcocm-global.com/company/locations"
+    "https://www.kobelcocm-global.com/company/locations",
+    "https://www.kobelcocm-global.com/company/history",
+    "https://www.kobelcocm-global.com"
    ],
    "confidence": "high",
    "id": "kobelco-construction-machinery",
@@ -6439,8 +6639,12 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (7276)",
    "employees": 21507,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Genrokuro Koito"
+   ],
+   "products": [
+    "BladeScan"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6694,7 +6898,9 @@
     "https://www.koito.co.jp/english/corp/global/asia/",
     "https://www.koito.co.jp/english/corp/global/china/",
     "https://www.koito.co.jp/english/corp/global/europe/",
-    "https://www.koito.co.jp/english/corp/global/domestic/"
+    "https://www.koito.co.jp/english/corp/global/domestic/",
+    "https://www.koito.co.jp/english/corp/history/",
+    "https://recruit.koito.co.jp/en/"
    ],
    "confidence": "high",
    "id": "koito",
@@ -6726,7 +6932,10 @@
    "founders": [
     "Meitaro Takeuchi"
    ],
-   "products": [],
+   "products": [
+    "Smart Construction",
+    "Komtrax"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -6844,7 +7053,9 @@
     "https://www.komatsu.jp/en/aboutus/profile",
     "https://www.komatsu.jp/en/aboutus",
     "https://companiesmarketcap.com/komatsu/marketcap/",
-    "https://www.komatsu.jp/en/aboutus/locations"
+    "https://www.komatsu.jp/en/aboutus/locations",
+    "https://www.komatsu.jp/en",
+    "https://www.komatsu.jp/en/aboutus/history"
    ],
    "confidence": "high",
    "id": "komatsu",
@@ -6866,7 +7077,7 @@
     "trailers",
     "agriculture"
    ],
-   "founded": null,
+   "founded": 1906,
    "hq_city": "Spelle",
    "hq_country": "Germany",
    "description": "German family-owned maker of truck trailers and semi-trailers, and of farm machines for harvesting hay and forage.",
@@ -6874,7 +7085,10 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": 6461,
-   "founders": [],
+   "founders": [
+    "Bernhard Krone",
+    "Anna Krone"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -6936,7 +7150,8 @@
    ],
    "sources": [
     "https://krone-group.com/wp-content/uploads/2026/02/KRONEAnnualReport2024_2025.pdf",
-    "https://krone-group.com/en/"
+    "https://krone-group.com/en/",
+    "https://en.wikipedia.org/wiki/Bernard_Krone_Holding"
    ],
    "confidence": "medium",
    "id": "krone",
@@ -6965,8 +7180,14 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (6326)",
    "employees": 52503,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Gonshiro Kubota"
+   ],
+   "products": [
+    "Kubota",
+    "Kverneland",
+    "Great Plains"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7468,7 +7689,10 @@
    "sources": [
     "https://www.kubota.com/corporate/overview/index.html",
     "https://companiesmarketcap.com/kubota/marketcap/",
-    "https://www.kubota.com/network/index.html"
+    "https://www.kubota.com/network/index.html",
+    "https://en.wikipedia.org/wiki/Kubota",
+    "https://www.kubota.com",
+    "https://www.kubota.com/corporate/brands/index.html"
    ],
    "confidence": "high",
    "id": "kubota",
@@ -7754,7 +7978,7 @@
    "tags": [
     "public"
    ],
-   "founded": null,
+   "founded": 1917,
    "hq_city": "Southfield",
    "hq_country": "United States",
    "description": "American automotive supplier of in-vehicle technology for carmakers worldwide.",
@@ -7763,7 +7987,13 @@
    "funding_note": "Listed on New York Stock Exchange (LEA)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "INTU",
+    "FlexAir",
+    "Eagle Ottawa",
+    "Guilford",
+    "Thagora"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7782,7 +8012,9 @@
     "https://api.gleif.org/api/v1/lei-records/549300UPNBTXA1SYTQ33",
     "https://www.lear.com/",
     "https://companiesmarketcap.com/lear-corporation/marketcap/",
-    "https://en.wikipedia.org/wiki/Southfield,_Michigan"
+    "https://en.wikipedia.org/wiki/Southfield,_Michigan",
+    "https://en.wikipedia.org/wiki/Lear_Corporation",
+    "https://www.lear.com"
    ],
    "confidence": "high",
    "id": "lear",
@@ -7812,7 +8044,12 @@
    "funding_note": "Listed on Korea Exchange (373220)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "B-Lifecare",
+    "B.around",
+    "B.once",
+    "KooRoo"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -7975,7 +8212,8 @@
     "https://www.lgensol.com/en/company/info-outline",
     "https://companiesmarketcap.com/lg-energy-solution/marketcap/",
     "https://en.wikipedia.org/wiki/LG_Energy_Solution",
-    "https://www.lgensol.com/en/company/network-all"
+    "https://www.lgensol.com/en/company/network-all",
+    "https://www.lgensol.com/kr/index"
    ],
    "confidence": "high",
    "id": "lg-energy-solution",
@@ -8007,7 +8245,10 @@
    "founders": [
     "Hans Liebherr"
    ],
-   "products": [],
+   "products": [
+    "Liebherr Connect",
+    "MyLiebherr"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8026,7 +8267,8 @@
     "https://www.liebherr.com/en-us/group/about-liebherr/annual-reports/annual-report/facts-and-figures/facts-and-figures-9008973",
     "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/organizational-structure/organizational-structure-3781638",
     "https://api.gleif.org/api/v1/lei-records/52990074N8ID7UPV7A95",
-    "https://en.wikipedia.org/wiki/Liebherr_Group"
+    "https://en.wikipedia.org/wiki/Liebherr_Group",
+    "https://www.liebherr.com/en-us/group/start-page-3782471"
    ],
    "confidence": "high",
    "id": "liebherr",
@@ -8047,7 +8289,7 @@
     "chassis",
     "public"
    ],
-   "founded": null,
+   "founded": 1966,
    "hq_city": "Guelph",
    "hq_country": "Canada",
    "description": "Canadian maker of vehicle powertrain, driveline and structural parts, and of aerial work platforms and farm machinery.",
@@ -8055,8 +8297,15 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Toronto Stock Exchange (LNR)",
    "employees": 36768,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Frank Hasenfratz"
+   ],
+   "products": [
+    "Skyjack",
+    "MacDon",
+    "Salford",
+    "Bourgault"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8072,7 +8321,10 @@
     }
    ],
    "sources": [
-    "https://www.linamar.com/wp-content/uploads/2026/04/2025-AIF-Master-Document.pdf"
+    "https://www.linamar.com/wp-content/uploads/2026/04/2025-AIF-Master-Document.pdf",
+    "https://www.linamar.com/our-history/",
+    "https://www.linamar.com",
+    "https://www.linamar.com/who-we-are/"
    ],
    "confidence": "high",
    "id": "linamar",
@@ -8100,7 +8352,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (6592)",
    "employees": 17652,
-   "founders": [],
+   "founders": [
+    "Kenichi Mabuchi"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -8129,7 +8383,8 @@
    ],
    "sources": [
     "https://www.mabuchi-motor.com/company/profile.html",
-    "https://companiesmarketcap.com/mabuchi-motor/marketcap/"
+    "https://companiesmarketcap.com/mabuchi-motor/marketcap/",
+    "https://en.wikipedia.org/wiki/Mabuchi_Motor"
    ],
    "confidence": "medium",
    "id": "mabuchi-motor",
@@ -8218,7 +8473,12 @@
     "K. C. Mahindra",
     "Malik Ghulam Muhammad"
    ],
-   "products": [],
+   "products": [
+    "Thar",
+    "XEV 9e",
+    "BE 6",
+    "Swaraj"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8236,7 +8496,9 @@
    "sources": [
     "https://www.mahindra.com/contact-us",
     "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
-    "https://en.wikipedia.org/wiki/Mahindra_%26_Mahindra"
+    "https://en.wikipedia.org/wiki/Mahindra_%26_Mahindra",
+    "https://www.mahindra.com",
+    "https://www.mahindra.com/our-brands"
    ],
    "confidence": "high",
    "id": "mahindra-mahindra",
@@ -8268,7 +8530,10 @@
    "founders": [
     "Hermann Mahle"
    ],
-   "products": [],
+   "products": [
+    "chargeBIG",
+    "TechPRO"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8848,7 +9113,9 @@
     "https://www.mahle.com/en/about-mahle/locations/mexico.jsp",
     "https://www.mahle.com/en/about-mahle/locations/poland.jsp",
     "https://www.mahle.com/en/about-mahle/locations/slovenia.jsp",
-    "https://www.mahle.com/en/about-mahle/locations/spain.jsp"
+    "https://www.mahle.com/en/about-mahle/locations/spain.jsp",
+    "https://www.mahle.com/en/",
+    "https://www.mahle.com/en/about-mahle/mahle_chronicle/"
    ],
    "confidence": "high",
    "id": "mahle",
@@ -8868,7 +9135,7 @@
    "tags": [
     "filtration"
    ],
-   "founded": null,
+   "founded": 1941,
    "hq_city": "Ludwigsburg",
    "hq_country": "Germany",
    "description": "German maker of filters for cars, trucks, off-highway machines and buildings, and of water filtration systems.",
@@ -8876,8 +9143,16 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": 20371,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Adolf Mann",
+    "Erich Hummel"
+   ],
+   "products": [
+    "MANN-FILTER",
+    "WIX",
+    "FILTRON",
+    "Purolator"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8895,7 +9170,9 @@
    "sources": [
     "https://www.mann-hummel.com/en/filtration-company/annual-report-2025.html",
     "https://www.mann-hummel.com/content/dam/website/mann-hummel/company/annual-report/annual-report-2025/mann-hummel-annual-report-2025-en.pdf/_jcr_content/renditions/original./mann-hummel-annual-report-2025-en.pdf",
-    "https://api.gleif.org/api/v1/lei-records/529900ZHK0RYVN7N6327"
+    "https://api.gleif.org/api/v1/lei-records/529900ZHK0RYVN7N6327",
+    "https://en.wikipedia.org/wiki/Mann%2BHummel",
+    "https://www.mann-hummel.com/en.html"
    ],
    "confidence": "high",
    "id": "mann-hummel",
@@ -8926,7 +9203,13 @@
    "funding_note": "Listed on National Stock Exchange of India (MARUTI) and BSE (532500)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Swift",
+    "Brezza",
+    "Baleno",
+    "Ertiga",
+    "Dzire"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -8945,7 +9228,8 @@
     "https://api.gleif.org/api/v1/lei-records/335800D27PBEESKKD357",
     "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
     "https://en.wikipedia.org/wiki/Maruti_Suzuki",
-    "https://www.marutisuzuki.com/"
+    "https://www.marutisuzuki.com/",
+    "https://www.marutisuzuki.com"
    ],
    "confidence": "high",
    "id": "maruti-suzuki",
@@ -9068,7 +9352,13 @@
    "founders": [
     "Jujiro Matsuda"
    ],
-   "products": [],
+   "products": [
+    "CX-5",
+    "CX-60",
+    "CX-80",
+    "CX-90",
+    "MX-5"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9361,7 +9651,8 @@
    "sources": [
     "https://www.mazda.com/en/about/outline/",
     "https://www.mazda.com/en/about/facilities/",
-    "https://en.wikipedia.org/wiki/Mazda"
+    "https://en.wikipedia.org/wiki/Mazda",
+    "https://www.mazda.com/en/"
    ],
    "confidence": "high",
    "id": "mazda",
@@ -9872,7 +10163,9 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": 3873,
-   "founders": [],
+   "founders": [
+    "Yasube Mori"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -9889,7 +10182,8 @@
     }
    ],
    "sources": [
-    "https://www.moriroku.co.jp/english/company/profile.html"
+    "https://www.moriroku.co.jp/english/company/profile.html",
+    "https://www.moriroku.co.jp/english/company/history.html"
    ],
    "confidence": "medium",
    "id": "moriroku",
@@ -9922,7 +10216,11 @@
    "founders": [
     "K. M. Mammen Mappillai"
    ],
-   "products": [],
+   "products": [
+    "Steel Muscle",
+    "Super Lug",
+    "Savari"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -9940,7 +10238,9 @@
    "sources": [
     "https://www.mrftyres.com/contact-us",
     "https://companiesmarketcap.com/mrf/marketcap/",
-    "https://en.wikipedia.org/wiki/MRF_(company)"
+    "https://en.wikipedia.org/wiki/MRF_(company)",
+    "https://www.mrftyres.com/products/icv",
+    "https://www.mrftyres.com/products/scv"
    ],
    "confidence": "high",
    "id": "mrf",
@@ -10373,16 +10673,19 @@
     "electronics",
     "public"
    ],
-   "founded": null,
+   "founded": 1936,
    "hq_city": "Nagoya",
    "hq_country": "Japan",
    "description": "Japanese maker of spark plugs, automotive sensors and ceramic products.",
    "parent": null,
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (5334)",
-   "employees": null,
+   "employees": 15698,
    "founders": [],
-   "products": [],
+   "products": [
+    "NGK",
+    "NTK"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -10400,7 +10703,10 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300RG3XQGTFM4HH31",
     "https://www.niterragroup.com/",
-    "https://companiesmarketcap.com/niterra/marketcap/"
+    "https://companiesmarketcap.com/niterra/marketcap/",
+    "https://www.niterragroup.com/at_a_glance/",
+    "https://www.niterragroup.com",
+    "https://www.niterragroup.com/business/"
    ],
    "confidence": "high",
    "id": "niterra",
@@ -10421,7 +10727,7 @@
     "tyres",
     "public"
    ],
-   "founded": null,
+   "founded": 1988,
    "hq_city": "Nokia",
    "hq_country": "Finland",
    "description": "Finnish maker of passenger car, truck and heavy-machinery tyres, which also runs the Vianor tyre and car service chain.",
@@ -10430,7 +10736,13 @@
    "funding_note": "Listed on Nasdaq Helsinki (TYRES)",
    "employees": 3959,
    "founders": [],
-   "products": [],
+   "products": [
+    "Hakkapeliitta",
+    "Seasonproof",
+    "Outpost",
+    "Powerproof",
+    "Snowproof"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -10447,7 +10759,10 @@
    ],
    "sources": [
     "https://www.nokiantyres.com/about-us/contact/",
-    "https://nokiantyres.studio.crasman.cloud/pub/Corporate%20Web/PDF/Annual%20Reports/Nokian_Tyres_Annual_Report_2025.pdf"
+    "https://nokiantyres.studio.crasman.cloud/pub/Corporate%20Web/PDF/Annual%20Reports/Nokian_Tyres_Annual_Report_2025.pdf",
+    "https://company.nokiantyres.com/about-us/history/",
+    "https://www.nokiantyres.com",
+    "https://www.nokiantyres.com/tires/product-reviews/"
    ],
    "confidence": "high",
    "id": "nokian-tyres",
@@ -10476,7 +10791,10 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (6471)",
    "employees": 26278,
-   "founders": [],
+   "founders": [
+    "Takehiko Yamaguchi",
+    "Takahashi Korekiyo"
+   ],
    "products": [
     "Electric Power Steering",
     "Hub Unit Bearings"
@@ -10498,7 +10816,8 @@
    "sources": [
     "https://www.nsk.com/company/about-us/corporate-profile/",
     "https://www.nsk.com/company/investors/",
-    "https://www.nsk.com/content/dam/nsk/common/company/investors/library/pdf/financial_announcement/2026/fy2026q2e.pdf"
+    "https://www.nsk.com/content/dam/nsk/common/company/investors/library/pdf/financial_announcement/2026/fy2026q2e.pdf",
+    "https://en.wikipedia.org/wiki/NSK_Ltd."
    ],
    "confidence": "high",
    "id": "nsk",
@@ -10528,8 +10847,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Borsa Italiana (PIA)",
    "employees": 5502,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Rinaldo Piaggio"
+   ],
+   "products": [
+    "Vespa",
+    "Aprilia",
+    "Moto Guzzi",
+    "Ape",
+    "Porter"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -10580,7 +10907,10 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/8156000256C2431C2E92",
     "https://www.piaggiogroup.com/en/group/profile",
-    "https://www.piaggiogroup.com/sites/default/files/documents/Sustainability%20Statement_2025.pdf"
+    "https://www.piaggiogroup.com/sites/default/files/documents/Sustainability%20Statement_2025.pdf",
+    "https://www.piaggiogroup.com/en/group/history",
+    "https://www.piaggiogroup.com/en",
+    "https://www.piaggiogroup.com/en/business"
    ],
    "confidence": "high",
    "id": "piaggio",
@@ -10608,8 +10938,13 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": 6116,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Nozomu Matsumoto"
+   ],
+   "products": [
+    "NP1",
+    "piomatix"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -10704,7 +11039,9 @@
    "sources": [
     "https://global.pioneer/en/corp/info/outline/",
     "https://en.wikipedia.org/wiki/Kawagoe,_Saitama",
-    "https://global.pioneer/en/corp/prc/overseas/?ref=map"
+    "https://global.pioneer/en/corp/prc/overseas/?ref=map",
+    "https://global.pioneer/en/corp/info/history/?ref=map",
+    "https://global.pioneer/en/corp/info/"
    ],
    "confidence": "high",
    "id": "pioneer",
@@ -10735,7 +11072,13 @@
    "founders": [
     "Giovanni Battista Pirelli"
    ],
-   "products": [],
+   "products": [
+    "P Zero",
+    "Cinturato",
+    "Scorpion",
+    "Cyber Tyre",
+    "Diablo"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -10909,7 +11252,8 @@
     "https://www.pirelli.com/global/en-ww/homepage/",
     "https://companiesmarketcap.com/pirelli/marketcap/",
     "https://en.wikipedia.org/wiki/Pirelli",
-    "https://corp-assets.pirelli.com/corporate/PIRELLI_ANNUAL_REPORT_2025_ENG.pdf"
+    "https://corp-assets.pirelli.com/corporate/PIRELLI_ANNUAL_REPORT_2025_ENG.pdf",
+    "https://press.pirelli.com/?h=1&t=Car,moto,cycling"
    ],
    "confidence": "high",
    "id": "pirelli",
@@ -11042,7 +11386,11 @@
    "founders": [
     "RJ Scaringe"
    ],
-   "products": [],
+   "products": [
+    "R1T",
+    "R1S",
+    "R2"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11150,7 +11498,8 @@
     "https://rivian.com/our-company",
     "https://api.gleif.org/api/v1/lei-records/25490004LNKJ84MFYY24",
     "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
-    "https://en.wikipedia.org/wiki/Rivian"
+    "https://en.wikipedia.org/wiki/Rivian",
+    "https://rivian.com"
    ],
    "confidence": "high",
    "id": "rivian",
@@ -11180,7 +11529,13 @@
    "funding_note": "Listed on Frankfurt Stock Exchange (SFQ)",
    "employees": 5527,
    "founders": [],
-   "products": [],
+   "products": [
+    "SAF",
+    "Holland",
+    "Haldex",
+    "V.ORLANDI",
+    "York"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11198,7 +11553,9 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/222100QJQLUJHWREL058",
     "https://corporate.safholland.com/en/company/company-profile",
-    "https://corporate.safholland.com/fileadmin/user_upload/Corporate_Website/Investor_Relations/Financial_Reports/2025/English/SAF-HOLLAND_SE_-_Annual_Report_2025_final.pdf"
+    "https://corporate.safholland.com/fileadmin/user_upload/Corporate_Website/Investor_Relations/Financial_Reports/2025/English/SAF-HOLLAND_SE_-_Annual_Report_2025_final.pdf",
+    "https://safholland.com/int/en",
+    "https://corporate.safholland.com/en/company"
    ],
    "confidence": "high",
    "id": "saf-holland",
@@ -11228,7 +11585,9 @@
    "funding_note": "Listed on Shanghai Stock Exchange (601058)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Liquid Gold"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11311,7 +11670,8 @@
    ],
    "sources": [
     "https://www.sailungroup.com/about/contact.html",
-    "https://companiesmarketcap.com/sailun-group/marketcap/"
+    "https://companiesmarketcap.com/sailun-group/marketcap/",
+    "https://www.sailungroup.com"
    ],
    "confidence": "high",
    "id": "sailun-group",
@@ -11340,7 +11700,10 @@
    "funding_note": "Listed on Korea Exchange (006400)",
    "employees": 26090,
    "founders": [],
-   "products": [],
+   "products": [
+    "PRiMX",
+    "SBB"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11391,7 +11754,9 @@
    "sources": [
     "https://www.samsungsdi.com/about-sdi/index.html",
     "https://www.samsungsdi.com/about-sdi/global-network.html",
-    "https://companiesmarketcap.com/samsung-sdi/marketcap/"
+    "https://companiesmarketcap.com/samsung-sdi/marketcap/",
+    "https://www.samsungsdi.com/about-sdi/history.html",
+    "https://www.samsungsdi.com"
    ],
    "confidence": "high",
    "id": "samsung-sdi",
@@ -11419,7 +11784,9 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": 4791,
-   "founders": [],
+   "founders": [
+    "Kaihei Ushikubo"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -11448,7 +11815,8 @@
    ],
    "sources": [
     "https://www.sanden.co.jp/english/company/about/",
-    "https://www.sanden.co.jp/english/company/network/"
+    "https://www.sanden.co.jp/english/company/network/",
+    "https://en.wikipedia.org/wiki/Sanden_Corporation"
    ],
    "confidence": "high",
    "id": "sanden",
@@ -11523,8 +11891,15 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Shanghai Stock Exchange (600031)",
    "employees": null,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Liang Wengen",
+    "Tang Xiuguo",
+    "Mao Zhongwu",
+    "Yuan Jinhua"
+   ],
+   "products": [
+    "Putzmeister"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11553,7 +11928,9 @@
    "sources": [
     "https://www.sanyglobal.com/company_overview/",
     "https://www.sanyglobal.com/contact_us/",
-    "https://companiesmarketcap.com/sany-heavy-industry/marketcap/"
+    "https://companiesmarketcap.com/sany-heavy-industry/marketcap/",
+    "https://en.wikipedia.org/wiki/Sany_Heavy_Industry",
+    "https://www.sanyglobal.com"
    ],
    "confidence": "medium",
    "id": "sany-heavy-industry",
@@ -11625,7 +12002,7 @@
     "car_sharing",
     "public"
    ],
-   "founded": null,
+   "founded": 1912,
    "hq_city": "Pullach",
    "hq_country": "Germany",
    "description": "German car rental company that also offers vans, car sharing and car subscriptions through its app.",
@@ -11633,8 +12010,16 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Frankfurt Stock Exchange (SIX2)",
    "employees": 9136,
-   "founders": [],
-   "products": [],
+   "founders": [
+    "Martin Sixt"
+   ],
+   "products": [
+    "SIXT rent",
+    "SIXT share",
+    "SIXT ride",
+    "SIXT+",
+    "SIXT van"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -11662,7 +12047,10 @@
    ],
    "sources": [
     "https://about.sixt.com/wp-content/uploads/2026/05/2025_SixtSE_Annual-Financial-Report_ERS.pdf",
-    "https://api.gleif.org/api/v1/lei-records/5299004ZME6CSBR7WP07"
+    "https://api.gleif.org/api/v1/lei-records/5299004ZME6CSBR7WP07",
+    "https://en.wikipedia.org/wiki/Sixt",
+    "https://about.sixt.com/en/",
+    "https://about.sixt.com/en/strategy-products/"
    ],
    "confidence": "high",
    "id": "sixt",
@@ -11690,7 +12078,9 @@
    "funding_usd_bn": null,
    "funding_note": "Listed on Tokyo Stock Exchange (6923)",
    "employees": 18230,
-   "founders": [],
+   "founders": [
+    "Takaharu Kitano"
+   ],
    "products": [],
    "notable_models": [],
    "offices": [
@@ -11984,7 +12374,8 @@
    "sources": [
     "https://www.stanley-electric.com/en/about/outline/",
     "https://companiesmarketcap.com/stanley-electric/marketcap/",
-    "https://www.stanley-electric.com/en/about/locations/"
+    "https://www.stanley-electric.com/en/about/locations/",
+    "https://en.wikipedia.org/wiki/Stanley_Electric"
    ],
    "confidence": "high",
    "id": "stanley-electric",
@@ -12070,7 +12461,10 @@
    "funding_note": "Listed on Tokyo Stock Exchange (5110)",
    "employees": 37671,
    "founders": [],
-   "products": [],
+   "products": [
+    "DUNLOP",
+    "FALKEN"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -12166,7 +12560,8 @@
     "https://api.gleif.org/api/v1/lei-records/353800JD4V72SJ3EOX37",
     "https://www.srigroup.co.jp/english/corporate/outline.html",
     "https://companiesmarketcap.com/sumitomo-rubber-industries/marketcap/",
-    "https://www.srigroup.co.jp/english/corporate/group/japan.html"
+    "https://www.srigroup.co.jp/english/corporate/group/japan.html",
+    "https://www.srigroup.co.jp/english/"
    ],
    "confidence": "high",
    "id": "sumitomo-rubber-industries",
@@ -12271,7 +12666,12 @@
    "founders": [
     "Michio Suzuki"
    ],
-   "products": [],
+   "products": [
+    "Swift",
+    "Vitara",
+    "Jimny",
+    "Fronx"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -12356,7 +12756,8 @@
     "https://www.globalsuzuki.com/corporate/outline/index.html",
     "https://api.gleif.org/api/v1/lei-records/353800D83H0V3ZV1SV24",
     "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
-    "https://en.wikipedia.org/wiki/Suzuki"
+    "https://en.wikipedia.org/wiki/Suzuki",
+    "https://www.globalsuzuki.com/automobile/lineup/vitara/"
    ],
    "confidence": "high",
    "id": "suzuki",
@@ -12376,7 +12777,7 @@
     "thermal",
     "public"
    ],
-   "founded": null,
+   "founded": 1936,
    "hq_city": "Tokyo",
    "hq_country": "Japan",
    "description": "Japanese maker of radiators, oil coolers, EGR coolers and other heat exchangers for cars and for construction and industrial machinery.",
@@ -12406,7 +12807,8 @@
     }
    ],
    "sources": [
-    "https://www.trad.co.jp/en/company/"
+    "https://www.trad.co.jp/en/company/",
+    "https://www.trad.co.jp/en/history/"
    ],
    "confidence": "high",
    "id": "t-rad",
@@ -12435,7 +12837,10 @@
    "funding_usd_bn": null,
    "funding_note": null,
    "employees": 8790,
-   "founders": [],
+   "founders": [
+    "Nobuyoshi Saito",
+    "Takeji Saito"
+   ],
    "products": [
     "Automotive Seats"
    ],
@@ -12490,7 +12895,8 @@
     "https://www.tachi-s.co.jp/en/company/overview.html",
     "https://www.tachi-s.co.jp/en/company/locations/domestic.html",
     "https://en.wikipedia.org/wiki/Ōme,_Tokyo",
-    "https://en.wikipedia.org/wiki/Iruma,_Saitama"
+    "https://en.wikipedia.org/wiki/Iruma,_Saitama",
+    "https://www.tachi-s.co.jp/en/company/origin.html"
    ],
    "confidence": "high",
    "id": "tachi-s",
@@ -13048,7 +13454,10 @@
    "funding_note": "Listed on Tokyo Stock Exchange (5105)",
    "employees": 10702,
    "founders": [],
-   "products": [],
+   "products": [
+    "TOYO TIRES",
+    "NITTO"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -13159,7 +13568,8 @@
     "https://en.wikipedia.org/wiki/Itami,_Hyōgo",
     "https://en.wikipedia.org/wiki/Kawanishi,_Hyōgo",
     "https://en.wikipedia.org/wiki/Miyoshi,_Aichi",
-    "https://en.wikipedia.org/wiki/Iwanuma"
+    "https://en.wikipedia.org/wiki/Iwanuma",
+    "https://www.toyotires-global.com"
    ],
    "confidence": "high",
    "id": "toyo-tire",
@@ -13187,7 +13597,9 @@
    "funding_note": null,
    "employees": 41304,
    "founders": [],
-   "products": [],
+   "products": [
+    "e-Rubber"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -13484,7 +13896,8 @@
     "https://www.toyoda-gosei.com/kigyou/kyoten/japan/",
     "https://www.toyoda-gosei.com/kigyou/kyoten/usa/",
     "https://www.toyoda-gosei.com/kigyou/kyoten/asia/",
-    "https://www.toyoda-gosei.com/kigyou/kyoten/europe/"
+    "https://www.toyoda-gosei.com/kigyou/kyoten/europe/",
+    "https://www.toyoda-gosei.com/kigyou/history/"
    ],
    "confidence": "high",
    "id": "toyoda-gosei",
@@ -13732,7 +14145,13 @@
    "funding_note": null,
    "employees": 10573,
    "founders": [],
-   "products": [],
+   "products": [
+    "Lexus RX",
+    "Lexus NX",
+    "Lexus UX",
+    "Lexus ES",
+    "Lexus TZ"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -13770,7 +14189,8 @@
     }
    ],
    "sources": [
-    "https://www.toyota-kyushu.com/english/company/profile.html"
+    "https://www.toyota-kyushu.com/english/company/profile.html",
+    "https://www.toyota-kyushu.com/english/"
    ],
    "confidence": "high",
    "id": "toyota-motor-kyushu",
@@ -13801,7 +14221,13 @@
    "funding_note": "Listed on Frankfurt Stock Exchange (8TRA)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Scania",
+    "MAN",
+    "International",
+    "Volkswagen Truck & Bus",
+    "RIO"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -13832,7 +14258,9 @@
     "https://traton.com/en/company/how-to-find-us.html",
     "https://companiesmarketcap.com/traton/marketcap/",
     "https://en.wikipedia.org/wiki/Traton",
-    "https://en.wikipedia.org/wiki/Södertälje"
+    "https://en.wikipedia.org/wiki/Södertälje",
+    "https://traton.com/en.html",
+    "https://traton.com/en/company/brands-and-services.html"
    ],
    "confidence": "high",
    "id": "traton",
@@ -14179,7 +14607,13 @@
    "founders": [
     "T. V. Sundram Iyengar"
    ],
-   "products": [],
+   "products": [
+    "Apache",
+    "Jupiter",
+    "iQube",
+    "NTORQ",
+    "Raider"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -14198,7 +14632,9 @@
     "https://api.gleif.org/api/v1/lei-records/335800URVL13UQEWM152",
     "https://companiesmarketcap.com/india/largest-companies-in-india-by-market-cap/",
     "https://en.wikipedia.org/wiki/TVS_Motor_Company",
-    "https://www.tvsmotor.com/"
+    "https://www.tvsmotor.com/",
+    "https://www.tvsmotor.com",
+    "https://www.tvsmotor.com/book-online"
    ],
    "confidence": "high",
    "id": "tvs-motor-company",
@@ -14218,7 +14654,7 @@
    "tags": [
     "public"
    ],
-   "founded": null,
+   "founded": 1958,
    "hq_city": "Delhi",
    "hq_country": "India",
    "description": "Indian maker of automotive components for vehicle makers.",
@@ -14245,7 +14681,8 @@
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/335800Y2G59FEIQRLG14",
     "https://www.unominda.com/",
-    "https://companiesmarketcap.com/uno-minda/marketcap/"
+    "https://companiesmarketcap.com/uno-minda/marketcap/",
+    "https://www.unominda.com/about"
    ],
    "confidence": "high",
    "id": "uno-minda",
@@ -14337,7 +14774,13 @@
    "funding_note": "Listed on Frankfurt Stock Exchange (VOW, VOW3)",
    "employees": null,
    "founders": [],
-   "products": [],
+   "products": [
+    "Audi",
+    "Porsche",
+    "Škoda",
+    "SEAT",
+    "CUPRA"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -14356,7 +14799,8 @@
     "https://www.volkswagen-group.com/en/investors-15766",
     "https://en.wikipedia.org/wiki/Volkswagen_Group",
     "https://en.wikipedia.org/wiki/Wolfsburg",
-    "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/"
+    "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
+    "https://www.volkswagen-group.com/en"
    ],
    "confidence": "high",
    "id": "volkswagen",
@@ -14445,7 +14889,13 @@
     "Assar Gabrielsson",
     "Gustav Larson"
    ],
-   "products": [],
+   "products": [
+    "Volvo Trucks",
+    "Renault Trucks",
+    "Mack",
+    "Volvo Penta",
+    "Nova Bus"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -14717,7 +15167,12 @@
    "funding_note": "Listed on Frankfurt Stock Exchange (WAC)",
    "employees": 6011,
    "founders": [],
-   "products": [],
+   "products": [
+    "Wacker Neuson",
+    "Kramer",
+    "Weidemann",
+    "Enar"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -14735,7 +15190,8 @@
    "sources": [
     "https://wackerneusongroup.com/en/group/about-us",
     "https://wackerneusongroup.com/en/group/worldwide",
-    "https://wackerneusongroup.com/fileadmin/general/downloads-en/03_ir/01_annual-reports/2025/wns_gb_2025_en.pdf"
+    "https://wackerneusongroup.com/fileadmin/general/downloads-en/03_ir/01_annual-reports/2025/wns_gb_2025_en.pdf",
+    "https://wackerneusongroup.com/en/"
    ],
    "confidence": "high",
    "id": "wacker-neuson",
@@ -14768,7 +15224,11 @@
    "founders": [
     "Genichi Kawakami"
    ],
-   "products": [],
+   "products": [
+    "YZF-R1",
+    "WaveRunner",
+    "PAS"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -14788,7 +15248,10 @@
     "https://api.gleif.org/api/v1/lei-records/3538004LR5NXILJDHY88",
     "https://companiesmarketcap.com/japan/largest-companies-in-japan-by-market-cap/?page=2",
     "https://en.wikipedia.org/wiki/Yamaha_Motor_Company",
-    "https://global.yamaha-motor.com/"
+    "https://global.yamaha-motor.com/",
+    "https://global.yamaha-motor.com/jp/",
+    "https://global.yamaha-motor.com",
+    "https://global.yamaha-motor.com/business/"
    ],
    "confidence": "high",
    "id": "yamaha-motor",
@@ -14817,7 +15280,12 @@
    "funding_note": null,
    "employees": 34471,
    "founders": [],
-   "products": [],
+   "products": [
+    "ADVAN",
+    "GEOLANDAR",
+    "BluEarth",
+    "iceGUARD"
+   ],
    "notable_models": [],
    "offices": [
     {
@@ -15111,7 +15579,8 @@
     "https://www.y-yokohama.com/global/profile/company/",
     "https://en.wikipedia.org/wiki/Hiratsuka,_Kanagawa",
     "https://www.y-yokohama.com/global/profile/location/lab/",
-    "https://www.y-yokohama.com/global/profile/pdf/co-profileE.pdf"
+    "https://www.y-yokohama.com/global/profile/pdf/co-profileE.pdf",
+    "https://www.y-yokohama.com/global/profile/history/"
    ],
    "confidence": "high",
    "id": "yokohama-rubber",

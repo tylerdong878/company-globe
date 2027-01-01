@@ -1,5 +1,483 @@
 {
- "checked": "",
- "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday).",
- "firms": {}
+ "checked": "2027-01-01",
+ "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday) or the total its own results page prints.",
+ "firms": {
+  "abbott": {
+   "careers": "https://www.abbott.com/en-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "align-technology": {
+   "careers": "https://jobs.aligntech.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ambu": {
+   "careers": "https://www.ambu.com/corporate-info/careers/life-at-ambu",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "arjo": {
+   "careers": "https://jobs.arjo.com/",
+   "students": null,
+   "jobs": 103,
+   "early": null,
+   "via": "successfactors"
+  },
+  "asahi-intecc": {
+   "careers": "https://www.asahi-intecc.co.jp/recruit",
+   "students": "https://www.asahi-intecc.co.jp/recruit/newgraduate/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bausch-lomb": {
+   "careers": "https://www.bausch.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "boston-scientific": {
+   "careers": "https://www.bostonscientific.com/en-US/careers.html",
+   "students": "https://www.bostonscientific.com/en-US/careers/students.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "carl-zeiss-meditec": {
+   "careers": "https://www.zeiss.com/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cegedim": {
+   "careers": "https://careers.cegedim.com/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "cmr-surgical": {
+   "careers": "https://us.cmrsurgical.com/careers",
+   "students": null,
+   "jobs": 20,
+   "early": null,
+   "via": "unknown",
+   "cities": {
+    "Cambridge": 9,
+    "Ely": 4
+   }
+  },
+  "cochlear": {
+   "careers": "https://www.cochlear.com/us/en/corporate/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "coopercompanies": {
+   "careers": "https://www.coopercos.com/careers/",
+   "students": "https://www.coopercos.com/global-internship-program/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "demant": {
+   "careers": "https://www.demant.com/jobs-and-career",
+   "students": "https://www.demant.com/jobs-and-career/graduate-programme",
+   "jobs": 335,
+   "early": null,
+   "via": "successfactors"
+  },
+  "dexcom": {
+   "careers": "https://careers.dexcom.com/careers/index",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "edwards-lifesciences": {
+   "careers": "https://www.edwards.com/careers",
+   "students": "https://www.edwards.com/careers/university-recruiting",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "elekta": {
+   "careers": "https://www.elekta.com/company/careers/",
+   "students": "https://www.elekta.com/company/careers/graduate-programme/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "embla-medical": {
+   "careers": "https://www.emblamedical.com/about-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "eyebright-medical": {
+   "careers": "https://www.ebmedical.com/join/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fresenius-medical-care": {
+   "careers": "https://jobs.freseniusmedicalcare.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "fukuda-denshi": {
+   "careers": "https://www.fukuda.co.jp/recruit/new/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "getinge": {
+   "careers": "https://www.getinge.com/us/company/careers/",
+   "students": null,
+   "jobs": 230,
+   "early": null,
+   "via": "successfactors"
+  },
+  "glaukos": {
+   "careers": "https://www.glaukos.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "globus-medical": {
+   "careers": "https://www.globusmedical.com/about/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gn-store-nord": {
+   "careers": "https://www.gn.com/Working-with-us",
+   "students": "https://www.gn.com/Working-with-us/Graduate-Program",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gvs": {
+   "careers": "https://www.gvs.com/en/contact-us/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "haemonetics": {
+   "careers": "https://www.haemonetics.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "hinge-health": {
+   "careers": "https://www.hingehealth.com/about/careers/",
+   "students": null,
+   "jobs": 71,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "San Francisco": 51,
+    "Bengaluru": 4,
+    "Montreal": 3
+   }
+  },
+  "iba": {
+   "careers": "https://careers.iba-worldwide.com/",
+   "students": "https://careers.iba-worldwide.com/go/Internships/9047255/",
+   "jobs": 16,
+   "early": null,
+   "via": "successfactors"
+  },
+  "insulet": {
+   "careers": "https://www.insulet.com/working-at-insulet",
+   "students": "https://www.insulet.com/working-at-insulet/students-and-early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "intco-medical": {
+   "careers": "https://www.intcomedical.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "iray-group": {
+   "careers": "https://www.iraygroup.com/en/site/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "irhythm-technologies": {
+   "careers": "https://www.irhythmtech.com/us/en/who-we-are/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "jms": {
+   "careers": "https://recruit-shinsotsu.jms.cc/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lohmann-rauscher": {
+   "careers": "https://www.lohmann-rauscher.com/en/career/experienced-applicants/",
+   "students": "https://www.lohmann-rauscher.com/en/career/students/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lyra-health": {
+   "careers": "https://careers.lyrahealth.com/",
+   "students": null,
+   "jobs": 443,
+   "early": null,
+   "via": "talentbrew"
+  },
+  "mani": {
+   "careers": "https://mani.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "medacta": {
+   "careers": "https://www.medacta.com/EN/careers-countries",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "meril-life-sciences": {
+   "careers": "https://www.merillife.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "merit-medical": {
+   "careers": "https://www.merit.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "minimed-group": {
+   "careers": "https://www.minimed.com/en-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "molnlycke": {
+   "careers": "https://www.molnlycke.com/corporate/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nakanishi": {
+   "careers": "https://www.nakanishi-inc.jp/recruitment/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nihon-kohden": {
+   "careers": "https://www.nihonkohden.com/en/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "nipro": {
+   "careers": "https://www.nipro.co.jp/employ_entrance/",
+   "students": "https://www.nipro.co.jp/employ/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "olympus": {
+   "careers": "https://www.olympus-global.com/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ottobock": {
+   "careers": "https://corporate.ottobock.com/en/career/working-at-ottobock",
+   "students": "https://corporate.ottobock.com/en/career/for-students",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "paramount-bed": {
+   "careers": "https://www.paramountbed-hd.co.jp/company/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "penumbra": {
+   "careers": "https://www.penumbrainc.com/careers/",
+   "students": null,
+   "jobs": 87,
+   "early": 1,
+   "via": "lever",
+   "cities": {
+    "Alameda": 40,
+    "Roseville": 6,
+    "São Paulo": 1,
+    "Warsaw": 1
+   }
+  },
+  "philips": {
+   "careers": "https://www.careers.philips.com/na/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sanxin-medical": {
+   "careers": "https://www.sanxin-med.com/join",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "science-corporation": {
+   "careers": "https://science.xyz/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sectra": {
+   "careers": "https://career.sectra.com/",
+   "students": "https://career.sectra.com/student-opportunities/",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "siemens-healthineers": {
+   "careers": "https://www.siemens-healthineers.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "smith-nephew": {
+   "careers": "https://www.smith-nephew.com/en-us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "solventum": {
+   "careers": "https://www.solventum.com/en-us/home/our-company/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "sonova": {
+   "careers": "https://www.sonova.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "steris": {
+   "careers": "https://careers.steris.com/us/en",
+   "students": "https://careers.steris.com/us/en/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "stryker": {
+   "careers": "https://careers.stryker.com/",
+   "students": "https://careers.stryker.com/students-and-graduates",
+   "jobs": 1319,
+   "early": null,
+   "via": "workday"
+  },
+  "teleflex": {
+   "careers": "https://teleflex.com/usa/en/careers/",
+   "students": null,
+   "jobs": 146,
+   "early": null,
+   "via": "successfactors"
+  },
+  "thyme-care": {
+   "careers": "https://www.thymecare.com/company/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "transcarent": {
+   "careers": "https://transcarent.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "united-imaging-healthcare": {
+   "careers": "https://www.united-imaging.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "well-lead-medical": {
+   "careers": "https://www.wellead.com/en/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "ws-audiology": {
+   "careers": "https://www.wsa.com/careers/",
+   "students": null,
+   "jobs": 221,
+   "early": null,
+   "via": "unknown"
+  },
+  "xiangyu-medical": {
+   "careers": "https://www.xyyl.com/xyzp.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "zimmer-biomet": {
+   "careers": "https://careers.zimmerbiomet.com/us/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  }
+ }
 }

@@ -1,6 +1,6 @@
 # Industrials, materials and logistics dataset
 
-**602 companies · 2,526 offices · 742 cities · 94 countries** (2 research rounds, 2027-01-01)
+**602 companies · 2,526 offices · 742 cities · 94 countries** (3 research rounds, 2027-01-01)
 
 Machinery and automation, chemicals and materials, metals and mining, construction and building products, logistics,
 airlines and shipping, and conglomerates and electrical groups. `SCHEMA.md` has the inclusion rule. In short, a company
@@ -27,3 +27,7 @@ Four agents. 382 firms: 85 in logistics and transport, 79 in metals and mining, 
 ## Round 2 (2027-01-01, wave 72)
 
 Five agents. 220 more firms: 131 from a round on China (China State Construction, PowerChina, Baosteel, Wanhua Chemical, CIMC, Anhui Conch, Chalco and others), 71 mostly private or mid-size European and American firms (LyondellBasell, Trane Technologies, Kiewit, Salzgitter, Lanxess, Clariant, Bilfinger, Codelco, Stihl, Sonepar) and 18 in transport (Transdev, Austrian Post, DFDS, Posti, SJ, Keolis, An Post). Offices for 105 firms we held, among them Itochu +49, NX Group +48, MinebeaMitsumi +40, Daikin +38, Arkema +25 and Wacker +24. Held: Westports (only a principal place of business), Sunbelt Rentals (its site bars us), Zhongtai Chemical (on the US forced-labour list), Turner Construction, U.S. Steel, CIMIC, Koch and Bechtel, and 16 Chinese firms whose own sites gave no answer, such as MCC, HBIS and Huayou Cobalt. Left out: China Railway Construction and China Communications Construction, which are on a US Treasury list. Chinese firms were checked against that list only, and the forced-labour list was not checked for every firm.
+
+## Round 3 (2027-01-01, wave 73)
+
+Two agents, no new firms: careers links and missing facts. 439 firms now have a careers link taken from their own homepage, and 51 an open-role count (a job board's, or the total the firm's own results page prints). Products, founders, founding years or headcounts for 257 firms. Most firms without a link load their homepage by script.

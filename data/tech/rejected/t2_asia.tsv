@@ -1,0 +1,66 @@
+name	reason
+Fujitsu	IT services and consulting is its main line (Wikipedia; companiesmarketcap Japan list 2026-12-14 shows $40bn); IT services are out of scope
+NEC	IT services is its largest segment (NEC annual report 2025 via Wikipedia); out of scope as IT services
+Nomura Research Institute	consulting and IT solutions firm (Wikipedia); IT services out of scope
+Keyence	factory automation sensors and measuring instruments maker (Wikipedia); not a tech/software firm by this schema
+Panasonic	diversified electrical and industrial manufacturer (Wikipedia); not in scope
+Canon	imaging, printing and office-equipment manufacturer (Wikipedia); not in scope
+Samsung SDS	IT services and logistics (Wikipedia); IT services out of scope
+Quanta Computer	contract manufacturer (ODM) of notebooks and servers (Wikipedia); contract manufacturing out of scope, like Foxconn
+Wiwynn	server ODM and Wistron subsidiary (Wikipedia); contract manufacturing out of scope
+Wistron	contract manufacturer (companiesmarketcap Taiwan list $15bn); out of scope
+Delta Electronics	power electronics and components (Wikipedia); not in scope
+Lite-On Technology	electronic components maker; not in scope
+Foxconn Industrial Internet	electronics contract manufacturer, Foxconn subsidiary; out of scope
+Luxshare Precision	electronics contract manufacturer; out of scope
+BOE Technology	display panel maker; component/semiconductor-type firm, out of scope
+TCL Technology	display panels and materials; out of scope
+Focus Media	advertising media group; media out of scope
+Jio Platforms	digital and telecom services holding of Reliance Jio (telecom carrier); out of scope
+LG Electronics India	listed subsidiary of LG Electronics (held) that recruits under the LG brand; no separate record
+Infosys	IT services (task brief); out of scope
+Tata Consultancy Services	IT services (task brief); out of scope
+HCL Technologies	IT services; out of scope
+Wipro	IT services; out of scope
+Tech Mahindra	IT services; out of scope
+LTIMindtree	IT services; out of scope
+Persistent Systems	IT services; out of scope
+Coforge	IT services; out of scope
+Baycurrent	consulting firm; out of scope
+SoftBank Group	investment holding company; out of scope
+SK Square	investment holding company; out of scope
+Aristocrat Leisure	largest business is casino gaming machines (Wikipedia); not a tech firm by this schema
+Computershare	share registry and financial administration services (Wikipedia); outsourced financial services, out of scope
+PT DCI Indonesia	data centre operator; data centres out of scope
+Flex	electronics contract manufacturer; out of scope
+Oracle Financial Services Software	Oracle subsidiary; 8,754 staff (2024) uncited on Wikipedia; not in $10bn+ India list (companiesmarketcap 2026-12-14)
+Qihoo 360	4,200 staff (uncited, Wikipedia); not in $10bn+ China list (2026-12-14)
+Vipshop	no cited headcount; not in $10bn+ China list (2026-12-14)
+Kingdee	no cited headcount on Wikipedia; not in $10bn+ China list (2026-12-14)
+Yonyou	21,000 staff marked "citation needed" on Wikipedia; not in $10bn+ list
+Meesho	not in $10bn+ India list (2026-12-14); no cited headcount or post-2021 valuation found in fetched pages
+Policybazaar (PB Fintech)	not in $10bn+ India list (2026-12-14); no cited headcount found
+Groww	no Wikipedia infobox found; not in $10bn+ India list (2026-12-14)
+Crypto.com	4,000 staff (2022) below 5,000; no valuation source found
+Traveloka	only valuation found is $3bn from January 2017 (BBC Indonesia), before 2021
+Musinsa	only valuation found is $1.89bn from November 2019 (IT Chosun)
+Woowa Brothers	Delivery Hero subsidiary; only valuation source is CB Insights (barred)
+Dunamu	only valuation source is CB Insights (barred)
+GMO Internet Group	5,454 staff (2018) uncited on Wikipedia; not in $10bn+ Japan list
+Immutable	no valuation source found in fetched pages
+Mynt (GCash)	valuation stated (Wikipedia GCash page; SCMP Nov 2021 $2bn) but HQ city not confirmed in fetched text; not reached
+Akulaku	no en Wikipedia page; akulaku.com gave no HQ text; HQ not confirmed; not reached
+Zhejiang Century Huatong	qualifies on market cap ($12.5bn, companiesmarketcap China list 2026-12-14) but no en Wikipedia page and HQ not confirmed; not reached
+Chehaoduo	$10bn valuation July 2021 (DealStreetAsia) but no en Wikipedia page fetched; HQ not confirmed; not reached
+Hello TransTech	en Wikipedia "Hello Inc." is a different US company (same-name trap); HQ not confirmed; not reached
+Udaan	Wikipedia page had no infobox in our parse; HQ not confirmed; not reached
+Sky Mavis	Wikipedia page 404/429; HQ not confirmed; not reached
+Hundsun Technologies	no en Wikipedia page under tried title; no figure found
+Sangfor	no en Wikipedia page under tried title; no figure found
+Qi An Xin	no en Wikipedia page under tried title; no figure found
+M3	no en Wikipedia page under tried title; no figure found
+WeDoctor	$6.8bn valuation Feb 2021 (Bloomberg, per Wikipedia unicorn list) but Wikipedia page returned 429; HQ not confirmed; not reached
+Infra.Market	$2.5bn Aug 2021 (VCCircle) but no en Wikipedia page; construction-materials marketplace, scope doubtful; not reached
+Eruditus	$3.2bn Aug 2021 (Mint) but no en Wikipedia page; edtech, scope doubtful; not reached
+ZongMu Technology	autonomous-driving firm; AI/automotive, not in this dataset
+HeyTea	tea-drinks retailer; not a tech firm

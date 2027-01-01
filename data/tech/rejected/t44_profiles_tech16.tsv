@@ -1,0 +1,15 @@
+name	reason
+WEX	founders: en.wikipedia.org/wiki/WEX_Inc. (read 2026-12-27) names no founders (origin: A.R. Wright fuel business, Wright Express Corporation created 1983); wexinc.com /about-us/ and /llms.txt 404
+Teradata	employees: teradata.com /about-us/our-story (read 2026-12-27) states no headcount; /about-us/who-we-are and /llms.txt 404; record keeps 5000
+Cato Networks	products: catonetworks.com/sitemap_index.xml (read 2026-12-27) lists /platform/ pages by category slug (xdr, fwaas, swg, ips, dlp, ztna, cato-client); the pages answered HTTP 200 with empty bodies (treated as a refusal); no product names written
+HighRadius	products held for a human: highradius.com/llms.txt (read 2026-12-27) names RadiusOne AR Suite, LiveCube, FreedaGPT and Credit Cloud, but its main lines are category-named (Order to Cash, Accounts Payable, Treasury Risk, Record-to-Report); not written
+Fiserv	founders: en.wikipedia Fiserv article text (read 2026-12-27) has no 'founded by' or co-founder statement
+NICE	founders: en.wikipedia NICE_Ltd. article text (read 2026-12-27) has no 'founded by' or co-founder statement
+Manhattan Associates	founders: en.wikipedia Manhattan_Associates 404 (2026-12-27)
+Duck Creek Technologies	founded/founders: en.wikipedia Duck_Creek_Technologies 404 (2026-12-27)
+M3	founders: en.wikipedia 'M3,_Inc.' 404 (2026-12-27)
+Hundsun Technologies	founded: zh.wikipedia 恒生电子 percent-encoded URL also 404 (2026-12-27)
+Century Huatong	founded: zh.wikipedia 浙江世纪华通集团 404 (2026-12-27)
+Quanta Computer	products: not contacted; Quanta is listed as refusing us (BRIEF wave 37/38)
+Fiserv	founders: a web search (2026-12-27) pointed to a 25th-anniversary release on investors.fiserv.com naming George Dalton as co-founder; the host answered HTTP 403 (refusal), so the release was not read and nothing was written (fiserv.com not contacted again)
+NICE	founders: a web search limited to nice.com (2026-12-27) found only the founding date (IR FAQ: founded 28 Sep 1986 as Neptune Intelligent Computer Engineering Ltd.); no founder names on any nice.com result

@@ -1,0 +1,7 @@
+name	reason
+Toss	careers page toss.im/career job list is script-loaded; its scripts on static.toss.im are barred by that host's robots.txt (ROBOTS_DENY, 2026-12-25), so no count; existing link line kept
+Pine Labs	https://www.pinelabs.com/careers (HTTP 200, 2026-12-25) links only LinkedIn for jobs, no board or count; existing link line kept
+Honor	https://www.honor.com/global/ (HTTP 200, 2026-12-25) links only /global/honor-talents/, a photography/design contest page, not careers; no careers link found
+Lufax	https://ir.lufaxholding.com/ (HTTP 200, 2026-12-25) has no careers or recruiting link
+Quanta Computer	BRIEF lists it as refusing us; not contacted
+Wistron	BRIEF lists it as refusing us; not contacted

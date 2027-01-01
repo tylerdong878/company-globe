@@ -1,0 +1,10 @@
+name	reason
+Flipkart	flipkartcareers.com robots.txt gave no answer (status 0, stay away) and flipkart.turbohire.co robots.txt bars our agents (2026-12-24); no count
+Retool	retool.com/careers (HTTP 200, 2026-12-24) names no job board in its HTML; Ashby posting API for slug retool answered 404; no count
+Loft	loft.com.br homepage (HTTP 200, 2026-12-24) has no careers link; no board found
+Udaan	udaan.com homepage (HTTP 200, 2026-12-24) has no careers link; no board found
+GMO Internet Group	group.gmo/en/ homepage (HTTP 200, 2026-12-24) has no careers link in its HTML; no board found
+Info Edge	careers.infoedge.com (linked from infoedge.in) answered HTTP 403 (2026-12-24): refusal, not retried
+Inventec	inventec.com links only third-party job-site listings (jobs.51job.com company pages, inventec.jobs.cz), not its own board; no count (2026-12-24)
+PayPay Card	Greenhouse board paypaycard linked from paypay-card.co.jp is a separate subsidiary, not PayPay; not counted
+ADP	jobs_by_city not written: 540 of 947 job pages read before the wrap-up (partial); existing line unchanged

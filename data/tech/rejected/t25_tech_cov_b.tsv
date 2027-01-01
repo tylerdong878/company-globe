@@ -1,0 +1,11 @@
+name	reason
+Mercari	Not settled: own corporate page (about.mercari.com/en/about/) returned no readable text; no source read states a qualifying headcount or 2025-26 market cap (likely under the bar, but not confirmed)
+Fiverr	Not settled: no source read states 5,000+ staff or a 2025-26 market cap of USD 10bn+ (likely under the bar, not confirmed)
+Elastic	Not settled: Wikipedia infobox gives 3,403 employees (2025), under 5,000; NYSE-listed, but no source read states a 2025-26 market cap of USD 10bn+
+CyberArk	Not settled: now a Palo Alto Networks subsidiary (Wikipedia infobox); no headcount or 2025-26 market-cap figure read (the Palo Alto deal value was not read)
+Confluent	Not reached: no market-cap or employee source read; IBM's agreement to buy it and whether that deal has closed were not checked
+OpenText	Own site refuses us (opentext.com answered HTTP 444 to robots.txt and pages); Wikipedia gives 21,400 employees (2025), so it would qualify if a source on another first-party host (e.g. its IR site) is read
+Amdocs	Not settled: Wikipedia gives 26,969 employees (2025) but its citation was not traced and may be the 20-F (SEC filing); own site and press boilerplate give no headcount; also borderline IT services for telecom carriers
+monday.com	Not settled: own About page gives '~2,500 employees' (under 5,000); Nasdaq-listed, but no source read states a 2025-26 market cap of USD 10bn+
+Tanium	Not checked: no source read for a valuation since 2021 (web-search budget spent)
+Alan	Out of scope: its own site (alan.com/en, read 2026-12-20) presents it as a health-insurance and care provider for employers; insurers are excluded by SCHEMA_tech.md

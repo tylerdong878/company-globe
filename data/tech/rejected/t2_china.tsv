@@ -1,0 +1,42 @@
+name	reason
+Zhongji Innolight	optical transceiver module maker (components), not one of the six tech categories; market cap $73.1bn (companiesmarketcap, 2026-12-15)
+Eoptolink Technology	optical module maker (components), not in the six categories; $39.3bn (companiesmarketcap, 2026-12-15)
+Suzhou TFC Optical Communication	optical components maker, not in the six categories; $23.4bn (companiesmarketcap, 2026-12-15)
+Foxconn Industrial Internet	electronics contract manufacturer (as Foxconn), not in scope; $109.3bn (companiesmarketcap, 2026-12-15)
+Luxshare Precision	electronics contract manufacturer and component maker, not in scope; $52.9bn (companiesmarketcap, 2026-12-15)
+BOE Technology	display panel maker (components), not in scope
+TCL Technology	display panel and materials maker, not in scope
+Lens Technology	cover-glass component maker, not in scope
+Lingyi iTECH	precision component maker, not in scope
+Victory Giant Technology	printed circuit board maker, not in scope
+Shengyi Technology	copper-clad laminate maker, not in scope
+HENGTONG Optic-Electric	optical fibre and cable maker, not in scope
+Huagong Tech	laser and sensor component maker, not in scope
+Jonhon Optronic Technology	connector maker and defence supplier, not in scope
+China Satellite Communications	satellite operator (telecom carrier), excluded
+Focus Media Information Technology	advertising media group, excluded
+Pop Mart International Group	toy maker and retailer, not a tech company
+SHEIN Global Holdings	in rejected_before.tsv, not re-checked; note companiesmarketcap now lists 0625.HK at $12.0bn (2026-12-15) for a human
+Kingsoft Office Software	no market-cap source: not in the first 600 rows of companiesmarketcap China ranking and slug guesses failed (2026-12-15); 4,558 staff (2023) on en Wikipedia is uncited
+Hithink RoyalFlush	no market-cap source found on companiesmarketcap (2026-12-15); en Wikipedia 404 and zh Wikipedia 429
+Hundsun Technologies	no market-cap source found on companiesmarketcap (2026-12-15); no Wikipedia page fetched (404)
+Sugon	no market-cap source found on companiesmarketcap (2026-12-15); no dated headcount on en Wikipedia
+Kingdee	no market-cap source found on companiesmarketcap (2026-12-15); no dated headcount on en Wikipedia
+Insta360	no market-cap source found on companiesmarketcap (2026-12-15); no dated headcount on en Wikipedia
+Tongcheng Travel	no market-cap source found on companiesmarketcap (2026-12-15); no dated headcount found
+Kunlun Tech	in the AI dataset (known_ai.tsv); market cap $6.4bn (2026-12-15), $7.1bn end-2025
+37 Interactive Entertainment	market cap $4.7bn (2026-12-15), $7.1bn end-2025, $5.9bn end-2023 (companiesmarketcap); no headcount found
+Beijing Roborock Technology	robot vacuum maker (appliances); market cap $6.8bn (2026-12-15), $5.7bn end-2025
+XTransfer	no valuation of $2bn+ in the en Wikipedia infobox; not checked further
+WeLab	no valuation or headcount in the en Wikipedia infobox
+Klook	en Wikipedia page gave no infobox data; not checked further
+Lilith Games	en Wikipedia returned 429; not checked
+Kingsoft Cloud	en Wikipedia 404; not checked
+JD Technology	only figure found is a Hurun Global 500 ranking (TechNode, 2022-12-13), not a funding-round valuation
+Freshippo	grocery retailer, not in scope
+XREAL	TechNode (2024-01-31) reports a $60m round with no $2bn+ valuation
+Huawei Yinwang (car business)	automotive unit of Huawei (held), not in the six categories
+H3C	subsidiary of Unisplendour, covered by that record
+WeDoctor	only figure is an expected IPO valuation near $7bn (Feb 2021, Bloomberg via Wikipedia unicorn list), not a funding round; healthcare
+HeyTea	tea-drink chain, not a tech company
+Xingsheng Youxuan	grocery group-buying retailer; only valuation source is Reuters (barred)

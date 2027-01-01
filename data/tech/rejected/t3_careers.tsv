@@ -1,0 +1,55 @@
+name	reason
+eBay	own site robots.txt (www.ebay.com) bars us; Workday ebay/wd5/apply (289 postings, 5 of 5 name eBay) left out
+Hewlett Packard Enterprise	own site robots.txt (www.hpe.com) bars us; Workday hpe/wd5/Jobsathpe (1,711 postings) left out
+FIS	own site robots.txt (www.fisglobal.com) bars us; Workday fis/wd5/SearchJobs (472 postings) left out
+Netflix	own site robots.txt (www.netflix.com) bars us; Eightfold host explore.jobs.netflix.net also denies the API path
+PayPal	Eightfold paypal.eightfold.ai: robots.txt denies the jobs API (count taken from PayPal's Workday board instead)
+Ericsson	careers pages answer 403; Eightfold API on jobs.ericsson.com denied by robots.txt
+Spotify	Lever board 'spotify' has 0 postings
+Autodesk	Workday autodesk/wd1/Ext lists only 3 postings: not Autodesk's main board; no count
+Lenovo	Avature jobs.lenovo.com shows '999+' (capped display), no exact count
+Apple	jobs.apple.com search page carries no count we could read
+Akamai	Workday guess akamai/wd1/akamaicareers: no such site
+SoFi	Workday guess sofi/wd5/SoFi: no such site
+Nutanix	Workday guess nutanix/wd1/Nutanix: no such site; careers.nutanix.com/en/search-results 404
+Intuit	Workday guess intuit/wd1/Intuit: no such site (count taken from jobs.intuit.com instead)
+Tyler Technologies	Workday guess tylertech/wd5/TylerTech: no such site
+Docusign	Workday guess docusign/wd1/External: no such site (count taken from its Jibe site instead)
+Grab	Workday guess grab/wd3/Careers: no such site
+Dynatrace	Workday guess dynatrace/wd3/dynatrace: no such site
+Paychex	Workday guess paychex/wd5/Paychex: no such site (count taken from its Jibe site instead)
+Chewy	Workday guess chewy/wd5/ChewyExternal: no such site (count taken from its Phenom site instead)
+Dell Technologies	Workday guess dell/wd1/External: no such site (count taken from its Oracle HCM site instead)
+Toast	careers.toasttab.com robots.txt denies /api/jobs
+Take-Two Interactive	careers.take2games.com/api/jobs answered without a totalCount
+Worldline	jobs.worldline.com/search-results carries no totalHits
+Wiz	office candidate Delhi (2 Greenhouse postings 'Delhi, India'): not added, titles not checked for field-sales roles
+Instacart	own site robots.txt bars us; Greenhouse 'instacart' (103 postings) left out
+Pinterest	own site robots.txt bars us; Greenhouse 'pinterest' (138 postings) left out
+Reddit	own site robots.txt bars us; Greenhouse 'reddit' (176 postings) left out
+Figma	own site robots.txt bars us; Greenhouse 'figma' (151 postings) left out
+Airbnb	own site robots.txt bars us; Greenhouse 'airbnb' (176 postings) left out
+SumUp	own site robots.txt bars us; Greenhouse 'sumup' (334 postings) left out
+Vinted	own site robots.txt bars us; Greenhouse guess 'vinted' had no board
+ServiceNow	own site robots.txt bars us; SmartRecruiters guess 'ServiceNow' had no board
+Amazon	own site robots.txt (www.amazon.com) bars us; amazon.jobs search.json answered (hits capped at 10000) but left out
+Ubisoft	SmartRecruiters guess 'Ubisoft2' returned no postings list
+Wix	SmartRecruiters guess 'Wix2' returned nothing; careers.wix.com/positions carries no count
+Dynatrace	SmartRecruiters guess 'Dynatrace1' returned nothing
+Visma	SmartRecruiters guess 'Visma' returned nothing
+Bilt Rewards	Greenhouse guess 'bilt' had no board
+Wise	Greenhouse guess 'transferwise' had no board (count taken from wise.jobs instead)
+Personio	Greenhouse guess 'personio' had no board
+Epic Systems	careers.epic.com/jobs is rendered in the browser ('Showing 0 positions' in the HTML)
+Adyen	careers.adyen.com/vacancies carries no count in its HTML
+Grab	www.grab.careers/en/jobs carries no count; /api/jobs 404
+Nutanix	careers.nutanix.com/en/jobs carries no count
+Tyler Technologies	tylertech.com/careers/job-listings carries no count
+Glovo	careers.glovoapp.com jobs page carries no count
+Sea	www.sea.com/careers/jobs redirects to the homepage
+Booking Holdings	bookingholdings.com/careers/jobs/ 404
+Highspot	careers link goes to seismic.com/careers (parent), no count
+Klarna	klarna.com/careers/api/jobs 404
+DoorDash	office candidates Charlotte NC (4) and Morrow GA (4): DashMart site and shift roles, not offices
+Deliveroo	office candidate Parma (2): territory business-development roles; 'Bruxelles' is Brussels, already in our data
+Addepar	office candidate 'Poland' (6): a country, not a city

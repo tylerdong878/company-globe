@@ -1,0 +1,21 @@
+name	reason
+Ellucian	fails bar as read: ellucian.com/about (2026-12-19) says '~3700+ Employees' (<5,000); 2021 Blackstone/Vista purchase terms undisclosed (prnewswire completion release; Tyton Partners only 'reported to be in excess of $5 billion', PE Hub rumour). Full record held in s/ellucian-held.jsonl in case a human accepts the reported value
+Hotmart	unsettled: hotmart.com/en/about says founded 2011 by João Pedro Resende and Mateus Bicalho, HQ in the Netherlands, offices in 7 countries, '+1900' staff (<5,000); no valuation found; office cities not named
+Talkdesk	unsettled: talkdesk.com/about-us/ says founded 2011, 3,000+ customers; no valuation or headcount on page; 2021 $10bn release not reached
+Topicus	unsettled: topicus.com HQ Toronto (TD Bank Tower), European HQ Deventer, TSXV:TOI, 100,000+ customers in 26 countries; no market cap, headcount or founding year read; a holding of vertical-software businesses
+Raisin	unsettled: raisin.com/en-us/about-us/ says launched 2012, 1m+ customers, 11 countries; no headcount or valuation on page
+Drata	unsettled: drata.com/about answered 403; not retried
+Axonius	unsettled: axonius.com/company answered 429; not retried
+Ankorstore	unsettled: ankorstore.com/about-us 404
+TeamSystem	unsettled: teamsystem.com/en/about-us 404
+Cockroach Labs	unsettled: cockroachlabs.com/company 404 again
+Collibra	unsettled: collibra.com/company 404 again
+Chainguard	unsettled: chainguard.dev/about read (200), no founding, HQ, headcount or valuation phrases found
+Nuvemshop	unsettled: not reached (deadline)
+Picnic	unsettled: not reached (deadline)
+Tongcheng Travel	unsettled: not reached (deadline)
+SolarWinds	unsettled: not retried (deadline)
+McAfee	unsettled: not retried (deadline)
+Medallia	unsettled: not retried (deadline)
+UKG	unsettled: not retried (deadline)
+Fireblocks	unsettled: not retried (deadline)

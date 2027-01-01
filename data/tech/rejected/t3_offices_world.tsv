@@ -1,0 +1,42 @@
+name	reason
+Nintendo	nintendo.co.jp robots.txt disallows the corporate pages for our user agents; not fetched
+Capcom	capcom.co.jp IR pages return 403
+Sega Sammy Holdings	English and Japanese group-company pages load the company list by script; only domestic place names in the text; nothing added
+Nexon	nexon.co.jp English site and IR pages give no office list; company profile URL 404
+Naver	navercorp.com contact page gives only the Seongnam HQ
+Kakao	kakaocorp.com: no office page found (guessed paths 404)
+Ericsson	ericsson.com returns 403; Workday guess 422
+Check Point	careers.checkpoint.com returns 403; Workday guess 422; SmartRecruiters robots disallow
+Delivery Hero	api.smartrecruiters.com robots.txt disallows our agents; deliveryhero.com blocked in an earlier round
+Visma	SmartRecruiters robots disallow; own site script-rendered (earlier round)
+Worldline	SmartRecruiters robots disallow; Workday guess 422
+Nemetschek	contact pages give the Munich HQ only; brand pages are products, not offices; Workday guess 422
+Allegro	about.allegro.eu contact gives only the Poznań registered office
+Futu	futuholdings.com contact page names countries (US, Japan, Singapore, Malaysia, Australia, Canada, New Zealand) but only the Hong Kong address; no cities to add
+Pro Medicus	contact page lists Richmond (Melbourne), San Diego and Berlin, all already held
+N26	Greenhouse board (n26): Berlin 14, Madrid 6, Barcelona 2, Paris 1 postings; nothing new with 2+
+QuintoAndar	Greenhouse board (quintoandar): São Paulo, Mexico City, Buenos Aires already held; Lima 1 posting only
+Trendyol	Lever board (trendyol): Istanbul, Riyadh, Bucharest already held; Ankara and others 1 posting each
+Dream Games	Lever board (dreamgames): Istanbul 21 on-site, London 1; nothing new
+Kavak	Lever board (kavak): 2 hybrid Buenos Aires postings, already held
+CARS24	contact page lists used-car market cities (buy/sell pages), not offices
+Zerodha	contact page gives the Bengaluru HQ only
+Klarna	about page names only Stockholm; Workday guess 422; Greenhouse/Lever/Ashby slugs empty
+LY Corporation	company overview page minimal; office page 403
+Trip.com Group	investors.trip.com returns 403; careers.trip.com script-rendered
+Mercado Libre	careers and IR contact pages give no office list
+OPPO	English about and contact pages name no offices or R&D sites
+vivo	English about page names no offices or R&D sites
+Huawei	corporate-information page names no sites (R&D spending only)
+Transsion	transsion.com returns 500 (stayed away)
+Rappi	about.rappi.com robots.txt unreachable (status 0): stayed away
+Getir	getir.com returns 403
+Nykaa	nykaa.com returns 403
+Kuaishou	ir.kuaishou.com returns 403
+DiDi	ir.didiglobal.com returns 403
+Moon Active	no office page found (careers page and about 404)
+Trade Republic	about/careers pages name no offices
+Dream Sports	no contact page (404); life-at page names no offices
+Flipkart	corporate-information page gives the registered office only
+Tencent Music Entertainment	IR contact page has no office list
+Vinted	careers.vinted.com: a relocation blog post names Vilnius, Amsterdam and Berlin, not as an office list; locations/about pages 404

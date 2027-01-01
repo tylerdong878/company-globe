@@ -1,0 +1,34 @@
+name	reason
+Microsoft	careers pages point to Eightfold at apply.careers.microsoft.com, whose robots.txt bars our agents (jobs.careers.microsoft.com redirects there); no count
+Ericsson	jobs.ericsson.com (linked from ericsson.com/en/careers) robots.txt bars our agents; no count
+Infor	board infor.pinpointhq.com linked from infor.com/about/careers, but its robots.txt bars postings.json; no count
+Check Point	careers.checkpoint.com search page answered HTTP 403; no count
+Lenovo	Avature board jobs.lenovo.com/en_US/careers/SearchJobs loads (HTTP 200) with 10 job links per page and no total in the HTML; no count
+Interactive Brokers	careers page links Dayforce (jobs.dayforcehcm.com), a prior dead end (API 403); not retried
+Nemetschek	careers page links SmartRecruiters (robots bars its API, prior dead end) and brand boards; no count
+WiseTech Global	current-openings page is a SmartRecruiters widget (prior dead end); no count
+Worldline	jobs.worldline.com is SAP SuccessFactors (career2.successfactors.eu); no public count API
+Cegid	jobs.cegid.com uses Digital Recruiters API (api.digitalrecruiters.com) needing a site key; not used (BRIEF bars embedded keys)
+Anker Innovations	careers board is Feishu Hire (anker-in.jobs.feishu.cn), script-rendered; no count
+Coupang	coupang.jobs HTML names no job board (only Wantedly and Maimai profile links); no count
+Dassault Systèmes	3ds.com/careers HTML names no job board; script-rendered; no count
+Flutter Entertainment	flutter.com/careers links brand career sites (FanDuel, PokerStars and others), no group board; no count
+Alibaba Group	careers page links talent.alibaba.com (script-rendered); no count
+Huawei	career.huawei.com script-rendered, no board link; no count
+ByteDance	joinbytedance.com links jobs.bytedance.com (script-rendered); no count
+Meituan	career.meituan.com script-rendered; no count
+Fanatics	Squarespace careers page names no job board; no count
+Evolution AB	careers.evolution.com (WordPress) names no job board in HTML; no count
+Grab	grab.careers HTML names no job board; no count
+Sage Group	sage.com careers page names no job board in HTML; no count
+Konami	konami.com/jobs/en/ is a 2 KB shell page; no count
+Embracer Group	group page links subsidiary studios' sites only; no group board
+Playtech	playtechpeople.com HTML names no job board; no count
+Wix	careers.wix.com is a Wix site; no board API found in HTML; no count
+Comarch	career.comarch.com links country career sites only; no count
+Tencent Music Entertainment	join.tencentmusic.com script-rendered; no count
+Hithink RoyalFlush	job.10jqka.com.cn is a 1 KB shell page; no count
+Eternal	eternal.com/careers names no job board; no count
+Booking Holdings	bookingholdings.com/careers/about links brand sites only; no count
+Ubisoft	ubisoft.com careers page names no job board in HTML (prior: SmartRecruiters); no count
+Mambu	board careers-mambu.icims.com robots.txt answered 504 (stay away); no count

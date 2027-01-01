@@ -1,0 +1,103 @@
+name	reason
+HII	Skipped: HQ is at the Newport News shipyard (naval yard; brief bars pinning it).
+SpaceX	Skipped: HQ city is Starbase, a launch site (brief bars pinning it).
+Irving Shipbuilding	Skipped: Halifax Shipyard builds naval ships (brief bars pinning yards).
+Kawasaki Heavy Industries Aerospace Systems Company	Skipped: Gifu Works builds military aircraft next to JASDF Gifu Air Base (sensitive).
+Honeywell Aerospace	Site JSON-LD holds a template placeholder ("[INSERT: ... street address]"), no address.
+Kraken	Only address on site (JSON-LD) is 1603 Capitol Ave Suite 517B, Cheyenne WY 82001, a registered-agent style suite, not San Francisco.
+Algolia	JSON-LD gives 3790 El Camino Real, Unit #518, Palo Alto CA 94306 (mailbox unit; differs from our San Francisco HQ).
+Vercel	JSON-LD gives 440 N Barranca Ave #4133, Covina CA (mail drop), not the HQ.
+Brex	Platform agreement gives 50 W. Broadway, Ste 333, #15548, Salt Lake City UT (mail drop).
+MoonPay	JSON-LD gives 8 The Green, Dover DE (registered agent) and a London Wenlock Road mail address.
+Stripe	JSON-LD lists Singapore and Seattle offices, not the South San Francisco HQ.
+GoodLeap	Site footer gives 8781 Sierra College Blvd., Roseville, CA 95661; we have San Francisco (HQ city differs, not moved).
+Eutelsat	JSON-LD gives 32 boulevard Gallieni, 92130 Issy-les-Moulineaux; we have Paris (HQ city differs, not moved).
+ArianeGroup	Legal notice gives the registered office at 61 Route de Verneuil, Les Mureaux (a launcher/missile production site); we have Issy-les-Moulineaux; not pinned.
+Arianespace	Legal notice gives Les Mureaux (registered) and 53 rue de Châteaudun, Paris; we have Évry-Courcouronnes (city differs, not moved).
+Rapyd	Contact page gives Parsonage Road, Takeley CM22 6PU, not London.
+Castelion	Terms give 737 Lairport Street, El Segundo CA 90245; we have Torrance (HQ city differs, not moved).
+SandboxAQ	JSON-LD gives 303 South Broadway, Tarrytown NY 10591; we have Palo Alto (HQ city differs, not moved).
+Wing	Privacy notice gives 3400 Hillview Avenue, Palo Alto (legal attention address); we have Mountain View (differs, not moved).
+Uforce	Privacy policy gives 5 New Street Square, London EC4A 3TW, which looks like a law-firm registered office; not used as HQ.
+Amazon Leo	Privacy notice gives Amazon's 410 Terry Avenue North, Seattle (parent corporate address); we have Redmond.
+Olix	Terms give registered office at Arquen House, 4-6 Spicer Street, St Albans AL3 4PQ (accountants' registered office), not London HQ.
+Tensordyne	Privacy policy lists vendor addresses (398 11th St, 120 Hawthorne St), not the firm.
+Circle	Licenses page gives 1 Lincoln Street, Suite 31-113, Boston MA (licensing address); we have New York.
+Fireblocks	Payment terms give 101 Federal Street, Suite 1900, Boston MA; we have New York (differs, not moved).
+Hispasat	Legal notice gives Avenida de Bruselas 35, 28108 Alcobendas; we have Madrid (separate municipality; not moved).
+Edwards Vacuum	JSON-LD on the site gives only a Korean office (Seongnam), not the Burgess Hill HQ.
+Lalamove	No street address on served pages.
+Temenos	Served pages give no street address (only news text matched).
+u-blox	Served pages give no street address (only news text matched).
+RS Technologies	Offices page lists plant postcodes only; HQ street address not extracted.
+Cadence Design Systems	robots.txt disallows our agents.
+Diodes Incorporated	robots.txt disallows our agents.
+MACOM	robots.txt disallows our agents.
+OpenSea	robots.txt disallows our agents.
+Impinj	robots.txt disallows our agents.
+Pixelworks	robots.txt disallows our agents.
+Unconventional AI	robots.txt disallows our agents.
+Project Eleven	robots.txt disallows our agents.
+EM Microelectronic	robots.txt gave no answer; stayed away.
+Lanteris Space Systems	robots.txt gave no answer; stayed away.
+Visa	GLEIF match is only a PO Box (Visa Retirement Plan); site pages gave no street address.
+Bombardier	GLEIF fulltext hits are other entities on rue/boulevard Bombardier; site pages gave no street address.
+Dassault Aviation	GLEIF hits are employee funds c/o Sienna Gestion; site pages gave no street address.
+Monolithic Power Systems	GLEIF HQ address is 79 Great Oaks Blvd., San Jose CA 95119; we have West Palm Beach (HQ city differs, not moved).
+Veeam	GLEIF (Veeam Software Corporation) HQ address is 3000 Carillon Point, Suite 600, Kirkland WA 98033; we have Columbus (differs, not moved).
+Precision Castparts Corp.	GLEIF HQ address is 5885 Meadows Rd, Ste 620, Lake Oswego OR 97035; we have Portland (differs, not moved).
+CoStar Group	GLEIF HQ address is 1331 L Street NW, Washington DC 20005; we have Arlington (differs, not moved).
+TradingView	GLEIF (TradingView, Inc.) HQ address is 470 Olde Worthington Road, Suite 200, Westerville OH; we have New York (differs, not moved).
+Aura Aero	GLEIF HQ address is 135 avenue du Comminges, 31270 Cugnaux; we have Toulouse (differs, not moved).
+Ursa Major	Terms give 19750 County Road 7, Berthoud CO 80513; the campus holds rocket-engine test stands and solid-motor production, so not pinned (sensitive).
+Hellenic Aerospace Industry	JSON-LD gives an Athens office (Mesogeion 2-4); the Tanagra HQ plant adjoins Tanagra Air Base, not pinned.
+The Exploration Company	JSON-LD gives a Turin office, not the Gauting HQ.
+Applied Materials	Site answers 403; GLEIF gives only the Delaware registered agent (1209 Orange St).
+KLA	Site gave no address; GLEIF gives only the Delaware registered agent; IR page address is the transfer agent (Canton MA).
+AppLovin	GLEIF gives only a Wilmington DE agent address; site gave none.
+Arista Networks	GLEIF gives only a Wilmington DE agent address; site gave none.
+Fivetran	GLEIF gives only a Dover DE agent address; site gave none.
+Flutterwave	Site gives a registered office at 2261 Market Street #85079, San Francisco (mail drop); GLEIF gives a Wilmington DE agent.
+HawkEye 360	GLEIF gives c/o The Corporation Trust Company (DE); contact page names Herndon VA without a street.
+Zepz	Companies House "ZEPZ LTD" sits at a Slough residential address: likely a same-name company, not used.
+Blockchain.com	Companies House UK entity is in Stockport, not the London HQ.
+Kraken Technology	Companies House Kraken Technology Group Ltd is in Putney; not confirmed as the Fareham firm.
+S&S Tech	Site shows a plant address (DGM Plant, Daegu) only.
+Coupang	Site names Seattle with no street; GLEIF hit is an unrelated LeFrak entity.
+Blue Origin	Site answered HTTP 429 (not retried).
+IFS	Site answered HTTP 429 (not retried).
+Alice & Bob	Site answered with a bot-check (HTTP 202).
+Sierra Space	Site answered with a bot-check (HTTP 202).
+Fujitsu Research Quantum Laboratory	Site answered HTTP 429 (not retried).
+Glovo	Site answered HTTP 503 on legal pages.
+Mercado Libre	robots.txt bars us or gave no answer (ROBOTS_DENY(200)).
+Canva	robots.txt bars us or gave no answer (ROBOTS_DENY(200)).
+Polska Grupa Zbrojeniowa	robots.txt bars us or gave no answer (ROBOTS_DENY(200)).
+Korean Air Aerospace Division	robots.txt bars us or gave no answer (ROBOTS_DENY(200)).
+Diehl Defence	robots.txt bars us or gave no answer (ROBOTS_DENY_REDIRECT(new.diehl.com)).
+Prosus	robots.txt bars us or gave no answer (ROBOTS_DENY_REDIRECT(deployment-prosus.naspers.com)).
+Hana Micron	robots.txt bars us or gave no answer (ROBOTS_DENY(0)).
+Klarna	robots.txt bars us or gave no answer (ROBOTS_DENY_REDIRECT(cdn.klarna.com)).
+Grob Aircraft	robots.txt bars us or gave no answer (ROBOTS_DENY_REDIRECT(grob-aircraft.comcontact)).
+NeuReality	robots.txt bars us or gave no answer (ROBOTS_DENY_REDIRECT(unconv.ai)).
+SilTerra	robots.txt bars us or gave no answer (ROBOTS_DENY(200)).
+D-Orbit	robots.txt bars us or gave no answer (ROBOTS_DENY(0)).
+Bosch Semiconductors	robots.txt bars us or gave no answer (ROBOTS_DENY_REDIRECT(ws.bosch.com)).
+Havelsan	robots.txt bars us or gave no answer (ROBOTS_DENY(0)).
+PAL Indonesia	robots.txt bars us or gave no answer (ROBOTS_DENY(200)).
+Pixxel	robots.txt bars us or gave no answer (ROBOTS_DENY(200)).
+Plasan	robots.txt bars us or gave no answer (ROBOTS_DENY(200)).
+Romarm	robots.txt bars us or gave no answer (ROBOTS_DENY(503)).
+Mahindra Aerospace	robots.txt bars us or gave no answer (ROBOTS_DENY(522)).
+Saudi Arabian Military Industries	robots.txt bars us or gave no answer (ROBOTS_DENY(0)).
+Hexagon AB	GLEIF gives only a PO Box (Box 3692, Stockholm).
+Elbit Systems	GLEIF gives only a P.O.B. in Haifa; defense firm, not pursued.
+Tower Semiconductor	GLEIF gives only PO Box 619, Migdal Haemek.
+ams OSRAM	GLEIF address is Schloss Premstätten with no street number.
+Aselsan	Defense electronics campus; not pinned or addressed (sensitive).
+Roketsan	Missile maker; not pinned or addressed (sensitive).
+Goa Shipyard	Naval shipyard; skipped (sensitive).
+Heckler & Koch	Arms maker; skipped (sensitive).
+Terma	Defense radar/aerostructure plant at Lystrup; left out to be safe (GLEIF gives Hovmarken 4, 8520 Lystrup).
+Swiggy	GLEIF hit is a subsidiary (Swiggy Instamart), not the parent HQ.
+ST Engineering	GLEIF hits are financing subsidiaries only (ST Engineering Hub, 1 Ang Mo Kio Electronics Park Road); not used.

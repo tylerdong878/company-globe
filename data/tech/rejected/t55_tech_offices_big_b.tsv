@@ -1,0 +1,18 @@
+name	reason
+Paychex	careers.paychex.com robots.txt denies us; own locations page not reached in time
+Evolution AB	locations page (evolution.com/about/locations, 2026-12-31) names studio countries/states only; Riga and Tbilisi already held, Malta given without a city
+Experian	experianplc.com answered a bot-check page (refused)
+Epic Systems	epic.com/contact/ (read 2026-12-31) lists only offices we already hold (other countries given by phone only, no city)
+Delivery Hero	held for a human: careers.deliveryhero.com postings in Buenos Aires, Montevideo and Istanbul are for subsidiary brands (PedidosYa, Yemeksepeti); unclear whether those count as the parent's offices
+Flutter Entertainment	flutter.com/careers/ links only to brand career sites (FanDuel); brand offices are subsidiaries
+Kingdee	kingdee.com/global careers and company-information pages (read 2026-12-31) name overseas offices by country only (Malaysia, Indonesia, Thailand, Vietnam, Qatar); Singapore already held
+KE Holdings	not attempted: investors.ke.com barred; no time
+Meta	not attempted: metacareers.com barred; no time to look for another own-site office list
+LY Corporation	skipped: lycorp.co.jp refused us (BRIEF wave 45)
+Kuaishou	skipped: kuaishou.com refused us (BRIEF wave 54)
+Dahua Technology	skipped: dahuatech.com barred (BRIEF wave 40)
+Amadeus	skipped: amadeus.com refused us (BRIEF wave 55)
+Kingsoft Cloud	skipped: ksyun.com refused us (BRIEF wave 52)
+Flink	skipped: goflink.com refused us (BRIEF wave 42)
+Acer	acer-group.com robots.txt denies us
+OfBusiness	ofbusiness.com/about/contact (read 2026-12-31) shows only the Gurugram head office and Ahmedabad registered office in its HTML, both already held; its manufacturing units are not tech offices

@@ -1,0 +1,17 @@
+name	reason
+Infor	careers page links its Pinpoint board infor.pinpointhq.com, whose robots.txt disallows all agents (2026-12-26); no count
+Microsoft	Eightfold board apply.careers.microsoft.com answered HTTP 429 to the first API call (2026-12-26); refusal, not retried; no count
+Arista Networks	www.arista.com/en/careers answered a Client Challenge bot-check page (2026-12-26); refusal
+Dassault Systèmes	www.3ds.com/careers/jobs loads its list by script from a source not named in the HTML (2026-12-26); no count
+Western Digital	jobs.westerndigital.com has no Eightfold search API (HTTP 404, 2026-12-26); no count
+Moon Active	Ashby board moonactive exists with 0 postings but is not linked from moonactive.com (not verified as its board); no line
+Trip.com Group	its Moka boards (app.mokahr.com campus, hire-r1.mokahr.com experienced) list API returns an encrypted payload (2026-12-26); not decoded (obfuscation); no count
+Xiaomi	hr.xiaomi.com is a script shell whose only script is a tracker; no job API found (2026-12-26)
+Meituan	career.meituan.com scripts name no job-list API (2026-12-26); no count
+Paycom	careers page links its own Paycom ATS (pc00.paycomonline.com); the job list path /v4/ats/web.php/jobs is robots-disallowed, the allowed portal page loads postings by script and the allowed sitemap.php answered 404 (2026-12-26); no count
+Luxshare Precision	www.luxshare-ict.com/careers.html gave no answer (status 0, 2026-12-26); not retried; Hotjob list not read
+Comarch	career.comarch.com/job-offers/ shows 10 offers with script paging; its sitemap lists 494 /job-offers/ URLs without dates (old offers likely included), so no reliable count (2026-12-26)
+Mambu	careers page links its iCIMS board careers-mambu.icims.com, whose robots.txt gave no answer (status 0, 2026-12-26): stay away; no count
+JD.com	zhaopin.jd.com job_count answered 1079 (2026-12-26) but the list was not verified before wrap-up; held for a human
+NetEase	(line written) page crawl for city split not done before wrap-up
+Moon Active	careers list synced from Ashby by a WordPress plugin and loaded by script; not read before wrap-up

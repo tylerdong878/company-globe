@@ -1,0 +1,94 @@
+name	reason
+JD.com	not reached within budget
+Huawei	contact pages list countries only
+SAP	sap.com robots.txt disallows the office-locations page; jobs.sap.com gave no office list
+Ericsson	ericsson.com worldwide/careers pages list countries, not office cities; Workday guess 422
+ZTE	not reached within budget
+Xiaomi	not reached within budget
+OPPO	not reached within budget
+vivo	not reached within budget
+Delivery Hero	deliveryhero.com 403; careers site gave no office list
+LY Corporation	overview page names Tokyo only
+Transsion	not reached within budget
+Dassault Systèmes	contact page gives no office list; Workday guess 422
+Prosus	contact page 404; IR contacts are people, not offices
+Flipkart	careers site gave no office list
+Acer	acer.com robots.txt unreachable
+Zalando	no office list on corporate or jobs pages (only Bucharest named, without context)
+Amadeus	amadeus.com and jobs.amadeus.com pages script-rendered
+Infor	contact page gives HQ address only; Workday guess 422
+Visma	contact page has no office list
+Worldline	contact page gives HQ only; jobs site no list
+Revolut	revolut.com office and contact pages 403
+Naver	not reached within budget
+Nintendo	not reached within budget
+Sega Sammy Holdings	officer page is not an office list; contact host robots-denied
+Nexon	contact page has no list
+Check Point	contact page no list; other page returned a 202 bot challenge
+Swiggy	not reached within budget
+Arista Networks	contact and careers pages script-rendered
+ASUS	not reached within budget
+Dell Technologies	dell.com 403; jobs.dell.com is a script-rendered Oracle site; Workday guess 422
+LG Electronics	global-network page 404
+Meta	company-info page names no offices; careers site script-rendered
+Nemetschek	not reached within budget
+Capcom	not reached within budget
+iFood	not reached within budget
+Canva	not reached within budget
+Rappi	not reached within budget
+Bending Spoons	careers page gave no office list
+ADP	adp.com 403; jobs.adp.com locations pages list regions only
+Akamai	akamai.com 403 (round 1); Workday guess 422
+Allegro	jobs.allegro.eu and allegro.tech give no office list
+Autodesk	autodesk.com 403; Workday Ext site has only 3 postings
+Carvana	not reached within budget
+Circle	careers site script-rendered; Greenhouse slug 404
+Constellation Software	not reached within budget
+East Money	not reached within budget
+Eternal	not reached within budget
+Fortinet	not reached within budget
+Futu	not reached within budget
+Global Payments	globalpayments.com and jobs site 403
+Instacart	careers site gave no office list
+Kakao	not reached within budget
+Klarna	klarna.com careers/about pages name no offices; Lever slug 404
+Kuaishou	not reached within budget
+Meituan	not reached within budget
+Nykaa	not reached within budget
+Paychex	not reached within budget
+PDD Holdings	not reached within budget
+Roper Technologies	not reached within budget
+Sea	careers.sea.com robots.txt unreachable; contact page no list
+ServiceNow	not reached within budget
+Shopify	not reached within budget
+Tencent Music Entertainment	not reached within budget
+Twilio	jobs.twilio.com robots.txt disallows; locations page 404
+Uber	not reached within budget
+1Password	not reached within budget
+Nexthink	contact page 404; careers page no list
+BharatPe	not reached within budget
+Bilt Rewards	not reached within budget
+CARS24	not reached within budget
+Cloud Software Group	locations and careers pages 404
+Cohesity	Greenhouse slug 404; cohesity.com 403 in round 1
+Deel	remote-first; Ashby board empty
+DiDi	not reached within budget
+Dream Games	not reached within budget
+Dream Sports	not reached within budget
+Getir	not reached within budget
+GitHub	not reached within budget
+Glovo	careers/about pages give no office list
+GoodLeap	contact page gives a Roseville address; HQ question left for a human
+Highspot	careers page redirects to seismic.com (possible merger)
+Hopper	Ashby postings all remote; careers page gives no office list
+IFS	ifs.com 429
+Kalshi	boards show New York only (HQ already held)
+Kraken	careers page names no offices; Ashby postings all remote
+LinkedIn	not reached within budget
+Polymarket	Ashby board shows New York only (HQ already held)
+SAS Institute	not reached within budget
+Ualá	not reached within budget
+Vinted	careers pages give no office list
+Wealthsimple	hubs outside Toronto are coworking spaces per its careers page; Ashby postings remote
+Xiaohongshu	not reached within budget
+Zerodha	not reached within budget

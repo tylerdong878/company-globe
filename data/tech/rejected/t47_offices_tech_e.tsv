@@ -1,0 +1,32 @@
+name	reason
+Amadeus	amadeus.com/en/contact (2026-12-29) answered a bot-check page; t.py marked amadeus.com refused (a prior wave had noted a refusal; contacted once by mistake)
+Lufax	2025 Annual Report (ir.lufaxholding.com -> filecache.investorroom.com, read 2026-12-29): no property or office list beyond the Shanghai HQ (held)
+TOTVS	www.totvs.com/unidade/ 'Unidades e Franquias' (2026-12-29) mixes franchise territories and own units without marking which is which (e.g. 'Filial Hub Sur - Resultar Soluciones'); ri.totvs.com historico-e-perfil is dated 2020 and names no cities
+Shein	2025 Sustainability and Social Impact Report is hosted on cdn.sanity.io, which robots.txt denies to us (2026-12-29); sheingroup.com pages give no office list
+Nexon	www.nexon.co.jp/en/about/#location shows only 'Global Headquarters' in HTML; IR quarterly-disclosure page is script-rendered, no PDF links (2026-12-29)
+ASUS	www.asus.com/event/Investor/C/ links quarterly IR decks only; annual_report and shareholder page guesses 404 (2026-12-29)
+Eternal	www.eternal.com/investor-relations/ and /results/ (2026-12-29): no annual-report or BRSR links in the HTML (script-rendered)
+Meituan	meituan.com about-us and investor-relations (2026-12-29): no office list; 2025 CSR report PDF (media-meituan.todayir.com) did not return text through t.pdf_text
+Hopper	hopper.com/careers (2026-12-29): 'Fully remote. Since ditching our offices in 2020'; Ashby board hopper: all postings '- Remote'
+BrowserStack	browserstack.com/careers (2026-12-29) describes home-office/co-working flexibility, no office list; /contact gives no addresses; no Greenhouse board
+Bilt Rewards	bilt.com/careers (2026-12-29): 31 roles, 27 New York (HQ, held); Chicago, Houston, Atlanta, Dallas one posting each
+Razorpay	Greenhouse board razorpaysoftwareprivatelimited (2026-12-29): Bengaluru 21 (HQ, held), Malaysia 2 (no city), Gurugram 1, Mumbai 1; razorpay.com/contact redirects to /support
+Wealthsimple	Ashby board wealthsimple (2026-12-29): 24 'Remote (Canada)', 1 'Remote (US)', 1 Toronto Headquarters (held)
+Grafana Labs	Greenhouse board grafanalabs (2026-12-29): all 92 postings remote
+Netlify	Greenhouse board netlify (2026-12-29): 2 postings, both remote
+Garmin (careers)	careers.garmin.com/api/jobs (2026-12-29) answered a 'Temporarily Unavailable' block-style page; garmin.com added to refused_hosts.txt by hand (annual-report record written from q4cdn)
+Zerodha	zerodha.com/contact answered HTTP 429 (2026-12-29); domain refused
+OYO	www.oyorooms.com gave no answer (2026-12-29); not retried
+PagBank	pagbank.com.br/trabalhe-conosco answered 307 to ?_rnt=dd (looks like a bot-check redirect, 2026-12-29); not followed
+Software AG	www.softwareag.com/en/contact/ (2026-12-29): product navigation only, no office list
+CARS24	careers.cars24.com is robots-denied; www.cars24.com/contact/ (2026-12-29) gives only the Gurugram corporate office (HQ, held)
+Age of Learning	ageoflearning.com/careers (2026-12-29): only the Glendale address (HQ, held); no Greenhouse board
+Dream Sports	www.dreamsports.group/careers (2026-12-29) is a script shell (12 characters of text)
+Mobile Premier League	www.mpl.live/careers 404 (2026-12-29)
+VerSe Innovation	verse.in/careers 404 (2026-12-29)
+ShareChat	sharechat.com/careers (2026-12-29): no office or city names in the text
+BharatPe	bharatpe.com/careers (2026-12-29): employee testimonials with home towns, no office list
+CloudWalk	www.cloudwalk.io/careers 404; homepage 1.9K characters, no office list (2026-12-29)
+Constellation Software	csisoftware.com/about-us redirects to /leadership-team/ (2026-12-29); not followed (operating groups are divisions)
+Envestnet	www.envestnet.com/contact-us 404 (2026-12-29); careers.envestnet.com is barred
+Board slug probes	Ashby shopify, uala, cloudwalk, nuvemshop, bitso, sharechat, mpl, dreamsports, bharatpe, oyo, zepto, physicswallah, cars24, browserstack, razorpay, totvs, creditas, loft (0 jobs), pagbank, toss; Greenhouse shopify, cars24, sharechat, bitso, dreamsports, physicswallah, zepto, browserstack, ageoflearning, biltrewards, hopper, envestnet; Lever uala, bitso, nuvemshop, cloudwalk, zepto, physicswallah, dreamsports, razorpay, hopper, cars24, shopify (2026-12-29): no boards

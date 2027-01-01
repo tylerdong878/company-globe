@@ -1,0 +1,12 @@
+name	reason
+Paycom	www.paycom.com/cms-content/sitemap.xml (read 2026-12-25) lists 219 /careers/ URLs, all landing, culture and blog pages, no job postings; no count
+Fanatics	www.fanaticsinc.com robots.txt (read 2026-12-25) has a ClaudeBot/anthropic-ai block; firm's own site treated as barring us, not used
+Apple	jobs.apple.com/robots.txt redirects to an apple.com 404 and jobs.apple.com/sitemap.xml is 404 (2026-12-25); no global count
+Sea	careers.sea.com robots.txt gave no answer (status 0, 2026-12-25): stay away
+Ubisoft	www.ubisoft.com/sitemap.xml (read 2026-12-25) lists only game sub-sitemaps, none for careers; no count
+Software AG	www.softwareag.com/sitemap_index.xml (read 2026-12-25) lists post, page, contributor, event and resource sitemaps only; no job pages
+Tabby	tabby.ai/sitemap/sitemap.xml (read 2026-12-25) lists pages and merchants sitemaps only; no job pages
+Booking Holdings	www.bookingholdings.com/sitemap.xml (read 2026-12-25) lists no URLs; no count
+PhonePe	www.phonepe.com/sitemap.xml (read 2026-12-25) has only careers landing pages (job-openings is script-loaded); no count
+Rokt	www.rokt.com/sitemap.xml (read 2026-12-25, 3,772 URLs) has no job pages; no count
+LY Corporation	www.lycorp.co.jp robots.txt answered HTTP 403 (2026-12-25): refusal, not contacted again

@@ -1,0 +1,49 @@
+name	reason
+iCapital	icapital.com/about-us (200): only 'Architect' reads as a product name; SIMON appears as an acquired company; Lawrence Calcano shown as Chairman & CEO, not founder; en.wikipedia ICapital_Network 404
+Nuvei	nuvei.com homepage: Simplex, Paya, SafeCharge appear only in news headlines (acquisitions), not as product names; no products set
+Topicus.com	topicus.com/about-us: 'Since it was founded in 1995' appears to describe Constellation Software, not Topicus; founded not set
+ShareChat	sharechat.com/about: timeline years (2014 November, 2015 January...) without readable event text for founding; founded not set
+PointClickCare	pointclickcare.com/company/about-us: Dave Wessinger 'Co-Founder and CEO' (founders already present); no founding year on page; en.wikipedia 404
+Island	island.io/company 404; island.io/about 200 but no founding year; en.wikipedia Island_(company) 404
+DriveWealth	drivewealth.com/about 404; /company 200 with no founder/founded text; en.wikipedia 404
+QuintoAndar	quintoandar.com.br/sobre 404; en.wikipedia 404
+Kavak	kavak.com/mx/quienes-somos 404; en.wikipedia page had no parsable Founded row
+Roper Technologies	ropertech.com/our-businesses 403
+Personio	personio.com 429; en.wikipedia infobox Products 'HR management software' is generic (founders already present)
+IFS	ifs.com/about 429; en.wikipedia IFS_AB infobox has no founders; employees '7,000+ (2024)' is a lower bound, not set
+Kraken Technologies	kraken.tech homepage gives no product names in page text (JS); en.wikipedia infobox: founded 2017 and 2,000 employees, same as ours; no founders
+Verisign	verisign.com/about-us names '.com' and '.net' registry services; top-level domains not used as product names
+Rappi	rappi.com.mx homepage: only 'Turbo' matched; fewer than 2 product names
+Zilch	zilch.com/us: only 'Zilch Rewards' matched; fewer than 2 product names
+Glovo	about.glovoapp.com 200 but no candidate product names in page text
+Trendyol	trendyol.com/s/hakkimizda redirects to a country selector
+Mambu	mambu.com/en 200 but no candidate product names in page text
+Trade Republic	traderepublic.com/en-de/about 200 but no product names in page text (founders already present)
+Back Market	backmarket.com about-us: founders already present; 'Trade-in' generic; no products set
+GoStudent	gostudent.org about-us: founders and founded 2016 already present; no product names
+OBIC	obic.co.jp/english/company: 'OBIC7' present (products already set); no founder named
+Corpay	founders: en.wikipedia lists Ronald F. Clarke as Chairman & CEO, not founder; employees 11,800 in infobox without a date, not set
+iCapital	icapital.com homepage (round 3): 'Marketplace' and 'Architect' only; 'Marketplace' too generic alone, not set
+Zilch	zilch.com/uk: 'Pay monthly', 'Pay over 6 weeks', 'Rewards' are generic plan names; not set
+JD Health	ir.jdhealth.com/en 200 but no product names or founding text in page text; JD.com subsidiary, so no founders
+Ualá	en.wikipedia Ualá infobox: founder Pierpaolo Barbieri (already present), no Founded row; uala.com.ar not reached
+ShareChat	en.wikipedia ShareChat infobox is the app's (release October 2015, developer Mohalla Tech), not the firm's founding year; not set
+OBIC	ja.wikipedia オービック infobox: 設立 1968-04-08 (same as ours), 代表者 野田順弘 named as chairman/CEO not founder; employees figure dated 2021-03-31, older than ours; not set
+Island	en.wikipedia Island_(browser) 404
+Trip.com Group	en.wikipedia Trip.com_Group infobox (2026-12-20) has no Founders row; founded June 1999 same as ours
+Fiserv	en.wikipedia Fiserv infobox has no Founders row; founded 1984 same as ours
+WiseTech Global	en.wikipedia WiseTech_Global: infobox rows not parsed (no Founded/Founders extracted)
+Strava	en.wikipedia Strava: infobox rows not parsed; strava.com robots-disallowed (prior round)
+Software AG	en.wikipedia Software_AG infobox has no Founders row; founded 1969 same as ours
+HP Inc.	en.wikipedia HP_Inc. infobox: formed 2015-11-01 from Hewlett-Packard split, no Founders row
+Motorola Solutions	en.wikipedia Motorola_Solutions infobox: no Founders row (founded 1928 as Motorola)
+Highspot	en.wikipedia Highspot 404
+Checkr	en.wikipedia Checkr 404
+Doctolib	en.wikipedia Doctolib 404
+Faire	en.wikipedia Faire_(company) 404
+Flix	en.wikipedia Flix_(company) 404
+Checkr	checkr.com/company 200 but no founder or founding text
+Mambu	mambu.com/en/about-us 200 but no founder or founding text
+WiseTech Global	wisetechglobal.com/about/ 404
+Highspot	highspot.com/about-us/ 404
+Island	island.io homepage: no founding year

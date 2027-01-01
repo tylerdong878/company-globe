@@ -1,0 +1,19 @@
+name	reason
+Flink	products: www.goflink.com/en/ answered HTTP 403 (2026-12-24); host not contacted again
+Retool	founders: retool.com/about and /careers (read 2026-12-24) name CEO David Hsu and 'Founded in 2017' but no founders; en.wikipedia Retool page has no company infobox rows
+M3	founders: corporate.m3.com/en/corporate/ (read 2026-12-24) gives 'Established September 2000' as So-net M3, Inc. and lists Itaru Tanimura only as Representative Director, not founder; en.wikipedia M3,_Inc. 404
+Advance Intelligence Group	founders: advancegroup.com/about-us (read 2026-12-24) quotes an investor 'Jefferson and his team since Advance Intelligence Group was founded in 2016' but names no founders; en.wikipedia 404
+StoneCo	founders: stoneco.com.br/en/about-us history and investors.stone.co/about-us/about (read 2026-12-24) say 'Stone was born' in 2012 but name no founders
+Groww	founders: groww.in/about-us and /press (read 2026-12-24) name no founders
+Fireblocks	founded: fireblocks.com/about (read 2026-12-24) names co-founders Shaulov, Berengoltz, Ofrat (already set) but states no founding year; /news 404
+Razorpay	founded: razorpay.com/newsroom/press/ and the 'Razorpay Partners With OpenAI' release (read 2026-12-24) carry no boilerplate founding year
+Pennylane	founded: pennylane.com/fr home states no year; /fr/a-propos 404 (2026-12-24)
+Luxshare Precision	products: luxshare-ict.com/en/ renders 8 characters (JS) (2026-12-24)
+PagBank	founders: en.wikipedia PagSeguro infobox (read 2026-12-24) has Founded 2006 and no founder row
+Sega Sammy Holdings	founders: en.wikipedia Sega_Sammy_Holdings infobox (read 2026-12-24) has Founded 2004-10-01 (holding company formation) and no founder row
+Ellucian	founders: en.wikipedia Ellucian 404 (2026-12-24); formed 2012 by merger, probably none
+Procore	products: procore.com home and /pay (read 2026-12-24) use generic menu names (Construction Project Management Software, Construction Payment Software); no named main products found
+Pendo	founded: pendo.io/news/ (read 2026-12-24) has no boilerplate founding year
+Island	founded: island.io/press (read 2026-12-24) has no founding year
+Hundsun Technologies	hundsun.com/en renders 4 characters (JS) (2026-12-24)
+Faire	founded: www.faire.com/news/2021/06/10/... and /en-au/about (found via one web search, read 2026-12-24) render no article text in HTML (client-side); year not confirmed from a readable page, not written

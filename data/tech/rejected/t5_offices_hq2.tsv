@@ -1,0 +1,21 @@
+name	reason
+LY Corporation	Own 'Business Development Outside of Japan' page (lycorp.co.jp/en/company/global/, read 2026-12-17) names Taiwan and Thailand but no cities; /en/company/office/ answered 403; overview page gives only the Tokyo HQ. No office added.
+Casio	world.casio.com/corporate/ and /corporate/profile/ (read 2026-12-17) name only the Tokyo HQ; /corporate/about-casio/profile/ and /network/ 404. No location page found.
+Sega Sammy Holdings	segasammy.co.jp/en/profile/ and /en/profile/access/ (read 2026-12-17) give only the Tokyo (Osaki) HQ; the linked company-profile PDF is 16 MB and came back unreadable through t.get (text-decoded body). Not retried.
+Nexon	company.nexon.co.jp redirects to nexon.co.jp/en/; /en/company/ 404; sitemap and contact pages name no offices.
+Capcom	capcom.co.jp/ir/english/company/ pages answered 403. Not retried.
+Naver	navercorp.com/en/naver/company 404; /en/main loads content by script (no office list in HTML).
+Kakao	kakaocorp.com/page/kakao/office 404; /page/ loads content by script.
+Acer	acer-group.com robots.txt bars us (ROBOTS_DENY).
+CompuGroup Medical	cgm.com robots.txt bars /corp_en/company.html (ROBOTS_DENY).
+Hexagon AB	hexagon.com/company/contact-us answered 403.
+Delivery Hero	deliveryhero.com/locations/ answered 403.
+Revolut	revolut.com/about answered 403.
+Amadeus	amadeus.com/en/about/locations returns an 83-character shell (content by script).
+Experian	experianplc.com/about-us/our-locations returns an 83-character shell (content by script).
+Advantech	advantech.com/en-us/contact (read 2026-12-17) loads its worldwide office list by script; no cities in HTML.
+ASUS	asus.com about page names no offices; only an RMA (repair) location page, which is not offices.
+Edenred	edenred.com/en/group/our-international-presence (read 2026-12-17) lists countries, not office cities.
+Worldline	worldline.com contact page (read 2026-12-17) names Paris and a few countries only; no office list.
+Sage Group	sage.com/en-gb/company/our-locations/ 404; contact and sage-network pages give no office list.
+Ericsson	Boise office left out at merge: it is the HQ of its Cradlepoint subsidiary (wave 11)

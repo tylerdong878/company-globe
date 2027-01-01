@@ -1,0 +1,9 @@
+# hqaddr_tech, wave 22 (deadline moved to 11:35 UTC)
+
+- Method: work/scan.py fetched 2-6 own-site pages per firm (contact, IR, privacy, legal) through tools/t.py (robots obeyed), grepped for the expected street or a "<number> ... <HQ city>, <state> <ZIP>" pattern and JSON-LD streetAddress. Only the 62 US targets were scanned (US Census geocoder available); non-US targets were not reached.
+- Geocoding: US Census onelineaddress, Public_AR_Current, suite/floor stripped from the query. 12 street-and-number matches within 30 km -> precision "address"; Island (3200 Olympus Blvd, Dallas TX 75019) had no Census match -> kept the city pin, address recorded.
+- Reliable sources: Q4 IR sites (Supermicro, Global Payments, SentinelOne), legal/privacy pages (EA, Roblox, DraftKings, GitHub, Oura, Island, Harness, Webflow, Paxos), homepage JSON-LD (Talkdesk).
+- Human check: Island's ZIP 75019 is Coppell, a Dallas suburb. Paxos's "Suite #3952" at 450 Lexington Ave may be a mailbox. Oura's US address comes from its privacy policy (Ouraring Inc.); the parent Oura Health Oy is in Oulu, Finland, so check whether our HQ should be San Francisco or Oulu.
+- Different HQ city on the firm's own page (not moved): Zscaler's contact-page JSON-LD gives 4401 Great America Parkway, Santa Clara, CA 95054, but our HQ is San Jose.
+- Mailbox or registered-agent addresses left out: Kraken (Cheyenne WY), Algolia (Palo Alto unit #518), Vercel (Covina #4133), Brex and Flutterwave (2261 Market St virtual suites).
+- Many large-firm pages returned no address to curl, probably because they are rendered by JavaScript or sit behind bot protection: Cisco, HP, Arista, Garmin, Meta, Adobe, Visa, MongoDB, Fortinet, ADP, Akamai, NetApp and others (see rejected.tsv). Not reached: every non-US target (CN, DE, SE, NL, GB, FR, ES, CH, CA, HK, IN and others), which is about 88 firms.

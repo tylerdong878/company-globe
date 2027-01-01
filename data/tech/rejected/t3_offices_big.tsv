@@ -1,0 +1,16 @@
+name	reason
+Amazon: North Reading, Culver City, Houston, Mexico City, Melbourne, Toronto, Vancouver and others	amazon.jobs city facet has 100+ postings here, but the 25-site cap was reached with higher-count cities
+Amazon: Boardman, Wink, Coyanosa, Hermiston, Floydada, Umatilla, Jeffersonville, New Albany, Sterling, Manassas	amazon.jobs facet cities that look like data-centre, energy or fulfilment sites; schema excludes those
+Cisco: Richardson, Washington DC, Feltham, Lysaker, Denver dup, Hyderabad, Bratislava, Hsinchu	Workday facet shows 17-22 postings each; left out at the 25-site cap
+HP Inc.: Barueri, Gurugram, Mumbai, Mexico City, Tokyo dup, Shanghai dup, Stockholm-Solna dup	Workday facet; cap reached (Barueri is in the São Paulo metro, which we already have)
+Hewlett Packard Enterprise: Heredia, Kuala Lumpur, Houston, Frisco, Milpitas, Prague, Galway, Hyderabad, Schwalbach	Workday facet shows 9-24 postings each; left out at the 25-site cap
+Samsung Electronics: Ho Chi Minh City, Yangon, Bucharest, Düsseldorf, London, Chertsey, Berkeley Heights, San Jose	Workday facet 3-4 postings each; cap reached
+Sony Group: Kowloon Bay, Carson, Zhongshan, Cologne, Paramus, Berlin	only one posting each on the Sony Global Workday board
+Logitech: London, Mexico City, Taipei, Stockholm, Warsaw, Xian	2-3 postings each, mostly sales; 15-site cap (7,300 staff)
+Oracle: Abilene, Ashburn, Port Washington, Saline, Red Oak, Manassas, Anthony, Harwood, West Jordan	postings cluster at what look like data-centre construction or operations sites; not added (a human may confirm)
+Oracle: Phoenix, San Antonio, Arlington VA, Riyadh, Bangkok, Dubai, Jakarta, São Paulo, San José CR	2-7 postings each; unclear whether office or field/data-centre roles, or cap reached
+Nubank	Greenhouse board nubank returned 0 jobs on 2026-12-15
+Intuit: Albany, Annapolis, Augusta, Montpelier, Olympia, Richmond, Sacramento, Springfield, Trenton, Honolulu, Columbus, Boston, Denver, Chicago, Washington DC	jobs.intuit.com shows 7-11 postings each, apparently one multi-location posting repeated across state capitals; not offices
+Nokia	Workday guess nokia/Nokia returned HTTP 422
+Rakuten Group	Workday rakuten/RakutenAmericas has only 10 postings; too few to name new offices
+LG Electronics	lg.com global network page returned 404

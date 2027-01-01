@@ -1,0 +1,5 @@
+name	reason
+Pegasystems	own listing page https://www.pega.com/about/careers/job-listings (read 2026-12-27) shows 30 postings (16 intern) with a 'Load More' button to ?page=1, which pega.com's robots.txt disallows for us: partial, not counted
+Teradata	careers.teradata.com/jobs (linked from teradata.com/about-us/careers) is a gr8people site that renders its list by script ('Results (0)' in HTML); no public API found: not counted
+Mimecast	https://www.mimecast.com/careers/ and /company/careers/ answered 404 and the homepage HTML has no careers or jobs link (read 2026-12-27): no board found
+Advance Intelligence Group	careers page https://advancegroup.com/career (HTTP 200, read 2026-12-27) sends open roles only to LinkedIn (blocking us) and a Chinese mirror site; no public board: no count

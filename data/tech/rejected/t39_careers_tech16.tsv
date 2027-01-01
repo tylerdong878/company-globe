@@ -1,0 +1,10 @@
+name	reason
+Interactive Brokers	careers page links Dayforce (jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL); the page carries no jobs and the board's own search API (POST /api/geo/ibgllc/jobposting/search) answered 403 on 2026-12-26: refusal, no count; www.interactivebrokers.com/sitemap.xml lists only the careers splash page
+Western Digital	jobs.westerndigital.com robots.txt answers 404 (2026-12-26): it names no sitemap, so no job sitemap to read (TASK: only robots-named sitemaps); SmartRecruiters API barred (prior waves)
+Alibaba Group	talent.alibaba.com robots.txt answers 404 (2026-12-26) and names no sitemap; no other count source (prior waves)
+ByteDance	joinbytedance.com robots.txt answers 404 (2026-12-26) and names no sitemap; no other count source (prior waves)
+Konami	www.konami.com/jobs/en/ is a hub for Japan and US boards; the Japan board's data feed /jobs/ja/jd/js/jsonFileCall.php?jobType=jd (read 2026-12-26) holds 4 entries dated 2018 for Japanese group companies only: a stale partial national board, no count
+Flutter Entertainment	flutter.com/careers/ (read 2026-12-26) links only FanDuel's US board (www.fanduel.careers): a division's board, partial, no group count
+Amadeus	jobs.amadeus.com robots.txt answered an Incapsula bot-check page (2026-12-26): refusal, not contacted further
+Traveloka	Moka board hire-r1.mokahr.com/social-recruitment/traveloka/100008526 redirects in a loop to its /m/ version without cookies (2026-12-26); no count
+Lenovo	Avature board jobs.lenovo.com/en_US/careers/SearchJobs shows '1-10 of 999+ jobs' (a floor, read 2026-12-26); paging to the last page was stopped at offset 140 by the wrap-up call, so no total

@@ -1,0 +1,24 @@
+name	reason
+Palo Alto Networks	own locations page (paloaltonetworks.com/about-us/locations, 2026-12-17) names only Santa Clara, Singapore, Amsterdam, Israel/Tel Aviv, all held; Workday guesses 422/404
+SailPoint	Workday sailpoint/SailPoint (110 postings): no city we lack with 2+ on-site postings (Paris, Seoul, Singapore, Sydney, Tokyo 1 each)
+Coinbase	Greenhouse coinbase (225): mostly remote; on-site cities NY, SF, Manila, London already held
+Monzo	Greenhouse monzo (64): London, Cardiff, Dublin, Barcelona held; Madrid 1 posting
+Epic Games	Greenhouse epicgames (103): Cary, Montreal, Vancouver, London, Porto Alegre held; Bellevue and NYC 1 each
+Grafana Labs	Greenhouse grafanalabs (119): all postings remote
+Wealthsimple	Ashby wealthsimple (20): all remote
+Kraken	Ashby kraken.com (45): country-level remote postings only
+Flink	Ashby 'flink' postings are all Zurich, likely a different firm (same-name trap); not used
+Mercado Libre	mercadolibre.eightfold.ai robots.txt bars our agents; Workday guess 422
+Dahua Technology	dahuatech.com contact page loads office list by script (empty in HTML)
+Huawei	huawei.com/en/contact-us has no office list
+Booking Holdings	bookingholdings.com factsheet has no office list; Workday guesses 422
+Paychex	paychex.com/locations is a branch finder; not parsed in time; Workday guesses 422
+Fanatics	Workday guess 422
+Infor	Workday guesses 429/422
+Bentley Systems	Workday guesses 422
+Nuvei	Workday guess 422
+Grab	Workday guess 401
+Zalando	Workday guess 404; corporate.zalando.com our-locations URL 404
+Flutter Entertainment	flutter.com our-locations URL 404
+Entain	entaingroup.com our-locations URL 404
+SAP	jobs.sap.com RSS feed URL 404

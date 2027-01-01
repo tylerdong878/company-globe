@@ -1,0 +1,17 @@
+name	reason
+Nintendo	www.nintendo.co.jp robots.txt bars us from /corporate/en/ pages (ROBOTS_DENY, checked 2026-12-15); not used
+Verisign	Greenhouse board (verisign) has 16 postings: Reston HQ 13, New Castle DE 1, rest country-level; no second site with 2+ postings; locations page redirects to the home page
+Grafana Labs	Greenhouse board (grafanalabs, 119 postings) lists only remote country-level roles; no offices
+Wealthsimple	Ashby board lists only Remote (Canada/US) roles (wave 9c probe); no new evidence
+Zebra Technologies	Workday tenant guess zebra/Zebra_Careers 422; locations URL guessed 404 (list loads by script per wave 9b)
+Garmin	Workday guesses 422; careers.garmin.com lists job cities without counts (see NOTES); locations page loads by script
+Corpay	Workday guesses (corpay, fleetcor) 422; /locations and /about-us/locations 404
+Unity Technologies	Greenhouse slugs unity, unitytechnologies 404; Workday guesses 422; careers and company pages give no office list ('more than 45 locations')
+Paycom	Greenhouse 404; /about/ names only the Oklahoma City HQ; locations URL guesses 404
+Highspot	Greenhouse, Ashby slugs 404; /company/ and /about-us/ 404
+Arista Networks	contact-us page loads by script (226 chars); Workday tenant 422 in wave 9
+Autodesk	www.autodesk.com global-offices page 403
+ADP	adp.com global-locations page 403; Workday 422 in wave 9
+Paychex	/corporate/locations 404; Workday 422 in wave 9
+Infor	/about/offices 404; Workday 422 in wave 9
+LY Corporation	English company overview page has no office list (853 chars of text)

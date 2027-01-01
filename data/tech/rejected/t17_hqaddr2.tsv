@@ -1,0 +1,24 @@
+name	reason
+SAP	robots.txt at www.sap.com disallows our agents for /about/legal/impressum.html
+Delivery Hero	imprint page https://www.deliveryhero.com/imprint/ returned 403
+Contentful	imprint page returned 429 (rate limited)
+Personio	legal-notice page returned 429 (rate limited)
+Flix	https://www.flix.com/imprint returned 404
+Rapyd	contact page https://www.rapyd.net/contact/ gives a UK address in a business centre at Takeley CM22 6PU (Essex), not London; left out
+Wise	gb homepage and contact page gave no address
+Temenos	contact, cookie and privacy pages gave no Geneva 12xx address
+Amadeus	amadeus.com/en and corporate.amadeus.com/en gave no Madrid 28xxx address
+Glovo	homepage gave no address; /legal-notice 404
+Doctolib	homepage gave no address; guessed legal URL 404
+Ubisoft	homepage gave no address; guessed legal URL 404
+Zepz	homepage gave no UK address
+Blockchain.com	homepage and /legal/terms gave no UK postcode
+Veepee	homepage gave no address
+IFS	imprint page returned 429
+CompuGroup Medical	robots.txt disallows the imprint page
+Adyen	contact page https://www.adyen.com/contact gives only a PO Box (PO Box 10095, 1001 EB Amsterdam)
+Booking.com	about page gave no Amsterdam street address
+Miro	legal/terms page gave no Amsterdam address
+Zepz	guessed privacy and contact URLs 404
+Flink	imprint pages returned 403
+Clio	contact, about and privacy pages returned 403

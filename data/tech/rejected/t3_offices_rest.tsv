@@ -1,0 +1,29 @@
+name	reason
+Flink	Ashby board 'flink' (13 postings, all Zurich, 'Deployment Engineer') looks like another company of the same name; not the Berlin grocery firm. Not used.
+CompuGroup Medical	robots.txt on www.cgm.com disallows the locations page (/corp_en/company/locations.html) for our agents; left out.
+Hexagon AB	hexagon.com/company/contact-us answered 403; Workday guess hexagon.wd3 Hexagon_Careers answered 422.
+Sage Group	sage.com/en-gb/company/contact-us/ answered 404; no board found.
+Playtech	playtech.com/contact-us/ answered 404; Greenhouse/Lever/Ashby slug 'playtech' empty.
+Evolution AB	evolution.com/about-us answered 404; slug 'evolution' empty on Greenhouse/Lever/Ashby.
+Experian	experianplc.com/about-us/our-locations/ returned an empty (script-loaded) page; Workday guess experian.wd5 answered 422.
+Amadeus	amadeus.com/en/contact returned an empty (script-loaded) page.
+Software AG	softwareag.com contact page answered 404.
+IFS	ifs.com/contact-us answered 429; not retried.
+Cegid	cegid.com/en/contact/ redirected to the French homepage; no office list.
+Flutter Entertainment	Workday guess flutterbe.wd3 FlutterUKI answered 404.
+Akamai	Workday guess akamai.wd1 akamaicareers answered 422 (and wave 9b found akamai.com answering 403).
+Autodesk	Workday autodesk.wd1 'Ext' answered with only 3 postings; not a usable source.
+Wealthsimple	careers page describes flexible/remote work; Ashby board (22) is all 'Remote (Canada)'.
+Affirm	Greenhouse board: 6 San Francisco and 4 New York postings, both already on file; the rest remote.
+Twilio	Greenhouse board: all postings remote.
+Instacart	Greenhouse board: all postings remote.
+Checkr	Greenhouse board: San Francisco and Denver already on file; Nashville 2 and multi-city postings not enough to call an office.
+Druva	Greenhouse board: Santa Clara and Pune, both already on file.
+Mercury	Greenhouse board: San Francisco, New York, Portland or remote in one combined location field; no single-city evidence.
+Kalshi	Greenhouse and Ashby boards: New York only (HQ).
+Polymarket	Ashby board: New York only (HQ).
+Zilch	Ashby board: 'Zilch UK' (London, HQ) and remote Lithuania only.
+Hopper	Ashby board: all remote.
+Kraken	Ashby board 'kraken.com': all remote.
+Carvana	Greenhouse board: posting cities are inspection, reconditioning and vending sites, not offices.
+Animoca Brands	Lever board: Hong Kong only (HQ).

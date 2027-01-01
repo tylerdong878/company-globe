@@ -1,0 +1,22 @@
+name	reason
+Check Point	products: checkpoint.com /quantum/, /cloudguard/, /harmony/, /infinity/ (read 2026-12-22) now title them generically: 'Network Security Services (Formerly Quantum)', 'Check Point Cloud Security (formerly CloudGuard)', 'workspace security platform (formerly Harmony)', 'Cyber Security Platform (Formerly Infinity)'; old names retired, not written
+Delivery Hero	products: deliveryhero.com homepage now answers a bot check ('Just a moment...', 403, 2026-12-22) and sitemap 403; not retried
+Veepee	products: veepee.com redirects to veepee.fr home (702 chars); image alts are third-party sale brands (Nike, Michael Kors), not Veepee products (2026-12-22)
+Trendyol	products: trendyolgroup.com/en redirects to trendyol.com country selector (58 chars) (2026-12-22)
+Doctolib	products: about.doctolib.com page-sitemap lists only corporate pages (newsroom, security, sustainability), no product pages (2026-12-22)
+Pleo	products: pleo.io sitemaps list only two /solutions/ pages, both by industry (for-healthcare, for-professional-services) (2026-12-22)
+JFrog	founders: investors.jfrog.com overview (2026-12-22) says 'Founded in 2008' but names no founders; /governance/management/ redirects to the overview; en.wikipedia JFrog 404
+DATEV	founders: datev.de Über DATEV (2026-12-22): 'Im Jahr 1966 von Steuerberatern gegründet' (no names); de.wikipedia DATEV gave no parsable infobox or text to our fetcher
+Manhattan Associates	founders: en.wikipedia Manhattan_Associates 404 (2026-12-22)
+Kavak	founded: en.wikipedia/wiki/Kavak is a disambiguation page (places), not the company (2026-12-22)
+Guazi	founders: en.wikipedia Guazi.com infobox (2026-12-22) has no Founder row (Founded September 2015, Parent Chehaoduo Group only)
+SentinelOne	products: investors.sentinelone.com overview (2026-12-22) names only 'Singularity Platform'; one name, not written; sentinelone.com 429 in earlier waves, not retried
+Kraken Technologies	founders: kraken.tech/about lists 'James Eddison, Chief Technology Officer & Co-Founder' but the page does not say of which firm (he co-founded Octopus Energy, our parent); Kraken was 'founded in 2016 as part of Octopus Energy'; not written
+Nuvei	products: docs.nuvei.com (2026-12-22) lists integration methods (Payment Page, Web SDK, Simply Connect, Server-to-Server); only 'Simply Connect' is a name; not written
+Mambu	products: docs.mambu.com (2026-12-22) menu: 'Mambu Payments', 'Mambu MPG', API names; too few clear product names; not written
+Cato Networks	products: support.catonetworks.com (2026-12-22) renders 163 chars (Cato Management Application link only)
+Personio	products: support.personio.de help centre (2026-12-22) names no products (1.2k chars)
+IFS	products: docs.ifs.com answered a browser-verification page (2026-12-22); not retried
+Hexagon AB	products: investors.hexagon.com/en/reports 404 (2026-12-22)
+DATEV	founders: de.wikipedia DATEV fetched again (2026-12-22): no infobox or paragraph text our parser could read; not pursued
+Amadeus	products: corporate.amadeus.com/en renders 80 chars behind an Imperva script (2026-12-22); not retried

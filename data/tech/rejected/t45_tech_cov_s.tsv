@@ -1,0 +1,10 @@
+name	reason
+Discord	Not settled: en.wikipedia.org/wiki/Discord (read 2026-12-27) gives 'Employees 501 (2025)' (below bar 3) and puts the September 2021 $15bn valuation on Bloomberg ('Chat App Discord Is Worth $15 Billion After New Funding', 15 Sep 2021), which is robots-barred for us; discord.com/company (read 2026-12-27) names founders Jason Citron and Stanislav Vishnevskiy but states no valuation. Wikipedia also says Discord filed confidentially for an IPO in January 2026 (Bloomberg). No allowed valuation source found
+Yanolja	Not settled: Korea Times (https://www.koreatimes.co.kr/amp/learningenglish/business/20210715/yanolja-receives-175-billion-investment-from-softbanks-vision-fund-1, read 2026-12-27) on the July 2021 $1.7bn SoftBank Vision Fund 2 investment says only that 'its valuation may top 10 trillion won, according to industry sources' (hedged, not a stated valuation); KED Global's article ked202107150012 answered 404 on its mobile URL. One web search used
+Tuya	Not settled: no en Wikipedia page (/wiki/Tuya_Smart 404); its HKEXnews annual report is a PDF and tools/t.py's get() returns text only, so the looser headcount pattern could not be run without a separate fetcher (not allowed this wave)
+Hi Sun Technology	Not settled: no en Wikipedia page (/wiki/Hi_Sun_Technology 404); same PDF limit as Tuya
+Kakao Mobility	Not reached this wave (no allowed valuation source; web searches used on Yanolja and Karrot)
+Sky Mavis	Not reached this wave (own blog states no valuation, per wave 45; no web search left)
+Akulaku	Not reached this wave (no allowed valuation source; no web search left)
+Duolingo	Not reached this wave beyond wave 50's year-end market cap call; investors.duolingo.com answered 403 to robots.txt, so nothing was sent there
+Doximity	Not reached this wave beyond wave 50's year-end market cap call

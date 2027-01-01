@@ -1,0 +1,30 @@
+name	reason
+Zebra Technologies / Kenosha	zebra.com/locations JSON-LD lists no Kenosha address
+Zebra Technologies / Chicago	zebra.com/locations JSON-LD lists no Chicago address
+Qualcomm / San Diego	qualcomm.com/company/contact gave no street line
+Intel (all)	guessed usa-locations URL returned a near-empty page
+Oracle (all)	oracle.com/corporate/contact/global.html gave no US street lines for target cities
+Salesforce (all target cities)	salesforce.com/company/office-locations/ text names none of the target cities (JS-rendered list)
+HII (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+Nvidia (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+L3Harris Technologies (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+Applied Materials (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+Nvidia (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+Texas Instruments (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+Honeywell Aerospace (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+Textron (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+Visa (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+NXP Semiconductors (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+Broadcom (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+AMD (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+SS&C Technologies (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+Analog Devices (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+Howmet Aerospace (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+Fincantieri (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+Flutter Entertainment (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+onsemi (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+Motorola Solutions (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+SpaceX (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+Embraer (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+Palo Alto Networks (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)
+Booking Holdings (all target cities)	homepage, /about and /careers read; no street line naming a target city (wave 29)

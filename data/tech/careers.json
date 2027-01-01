@@ -1,0 +1,5263 @@
+{
+ "checked": "2026-12-27",
+ "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday).",
+ "firms": {
+  "1password": {
+   "careers": "https://1password.com/careers",
+   "students": null,
+   "jobs": 61,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Remote": 36,
+    "Canada": 36,
+    "Tel Aviv": 6,
+    "Sydney": 5,
+    "Austin": 4,
+    "United States": 3,
+    "United Kingdom": 3,
+    "New York": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "acronis": {
+   "careers": "https://www.acronis.com/en/careers/",
+   "students": null,
+   "jobs": 44,
+   "early": 1,
+   "via": "workday"
+  },
+  "activecampaign": {
+   "careers": "https://www.activecampaign.com/careers",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Krakow": 4,
+    "São Paulo": 2,
+    "Heredia": 2,
+    "United States": 1,
+    "Australia": 1,
+    "Ireland": 1,
+    "Mexico": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "addepar": {
+   "careers": "https://addepar.com/careers",
+   "students": null,
+   "jobs": 108,
+   "early": 10,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 32,
+    "Pune": 22,
+    "Edinburgh": 17,
+    "Remote": 14,
+    "Salt Lake City": 6,
+    "Poland": 6,
+    "London": 5,
+    "Singapore": 4
+   },
+   "checked": "2026-12-15"
+  },
+  "adevinta": {
+   "careers": "https://adevinta.com/careers/",
+   "students": null,
+   "jobs": 5,
+   "early": 1,
+   "via": "own_site",
+   "cities": {
+    "Spain": 5
+   },
+   "checked": "2026-12-20"
+  },
+  "adobe": {
+   "careers": "https://adobe.wd5.myworkdayjobs.com/external_experienced",
+   "students": null,
+   "jobs": 287,
+   "early": 40,
+   "via": "workday",
+   "cities": {
+    "San Jose": 123,
+    "San Francisco": 55,
+    "Bengaluru": 31,
+    "New York": 31,
+    "Noida": 26,
+    "Seattle": 25,
+    "Lehi": 20,
+    "Austin": 18
+   },
+   "checked": "2026-12-15"
+  },
+  "adp": {
+   "careers": "https://jobs.adp.com",
+   "students": null,
+   "jobs": 908,
+   "early": 10,
+   "via": "unknown",
+   "cities": {
+    "Alpharetta": 56,
+    "Tempe": 49,
+    "Louisville": 48,
+    "Makati City": 47,
+    "El Paso": 44,
+    "Maitland": 43,
+    "Roseland": 40,
+    "Augusta": 32
+   },
+   "checked": "2026-12-25"
+  },
+  "advance-intelligence-group": {
+   "careers": "https://advancegroup.com/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "advantech": {
+   "careers": "https://www.advantech.com/en-us/careers",
+   "students": null,
+   "jobs": 156,
+   "early": 1,
+   "via": "workday",
+   "cities": {
+    "Linkou": 90,
+    "Taipei": 58,
+    "Seoul": 3,
+    "Incheon": 2,
+    "Shenzhen": 1,
+    "Xi'an": 1,
+    "Kaohsiung": 1,
+    "Taichung": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "adyen": {
+   "careers": "https://careers.adyen.com/",
+   "students": null,
+   "jobs": 230,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Amsterdam": 68,
+    "San Francisco": 52,
+    "Chicago": 31,
+    "New York": 28,
+    "Singapore": 14,
+    "London": 11,
+    "Tokyo": 6,
+    "Berlin": 6
+   },
+   "checked": "2026-12-16"
+  },
+  "affirm": {
+   "careers": "https://www.affirm.com/careers",
+   "students": null,
+   "jobs": 218,
+   "early": 10,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 206,
+    "San Francisco": 8,
+    "New York": 5,
+    "London": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "age-of-learning": {
+   "careers": "https://www.ageoflearning.com/careers/",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Glendale": 4,
+    "Houston or Dallas": 1,
+    "Palm Beach": 1,
+    "Louisville": 1
+   },
+   "checked": "2026-12-20"
+  },
+  "agoda": {
+   "careers": "https://careersatagoda.com/",
+   "students": null,
+   "jobs": 296,
+   "early": 38,
+   "via": "greenhouse",
+   "cities": {
+    "Bangkok, Thailand": 105,
+    "Bangkok": 70,
+    "Kuala Lumpur": 12,
+    "Tokyo, Japan": 10,
+    "Bangkok based": 10,
+    "Seoul, South Korea": 5,
+    "Singapore": 5,
+    "Yokohama": 5
+   },
+   "checked": "2026-12-21"
+  },
+  "airtable": {
+   "careers": "https://airtable.com/careers",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Austin, TX": 2,
+    "London, United Kingdom": 2,
+    "London-UK": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "airwallex": {
+   "careers": "https://careers.airwallex.com/",
+   "students": null,
+   "jobs": 529,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Singapore": 129,
+    "San Francisco": 99,
+    "London": 64,
+    "New York": 35,
+    "Sydney": 32,
+    "Seattle": 29,
+    "Melbourne": 27,
+    "Shanghai": 23
+   },
+   "checked": "2026-12-14"
+  },
+  "alchemy": {
+   "careers": "https://www.alchemy.com/careers",
+   "students": null,
+   "jobs": 14,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "New York": 9,
+    "San Francisco": 9,
+    "Bucharest": 2
+   },
+   "checked": "2026-12-21"
+  },
+  "algolia": {
+   "careers": "https://job-boards.greenhouse.io/algolia",
+   "students": null,
+   "jobs": 20,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Paris": 8,
+    "London": 5,
+    "New York": 3
+   },
+   "checked": "2026-12-18"
+  },
+  "alibaba-group": {
+   "careers": "https://www.alibabagroup.com/en-US/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "alibaba-health": {
+   "careers": "https://www.alihealth.cn/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "alphasense": {
+   "careers": "https://www.alpha-sense.com/careers/",
+   "students": null,
+   "jobs": 163,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 65,
+    "New York": 31,
+    "London": 25,
+    "Singapore": 23,
+    "IL Chicago": 8,
+    "Pune": 7,
+    "Helsinki": 6,
+    "Bengaluru": 5
+   },
+   "checked": "2026-12-14"
+  },
+  "alteryx": {
+   "careers": "https://www.alteryx.com/about-us/careers",
+   "students": null,
+   "jobs": 47,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Bangalore": 8,
+    "Irvine": 5,
+    "Sydney": 2,
+    "London": 1
+   }
+  },
+  "anaplan": {
+   "careers": "https://www.anaplan.com/careers/",
+   "students": null,
+   "jobs": 124,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Gurugram, India": 18,
+    "London, United Kingdom": 14,
+    "Minneapolis, United States": 8,
+    "Gurugram": 8,
+    "Miami, United States": 6,
+    "Tokyo, Japan": 6,
+    "Sydney, Australia": 5,
+    "Manchester, United Kingdom": 4
+   },
+   "checked": "2026-12-20"
+  },
+  "animoca-brands": {
+   "careers": "https://jobs.lever.co/animocabrands",
+   "students": null,
+   "jobs": 13,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Hong Kong": 9,
+    "Dubai": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "anker-innovations": {
+   "careers": "https://career.anker-in.com/",
+   "students": null,
+   "jobs": 880,
+   "early": null,
+   "via": "feishu",
+   "cities": {
+    "Shenzhen": 683,
+    "Changsha": 106,
+    "Shanghai": 40,
+    "Beijing": 29,
+    "Chengdu": 26,
+    "Hangzhou": 20,
+    "Seattle": 18,
+    "Suzhou": 15
+   },
+   "checked": "2026-12-26"
+  },
+  "apple": {
+   "careers": "https://www.apple.com/careers/us/",
+   "students": null,
+   "jobs": 6783,
+   "early": null,
+   "via": "own_site",
+   "checked": "2026-12-26"
+  },
+  "applovin": {
+   "careers": "https://www.applovin.com/en/careers",
+   "students": null,
+   "jobs": 34,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Palo Alto": 9,
+    "New York": 6,
+    "Berlin": 5,
+    "Los Angeles": 4,
+    "Santa Monica": 4,
+    "Beijing": 4,
+    "Shanghai": 3,
+    "Toronto": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "arctic-wolf": {
+   "careers": "https://arcticwolf.com/company/careers/",
+   "students": null,
+   "jobs": 83,
+   "early": 1,
+   "via": "workday",
+   "cities": {
+    "Remote": 35,
+    "Bengaluru": 23,
+    "Eden Prairie": 9,
+    "Newcastle": 4,
+    "Frankfurt": 3,
+    "Tokyo": 3,
+    "Waterloo": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "arista-networks": {
+   "careers": "https://www.arista.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "atlassian": {
+   "careers": "https://www.atlassian.com/company/careers",
+   "students": null,
+   "jobs": 213,
+   "early": null,
+   "via": "icims",
+   "cities": {
+    "San Francisco": 75,
+    "London": 39,
+    "Seattle": 32,
+    "New York": 25,
+    "Austin": 22,
+    "Bengaluru": 18,
+    "Washington DC": 13,
+    "Sydney": 12
+   },
+   "checked": "2026-12-15"
+  },
+  "auto1-group": {
+   "careers": "https://www.auto1-group.com/jobs/",
+   "students": null,
+   "jobs": 502,
+   "early": 56,
+   "via": "greenhouse",
+   "cities": {
+    "Berlin": 60,
+    "Ketzin": 30,
+    "Hemau": 24,
+    "Madrid": 23,
+    "Teodora": 22,
+    "Seseña": 15,
+    "Bucuresti": 13,
+    "Châtillon": 10
+   },
+   "checked": "2026-12-22"
+  },
+  "automattic": {
+   "careers": "https://automattic.com/work-with-us/",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "greenhouse",
+   "checked": "2026-12-25"
+  },
+  "avalara": {
+   "careers": "https://careers.avalara.com/careers-home/",
+   "students": null,
+   "jobs": 50,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Pune": 9,
+    "Durham": 7,
+    "Brighton": 3,
+    "Seattle": 2,
+    "London": 1,
+    "Manchester": 1
+   }
+  },
+  "aveva": {
+   "careers": "https://aveva.wd3.myworkdayjobs.com/AVEVA_careers",
+   "students": null,
+   "jobs": 188,
+   "early": 10,
+   "via": "workday",
+   "cities": {
+    "Hyderabad": 33,
+    "Bengaluru": 26,
+    "Cambridge": 20,
+    "Beijing": 17,
+    "Shanghai": 14,
+    "London": 13,
+    "Kuala Lumpur": 12,
+    "Houston": 9
+   },
+   "checked": "2026-12-15"
+  },
+  "back-market": {
+   "careers": "https://www.backmarket.com/en-us/careers/home",
+   "students": null,
+   "jobs": 26,
+   "early": 4,
+   "via": "ashby",
+   "cities": {
+    "Paris": 16,
+    "Bordeaux": 10,
+    "Barcelona": 6,
+    "Tokyo": 2,
+    "London": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "bending-spoons": {
+   "careers": "https://bendingspoons.com/careers",
+   "students": null,
+   "jobs": 111,
+   "early": 12,
+   "via": "own_site",
+   "cities": {
+    "Milan": 28,
+    "Madrid": 26,
+    "London": 24,
+    "Warsaw": 23,
+    "New York": 10,
+    "Miami": 10,
+    "Atlanta": 10,
+    "Boston": 4
+   }
+  },
+  "bentley-systems": {
+   "careers": "https://www.bentley.com/en/company/careers/",
+   "students": null,
+   "jobs": 83,
+   "early": 2,
+   "via": "workday",
+   "cities": {
+    "Vilnius": 15,
+    "Kaunas": 13,
+    "Dublin": 10,
+    "Pune": 7,
+    "Exton": 6,
+    "Quebec City": 6,
+    "Philadelphia": 5,
+    "Brisbane": 4
+   },
+   "checked": "2026-12-15"
+  },
+  "bharatpe": {
+   "careers": "https://bharatpe.com/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "bilibili": {
+   "careers": "https://jobs.bilibili.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "bilt-rewards": {
+   "careers": "https://www.bilt.com/careers",
+   "students": null,
+   "jobs": 31,
+   "early": null,
+   "via": "gem",
+   "cities": {
+    "New York, United States": 27,
+    "Dallas, United States": 1,
+    "Atlanta, United States": 1,
+    "Houston, United States": 1,
+    "Chicago, United States": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "bitpanda": {
+   "careers": "https://group.bitpanda.com/careers",
+   "students": null,
+   "jobs": 26,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "Vienna": 18,
+    "Barcelona": 7,
+    "Berlin": 5,
+    "București": 4,
+    "Dubai": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "bitso": {
+   "careers": "https://bitso.com/jobs",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "bamboohr",
+   "cities": {
+    "Mexico City": 2
+   },
+   "checked": "2026-12-22"
+  },
+  "block": {
+   "careers": "https://block.xyz/careers/jobs",
+   "students": null,
+   "jobs": 174,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "Bay Area": 69,
+    "Melbourne": 20,
+    "New York": 16,
+    "Sydney": 15,
+    "London": 9,
+    "Toronto": 8,
+    "Seattle": 7,
+    "Tokyo": 4
+   },
+   "checked": "2026-12-16"
+  },
+  "blockchain-com": {
+   "careers": "https://www.blockchain.com/careers",
+   "students": null,
+   "jobs": 45,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "London": 22,
+    "Buenos Aires": 4,
+    "Malta": 4,
+    "Paris": 4,
+    "Dallas": 4,
+    "Singapore": 3,
+    "New York": 3
+   },
+   "checked": "2026-12-15"
+  },
+  "blue-yonder": {
+   "careers": "https://careers.blueyonder.com/us/en",
+   "students": null,
+   "jobs": 136,
+   "early": null,
+   "via": "phenom",
+   "cities": {
+    "Coimbatore": 42,
+    "Bangalore": 33,
+    "Coppell": 21,
+    "San Pedro Garza García": 10,
+    "Hyderabad": 9,
+    "Dallas": 7,
+    "London": 3,
+    "Riyadh": 2
+   },
+   "checked": "2026-12-21"
+  },
+  "bmc-software": {
+   "careers": "https://www.bmc.com/careers/careers.html",
+   "students": null,
+   "jobs": 76,
+   "early": 1,
+   "via": "avature",
+   "cities": {
+    "Pune": 16,
+    "New York": 9,
+    "Houston": 6,
+    "Warsaw": 6,
+    "Bangalore": 6,
+    "London": 4,
+    "Santa Clara": 3,
+    "Los Angeles": 2
+   },
+   "checked": "2026-12-22"
+  },
+  "bolt": {
+   "careers": "https://bolt.eu/en/careers/",
+   "students": null,
+   "jobs": 135,
+   "early": 1,
+   "via": "own_site",
+   "cities": {
+    "Tallinn": 53,
+    "Warsaw": 12,
+    "Bucharest": 11,
+    "Kyiv": 11,
+    "Berlin": 7,
+    "Tbilisi": 7,
+    "London": 6,
+    "Prague": 4
+   },
+   "checked": "2026-12-21"
+  },
+  "booking-com": {
+   "careers": "https://careers.booking.com",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "booking-holdings": {
+   "careers": "https://www.bookingholdings.com/careers/about/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "brex": {
+   "careers": "https://www.brex.com/careers",
+   "students": null,
+   "jobs": 280,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "San Francisco": 88,
+    "New York": 82,
+    "Seattle": 62,
+    "Vancouver": 36,
+    "São Paulo": 12
+   },
+   "checked": "2026-12-15"
+  },
+  "broadridge-financial-solutions": {
+   "careers": "https://broadridge.wd5.myworkdayjobs.com/Careers",
+   "students": null,
+   "jobs": 301,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Edgewood": 85,
+    "New York": 74,
+    "Newark": 55,
+    "Bengaluru": 21,
+    "London": 20,
+    "Manila": 19,
+    "Hyderabad": 18,
+    "Cluj-Napoca": 16
+   },
+   "checked": "2026-12-15"
+  },
+  "browserstack": {
+   "careers": "https://www.browserstack.com/careers",
+   "students": null,
+   "jobs": 19,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Mumbai": 2,
+    "Dublin": 1
+   },
+   "checked": "2026-12-25"
+  },
+  "bytedance": {
+   "careers": "https://joinbytedance.com/",
+   "students": null,
+   "jobs": 10430,
+   "early": null,
+   "via": "feishu",
+   "cities": {
+    "Beijing": 5171,
+    "Shanghai": 3554,
+    "Shenzhen": 1342,
+    "Hangzhou": 1102,
+    "Singapore": 282,
+    "Guangzhou": 247,
+    "Chengdu": 202,
+    "San Jose": 179
+   }
+  },
+  "cars24": {
+   "careers": "https://www.cars24.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "carta": {
+   "careers": "https://carta.com/careers/",
+   "students": null,
+   "jobs": 63,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 17,
+    "London": 17,
+    "San Francisco": 11,
+    "Seattle": 10,
+    "Sandy": 8,
+    "Singapore": 4,
+    "Toronto": 4,
+    "Denver": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "carvana": {
+   "careers": "https://www.carvana.com/careers",
+   "students": null,
+   "jobs": 1509,
+   "early": 10,
+   "via": "greenhouse",
+   "cities": {
+    "Tempe": 73,
+    "Plainfield": 53,
+    "Greenfield": 50,
+    "Heath": 48,
+    "Framingham": 45,
+    "Elyria": 39,
+    "Manville": 36,
+    "Trenton": 34
+   },
+   "checked": "2026-12-14"
+  },
+  "casio": {
+   "careers": "https://www.casio.co.jp/saiyou/",
+   "students": null,
+   "jobs": 21,
+   "early": null,
+   "via": "hrmos",
+   "checked": "2026-12-21"
+  },
+  "cato-networks": {
+   "careers": "https://www.catonetworks.com/about/careers",
+   "students": null,
+   "jobs": 117,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Tel Aviv District": 45,
+    "USA": 12,
+    "London": 8,
+    "Tokyo Prefecture": 7,
+    "Prague": 4,
+    "Singapore": 3,
+    "Amsterdam": 3,
+    "Switzerland": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "cegid": {
+   "careers": "https://jobs.cegid.com/en/",
+   "students": null,
+   "jobs": 37,
+   "early": 3,
+   "via": "digitalrecruiters",
+   "cities": {
+    "Lyon": 18,
+    "Boulogne-Billancourt": 12,
+    "Braga": 5,
+    "Sant Cugat del Vallès": 4,
+    "Madrid": 3,
+    "Porto": 1,
+    "Manresa": 1,
+    "Villeneuve-d'Ascq": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "celonis": {
+   "careers": "https://careers.celonis.com/join-us/open-positions",
+   "students": null,
+   "jobs": 250,
+   "early": 13,
+   "via": "greenhouse",
+   "cities": {
+    "Munich": 56,
+    "Madrid": 32,
+    "New York": 28,
+    "Bengaluru": 25,
+    "Remote": 17,
+    "Paris": 17,
+    "London": 16,
+    "Raleigh": 13
+   },
+   "checked": "2026-12-14"
+  },
+  "chainguard": {
+   "careers": "https://www.chainguard.dev/careers",
+   "students": null,
+   "jobs": 95,
+   "early": 1,
+   "via": "greenhouse",
+   "checked": "2026-12-21"
+  },
+  "chargebee": {
+   "careers": "https://www.chargebee.com/company/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "check-point": {
+   "careers": "https://www.checkpoint.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-19"
+  },
+  "checkout-com": {
+   "careers": "https://www.checkout.com/careers",
+   "students": null,
+   "jobs": 158,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "London": 65,
+    "Shanghai": 14,
+    "Ebene": 14,
+    "New York": 13,
+    "San Francisco": 10,
+    "Barcelona": 9,
+    "Paris": 8,
+    "Atlanta": 7
+   },
+   "checked": "2026-12-14"
+  },
+  "checkr": {
+   "careers": "https://checkr.com/company/careers",
+   "students": null,
+   "jobs": 33,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Denver": 16,
+    "San Francisco": 11,
+    "Atlanta": 2,
+    "Nashville": 2
+   },
+   "checked": "2026-12-15"
+  },
+  "chewy": {
+   "careers": "https://careers.chewy.com/us/en/home",
+   "students": null,
+   "jobs": 213,
+   "early": null,
+   "via": "phenom",
+   "checked": "2026-12-15"
+  },
+  "chime": {
+   "careers": "https://job-boards.greenhouse.io/chime",
+   "students": null,
+   "jobs": 76,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Francisco": 67,
+    "New York": 27,
+    "Chicago": 23
+   },
+   "checked": "2026-12-16"
+  },
+  "ciena": {
+   "careers": "https://www.ciena.com/careers",
+   "students": null,
+   "jobs": 171,
+   "early": 4,
+   "via": "workday",
+   "cities": {
+    "Ottawa": 61,
+    "Baltimore": 19,
+    "Gurugram": 12,
+    "Buenos Aires": 8,
+    "Quebec": 8,
+    "Atlanta": 7,
+    "Guadalajara": 6,
+    "Milan": 5
+   },
+   "checked": "2026-12-15"
+  },
+  "circle": {
+   "careers": "https://careers.circle.com/us/en",
+   "students": null,
+   "jobs": 53,
+   "early": 2,
+   "via": "phenom",
+   "checked": "2026-12-14"
+  },
+  "cisco": {
+   "careers": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers",
+   "students": null,
+   "jobs": 1467,
+   "early": 20,
+   "via": "workday",
+   "cities": {
+    "Bengaluru": 357,
+    "San Jose": 228,
+    "Research Triangle Park": 134,
+    "Milpitas": 83,
+    "Austin": 70,
+    "Taipei": 56,
+    "Minato": 54,
+    "London": 53
+   },
+   "checked": "2026-12-15"
+  },
+  "clickhouse": {
+   "careers": "https://clickhouse.com/company/careers",
+   "students": null,
+   "jobs": 227,
+   "early": 1,
+   "via": "ashby",
+   "cities": {
+    "United States": 66,
+    "Germany": 19,
+    "United Kingdom": 16,
+    "The Netherlands": 15,
+    "Singapore": 15,
+    "Canada": 10,
+    "EMEA": 10,
+    "Europe or US": 7
+   },
+   "checked": "2026-12-20"
+  },
+  "cloud-software-group": {
+   "careers": "https://careers.cloud.com/",
+   "students": null,
+   "jobs": 54,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Florida": 19,
+    "New York": 18,
+    "North Carolina": 17,
+    "San Ramon": 17,
+    "Texas": 17,
+    "California": 16,
+    "Colorado": 16,
+    "Ft. Lauderdale": 16
+   },
+   "checked": "2026-12-14"
+  },
+  "cloudera": {
+   "careers": "https://www.cloudera.com/careers.html",
+   "students": null,
+   "jobs": 29,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Budapest": 5,
+    "Singapore": 4,
+    "Prague": 1,
+    "Cork": 1,
+    "Tokyo": 1,
+    "San Jose": 1,
+    "Sao Paulo": 1
+   }
+  },
+  "cloudflare": {
+   "careers": "https://www.cloudflare.com/careers/",
+   "students": null,
+   "jobs": 556,
+   "early": 7,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 89,
+    "Singapore": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "cloudwalk": {
+   "careers": "https://lp.cloudwalk.io/jobs",
+   "students": null,
+   "jobs": 3,
+   "early": 1,
+   "via": "own_site",
+   "cities": {
+    "São Paulo": 2,
+    "Brasília": 1
+   }
+  },
+  "cockroach-labs": {
+   "careers": "https://www.cockroachlabs.com/careers/",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "New York, NY": 4,
+    "London, UK": 1,
+    "San Mateo, CA": 1,
+    "Global": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "coda-payments": {
+   "careers": "https://www.coda.co/careers/",
+   "students": null,
+   "jobs": 21,
+   "early": 2,
+   "via": "lever",
+   "cities": {
+    "Bangkok": 7,
+    "Singapore": 4,
+    "Amsterdam": 4,
+    "Manila": 2,
+    "Shanghai": 2,
+    "Kuala Lumpur": 2
+   },
+   "checked": "2026-12-22"
+  },
+  "cohesity": {
+   "careers": "https://cohesity.wd5.myworkdayjobs.com/cohesity_Careers",
+   "students": null,
+   "jobs": 163,
+   "early": 4,
+   "via": "workday",
+   "cities": {
+    "Santa Clara": 14,
+    "Bangalore": 11,
+    "Heathrow": 6,
+    "Pune": 6
+   },
+   "checked": "2026-12-16"
+  },
+  "coinbase": {
+   "careers": "https://www.coinbase.com/careers",
+   "students": null,
+   "jobs": 229,
+   "early": 16,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 197,
+    "New York": 15,
+    "Manila": 6,
+    "London": 4,
+    "San Francisco": 3,
+    "Dallas": 1,
+    "Dublin": 1,
+    "Luxembourg": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "collibra": {
+   "careers": "https://www.collibra.com/company/careers",
+   "students": null,
+   "jobs": 20,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Raleigh, North Carolina, USA": 4,
+    "New York, New York, USA": 3,
+    "Brussels, Belgium": 2,
+    "Prague, Czech Republic": 2,
+    "London, United Kingdom": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "comarch": {
+   "careers": "https://career.comarch.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "compal-electronics": {
+   "careers": "https://www.compal.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "consensys": {
+   "careers": "https://consensys.com/careers",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "APAC": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "contentful": {
+   "careers": null,
+   "students": null,
+   "jobs": 47,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "London": 10,
+    "New York": 7,
+    "Denver": 6,
+    "San Francisco": 5,
+    "Paris": 3,
+    "Austin": 2,
+    "Munich": 2,
+    "Chicago": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "contentsquare": {
+   "careers": "https://contentsquare.com/careers/",
+   "students": null,
+   "jobs": 22,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Spain": 3,
+    "Boston": 3,
+    "New York": 3,
+    "Tokyo": 2,
+    "London area": 2,
+    "London": 2,
+    "Paris Area": 2,
+    "France": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "corpay": {
+   "careers": "https://www.corpay.com/careers",
+   "students": null,
+   "jobs": 168,
+   "early": 1,
+   "via": "workday",
+   "cities": {
+    "London": 28,
+    "Toronto": 16,
+    "Chennai": 12,
+    "Swindon": 8,
+    "Dublin": 7,
+    "Singapore": 7,
+    "Meriden": 5,
+    "Prague": 5
+   },
+   "checked": "2026-12-15"
+  },
+  "costar-group": {
+   "careers": "https://costar.wd1.myworkdayjobs.com/CostarCareers",
+   "students": null,
+   "jobs": 408,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Arlington": 47,
+    "Richmond": 39,
+    "Irvine": 23,
+    "Atlanta": 19,
+    "London": 15,
+    "Chicago": 10,
+    "Los Angeles": 9,
+    "New York": 8
+   },
+   "checked": "2026-12-16"
+  },
+  "coupang": {
+   "careers": "https://www.coupang.jobs/en/",
+   "students": null,
+   "jobs": 647,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Seoul, South Korea": 313,
+    "Taipei, Taiwan": 122,
+    "South Korea": 38,
+    "Bengaluru": 30,
+    "Taoyuan, Taiwan": 24,
+    "Tokyo, Japan": 23,
+    "Mountain View, USA": 19,
+    "Seattle, USA": 16
+   },
+   "checked": "2026-12-20"
+  },
+  "creditas": {
+   "careers": "https://creditas.gupy.io/",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "gupy",
+   "cities": {
+    "São Paulo": 7
+   },
+   "checked": "2026-12-25"
+  },
+  "crowdstrike": {
+   "careers": "https://www.crowdstrike.com/en-us/careers/",
+   "students": null,
+   "jobs": 480,
+   "early": 12,
+   "via": "workday",
+   "cities": {
+    "Remote": 204,
+    "Sunnyvale": 57,
+    "Redmond": 40,
+    "Austin": 36,
+    "New York": 32,
+    "India": 17
+   },
+   "checked": "2026-12-14"
+  },
+  "cvent": {
+   "careers": "https://careers.cvent.com/",
+   "students": null,
+   "jobs": 134,
+   "early": null,
+   "via": "jibe",
+   "checked": "2026-12-15"
+  },
+  "cyberagent": {
+   "careers": "https://www.cyberagent.co.jp/careers/",
+   "students": null,
+   "jobs": 95,
+   "early": null,
+   "via": "hrmos",
+   "checked": "2026-12-14"
+  },
+  "cyera": {
+   "careers": "https://www.cyera.com/careers",
+   "students": null,
+   "jobs": 233,
+   "early": null,
+   "via": "comeet",
+   "cities": {
+    "New York": 41,
+    "Tel Aviv": 24,
+    "London": 13,
+    "Chicago": 11,
+    "Dallas": 11,
+    "San Francisco": 9,
+    "Seattle": 8,
+    "Creve Coeur": 8
+   },
+   "checked": "2026-12-14"
+  },
+  "dahua-technology": {
+   "careers": "https://www.dahuatech.com/global/about-dahua/career/join-the-team",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "dassault-systemes": {
+   "careers": "https://www.3ds.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "datadog": {
+   "careers": null,
+   "students": null,
+   "jobs": 401,
+   "early": 5,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 109,
+    "Remote": 72,
+    "Boston": 43,
+    "Tokyo": 37,
+    "Paris": 30,
+    "Denver": 30,
+    "Dublin": 23,
+    "San Francisco": 23
+   },
+   "checked": "2026-12-14"
+  },
+  "datev": {
+   "careers": "https://karriere.datev.de/",
+   "students": null,
+   "jobs": 56,
+   "early": 7,
+   "via": "workday",
+   "cities": {
+    "Nuremberg": 53,
+    "Berlin": 1,
+    "Düsseldorf": 1,
+    "Frankfurt": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "dayforce": {
+   "careers": "https://www.dayforce.com/who-we-are/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "deel": {
+   "careers": "https://www.deel.com/careers/",
+   "students": null,
+   "jobs": 219,
+   "early": null,
+   "via": "deel",
+   "checked": "2026-12-25"
+  },
+  "deliveroo": {
+   "careers": "https://careers.deliveroo.co.uk/",
+   "students": null,
+   "jobs": 183,
+   "early": 4,
+   "via": "greenhouse",
+   "cities": {
+    "London": 92,
+    "Dubai": 15,
+    "Manchester": 11,
+    "Hyderabad": 11,
+    "Paris": 9,
+    "Bristol": 7,
+    "Milan": 6,
+    "Kuwait": 5
+   },
+   "checked": "2026-12-15"
+  },
+  "delivery-hero": {
+   "careers": "https://careers.deliveryhero.com/",
+   "students": null,
+   "jobs": 639,
+   "early": 21,
+   "via": "delivery hero careers",
+   "cities": {
+    "Dubai": 52,
+    "Kuala Lumpur": 48,
+    "Barcelona": 42,
+    "Buenos Aires": 31,
+    "Taguig": 29,
+    "Berlin": 23,
+    "Cairo": 21,
+    "Riyadh": 21
+   },
+   "checked": "2026-12-22"
+  },
+  "dell-technologies": {
+   "careers": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers",
+   "students": null,
+   "jobs": 691,
+   "early": null,
+   "via": "oracle_hcm",
+   "cities": {
+    "Round Rock": 101,
+    "Bengaluru": 69
+   },
+   "checked": "2026-12-15"
+  },
+  "didi": {
+   "careers": "https://careers.didiglobal.com",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "doctolib": {
+   "careers": null,
+   "students": null,
+   "jobs": 120,
+   "early": 9,
+   "via": "ashby",
+   "cities": {
+    "Berlin": 44,
+    "Paris": 39,
+    "Milan": 7,
+    "Köln": 6,
+    "Nantes": 6,
+    "Hamburg": 5,
+    "Wuppertal": 3,
+    "Leipzig": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "docusign": {
+   "careers": "https://careers.docusign.com/careers-home",
+   "students": null,
+   "jobs": 275,
+   "early": null,
+   "via": "jibe",
+   "checked": "2026-12-15"
+  },
+  "doordash": {
+   "careers": "https://job-boards.greenhouse.io/doordashusa",
+   "students": null,
+   "jobs": 396,
+   "early": 11,
+   "via": "greenhouse",
+   "cities": {
+    "San Francisco": 70,
+    "United States": 23,
+    "New York": 19,
+    "Oakland": 10,
+    "Tempe": 9,
+    "Las Vegas": 5,
+    "Charlotte": 4,
+    "Morrow": 4
+   },
+   "checked": "2026-12-15"
+  },
+  "draftkings": {
+   "careers": "https://draftkings.wd1.myworkdayjobs.com/draftkings",
+   "students": null,
+   "jobs": 52,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Boston": 12,
+    "New York": 5,
+    "Plovdiv": 5,
+    "Hoboken": 2,
+    "Las Vegas": 2,
+    "North Andover": 2,
+    "Sofia": 2,
+    "Chicago": 1
+   },
+   "checked": "2026-12-16"
+  },
+  "dream-games": {
+   "careers": "https://www.dreamgames.com/careers",
+   "students": null,
+   "jobs": 22,
+   "early": 2,
+   "via": "lever",
+   "cities": {
+    "Istanbul": 21,
+    "London": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "dream-sports": {
+   "careers": "https://www.dreamsports.group/lifeatdreamsports",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "drivewealth": {
+   "careers": "https://www.drivewealth.com/company/careers/",
+   "students": null,
+   "jobs": 29,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Chicago": 14,
+    "Hyderabad": 7,
+    "New York City": 4,
+    "Taiwan": 1,
+    "South Korea": 1,
+    "Remote": 1,
+    "Dubai": 1
+   },
+   "checked": "2026-12-20"
+  },
+  "druva": {
+   "careers": "https://www.druva.com/why-druva/explore/careers",
+   "students": null,
+   "jobs": 19,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Santa Clara": 7,
+    "Pune": 6,
+    "New York": 1,
+    "Worldwide": 1,
+    "Atlanta": 1,
+    "Boston": 1,
+    "Remote": 1,
+    "Letterkenny": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "duck-creek-technologies": {
+   "careers": "https://www.duckcreek.com/careers/",
+   "students": null,
+   "jobs": 51,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Bay Area": 14,
+    "London": 4,
+    "Sydney": 3,
+    "Bengaluru": 3,
+    "Mumbai": 2,
+    "Boston": 1
+   }
+  },
+  "dynatrace": {
+   "careers": "https://www.dynatrace.com/careers/",
+   "students": null,
+   "jobs": 92,
+   "early": null,
+   "via": "unknown",
+   "checked": "2026-12-22"
+  },
+  "edenred": {
+   "careers": "https://wd3.myworkdaysite.com/fr-FR/recruiting/edenpeople/Edenred_Careers",
+   "students": null,
+   "jobs": 308,
+   "early": 14,
+   "via": "workday",
+   "cities": {
+    "São Paulo": 32,
+    "Mexico City": 31,
+    "Issy les Moulineaux": 27,
+    "Montrouge": 22,
+    "Kleinostheim": 21,
+    "Frankfurt": 20,
+    "Campo Bom": 16,
+    "Milan": 15
+   },
+   "checked": "2026-12-15"
+  },
+  "electronic-arts": {
+   "careers": "https://www.ea.com/careers",
+   "students": null,
+   "jobs": 297,
+   "early": null,
+   "via": "avature",
+   "checked": "2026-12-15"
+  },
+  "embracer-group": {
+   "careers": "https://embracer.com/about/join-our-team/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-19"
+  },
+  "epic-games": {
+   "careers": null,
+   "students": null,
+   "jobs": 105,
+   "early": 6,
+   "via": "greenhouse",
+   "cities": {
+    "Cary": 34,
+    "Blank": 34,
+    "Montreal": 13,
+    "Vancouver": 9,
+    "London": 7,
+    "Porto Alegre": 6,
+    "Bellevue": 1,
+    "New York": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "epic-systems": {
+   "careers": "https://careers.epic.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "ericsson": {
+   "careers": "https://www.ericsson.com/en/careers",
+   "students": null,
+   "jobs": 441,
+   "early": 80,
+   "via": "eightfold",
+   "cities": {
+    "Stockholm": 44,
+    "Bengaluru": 35,
+    "Noida": 35,
+    "Yokohama": 24,
+    "Plano": 24,
+    "Mexico City": 20,
+    "Beijing": 17,
+    "Austin": 17
+   },
+   "checked": "2026-12-26"
+  },
+  "eternal": {
+   "careers": "https://www.eternal.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "everpure": {
+   "careers": "https://www.everpuredata.com/company/careers.html",
+   "students": null,
+   "jobs": 449,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Santa Clara": 113,
+    "Bengaluru": 64,
+    "Prague": 30,
+    "Tokyo": 19,
+    "Singapore": 14,
+    "Chicago": 8,
+    "London": 6,
+    "Lehi": 6
+   },
+   "checked": "2026-12-15"
+  },
+  "evolution-ab": {
+   "careers": "https://careers.evolution.com/",
+   "students": null,
+   "jobs": 276,
+   "early": null,
+   "via": "unknown",
+   "checked": "2026-12-22"
+  },
+  "exabeam": {
+   "careers": "https://www.exabeam.com/company/careers/",
+   "students": null,
+   "jobs": 13,
+   "early": null,
+   "via": "jobvite",
+   "cities": {
+    "Saudi Arabia": 3,
+    "Mexico City, Mexico": 2,
+    "Balewadi, Pune, India": 1,
+    "Singapore": 1,
+    "Australia": 1,
+    "Frankfurt, Germany": 1,
+    "Maidenhead, United Kingdom": 1,
+    "Schiphol, Netherlands": 1
+   },
+   "checked": "2026-12-20"
+  },
+  "expedia-group": {
+   "careers": "https://careers.expediagroup.com/",
+   "students": null,
+   "jobs": 135,
+   "early": 1,
+   "via": "workday",
+   "cities": {
+    "Seattle": 53,
+    "Austin": 23,
+    "London": 22,
+    "San Jose": 14,
+    "Chicago": 14,
+    "Prague": 10,
+    "Gurgaon": 9,
+    "Bengaluru": 8
+   },
+   "checked": "2026-12-15"
+  },
+  "experian": {
+   "careers": "https://jobs.experian.com/jobs",
+   "students": null,
+   "jobs": 363,
+   "early": 1,
+   "via": "own_site",
+   "cities": {
+    "Sao Paulo": 122,
+    "Blumenau": 24,
+    "Hyderabad": 24,
+    "Cyberjaya": 21,
+    "Sao Carlos": 18,
+    "London": 17,
+    "Nottingham": 14,
+    "Sofia": 13
+   },
+   "checked": "2026-12-26"
+  },
+  "f5": {
+   "careers": "https://www.f5.com/company/careers",
+   "students": null,
+   "jobs": 264,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Seattle": 37,
+    "San Jose": 34,
+    "Hyderabad": 21,
+    "Bengaluru": 21,
+    "Spokane Valley": 19,
+    "Tokyo": 14,
+    "Singapore": 12
+   },
+   "checked": "2026-12-15"
+  },
+  "faire": {
+   "careers": "https://www.faire.com/careers",
+   "students": null,
+   "jobs": 70,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Francisco": 32,
+    "New York": 21,
+    "Toronto": 6,
+    "Kitchener-Waterloo": 6,
+    "Chicago": 2,
+    "London": 2,
+    "Los Angeles": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "fanatics": {
+   "careers": "https://www.fanaticsinc.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "fico": {
+   "careers": "https://fico.wd1.myworkdayjobs.com/External",
+   "students": null,
+   "jobs": 73,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Sydney": 4,
+    "Bangalore": 3,
+    "Birmingham": 3,
+    "Mumbai": 3,
+    "Novato": 3,
+    "San Diego": 3,
+    "Singapore": 3,
+    "Kuala Lumpur": 2
+   },
+   "checked": "2026-12-16"
+  },
+  "fireblocks": {
+   "careers": "https://www.fireblocks.com/careers",
+   "students": null,
+   "jobs": 37,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 9,
+    "London": 6,
+    "Singapore": 6,
+    "Tel Aviv-Yafo, Tel Aviv District, Israel": 5,
+    "Berlin, Berlin, Germany": 2,
+    "United States": 2,
+    "Tokyo Prefecture, Japan": 2,
+    "København, Capital Region of Denmark, Denmark": 2
+   },
+   "checked": "2026-12-21"
+  },
+  "fiserv": {
+   "careers": "https://careers.fiserv.com/us/en",
+   "students": null,
+   "jobs": 478,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Alpharetta": 80,
+    "Berkeley Heights": 71,
+    "Omaha": 28,
+    "Dublin": 24,
+    "Pune": 21,
+    "Milwaukee": 18,
+    "Basildon": 16,
+    "Remote": 16
+   },
+   "checked": "2026-12-14"
+  },
+  "fivetran": {
+   "careers": "https://www.fivetran.com/careers",
+   "students": null,
+   "jobs": 170,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Oakland": 42,
+    "Remote": 34,
+    "Denver": 25,
+    "Bengaluru": 24,
+    "Austin": 15,
+    "New York": 10,
+    "Novi Sad": 6,
+    "Ontario": 4
+   },
+   "checked": "2026-12-14"
+  },
+  "flex": {
+   "careers": "https://flex.com/careers",
+   "students": null,
+   "jobs": 641,
+   "early": 8,
+   "via": "workday",
+   "cities": {
+    "Guadalajara": 193,
+    "Austin": 89,
+    "Buffalo Grove": 55,
+    "Penang": 33,
+    "Johor": 25,
+    "Chennai": 19,
+    "Zalaegerszeg": 18,
+    "Ciudad Juárez": 18
+   },
+   "checked": "2026-12-23"
+  },
+  "flix": {
+   "careers": "https://flix.careers/",
+   "students": null,
+   "jobs": 186,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "Berlin": 42,
+    "Warsaw": 25,
+    "Sofia": 14,
+    "Bengaluru": 14,
+    "Lisbon": 12,
+    "Mexico City": 10,
+    "Gurugram": 10,
+    "Dallas": 8
+   },
+   "checked": "2026-12-15"
+  },
+  "flutter-entertainment": {
+   "careers": "https://flutter.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "flutterwave": {
+   "careers": "https://flutterwave.com/us/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "full-truck-alliance": {
+   "careers": "https://www.fulltruckalliance.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "garmin": {
+   "careers": "https://www.garmin.com/en-US/careers/",
+   "students": null,
+   "jobs": 418,
+   "early": null,
+   "via": "jibe",
+   "checked": "2026-12-15"
+  },
+  "gen-digital": {
+   "careers": "https://jobs.ashbyhq.com/gen-digital",
+   "students": null,
+   "jobs": 70,
+   "early": 1,
+   "via": "ashby",
+   "cities": {
+    "Kuala Lumpur": 20,
+    "New York": 15,
+    "Prague": 12,
+    "Mountain View": 10,
+    "Chennai": 7,
+    "Remote": 7,
+    "Brno": 5,
+    "Tempe": 5
+   },
+   "checked": "2026-12-14"
+  },
+  "github": {
+   "careers": "https://www.github.careers/careers-home",
+   "students": null,
+   "jobs": 91,
+   "early": null,
+   "via": "jibe",
+   "checked": "2026-12-15"
+  },
+  "global-payments": {
+   "careers": "https://tsys.wd1.myworkdayjobs.com/TSYS",
+   "students": null,
+   "jobs": 546,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Cincinnati": 67,
+    "London": 67,
+    "Pune": 62,
+    "Atlanta": 49,
+    "Quezon City": 47,
+    "Alpharetta": 42,
+    "Denver": 25,
+    "Kowloon": 21
+   },
+   "checked": "2026-12-15"
+  },
+  "glovo": {
+   "careers": "https://careers.glovoapp.com/",
+   "students": null,
+   "jobs": 175,
+   "early": 18,
+   "via": "unknown",
+   "cities": {
+    "Barcelona": 38,
+    "Milan": 22,
+    "Madrid": 15,
+    "Bucharest": 13,
+    "Kyiv": 12,
+    "Sofia": 11,
+    "Warsaw": 11,
+    "Lisbon": 6
+   },
+   "checked": "2026-12-22"
+  },
+  "gocardless": {
+   "careers": "https://job-boards.greenhouse.io/gocardless",
+   "students": null,
+   "jobs": 26,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Riga": 9,
+    "Lisbon": 7,
+    "Leeds": 5,
+    "London": 5
+   },
+   "checked": "2026-12-14"
+  },
+  "godaddy": {
+   "careers": null,
+   "students": null,
+   "jobs": 20,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "United States": 8,
+    "Bulgaria": 3,
+    "United Kingdom": 3,
+    "Canada": 3,
+    "Gurugram": 1,
+    "Pune": 1,
+    "India": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "gong": {
+   "careers": "https://www.gong.io/careers",
+   "students": null,
+   "jobs": 65,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Salt Lake City": 19,
+    "Chicago": 14,
+    "Dublin": 13,
+    "New York City": 12,
+    "San Francisco": 11,
+    "Austin": 10,
+    "Tel Aviv": 5,
+    "Berlin": 3
+   },
+   "checked": "2026-12-21"
+  },
+  "goodleap": {
+   "careers": "https://www.goodleap.com/careers",
+   "students": null,
+   "jobs": 15,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Plano": 7,
+    "Remote": 6,
+    "Roseville": 6,
+    "San Francisco": 6,
+    "Austin": 5,
+    "Irvine": 4,
+    "West Palm Beach": 4,
+    "West Roseville": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "gostudent": {
+   "careers": "https://www.gostudent.org/de-de/karriere/",
+   "students": null,
+   "jobs": 22,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Madrid, Spain": 4,
+    "Vienna, Austria": 3,
+    "Milan, Italy": 3,
+    "Global": 1,
+    "Berlin, Germany": 1
+   },
+   "checked": "2026-12-20"
+  },
+  "grab": {
+   "careers": "https://www.grab.careers/en/",
+   "students": null,
+   "jobs": 412,
+   "early": 12,
+   "via": "unknown",
+   "cities": {
+    "Petaling Jaya": 111,
+    "Singapore": 90,
+    "Jakarta": 73,
+    "Ho Chi Minh City": 48,
+    "Pasig City": 20,
+    "Bangkok": 19,
+    "Bangalore": 9,
+    "Beijing": 9
+   },
+   "checked": "2026-12-24"
+  },
+  "grafana-labs": {
+   "careers": "https://grafana.com/careers/",
+   "students": null,
+   "jobs": 118,
+   "early": null,
+   "via": "greenhouse",
+   "checked": "2026-12-15"
+  },
+  "groww": {
+   "careers": "https://groww.in/careers",
+   "students": null,
+   "jobs": 10,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Bengaluru-VTP, India": 5,
+    "Bengaluru, India": 5
+   },
+   "checked": "2026-12-21"
+  },
+  "guidewire-software": {
+   "careers": "https://guidewire.wd5.myworkdayjobs.com/external",
+   "students": null,
+   "jobs": 135,
+   "early": 4,
+   "via": "workday",
+   "cities": {
+    "India - Bangalore": 61,
+    "United States - San Mateo, CA": 14,
+    "Canada - Toronto": 7,
+    "Malaysia - Kuala Lumpur": 7,
+    "Japan - Tokyo": 5,
+    "Poland - Krakow": 5,
+    "Canada - Mississauga, ON": 4,
+    "Ireland - Dublin": 4
+   },
+   "checked": "2026-12-20"
+  },
+  "harness": {
+   "careers": "https://www.harness.io/company/careers",
+   "students": null,
+   "jobs": 58,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Bengaluru, Karnataka, India": 6,
+    "San Francisco, California, United States": 5,
+    "Boston, Massachusetts, United States": 4,
+    "New York, New York, United States": 4,
+    "Mountain View, California, United States; San Francisco, California, United States": 3,
+    "London, England, United Kingdom": 3,
+    "Paris, Paris, France": 2,
+    "Dallas, Texas, United States": 2
+   },
+   "checked": "2026-12-20"
+  },
+  "hello-inc": {
+   "careers": "https://hellobike.zhiye.com",
+   "students": null,
+   "jobs": 413,
+   "early": 91,
+   "via": "beisen",
+   "checked": "2026-12-26"
+  },
+  "hellofresh": {
+   "careers": "https://careers.hellofresh.com/global/en",
+   "students": null,
+   "jobs": 344,
+   "early": 5,
+   "via": "greenhouse",
+   "cities": {
+    "Berlin": 33,
+    "Toronto": 27,
+    "New York": 21,
+    "Manila": 21,
+    "Mississauga": 17,
+    "Goodyear": 14,
+    "Aurora": 14,
+    "Verden": 14
+   },
+   "checked": "2026-12-15"
+  },
+  "hibob": {
+   "careers": "https://www.hibob.com/careers/",
+   "students": null,
+   "jobs": 95,
+   "early": 1,
+   "via": "hibob",
+   "checked": "2026-12-26"
+  },
+  "highradius": {
+   "careers": "https://www.highradius.com/about/career/",
+   "students": null,
+   "jobs": 62,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Hyderabad": 32,
+    "Houston": 18,
+    "London": 7,
+    "Amsterdam": 4,
+    "Philadelphia": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "highspot": {
+   "careers": "https://www.seismic.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "hikvision": {
+   "careers": "https://www.hikvision.com/en/about-us/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "hithink-royalflush": {
+   "careers": "https://job.10jqka.com.cn/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "hopper": {
+   "careers": "https://hopper.com/careers",
+   "students": null,
+   "jobs": 44,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Remote": 44
+   },
+   "checked": "2026-12-14"
+  },
+  "hp-inc": {
+   "careers": "https://jobs.hp.com/",
+   "students": null,
+   "jobs": 868,
+   "early": 84,
+   "via": "workday",
+   "cities": {
+    "Spring": 113,
+    "Bengaluru": 59,
+    "Tlaquepaque": 57,
+    "Singapore": 54,
+    "Sant Cugat del Valles": 51,
+    "Vancouver": 41,
+    "Rio Rancho": 33,
+    "Corvallis": 29
+   },
+   "checked": "2026-12-15"
+  },
+  "huawei": {
+   "careers": "https://career.huawei.com/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "hubspot": {
+   "careers": "https://careers.hubspot.com/en/",
+   "students": null,
+   "jobs": 51,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 17,
+    "Sofia": 8,
+    "Dublin": 6,
+    "Cambridge": 4,
+    "Singapore": 2,
+    "Berlin": 2,
+    "Tokyo": 2,
+    "Bogota": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "ibm": {
+   "careers": "https://www.ibm.com/careers",
+   "students": null,
+   "jobs": 4985,
+   "early": 265,
+   "via": "ibm_search",
+   "cities": {
+    "India": 2957,
+    "United States": 1359,
+    "Philippines": 120,
+    "United Kingdom": 96,
+    "Canada": 50,
+    "Singapore": 35,
+    "Germany": 33,
+    "Australia": 32
+   },
+   "checked": "2026-12-15"
+  },
+  "icapital": {
+   "careers": "https://icapital.com/careers/",
+   "students": null,
+   "jobs": 219,
+   "early": 22,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 91,
+    "Salt Lake City": 37,
+    "Greenwich": 32,
+    "Lisbon": 11,
+    "Colorado Springs": 10,
+    "Stamford": 10,
+    "Toronto": 8,
+    "Jaipur": 7
+   },
+   "checked": "2026-12-14"
+  },
+  "icertis": {
+   "careers": "https://www.icertis.com/company/careers/",
+   "students": null,
+   "jobs": 33,
+   "early": null,
+   "via": "oracle_hcm",
+   "cities": {
+    "United States": 17,
+    "India": 9,
+    "Maharashtra": 9,
+    "Pune": 9,
+    "VA": 8,
+    "Reston": 6,
+    "Germany": 5,
+    "NY": 5
+   },
+   "checked": "2026-12-14"
+  },
+  "ifood": {
+   "careers": "https://carreiras.ifood.com.br/",
+   "students": null,
+   "jobs": 80,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Brasil": 30,
+    "São Paulo, Brazil": 9,
+    "Osasco, Sao Paulo, Brazil": 4,
+    "Osasco, São Paulo, Brazil": 2,
+    "São Paulo": 2,
+    "Cuiaba, Mato Grosso, Brazil": 2,
+    "Florianopolis, Santa Catarina, Brazil": 2,
+    "São Paulo, Brazilc": 1
+   },
+   "checked": "2026-12-20"
+  },
+  "illumio": {
+   "careers": "https://www.illumio.com/company/careers",
+   "students": null,
+   "jobs": 95,
+   "early": 13,
+   "via": "ashby",
+   "cities": {
+    "Sunnyvale, California - HQ": 41,
+    "HQ - Sunnyvale (Office)": 13,
+    "Denmark": 1,
+    "London, United Kingdom": 1,
+    "Melbourne, Australia": 1
+   },
+   "checked": "2026-12-20"
+  },
+  "infor": {
+   "careers": "https://www.infor.com/about/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "insta360": {
+   "careers": "https://www.insta360.com/jobs",
+   "students": null,
+   "jobs": 252,
+   "early": null,
+   "via": "feishu",
+   "cities": {
+    "Shenzhen": 235,
+    "Shanghai": 14,
+    "Tokyo": 7,
+    "Dongguan": 5,
+    "Munich": 1,
+    "Los Angeles": 1,
+    "Zhuhai": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "instructure": {
+   "careers": "https://www.instructure.com/about/careers",
+   "students": null,
+   "jobs": 45,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Budapest": 6,
+    "Salt Lake City": 2,
+    "London": 1
+   }
+  },
+  "interactive-brokers": {
+   "careers": "https://www.interactivebrokers.com/en/general/about/careers-splash.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "intuit": {
+   "careers": "https://www.intuit.com/careers/",
+   "students": null,
+   "jobs": 618,
+   "early": null,
+   "via": "radancy",
+   "checked": "2026-12-15"
+  },
+  "island": {
+   "careers": "https://www.island.io/careers",
+   "students": null,
+   "jobs": 23,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Dallas": 21,
+    "Reading, UK": 1,
+    "Tel Aviv": 1
+   },
+   "checked": "2026-12-20"
+  },
+  "jabil": {
+   "careers": "https://careers.jabil.com/",
+   "students": null,
+   "jobs": 2326,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Florence": 477,
+    "Penang": 203,
+    "Memphis": 170,
+    "Guadalajara": 141,
+    "St. Petersburg/Tampa": 101,
+    "Ranjangaon": 99,
+    "Chihuahua": 71,
+    "Byhalia": 67
+   },
+   "checked": "2026-12-23"
+  },
+  "jack-henry-associates": {
+   "careers": "https://careers.jackhenry.com/",
+   "students": null,
+   "jobs": 87,
+   "early": 9,
+   "via": "radancy talentbrew",
+   "cities": {
+    "Springfield, Missouri, United States": 52,
+    "Monett, Missouri, United States": 51,
+    "Allen, Texas, United States": 49,
+    "Charlotte, North Carolina, United States": 39,
+    "Louisville, Kentucky, United States": 37,
+    "Birmingham, Alabama, United States": 34,
+    "Cedar Falls, Iowa, United States": 23,
+    "Lenexa, Kansas, United States": 7
+   },
+   "checked": "2026-12-21"
+  },
+  "jd-com": {
+   "careers": "https://zhaopin.jd.com/",
+   "students": null,
+   "jobs": 1080,
+   "early": null,
+   "via": "own_site"
+  },
+  "jfrog": {
+   "careers": "https://join.jfrog.com/",
+   "students": null,
+   "jobs": 88,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Tel Aviv": 23,
+    "Sunnyvale": 18,
+    "Atlanta": 9,
+    "Bengaluru": 8,
+    "London": 3
+   },
+   "checked": "2026-12-15"
+  },
+  "jumpcloud": {
+   "careers": "https://jumpcloud.com/careers",
+   "students": null,
+   "jobs": 31,
+   "early": null,
+   "via": "lever",
+   "checked": "2026-12-21"
+  },
+  "just-eat-takeaway-com": {
+   "careers": "https://careers.justeattakeaway.com/global/en",
+   "students": null,
+   "jobs": 124,
+   "early": 1,
+   "via": "phenom",
+   "cities": {
+    "Amsterdam": 37,
+    "London": 25,
+    "Berlin": 12,
+    "Wrocław": 7,
+    "Enschede": 4,
+    "Toronto": 4,
+    "Bristol": 3,
+    "Brussels": 3
+   },
+   "checked": "2026-12-21"
+  },
+  "kakao": {
+   "careers": "https://careers.kakao.com/index",
+   "students": null,
+   "jobs": 36,
+   "early": null,
+   "via": "own_site",
+   "checked": "2026-12-15"
+  },
+  "kalshi": {
+   "careers": null,
+   "students": null,
+   "jobs": 44,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "New York": 42,
+    "Remote": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "kaseya": {
+   "careers": "https://www.kaseya.com/careers/",
+   "students": null,
+   "jobs": 80,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Pune": 18,
+    "Toronto": 13,
+    "Miami": 11,
+    "Remote": 11,
+    "Medellin": 5,
+    "Dublin": 4,
+    "Bengaluru": 4,
+    "Vancouver": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "kaspi-kz": {
+   "careers": "https://job.kaspi.kz/",
+   "students": null,
+   "jobs": 41,
+   "early": null,
+   "via": "unknown",
+   "checked": "2026-12-22"
+  },
+  "kavak": {
+   "careers": "https://jobs.lever.co/kavak",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Buenos Aires": 2
+   },
+   "checked": "2026-12-18"
+  },
+  "kingdee": {
+   "careers": "https://www.kingdee.com/global/careers/",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": "unknown",
+   "checked": "2026-12-24"
+  },
+  "klarna": {
+   "careers": "https://www.klarna.com/international/careers/",
+   "students": null,
+   "jobs": 96,
+   "early": null,
+   "via": "deel",
+   "checked": "2026-12-20"
+  },
+  "konami": {
+   "careers": "https://www.konami.com/jobs/en/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "kraken": {
+   "careers": "https://www.kraken.com/careers",
+   "students": null,
+   "jobs": 56,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Brazil": 27,
+    "United States": 26,
+    "Mexico": 24,
+    "Cyprus": 23,
+    "Canada": 23,
+    "Ireland": 22,
+    "Czech Republic": 22,
+    "Romania": 21
+   },
+   "checked": "2026-12-14"
+  },
+  "kraken-technologies": {
+   "careers": "https://www.kraken.tech/working-at-kraken",
+   "students": null,
+   "jobs": 61,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "New York": 15,
+    "Tokyo": 13,
+    "London": 11,
+    "Remote": 11,
+    "Melbourne": 6,
+    "Berlin": 5,
+    "Paris": 3,
+    "Manchester": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "lalamove": {
+   "careers": "https://www.lalamove.com/careers",
+   "students": null,
+   "jobs": 134,
+   "early": 2,
+   "via": "lever",
+   "cities": {
+    "Hong Kong SAR": 37,
+    "Taipei": 9,
+    "Sao Paulo": 9,
+    "Singapore": 9,
+    "Parañaque": 7,
+    "Bangkok": 7,
+    "Dhaka": 5,
+    "Chicago": 5
+   },
+   "checked": "2026-12-14"
+  },
+  "lenovo": {
+   "careers": "https://jobs.lenovo.com/en_US/careers",
+   "students": null,
+   "jobs": 1094,
+   "early": null,
+   "via": "avature",
+   "checked": "2026-12-26"
+  },
+  "lg-electronics": {
+   "careers": "https://lge-careers.com/",
+   "students": null,
+   "jobs": 113,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Clarksville": 31,
+    "USA": 16,
+    "Englewood Cliffs": 15,
+    "Alpharetta": 9,
+    "Troy": 8,
+    "Huntsville": 5,
+    "Washington": 3,
+    "Virginia": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "logitech": {
+   "careers": "https://www.logitech.com/en-us/careers",
+   "students": null,
+   "jobs": 175,
+   "early": 33,
+   "via": "workday",
+   "cities": {
+    "Hsinchu": 37,
+    "Suzhou": 20,
+    "San Jose": 18,
+    "Shanghai": 14,
+    "Cork": 13,
+    "Chennai": 10,
+    "Lausanne": 8,
+    "Offsite": 8
+   },
+   "checked": "2026-12-14"
+  },
+  "luxshare-precision": {
+   "careers": "https://www.luxshare-ict.com/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "ly-corporation": {
+   "careers": "https://note.com/lycorp_recruit",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "m3": {
+   "careers": "https://corporate.m3.com/recruit/",
+   "students": "https://fresh.m3recruit.com/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "mambu": {
+   "careers": "https://mambu.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "manhattan-associates": {
+   "careers": "https://www.manh.com/about-us/careers",
+   "students": null,
+   "jobs": 39,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Atlanta": 18,
+    "Bengaluru": 6,
+    "Paris": 3,
+    "Wokingham": 3,
+    "Milan": 2,
+    "Sydney": 2,
+    "Utrecht": 2,
+    "Düsseldorf": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "mastercard": {
+   "careers": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
+   "students": null,
+   "jobs": 476,
+   "early": 3,
+   "via": "workday",
+   "cities": {
+    "Pune": 68,
+    "Purchase": 50,
+    "O'Fallon": 44,
+    "Mexico City": 24,
+    "Singapore": 23,
+    "Gurgaon": 22,
+    "Toronto": 22,
+    "Arlington": 18
+   },
+   "checked": "2026-12-15"
+  },
+  "meesho": {
+   "careers": "https://www.meesho.io/jobs",
+   "students": null,
+   "jobs": 64,
+   "early": 1,
+   "via": "lever",
+   "cities": {
+    "Bangalore, Karnataka": 61,
+    "Mumbai, Maharashtra": 3,
+    "Surat, Gujarat": 1,
+    "Hyderabad, Telangana": 1,
+    "Delhi, Delhi": 1,
+    "Ahmedabad, Gujarat": 1,
+    "Ranchi, Jharkhand": 1,
+    "Pune, Maharashtra": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "meituan": {
+   "careers": "https://career.meituan.com/web/home?source=mtgw",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "mercury": {
+   "careers": "https://mercury.com/jobs",
+   "students": null,
+   "jobs": 64,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Francisco": 63,
+    "Remote": 57,
+    "United States": 49,
+    "New York": 4,
+    "Los Angeles": 1,
+    "Boston": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "meta": {
+   "careers": "https://www.meta.com/careers",
+   "students": null,
+   "jobs": 1490,
+   "early": null,
+   "via": "own_site",
+   "checked": "2026-12-25"
+  },
+  "mews": {
+   "careers": "https://www.mews.com/en/careers",
+   "students": null,
+   "jobs": 39,
+   "early": null,
+   "via": "greenhouse",
+   "checked": "2026-12-21"
+  },
+  "microsoft": {
+   "careers": "https://careers.microsoft.com/v2/global/en/home.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "mihoyo": {
+   "careers": "https://www.mihoyo.com/careers",
+   "students": null,
+   "jobs": 24,
+   "early": 1,
+   "via": "ashby",
+   "cities": {
+    "Singapore": 9,
+    "Los Angeles": 6,
+    "Tokyo": 5,
+    "Mountain View": 2,
+    "Seoul": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "mirakl": {
+   "careers": "https://www.mirakl.com/company/careers/",
+   "students": null,
+   "jobs": 37,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Paris": 21,
+    "Bordeaux": 16
+   },
+   "checked": "2026-12-14"
+  },
+  "miro": {
+   "careers": "https://miro.com/careers/",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Tokyo": 5,
+    "Austin": 5,
+    "Sydney": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "mollie": {
+   "careers": "https://jobs.mollie.com/",
+   "students": null,
+   "jobs": 47,
+   "early": 1,
+   "via": "ashby",
+   "cities": {
+    "Amsterdam": 19,
+    "Milan": 9,
+    "Lisbon": 8,
+    "Maastricht": 4,
+    "Paris": 2,
+    "Warsaw": 2,
+    "Ghent": 1,
+    "Bucharest": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "momo": {
+   "careers": "https://momo.careers/",
+   "students": null,
+   "jobs": 73,
+   "early": null,
+   "via": "own_site",
+   "checked": "2026-12-22"
+  },
+  "mongodb": {
+   "careers": "https://www.mongodb.com/company/careers",
+   "students": null,
+   "jobs": 450,
+   "early": 5,
+   "via": "greenhouse",
+   "cities": {
+    "Dublin": 67,
+    "Gurugram": 65,
+    "New York": 63,
+    "United States": 45,
+    "Austin": 35,
+    "San Francisco": 25,
+    "Palo Alto": 25,
+    "Bengaluru": 21
+   },
+   "checked": "2026-12-14"
+  },
+  "monzo": {
+   "careers": "https://monzo.com/careers",
+   "students": null,
+   "jobs": 61,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 38,
+    "Cardiff": 34,
+    "London": 14,
+    "Barcelona": 9,
+    "Dublin": 6,
+    "UK": 1,
+    "Madrid": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "moon-active": {
+   "careers": "https://www.moonactive.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "moonpay": {
+   "careers": "https://www.moonpay.com/careers",
+   "students": null,
+   "jobs": 23,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Bengaluru, Karnataka": 5,
+    "New York - Hybrid": 4,
+    "United States - Hybrid": 2,
+    "Amsterdam": 1,
+    "South Africa - Hybrid": 1,
+    "Spain - Hybrid": 1,
+    "Portugal - Hybrid": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "motorola-solutions": {
+   "careers": "https://www.motorolasolutions.com/en_us/about/careers.html",
+   "students": null,
+   "jobs": 869,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Penang": 90,
+    "Chicago": 79,
+    "Los Angeles": 62,
+    "Krakow": 43
+   },
+   "checked": "2026-12-15"
+  },
+  "n26": {
+   "careers": "https://n26.com/en-eu/careers",
+   "students": null,
+   "jobs": 24,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Berlin": 14,
+    "Madrid": 7,
+    "Barcelona": 3,
+    "Paris": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "naver": {
+   "careers": "https://recruit.navercorp.com/",
+   "students": null,
+   "jobs": 23,
+   "early": null,
+   "via": "own_site",
+   "checked": "2026-12-15"
+  },
+  "nemetschek": {
+   "careers": "https://www.nemetschek.com/en/company/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "netapp": {
+   "careers": "https://careers.netapp.com",
+   "students": null,
+   "jobs": 325,
+   "early": 15,
+   "via": "radancy talentbrew",
+   "cities": {
+    "Morrisville, North Carolina, United States": 86,
+    "San Jose, California, United States": 86,
+    "Bengaluru, Karnataka, India": 53,
+    "Windsor, England, United Kingdom": 21,
+    "Vienna, Virginia, United States": 20,
+    "Cork, Munster, Ireland": 19,
+    "Boulder, Colorado, United States": 17,
+    "New York, New York, United States": 17
+   },
+   "checked": "2026-12-21"
+  },
+  "netease": {
+   "careers": "https://hr.163.com/job-list.html?currentPage=1&pageSize=10&lang=en&from=workDay&businessGroup=IEG-NO,IEG-O",
+   "students": null,
+   "jobs": 2396,
+   "early": 404,
+   "via": "own_site",
+   "cities": {
+    "Hangzhou": 1187,
+    "Guangzhou": 570,
+    "Shanghai": 356,
+    "Beijing": 176,
+    "Chengdu": 37,
+    "Xi'an": 11,
+    "Shenzhen": 7,
+    "Hefei": 7
+   }
+  },
+  "netlify": {
+   "careers": "https://job-boards.greenhouse.io/netlify",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "greenhouse",
+   "checked": "2026-12-18"
+  },
+  "netskope": {
+   "careers": "https://www.netskope.com/company/careers",
+   "students": null,
+   "jobs": 132,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Santa Clara, California, United States": 16,
+    "Taguig, Taguig, Philippines": 9,
+    "Bengaluru, Karnataka, India": 9,
+    "Japan": 8,
+    "India": 6,
+    "United States": 6,
+    "Taipei, Taiwan": 6,
+    "New York, United States": 5
+   },
+   "checked": "2026-12-20"
+  },
+  "new-relic": {
+   "careers": "https://newrelic.com/careers",
+   "students": null,
+   "jobs": 33,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Tokyo": 14,
+    "San Francisco": 3,
+    "Hyderabad": 2,
+    "Miami": 1,
+    "Bangalore": 1,
+    "Dublin": 1,
+    "London": 1,
+    "Barcelona": 1
+   }
+  },
+  "nexi": {
+   "careers": "https://www.nexigroup.com/en/people/careers/career-path/",
+   "students": null,
+   "jobs": 68,
+   "early": null,
+   "via": "oracle_hcm",
+   "cities": {
+    "Poland": 20,
+    "Germany": 12,
+    "Denmark": 9,
+    "Switzerland": 6,
+    "Greece": 5,
+    "Norway": 5,
+    "Finland": 4,
+    "Croatia": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "nexon": {
+   "careers": "https://recruit.nexon.co.jp/",
+   "students": null,
+   "jobs": 17,
+   "early": null,
+   "via": "hrmos",
+   "checked": "2026-12-14"
+  },
+  "nexthink": {
+   "careers": "https://nexthink.com/company/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "nice": {
+   "careers": "https://www.nice.com/careers",
+   "students": null,
+   "jobs": 157,
+   "early": 4,
+   "via": "greenhouse",
+   "cities": {
+    "Pune": 32,
+    "Remote": 31,
+    "Raanana": 18,
+    "Sandy": 16,
+    "Hoboken": 10,
+    "London": 9,
+    "Sydney": 6,
+    "Alkmaar": 6
+   },
+   "checked": "2026-12-19"
+  },
+  "ninjaone": {
+   "careers": "https://www.ninjaone.com/careers/",
+   "students": null,
+   "jobs": 160,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Austin": 32,
+    "United States": 28,
+    "Berlin": 23,
+    "Virginia": 22,
+    "Florida": 21,
+    "New York": 21,
+    "Georgia": 20,
+    "Maine": 20
+   },
+   "checked": "2026-12-14"
+  },
+  "nium": {
+   "careers": "https://www.nium.com/careers",
+   "students": null,
+   "jobs": 39,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Mumbai": 10,
+    "Singapore": 8,
+    "Malta": 7,
+    "Bangalore": 6,
+    "San Francisco": 5,
+    "London": 2,
+    "Jakarta": 1,
+    "New York City": 1
+   },
+   "checked": "2026-12-24"
+  },
+  "nokia": {
+   "careers": "https://www.nokia.com/careers/",
+   "students": null,
+   "jobs": 623,
+   "early": null,
+   "via": "oracle_hcm",
+   "checked": "2026-12-15"
+  },
+  "notion": {
+   "careers": "https://www.notion.com/careers",
+   "students": null,
+   "jobs": 171,
+   "early": 8,
+   "via": "ashby",
+   "cities": {
+    "San Francisco": 74,
+    "New York": 60,
+    "Dublin": 33,
+    "Tokyo": 23,
+    "Singapore": 7,
+    "Seoul": 6,
+    "London": 5,
+    "Paris": 4
+   },
+   "checked": "2026-12-14"
+  },
+  "nubank": {
+   "careers": "https://nu.com/en/careers",
+   "students": null,
+   "jobs": 94,
+   "early": 1,
+   "via": "ashby",
+   "cities": {
+    "São Paulo": 38,
+    "Miami": 25,
+    "Ciudad de México": 18,
+    "Virginia": 14,
+    "Palo Alto": 13,
+    "Campinas": 12,
+    "Belo Horizonte": 12,
+    "Rio de Janeiro": 12
+   },
+   "checked": "2026-12-14"
+  },
+  "nutanix": {
+   "careers": "https://careers.nutanix.com/en/",
+   "students": null,
+   "jobs": 241,
+   "early": null,
+   "via": "unknown",
+   "cities": {
+    "Bengaluru": 34,
+    "San Jose": 26,
+    "Vancouver": 24,
+    "Pune": 13,
+    "Tokyo": 12,
+    "Belgrade": 11,
+    "New York": 9,
+    "Washington": 9
+   },
+   "checked": "2026-12-23"
+  },
+  "nuvei": {
+   "careers": "https://www.nuvei.com/careers",
+   "students": null,
+   "jobs": 57,
+   "early": null,
+   "via": "workable",
+   "cities": {
+    "Tel Aviv-Yafo, Israel": 10,
+    "Amsterdam, Netherlands": 5,
+    "Nicosia, Cyprus": 5,
+    "Sofia, Bulgaria": 4,
+    "Bogotá, Colombia": 3,
+    "Iași, Romania": 2,
+    "Montreal, Canada": 2,
+    "Scottsdale, United States": 2
+   },
+   "checked": "2026-12-20"
+  },
+  "nuvemshop": {
+   "careers": "https://www.nuvemshop.com.br/trabalhe-na-nuvemshop",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "nykaa": {
+   "careers": "https://careers.nykaa.com",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "obic": {
+   "careers": "https://www.obic.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "odoo": {
+   "careers": "https://www.odoo.com/jobs",
+   "students": null,
+   "jobs": 186,
+   "early": 13,
+   "via": "own_site",
+   "cities": {
+    "Louvain-la-Neuve": 27,
+    "Brisbane, CA": 16,
+    "Tangerang": 16,
+    "Gandhinagar": 15,
+    "Nairobi": 13,
+    "Antwerp": 13,
+    "Hong Kong": 12,
+    "Dubai": 10
+   },
+   "checked": "2026-12-21"
+  },
+  "okta": {
+   "careers": "https://www.okta.com/company/careers/",
+   "students": null,
+   "jobs": 341,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Bengaluru": 98,
+    "San Francisco": 73,
+    "Toronto": 59,
+    "Bellevue": 37,
+    "Washington": 36,
+    "Chicago": 35,
+    "New York": 21,
+    "Remote": 19
+   },
+   "checked": "2026-12-14"
+  },
+  "oppo": {
+   "careers": "https://careers.oppo.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "oracle": {
+   "careers": "https://careers.oracle.com/en/sites/jobsearch",
+   "students": null,
+   "jobs": 3414,
+   "early": null,
+   "via": "oracle",
+   "cities": {
+    "Nashville, TN, United States": 1064,
+    "BENGALURU, KARNATAKA, India": 388,
+    "Seattle, WA, United States": 278,
+    "Austin, TX, United States": 212,
+    "Santa Clara, CA, United States": 210,
+    "HYDERABAD, TELANGANA, India": 114,
+    "Abilene, TX, United States": 109,
+    "Reston, VA, United States": 91
+   },
+   "checked": "2026-12-20"
+  },
+  "oura": {
+   "careers": "https://ouraring.com/careers",
+   "students": null,
+   "jobs": 98,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "Hybrid - San Francisco": 53,
+    "Remote": 30,
+    "Hybrid - Helsinki": 5,
+    "Hybrid - London": 4,
+    "On-site - San Francisco": 2,
+    "Hybrid - San Diego": 2,
+    "Hybrid - Oulu": 1,
+    "On-site - Oulu": 1
+   },
+   "checked": "2026-12-20"
+  },
+  "pagbank": {
+   "careers": "https://pagbank.com.br/carreiras/",
+   "students": null,
+   "jobs": 878,
+   "early": 1,
+   "via": "gupy",
+   "cities": {
+    "São Paulo": 128,
+    "Curitiba": 10,
+    "Belo Horizonte": 8,
+    "Porto Alegre": 8,
+    "Maceió": 7,
+    "Recife": 7,
+    "Rio de Janeiro": 7,
+    "Itapeva": 6
+   },
+   "checked": "2026-12-22"
+  },
+  "palo-alto-networks": {
+   "careers": "https://jobs.paloaltonetworks.com/en/",
+   "students": null,
+   "jobs": 1302,
+   "early": 24,
+   "via": "workday",
+   "cities": {
+    "Santa Clara": 59,
+    "New York City": 50,
+    "Boston": 34,
+    "Burbank": 30
+   },
+   "checked": "2026-12-14"
+  },
+  "patreon": {
+   "careers": "https://www.patreon.com/careers",
+   "students": null,
+   "jobs": 10,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "San Francisco": 7,
+    "New York": 6,
+    "Porto": 1,
+    "Remote": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "paxos": {
+   "careers": "https://www.paxos.com/careers",
+   "students": null,
+   "jobs": 26,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "New York - Hybrid": 3,
+    "Singapore - Hybrid": 1,
+    "Tel Aviv - Hybrid": 1
+   },
+   "checked": "2026-12-20"
+  },
+  "paychex": {
+   "careers": "https://careers.paychex.com/careers",
+   "students": null,
+   "jobs": 454,
+   "early": null,
+   "via": "jibe",
+   "checked": "2026-12-15"
+  },
+  "paycom": {
+   "careers": "https://www.paycom.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "payfit": {
+   "careers": "https://careers.payfit.com/",
+   "students": null,
+   "jobs": 12,
+   "early": null,
+   "via": "teamtailor",
+   "checked": "2026-12-21"
+  },
+  "paypal": {
+   "careers": "https://careers.pypl.com/home/",
+   "students": null,
+   "jobs": 463,
+   "early": 7,
+   "via": "workday",
+   "cities": {
+    "San Jose": 194,
+    "New York": 111,
+    "Chicago": 109,
+    "Austin": 107,
+    "Scottsdale": 52,
+    "Singapore": 37,
+    "Omaha": 35,
+    "Bengaluru": 30
+   },
+   "checked": "2026-12-15"
+  },
+  "paypay": {
+   "careers": "https://about.paypay.ne.jp/career/",
+   "students": null,
+   "jobs": 88,
+   "early": null,
+   "via": "greenhouse",
+   "checked": "2026-12-24"
+  },
+  "paytm": {
+   "careers": "https://paytm.com/careers/",
+   "students": null,
+   "jobs": 191,
+   "early": 9,
+   "via": "lever",
+   "cities": {
+    "Noida": 106,
+    "Mumbai": 35,
+    "Bengaluru": 34,
+    "Gurugram": 8,
+    "Delhi-NCR": 6,
+    "Ahmedabad": 6,
+    "Hyderabad": 5,
+    "Pune": 4
+   },
+   "checked": "2026-12-14"
+  },
+  "pendo": {
+   "careers": "https://www.pendo.io/careers/",
+   "students": null,
+   "jobs": 19,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Raleigh": 14,
+    "New York": 7,
+    "Remote": 2,
+    "Herzliya": 2,
+    "London": 1,
+    "San Francisco": 1,
+    "Munich": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "pennylane": {
+   "careers": "https://www.pennylane.com/fr/carrieres",
+   "students": null,
+   "jobs": 208,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Paris": 18,
+    "Paris offices": 10,
+    "Berlin Office": 7,
+    "France": 3,
+    "Bordeaux": 3,
+    "Lille": 3,
+    "Brest": 2,
+    "Nantes": 2
+   },
+   "checked": "2026-12-21"
+  },
+  "personio": {
+   "careers": "https://personio.jobs.personio.de/",
+   "students": null,
+   "jobs": 74,
+   "early": 2,
+   "via": "personio",
+   "cities": {
+    "Munich": 52,
+    "Berlin": 31,
+    "Dublin": 16,
+    "London": 7,
+    "Madrid": 6,
+    "Amsterdam": 3
+   },
+   "checked": "2026-12-20"
+  },
+  "phonepe": {
+   "careers": "https://www.phonepe.com/careers/job-openings/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "pine-labs": {
+   "careers": "https://www.pinelabs.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "ping-identity": {
+   "careers": "https://www.pingidentity.com/en/company/careers.html",
+   "students": null,
+   "jobs": 62,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Sydney": 3,
+    "Singapore": 2,
+    "Bangalore": 2,
+    "Austin": 2,
+    "Vancouver": 1
+   }
+  },
+  "plaid": {
+   "careers": "https://plaid.com/careers/",
+   "students": null,
+   "jobs": 135,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "San Francisco": 93,
+    "New York": 78,
+    "Seattle": 55,
+    "Raleigh": 16,
+    "Remote": 10,
+    "London": 6,
+    "DC": 3,
+    "LON Metro": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "playtech": {
+   "careers": "https://www.playtechpeople.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "pleo": {
+   "careers": "https://www.pleo.io/en/careers",
+   "students": null,
+   "jobs": 21,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Lisbon": 17,
+    "Madrid": 14,
+    "London": 7,
+    "Copenhagen": 5,
+    "Berlin": 3,
+    "Amsterdam": 3,
+    "United Kingdom": 2,
+    "Denmark": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "pointclickcare": {
+   "careers": "https://pointclickcare.com/careers",
+   "students": null,
+   "jobs": 79,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Mississauga": 22,
+    "Toronto": 4,
+    "Salt Lake City": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "polymarket": {
+   "careers": "https://careers.polymarket.com/",
+   "students": null,
+   "jobs": 27,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "New York": 25,
+    "Remote": 4
+   },
+   "checked": "2026-12-14"
+  },
+  "postman": {
+   "careers": "https://www.postman.com/company/careers/",
+   "students": null,
+   "jobs": 52,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "San Francisco, CA, US": 16,
+    "Bangalore, India": 15,
+    "NYC, NY, US": 9,
+    "Austin, TX, US": 4,
+    "Hyderabad, India": 3,
+    "Cupertino, CA, US": 2,
+    "London, UK": 1,
+    "Remote, DC, US": 1
+   },
+   "checked": "2026-12-20"
+  },
+  "procore": {
+   "careers": "https://careers.procore.com/homepage",
+   "students": null,
+   "jobs": 100,
+   "early": 1,
+   "via": "unknown",
+   "cities": {
+    "Austin": 32,
+    "Bengaluru": 10,
+    "Sydney": 9,
+    "Dublin": 9,
+    "London": 8,
+    "San Francisco": 4,
+    "Carpinteria": 4,
+    "Tampa": 3
+   },
+   "checked": "2026-12-23"
+  },
+  "proofpoint": {
+   "careers": "https://www.proofpoint.com/us/company/careers",
+   "students": null,
+   "jobs": 136,
+   "early": null,
+   "via": "workday",
+   "checked": "2026-12-20"
+  },
+  "prosus": {
+   "careers": "https://jobs.ashbyhq.com/prosus",
+   "students": null,
+   "jobs": 12,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Amsterdam": 12,
+    "London": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "ptc": {
+   "careers": "https://www.ptc.com/en/careers",
+   "students": null,
+   "jobs": 213,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Boston": 55,
+    "Pune": 39,
+    "Remote": 28,
+    "Barcelona": 11,
+    "Munich": 10,
+    "Tokyo": 9,
+    "Dublin": 5,
+    "Seoul": 5
+   },
+   "checked": "2026-12-14"
+  },
+  "qihoo-360": {
+   "careers": "https://hr.360.cn/hr/",
+   "students": "http://campus.360.cn",
+   "jobs": 28,
+   "early": null,
+   "via": "own_site",
+   "cities": {
+    "Beijing": 13,
+    "Nanjing": 4,
+    "Shanghai": 4,
+    "Hangzhou": 3,
+    "Shenzhen": 2,
+    "Qingdao": 1,
+    "Fuzhou": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "qonto": {
+   "careers": "https://qonto.com/en/careers",
+   "students": null,
+   "jobs": 60,
+   "early": 2,
+   "via": "ashby",
+   "cities": {
+    "Paris": 31,
+    "Barcelona": 23,
+    "Berlin": 11,
+    "Milan": 8,
+    "Belgrade": 6,
+    "Madrid": 4,
+    "London": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "qualtrics": {
+   "careers": "https://www.qualtrics.com/careers/us/en",
+   "students": null,
+   "jobs": 221,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 51,
+    "Provo": 34,
+    "Dallas": 23,
+    "Chicago": 21,
+    "Reston": 15,
+    "Seattle": 15,
+    "Mexico City": 14,
+    "Dublin": 8
+   },
+   "checked": "2026-12-14"
+  },
+  "quintoandar": {
+   "careers": null,
+   "students": null,
+   "jobs": 90,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Brasil": 34,
+    "São Paulo": 32,
+    "Mexico City": 9,
+    "Buenos Aires": 7,
+    "Argentina": 6,
+    "Peru": 1,
+    "Lima": 1,
+    "Mexico": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "rakuten-group": {
+   "careers": "https://global.rakuten.com/corp/careers/",
+   "students": null,
+   "jobs": 731,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Tokyo": 698,
+    "Osaka": 11,
+    "Fukuoka": 6,
+    "Hiroshima": 3,
+    "Hokkaido": 3,
+    "Aichi": 2,
+    "Chiba": 2,
+    "Miyagi": 2
+   },
+   "checked": "2026-12-15"
+  },
+  "ramp": {
+   "careers": "https://ramp.com/careers",
+   "students": null,
+   "jobs": 187,
+   "early": 7,
+   "via": "ashby",
+   "cities": {
+    "New York": 155,
+    "San Francisco": 101,
+    "Remote": 61,
+    "Miami": 21,
+    "Toronto": 11,
+    "London": 9,
+    "Denver": 4,
+    "Washington": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "rappi": {
+   "careers": "https://rappi.wd12.myworkdayjobs.com/es/Rappi_jobs",
+   "students": null,
+   "jobs": 29,
+   "early": 1,
+   "via": "workday",
+   "cities": {
+    "São Paulo": 14,
+    "Lima": 9,
+    "Belo Horizonte": 2
+   },
+   "checked": "2026-12-15"
+  },
+  "rapyd": {
+   "careers": "https://www.rapyd.net/company/careers/",
+   "students": null,
+   "jobs": 15,
+   "early": 1,
+   "via": "unknown",
+   "cities": {
+    "Tel Aviv": 7,
+    "Bogotá": 5,
+    "Buenos Aires": 1,
+    "Reykjavík": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "razorpay": {
+   "careers": "https://razorpay.com/careers/",
+   "students": null,
+   "jobs": 23,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Bengaluru": 19,
+    "Malaysia": 3,
+    "Mumbai": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "rea-group": {
+   "careers": "https://www.rea-group.com/careers/",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "own_site",
+   "cities": {
+    "Melbourne": 3,
+    "Sydney": 2,
+    "Adelaide": 1,
+    "Brisbane": 1
+   }
+  },
+  "relex": {
+   "careers": "https://www.relexsolutions.com/careers/",
+   "students": null,
+   "jobs": 28,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Atlanta": 9,
+    "London": 4,
+    "East Coast": 4,
+    "Boston": 3,
+    "New York": 3,
+    "Tokyo": 3,
+    "Melbourne": 3,
+    "Helsinki": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "ripple": {
+   "careers": "https://ripple.com/careers/",
+   "students": null,
+   "jobs": 99,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "New York, NY, United States": 26,
+    "San Francisco, CA, United States": 21,
+    "London, UK": 19,
+    "Chicago, Illinois, United States": 11,
+    "Singapore": 6,
+    "São Paulo, Brazil": 4,
+    "Sydney, New South Wales, Australia": 3,
+    "Dublin, Ireland": 3
+   },
+   "checked": "2026-12-21"
+  },
+  "rippling": {
+   "careers": "https://www.rippling.com/careers",
+   "students": null,
+   "jobs": 431,
+   "early": 1,
+   "via": "rippling",
+   "cities": {
+    "San Francisco, CA": 166,
+    "New York, NY": 119,
+    "Bangalore, India": 87,
+    "Seattle, WA": 72,
+    "Dublin, Ireland": 43,
+    "Chicago, IL": 35,
+    "Toronto, Canada": 28,
+    "Sydney, Australia": 17
+   },
+   "checked": "2026-12-21"
+  },
+  "robinhood": {
+   "careers": "https://careers.robinhood.com/",
+   "students": null,
+   "jobs": 186,
+   "early": 22,
+   "via": "greenhouse",
+   "cities": {
+    "Menlo Park": 98,
+    "New York": 93,
+    "Denver": 30,
+    "Westlake": 28,
+    "Chicago": 25,
+    "Toronto": 14,
+    "Washington": 13,
+    "Bellevue": 13
+   },
+   "checked": "2026-12-14"
+  },
+  "roblox": {
+   "careers": "https://careers.roblox.com/",
+   "students": null,
+   "jobs": 248,
+   "early": 7,
+   "via": "greenhouse",
+   "cities": {
+    "San Mateo": 221,
+    "Gurugram": 17,
+    "Remote": 4,
+    "Vancouver": 2,
+    "United States": 1,
+    "São Paulo": 1,
+    "Chicago": 1,
+    "London": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "roku": {
+   "careers": "https://www.weareroku.com/home",
+   "students": null,
+   "jobs": 86,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Jose": 28,
+    "New York": 13,
+    "Cambridge": 10,
+    "Santa Monica": 6,
+    "Manchester": 5,
+    "Austin": 4,
+    "Boston": 4,
+    "London": 3
+   },
+   "checked": "2026-12-15"
+  },
+  "rubrik": {
+   "careers": null,
+   "students": null,
+   "jobs": 227,
+   "early": 6,
+   "via": "greenhouse",
+   "cities": {
+    "Palo Alto": 32,
+    "Bengaluru": 31,
+    "London": 27,
+    "Remote": 26,
+    "Tokyo": 16,
+    "Paris": 6,
+    "Amsterdam": 5,
+    "Tokyo Japan": 5
+   },
+   "checked": "2026-12-14"
+  },
+  "sage-group": {
+   "careers": "https://www.sage.com/en-us/company/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "sailpoint": {
+   "careers": "https://sailpoint.wd1.myworkdayjobs.com/SailPoint/jobs",
+   "students": null,
+   "jobs": 105,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Pune": 11,
+    "Austin": 6,
+    "Madrid": 4,
+    "London": 3
+   },
+   "checked": "2026-12-15"
+  },
+  "salesforce": {
+   "careers": "https://www.salesforce.com/company/careers/?bc=OTH",
+   "students": null,
+   "jobs": 1426,
+   "early": 17,
+   "via": "workday",
+   "cities": {
+    "San Francisco": 283,
+    "Chicago": 192,
+    "Atlanta": 164,
+    "Seattle": 154,
+    "New York": 147,
+    "Indianapolis": 124,
+    "Dublin": 114,
+    "Bellevue": 86
+   },
+   "checked": "2026-12-15"
+  },
+  "samsara": {
+   "careers": "https://www.samsara.com/company/careers",
+   "students": null,
+   "jobs": 318,
+   "early": 13,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 272,
+    "Atlanta": 18,
+    "London": 14,
+    "Phoenix": 12,
+    "San Francisco": 7,
+    "USA": 5,
+    "Mexico": 2,
+    "Bengaluru": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "samsung-electronics": {
+   "careers": "https://www.samsung.com/us/careers/",
+   "students": null,
+   "jobs": 592,
+   "early": 38,
+   "via": "workday",
+   "cities": {
+    "Taylor": 175,
+    "Austin": 103,
+    "Plano": 94,
+    "Newberry": 27,
+    "Ssir": 26,
+    "Mapletree Business City": 13,
+    "Parque dos Resedas": 13,
+    "Mountain View": 10
+   },
+   "checked": "2026-12-14"
+  },
+  "sangfor-technologies": {
+   "careers": "https://hr.sangfor.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "scopely": {
+   "careers": "https://careers.scopely.com/us/en",
+   "students": null,
+   "jobs": 158,
+   "early": 2,
+   "via": "phenom"
+  },
+  "sea": {
+   "careers": "https://www.sea.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "seagate-technology": {
+   "careers": "https://www.seagate.com/careers/",
+   "students": null,
+   "jobs": 349,
+   "early": 165,
+   "via": "successfactors",
+   "cities": {
+    "Nakhon Ratchasima": 93,
+    "Singapore": 73,
+    "Bloomington": 54,
+    "Samut Prakan": 39,
+    "Derry": 26,
+    "Shakopee": 17,
+    "Longmont": 15,
+    "Fremont": 13
+   },
+   "checked": "2026-12-22"
+  },
+  "sega-sammy-holdings": {
+   "careers": "https://www.segasammy.co.jp/ja/group_recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "seismic": {
+   "careers": "https://www.seismic.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "sentinelone": {
+   "careers": "https://job-boards.greenhouse.io/sentinellabs",
+   "students": null,
+   "jobs": 180,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "Brno": 7,
+    "Prague": 7,
+    "Tel Aviv": 7,
+    "Singapore": 5,
+    "Amsterdam": 5
+   },
+   "checked": "2026-12-15"
+  },
+  "servicetitan": {
+   "careers": "https://www.servicetitan.com/careers",
+   "students": null,
+   "jobs": 79,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Remote": 44,
+    "Bangalore (EcoWorld)": 17,
+    "Yerevan": 8,
+    "Glendale": 5,
+    "Toronto": 5
+   },
+   "checked": "2026-12-20"
+  },
+  "sharechat": {
+   "careers": "https://sharechat.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "sharp": {
+   "careers": "https://corporate.jp.sharp/recruit/",
+   "students": null,
+   "jobs": 90,
+   "early": null,
+   "via": "hrmos",
+   "checked": "2026-12-21"
+  },
+  "shein": {
+   "careers": "https://careers.shein.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "shopify": {
+   "careers": "https://www.shopify.com/careers",
+   "students": null,
+   "jobs": 124,
+   "early": null,
+   "via": "own_site",
+   "checked": "2026-12-25"
+  },
+  "smartsheet": {
+   "careers": "https://www.smartsheet.com/careers",
+   "students": null,
+   "jobs": 80,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Bangalore, INDIA": 29,
+    "Bellevue, WA, USA": 13,
+    "San Jose, CR": 8,
+    "London, UK": 3,
+    "Munich, DE": 2,
+    "Boston, MA, USA": 2,
+    "Singapore, SGP": 1,
+    "San Francisco, CA, USA": 1
+   },
+   "checked": "2026-12-20"
+  },
+  "snap": {
+   "careers": "https://careers.snap.com/?lang=en-US",
+   "students": null,
+   "jobs": 197,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Los Angeles": 114,
+    "Sunnyvale": 71,
+    "New York": 58,
+    "Bellevue": 54,
+    "San Francisco": 44,
+    "London": 15,
+    "Chicago": 10,
+    "Seattle": 10
+   },
+   "checked": "2026-12-14"
+  },
+  "snowflake": {
+   "careers": "https://careers.snowflake.com/us/en",
+   "students": null,
+   "jobs": 403,
+   "early": 10,
+   "via": "ashby",
+   "cities": {
+    "Menlo Park": 109,
+    "Bellevue": 49,
+    "London": 18,
+    "Tokyo": 17,
+    "Dublin": 13,
+    "Seoul": 11,
+    "Sydney": 10,
+    "Atlanta": 10
+   },
+   "checked": "2026-12-15"
+  },
+  "snyk": {
+   "careers": "https://snyk.io/careers/",
+   "students": null,
+   "jobs": 36,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Remote": 11,
+    "United States": 10,
+    "Romania": 6,
+    "United Kingdom": 5,
+    "Portugal": 3,
+    "Switzerland": 2,
+    "Canada": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "sofi": {
+   "careers": "https://www.sofi.com/careers/",
+   "students": null,
+   "jobs": 61,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Francisco": 27,
+    "Cottonwood Heights": 18,
+    "Seattle": 18,
+    "New York City": 11,
+    "Frisco": 9,
+    "Jacksonville": 7,
+    "Charlotte": 3,
+    "New York": 1
+   },
+   "checked": "2026-12-16"
+  },
+  "software-ag": {
+   "careers": "https://www.softwareag.com/en/company/jobs/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "solarwinds": {
+   "careers": "https://jobs.solarwinds.com/",
+   "students": null,
+   "jobs": 76,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Austin, Texas": 29,
+    "Manila, Philippines": 14,
+    "Charlotte, North Carolina": 13,
+    "Bangalore, India": 12,
+    "Reston, Virginia": 7,
+    "San Francisco, CA": 2,
+    "Brno, Czech Republic": 2,
+    "Cork, Ireland": 2
+   },
+   "checked": "2026-12-21"
+  },
+  "sonar": {
+   "careers": "https://www.sonarsource.com/company/careers/",
+   "students": null,
+   "jobs": 111,
+   "early": 1,
+   "via": "lever",
+   "cities": {
+    "Austin": 47,
+    "Geneva": 25,
+    "London": 9,
+    "Singapore": 6,
+    "Remote": 6,
+    "Silicon Valley": 5,
+    "Bochum": 4,
+    "Alexandria": 3
+   },
+   "checked": "2026-12-20"
+  },
+  "sony-group": {
+   "careers": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers",
+   "students": null,
+   "jobs": 131,
+   "early": 8,
+   "via": "workday",
+   "cities": {
+    "San Diego": 24,
+    "New York": 11,
+    "Pencoed": 11,
+    "Singapore": 11,
+    "Weybridge": 9,
+    "Culver City": 8,
+    "Beijing": 6,
+    "Budapest": 5
+   },
+   "checked": "2026-12-15"
+  },
+  "sorare": {
+   "careers": "https://sorare.com/careers",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Paris": 2
+   },
+   "checked": "2026-12-26"
+  },
+  "squarespace": {
+   "careers": "https://job-boards.greenhouse.io/squarespace",
+   "students": null,
+   "jobs": 23,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "New York City": 17,
+    "Aveiro": 3,
+    "Dublin": 3
+   },
+   "checked": "2026-12-18"
+  },
+  "ss-c-technologies": {
+   "careers": "https://www.ssctech.com/careers/why-ssc",
+   "students": null,
+   "jobs": 410,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "New York, NY": 61,
+    "Boston MA - One Post Office Square": 30,
+    "Maharashtra, Navi Mumbai": 28,
+    "Sydney - 255 George St": 25,
+    "Mumbai India - Nirlon Knowledge Park": 24,
+    "Kansas City, MO": 23,
+    "Denver, CO": 20,
+    "Union, NJ": 20
+   },
+   "checked": "2026-12-20"
+  },
+  "stoneco": {
+   "careers": "https://jornada.stone.com.br/",
+   "students": null,
+   "jobs": 208,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Sao Paulo": 17,
+    "Rio De Janeiro": 7,
+    "Florianopolis": 6,
+    "Belo Horizonte": 4,
+    "Barueri": 4,
+    "Curitiba": 3,
+    "Foz Do Iguacu": 3,
+    "Joao Pessoa": 3
+   },
+   "checked": "2026-12-22"
+  },
+  "stripe": {
+   "careers": "https://stripe.com/careers",
+   "students": null,
+   "jobs": 734,
+   "early": 31,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 117,
+    "San Francisco": 91,
+    "Dublin": 77,
+    "New York": 57,
+    "Singapore": 52,
+    "Chicago": 50,
+    "Bengaluru": 49,
+    "London": 36
+   },
+   "checked": "2026-12-14"
+  },
+  "supermicro": {
+   "careers": "https://jobs.supermicro.com",
+   "students": null,
+   "jobs": 636,
+   "early": null,
+   "via": "successfactors",
+   "cities": {
+    "San Jose": 232,
+    "Bade": 123,
+    "Chungho": 88,
+    "'s-Hertogenbosch": 73,
+    "Senai": 29,
+    "Seoul": 5,
+    "Sydney": 3,
+    "Toronto": 2
+   },
+   "checked": "2026-12-22"
+  },
+  "tabby": {
+   "careers": "https://tabby.ai/en-AE/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "take-two-interactive": {
+   "careers": "https://careers.take2games.com/",
+   "students": null,
+   "jobs": 41,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Austin, Texas, United States": 11,
+    "New York, NY, USA": 9,
+    "Toronto, Ontario, Canada": 4,
+    "Bangalore, Karnataka, India": 4,
+    "London, England, United Kingdom": 3,
+    "Dublin, Ireland": 3,
+    "Massachusetts, USA": 3,
+    "Novato, California, United States": 2
+   },
+   "checked": "2026-12-20"
+  },
+  "talabat": {
+   "careers": "https://careers.deliveryhero.com/talabat",
+   "students": null,
+   "jobs": 114,
+   "early": 1,
+   "via": "delivery hero careers",
+   "cities": {
+    "Dubai": 52,
+    "Cairo": 21,
+    "Maadi": 14,
+    "Doha": 7,
+    "Manama": 5,
+    "Muscat": 5,
+    "Amman": 4,
+    "Maadi as Sarayat Al Gharbeyah": 2
+   },
+   "checked": "2026-12-22"
+  },
+  "talkdesk": {
+   "careers": "https://www.talkdesk.com/careers",
+   "students": null,
+   "jobs": 44,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 15,
+    "Bellevue": 5,
+    "Porto": 4,
+    "Bengaluru": 2,
+    "Austin": 2,
+    "United States": 2,
+    "Madrid": 1,
+    "Amsterdam": 1
+   },
+   "checked": "2026-12-20"
+  },
+  "temenos": {
+   "careers": "https://www.temenos.com/about-us/careers/",
+   "students": null,
+   "jobs": 39,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Singapore": 7,
+    "Chennai Perungudi": 4,
+    "Johannesburg": 4,
+    "London": 4,
+    "Sydney": 4,
+    "Dubai": 3,
+    "Remote": 3,
+    "Cairo": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "tencent": {
+   "careers": "https://careers.tencent.com/en-us/home.html",
+   "students": null,
+   "jobs": 2002,
+   "early": null,
+   "via": "tencent careers",
+   "checked": "2026-12-14"
+  },
+  "tencent-music-entertainment": {
+   "careers": "https://join.tencentmusic.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "the-trade-desk": {
+   "careers": "https://careers.thetradedesk.com/",
+   "students": null,
+   "jobs": 147,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 44,
+    "Bellevue": 17,
+    "Chicago": 13,
+    "London": 7,
+    "Ventura": 6,
+    "Los Angeles": 4,
+    "Sydney": 4,
+    "Tokyo": 3
+   },
+   "checked": "2026-12-15"
+  },
+  "thought-machine": {
+   "careers": "https://www.thoughtmachine.net/careers",
+   "students": null,
+   "jobs": 28,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Portugal": 15,
+    "United Kingdom": 9,
+    "Singapore": 3,
+    "United States": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "tipalti": {
+   "careers": "https://tipalti.com/company/careers/",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "London": 5,
+    "Tel Aviv District": 5,
+    "Toronto": 2,
+    "Vancouver": 1,
+    "Remote": 1
+   }
+  },
+  "toast": {
+   "careers": "https://careers.toasttab.com/homepage",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "toss": {
+   "careers": "https://toss.im/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "totvs": {
+   "careers": "https://www.totvs.com/trabalhe-conosco/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "trade-republic": {
+   "careers": "https://traderepublic.com/en-de/about#career",
+   "students": null,
+   "jobs": 36,
+   "early": 8,
+   "via": "greenhouse",
+   "checked": "2026-12-15"
+  },
+  "tradeshift": {
+   "careers": "https://tradeshift.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "tradingview": {
+   "careers": "https://www.tradingview.com/careers/",
+   "students": null,
+   "jobs": 25,
+   "early": null,
+   "via": "teamtailor",
+   "cities": {
+    "Limassol": 15,
+    "Tbilisi": 14,
+    "London": 3,
+    "Germany": 1,
+    "Bangkok": 1,
+    "Paris": 1,
+    "Warsaw": 1,
+    "New York": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "traveloka": {
+   "careers": "https://careers.traveloka.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "trend-micro": {
+   "careers": "https://www.trendmicro.com/en_us/about/careers.html",
+   "students": null,
+   "jobs": 216,
+   "early": 7,
+   "via": "workday",
+   "cities": {
+    "Taiwan": 58,
+    "United States of America": 46,
+    "Japan": 20,
+    "Philippines": 15,
+    "Canada": 12,
+    "Australia": 4,
+    "Brazil": 4,
+    "Germany": 4
+   },
+   "checked": "2026-12-14"
+  },
+  "trendyol": {
+   "careers": "https://jobs.lever.co/trendyol",
+   "students": null,
+   "jobs": 28,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Istanbul": 16,
+    "Riyadh": 4,
+    "Bucharest": 2,
+    "Paris": 1,
+    "Ankara": 1,
+    "Kocaeli": 1,
+    "Sivas": 1,
+    "Edirne": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "trimble": {
+   "careers": "https://www.trimble.com/en/careers",
+   "students": null,
+   "jobs": 177,
+   "early": 20,
+   "via": "workday",
+   "cities": {
+    "Westminster": 46,
+    "Lake Oswego": 28,
+    "Dayton": 20,
+    "Alpharetta": 12,
+    "Chennai": 8,
+    "Sunnyvale": 8,
+    "Atlanta": 8,
+    "Portsmouth": 7
+   },
+   "checked": "2026-12-15"
+  },
+  "trip-com-group": {
+   "careers": "https://careers.trip.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "twilio": {
+   "careers": null,
+   "students": null,
+   "jobs": 103,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 102,
+    "Bengaluru": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "tyler-technologies": {
+   "careers": "https://www.tylertech.com/careers",
+   "students": null,
+   "jobs": 240,
+   "early": 15,
+   "via": "jobvite",
+   "cities": {
+    "Plano, TX, United States": 36,
+    "Troy, MI, United States": 23,
+    "Overland Park, KS, United States": 20,
+    "Yarmouth, ME, United States": 18,
+    "Bonifacio Global City, Philippines": 11,
+    "Falmouth, ME, United States": 11,
+    "Lakewood, CO, United States": 8,
+    "Herndon, VA, United States": 6
+   },
+   "checked": "2026-12-20"
+  },
+  "uala": {
+   "careers": "https://www.uala.com.ar/trabajar-en-uala",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "uber": {
+   "careers": "https://jobs.uber.com",
+   "students": null,
+   "jobs": 915,
+   "early": null,
+   "via": "oracle",
+   "cities": {
+    "San Francisco, CA, United States": 296,
+    "New York City, NY, United States": 201,
+    "Sunnyvale, CA, United States": 148,
+    "Chicago, IL, United States": 83,
+    "Seattle, WA, United States": 72
+   },
+   "checked": "2026-12-20"
+  },
+  "ubiquiti": {
+   "careers": "https://careers.ui.com/",
+   "students": null,
+   "jobs": 159,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Taipei": 62,
+    "Riga": 22,
+    "Prague": 14,
+    "Kyiv": 9,
+    "Stockholm": 9,
+    "Pilsen": 6,
+    "Kaunas": 5,
+    "Bucharest": 4
+   },
+   "checked": "2026-12-15"
+  },
+  "ubisoft": {
+   "careers": "https://www.ubisoft.com/en-us/company/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "unity-technologies": {
+   "careers": "https://unity.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "upstox": {
+   "careers": "https://upstox.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "vanta": {
+   "careers": "https://www.vanta.com/company/careers",
+   "students": null,
+   "jobs": 48,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Remote": 24,
+    "London": 11,
+    "Dublin": 9,
+    "Tokyo": 2,
+    "San Francisco": 1,
+    "Sydney": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "veeam": {
+   "careers": "https://careers.veeam.com/",
+   "students": null,
+   "jobs": 215,
+   "early": 5,
+   "via": "greenhouse",
+   "cities": {
+    "San Jose, CA, USA": 30,
+    "Bucharest, Romania": 17,
+    "North Sydney, Australia": 11,
+    "Warsaw, Poland": 10,
+    "Prague, Czechia": 10,
+    "Bangalore, India": 9,
+    "Kuala Lumpur, Malaysia": 7,
+    "Singapore, Singapore": 7
+   },
+   "checked": "2026-12-20"
+  },
+  "veepee": {
+   "careers": "https://jobs.lever.co/veepee",
+   "students": null,
+   "jobs": 70,
+   "early": 3,
+   "via": "lever",
+   "cities": {
+    "Saint-Denis": 30,
+    "Paris": 14,
+    "Barcelona": 8,
+    "Milan": 5,
+    "London": 3,
+    "Düsseldorf": 2,
+    "Santa Oliva": 2,
+    "Lyon": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "veeva-systems": {
+   "careers": "https://careers.veeva.com/",
+   "students": null,
+   "jobs": 874,
+   "early": 7,
+   "via": "lever",
+   "cities": {
+    "Massachusetts": 222,
+    "United Kingdom": 60,
+    "New York": 59,
+    "Spain": 51,
+    "Germany": 46,
+    "Pennsylvania": 39,
+    "Canada": 29,
+    "China": 25
+   },
+   "checked": "2026-12-14"
+  },
+  "vercel": {
+   "careers": "https://vercel.com/careers",
+   "students": null,
+   "jobs": 76,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Francisco": 56,
+    "London": 9,
+    "New York": 5,
+    "Remote": 4,
+    "Sydney": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "verisign": {
+   "careers": "https://www.verisign.com/careers/jobs/",
+   "students": null,
+   "jobs": 16,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Reston": 13,
+    "New Castle": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "verkada": {
+   "careers": "https://www.verkada.com/careers/",
+   "students": null,
+   "jobs": 349,
+   "early": 10,
+   "via": "greenhouse",
+   "cities": {
+    "San Mateo": 189,
+    "London": 19,
+    "New York": 13,
+    "Mexico City": 11,
+    "Austin": 9,
+    "Sydney": 9,
+    "Salt Lake City": 6,
+    "Chicago": 5
+   },
+   "checked": "2026-12-14"
+  },
+  "visa": {
+   "careers": "https://corporate.visa.com/en/careers.html",
+   "students": null,
+   "jobs": 991,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "San Francisco": 109,
+    "Singapore": 102,
+    "Austin": 88,
+    "Bengaluru": 80,
+    "Foster City": 76,
+    "London": 56,
+    "Atlanta": 43,
+    "Pasay": 33
+   },
+   "checked": "2026-12-14"
+  },
+  "visma": {
+   "careers": "https://www.visma.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "wayfair": {
+   "careers": "https://www.wayfair.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "wealthsimple": {
+   "careers": "https://www.wealthsimple.com/en-ca/careers",
+   "students": null,
+   "jobs": 22,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Remote": 22
+   },
+   "checked": "2026-12-14"
+  },
+  "webflow": {
+   "careers": "https://webflow.com/company/careers",
+   "students": null,
+   "jobs": 19,
+   "early": null,
+   "via": "ashby",
+   "checked": "2026-12-20"
+  },
+  "wellhub": {
+   "careers": "https://wellhub.com/careers/",
+   "students": null,
+   "jobs": 73,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Brazil (São Paulo - Hybrid)": 11,
+    "Netherlands (Amsterdam - Hybrid)": 4,
+    "Brazil (Belo Horizonte - Hybrid)": 3,
+    "Germany (Berlin - Hybrid)": 3,
+    "Germany (Munich - Hybrid)": 3,
+    "Mexico (CDMX - Hybrid)": 2,
+    "Germany (Berlin- Hybrid)": 2,
+    "Miami, Florida": 2
+   },
+   "checked": "2026-12-20"
+  },
+  "western-digital": {
+   "careers": "https://www.westerndigital.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-22"
+  },
+  "wex": {
+   "careers": "https://careers.wexinc.com/us/en",
+   "students": null,
+   "jobs": 85,
+   "early": null,
+   "via": "phenom",
+   "cities": {
+    "Remote": 59,
+    "Bengaluru": 20,
+    "Seattle": 8,
+    "Boston": 7,
+    "Chicago": 7,
+    "Dallas": 7,
+    "San Francisco": 5,
+    "Bay Area": 4
+   }
+  },
+  "whatnot": {
+   "careers": "https://www.whatnot.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "wise": {
+   "careers": "https://wise.jobs/",
+   "students": null,
+   "jobs": 351,
+   "early": null,
+   "via": "own_site",
+   "checked": "2026-12-15"
+  },
+  "wisetech-global": {
+   "careers": "https://www.wisetechglobal.com/careers/join-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "wix": {
+   "careers": "https://careers.wix.com/",
+   "students": null,
+   "jobs": 27,
+   "early": null,
+   "via": "unknown",
+   "checked": "2026-12-22"
+  },
+  "wiz": {
+   "careers": "https://www.wiz.io/careers",
+   "students": null,
+   "jobs": 80,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Tel Aviv": 28,
+    "Remote": 22,
+    "New York": 6,
+    "London": 4,
+    "Mumbai": 3,
+    "Bengaluru": 3,
+    "Delhi": 2,
+    "Toronto": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "wolt": {
+   "careers": "https://careers.wolt.com/en",
+   "students": null,
+   "jobs": 274,
+   "early": null,
+   "via": "own_site",
+   "checked": "2026-12-15"
+  },
+  "workday": {
+   "careers": "https://www.workday.com/en-us/company/careers/overview.html",
+   "students": null,
+   "jobs": 362,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Pleasanton": 101,
+    "Reston": 47,
+    "Atlanta": 46,
+    "Ireland": 27,
+    "San Francisco": 27,
+    "Chicago": 24,
+    "Denver": 23,
+    "New York City": 23
+   },
+   "checked": "2026-12-14"
+  },
+  "worldline": {
+   "careers": "https://jobs.worldline.com/",
+   "students": null,
+   "jobs": 197,
+   "early": 52,
+   "via": "successfactors",
+   "cities": {
+    "Bucharest": 27,
+    "Warsaw": 21,
+    "Frankfurt": 14,
+    "Noyelles-lès-Seclin": 14,
+    "Lyon": 13,
+    "Stockholm": 10,
+    "Pune": 9,
+    "Athens": 8
+   },
+   "checked": "2026-12-22"
+  },
+  "xero": {
+   "careers": "https://careers.xero.com/",
+   "students": null,
+   "jobs": 93,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Melbourne": 25,
+    "Vancouver": 22,
+    "Sydney": 19,
+    "Remote": 10,
+    "Auckland": 9,
+    "Wellington": 8,
+    "San Mateo": 7,
+    "London": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "xiaomi": {
+   "careers": "https://hr.xiaomi.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "zalando": {
+   "careers": "https://jobs.zalando.com/en/jobs",
+   "students": null,
+   "jobs": 144,
+   "early": 2,
+   "via": "own_site",
+   "cities": {
+    "Berlin": 45,
+    "Bucharest": 20,
+    "Giessen": 14,
+    "Mönchengladbach": 9,
+    "Lahr": 9,
+    "Ansbach": 6,
+    "Ludwigsfelde": 6,
+    "Remote": 6
+   },
+   "checked": "2026-12-26"
+  },
+  "zebra-technologies": {
+   "careers": "https://www.zebra.com/us/en/about-zebra/careers.html",
+   "students": null,
+   "jobs": 254,
+   "early": 12,
+   "via": "workday",
+   "cities": {
+    "Bengaluru": 35,
+    "Holtsville": 26,
+    "Lincolnshire": 26,
+    "Penang": 22,
+    "London": 12,
+    "Mexico City": 11,
+    "Brno": 10,
+    "Greenville": 10
+   },
+   "checked": "2026-12-15"
+  },
+  "zendesk": {
+   "careers": "https://www.zendesk.com/company/careers/",
+   "students": null,
+   "jobs": 139,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Austin": 27,
+    "Remote": 18,
+    "San Francisco": 16,
+    "Lisbon": 14,
+    "Singapore": 11,
+    "Pune": 10,
+    "Dublin": 9,
+    "Madison": 9
+   },
+   "checked": "2026-12-14"
+  },
+  "zepz": {
+   "careers": "https://zepz.io/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "zerodha": {
+   "careers": "https://careers.zerodha.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "zeta": {
+   "careers": "https://www.zeta.tech/us/careers/",
+   "students": null,
+   "jobs": 31,
+   "early": 1,
+   "via": "lever",
+   "cities": {
+    "Bangalore": 12,
+    "Hyderabad": 10,
+    "Mumbai": 6,
+    "Remote": 3,
+    "Basking Ridge": 3
+   },
+   "checked": "2026-12-26"
+  },
+  "zilch": {
+   "careers": "https://www.zilch.com/uk/careers/",
+   "students": null,
+   "jobs": 18,
+   "early": null,
+   "via": "ashby",
+   "checked": "2026-12-15"
+  },
+  "zillow": {
+   "careers": "https://www.zillow.com/careers/",
+   "students": null,
+   "jobs": 206,
+   "early": 1,
+   "via": "workday",
+   "cities": {
+    "Remote": 90,
+    "Bengaluru": 54,
+    "Mexico City": 17,
+    "Irvine-CA-Michelson Dr": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "zoho": {
+   "careers": "https://www.zoho.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "zoom": {
+   "careers": "https://www.careers.zoom.us/",
+   "students": null,
+   "jobs": 49,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "San Jose": 9,
+    "Tokyo": 9,
+    "Denver": 3,
+    "Dublin": 3,
+    "Malaysia": 2,
+    "Amsterdam": 1,
+    "Bengaluru": 1,
+    "London": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "zscaler": {
+   "careers": "https://www.zscaler.com/careers",
+   "students": null,
+   "jobs": 350,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 115,
+    "Bengaluru": 74,
+    "Santa Clara": 69,
+    "Tokyo": 35,
+    "Mohali": 18,
+    "City of London Corporation": 12,
+    "Bellevue": 10,
+    "Crystal City": 8
+   },
+   "checked": "2026-12-14"
+  }
+ }
+}

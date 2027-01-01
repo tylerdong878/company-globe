@@ -1,0 +1,79 @@
+dataset	name	reason
+tech	Coupang	already in our data: matches Coupang in known_tech.tsv (name or alias)
+tech	Snyk	already in our data: matches Snyk in known_tech.tsv (name or alias)
+tech	Zepz	already in our data: matches Zepz in known_tech.tsv (name or alias)
+tech	Booking.com	already in our data: matches Booking.com in known_tech.tsv (name or alias)
+tech	Genesys	already in our data: matches Genesys in known_tech.tsv (name or alias)
+tech	Lattice	already in our data: matches Lattice Semiconductor in known_semi.tsv (name or alias)
+tech	Chehaoduo	already in our data: matches Guazi in known_tech.tsv (name or alias)
+tech	Hello TransTech	already in our data: matches Hello Inc. in known_tech.tsv (name or alias)
+tech	Hithink RoyalFlush	already in our data: matches Hithink RoyalFlush in known_tech.tsv (name or alias)
+tech	Galaxy Digital	already in our data: matches Galaxy in known_quant.tsv (name or alias)
+tech	Grafana Labs	already in our data: matches Grafana Labs in known_tech.tsv (name or alias)
+ai	Ricursive Intelligence	already in our data: matches Ricursive Intelligence in known_ai.tsv (name or alias)
+ai	Niantic Spatial	already in our data: matches Niantic Spatial in known_ai.tsv (name or alias)
+ai	Reevo	already in our data: matches Reevo in known_ai.tsv (name or alias)
+ai	Profound	already in our data: matches Profound in known_ai.tsv (name or alias)
+ai	CiDi Inc.	already in our data: matches CiDi in known_ai.tsv (name or alias)
+ai	Noetix Robotics	already in our data: matches Noetix Robotics in known_ai.tsv (name or alias)
+ai	Starship Technologies	already in our data: matches Starship Technologies in known_ai.tsv (name or alias)
+ai	Alta Ares	already in our data: matches Alta Ares in known_aero.tsv (name or alias)
+ai	ASI	already in our data: matches ASI in known_ai.tsv (name or alias)
+ai	Noeri	already in our data: matches Noeri in known_ai.tsv (name or alias)
+ai	Scout AI	already in our data: matches Scout AI in known_aero.tsv (name or alias)
+ai	PaleBlueDot AI	already in our data: matches PaleBlueDot AI in known_ai.tsv (name or alias)
+ai	Typeface	already in our data: matches Typeface in known_ai.tsv (name or alias)
+ai	Mythic	already in our data: matches Mythic in known_ai.tsv (name or alias)
+ai	Carbon Robotics	already in our data: matches Carbon Robotics in known_ai.tsv (name or alias)
+ai	Formation Bio	already in our data: matches Formation Bio in known_ai.tsv (name or alias)
+ai	Blaize	already in our data: matches Blaize in known_semi.tsv (name or alias)
+ai	Tensordyne	already in our data: matches Tensordyne in known_ai.tsv (name or alias)
+ai	Collaborative Robotics	already in our data: matches Collaborative Robotics in known_ai.tsv (name or alias)
+ai	Eudia	already in our data: matches Eudia in known_ai.tsv (name or alias)
+ai	Cohere Health	already in our data: matches Cohere Health in known_ai.tsv (name or alias)
+ai	Phaidra	already in our data: matches Phaidra in known_ai.tsv (name or alias)
+aero	Rocket Factory Augsburg	already in our data: matches Rocket Factory Augsburg in known_aero.tsv (name or alias)
+aero	Fire Point	already in our data: matches Fire Point in known_aero.tsv (name or alias)
+aero	Hemeria	already in our data: matches Hemeria in known_aero.tsv (name or alias)
+aero	Parker Aerospace	already in our data: matches Parker Aerospace in known_aero.tsv (name or alias)
+aero	Skyeton	already in our data: matches Skyeton in known_aero.tsv (name or alias)
+aero	Sonaca	already in our data: matches Sonaca in known_aero.tsv (name or alias)
+aero	Schiebel	already in our data: matches Schiebel in known_aero.tsv (name or alias)
+aero	Bittium	already in our data: matches Bittium in known_aero.tsv (name or alias)
+aero	Elettronica	already in our data: matches ELT Group in known_aero.tsv (name or alias)
+aero	Draganfly	already in our data: matches Draganfly in known_aero.tsv (name or alias)
+aero	Volatus Aerospace	already in our data: matches Volatus Aerospace in known_aero.tsv (name or alias)
+aero	Satlantis	already in our data: matches Satlantis in known_aero.tsv (name or alias)
+aero	Mitsubishi Electric space systems	already in our data: matches Mitsubishi Electric Space Systems in known_aero.tsv (name or alias)
+aero	Cirrus Aircraft	already in our data: matches Cirrus Aircraft in known_aero.tsv (name or alias)
+aero	Howmet Aerospace	already in our data: matches Howmet Aerospace in known_aero.tsv (name or alias)
+aero	Albany Engineered Composites	already in our data: matches Albany Engineered Composites in known_aero.tsv (name or alias)
+aero	Barnes Aerospace	already in our data: matches Barnes Aerospace in known_aero.tsv (name or alias)
+semi	ACM Research	already in our data: matches ACM Research in known_semi.tsv (name or alias)
+semi	Amlogic	already in our data: matches Amlogic in known_semi.tsv (name or alias)
+semi	Weebit Nano	already in our data: matches Weebit Nano in known_semi.tsv (name or alias)
+semi	Credo Technology Group	already in our data: matches Credo Technology Group in known_semi.tsv (name or alias)
+semi	Sonix Technology	already in our data: matches Sonix Technology in known_semi.tsv (name or alias)
+quantum	QNu Labs	already in our data: matches QNu Labs in known_quantum.tsv (name or alias)
+quantum	QphoX	already in our data: matches QphoX in known_quantum.tsv (name or alias)
+quantum	Nvidia	already in our data: matches Nvidia in known_ai.tsv (name or alias)
+quantum	ORCA Computing	already in our data: matches ORCA Computing in known_quantum.tsv (name or alias)
+tech	Zhejiang Century Huatong	already in known_tech.tsv as Century Huatong (same company, Zhejiang-registered name)
+ai	Leju Robot	already in known_ai.tsv as Leju Robotics
+ai	Qualcomm AI Research	a division of Qualcomm (known_semi.tsv); divisions get no own record
+aero	Airbus: Toulouse	office note for Airbus, already in known_aero.tsv; not a new company
+aero	ArianeGroup: Trauen	office note for ArianeGroup, already in known_aero.tsv; Trauen is a test site (not pinned)
+aero	Amazon Prime Air	a division of Amazon (known_tech.tsv), and amazon.com robots bars ClaudeBot
+aero	Latécoère: Toulouse Périole, Montredon, Mach One	office note for Latécoère, already in known_aero.tsv
+aero	Hexcel: Salaise-sur-Sanne	office note for Hexcel, already in known_aero.tsv; Hexcel site bars ClaudeBot
+aero	Daher: Toulouse region	office note for Daher, already in known_aero.tsv
+tech	OpenText	own site opentext.com answers 444 (refuses us) so offices cannot be sourced; market cap $8.54bn end-2025 (prior round) is below the bar and the 21,400 (2025) employee figure in Wikipedia was not traced to a non-SEC source
+tech	OutSystems	$9.5bn valuation (Feb 2021) is sourced in Wikipedia only to TechCrunch and Reuters, both barred; outsystems.com/contact 404, no office list found on outsystems.com/company (it says 13 offices)
+tech	Papaya Global	$3.7bn valuation (Sep 2021) per Fortune/NoCamels via Wikipedia, but papayaglobal.com answers 403 and nocamels.com robots gives no answer, so no office source; recheck from another network or via fortune.com
+tech	UKG	ukg.com/company gives no headcount; ukg.com/company/locations is 404; Wikipedia infobox has no employee figure; no valuation source in reach
+tech	Payoneer	settled by the earlier reason: listed below $10bn market cap with fewer than 5,000 employees
+tech	Careem	settled by the earlier reason: last stated valuation $1bn (2016-2017), below the $2bn bar
+tech	Kaspi.kz	not settled: Wikipedia gives only an IPO-implied $6.5bn market cap and no headcount; ir.kaspi.kz is a script page with no figures; needs a 2025-2026 market-cap source
+tech	MessageBird	now Bird (bird.com/about: "2011 Founded as MessageBird"); no English Wikipedia page and no valuation, headcount or office list found on bird.com/about or bird.com/careers; the 2021 valuation was not sourced in reach
+tech	McAfee	mcafee.com about page answers 403 (refuses us); no other first-party source in reach
+tech	Talkdesk	not settled: no English Wikipedia page (/wiki/Talkdesk 404) and talkdesk.com/company/about-us/ is 404; the 2021 $10bn valuation was not sourced in reach

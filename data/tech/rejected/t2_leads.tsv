@@ -1,0 +1,9 @@
+name	reason
+Rippling	Re-checked 2026-12-15: HQ San Francisco (430 California Street, first address in rippling.com JSON-LD), but its only valuation source is TechCrunch ($16.8bn, May 2025; barred) via Wikipedia's unicorn list; SiliconANGLE REST search returned 403; no 5,000-staff source found
+ClickHouse	Re-checked 2026-12-15: notable ($2bn valuation, Oct 2021, Bloomberg via Wikipedia unicorn list; also businesswire Series B release) but no HQ city: clickhouse.com/legal/privacy-policy gives only "c/o Goodwin Procter LLP, 601 Marshall St, Redwood City" (a law firm's address); Wikipedia says HQ "in the San Francisco Bay Area" and "incorporated in San Francisco, California, in September 2021"; left for a human
+Clay	Re-checked 2026-12-15: clay.com/privacy has no address and clay.com/terms is 404; still no page naming an HQ; borderline AI-native
+Kingsoft Office Software	Re-checked 2026-12-15: 4,558 staff (2023) on en Wikipedia is under 5,000; no market-cap source (companiesmarketcap slug kingsoft-office 404, search.do returns nothing; TechNode REST search gave no market value)
+Hundsun Technologies	Re-checked 2026-12-15: no market-cap or headcount source (companiesmarketcap search empty; TechNode only a 2014 item; en Wikipedia 404)
+Kingdee	Re-checked 2026-12-15: no market-cap or headcount source (companiesmarketcap search empty; en Wikipedia infobox has no employee figure)
+Insta360	Re-checked 2026-12-15: no market-cap source (companiesmarketcap slug insta360 404; TechNode IPO article of 2025-06-25 states no market value); en Wikipedia gives no headcount
+Tongcheng Travel	Re-checked 2026-12-15: no market-cap or headcount source (companiesmarketcap search empty; TechNode search gave no figure; en Wikipedia titles Tongcheng_Travel and Tongcheng_Travel_Holdings 404)

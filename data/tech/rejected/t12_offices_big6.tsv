@@ -1,0 +1,8 @@
+name	reason
+Flutter Entertainment	Own contact page (flutter.com/contact-us/, checked 2026-12-19) names only the New York operational HQ and Dublin registered office, both held; /about-us/our-locations/ is 404
+Bolt	Own careers page (bolt.eu/en/careers/, checked 2026-12-19) names HQ Tallinn and key hubs London, Warsaw, Bucharest, Berlin, all held; no other office cities in the page text
+Amadeus	amadeus.com/en/contact-us returns an Incapsula block page (2026-12-19); not worked around
+LY Corporation	Own overview page (lycorp.co.jp/en/company/overview/) gives only the Tokyo HQ (held); its Business Development Outside of Japan page (/en/company/global/, checked 2026-12-19) describes Taiwan, Thailand and Indonesia by country with a "Major locations" map that has no city names in the HTML
+Sega Sammy Holdings	Own Group Companies List (segasammy.co.jp/en/corp/group/, checked 2026-12-19): domestic subsidiaries all at the Tokyo HQ (Osaki Garden Tower, Shinagawa) or other Tokyo wards, plus a darts rental firm in Sendai and a golf club in Chitose (not offices); the overseas tab is not in the HTML
+Nexon	Own About page (company.nexon.co.jp/en/about/#location, checked 2026-12-19): the Location section is not in the HTML (no city names in the page text)
+Casio	Own profile page links only the HQ access map (locator.casio.com, map widget with no office list in HTML); no office/R&D list found

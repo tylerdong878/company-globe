@@ -1,0 +1,111 @@
+name	reason
+Quanta Computer	barred: quantatw.com refused us in wave 38 (BRIEF never-contact list); not contacted
+Wistron	barred: refused us in waves 37-38 (BRIEF); not contacted
+LY Corporation	barred: www.lycorp.co.jp on the wave 45 never-contact list; not contacted
+Transsion	barred: transsion.com on the wave 41 never-contact list; not contacted
+Dahua Technology	barred: www.dahuatech.com (100-second crawl delay, wave 40 list); not contacted
+Flink	barred: www.goflink.com on the wave 42 never-contact list; not contacted
+Coolblue	barred: www.coolblue.nl on the wave 45 never-contact list; not contacted
+Arista Networks	barred: www.arista.com on the wave 50 never-contact list; not contacted
+Inspur	barred: www.inspur.com on the wave 50 never-contact list; not contacted
+Roper Technologies	barred: www.ropertech.com on the wave 50 never-contact list; not contacted
+CoinDCX	barred: coindcx.com on the wave 41 never-contact list; not contacted
+Getir	barred: getir.com on the wave 45 never-contact list; not contacted
+IFS	barred: IFS refused us in wave 38 (BRIEF); not contacted
+Zepto	barred: www.zepto.com on the wave 41 never-contact list; not contacted
+Amadeus	barred: jobs.amadeus.com on the wave 46 list and amadeus.com in the inherited bar list; not contacted
+Hexagon AB	hexagon.com answered HTTP 403 on the home page (refusal); no data
+Akamai	www.akamai.com answered HTTP 403 (/company/locations); no data
+Revolut	www.revolut.com answered HTTP 403; no data
+Check Point	www.checkpoint.com/careers/ answered HTTP 202 (refusal) after the contact page was read; the stored extract has street lines without cities, so nothing written
+Swiggy	www.swiggy.com answered HTTP 403; no data
+Capcom	www.capcom.co.jp answered HTTP 403; no data
+Autodesk	www.autodesk.com answered HTTP 403; no data
+Nykaa	www.nykaa.com answered HTTP 403; no data
+Kalshi	kalshi.com answered HTTP 429; its Ashby board shows only New York (our HQ) on-site roles
+Giant Network	www.ztgame.com returned a near-empty page (refusal) after the about page; about/contact text gave no office addresses
+Futu	futuholdings.com/careers answered HTTP 500 (stopped); contact page gives only the Hong Kong HQ
+KE Holdings	www.ke.com home page disallowed by robots.txt; investors.ke.com barred
+Kuaishou	www.kuaishou.com home page disallowed by robots.txt
+OpenSea	opensea.io home page disallowed by robots.txt
+Acer	www.acer.com robots.txt gave no answer (stay away)
+Paychex	paychex.com/careers redirects to a host whose robots.txt gave no answer; /locations lists sales branches by state only
+Meta	meta.com pages give only the Menlo Park HQ; metacareers.com/locations returned an almost empty page (treated as a refusal)
+Garmin	garmin.com careers pages are script-rendered with no locations in the HTML
+Huawei	huawei.com/en/contact-us gives only the Shenzhen HQ; consumer-support country offices are given by postcode and street only, not used
+CRED	Lever board 'cred' is not linked from cred.club and only 6 of 15 postings name CRED
+Carvana	Greenhouse board locations are inspection centres, hubs and vending machines (excluded site types); no office list found
+Playtech	playtech.com/locations names countries only (Austria, Bulgaria, Cyprus, Estonia, Gibraltar, Israel, Italy, Latvia, Malta, Peru, Ukraine), no cities
+Grafana Labs	remote-first: Greenhouse board (97 postings) has no city with 2+ on-site roles
+Hopper	careers page: offices given up in 2020; Ashby board has remote roles only
+Webflow	careers page describes remote work; no office list beyond the San Francisco HQ
+Chainguard	Greenhouse board: all roles remote; JSON-LD address is a mailbox suite (STE 56555)
+Kraken	Ashby board: remote roles only; JSON-LD address in Cheyenne is a registered-agent style suite
+Circle	Ashby board 'circle' (4 postings) remote only; no office list on circle.com
+Consensys	Greenhouse/Ashby boards remote only
+Wealthsimple	Ashby board (26 postings) shows no city other than the Toronto HQ with 2+ on-site roles
+Netlify	Greenhouse board 2 postings, remote
+Polymarket	Ashby board on-site roles only in New York (our HQ)
+Zilch	Ashby board: London (our HQ) hybrid and Lithuania remote only
+Groww	Greenhouse board: Bengaluru (our HQ) only
+Age of Learning	Greenhouse board: Glendale (our HQ) only
+Razorpay	Greenhouse board: Bengaluru 15 (our HQ) and 'Malaysia' 2 without a city
+BrowserStack	Workday board (19 postings) has no city with 2+ postings
+JumpCloud	contact page address is a mailbox suite (1521 Blake St, STE 52489); no other office
+Animoca Brands	contact page gives the Hong Kong HQ and 211 McIlwraith Street, Princes Hill VIC (a residential suburb); held for a human, not written
+Unity Technologies	unity.com/our-company says 'more than 45 locations' but lists none
+Shopify	careers page location filter lists remote regions only
+Naver	navercorp.com/company/contact lists only Seongnam addresses (our HQ city)
+Zerodha	contact page lists retail branch offices (75+ branches and partner offices); not main offices
+Foxconn	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Meituan	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+OPPO	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Lufax	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+ASUS	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+M3	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Edenred	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Sega Sammy Holdings	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Hundsun Technologies	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Bilibili	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+DATEV	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Casio	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Eternal	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+PagBank	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Nexon	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+East Money	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Hithink RoyalFlush	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Kanzhun	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Nemetschek	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Creditas	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+DraftKings	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Physics Wallah	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+TOTVS	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Bilt Rewards	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+CARS24	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Dream Sports	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+OYO	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Sorare	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Udaan	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Software AG	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Ualá	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+VerSe Innovation	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Constellation Software	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Full Truck Alliance	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Kakao	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Sea	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+BharatPe	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Cloud Software Group	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Mobile Premier League	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+ShareChat	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Toss	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Bitso	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Zepz	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+CloudWalk	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Loft	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Nuvemshop	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+DiDi	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Kaspi.kz	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Deel	no office beyond the HQ found on the home, contact, about or careers pages read 2026-12-27 (wave 50 scan); no firm-linked job board with 2+ on-site postings in another city
+Shein	shein.com pages read are shop pages; no careers or contact page with offices reached (us.shein.com/careers and /contact 404)
+PDD Holdings	pddholdings.com careers and contact paths 404; investor.pddholdings.com barred; no offices found
+Qihoo 360	360.cn about/contact pages read 2026-12-27 gave no office addresses beyond the Beijing HQ

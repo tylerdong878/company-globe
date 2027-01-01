@@ -1,0 +1,42 @@
+name	reason
+Fireblocks	founded: fireblocks.com/about gives the 2017 Lazarus hack as the origin story but no founding year; en.wikipedia /wiki/Fireblocks 404
+Pendo	founded: pendo.io/about and home page state no year; en.wikipedia /wiki/Pendo.io 404; /newsroom/ 404. Employees '850+' is a floor: not written
+Island	founded: island.io/about and home page state no year; en.wikipedia /wiki/Island_(company) 404
+Razorpay	founded: razorpay.com/about says 'Founded by IIT Roorkee alumni' with no year; home redirects to /us/; en.wikipedia /wiki/Razorpay 404
+PointClickCare	founded: about page says '20+ years ... founder-led' and 'almost a quarter century' (no year); en.wikipedia /wiki/PointClickCare 404
+Grafana Labs	founded: grafana.com home has no year, /press/ returns an empty body (JS); en.wikipedia /wiki/Grafana_Labs 404
+Faire	founded: faire.com /about, /careers and home are JS shells (27-4769 chars, no year); en.wikipedia /wiki/Faire_(company) 404
+Tabby	founded: tabby.ai/en-AE and /about are short JS pages with no year; en.wikipedia /wiki/Tabby_(company) 404
+Hundsun Technologies	founded: hundsun.com/en is a 4-char JS shell; en and zh Wikipedia titles tried are 404
+DriveWealth	founded: press-release boilerplate ('About DriveWealth: DriveWealth is a global B2B financial technology platform...') and /company/who-we-are/ state no year; en.wikipedia /wiki/DriveWealth 404
+M3	founders: corporate.m3.com/en/corporate lists 'Established September 2000' (as So-net M3) and Itaru Tanimura as Representative Director, not as founder
+Check Point	products: checkpoint.com /products/, /quantum/, /cloudguard/, /harmony/, /infinity/ no longer name the Quantum/CloudGuard/Harmony families in page text ('Cyber Security Platform (Formerly Infinity)'); en.wikipedia infobox products are generic categories. Held
+Qonto	products: qonto.com/en lists generic features (business account, cards, invoicing, Qonto AI); card tier 'Ultra' only. No main named products
+Mambu	products: mambu.com/en nav lists 'Core, Payments, Agentic' (generic labels)
+Nuvei	products: nuvei.com nav lists generic solutions (Pay-ins, Payouts, Global acquiring...)
+Checkr	products: checkr.com nav lists generic products (Continuous checks, Fraud detection)
+HighRadius	products: highradius.com product menu is generic module names (Accounts Receivable Software, AP Automation, Treasury Management...)
+Pleo	products: pleo.io/en lists generic features (Company cards, Expense management, Reimbursements)
+Creditas	products: creditas.com lists loan categories (Empréstimo com garantia de veículo/imóvel, consignado) not named products
+Kavak	products: kavak.com/mx: buying/selling/financing used cars, no named products
+Back Market	products: backmarket.com/en-us/about-us describes the marketplace; no named products
+Veepee	products: www.veepee.com redirects to veepee.fr (home 785 chars, /en/ 404); no brands page read
+Doctolib	products: doctolib.fr domain refused (pro.doctolib.fr in wave 41): not contacted; en.wikipedia /wiki/Doctolib 404
+Fiserv	founders: en.wikipedia infobox has no founders row (formation); not written
+Allegro	founders: pl.wikipedia Allegro.pl says it was founded by the company Surf Stop Shop (idea by Arjan Bakker): no personal founders written
+HP Inc.	founders: en.wikipedia HP Inc. infobox has no founders row (2015 split of Hewlett-Packard)
+NICE	founders: en.wikipedia NICE_Ltd. infobox has no founders row ('The computer engineers that founded NiCE')
+Corpay	founders: en.wikipedia Corpay infobox has no founders row ('predecessor company was founded in 1986')
+Retool	founders held: ycombinator.com/companies/retool lists 'Founders David Hsu Founder/CEO' only and retool.com/blog/author/david-hsu calls him 'the founder and CEO'; third-party pages (not read) name Anthony Guo as co-founder, so a one-name list was not written. Replaces the earlier Retool line
+Inventec	founders held: inventec.com/en/about names 'Kou-I Yeh Group Chairman & Founder' only; other co-founders may exist, so a one-name list was not written. Products: /en/products lists categories (Enterprise & Cloud Data Center, Personal Systems)
+Manhattan Associates	founders: manh.com/about-us says 'In 1990, five technology experts working on a project for Jockey...' without names; en.wikipedia /wiki/Manhattan_Associates 404
+Advance Intelligence Group	founders: advancegroup.com/about-us mentions only 'Jefferson and his team since Advance Intelligence Group was founded in 2016' (investor quote); no founder list
+Groww	founders: groww.in/about-us names no founders
+Foxconn	products: foxconn.com/en-us lists 'Services and Products' / '3+3+3' strategy, no named products (contract manufacturer)
+Luxshare Precision	products: luxshare-ict.com/en has no named products (contract manufacturer)
+Flex	products: flex.com lists product categories (Busway, Switchgear, Power modules) and subsidiary brands (Anord Mardix, JetCool), not main named products
+Jabil	products: jabil.com describes manufacturing services for other brands; no named products
+Compal Electronics	products: compal.com/en-us lists categories (Smart Display, IoT, Networking, Smartphones); no named products
+Lufax	products: ir.lufaxholding.com says 'financing products designed principally to address the needs of small business owners'; no product names
+GMO Internet Group	products: group.gmo/en service list and business pages load their lists by script (no names in text)
+Cato Networks	products: catonetworks.com home and /platform/ returned empty text (script-built pages)

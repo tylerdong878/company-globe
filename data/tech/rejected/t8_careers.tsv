@@ -1,0 +1,32 @@
+name	reason
+Genesys	www.genesys.com robots.txt bars ClaudeBot/anthropic-ai/Claude-Web or * for the site; skipped
+Strava	www.strava.com robots.txt bars us; skipped
+Spotify	Lever 'spotify' answers 200 with 0 postings; Greenhouse 'spotify' 404
+Shopify	Ashby 'shopify' and Greenhouse 'shopify' 404
+Deel	Ashby 'deel' answers 200 with 0 postings; Greenhouse and Lever 'deel' 404
+Postman	Greenhouse, Ashby and Lever 'postman' 404
+Whatnot	Ashby, Greenhouse and Lever 'whatnot' 404
+Tradeshift	Greenhouse 'tradeshift' 404; Workable 'tradeshift' account has 0 jobs; Personio host robots.txt denies
+Mambu	Greenhouse/Lever 'mambu' 404; Workable 404; mambu.jobs.personio.de robots.txt denies
+Tipalti	Greenhouse/Lever 'tipalti' 404; Workable 404
+ServiceTitan	Greenhouse 'servicetitan' 404; Workday servicetitan.wd1 site 'ServiceTitan' answers 200 with 0 postings (External, Careers 404; wd5 422)
+Mews	Greenhouse/Ashby 'mews' 404; Workable 404
+Rapyd	Greenhouse/Lever 'rapyd' 404; Workable 'rapyd' account has 0 jobs
+HiBob	Greenhouse/Ashby/Lever 'hibob' 404 (targets list its ATS as HiBob's own)
+Acronis	Greenhouse 'acronis' 404; Workable 404
+Bending Spoons	Ashby 'bendingspoons' 404
+Exabeam	Greenhouse 'exabeam' answers 200 with 0 postings; Workday exabeam on wd1/wd5 (External, Exabeam, Careers) 422
+DriveWealth	Greenhouse/Lever 404; Workable 'drivewealth' account has 0 jobs
+TradingView	Greenhouse/Lever/Ashby 'tradingview' 404
+Nuvei	Greenhouse/Lever/Ashby 'nuvei' 404; Workday nuvei on wd1/wd3 (sites Nuvei, External, Careers) 422
+Glovo	Greenhouse/Ashby 'glovo' 404; Workable 'glovo' account has 0 jobs
+Clio	Greenhouse/Lever 'clio' 404; Workable 'clio' is another firm (Klyomuse)
+Moon Active	Greenhouse 'moonactive' 404; Workable 404
+Nexthink	Greenhouse/Lever 'nexthink' 404; Workable 'nexthink' account has 0 jobs
+Bilt Rewards	Greenhouse 'bilt'/'biltrewards' and Ashby 'bilt' 404
+Ualá	Lever 'uala' 404; Workable 'uala' account has 0 jobs
+Getir	Lever 'getir' 404; Workable 'getir' account has 0 jobs; getir.jobs.personio.de robots.txt denies
+CARS24	Lever 'cars24' 404; Workable 'cars24' account has 0 jobs
+Wayfair	Greenhouse 'wayfair' 404
+Unity Technologies	Greenhouse 'unity3d' 404
+SAS Institute	www.sas.com robots.txt bars us; skipped

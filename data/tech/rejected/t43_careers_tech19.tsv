@@ -1,0 +1,10 @@
+name	reason
+WiseTech Global	careers page links SmartRecruiters 'WiseTechGlobal'; api.smartrecruiters.com robots.txt disallows all but LinkedInBot, and the careers.smartrecruiters.com page shows only grouped previews with no total (2026-12-27); no count
+Moon Active	careers page https://www.moonactive.com/careers/ loads its list by script through a WordPress Ashby-sync plugin; its sitemap lists pages only and the Ashby board 'moonactive' (0 postings) is not linked (2026-12-27); no count
+Huawei	career.huawei.com list API (/reccampportal/services/portal/portalpub/getJob/...) answered HTTP 403 (2026-12-27); refusal, not retried; no count
+Alibaba Group	not contacted: talent.alibaba.com shares the alibaba.com domain with damo.alibaba.com (BRIEF wave 46 never-contact list) and my whole-domain refusal memory blocked it; held for a human to decide whether the host-level rule allows talent.alibaba.com
+Nexthink	https://nexthink.com/company/careers/jobs (HTTP 200, 2026-12-27) loads its job search by script; no board named in its HTML or page data; no count
+Tradeshift	https://tradeshift.com/careers/ (HTTP 200, 2026-12-27) has no job or board link in its HTML; no count
+Eternal	https://www.eternal.com/careers/ (HTTP 200, 2026-12-27) has no job or board link in its HTML; no count
+OPPO	careers.oppo.com is a script shell; its main bundle names only page routes (/recruitment/post), no list API (2026-12-27); no count
+Shein	careers.shein.com answers a 1.7 KB script shell with no script sources in its HTML (2026-12-27); no count

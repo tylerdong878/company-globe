@@ -1,0 +1,11 @@
+name	reason
+Playtech	SmartRecruiters Playtech: no 200 answer
+Nemetschek	SmartRecruiters NemetschekSE2: no 200 answer
+Entain	SmartRecruiters Entain: no 200 answer
+Playtech	SmartRecruiters board found in wave 22, but api.smartrecruiters.com robots.txt bars our agents (ROBOTS_DENY, 2026-12-19); no count
+Nemetschek	SmartRecruiters board found in wave 22, but api.smartrecruiters.com robots.txt bars our agents (ROBOTS_DENY, 2026-12-19); no count
+Entain	SmartRecruiters board found in wave 22, but api.smartrecruiters.com robots.txt bars our agents (ROBOTS_DENY, 2026-12-19); no count
+Epic Systems	Avature board careers.epic.com/jobs/search loads (HTTP 200, 2026-12-19) but is script-rendered: no count or job links in the HTML; existing link-only line kept
+Dayforce	Dayforce board jobs.dayforcehcm.com/en-US/mydayforce/CANDIDATEPORTAL loads (HTTP 200, 2026-12-19) but the HTML holds no total; JSON search API answered 403 (2026-12-19), treated as a block
+Worldline	jobs.worldline.com loads (HTTP 200, 2026-12-19) but no count in the HTML; SuccessFactors feed not tried before the deadline
+Jack Henry & Associates	Avature board careers.jackhenry.com redirects SearchJobs to the home page; no count in the HTML (2026-12-19)

@@ -1,0 +1,18 @@
+name	reason
+Clio	www.clio.com/about/careers/ answered HTTP 403 (2026-12-20); no Greenhouse/Lever/Ashby board under slugs clio, goclio, themis
+Getir	getir.com homepage and /en/careers/ answered HTTP 403 (2026-12-20); no Greenhouse/Lever/Ashby board under slug getir
+Futu	futuholdings.com/en/careers and /careers answered HTTP 500 (2026-12-20); no Greenhouse/Lever/Ashby board under futu, futuholdings, moomoo
+Pro Medicus	promed.com.au homepage has no careers/jobs link and /careers is 404 (2026-12-20); no Greenhouse/Lever/Ashby board under promedicus, visage, visageimaging
+Mobile Premier League	mpl.live homepage has no careers/jobs link; /careers and /jobs are 404 (2026-12-20); no Greenhouse/Lever/Ashby board under mpl, mobilepremierleague, galactus, mplgaming
+IFS	ifs.com/careers answered HTTP 429 bot wall (2026-12-20); Workday guesses ifs.wd3 sites IFS and careers answered 422; no Greenhouse/Lever/Ashby board under ifs, ifsworld
+Nuvemshop	count left out: careers page nuvemshop.com.br/trabalhe-na-nuvemshop links an InHire board (nuvemshop-tiendanube.inhire.app) whose robots.txt bars us (2026-12-20); link-only line written; no Greenhouse/Lever/Ashby board under nuvemshop, tiendanube
+Genesys	Workday board genesys.wd1.myworkdayjobs.com/Genesys answers (189 postings, 2026-12-20) but genesys.com's robots.txt bars our agents (prior waves), so the firm stays out
+Flutter Entertainment	Workday guess flutterbe.wd3.myworkdayjobs.com/FlutterUKI_External holds only 3 postings (UK&I brands subset, 2026-12-20), not a group count; flutterint.wd3 guesses answered 422
+Sage Group	Workday guesses sage.wd3.myworkdayjobs.com sites Sage, External, SageCareers, sagecareers answered 422 (2026-12-20)
+Fanatics	Workday guesses fanatics.wd1/wd5 sites Fanatics, fanatics_careers, External, FanaticsCareers answered 422 (2026-12-20)
+Booking Holdings	Workday guesses bookingholdings.wd1 sites BKNG, External, BookingHoldings, Careers answered 422 (2026-12-20)
+Dassault Systèmes	Workday guesses dassaultsystemes.wd3 sites 3DS, External, Careers answered 422 (2026-12-20)
+Experian	Workday guesses experian.wd3 sites Experian, External answered 422 (2026-12-20); SmartRecruiters API robots-barred (wave 31)
+Dahua Technology	count left out: join-the-team careers page names no job board (link-only line written)
+OBIC	count left out: obic.co.jp/recruit/ names no job board (link-only line written)
+Baidu	talent.baidu.com/jobs/social-list shows '1583条 职位信息' (2026-12-20) and talent.baidu.com has no robots rules (404), but www.baidu.com's robots.txt bars our agents, so the firm stays out

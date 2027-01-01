@@ -1,0 +1,32 @@
+name	reason
+Zebra Technologies	Workday guesses zebra.wd1 Zebra_Careers/External answered 422; zebra.com global-locations page loads its list by script (no offices in the HTML), checked 2026-12-15
+NetApp	Workday guesses netapp.wd1 NetAppCareers/External answered 422; www.netapp.com answered 403
+Verisign	Workday guess verisign.wd1 VerisignCareers answered 422; careers page names no office cities
+Supermicro	Workday guesses answered 422; www.supermicro.com answered 403
+Garmin	Workday guesses garmin.wd1 Garmin/External answered 422; careers page names no office cities (locations page lists retail stores only)
+Bentley Systems	Workday guesses answered 422 (offices added from the contact page instead)
+Corpay	Workday guess fleetcor.wd1 Ext_Careers answered 422
+Jack Henry & Associates	Workday guesses jackhenry.wd1 External_Careers/JHA answered 422
+Unity Technologies	Workday guesses unity.wd1 answered 422; Greenhouse unity3d empty; contact page names no offices
+Procore	Workday guesses answered 422; Greenhouse procoretechnologies empty; contact page names no offices
+Wayfair	Workday wayfair.wd1 answered 401; Greenhouse wayfair empty
+Akamai	www.akamai.com answered 403 (Workday 422 in wave 9)
+Delivery Hero	www.deliveryhero.com answered 403
+Prosus	Ashby board prosus: 12 postings, all Amsterdam (already listed)
+Animoca Brands	Lever board animocabrands: 13 postings, Hong Kong 9, China 3, Dubai 1; no new city with 2+ on-site postings
+Wealthsimple	Ashby board wealthsimple: 22 postings, all remote
+Dassault Systèmes	3ds.com contact-information page answered 503
+Zalando	corporate services-and-contact page names no office cities
+Worldline	contact page is a form; names no office cities
+Allegro	about.allegro.eu contact page lists legal entities only
+Klarna	no Greenhouse or Lever board answered; homepage has no locations link
+DraftKings	Greenhouse draftkings empty (Dublin and Raleigh added from the careers site instead)
+Nexthink	Greenhouse and Lever empty (Madrid and Bengaluru added from the careers page)
+Highspot	Greenhouse, Lever and Ashby slugs highspot empty
+Glovo	Greenhouse and Ashby slugs glovo empty
+Dream Sports	Greenhouse and Lever slugs dreamsports empty
+Upstox	Lever slug upstox empty
+CARS24	Lever slug cars24 empty
+ShareChat	Lever slug sharechat empty
+Mobile Premier League	Lever slug mpl empty
+DraftKings	wave-9b merge: Dublin and Raleigh dropped; they rest only on careers-blog post titles

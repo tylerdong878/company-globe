@@ -1,0 +1,7 @@
+name	reason
+Trip.com Group	Already in known_tech.tsv (Trip.com Group, alias Ctrip, Singapore): not a new record; its HKEX annual report was not read this round
+Alan	Health insurer (schema excludes insurers), though tech.eu 25 Jun 2026 reports a EUR 480m Series G valuing it at EUR 5.5bn and 850 staff; Paris-based, founded 2016
+Tanium	Own press release of 28 Jan 2021 (tanium.com, $150m round) states no valuation; Wikipedia infobox gives 2,000 employees; no 2021-or-later valuation source read. The schema names Tanium as a security example, so a human may want to find a stated 2021+ valuation
+Monday.com	Listed (Nasdaq MNDY) but 3,155 employees (2025, Wikipedia infobox); stockanalysis.com market-cap history (S&P Global data) gives $11.74B at 31 Dec 2024 and $7.61B at 31 Dec 2025, no 2025 or 2026 date at or above $10bn stated on the page read
+Krafton	Listed (KRX 259960); stockanalysis.com gives KRW 14.21T at 30 Dec 2024 and KRW 10.98T at 30 Dec 2025 (no USD figure stated, about USD 7-8bn at end 2025); Wikipedia infobox employees >=3,400; unsettled
+Toss (Viva Republica)	Wikipedia's $7.4bn valuation cites only TechCrunch and Forbes (both barred); toss.im sitemap (12 URLs) has no funding page; no allowed source read

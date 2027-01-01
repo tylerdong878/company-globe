@@ -1,0 +1,62 @@
+name	reason
+Xiaohongshu	barred by its robots.txt (brief, wave 26); not fetched
+Cloud Software Group	founders: cloud.com/about-us says it came from 'the merger of Citrix and TIBCO in 2022' (a formation, no founders) (read 2026-12-21)
+GoDaddy	employees: aboutus.godaddy.net overview says '~6k Nearly 6 thousand employees' (approximate, not written) (read 2026-12-21)
+KE Holdings	products: investors.ke.com answered 403 Access Denied (2026-12-21)
+Roper Technologies	products: investors.ropertech.com answered 403 Access Denied (2026-12-21)
+IFS	ifs.com answered 429 (Vercel Security Checkpoint) again (2026-12-21); not retried
+Contentful	contentful.com answered 429 (Vercel Security Checkpoint) again (2026-12-21); not retried
+SentinelOne	sentinelone.com answered 429 (Vercel Security Checkpoint) again (2026-12-21); not retried
+Personio	personio.com answered 429 (Vercel Security Checkpoint) again (2026-12-21); not retried
+Fiserv	founders: fiserv.com/en/about-fiserv.html ('Who We Are', 3k chars) names no founders (2026-12-21)
+PointClickCare	founded: pointclickcare.com/company/about-us/ (2026-12-21) names 'Dave Wessinger, Co-Founder and CEO' but states no founding year
+Delivery Hero	products: ir.deliveryhero.com renders 63 chars (JS) (2026-12-21)
+Global Payments	products: investors.globalpayments.com names no products; company.globalpayments.com answered a bot check ('Just a moment...', 403) (2026-12-21); not retried
+NetApp	products: investors.netapp.com overview names no products (2026-12-21)
+Hexagon AB	products: investors.hexagon.com names no products; hexagon.com answered 403 in wave 34, not retried (2026-12-21)
+1Password	founders: 1password.com/about-us 404 (2026-12-21)
+Contentsquare	products: contentsquare.com menu (2026-12-21) gives 'Sense AI', 'Agent Intelligence', MCP and generic capabilities; 'Hotjar' appears only in a footer info link; not written
+Embracer Group	products: embracer.com/about (2026-12-21) names operating groups (Fellowship Entertainment, Coffee Stain Group) and 'nearly 5,000 people' (approximate); no products written
+Cato Networks	products: catonetworks.com/platform/ and /platform/cato-management-application-cma/ render no text (JS); sitemap slugs only (cato-api, cato-client, cato-management-application-cma) (2026-12-21)
+Blockchain.com	products: blockchain.com/wallet titled 'The only crypto wallet you'll ever need' (no product name); /exchange renders no text (2026-12-21)
+Procore	products: procore.com sitemap /platform/ pages are generic (analytics, maps, reports, document-management) (2026-12-21)
+Nuvei	products: nuvei.com sitemap /solutions/ pages are generic services (2026-12-21)
+Mollie	products: mollie.com sitemap /products/ pages are generic (checkout, invoicing, capital, tap-app); not written (2026-12-21)
+Amadeus	products: amadeus.com/sitemap.xml gives no URLs our parser could read (2026-12-21)
+Epic Systems	products: epic.com/sitemap.xml 404 (2026-12-21)
+Mambu	products: mambu.com sitemap gives only generic pages (cloud-banking-platform, embedded-finance-solutions) (2026-12-21)
+Back Market	products: backmarket.com sitemaps list device listings, not Back Market products (2026-12-21)
+Flix	founders: de.wikipedia Flix_SE 404 (2026-12-21)
+Motorola Solutions	founders: de.wikipedia Motorola_Solutions infobox gives Gründung 4 January 2011 and no Gründer row (2026-12-21)
+Fiserv	founders: de.wikipedia Fiserv infobox gives Gründung 1984, no Gründer row (2026-12-21)
+Topicus.com	founded: nl.wikipedia Topicus 404 (2026-12-21)
+NICE	founders: de.wikipedia NICE_Systems 404 (2026-12-21)
+1Password	founders: de.wikipedia 1Password has no company infobox or founder statement our parser found (2026-12-21)
+Odoo	founded: fr.wikipedia Odoo infobox has no founding row our parser found (2026-12-21)
+Delivery Hero	products: deliveryhero.com/sitemap.xml answered 403 (2026-12-21)
+Glovo	products: glovoapp.com sitemaps listed in robots.txt answer 404 (2026-12-21)
+Procore	products: procore.com sitemap pages (ai/agents/*, bid-management, bim, capital-management) are generic feature names (2026-12-21)
+Island	founded: island.io press releases (Series F; SOC2, read 2026-12-21) 'About Island' boilerplate states no founding year
+Grafana Labs	founded: grafana.com/blog/grafana-labs-series-d (read 2026-12-21) states no founding year
+PointClickCare	founded: pointclickcare.com/newsroom/ (read 2026-12-21) has no boilerplate founding year
+Clio	founded: clio.com sitemaps answer 403 (2026-12-21)
+Faire	founded: faire.com sitemaps are .xml.gz, not read (2026-12-21)
+CompuGroup Medical	cgm.com robots.txt denies our agents for /, /usa_en/ and /deu_de/ (2026-12-21)
+Alibaba Health	www.alihealth.cn robots.txt denies our agents (2026-12-21)
+Amadeus	amadeus.com/sitemap.xml answered an Incapsula bot-check page (2026-12-21); not retried
+Hexagon AB	hexagon.com/products/all-products answered a bot check ('Just a moment...', 403) (2026-12-21); not retried
+NetApp	www.netapp.com answered 403 Access Denied again (2026-12-21)
+Check Point	products: checkpoint.com/products/ (A-Z, read 2026-12-21) uses generic names (Firewall Models, SASE, Email Security); only 'ThreatCloud AI' is a name; not written
+Flix	founders: de.wikipedia FlixBus covers the DACH subsidiary (founded 2011 as MFB MeinFernbus GmbH) and names no founders of Flix SE (2026-12-21)
+Contentsquare	products: contentsquare.com/hotjar/ says 'Hotjar is now Contentsquare' and /heap/ 'Heap has officially become part of Contentsquare' (merged into the platform, not separate products); Sense AI / Sense Analyst / Agent Intelligence are AI capabilities; not written (2026-12-21)
+Allegro	founders: pl.wikipedia Allegro.pl (read 2026-12-21) says it was set up by the company Surf Stop Shop, idea by Arjan Bakker; no founders named as such; not written
+IFS	founders: en.wikipedia IFS_AB infobox gives Founded 1983 and '7,000+ (2024)' employees (lower bound, not written), no founders (2026-12-21)
+CompuGroup Medical	founders: de.wikipedia (read 2026-12-21) traces the firm to SKB 2 GmbH founded 1979, names no founder (Frank Gotthardt only as board chair)
+Century Huatong	founded: en.wikipedia Century_Huatong has no infobox Founded row (2026-12-21)
+Xiaohongshu	founded: en.wikipedia Xiaohongshu gave no Founded row to our parser (2026-12-21); own site robots-barred
+Grafana Labs	founded: en.wikipedia Grafana (software article, read 2026-12-21) body text 'Grafana Labs was founded in 2014 as Raintank' (not an infobox year, not on grafana.com/about/grafana-labs/); left for a human
+Topicus.com	products/founded: topicus.com sitemap has only about-us, our-companies, investor pages (businesses, not products) (2026-12-21)
+Trendyol	products: trendyolgroup.com/sitemap.xml lists no URLs our parser could read (2026-12-21)
+Veepee	products: veepee.com/sitemap.xml answered 403 (2026-12-21)
+Blockchain.com	products: blockchain.com homepage menu (read 2026-12-21) lists bare words (Wallet, Exchange, Explorer, Earn, Pay, 'Consumer SuperApp'); /explorer is titled 'Blockchain Explorer'; no full product names stated, not written
+Procore	products: procore.com/ai and /bid-management (read 2026-12-21) name only 'Procore AI'

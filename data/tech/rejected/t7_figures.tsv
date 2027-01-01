@@ -1,0 +1,26 @@
+name	reason
+MKS	Careers page "In India, we are over 600 professionals": India only, not company-wide
+Acconeer	History text "the team now consists of over 50 people" reads as an old milestone, not a current figure
+Silicon Craft Technology	"70 dedicated employees" is a history milestone; JSON-LD gives only a 201-500 range
+Codasip	"Codasip reaches 100 employees!" is a history milestone
+Samco	JSON-LD numberOfEmployees is a range (0-300)
+Lumilens	"100+ staff years" is experience, not headcount
+Workday	"7,000+ employees supported globally" is a customer quote (Snowflake), not Workday staff
+Everpure	JSON-LD numberOfEmployees is a range (5000-7000)
+JFrog	JSON-LD numberOfEmployees is a range (1001-5000)
+Deel	"4,000+ team members" sits in text that says "in just under four years" (founded 2019), so it dates from about 2023
+Shopify	"8000 people" is attendance at its Summit, not headcount
+HiBob	1,230,200 is the number of people using Bob, not staff
+BharatPe	JSON-LD gives only minValue 500
+Polymarket	JSON-LD numberOfEmployees is a range (51-100)
+Software AG	JSON-LD numberOfEmployees is a range (501-1000), likely a stale remnant
+Highspot	"Employees: 30000+" belongs to a customer case study
+Twilio	only a UK gender-pay note ("less than 250 employees"), not company-wide
+Alpha and Omega Semiconductor	"since 2010" refers to its NASDAQ listing, not founding
+Zinitix	only a 2022 "창립 25주년" news item; founding year would have to be derived, so not used
+YC Chem	"Since 2001" / "2001년 부터" describes the start of its chemicals business, ambiguous as a founding year
+Cloudflare	"The first 50 employees are on us" is a pricing offer
+Zscaler	employee counts on the home page belong to customer case studies
+Expedia Group	2,000 is a board member's former team at Equifax
+Fivetran	"1-200 employees" is a pricing-calculator assumption, not headcount
+Fine Semitech	history lists a 2001 name change, not a clear founding year

@@ -1,0 +1,40 @@
+name	reason
+Delivery Hero	products: deliveryhero.com/brands/ answered 403; homepage (2.6k chars) names only 'Dmarts'; not written
+NetApp	products: netapp.com and /products/ answered 403 (2026-12-21)
+GoDaddy	products: godaddy.com answered 403 (2026-12-21)
+Roper Technologies	products: ropertech.com and /our-businesses/ answered 403 (2026-12-21)
+Hexagon AB	products: hexagon.com and /products answered 403 (2026-12-21)
+Getir	products: getir.com and /en/ answered 403 (2026-12-21)
+Global Payments	products: globalpayments.com answered 403 (2026-12-21)
+Allegro	products: allegro.pl 403; about.allegro.eu homepage names no products (2026-12-21)
+Broadridge Financial Solutions	products: broadridge.com homepage text names no product brands (2026-12-21)
+Nexi	products: nexigroup.com/en/ homepage (3.5k chars) names no products beyond 'Nexi Smart Receipt' (2026-12-21)
+Epic Systems	products: epic.com/software is a 1k-char JS shell; homepage names only MyChart (needs 2+)
+Constellation Software	products: csisoftware.com names operating groups (Volaris, Harris, Jonas, Vela, Lumine), not products; left out
+Prosus	products: prosus.com names portfolio companies (iFood, OLX, Just Eat Takeaway.com), not its own products; /our-companies 404
+Cato Networks	products: catonetworks.com and /platform/ return no text (JS) (2026-12-21)
+Grafana Labs	founded: grafana.com/about/grafana-labs/ says Torkel Odegaard created Grafana in December 2013 but states no company founding year; Wikipedia Grafana_Labs 404
+Clio	founded: clio.com/about gives only '(c) 2008-2026 Themis Solutions Inc.' (copyright, not a founding statement); Wikipedia Clio_(company) 404; products written
+Upstox	founded: upstox.com/about timeline starts '2010 Its Official! We receive our licence...' and '2012 Start-UP'; no founding year stated; Wikipedia Upstox 404; products written
+Odoo	founded: odoo.com/page/about-us states no founding year ('8,000+ employees' matches ours)
+1Password	founders: 1password.com/company names only 'Sara Teare, Founder of 1Password' ('When we founded 1Password in 2005'); en.wikipedia 1Password text names no founders; left for a human
+Checkr	checkr.com/company names no founders; /company/leadership 404; Wikipedia 404 (founded and founders later written from checkr.com/blog pages)
+Highspot	founded: no page read states a year (highspot.com/en-gb/leadership/ now redirects to seismic.com; founders blog has no year); /company/leadership/ and /company/about-us/ 404; Wikipedia 404 (products and founders written)
+Flix	founders: corporate.flix.com and en.wikipedia FlixBus infobox name no founders; www.flix.com/company 404
+Motorola Solutions	founders: motorolasolutions.com history page mentions only 'the Galvin brothers' (no first names); Wikipedia infobox has no Founders row
+Fiserv	founders: en.wikipedia Fiserv infobox has no Founders row and the text does not name them
+PointClickCare	founded: pointclickcare.com/company/ 404
+NICE	founders: en.wikipedia NICE_Ltd. infobox has no Founders row; products already present
+IFS	ifs.com answered 429 (2026-12-21); not retried
+Contentful	contentful.com answered 429 (2026-12-21); not retried
+SentinelOne	sentinelone.com answered 429 (2026-12-21); not retried
+Personio	personio.com answered 429 (2026-12-21); not retried
+Cvent	products: cvent.com/en/products (2026-12-21) link texts are generic (Registration & marketing, Venue sourcing...); only 'CventIQ' appears as a name in text; product names appear only in URL slugs (passkey, attendee-hub, cvent-icapture); not written
+Procore	products: procore.com/products (2026-12-21) names only 'Procore AI'
+Contentsquare	products: contentsquare.com menu (2026-12-21) gives 'Sense AI' plus generic capabilities (Session Replay, Heatmaps & Zoning, Journeys); not written
+Mollie	products: mollie.com menu (2026-12-21) lists generic items (In-person payments, Payment links, Invoicing, Capital, Checkout, Tap App); not written
+Nuvei	products: nuvei.com/solutions menu (2026-12-21) lists generic services only
+Experian	experian.com homepage links (2026-12-21): generic solution names only; founders not stated
+Checkr	products: checkr.com homepage (2026-12-21) links only generic 'Continuous checks' and 'Fraud detection'
+Allegro	about.allegro.eu (2026-12-21) gives no product names or founding text; Wikipedia Allegro_(platform) 404
+Delivery Hero	homepage (2026-12-21) gives '40,000 employees' and 'more than 3,000 people' in Berlin but names no brands in text

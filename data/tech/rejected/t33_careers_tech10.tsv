@@ -1,0 +1,35 @@
+name	reason
+Comarch	career.comarch.com/sitemap.xml (read 2026-12-22) lists ~490 job-offers pages by title slug with lastmod back to 2019 (one page per title, not per live posting); /job-offers/ list states no total; no count
+MoMo	momo.careers has no sitemap (404) and ?page=2 of /jobs-opening returns page 1 again; jobs_by_city not read (page 1: 12 of 12 Ho Chi Minh City)
+Lenovo	jobs.lenovo.com and lenovo.avature.net sitemaps (read 2026-12-22) list only static pages, no postings; no count
+Booking.com	careers.booking.com sitemap lists no job pages; jobs.booking.com robots.txt gave no answer (status 0), so not contacted
+Sage Group	jobs.sage.com robots.txt gave no answer (status 0), so not contacted
+Trip.com Group	careers.trip.com/sitemap.xml 404; no count
+Shein	careers.shein.com/sitemap.xml 404; no count
+OPPO	careers.oppo.com/sitemap.xml lists nothing; no count
+Bilibili	jobs.bilibili.com/sitemap.xml lists nothing; no count
+Epic Systems	careers.epic.com/sitemap.xml lists nothing; no count
+Zoho	careers.zohocorp.com/sitemap.xml lists nothing; no count
+Unity Technologies	careers.unity.com/sitemap.xml lists nothing; no count
+Dassault Systèmes	careers.3ds.com/sitemap.xml lists nothing; no count
+Bending Spoons	jobs.bendingspoons.com/sitemap.xml 404; no count
+Playtech	playtechpeople.com robots.txt points its sitemap at a CloudFront host that answers 401; no count
+Deel	deel.com sitemap has no job pages (careers URLs are product pages); no count
+HiBob	hibob.com sitemaps list no job pages; no count
+Mambu	mambu.com sitemap lists only /en/careers; no count
+Tradeshift	tradeshift.com sitemaps list no job pages; no count
+Chargebee	chargebee.com sitemap lists only careers landing pages; no count
+Arista Networks	arista.com/sitemap.xml lists nothing; no count
+Whatnot	whatnot.com sitemaps are listings and sellers only; no count
+WiseTech Global	wisetechglobal.com xmlsitemap lists only careers landing pages; no count
+REA Group	rea-group.com sitemaps list no job pages; no count
+Acronis	acronis.com sitemaps (websiteapi.acronis.com) list no job pages in the first three indexes read; no count
+Nexthink	nexthink.com sitemaps list no job pages; no count
+Tipalti	tipalti.com sitemaps list no job pages; no count
+Moon Active	moonactive.com sitemap lists only page-sitemap; no count
+Highspot	seismic.com sitemap lists only careers landing pages; no count
+Flutterwave	flutterwave.com sitemap lists careers landing pages per country only; no count
+Paycom	paycom.com sitemap points to a CMS sitemap not read before the deadline; no count
+DiDi	careers.didiglobal.com/sitemap.xml 404; no count
+Nykaa	careers.nykaa.com/sitemap.xml lists nothing; no count
+Zerodha	careers.zerodha.com/sitemap.xml 404; no count

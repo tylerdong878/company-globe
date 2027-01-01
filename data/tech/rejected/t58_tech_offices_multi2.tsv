@@ -1,0 +1,25 @@
+name	reason
+Mercado Libre	www.mercadolibre.com robots.txt denies us (ROBOTS_DENY on the home page, 2027-01-01); not contacted further
+Constellation Software	csisoftware.com operating-groups page names nine autonomous operating groups but no office cities; their offices are subsidiaries' and not listed on the parent's page
+Xiaomi	mi.com/global/about names only the Beijing smart and auto factories and the Wuhan smart factory (both cities held); nothing new
+JD.com	corporate.jd.com contact page gives only the Beijing global headquarters (held); overseas offices belong to JINGDONG Logistics (subsidiary site), not used
+Tencent	tencent.com who-we-are page gives only the Shenzhen headquarters (held); no office list found
+Coupang	aboutcoupang.com where-we-operate lists only cities already held
+Salesforce	salesforce.com/company/ redirects to our-story and then to ?bc=OTH (redirect chain, as in wave 64); no locations page reached
+Meta	metacareers.com barred; meta.com/about has no office list
+Meituan	meituan.com about-us gives no office cities
+Microsoft	MSR labs index lists only labs in cities already held; /en-us/mtc redirects to /hub (no locations list reached)
+IBM	ibm.com/about has no locations list; research lab pages were read in wave 64
+Oracle	oracle.com/corporate links only to the contact page (phone numbers only, per wave 64); labs.oracle.com gave no robots answer in wave 64
+Huawei; Quanta Computer; Wistron; Luxshare Precision; Alibaba Group	firm hosts barred (barred_hosts.txt); not contacted
+Sony Group; Ericsson	refused us (HTTP 403) in wave 64; not contacted
+Lenovo: Moscow RU	listed on lenovo.com locations page; held for a human (Russian operations not checked), as with Samsung Moscow in wave 64
+Foxconn: Ohio factory	foxconn.com Global Footprint lists an 'America Ohio Factory' with no city or address; not added
+Foxconn: HQ city	foxconn.com 'Factories in Taiwan' calls No. 32 Jihu Rd., Neihu Dist., Taipei the 'Global Headquarters'; our HQ is New Taipei (Tucheng, the registered address shown in the site footer). Taipei added as an office only; HQ change held for a human
+LG Electronics: Paraná BR; Windsor US; Sri City IN	Paraná plant's city not stated (state only); Windsor, Virginia chiller plant not yet producing (Oct 2026); Sri City plant under construction (May 2025): not offices yet
+Samsung Electronics: Austin second site	Samsung Austin R&D Center (3900 N Capital of Texas Hwy) has a Census match but the held fab's 12100 Samsung Blvd does not, so no second Austin site
+Samsung Electronics: Cambridge GB second site	Samsung Cambridge Solution Centre (1 Cambridge Square, CB4 0AE) listed, but the held Cambridge office's address is unknown, so no set_coords/second site
+Flex: Monroe US and logistics sites	Monroe, Ohio '1001 Logistics Way' (type unclear), Aguascalientes warehouse, Gyál BLC and DC2, Üllő, Warrington distribution centre and Shenzhen Futian bonded warehouse left out as warehouses/logistics
+Flex: 800 Corporate Grove Dr	likely within 150 m of 700 Corporate Grove Dr (held, labelled); not added as a separate site
+ByteDance: Ashburn US	marked on the ByteDance office map but Ashburn is a data-centre hub; left out
+Jabil: Dublin IE	Jabil's Dublin site is in Northwest Logistics Park (logistics); left out

@@ -1,0 +1,27 @@
+name	reason
+Hexagon AB	homepage and /careers answer 403 to our client; Workday guess hexagon.wd3/Hexagon_Careers 422; no Greenhouse/Lever/Ashby board found
+CompuGroup Medical	www.cgm.com robots.txt bars our agents
+Entain	careers links on www.entaingroup.com answer 404; site links a SmartRecruiters board but api.smartrecruiters.com robots.txt disallows all agents except LinkedInBot; Workday guess entain.wd3/Entain_Careers 422
+Flink	www.goflink.com homepage and careers answer 403; Ashby board 'flink' belongs to Flink Robotics (ETH Zurich spin-off), a different company
+Experian	careers pages answer 403; Workday guess experian.wd5/ExperianCareers 422; no slug guess matched
+Embracer Group	careers paths answer 404; homepage has no careers link; no slug guess matched
+Coolblue	homepage answers 403 to our client
+Shein	careers paths answer 404; no board found
+Bilibili	careers paths answer 404; no board found
+Clio	homepage and careers answer 403; no slug guess matched
+Odoo	the crawl's 'recruit' link is Odoo's Recruitment product page, not its own careers page; no board found; not retried
+Kanzhun	the only careers-like link is zhipin.com/web/geek/jobs, BOSS Zhipin's public job-search product, not Kanzhun's own careers page
+Fanatics	Greenhouse 'fanaticsinc' lists 40 postings (all name Fanatics, mostly New York) but is not linked from fanaticsinc.com/careers and covers only part of a 22,000-person group with several businesses; count left out like the earlier regional Oracle board
+Sage Group	careers page loads but names no board; Workday guess sage.wd3/Sage 422; no slug guess matched (line added with link only)
+Flutter Entertainment	careers page loads but names no board; Workday guess flutterbe.wd3/Flutter_Careers 404 (line added with link only)
+Software AG	Dayforce board found (sagann/SAGPORTAL), no public count read; Workday guess softwareag.wd3/SoftwareAG 422 (line added with link only)
+Playtech	SmartRecruiters API disallowed by robots.txt; playtechpeople.com/jobs-our/ shows 101 posting links but the page may paginate, so no count (line added with link only)
+Interactive Brokers	Greenhouse/Lever/Ashby guesses (interactivebrokers, ibkr) found no board
+Nemetschek	Greenhouse/Lever/Ashby guesses (nemetschek, nemetschekgroup) found no board
+WiseTech Global	Greenhouse/Lever/Ashby guesses (wisetechglobal, wisetech) found no board
+REA Group	Greenhouse/Lever/Ashby guesses (reagroup, rea) found no board
+Dayforce	Greenhouse/Lever/Ashby guesses (dayforce, ceridian) found no board
+BharatPe	Greenhouse/Lever/Ashby guesses (bharatpe) found no board
+Evolution AB	careers.evolution.com loads vacancies by script; its WordPress REST API answers 403; no slug guess matched (line added with link only)
+Acronis	no board on its careers page; Greenhouse/Lever/Ashby guesses found none (line added with link only)
+Comarch	no board on career.comarch.com; Greenhouse/Lever/Ashby guesses found none (line added with link only)

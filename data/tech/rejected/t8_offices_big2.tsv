@@ -1,0 +1,23 @@
+name	reason
+SAP	www.sap.com robots.txt denies our agents (t.get ROBOTS_DENY on /about/company.html, 2026-12-18); left out per task rule
+Sage Group	www.sage.com gave no answer (status 0) on 2026-12-18; stayed away; Workday guess sage.wd3/Sage 422
+Delivery Hero	www.deliveryhero.com 403 on 2026-12-18
+Hexagon AB	hexagon.com 403 on 2026-12-18; Workday guess hexagon.wd3/Hexagon_Careers 422
+Experian	experian.com/corporate/office-locations 403 on 2026-12-18; Workday guess experian.wd5/ExperianCareers 422
+Alibaba Group	own Our Locations page (alibabagroup.com/en-US/global-location, 2026-12-18) shows only the Asia Pacific tab in HTML (Hangzhou x2, Hong Kong, Taipei, Tokyo, Seoul, Singapore, Melbourne), all held; Europe/Americas tabs load by script
+Check Point	about-us/worldwide-offices 404; about-us/contact-check-point returned 202 with empty body; contact-us page has no office list (2026-12-18); Workday guess 422
+Entain	own Contact page lists only UK main office (1 Stratford Place, London E20) and registered office (Douglas, IoM), both held
+Flutter Entertainment	own Contact page lists only New York and the Dublin registered office, both held; Workday guess flutterbe.wd3 404
+Nemetschek	own Contact page gives only HQ Konrad-Zuse-Platz 1, Munich (held)
+Evolution AB	own Locations page (evolution.com/about/locations) names studio countries/states, and only Riga, Malta and Tbilisi as hubs (Riga and Tbilisi held; Malta studio city not named)
+Playtech	own Locations page (playtech.com/locations/) lists 18 countries but no cities or addresses
+DATEV	Kontakt page gives HQ Paumgartnerstr. 6-14, Nuremberg (held) and a Berlin 'Hauptstadtbüro' (political liaison office, Schöneberger Ufer 69); branch list not found; not added
+Zalando	corporate.zalando.com about-us and services-and-contact pages have no office list (HQ Berlin held)
+Glovo	about.glovoapp.com/contact has no office list
+Trip.com Group	group.trip.com/about/ 404; homepage links only story/leadership/sustainability
+Nuvei	nuvei.com/contact-us 404; homepage links no locations page
+Prosus	prosus.com homepage has no locations link in HTML
+Capcom	capcom.co.jp/ir/english/ 403
+Zebra Technologies	own Global Locations page (zebra.com/us/en/about-zebra/contact-zebra/global-locations.html, 2026-12-18) loads its office list by script (empty in HTML); Workday guess zebra.wd1/Zebra_Careers 422
+Acer	acer-group.com robots.txt gave no answer (ROBOTS_DENY(0)) on 2026-12-18; stayed away
+Worldline	worldline.com about-us URL 404

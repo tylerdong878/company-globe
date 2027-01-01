@@ -1,0 +1,28 @@
+name	reason
+OpenSea	opensea.io robots.txt bars us from /careers (Ashby board opensea has 2 postings, not used)
+Ellucian	www.ellucian.com/careers redirects to careers.ellucian.com, whose robots.txt bars us
+Medallia	www.medallia.com/careers/ redirects to jobs.medallia.com, whose robots.txt bars us
+Hundsun Technologies	www.hundsun.com homepage is a 5.7 KB script shell with no careers link; no board found
+Consensys	Greenhouse board consensys (9 postings) left out: 0 of 9 postings' text names Consensys; the Ashby board linked from consensys.com/careers was used instead
+HiBob	careers page links a HiBob careers site (hibob-fa0ad69d0cb34a.careers.hibob.com) that loads jobs by script; its /api/job-ad answers 401; no count (existing link line kept)
+Unity Technologies	second pass 2026-12-21: no board marker (broad ATS pattern list) on careers page and no Greenhouse/Lever/Ashby board under alternative slugs (unity3d, glovoapp, seagroup, aristanetworks, letsdeel, dream11, mohalla, uala, moonactive ...)
+Glovo	second pass 2026-12-21: no board marker (broad ATS pattern list) on careers page and no Greenhouse/Lever/Ashby board under alternative slugs (unity3d, glovoapp, seagroup, aristanetworks, letsdeel, dream11, mohalla, uala, moonactive ...)
+Sea	second pass 2026-12-21: no board marker (broad ATS pattern list) on careers page and no Greenhouse/Lever/Ashby board under alternative slugs (unity3d, glovoapp, seagroup, aristanetworks, letsdeel, dream11, mohalla, uala, moonactive ...)
+Upstox	second pass 2026-12-21: no board marker (broad ATS pattern list) on careers page and no Greenhouse/Lever/Ashby board under alternative slugs (unity3d, glovoapp, seagroup, aristanetworks, letsdeel, dream11, mohalla, uala, moonactive ...)
+Arista Networks	second pass 2026-12-21: no board marker (broad ATS pattern list) on careers page and no Greenhouse/Lever/Ashby board under alternative slugs (unity3d, glovoapp, seagroup, aristanetworks, letsdeel, dream11, mohalla, uala, moonactive ...)
+Deel	second pass 2026-12-21: no board marker (broad ATS pattern list) on careers page and no Greenhouse/Lever/Ashby board under alternative slugs (unity3d, glovoapp, seagroup, aristanetworks, letsdeel, dream11, mohalla, uala, moonactive ...)
+Whatnot	second pass 2026-12-21: no board marker (broad ATS pattern list) on careers page and no Greenhouse/Lever/Ashby board under alternative slugs (unity3d, glovoapp, seagroup, aristanetworks, letsdeel, dream11, mohalla, uala, moonactive ...)
+Dream Sports	second pass 2026-12-21: no board marker (broad ATS pattern list) on careers page and no Greenhouse/Lever/Ashby board under alternative slugs (unity3d, glovoapp, seagroup, aristanetworks, letsdeel, dream11, mohalla, uala, moonactive ...)
+ShareChat	second pass 2026-12-21: no board marker (broad ATS pattern list) on careers page and no Greenhouse/Lever/Ashby board under alternative slugs (unity3d, glovoapp, seagroup, aristanetworks, letsdeel, dream11, mohalla, uala, moonactive ...)
+Ualá	second pass 2026-12-21: no board marker (broad ATS pattern list) on careers page and no Greenhouse/Lever/Ashby board under alternative slugs (unity3d, glovoapp, seagroup, aristanetworks, letsdeel, dream11, mohalla, uala, moonactive ...)
+Moon Active	second pass 2026-12-21: no board marker (broad ATS pattern list) on careers page and no Greenhouse/Lever/Ashby board under alternative slugs (unity3d, glovoapp, seagroup, aristanetworks, letsdeel, dream11, mohalla, uala, moonactive ...)
+Zerodha	second pass 2026-12-21: careers pages load (HTTP 200) but name no job board under a broad ATS pattern list; no count
+Nykaa	second pass 2026-12-21: careers pages load (HTTP 200) but name no job board under a broad ATS pattern list; no count
+CARS24	second pass 2026-12-21: careers pages load (HTTP 200) but name no job board under a broad ATS pattern list; no count
+Acronis	second pass 2026-12-21: careers pages load (HTTP 200) but name no job board under a broad ATS pattern list; no count
+Rapyd	second pass 2026-12-21: careers pages load (HTTP 200) but name no job board under a broad ATS pattern list; no count
+Tipalti	second pass 2026-12-21: careers pages load (HTTP 200) but name no job board under a broad ATS pattern list; no count
+Tradeshift	second pass 2026-12-21: careers pages load (HTTP 200) but name no job board under a broad ATS pattern list; no count
+Flutterwave	second pass 2026-12-21: careers pages load (HTTP 200) but name no job board under a broad ATS pattern list; no count
+Nexthink	second pass 2026-12-21: careers pages load (HTTP 200) but name no job board under a broad ATS pattern list; no count
+BharatPe	second pass 2026-12-21: careers pages load (HTTP 200) but name no job board under a broad ATS pattern list; no count

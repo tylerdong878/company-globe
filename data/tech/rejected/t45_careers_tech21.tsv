@@ -1,0 +1,8 @@
+name	reason
+Weibo	weibo.com's robots.txt disallows us (t.py ROBOTS_DENY, 2026-12-27); ir.weibo.com gave no robots answer; no careers host found, so no line.
+Konami	partial: https://www.konami.com/jobs/en/ (read 2026-12-27) splits careers by unit; Japan mid-career page https://www.konami.com/jobs/ja/jk/ loads listings by script, the US page covers Konami Digital Entertainment, Inc. only; no group-wide board.
+Sega Sammy Holdings	partial: group recruit page https://www.segasammy.co.jp/ja/group_recruit/ (read 2026-12-27) only links about 16 subsidiaries' own recruit sites (SEGA, Sammy, ATLUS, TMS and others); no group-wide board.
+Sangfor Technologies	https://hr.sangfor.com/ loads listings by script; its jobs API base https://hr.sangfor.com/webapi/api/Jobs/... returns 401 (needs a login token, 2026-12-27). Not counted.
+Kingsoft Cloud	ksyun.com is on the never-contact list (BRIEF wave 52); not contacted.
+Envestnet	https://www.envestnet.com/careers redirects to careers.envestnet.com, which is on the never-contact list; homepage HTML has no other careers link. Not counted.
+Tencent Music Entertainment	https://join.tencentmusic.com/ (HTTP 200, read 2026-12-27) is a script app that loads Tencent Cloud captcha (TCaptcha.js); the static payload for /social holds no job data (data:[{}]) and listings come from a client-side call; no public count. Not counted.

@@ -1,0 +1,11 @@
+name	reason
+Entain	Careers page links SmartRecruiters (careers.smartrecruiters.com/Entain); api.smartrecruiters.com robots.txt denies us; no office list on entaingroup.com/careers (404)
+Evolution AB	Own locations page (evolution.com/about/locations) names studio countries/states only, not cities, beyond the hubs Riga, Malta, Tbilisi (Riga, Tbilisi held; Malta named without a city)
+Playtech	playtech.com/locations is script-loaded (no office list in HTML)
+NICE	Careers page links a Global Offices interactive map, not in HTML; /company/global-offices 404
+Fanatics	Careers page names no office list in HTML
+Revolut	www.revolut.com/careers/ returns 403
+Worldline	jobs.worldline.com HTML has no office list or board link
+Edenred	edenred.com/en/careers 404
+Check Point	contact-us page has no office list in HTML
+Zoom	zoom.com/about has no office list

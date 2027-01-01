@@ -1,0 +1,43 @@
+name	reason
+LY Corporation	Own "Business Development Outside of Japan" page (lycorp.co.jp/en/company/global/) names countries (Taiwan, Thailand, Indonesia) but no office cities; not added
+Huawei	Own contact, about and R&D pages (huawei.com/en/...) name no office or R&D cities in their HTML; not added
+CompuGroup Medical	cgm.com robots.txt denies our agents; left out
+Mercado Libre	www.mercadolibre.com robots.txt denies our agents; left out
+Kuaishou	ir.kuaishou.com answered 403; not tried again
+Hexagon AB	hexagon.com answered 403; not tried again
+Swiggy	swiggy.com answered 403; not tried again
+Paychex	www.paychex.com/careers redirects to careers.paychex.com, whose robots.txt denies our agents; left out
+Epic Games	Greenhouse board (epicgames) names only cities we hold (Cary, Montreal, Vancouver, London, Porto Alegre) plus single postings; nothing to add
+Monzo	Greenhouse board (monzo) names only cities we hold; nothing to add
+Coinbase	Greenhouse board (coinbase) on-site postings only in cities we hold; others remote or single postings
+Grafana Labs	Greenhouse board (grafanalabs) is all remote; nothing to add
+Wealthsimple	Ashby board all remote
+Kraken	Ashby board (kraken.com) all remote
+Bolt	bolt.eu careers page names Malaga, Luxembourg and Helsinki only in news items (autonomous-mobility launches), not offices; no Greenhouse/Ashby board found
+SailPoint	Workday (sailpoint.wd1/SailPoint) lists Local Office Seoul, Singapore, Sydney and Tokyo with 1 posting each (under the 2-posting rule); Austin, Pune, London, Madrid already held
+PointClickCare	Lever board (pointclickcare, linked from its careers page) names only Mississauga and Toronto, both held
+Prosus	Ashby board (prosus, linked from prosus.com) names only Amsterdam (held) and one London secondary location
+Booking Holdings	careers.bookingholdings.com robots.txt denies our agents; global-view and about pages name no office list
+KE Holdings	www.ke.com redirects to bj.ke.com, whose robots.txt denies our agents
+Unisplendour	thunis.com robots.txt denies our agents
+Experian	experianplc.com pages are script-loaded (81 chars of HTML text); experian.com/careers answered 403
+Xiaomi	Own about page (mi.com/global/about/) names Beijing, Wuhan (both held) and Hong Kong (listing), no further office list
+vivo	Factories: Same vivo page mentions an intelligent manufacturing network but names no factory cities; only R&D centres added
+OPPO	Own about, contact and newsroom pages name no office or R&D cities in HTML
+Transsion	transsion.com home answered 500; /en/about names only Shenzhen (held)
+Trip.com Group	Own about pages name Shanghai, Singapore (held) and Hong Kong, Amsterdam only in passing (no office list); careers.trip.com is script-loaded
+Capcom	capcom.co.jp answered 403
+Coolblue	careersatcoolblue.com answered 403
+Flink	goflink.com answered 403
+Nemetschek	Own locations page lists no office cities in HTML
+Glovo	jobs.glovoapp.com about page names no office list
+miHoYo	No Greenhouse/Ashby board; hoyoverse.com about page is script-loaded
+Naver	Own contact page names only Seongnam (held)
+Sega Sammy Holdings	Own profile/access pages name only Tokyo (held)
+Nexon	Own about/contact pages name no office cities
+JD.com	corporate.jd.com home is script-loaded (6 chars of HTML text)
+Entain	Own contact page names London and Douglas (held); no careers board found
+Flutter Entertainment	Own home/careers pages name Dublin, New York (held) and Madison only in passing; contact page 404
+Playtech	Own Locations page names 18 countries but no cities
+Grab	grab.com/sg/locations lists service cities, not offices; grab.careers names only Singapore; no Greenhouse/Ashby board
+NetEase, Meituan, Baidu, Tencent, Kuaishou, Dahua	Not reached or no office list in HTML (meituan.com/en-US/about-us names only Hong Kong); Kuaishou IR 403

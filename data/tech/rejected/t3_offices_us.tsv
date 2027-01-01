@@ -1,0 +1,18 @@
+name	reason
+Meta	metacareers.com/locations/ returned 200 but is rendered in JavaScript (12 characters of text) on 2026-12-15; no other office list reached
+ServiceNow	servicenow.com robots.txt did not answer again on 2026-12-15 (stay away); SmartRecruiters API is disallowed by robots
+SAS Institute	sas.com robots.txt disallows the contact page and careers.sas.com robots.txt did not answer (2026-12-15)
+Akamai	Workday tenant akamai answers 422 for site names akamai_careers, External, AkamaiCareers, Akamai_Careers, akamaicareers; akamaicareers.inflightcloud.com returned 403; akamai.com 403 in earlier rounds
+Autodesk	Workday autodesk/Ext holds only 3 postings (Beijing, Bengaluru, Barcelona, Krakow, 1 each), so no city reaches 2 on-site postings; autodesk.com 403 in earlier rounds
+Infor	careers page (infor.com/about/careers) has no office list; Workday tenant infor answers 422 for External, InforCareers, Infor, Careers, External_Careers
+Arista Networks	arista.com contact-us and careers pages are rendered in JavaScript (230 characters of text); Workday guesses (External, AristaCareers, Arista_Careers, Careers) answer 422
+ADP	jobs.adp.com lists countries only (Argentina, Australia, Brazil, Canada, Chile, China, ...), no cities; Workday guesses (External, ADP_Careers, Careers, ADPCareers) answer 422
+Paychex	careers.paychex.com says "100+ locations throughout the U.S., Europe, and India" without a list; Workday guesses (External, Paychex_Careers, PaychexCareers) answer 422
+Booking Holdings	bookingholdings.com/careers/careers lists 28 corporate postings: Norwalk 15 and New York 12 (both already listed), Dublin 1; brands page gives no locations
+Kalshi	Ashby board kalshi (44 postings) and Greenhouse kalshi (28): all New York office or remote (2026-12-15); New York already listed
+Polymarket	Ashby board polymarket (27 postings): New York 25, remote 2 (2026-12-15); New York already listed
+Kraken	Ashby board kraken.com (45 postings): country-level and remote locations only (Cyprus, Czech Republic, Poland, Brazil, ...), no city with 2+ on-site postings
+Hopper	Ashby board hopper (44 postings): every location is marked remote (Montréal - Remote, Toronto - Remote, Austin - Remote, ...)
+Circle	Ashby board circle (4 postings): regions, United States and Anywhere only
+Carvana	Greenhouse board carvana (1,509 postings): cities other than Tempe (Greenfield IN, Framingham MA, Plainfield IN, Heath OH, ...) look like inspection and reconditioning centres, which are left out as warehouse-type sites
+Deel	Ashby board deel returned 0 postings; Deel describes itself as remote-first (not checked further)

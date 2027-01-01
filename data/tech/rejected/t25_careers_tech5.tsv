@@ -1,0 +1,58 @@
+name	reason
+Experian	SmartRecruiters board Experian (join.smartrecruiters.com linked from jobs.experian.com) but api.smartrecruiters.com robots.txt bars our agents
+Allegro	jobs.allegro.eu links SAP SuccessFactors career55.sapsf.eu; no public count API read
+Delivery Hero	careers.deliveryhero.com HTTP 200 but no job-board marker or API in the HTML; links only brand career sites
+Zalando	jobs.zalando.com HTTP 200, no third-party board marker; own job API not found in the HTML
+Amadeus	jobs.amadeus.com returns a 212-byte script shell, no board marker
+Revolut	revolut.com/careers HTTP 403
+Hexagon AB	hexagon.com/company/careers HTTP 403
+Coolblue	careersatcoolblue.com HTTP 403
+Flink	goflink.com/careers HTTP 403
+Supermicro	supermicro.com careers HTTP 403
+Entain	entaingroup.com/careers/ HTTP 404
+Swiggy	careers.swiggy.com is an 865-byte script shell, no board marker
+Flipkart	flipkartcareers.com uses TurboHire (flipkart.turbohire.co); no public count API read
+Wayfair	aboutwayfair.com/careers links only a Paradox (olivia.paradox.ai) chatbot; no Greenhouse/Lever/Ashby board named wayfair
+Procore	careers.procore.com is a Clinch site; no Greenhouse/Lever/Ashby board named procore
+Meta	metacareers.com HTTP 200 but no public board API found
+NetApp	careers.netapp.com Eightfold API api/apply/v2/jobs answered 200 but not parseable JSON
+ServiceNow	careers.servicenow.com is an Avature site (prior dead end: no total)
+Booking.com	careers.booking.com shows only an internal iCIMS host (internal-workingatbooking)
+Tipalti	no board marker on tipalti.com careers pages; no Greenhouse/Lever/Ashby board named tipalti
+CARS24	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+TradingView	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Tradeshift	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Upstox	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Flutterwave	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Nykaa	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Unity Technologies	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Paycom	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+ShareChat	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Zerodha	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Mews	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Moon Active	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Whatnot	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Nexthink	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Rapyd	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+HiBob	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+BharatPe	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Deel	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Bending Spoons	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Ualá	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+REA Group	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Acronis	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Highspot	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Dream Sports	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Dynatrace	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Nutanix	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Zepz	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Bolt	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Bilt Rewards	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Glovo	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Shopify	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Arista Networks	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Software AG	no Greenhouse, Lever or Ashby board under the obvious slug(s), and no board marker on its careers page (2026-12-20)
+Full Truck Alliance	careers page HTTP 200, no board marker
+Kaspi.kz	job.kaspi.kz own site, no count found in the HTML
+ADP	jobs.adp.com HTTP 200, no board marker
+DiDi	careers.didiglobal.com HTTP 200, no board marker

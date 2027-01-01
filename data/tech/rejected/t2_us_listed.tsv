@@ -1,0 +1,25 @@
+name	reason
+Descartes Systems Group	Not notable: companiesmarketcap gives $7.69bn at end-2025 and $7.47bn on 2026-12-15 (companiesmarketcap.com/descartes-systems-group/marketcap/); Wikipedia gives "2000+" employees (a floor)
+OpenText	Not notable by market cap: $8.54bn at end-2025 and $4.92bn on 2026-12-15 (companiesmarketcap.com/opentext/marketcap/). Wikipedia infobox gives 21,400 employees (2025) but its citation was not checked for a non-SEC source
+Paylocity	Not notable: $8.47bn at end-2025 and $9.14bn on 2026-12-15 (companiesmarketcap); $11.13bn was at end-2024, before the 2025 window
+Match Group	Not notable: $7.82bn at end-2025 and $9.62bn on 2026-12-15 (companiesmarketcap); 2,200 employees (Wikipedia)
+Etsy	Not notable: $5.52bn at end-2025 and $6.43bn on 2026-12-15 (companiesmarketcap); 2,400 employees (Wikipedia, 2024)
+Doximity	Not notable: $8.22bn at end-2025 and $5.10bn on 2026-12-15 (companiesmarketcap); 827 employees (Wikipedia, 2024)
+Galaxy Digital	Not reached: no companiesmarketcap page found at the guessed slug and the Wikipedia infobox did not parse
+ClickHouse	Re-checked: clickhouse.com/company/our-story says HQ "in the San Francisco Bay Area" and the footer "HQ in the Bay Area, CA and Amsterdam, NL"; still no HQ city; Wikipedia returned 429
+Grafana Labs	Re-checked: Greenhouse board grafanalabs (118 jobs) is remote-only (US, Germany, Canada, UK and others); grafana.com/about gives no HQ city; Wikipedia returned 429
+Clay	Re-checked: clay.com/careers lists offices at 11 Madison Ave, New York and 220 Bush Street, San Francisco plus London; Ashby board claylabs has 36 New York, 16 San Francisco and 5 London postings; no page names an HQ, and it is borderline AI-native
+Checkr	Re-checked: Greenhouse board checkr has San Francisco and Denver postings; checkr.com/company names no HQ and /company/contact is 404; Wikipedia page 404
+PointClickCare	Re-checked: pointclickcare.com/contact-us lists Toronto (8 Spadina Avenue Suite 1400) and Mississauga (5570 Explorer Drive) without naming an HQ; Wikipedia page 404
+Clio	Re-checked: clio.com about and contact pages return 403; Wikipedia returned 429; HQ city still unconfirmed
+Thomson Reuters	Excluded: news, information and publishing group (companiesmarketcap Canada list, $45bn)
+CGI	Excluded: IT services and consulting firm (companiesmarketcap Canada list, $17bn)
+Celestica	Excluded: electronics manufacturing services, not a software or platform company (companiesmarketcap Canada list, $25bn)
+Topicus	Out of region: Constellation Software's European unit, based in the Netherlands (companiesmarketcap Canada list, $13bn)
+Strategy (MicroStrategy)	Excluded: now mainly a bitcoin holding company; its analytics software business is small (companiesmarketcap US list, $25bn)
+Axon Enterprise	Not added: public-safety maker of TASER devices and body cameras with cloud evidence software ($32bn on companiesmarketcap); category borderline (law-enforcement equipment), left for a human
+Cognizant Technology Solutions	Excluded: IT services and outsourcing (companiesmarketcap US list, $27bn)
+CDW Corporation	Excluded: IT reseller and services firm (companiesmarketcap US list, $21bn)
+Tradeweb	Excluded: electronic trading venue operator, treated like a stock exchange (companiesmarketcap US list, $27bn)
+Western Digital	Excluded: hard-disk drive maker, a component supplier closer to the semiconductor dataset (companiesmarketcap US list, $118bn)
+Tempus AI	Left to the AI dataset: AI-native precision-medicine firm (companiesmarketcap US list, $11bn)

@@ -1,0 +1,14 @@
+name	reason
+Atlassian	HQ is Sydney: its contact page (atlassian.com/company/contact) calls Sydney its Global HQ, so this goes to the Asia-Pacific agent
+Booking.com	Subsidiary of Booking Holdings with HQ in Amsterdam, so this goes to the Europe agent (Booking Holdings is in raw.jsonl)
+Klaviyo	Not notable under the rule: companiesmarketcap year-end market caps of $9.84bn (2025) and $5.50bn (2026); Wikipedia gives 2,368 employees (2025). Intra-2025 peaks above $10bn were not sourced
+Lyft	Not notable: market cap $7.99bn at end-2025 and $5.61bn in 2026 (companiesmarketcap); 3,913 employees (Wikipedia, 2025)
+Duolingo	Not notable on sources in hand: market cap $8.39bn at end-2025 and $7.61bn in 2026 (companiesmarketcap); about 830 employees. Its mid-2025 peak above $10bn was not sourced
+GitLab	Not notable: market cap $6.37bn at end-2025 and $7.88bn in 2026 (companiesmarketcap); remote company with about 2,100 staff
+Elastic NV	Not notable: market cap $8.17bn at end-2025 and $8.07bn in 2026 (companiesmarketcap); 3,403 employees. Wikipedia also gives its HQ as Amsterdam
+Dropbox	Not notable: market cap $7.32bn at end-2025 and $7.89bn in 2026 (companiesmarketcap); 2,204 employees (2024)
+Confluent	Acquired by IBM (Wikipedia infobox: Parent IBM). Its Ashby board has 0 postings, so there is no evidence that it still recruits under its own brand. A human should check whether it gets a record with parent IBM
+Palantir Technologies	In the aero dataset (defense_tech)
+DraftKings	Market cap $8.0bn on companiesmarketcap (2026-12-14). No 2025 figure of $10bn or more was sourced in time
+The Trade Desk	Not in companiesmarketcap's top-800 US list on 2026-12-14, and no 2025 figure of $10bn or more was sourced in time
+OpenText	Not in companiesmarketcap's Canada top-100 or US lists. Its roughly 22,000 employees could qualify it, but no non-SEC dated source was read in time

@@ -1,0 +1,7 @@
+name	reason
+Seismic	careers page https://www.seismic.com/careers/ (read 2026-12-26) links only LinkedIn's job page (barred); no own board, no count
+Highspot	homepage links 'Careers at Seismic' (https://www.seismic.com/careers/), which links only LinkedIn's job page (read 2026-12-26); careers.highspot.com search barred by robots (prior wave); no count
+TOTVS	https://www.totvs.com/trabalhe-conosco/ (read 2026-12-26) links only LinkedIn, Glassdoor and Indeed (all barred); no own board, no count
+M3	jobs.m3.com/engineer/ links a Talentio list (open.talentio.com/r/1/c/m3-inc/homes/3730, read 2026-12-26) for the engineering group only, rendered by script: a partial board, no group count
+Insta360	not reached: Feishu board arashivision.jobs.feishu.cn (robots.txt 404, no rules) needs a session CSRF token for its search API; stopped by the wrap-up call
+Luxshare Precision	not reached: Hotjob board wecruit.hotjob.cn (robots.txt 404, no rules) list API not read before the wrap-up call

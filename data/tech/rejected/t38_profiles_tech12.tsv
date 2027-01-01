@@ -1,0 +1,57 @@
+name	reason
+Global Payments	products: www.globalpayments.com answered HTTP 403 'Just a moment' bot check (2026-12-25); host not contacted again
+Getir	products: getir.com answered HTTP 403 (CloudFront 'request could not be satisfied') (2026-12-25); host not contacted again
+Lufax	products: ir.lufaxholding.com home and /About-Us (read 2026-12-25) say only 'offers financing products designed principally to address the needs of small business owners'; no named products
+Bitso	founders: bitso.com/about, /about-us and /es-mx/about all HTTP 404 (2026-12-25)
+DriveWealth	founded: drivewealth.com/insights/news/, /company/who-we-are/, /company/leadership/ and /company/careers/ (read 2026-12-25) state no founding year; leadership page: 'Robert Cortright is the founder and executive chair' (founders already set)
+Island	founded: island.io/about (read 2026-12-25) names Mike Fey Co-Founder & CEO and Dan Amiga Co-Founder & CTO (founders already set) but no year; /careers no year; /company 404
+Pendo	founded: pendo.io/about/ (read 2026-12-25) names Todd Olson Founder/CEO, Erik Troan Founder/CTO, Rahul Jain Founder/Chief Product Officer (founders already set) but no year
+Fireblocks	founded: fireblocks.com/press and /careers (read 2026-12-25) state no founding year
+Grafana Labs	founded: grafana.com/about/grafana-labs/ and /careers/ return no text for our fetcher (2026-12-25)
+Hundsun Technologies	www.hundsun.com (Chinese home, read 2026-12-25) renders only its title (JS)
+GMO Internet Group	products: group.gmo/en/ and /en/company-profile/business/ (read 2026-12-25) list group companies and segments, not named products
+Upstox	founded: upstox.com/about-upstox/ 404 (2026-12-25); footer CIN U74900DL2009PTC189166 is a registration, not a stated founding year
+Tabby	founded: tabby.ai/en-AE/careers (read 2026-12-25) states no founding year
+Razorpay	founded: razorpay.com/careers/ (read 2026-12-25) states no founding year
+Odoo	founded: odoo.com/page/jobs 404 (2026-12-25)
+Veepee	products: www.veepee.com redirects to the French shop veepee.fr (read 2026-12-25): category menu only, no named products
+Island	founded: island.io/press and two 2026 releases ('Island Makes AI Work for the Enterprise', 'Island Brings the Enterprise Browser to AI Agents') read 2026-12-25: 'About Island' boilerplate states no founding year
+1Password	founded: already set; 1password.com/press and the October 2026 '$500 million ARR' release (read 2026-12-25) add no founder names beyond the company page
+PointClickCare	founded: pointclickcare.com/newsroom/ (read 2026-12-25) states no founding year
+Nuvei	products: nuvei.com home (read 2026-12-25) uses generic solution names (Pay-ins, Payouts, Global acquiring); Simplex and Paya appear only as acquisitions
+Creditas	products: creditas.com home (read 2026-12-25) lists generic loan types (Empréstimo com garantia de veículo / de imóvel, consignado privado)
+Qonto	products: qonto.com/en (read 2026-12-25) uses generic feature names (business account, E-invoicing, Company creation, Qonto AI)
+Checkr	products: checkr.com home (read 2026-12-25) names no 'Checkr <Name>' products
+Flex	products: flex.com home (read 2026-12-25) lists 'Flex companies' (Anord Mardix, Coreworks, Crown Technical...) which are subsidiaries, not products; contract manufacturer
+Fiserv	founders: en.wikipedia Fiserv infobox (read 2026-12-25) has Founded 1984 and no founder row
+NICE	founders: en.wikipedia NICE_Ltd. infobox (read 2026-12-25) has Founded 1986 and no founder row
+Flix	founders: en.wikipedia FlixBus infobox (read 2026-12-25) has Founded 2011 and no founder row
+DATEV	founders: en.wikipedia DATEV infobox (read 2026-12-25) has Founded 1966-02-14 and no founder row
+Corpay	founders: en.wikipedia Corpay infobox (read 2026-12-25) has Founded 1986 and no founder row
+Inventec	founders: en.wikipedia Inventec infobox (read 2026-12-25) has Founded 1975 and no founder row; employees '23,000+' is a floor
+Wistron	founders: en.wikipedia Wistron infobox (read 2026-12-25) has Founded 2001-05-30 and no founder row; own site refuses us
+Odoo	founded: en.wikipedia Odoo is a software infobox (Original author, Release) with no Founded row (read 2026-12-25)
+Groww	founders: en.wikipedia Groww 404 (2026-12-25)
+StoneCo	founders: en.wikipedia StoneCo 404 (2026-12-25)
+Manhattan Associates	founders: en.wikipedia Manhattan_Associates 404 (2026-12-25)
+Allegro	founders: en.wikipedia Allegro_(platform) 404 (2026-12-25)
+Fireblocks	founded: en.wikipedia Fireblocks 404 (2026-12-25)
+Pendo	founded: en.wikipedia Pendo.io 404 (2026-12-25)
+Bitso	founders: en.wikipedia Bitso 404 (2026-12-25)
+PagBank	founders: pt.wikipedia PagSeguro infobox (read 2026-12-25) gives Fundador(es): Universo Online, a company (the parent), not people; not written
+Allegro	founders: pl.wikipedia Allegro.pl infobox (read 2026-12-25) has Data powstania 13 grudnia 1999 and no founder row
+Century Huatong	founded: zh.wikipedia 世纪华通 (read 2026-12-25): no parsable infobox year; lead gives none; no own website on record
+Hundsun Technologies	founded: zh.wikipedia 恒生电子 404 (2026-12-25)
+Odoo	founded: fr.wikipedia Odoo (read 2026-12-25) has no Fondation row
+Faire	founded: en.wikipedia Faire_(company) 404 (2026-12-25)
+Clio	founded: en.wikipedia Clio_(software) 404 (2026-12-25); own site refuses us
+Groww	founders: en.wikipedia Groww_(company) 404 (2026-12-25)
+Groww	founders: hi.wikipedia ग्रो infobox (read 2026-12-25) names the founders only in Devanagari script (4 names); not romanised, not written
+Flix	founders: corporate.flix.com/about-flix/ (read 2026-12-25) says 'Founder-led management team' and 'Launched in 2013 in Munich' but names no founders; de.wikipedia Flix_(Unternehmen) infobox has no founder row (an owner caption gives surnames only)
+DATEV	founders: datev.de Über DATEV (read 2026-12-25): 'Im Jahr 1966 von Steuerberatern gegründet' (no names); de.wikipedia DATEV body: founded 14 Feb 1966 by 65 tax agents, initiators Heinz Sebiger and Joachim Mattheus; held for a human (cooperative of 65 founders; not infobox)
+Fiserv	founders: de.wikipedia Fiserv (read 2026-12-25): 'Fiserv wurde im Jahr 1984 durch einen Zusammenschluss der Unternehmen First Data Processing und Sunshine State Systems gegründet' (a merger formation; no founders written)
+Manhattan Associates	founders: de.wikipedia Manhattan_Associates 404 (2026-12-25)
+Fireblocks	founded: he.wikipedia Fireblocks 404 (2026-12-25)
+Manhattan Associates	founders: manh.com/about-us (read 2026-12-25): "In 1990, five technology experts working on a project for Jockey saw an opportunity" but names none of them
+Corpay	founders: corpay.com/about-us (read 2026-12-25) names no founders
+Allegro	founders: about.allegro.eu (read 2026-12-25) names no founders

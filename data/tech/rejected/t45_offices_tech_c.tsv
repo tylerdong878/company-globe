@@ -1,0 +1,22 @@
+name	reason
+Garmin	Careers board is iCIMS (no Workday/Greenhouse/Lever/Ashby); garmin.com/en-US/careers/locations/ is 404; company pages read (about-garmin) list no offices. Annual report not reached.
+Paychex	www.paychex.com/careers redirects to careers.paychex.com, which robots.txt bars for our agents.
+Kraken	Careers page says "Remote-first and work from anywhere"; no office list.
+Sea	sea.com/careers names only the Singapore HQ address.
+Shopify	Careers page fetched; no board link or office list found (firm describes itself as remote-first in earlier notes).
+Cloud Software Group	www.cloud.com/careers is 404.
+IFS	ifs.com answered HTTP 429 on first request; domain marked refused, not contacted again.
+Envestnet	careers.envestnet.com is on the barred list.
+Acer	acer.com robots.txt bars our agents.
+Software AG	Contact page (softwareag.com/en/contact/) lists no office cities in the HTML.
+Meta	metacareers.com is on the barred list.
+Unity Technologies	unity.com/contact-us read 2026-12-27: no office list in the HTML.
+Edenred	edenred.com/en/contact-us read 2026-12-27: no office cities in the HTML.
+Constellation Software	csisoftware.com/contact-us names only the Toronto HQ (70 The Esplanade, Suite 200), which we hold.
+Kakao	kakaocorp.com subsidiary page lists subsidiaries, not Kakao offices; not used.
+Cars24	cars24.com/contact names only the Gurugram corporate office, which we hold.
+Zerodha	zerodha.com/contact names the Bengaluru HQ (held); its "75+ branches and partner offices" city picker mixes in partner (sub-broker) offices, and the page says sales offices are closed, so none used.
+Animoca Brands	animocabrands.com/contact gives Hong Kong (held) and "211 McIlwraith Street, Princes Hill, VIC 3054", a residential street in a Melbourne suburb; left out as a possible home address (human to check).
+Udaan	udaan.com/contact-us text is near-empty (741 chars, script-rendered); no office list.
+Playtech (Romania, Israel)	Own country pages say "Romania Office" and "Israel Office" with no city named; left out.
+TOTVS	totvs.com homepage has no office/location links; /sobre-a-totvs/ redirects to a 404; no unit list found.

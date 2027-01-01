@@ -1,0 +1,9 @@
+name	reason
+Recruit Holdings	wave 10 lead; left out at merge: Staffing is its largest segment by revenue (HR Technology, i.e. Indeed and Glassdoor, is second), so it is outside the six categories
+Naspers	wave 10 lead; left out at merge: an investment holding company whose internet businesses are held mainly through Prosus, which we already list
+Ricoh	wave 10 lead; left out at merge: printing and office-equipment maker, out of scope as Canon was (t2_asia)
+Seiko Epson	wave 10 lead; left out at merge: printers and projectors, out of scope as Canon was (t2_asia)
+Brother Industries	wave 10 lead; left out at merge: printers and office equipment, out of scope as Canon was (t2_asia)
+Konica Minolta	wave 10 lead; left out at merge: office equipment and imaging, out of scope as Canon was (t2_asia)
+Toast	wave 10 careers line (Greenhouse, 306) left out at merge: Toast's own careers site bars its job API in robots.txt, so the same listings were not taken from another host
+Guidewire Software	wave 10 careers line (Workday, 135) left out at merge: guidewire.com's robots.txt answered 429 (rate limit), treated as no answer

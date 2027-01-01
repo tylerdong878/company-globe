@@ -1,0 +1,51 @@
+name	reason
+Bloomberg L.P.	Own site robots.txt bars us: www.bloomberg.com/robots.txt disallows our agents for / (checked in code with tools/t.py, 2026-12-21); would otherwise be a borderline fintech/media call (Wikipedia: 26,000 employees, undated)
+bet365	Own sites refuse us: www.bet365.com/robots.txt disallows our agents and www.bet365group.com/robots.txt did not answer (checked 2026-12-21); Companies House lists BET365 GROUP LIMITED 04241161 (Stoke-on-Trent) but its accounts were not read
+Yahoo	Own consumer site robots.txt bars us (www.yahoo.com, checked 2026-12-21; www.yahooinc.com allows); Wikipedia's only headcounts are 2017 (8,600 and 14,000) and no 2025-26 figure was found on yahooinc.com
+Sabre Corporation	Under the bars: Wikipedia infobox (read 2026-12-21) gives 4,650 employees (2025); companiesmarketcap.com/sabre/marketcap/ gives $0.69bn in December 2026
+CDK Global	Not settled: Wikipedia's 6,500 employees (2021) cites an SEC 10-K (not usable); its own about and careers pages state no headcount; the April 2022 Brookfield take-private ($8.3bn enterprise value per Wikipedia) was not traced to a readable source
+Accenture	Out of scope: IT services and consulting (SCHEMA_tech.md excludes IT services; Wikipedia S&P 500 list GICS sub-industry IT Consulting & Other Services)
+Cognizant	Out of scope: IT services and consulting (S&P 500 list GICS sub-industry IT Consulting & Other Services)
+EPAM Systems	Out of scope: IT services and outsourcing
+Gartner	Out of scope: research and advisory firm (S&P 500 list GICS sub-industry IT Consulting & Other Services)
+CDW Corporation	Out of scope: technology distributor and IT reseller (S&P 500 list GICS sub-industry Technology Distributors)
+Midea Group	Out of scope: home-appliance and HVAC maker (Wikipedia 'List of largest technology companies by revenue' row, Foshan)
+Wildberries	Out of scope: Russian company (SCHEMA_tech.md excludes Russian firms)
+Ozon	Out of scope: Russian company
+Yandex	Out of scope: Russian company
+VK	Out of scope: Russian company (formerly Mail.ru)
+Twitter	Absorbed: X Corp. merged into xAI, which is in known_ai.tsv under SpaceX Super Intelligence (aliases xAI, X.AI Corp.)
+Suning.com	Out of scope: electronics and appliance retail chain (stores), not a software or internet firm
+Amphenol	Out of scope: electronic components maker (S&P 500 list GICS Electronic Components), not a tech platform or device maker under SCHEMA_tech.md
+Corning Inc.	Out of scope: glass and optical components maker (S&P 500 list GICS Electronic Components)
+TE Connectivity	Out of scope: connectors and sensors maker (S&P 500 list GICS Electronic Manufacturing Services)
+Keysight Technologies	Out of scope: electronic test and measurement instruments (S&P 500 list GICS Electronic Equipment & Instruments)
+Coherent Corp.	Out of scope: optical and photonic components (S&P 500 list GICS Electronic Components); may belong to the semiconductor dataset
+Lumentum	Out of scope: optical and photonic components (S&P 500 list GICS Communications Equipment); may belong to the semiconductor dataset
+First Solar	Out of scope: solar panel maker
+Comcast	Out of scope: cable and telecom carrier and media group
+Charter Communications	Out of scope: cable and telecom carrier
+AT&T	Out of scope: telecom carrier
+Verizon	Out of scope: telecom carrier
+T-Mobile US	Out of scope: telecom carrier
+Walt Disney Company	Out of scope: media and entertainment group
+Fox Corporation	Out of scope: broadcasting and media group
+News Corp	Out of scope: publishing and media group
+Omnicom Group	Out of scope: advertising agency group
+Skydance	Out of scope: film and media group
+TKO Group Holdings	Out of scope: sports entertainment and media
+Live Nation Entertainment	Out of scope: live events and ticketing group (S&P 500 list GICS Movies & Entertainment)
+Compass, Inc.	Out of scope: real estate brokerage
+WeWork	Out of scope: flexible office space operator
+Rackspace	Out of scope: managed cloud and IT services provider
+Exela Technologies	Out of scope: business process outsourcing
+Kaplan, Inc.	Out of scope: education services company
+Jabil	Not written (borderline): diversified electronics manufacturing services firm (Wikipedia infobox, read 2026-12-21: Industry Electronics Manufacturing Services; 138,000 employees (2024); NYSE: JBL); a human may want to align it with the Foxconn/Quanta/Wistron call in NOTES.md
+Flex Ltd.	Not written (borderline): electronics manufacturing services and ODM firm (Wikipedia infobox, read 2026-12-21: 147,979 employees (2025); Nasdaq: FLEX; HQ Singapore legal / Austin operations); a human may want to align it with the Foxconn/Quanta/Wistron call in NOTES.md
+Otto Group	Not written (borderline): a retail group (Wikipedia infobox, read 2026-12-21: Industry Retail, e-commerce; Genre Mail order; 41,186 employees (2023); subsidiaries Crate & Barrel, Bonprix) with retail, logistics and financial-services arms; it would qualify on headcount if a human counts it as consumer_internet like Zalando
+Sina Corporation	Not written: web portal and media group, private since 2021 (Wikipedia infobox, read 2026-12-21), parent of Weibo, which is already held; no dated headcount or 2021+ valuation found
+Newfold Digital	Under the bars on sources read: Wikipedia infobox (read 2026-12-21) gives 'Over 2,500 (2016)' employees; private (Clearlake, Siris), no 2021+ valuation found
+Shutterfly	Not written: photo-products maker (Wikipedia infobox, read 2026-12-21: Industry Photograph-derived manufacture); 7,094 employees is a 2018 figure and the $2.7bn Apollo buyout was in 2019
+Flexport	Out of scope as read: logistics and freight forwarding (Wikipedia infobox, read 2026-12-21: Industry Logistics, supply chain management; 2,100 employees (2025)); its 2022 valuation was not traced to a readable source
+Travelport	Under the bars: Wikipedia infobox (read 2026-12-21) gives 2,000 employees (2026, citation needed); private, no 2021+ valuation found
+GoTo	Under the bars: companiesmarketcap.com/goto/marketcap/ (read 2026-12-21) gives $4.10bn at end-2025 and $1.39bn in December 2026 for GOTO.JK; no dated headcount on the Wikipedia infobox (GoTo_(Indonesian_company)) or gotocompany.com/en

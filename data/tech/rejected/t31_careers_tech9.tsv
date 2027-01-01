@@ -1,0 +1,23 @@
+name	reason
+Foxconn	www.foxconn.com homepage is a 1.3 KB script shell with no careers link (2026-12-22); no board found
+OfBusiness	homepage has no careers link; www.ofbusiness.com/careers answered HTTP 410 (2026-12-22); no Greenhouse/Lever/Ashby board under 'ofbusiness'
+CoinDCX	coindcx.com and careers.coindcx.com answered HTTP 403 bot check (2026-12-22); refusal, not retried
+VerSe Innovation	verse.in/career.php is a talent-network form only (careers@ e-mail); Greenhouse board 'verse' (6 postings, fleet telemetry roles) is another company
+Innovaccer	innovaccer.com/careers/jobs (redirects to innovaccer.ai) loads jobs by script; no Greenhouse/Lever/Ashby board under 'innovaccer' (2026-12-22)
+Tabby	tabby.ai/en-AE/careers (HTTP 200) names no job board; no Greenhouse/Lever/Ashby board under 'tabby' (2026-12-22)
+PhonePe	phonepe.com/careers/job-openings/ (HTTP 200) loads listings by script; no Greenhouse/Lever/Ashby board under 'phonepe' (2026-12-22)
+Kuaishou	www.kuaishou.com robots.txt bars our agents (2026-12-22)
+Transsion	www.transsion.com answered HTTP 500 (2026-12-22)
+Inspur	en.inspur.com homepage has no careers link (2026-12-22)
+Constellation Software	csisoftware.com homepage has no careers link (2026-12-22)
+JD Health	ir.jdhealth.com homepage is a 57-byte shell (2026-12-22)
+Hello Inc.	hello-inc.com links a Beisen (zhiye.com) recruiting site; script-rendered, not read
+Sangfor Technologies	hr.sangfor.com loads listings by script; no count (2026-12-22)
+Alibaba Health	alihealth.cn/careers links careers.alihealth.cn (script site); not read
+Kingdee	kingdee.com/global/careers/ is a paged WordPress list of global roles only; no total, not counted
+Glovo	Delivery Hero careers site brand facet shows Glovo 42 (Barcelona 41), but Glovo's own careers.glovoapp.com (jobs.glovoapp.com redirects there) names no board; count not written
+Seagate Technology	seagatecareers.com/search/ (SuccessFactors) results load by script; link-only line written, no count
+Western Digital	SmartRecruiters API robots-barred; link-only line written, no count
+StoneCo	no offices added: Greenhouse cities outside Sao Paulo/Florianopolis/Rio are field-sales and logistics roles (Agente Stone, Consultor Comercial Externo)
+PagBank	no offices added: non-Sao Paulo Gupy postings are mostly field commercial/retail roles
+Delivery Hero	no offices added: Delivery Hero-brand facet shows Vienna 2, Prague 2, Oslo 2, Stockholm 2 without titles or remote flags (likely foodora entities)

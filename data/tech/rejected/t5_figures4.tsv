@@ -1,0 +1,132 @@
+name	reason
+OBIC	obic.co.jp/corporate/profile/, /corporate/ and /company/ return the same 37 KB page with no 従業員数 or 設立 text (script-rendered or soft redirect); no headcount found (2026-12-17)
+LG Electronics	lg.com/global/about-lg has no stated total (wave 10 esg7); sustainability report implies but does not state a total
+Kakao	kakaocorp.com/page/kakao/introduction 404; IR pages script-rendered (wave 10)
+Inspur	inspur.com pages 404 or 571-byte shell (wave 10 esg7)
+REA Group	rea-group.com/about-us says 'almost 2,000 people' (approximate, not a stated N or N+ figure); not recorded
+Shopify	shopify.com/careers '8000 people' is the attendance of its annual summit, not headcount; /about has no headcount
+Mastercard	about page 403
+Fortinet	robots.txt bars our agents for fortinet.com/corp paths
+Global Payments	about page 403
+CoStar Group	about page 403
+Chime	about page 403
+ADP	about page 403
+Autodesk	company page 403
+Roper Technologies	about page 403
+Meta	about.meta.com/company-info and about.fb.com/company-info gave no headcount in HTML (figures likely script-rendered)
+PayPal	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Workday	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+DoorDash	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Veeva Systems	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Dynatrace	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Nutanix	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+CrowdStrike	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+The Trade Desk	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Booking.com	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Software AG	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Mollie	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Mews	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Doctolib	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Zerodha	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Upstox	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+CARS24	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Arista Networks	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Ciena	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Garmin	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Okta	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Stripe	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Roblox	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Zoom	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Block	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Robinhood	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+GoDaddy	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+SoFi	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Samsara	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Affirm	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+iCapital	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Circle	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Unity Technologies	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Verisign	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Notion	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Arctic Wolf	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Faire	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Plaid	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Thought Machine	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Cyera	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Checkr	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Druva	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+PointClickCare	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Hopper	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+GoCardless	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Trendyol	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Fivetran	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Dream Games	firm's about/company page fetched (200) on 2026-12-17; no stated headcount phrase in its HTML
+Mambu	guessed about-page URL returned 404 (2026-12-17); not retried
+Dream Sports	guessed about-page URL returned 404 (2026-12-17); not retried
+Toast	guessed about-page URL returned 404 (2026-12-17); not retried
+JFrog	guessed about-page URL returned 404 (2026-12-17); not retried
+HiBob	guessed about-page URL returned 404 (2026-12-17); not retried
+Whatnot	guessed about-page URL returned 404 (2026-12-17); not retried
+Vanta	guessed about-page URL returned 404 (2026-12-17); not retried
+Kavak	guessed about-page URL returned 404 (2026-12-17); not retried
+Highspot	guessed about-page URL returned 404 (2026-12-17); not retried
+Wiz	guessed about-page URL returned 404 (2026-12-17); not retried
+Bilt Rewards	guessed about-page URL returned 404 (2026-12-17); not retried
+Polymarket	guessed about-page URL returned 404 (2026-12-17); not retried
+Cloud Software Group	guessed about-page URL returned 404 (2026-12-17); not retried
+Paycom	guessed about-page URL returned 404 (2026-12-17); not retried
+Stripe	Wikipedia infobox 8,500 (2025) cites Business Insider (barred); stripe.com/about and /jobs state no headcount
+Kakao	Wikipedia infobox 3,992 (2025) has no citation; not recorded
+Cisco	Wikipedia infobox 82,400 (2026) has no citation in the cell (likely 10-K); not recorded
+Apple	Wikipedia infobox 166,000 (2025) uncited in the cell; no allowed own-site source
+Garmin	Wikipedia infobox 23,000 (2025) uncited; garmin.com about and careers.garmin.com give no headcount
+Ubiquiti	Wikipedia infobox 1,667 (2025) cites the SEC Form 10-K (not allowed)
+Google	Wikipedia infobox 187,000 (2022) is old and uncited in the cell
+DiDi	Wikipedia infobox 15,914 (2020) is old
+Thought Machine	Companies House group accounts to 31 Dec 2025 (11114277, filed 17 Jul 2026) are a scanned PDF with no text layer; about and careers pages give no headcount
+GoCardless	Companies House group accounts to 30 Jun 2025 (07495895, filed 12 Apr 2026) are a scanned PDF with no text layer; about and careers pages give no headcount
+ShareChat	sharechat.com/about timeline says 'around 900+ no. of associates' in an older milestone entry (before its August 2024 entry), so not current; no founded year in HTML
+Dayforce	dayforce.com/who-we-are 404; 'Company Size 12,000+ employees' text is a customer-size filter, not headcount
+HP Inc.	hp.com about-hp page has no headcount phrase in HTML
+Expedia Group	who-we-are page gives history only (Expedia.com launched 1996); no headcount
+Twilio	company page gives founded 2008 and social-impact figures only; no headcount
+Zillow	about page: no headcount
+AppLovin	about page: no headcount
+Adobe	about page 403
+Supermicro	about page 403
+Roku	newsroom company-overview 503
+SS&C Technologies	guessed about URL 404
+Trimble	guessed our-company URL 404
+Take-Two Interactive	guessed about URL 404
+Gen Digital	guessed about URL 404
+Animoca Brands	guessed about URL 404
+Mobile Premier League	guessed about URL 404; Wikipedia infobox 800 (2021) is old
+Zepz	guessed about URL 404; Companies House WorldRemit group accounts are scans (wave 10)
+Cloudflare	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+Snap	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+Zscaler	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+Procore	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+Docusign	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+FICO	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+Wayfair	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+Electronic Arts	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+Chewy	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+Rapyd	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+Corpay	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+Blockchain.com	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+Postman	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+BharatPe	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+Deel	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+Everpure	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+Paytm	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+Carvana	about or careers page fetched (200) on 2026-12-17 with no stated headcount phrase in HTML
+Fivetran	founded: no founding year in the firm's about-page HTML or JSON-LD; en.wikipedia pages 404 or without a Founded row (2026-12-17)
+Notion	founded: no founding year in the firm's about-page HTML or JSON-LD; en.wikipedia pages 404 or without a Founded row (2026-12-17)
+Doctolib	founded: no founding year in the firm's about-page HTML or JSON-LD; en.wikipedia pages 404 or without a Founded row (2026-12-17)
+Faire	founded: no founding year in the firm's about-page HTML or JSON-LD; en.wikipedia pages 404 or without a Founded row (2026-12-17)
+Checkr	founded: no founding year in the firm's about-page HTML or JSON-LD; en.wikipedia pages 404 or without a Founded row (2026-12-17)
+PointClickCare	founded: no founding year in the firm's about-page HTML or JSON-LD; en.wikipedia pages 404 or without a Founded row (2026-12-17)
+Dream Games	founded: no founding year in the firm's about-page HTML or JSON-LD; en.wikipedia pages 404 or without a Founded row (2026-12-17)
+Upstox	founded: no founding year in the firm's about-page HTML or JSON-LD; en.wikipedia pages 404 or without a Founded row (2026-12-17)
+Highspot	founded: no founding year in the firm's about-page HTML or JSON-LD; en.wikipedia pages 404 or without a Founded row (2026-12-17)
+Ualá	founded: no founding year in the firm's about-page HTML or JSON-LD; en.wikipedia pages 404 or without a Founded row (2026-12-17)

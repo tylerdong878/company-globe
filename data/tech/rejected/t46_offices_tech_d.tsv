@@ -1,0 +1,51 @@
+name	reason
+Carvana	Greenhouse board carvana (2026-12-28, 1,494 postings naming Carvana): outside the Tempe HQ (held) almost all postings are at inspection/reconditioning and logistics sites (Framingham, Greenfield, Plainfield, Heath, Akron NY...); no second city has 2+ engineering/corporate postings, so no office added
+Garmin	www.garmin.com/en-US/company/locations/ (read 2026-12-28) names only Olathe (held) in its HTML/JSON; the other sites are shown on a map image. careers.garmin.com redirects to a script-rendered job list. Annual report not read (t.get decodes bodies as text, so PDFs cannot be parsed)
+Huawei	corporate-information, research-development and contact-us pages (2026-12-28): only the Shenzhen HQ (Bantian, held) is named; R&D page gives figures but no sites; annual report is a PDF (not readable through t.get)
+OPPO	oppo.com/en/about/, /cn/about/ and /en/contact/ (2026-12-28): '9 manufacturing centres' with no cities named; no office list
+Meituan	meituan.com/en-US/about-us (2026-12-28): HQ narrative only, no office list; investor page not read
+Kanzhun	ir.zhipin.com answered HTTP 403 on the first request (2026-12-28); zhipin.com marked refused
+Kuaishou	ir.kuaishou.com answered HTTP 403 on the first request (2026-12-28); kuaishou.com marked refused
+Giant Network	www.ga-me.com redirects to www.ztgame.com, which is on the barred list; not followed
+Hundsun Technologies	www.hundsun.com and /contact (2026-12-28) are script shells (about 4 characters of text); no office data in the HTML
+Hithink RoyalFlush	news.10jqka.com.cn contact-us page (2026-12-28) is script-rendered (8 characters of text)
+East Money	about.eastmoney.com contact page (2026-12-28) gives only the Shanghai HQ office address (Xuhui, held)
+Qihoo 360	www.360.cn/about/overseas.html lists a US R&D centre (111 W Evelyn Ave Suite 206, Sunnyvale CA) and a Taiwan R&D centre (address in Chinese, unreadable after GBK decoding); the page carries no date, so it cannot be shown to be within 3 years; left out (human to check)
+Full Truck Alliance	fulltruckalliance.com about and contact pages (2026-12-28): no office list in the HTML
+DiDi	www.didiglobal.com homepage (2026-12-28) is a script shell (37 characters of text)
+Shein	www.sheingroup.com (2026-12-28): no office list (Guangzhou appears only for suppliers); /about-us is 404
+Lufax	ir.lufaxholding.com home (2026-12-28): no office list; annual report is a PDF (not readable through t.get)
+Eternal	www.eternal.com homepage (2026-12-28): no office list; contact page not read
+Zepz	zepz.io/careers (2026-12-28): links a HiBob board only (not an allowed board type); no office list in the text
+Karrot	Greenhouse board daangn (2026-12-28, 39 postings naming the firm): all in Seoul (HQ, held)
+Polymarket	Ashby board polymarket (2026-12-28): 18 on-site postings, all New York (HQ, held)
+Animoca Brands	Lever board animocabrands (2026-12-28): Hong Kong (HQ, held) plus 1 Dubai hybrid posting; nothing new
+Kraken	Ashby board kraken.com (2026-12-28): 46 of 47 postings remote; 1 on-site in Japan (no city)
+Chainguard	Greenhouse board chainguard (2026-12-28): all 84 postings remote
+Consensys	Greenhouse board consensys (2026-12-28): 9 postings, all remote, none naming the firm
+Zilch	Ashby board zilch (2026-12-28): 'Zilch UK' (no city) and Lithuania remote; nothing new
+Circle	Ashby board circle (2026-12-28): 4 postings, all remote
+OpenSea	Ashby board opensea (2026-12-28): 2 postings (NYC hybrid, remote)
+CRED	Lever board cred (2026-12-28): Bengaluru 7, Hyderabad 3 on-site, but the board is not linked from cred.club and not 90% firm-named by my check; not used
+Cloud Software Group	Workday board tibco.wd5.myworkdayjobs.com/Cloud_Software_Group (linked from careers.cloud.com, read 2026-12-28): 82 postings, nearly all listed across dozens of state 'Home Office' locations at once; city facets (San Ramon 27, Ft. Lauderdale 24 (HQ), Miami 23, Lake Mary 21) come from those multi-location postings, so on-site postings per city cannot be shown; not used
+Nuvemshop	nuvemshop.com.br/companhia (2026-12-28): offices named only in the 2011-2013 history timeline (Palermo, Buenos Aires); not a current office list
+ASUS	careers.asus.com (2026-12-28) shows job categories only, no locations or board in the HTML; about page has no office list
+M3	corporate.m3.com/en/corporate/ (2026-12-28): Tokyo head office (held) and group companies by country only (e.g. M3 Wake Research (US), M Panels (India)); no cities
+Circle	careers.circle.com search-results (Phenom, 2026-12-28): facets by country only (US 29, India 9, UK 4, Ireland 2...); the careers page describes remote roles with WeWork access; no city offices shown
+Software AG	www.softwareag.com/en/company/jobs/ (2026-12-28): no linked board and no office list in the HTML
+Eternal	www.eternal.com/careers (2026-12-28) is script-rendered (337 characters of text); no office list
+Creditas	creditas.com links only a Gupy board (creditas.gupy.io), not an allowed board type; no office list on the homepage
+Kaspi.kz	kaspi.kz/careers/ redirects to an error page (2026-12-28)
+Groww	Greenhouse board groww (2026-12-28, 8 postings naming the firm): all in Bengaluru (HQ, held)
+JumpCloud	Lever board jumpcloud (2026-12-28, 27 postings naming the firm): every posting remote
+Sorare	Ashby board sorare (2026-12-28): 2 postings, both Paris (HQ, held)
+Webflow	Ashby board webflow (2026-12-28, 17 postings): all remote
+Nexon	company.nexon.co.jp/en/about/ redirected to www.nexon.co.jp/en/ (2026-12-28), a short page with no location data
+Kakao	careers.kakao.com/jobs (2026-12-28) is a script shell (1.4 KB); no locations in the HTML
+PDD Holdings	www.pddholdings.com (2026-12-28) is a 155-character text page with no office or careers links; investor.pddholdings.com is barred
+Shein (careers)	careers.shein.com, linked from sheingroup.com/careers (2026-12-28), is a script shell ('SHEIN careers', 1.7 KB); no locations
+Garmin (Taiwan pages)	www.garmin.com/zh-TW/company/locations/ and /contact/ (2026-12-28): only Olathe and support phone lines in the page data; no Taiwan site addresses
+Meta	about.fb.com/company-info/ redirects to www.meta.com/about/company-info/ (2026-12-28): 2.2 KB of text, no office list; metacareers.com is barred
+Huawei (branch offices)	e.huawei.com/en/branch-office-query answered HTTP 403 (2026-12-28); huawei.com marked refused, not contacted again
+Bilibili	www.bilibili.com/blackboard/aboutUs.html (2026-12-28) is a script shell (11 characters of text); ir.bilibili.com is barred
+Lufax (lu.com)	www.lu.com homepage (2026-12-28) gives only the Shanghai Lujiazui HQ address (held)

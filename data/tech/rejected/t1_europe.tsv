@@ -1,0 +1,54 @@
+name	reason
+Darktrace	in the AI dataset (known_ai.tsv, applied_ai)
+Mistral AI	in the AI dataset (task note: AI company, skipped)
+Snyk	HQ outside this region (task note: US; Wikipedia unicorn list gives United Kingdom, left to the US agents)
+Globant	IT services firm, excluded by the schema (task note)
+CyberArk	absorbed into Palo Alto Networks in 2026: cyberark.com now redirects to paloaltonetworks.com and its careers to Palo Alto Networks' Workday board (checked 2026-12-14)
+Fiverr	not notable by the schema: listed but no 2025-2026 market cap of $10bn or more found and far fewer than 5,000 employees
+Payoneer	HQ New York City per Wikipedia (US agents' region); also listed below $10bn with fewer than 5,000 employees (1,871 in Dec 2021)
+NICE	HQ Hoboken, New Jersey per its Wikipedia infobox (US agents' region); NiCE Ltd is Israeli-incorporated, a human should decide which region keeps it (8,400 employees in 2024 would qualify it)
+Gong	HQ in the United States (San Francisco); no en.wikipedia page found to confirm; left to the US private agent
+Pipedrive	HQ New York City per Wikipedia; last stated valuation $1.5bn (2020, Vista Equity majority stake) is below the bar
+JetBrains	not notable by the schema: private, no funding round or share sale since 2021 found, 2,800+ employees (2026)
+Skyscanner	not notable by the schema: Trip.com subsidiary with 1,500+ employees (2026) and no valuation since 2021
+dLocal	not notable by the schema: listed on Nasdaq but no 2025-2026 market cap of $10bn or more found; about 1,000 employees (2024)
+Jumia	not notable by the schema: NYSE-listed, small market cap, about 3,000 employees
+Flutterwave	HQ San Francisco per Wikipedia (US agents' region); Lagos is its second base
+Careem	no qualifying figure: last valuations in sources $1bn (2016-2017); e& holds 50.03%
+Noon	noon.com robots.txt gave no answer (status 0), so its pages were not read; no en.wikipedia page; no qualifying figure found
+Talabat	listed on the Dubai Financial Market but no 2025-2026 market cap or 5,000+ headcount found in reachable sources
+Tabby	no source reached that states its valuation (not in Wikipedia's unicorn list; news APIs blocked)
+Tamara	no source reached that states a valuation of $2bn or more
+monday.com	no 2025-2026 market cap of $10bn or more found (companiesmarketcap has no history page; $2.77bn on 2026-12-14) and 3,155 employees (2025); borderline, see NOTES
+Amdocs	HQ Chesterfield, Missouri per Wikipedia (US agents' region); also largely IT services
+OutSystems	HQ Boston per Wikipedia (US agents' region)
+Papaya Global	HQ New York per Wikipedia (US agents' region)
+Sonar	no usable valuation source: the only figure is a headline of unknown outlet ("$4B coding company"); 800 employees (2026)
+Just Eat Takeaway	acquired by Prosus in October 2025; no valuation or headcount figure since 2021 at $2bn or more found in the sources read
+OLX	Prosus subsidiary with about 2,500 employees and no valuation of its own since 2021
+Auto1	listed at about $3.6bn (2026-12-14); no 5,000+ headcount figure found
+StoneCo	listed at about $1.6bn (2026-12-14); no 5,000+ headcount figure found; no en.wikipedia page
+PagBank	listed at about $2.0bn (2026-12-14); no headcount figure found
+XP Inc	listed at about $7.3bn (2026-12-14) with 3,000+ employees; brokerage
+Totvs	listed at about $3.1bn (2026-12-14); Wikipedia's 12,000 employees figure is undated
+Creditas	last valuation in Wikipedia's unicorn list $1.75bn (December 2020)
+Ebanx	Wikipedia's unicorn list gives only "1+" (October 2019)
+Pennylane	no source reached that states its valuation
+Nord Security	valued at $3bn in September 2023 per Wikipedia, but its HQ city is not stated in the sources read (unicorn list gives Lithuania); a human could add it
+Bitso	valued at $2.2bn in May 2021 (unicorn list) but its HQ city is not stated in the sources read
+PayFit	valued at $2.1bn in January 2022 (unicorn list) but not reached in budget (no office data)
+Clip	valued at $2bn in June 2021 (unicorn list) but its HQ city is not stated in the sources read
+OPay	valued at $2bn in August 2021 (unicorn list) but its HQ city is not stated in the sources read
+Sorare	valued at $4.6bn in August 2022 (unicorn list); not reached in budget
+ManoMano	valued at $2.6bn in July 2021 (unicorn list); not reached in budget
+Zepz	valued at $5bn in August 2021 (unicorn list); not reached in budget
+Viva Wallet	no valuation of $2bn or more in the sources read; 427 employees (2020)
+SUSE	no valuation since 2021 in the sources read (EQT-owned); 2,500 employees (2024)
+Bird	no valuation in the sources read; greenhouse board had one remote posting
+Idealista	no en.wikipedia page and its jobs page is barred by robots.txt
+Insider	valued at $1.22bn (March 2022, unicorn list)
+Starling Bank	last valuation in the unicorn list $1.5bn (March 2021); also a bank
+OakNorth	a bank; last valuation in the unicorn list $2.8bn (February 2019)
+Bunq	a bank; valued at $1.9bn (July 2021, unicorn list)
+Exotec	warehouse robotics maker, not a software or internet company
+Odoo	valued at $5.26bn (Wikipedia) but its HQ city is not stated in the sources read (infobox empty; unicorn list gives Belgium)

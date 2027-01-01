@@ -1,0 +1,10 @@
+name	reason
+Rapyd	no review record: its open-position cities with 2+ postings (Tel Aviv 7, Bogota 5; sitemap read 2026-12-22 by wave 39) are already offices in tech_offices.csv
+Procore	no review record: every city with 2+ on-site postings (sitemap read 2026-12-23) is already an office; Paris (1) and Sandnes (1) have one posting each
+Canva	www.canva.com/careers/ is disallowed for our agents by canva.com's robots.txt (2026-12-23): no line
+Topicus.com	topicus.com/careers/ HTTP 404 (2026-12-23); no board found
+Flipkart	flipkartcareers.com links a TurboHire board (flipkart.turbohire.co); not read before the wrap-up
+Transsion	www.transsion.com answered HTTP 500 (2026-12-23): stay away
+Grab	jobs_by_city not written: only 213 of 414 job pages read before the wrap-up (partial)
+ADP	jobs_by_city not written: only 251 of 947 job pages read before the wrap-up (partial)
+Nutanix	no review record: cities with 2+ postings we lack (Vancouver 24, New York 9, Washington 9, Boston 6, Barcelona 5 and others) are mostly multi-city field-sales postings; country of 'Vancouver' not checked

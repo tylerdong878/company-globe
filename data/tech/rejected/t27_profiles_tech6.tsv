@@ -1,0 +1,48 @@
+name	reason
+Manhattan Associates	manh.com/about-us (read 2026-12-20): 'In 1990, five technology experts working on a project for Jockey...' names no founders; not written
+Strava	strava.com robots.txt disallows /about for our agents; not fetched
+QuintoAndar	quintoandar.com.br/sobre 404
+Evolution AB	evolution.com/our-brands 404; homepage text names only legal entities
+Adyen	adyen.com/our-solution 404; homepage names only 'Adyen for Platforms'
+Tipalti	tipalti.com/products/ and /platform/ 404
+Ericsson	ericsson.com/en/portfolio 403
+Comarch	comarch.com/products/ 404
+WiseTech Global	wisetechglobal.com/about-us/ 404; homepage names no founders
+Faire	faire.com/about returns almost no text (JS); /company redirects to pagenotfound
+Qonto	qonto.com/en/about: '2017 Founded in France - Qonto launches'; our founded 2016 left unchanged (launch year vs founding); product names on page generic (Qonto AI, Qonto API)
+Wealthsimple	wealthsimple.com/en-ca/about names co-founders Michael Katchen and Brett Huneycutt (founders already set); only 'Wealthsimple Tax' confirmed as a product name in context, so no products written
+Zilch	zilch.com/uk plan names (Zilch Classic, Zilch Up, Zilch X) seen only as menu labels without context; not written
+Evolution AB	evolution.com/about-us 404; evolutionab.com homepage has almost no text
+Coolblue	coolblue.nl/en/about-us 403
+Strava	en.wikipedia.org/wiki/Strava read but no Founder row found in extracted text; not written
+JFrog	founders: jfrog.com/about and /leadership (redirect 404) name no founders; products written
+Fiserv	fiserv.com/en/about-fiserv.html (read 2026-12-20) names no founders; /our-history.html 404
+Checkr	checkr.com/company/about 404; checkr.com/company names only 'Checkr AI', no founders or year
+Highspot	highspot.com/about redirects to /overview: no founders or year; /company 404
+Mollie	mollie.com homepage names only 'Mollie Dashboard'; co-founder mentions are customer quotes
+Kavak	kavak.com/mx/quienes-somos 404; homepage lists store locations only
+Software AG	softwareag.com/en 'since 1969' (same as ours); no founders named
+DriveWealth	drivewealth.com homepage gives no named products
+QuintoAndar	quintoandar.com.br homepage names no founders or year
+iCapital	icapital.com/about/ and /company/ 404
+Pleo	products: pleo.io/en homepage names no product names (founders and founded written from /en/about)
+Kraken Technologies	products: kraken.tech and /about give no named products (founded written)
+Rappi	about.rappi.com robots deny; rappi.com.co homepage has little text (Rappi Card, Rappi Travel only as labels)
+CompuGroup Medical	cgm.com robots.txt disallows /corp_en/ for our agents
+Blockchain.com	blockchain.com homepage text gave no '<Blockchain.com> <Name>' products
+Contentsquare	contentsquare.com/platform lists generic capability names (Product Analytics, Experimentation, Surveys); not written
+Procore	procore.com/platform and homepage name only 'Procore AI'
+Back Market	about-us names co-founders (already set); no product names; 'Founded more than 10 years ago' (no year)
+Nexthink	nexthink.com/platform names only 'Nexthink Infinity' (one product)
+Cvent	cvent.com homepage gives no '<Cvent> <Name>' products
+Glovo	about.glovoapp.com has little text, no product names
+Nuvei	nuvei.com homepage names only news headlines and corporate entity
+Odoo	odoo.com/page/about-us: 'Fabien Pinckaers - CEO, Founder' (founders already set); no founding year on the page
+Playtech	playtech.com homepage names only corporate sections (Playtech Protect, People, Planet, Partners); no products
+Island	island.io/company 404 (founded still open); homepage products already set
+Embracer Group	embracer.com/about names CEO Lars Wingefors (founders already set); 'Embracer Games Archive' is a museum, not written
+PointClickCare	pointclickcare.com/company/about-us: 'Dave Wessinger, Co-Founder and CEO' (founders already set); '20+ years of ... founder-led innovation', no founding year
+Topicus.com	topicus.com/about 404; homepage gives no founding year
+Doctolib	about.doctolib.com has no text (22 chars); /en/ 404
+Trip.com Group	group.trip.com/about-us/ 404; homepage has little text, no founders
+Pendo	founded: pendo.io/about gives no founding year (founders written)

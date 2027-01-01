@@ -1,0 +1,148 @@
+name	reason
+Epoch Capital	[quant] New York (One World Trade Center, New York, NY 10007): no street match; ACS2026 No_Match; Census2020 No_Match
+Mesh Capital	[quant] Jersey City (One Evertrust Plaza, Suite 302, Jersey City, NJ 07302): no street match; ACS2026 No_Match; Census2020 No_Match
+Agility Robotics	[ai] Salem (4698 Truax Drive SE, Salem, OR 97317): no street match; ACS2026 No_Match; Census2020 No_Match
+Apple Machine Learning Research	[ai] Cupertino (One Apple Park Way, Cupertino, CA 95014): no street match; ACS2026 No_Match; Census2020 No_Match
+Blitzy	[ai] Cambridge (1 Kendall Square, Suite 200, Cambridge, MA 02139): no street match; ACS2026 No_Match; Census2020 No_Match
+BrightAI	[ai] Palo Alto (1001 Page Mill Road, Building 3, Palo Alto, CA 94304): no street match; ACS2026 No_Match; Census2020 No_Match
+C3.ai	[ai] Huntsville (Office #160, 4100 Market Street, Huntsville, AL 35808): no street match; ACS2026 No_Match; Census2020 No_Match
+Carbon Robotics	[ai] Richland (2570 Schaeffer Way, Richland, WA): no street match; ACS2026 No_Match; Census2020 No_Match
+ChipAgents	[ai] San Jose (6280 America Center Drive, Suite 200, San Jose, CA 95002): no street match; ACS2026 No_Match; Census2020 No_Match
+Cradle	[ai] Cambridge (Cambridge Innovation Center, 1 Broadway, Cambridge, MA): Tie on 1 Broadway Cambridge; oneline gives Broadway Ct/Ter only; ACS2026 Tie; Census2020 Tie
+d-Matrix	[ai] Santa Clara (5201 Great America Parkway, Santa Clara, CA 95054): no street match; ACS2026 No_Match; Census2020 No_Match
+Databricks	[ai] New York (5 Bryant Park, 9th Floor, New York, NY 10018): no street match; ACS2026 No_Match; Census2020 No_Match
+Forterra	[ai] Clarksburg (22521 Gateway Center Drive, Clarksburg, MD 20871): no street match; ACS2026 No_Match; Census2020 No_Match
+FuriosaAI	[ai] Santa Clara (5201 Great America Parkway, Santa Clara, CA 95054): no street match; ACS2026 No_Match; Census2020 No_Match
+Humanoid	[ai] Cambridge (1 Broadway, Cambridge, MA 02142): oneline: only Broadway Ct / Broadway Ter (not Broadway); ACS2026 Tie; Census2020 Tie
+Invisible Technologies	[ai] New York (410 Townsend St, Suite 300, New York, NY 10011): no street match; ACS2026 No_Match; Census2020 No_Match
+iPronics	[ai] Santa Clara (5201 Great America Parkway, Suite 519, Santa Clara, CA): no street match; ACS2026 No_Match; Census2020 No_Match
+Kodiak AI	[ai] Lancaster (3901 Corporate Drive, #300, Lancaster, TX): no street match; ACS2026 No_Match; Census2020 No_Match
+Kodiak AI	[ai] Odessa (16530 W. Basin Street, Odessa, TX 79763): no street match; ACS2026 No_Match; Census2020 No_Match
+LG AI Research	[ai] Ann Arbor (24 Frank Lloyd Wright Dr., Suite A3400, Ann Arbor, MI 48105-9484): no street match; ACS2026 No_Match; Census2020 No_Match
+Luminance	[ai] Dallas (3090 Nowitzki Way, Dallas, TX 75219): no street match; ACS2026 No_Match; Census2020 No_Match
+MatX	[ai] Mountain View (490 E. Middlefield Road, Mountain View, CA 94043): no street match; ACS2026 No_Match; Census2020 No_Match
+Mythic	[ai] Austin (3200 Gracie Kiltz Ln, Ste 500, Austin, TX 78758): no street match; ACS2026 No_Match; Census2020 No_Match
+Norm Ai	[ai] New York (7 World Trade Center, 39th Floor, New York, NY 10007): no street match; ACS2026 No_Match; Census2020 No_Match
+Qure.ai	[ai] New York (200 Vesey Street, 24th Floor, New York, NY 10281): no street match; ACS2026 No_Match; Census2020 No_Match
+Recursion	[ai] New York (66 Hudson Blvd E, New York, NY 10001): no street match; ACS2026 No_Match; Census2020 No_Match
+Snorkel AI	[ai] New York (11733 East 33rd Street, New York, NY 10016): no street match; ACS2026 No_Match; Census2020 No_Match
+SoundHound AI	[ai] New York (250 Vesey Street, New York, NY 10281): no street match; ACS2026 No_Match; Census2020 No_Match
+Tenstorrent	[ai] Santa Clara (2600 Great America Way #501, Santa Clara, CA 95054): no street match; ACS2026 No_Match; Census2020 No_Match
+Uniphore	[ai] Palo Alto (1001 Page Mill Road, Building 2, Palo Alto, CA 94304): no street match; ACS2026 No_Match; Census2020 No_Match
+Writer	[ai] New York (1 Pennsylvania Plaza, Suite 1820, New York, NY 10119): no street match; ACS2026 No_Match; Census2020 No_Match
+Air	[aero] Pittsburgh (116 15th St., Suite 601, Pittsburgh, PA 15222): oneline: 116 15th St only in zips 15215/15229, not 15222; ACS2026 Tie; Census2020 Tie
+AST SpaceMobile	[aero] Midland (2901 Enterprise Lane, Midland, TX 79706): no street match; ACS2026 No_Match; Census2020 No_Match
+Astra	[aero] Alameda (1900 Skyhawk Street, Alameda, CA 94501): no street match; ACS2026 No_Match; Census2020 No_Match
+Axiom Space	[aero] Houston (600 Gemini St, Houston, TX 77058): valid match 33 km from Houston pin, over 30 km cap; ACS2026 Match -> 600 GEMINI ST, HOUSTON, TX, 77058; Census2020 Match -> 600 GEMINI ST, HOUSTON, TX, 77058
+Boeing	[aero] Arlington (929 Long Bridge Drive, Arlington, VA): no street match; ACS2026 No_Match; Census2020 No_Match
+BWX Technologies	[aero] Barberton (24703 Euclid Ave., Barberton, OH 44203): no street match; ACS2026 No_Match; Census2020 No_Match
+BWX Technologies	[aero] Mount Vernon (250 Renovare Blvd., Mount Vernon, IN 47620): no street match; ACS2026 No_Match; Census2020 No_Match
+Chemring	[aero] Toone (155 Kilgore Drive, Toone, TN 38381): no street match; ACS2026 No_Match; Census2020 No_Match
+Curtiss-Wright	[aero] Ashburn (20130 Lakeview Center Plaza, Suite 200, Ashburn, VA 20147): no street match; ACS2026 No_Match; Census2020 No_Match
+DroneShield	[aero] Warrenton (7140-B Farm Station Rd., Warrenton, VA 20187): no street match; ACS2026 No_Match; Census2020 No_Match
+Electro Optic Systems	[aero] Huntsville (2865 Wall Triana Hwy SW, Huntsville, AL 35824): no street match; ACS2026 No_Match; Census2020 No_Match
+Firefly Aerospace	[aero] Leander (2203 Scottsdale Dr, Leander, TX 78641): no street match; ACS2026 No_Match; Census2020 No_Match
+Forterra	[aero] Clarksburg (22521 Gateway Center Drive, Clarksburg, MD 20871): no street match; ACS2026 No_Match; Census2020 No_Match
+Hadrian	[aero] Mesa (10101 E. Pecos Road, Mesa, AZ 85212): no street match; ACS2026 No_Match; Census2020 No_Match
+Hanwha Aerospace	[aero] McLean (8350 Broad St, Suite 1830, McLean, VA 22102): no street match; ACS2026 No_Match; Census2020 No_Match
+HII	[aero] Pascagoula (1000 Jerry St. Pe' Highway, Pascagoula, MS): no street match; ACS2026 No_Match; Census2020 No_Match
+HII	[aero] McLean (8350 Broad Street, Suite 1400, McLean, VA 22102): no street match; ACS2026 No_Match; Census2020 No_Match
+Howmet Aerospace	[aero] Wichita Falls (Wichita Falls Operations, 6200 Central Freeway North, Wichita Falls, TX 76305): no street match; ACS2026 No_Match; Census2020 No_Match
+Kaman	[aero] Colorado Springs (1350 Bellprat View, Colorado Springs, CO 80921): no street match; ACS2026 No_Match; Census2020 No_Match
+Kaman	[aero] Bennington (25 Performance Drive, Bennington, VT 05201): no street match; ACS2026 No_Match; Census2020 No_Match
+Korea Aerospace Industries	[aero] Everett (3003 West Casino Rd., Everett, WA 98204): no street match; ACS2026 No_Match; Census2020 No_Match
+L3Harris Technologies	[aero] Melbourne (1025 W NASA Boulevard, Melbourne, FL 32919): no street match; ACS2026 No_Match; Census2020 No_Match
+Leonardo DRS	[aero] Bridgeton (4201 Innovation Way, Bridgeton, MO 63044): no street match; ACS2026 No_Match; Census2020 No_Match
+Leonardo DRS	[aero] Germantown (20511 Seneca Meadows Parkway, Germantown, MD 20876): no street match; ACS2026 No_Match; Census2020 No_Match
+Leonardo DRS	[aero] Huntsville (7200 Redstone Gateway SW, Huntsville, AL 35808): no street match; ACS2026 No_Match; Census2020 No_Match
+Loar Group	[aero] Fenwick (93 Nettie Fenwick Road, Fenwick, WV 26202): no street match; ACS2026 No_Match; Census2020 No_Match
+Moog	[aero] Christiansburg (400 Technology Drive, Christiansburg, VA 24073): no street match; ACS2026 No_Match; Census2020 No_Match
+Nammo	[aero] Perry (10625 Puckett Road, Perry, FL 32348): no street match; ACS2026 No_Match; Census2020 No_Match
+Parry Labs	[aero] Plano (3033 W President George Bush Hwy #125, Plano, TX 75075): no street match; ACS2026 No_Match; Census2020 No_Match
+Redwire	[aero] Georgetown (401 Exploration Way, Georgetown, IN 47122): no street match; ACS2026 No_Match; Census2020 No_Match
+Sonaca	[aero] Fredonia (1075 Fillmore St, Fredonia, KS 66736): no street match; ACS2026 No_Match; Census2020 No_Match
+SpinLaunch	[aero] Long Beach (3816 Stineman Court, Long Beach, CA 90808): no street match; ACS2026 No_Match; Census2020 No_Match
+SSC Space	[aero] Lower Gwynedd (SSC Space US Inc., Spring House Innovation Park, 727 Norristown Rd, Building 8, Suite 310, Lower Gwynedd, PA 19002): no street match; ACS2026 No_Match; Census2020 No_Match
+Stratolaunch	[aero] Mojave (555 Riccomini Ave, Mojave, CA 93501): no street match; ACS2026 No_Match; Census2020 No_Match
+Terran Orbital	[aero] Irvine (15330 Barranca Pkwy, Irvine, CA 92618): no street match; ACS2026 No_Match; Census2020 No_Match
+Unseenlabs	[aero] Pittsboro (120 Mosaic Blvd, Suite 200-24, Pittsboro, NC 27312): no street match; ACS2026 No_Match; Census2020 No_Match
+Virgin Galactic	[aero] Tustin (1700 Flight Way, Tustin, CA 92782): no street match; ACS2026 No_Match; Census2020 No_Match
+X-Bow Systems	[aero] Luling (201 Business Park Boulevard, Luling, TX 78648): no street match; ACS2026 No_Match; Census2020 No_Match
+Amtech Systems	[semi] Tempe (58 S. River Drive, Suite 370, Tempe, AZ 85288): no street match; ACS2026 No_Match; Census2020 No_Match
+ChipAgents	[semi] San Jose (6280 America Center Drive, Suite 200, San Jose, CA 95002): no street match; ACS2026 No_Match; Census2020 No_Match
+d-Matrix	[semi] Santa Clara (5201 Great America Pkwy, Ste 300, Santa Clara, CA 95054): no street match; ACS2026 No_Match; Census2020 No_Match
+EdgeQ	[semi] Santa Clara (2755 Great America Way, Suite 135, Santa Clara, CA 95054): no street match; ACS2026 No_Match; Census2020 No_Match
+Efficient Computer	[semi] Pittsburgh (224 North Euclid Avenue, Floor 4, Pittsburgh, PA 15206): no street match; ACS2026 No_Match; Census2020 No_Match
+GlobalFoundries	[semi] Malta (400 Stonebreak Road Extension, Malta, NY 12020): no street match; ACS2026 No_Match; Census2020 No_Match
+GlobalFoundries	[semi] Santa Clara (2600 Great America Way, Santa Clara, CA 95054): no street match; ACS2026 No_Match; Census2020 No_Match
+Innoscience	[semi] Santa Clara (5451 Great America Pkwy, Santa Clara, CA 95054, USA): no street match; ACS2026 No_Match; Census2020 No_Match
+iPronics	[semi] Santa Clara (5201 Great America Parkway, Suite 519, Santa Clara, CA): no street match; ACS2026 No_Match; Census2020 No_Match
+LX Semicon	[semi] Santa Clara (5201 Great America Parkway, Suite 460, Santa Clara, CA 95054, USA): no street match; ACS2026 No_Match; Census2020 No_Match
+Marvell Technology	[semi] Santa Clara (5488 Marvell Lane, Santa Clara, CA 95054): no street match; ACS2026 No_Match; Census2020 No_Match
+MatX	[semi] Mountain View (490 E. Middlefield Road, Mountain View, CA 94043): no street match; ACS2026 No_Match; Census2020 No_Match
+Mythic	[semi] Austin (3200 Gracie Kiltz Ln, Ste 500, Austin, TX 78758): no street match; ACS2026 No_Match; Census2020 No_Match
+Nearfield Instruments	[semi] Hillsboro (3485 NE John Olsen Avenue, Hillsboro, Oregon 97124): no street match; ACS2026 No_Match; Census2020 No_Match
+NEXT Biometrics	[semi] Bellevue (12011 Bel-Red Road, Suite 201, Bellevue, WA 98005): no street match; ACS2026 No_Match; Census2020 No_Match
+PSK	[semi] Hillsboro (6199 NE Casper Ct, Hillsboro, OR, USA 97124): no street match; ACS2026 No_Match; Census2020 No_Match
+Qnity Electronics	[semi] Circleville (800 Du Pont Road, Circleville, OH 43113): no street match; ACS2026 No_Match; Census2020 No_Match
+Rambus	[semi] Morrisville (4000 Paramount Pkwy, Suite 220, Morrisville, NC 27560): no street match; ACS2026 No_Match; Census2020 No_Match
+Rambus	[semi] Hillsboro (8900 NE Walker Road, Suite 125, Hillsboro, OR 97006): no street match; ACS2026 No_Match; Census2020 No_Match
+SUSS MicroTec	[semi] Corona (2520 Palisades Drive, Corona, CA 92882): no street match; ACS2026 No_Match; Census2020 No_Match
+Synopsys	[semi] Marlborough (11 Apex Drive, Suite 302B, Marlborough, MA 01752): no street match; ACS2026 No_Match; Census2020 No_Match
+Tenstorrent	[semi] Santa Clara (2600 Great America Way #501, Santa Clara, CA 95054): no street match; ACS2026 No_Match; Census2020 No_Match
+Teradyne	[semi] Deer Park (21440 West Lake Cook Road, 6th Fl, Deer Park, IL 60010): no street match; ACS2026 No_Match; Census2020 No_Match
+Texas Instruments	[semi] Dallas (12500 TI Blvd., Dallas, TX 75243): no street match; ACS2026 No_Match; Census2020 No_Match
+Texas Instruments	[semi] Lehi (4000 Flash Drive, Lehi, UT 84043): no street match; ACS2026 No_Match; Census2020 No_Match
+Tokyo Ohka Kogyo	[semi] Hillsboro (4600 NE Brookwood Parkway, Hillsboro, OR 97124, USA): no street match; ACS2026 No_Match; Census2020 No_Match
+TSMC	[semi] Phoenix (5088 W. Innovation Circle, Phoenix, AZ 85083): no street match; ACS2026 No_Match; Census2020 No_Match
+Veeco	[semi] Waltham (130 Turner Street, Building 2, Waltham, MA 02453): no street match; ACS2026 No_Match; Census2020 No_Match
+ViTrox	[semi] Hutto (2535 FM 685, Suite 500, Hutto, TX 78634 (ViTrox Americas Inc.)): no street match; ACS2026 No_Match; Census2020 No_Match
+EPB Quantum	[quantum] Chattanooga (10 W M.L.K. Blvd, Chattanooga, TN 37402): match is E M L King Blvd, address says W (wrong side); ACS2026 Match -> 10 E M L KING BLVD, CHATTANOOGA, TN, 37402; Census2020 Match -> 10 E M L KING BLVD, CHATTANOOGA, TN, 37402
+IonQ	[quantum] College Park (4505 Campus Drive, College Park, MD 20740): no street match; ACS2026 No_Match; Census2020 No_Match
+Quantum Computing Inc.	[quantum] Hoboken (5 Marine View Plaza, Suite 214, Hoboken, NJ 07030): no street match; ACS2026 No_Match; Census2020 No_Match
+Riverlane	[quantum] Cambridge (1 Broadway, Suite 14, Cambridge, MA): Tie on 1 Broadway Cambridge; oneline gives Broadway Ct/Ter only; ACS2026 Tie; Census2020 Tie
+Addepar	[tech] Salt Lake City (64 North Row, 5th floor, Mayfair, Salt Lake City, UT 84101): 64 N St SLC; address is London (64 North Row) - wrong city; ACS2026 Match -> 64 N ST, SALT LAKE CITY, UT, 84103; Census2020 Match -> 64 N ST, SALT LAKE CITY, UT, 84103
+Apple	[tech] Cupertino (One Apple Park Way, Cupertino, CA 95014): no street match; ACS2026 No_Match; Census2020 No_Match
+Arctic Wolf	[tech] Pleasant Grove (1221 S. Valley Grove Way Suite 200): no street match; ACS2026 No_Match; Census2020 No_Match
+Autodesk	[tech] San Francisco (One Market Plaza, San Francisco, CA): oneline: 1 Market St (One Market Plaza building) - street name differs, human check; ACS2026 Tie; Census2020 Match -> 1 MARKET ST, SAN FRANCISCO, CA, 94108
+Cegid	[tech] New York (1140 6th Ave, Suites 1067/1068, New York, NY 10036): no street match; ACS2026 No_Match; Census2020 No_Match
+Celonis	[tech] New York (1 World Trade Center, New York, NY 10007): no street match; ACS2026 No_Match; Census2020 No_Match
+Ciena	[tech] New Providence (430 Mountain Avenue, Suite 301, New Providence, NJ 07974): no street match; ACS2026 No_Match; Census2020 No_Match
+Corpay	[tech] Atlanta (3280 Peachtree Road, Suite 2400, Atlanta, GA 30305): oneline: Peachtree St NW / Peachtree Dr NE, not Peachtree Rd (ambiguous); ACS2026 Tie; Census2020 Tie
+Cvent	[tech] Tysons (1765 Greensboro Station Place, 7th floor, Tysons, VA 22102): no street match; ACS2026 No_Match; Census2020 No_Match
+Dell Technologies	[tech] Round Rock (1 Dell Way, Round Rock, TX 78682): no street match; ACS2026 No_Match; Census2020 No_Match
+Dynatrace	[tech] Detroit (5 Pennsylvania Plaza, 24th Floor, Detroit, MI 48226): no street match; ACS2026 No_Match; Census2020 No_Match
+Dynatrace	[tech] Denver (280 Congress Street, 11th Floor, Denver, CO 80202): no street match; ACS2026 No_Match; Census2020 No_Match
+Everpure	[tech] New York (1 Pennsylvania Plaza, New York, NY 10119): no street match; ACS2026 No_Match; Census2020 No_Match
+Expedia Group	[tech] Seattle (1111 Expedia Group Wy W, Seattle, WA 98119): no street match; ACS2026 No_Match; Census2020 No_Match
+Fiserv	[tech] Milwaukee (600 N. Vel R. Phillips Ave., Milwaukee, WI 53203): no street match; ACS2026 No_Match; Census2020 No_Match
+Genesys	[tech] Menlo Park (1302 El Camino Real, Suite 300, Menlo Park, CA 94025): no street match; ACS2026 No_Match; Census2020 No_Match
+Genesys	[tech] Durham (3151 Elion Drive, Suite 501, Durham, NC 27709): no street match; ACS2026 No_Match; Census2020 No_Match
+Infor	[tech] Wichita (4111 East 37th Street North, Wichita, KS 67220 (co-located with Koch headquarters)): no street match; ACS2026 No_Match; Census2020 No_Match
+Interactive Brokers	[tech] Greenwich (One Pickwick Plaza, Greenwich, CT 06830): no street match; ACS2026 No_Match; Census2020 No_Match
+Intuit	[tech] Atlanta (405 N Angier Ave NE, Atlanta, GA 30308): no street match; ACS2026 No_Match; Census2020 No_Match
+Intuit	[tech] Frisco (3965 Dallas Pkwy, Frisco, TX 75034): no street match; ACS2026 No_Match; Census2020 No_Match
+Jack Henry & Associates	[tech] Monett (663 W. Hwy 60, Monett, MO 65708): no street match; ACS2026 No_Match; Census2020 No_Match
+Kaseya	[tech] Orlando (8427 Southpark Circle Suite 350, Orlando FL 32819): no street match; ACS2026 No_Match; Census2020 No_Match
+Kaseya	[tech] Norwalk (501 Merritt 7 Corporate Park (Datto)): no street match; ACS2026 No_Match; Census2020 No_Match
+Konami	[tech] Hawthorne (1 Konami Way, Hawthorne, CA 90250): no street match; ACS2026 No_Match; Census2020 No_Match
+Microsoft	[tech] Redmond (One Microsoft Way, Redmond, Washington 98052): no street match; ACS2026 No_Match; Census2020 No_Match
+NetEase	[tech] Irvine (300 Spectrum Center Drive, Suite 400, Irvine, CA 92618): no street match; ACS2026 No_Match; Census2020 No_Match
+Odoo	[tech] Brisbane (8000 Marina Blvd Suite 300, Brisbane, CA 94005): no street match; ACS2026 No_Match; Census2020 No_Match
+Oracle	[tech] Austin (2300 Oracle Way, Austin, TX 78741): no street match; ACS2026 No_Match; Census2020 No_Match
+Samsung Electronics	[tech] Taylor (1530 FM 973, Taylor, TX): no street match; ACS2026 No_Match; Census2020 No_Match
+Samsung Electronics	[tech] Austin (12100 Samsung Blvd, Austin, TX): no street match; ACS2026 No_Match; Census2020 No_Match
+Samsung Electronics	[tech] Plano (6625 Excellence Way, Plano, TX): no street match; ACS2026 No_Match; Census2020 No_Match
+ServiceTitan	[tech] Glendale (800 N Brand Blvd, Suite 100, Glendale, CA 91203): no street match; ACS2026 No_Match; Census2020 No_Match
+SS&C Technologies	[tech] Waltham (10 CityPoint): no street match; ACS2026 No_Match; Census2020 No_Match
+SS&C Technologies	[tech] Kansas City (64 Ct, Kansas City, MO 64133): no street match; ACS2026 No_Match; Census2020 No_Match
+Stripe	[tech] Seattle (350 N. Orleans, Suite 5000S, Seattle, WA 98104): no street match; ACS2026 No_Match; Census2020 No_Match
+Stripe	[tech] New York (1 Wilton Park, Wilton Place, Grand Canal Street Lower, New York, NY 10005): no street match; ACS2026 No_Match; Census2020 No_Match
+Stripe	[tech] Chicago (354 Oyster Point Blvd, Chicago, IL 60654): no street match; ACS2026 No_Match; Census2020 No_Match
+The Trade Desk	[tech] Irvine (400 Spectrum Center Drive, Suite 550, Irvine, CA 92618): no street match; ACS2026 No_Match; Census2020 No_Match
+The Trade Desk	[tech] Denver (2001 16th Street, Suite 800, Denver, CO 80202): no street match; ACS2026 No_Match; Census2020 No_Match
+Tyler Technologies	[tech] Yarmouth (One Tyler Drive, Yarmouth, ME 04096): no street match; ACS2026 No_Match; Census2020 No_Match
+Tyler Technologies	[tech] Troy (840 W. Long Lake Road, Troy, MI 48098): match 1,225 km from current pin (pin not in Troy MI); ACS2026 Match -> 840 W LONG LAKE RD, TROY, MI, 48098; Census2020 No_Match
+Tyler Technologies	[tech] Woburn (500 West Cummings Park, Suite 3950, Woburn, MA 01801): no street match; ACS2026 No_Match; Census2020 No_Match
+Workday	[tech] Pleasanton (6110 Stoneridge Mall Road, Pleasanton, CA 94588): no street match; ACS2026 No_Match; Census2020 No_Match
+Workday	[tech] Frisco (3001 Dallas Parkway, Suite 600, Frisco, TX 75034): no street match; ACS2026 No_Match; Census2020 No_Match

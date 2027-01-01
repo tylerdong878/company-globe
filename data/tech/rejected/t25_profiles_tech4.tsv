@@ -1,0 +1,53 @@
+name	reason
+1Password	own page 1password.com/company names only 'Sara Teare Founder' (board list) and says 'When we founded 1Password in 2005'; a one-name founders list would be incomplete; en.wikipedia infobox has no founders row (wave 25)
+Nuvei	products: nuvei.com homepage names Simplex and Paya only as acquisitions in news items and 'Nuvei Invoice Financing' once; founders/founded already set (JSON-LD founder Philip Fayer, foundingDate 2003)
+Celonis	products: celonis.com homepage gives 'Celonis Platform', 'Celonis Process Intelligence', 'Celonis Process Mining' (generic platform names), not written
+Cato Networks	catonetworks.com homepage text has no 'Cato <Name>' product names for our fetcher
+Procore	procore.com/platform names only 'Procore AI' and 'Procore Zones'
+Cvent	cvent.com homepage gives no named products
+Nexthink	nexthink.com/en gives only 'Nexthink DEX' / 'Nexthink Experience'
+Epic Systems	epic.com/software text has none of the product names looked for
+Mollie	mollie.com homepage names only 'Mollie Dashboard' and 'Mollie MCP'
+Contentsquare	contentsquare.com homepage names Hotjar and 'Contentsquare AI Intelligence' only
+Checkout.com	checkout.com homepage gives no named products
+Playtech	playtech.com homepage names only 'Playtech Protect' (and corporate pages)
+Delivery Hero	deliveryhero.com -> 403
+Relex	relexsolutions.com homepage gives no named products beyond 'RELEX AI'
+Strava	strava.com/about barred by robots.txt (founders written from Wikipedia lead instead)
+Trip.com Group	founders: en.wikipedia infobox and lead name none (read 2026-12-20)
+Fiserv	founders: en.wikipedia infobox and lead name none (read 2026-12-20)
+Corpay	founders: en.wikipedia/wiki/Corpay infobox and lead name none (read 2026-12-20)
+Flix	founders: en.wikipedia/wiki/FlixBus infobox gives Founded 2011 only; flix.com/company 404; flixbus.com homepage no founder names
+ShareChat	founded: en.wikipedia lead says 'incorporated on 8 January 2015' but there is no infobox year and no firm statement; not written
+Ualá	founded: en.wikipedia infobox gives Founder only (Pierpaolo Barbieri, already set), no year
+Kavak	es.wikipedia/wiki/Kavak 404
+Island	island.io/about names co-founders (already set) but no founding year
+PointClickCare	pointclickcare.com/company/about-us says 'almost a quarter century' / '20+ years', no year
+Checkr	checkr.com/company no founder text; checkr.com/company/about 404; en.wikipedia Checkr_(company) 404
+Highspot	highspot.com/about-us and /company 404
+Faire	faire.com/about renders no text for our fetcher
+DriveWealth	drivewealth.com/company no matching text; /about-us 404
+iCapital	icapital.com/about and /company 404
+Mambu	mambu.com/en renders no product names for our fetcher
+Trade Republic	traderepublic.com/en-de renders no product names for our fetcher
+IFS	ifs.com -> 429 again
+HP Inc.	founders: en.wikipedia infobox gives Founded 2015-11-01 only, no founders row or lead statement
+Motorola Solutions	founders: en.wikipedia infobox and lead name no founders
+NICE	founders: en.wikipedia NICE_Ltd. infobox and lead name no founders
+Software AG	founders: de.wikipedia infobox gives Gründung 1969 only
+CompuGroup Medical	founders: de.wikipedia infobox gives Gründung 1979 only (our record says 1984; not changed, a human may check)
+Infor	founders: en.wikipedia infobox and lead name no founders
+Dayforce	founders: en.wikipedia infobox and lead name no founders
+Pro Medicus	en.wikipedia Pro_Medicus 404
+Allegro	en.wikipedia Allegro_(platform) 404
+Upstox	upstox.com homepage names only 'Upstox Pro'
+Back Market	backmarket.com/en-us names no products ('Back Market Promise', 'Back Market for business')
+GoStudent	gostudent.org/en-gb menu items (GoClass, GoStudent Learning, Magic Quizzes) read as site sections, not written
+Nubank	international.nubank.com.br lists country units (Nu Mexico, Nu Colombia, Nu US), not products
+Advantech	advantech.com/en names one model (AIR-420) and portals only
+Blockchain.com	blockchain.com homepage: 'since 2011' (founded already set), no product names
+Grafana Labs	grafana.com/about/grafana-labs gives no founding year or product text for our fetcher
+Contentful	contentful.com -> 429 again
+Veepee	veepee.com renders no text for our fetcher
+Kingsoft	kingsoft.com barred by its robots.txt (ROBOTS_DENY)
+Glovo	glovoapp.com/en names only "Glovo Business"

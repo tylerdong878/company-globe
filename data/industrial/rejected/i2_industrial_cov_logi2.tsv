@@ -1,0 +1,49 @@
+name	reason
+ADNOC Logistics & Services	held: market cap bar met (USD 18.85bn end-2026), but its site gives only a registered office and no GLEIF record was found
+SITC International	held: market cap bar met (USD 15.10bn end-2026), but the filings naming the HQ are on a barred host and its own home page gives nothing readable
+Stolt-Nielsen	own site refused us (403)
+Azul	own site refused us (403)
+Avianca	own site refused us (403)
+Kyushu Railway Company	own site refused us (403)
+Kansai Airports	own site refused us (403)
+Allegiant	own site refused us (403)
+SNCB	own site refused us (403)
+Irish Rail	own site gave a near-empty page; treated as a refusal
+Vy	own site answered 202; treated as a refusal
+PostNL	robots.txt gave no answer
+Royal Schiphol Group	robots.txt gave no answer
+Cebu Pacific	robots.txt gave no answer
+Air India	robots.txt gave no answer
+Kintetsu World Express	robots.txt answered 503
+Tokyu	own site is on the barred list
+Qube Holdings	robots.txt sets a 600-second crawl delay
+JetBlue	no exact dated headcount outside SEC filings read; market cap bar not met
+Australia Post	held: report lists 480 Swan Street, Richmond as a "support office", never a head office; exact headcount not found
+Posten Bring	held: GLEIF headquarters is a PO box; own site not reached
+NZ Post	no exact dated headcount read ("over 7,000"); no HQ page read
+KiwiRail	no exact dated headcount read; GLEIF record LAPSED
+Stena Line	HQ in Gothenburg stated; turnover of SEK 20.2bn and staff of 8,750 / 9,800 are undated or conflicting
+Girteka	HQ in Vilnius stated; staff only as "around 15,000"; no 2025 revenue found
+Fiege	no dated exact headcount; turnover of EUR 2.1bn given without a year
+Arriva	staff only as "+32,000"; no dated revenue read
+FirstGroup	listed, market cap bar not shown; annual report PDF did not parse; staff only as "c.30,000"
+Evri	annual report PDFs did not parse; no HQ page read
+Agility	listed; staff only rounded
+Crowley	staff and revenue only as floors ("more than 6,300", "more than $2.5 billion")
+Penske Truck Leasing	held: HQ in Reading, PA stated; no dated revenue or exact headcount read (its financial page is robots-denied)
+Ocean Network Express	staff only as a floor ("more than 8,000"); no dated revenue read
+Hutchison Ports	staff only as a floor ("over 30,000"); no HQ page read
+Seibu Holdings	company page gives only 386 staff for the holding company; largest segment not checked
+Kintetsu Group Holdings	held: HQ in Osaka stated; no dated group headcount read; market cap under USD 5bn
+Air Arabia	HQ in Sharjah stated; no bar shown
+Thai Airways	held: market cap bar met (USD 6.25bn end-2025); own site gave no readable HQ page and no GLEIF record was found
+Associated British Ports	no bar shown on the pages read
+Toll Group	no HQ or dated bar on the pages read
+Brink's	scope: cash transport and security; market cap USD 5.39bn end-2026; not researched further
+Estes Express	own site answered 503
+Kerry Logistics (KLN)	skipped: its site did not finish answering (long crawl delay); staff only as a floor on Wikipedia
+Hankyu Hanshin Holdings	held: bars met (USD 7.08bn end-2026; 23,033 staff at March 2025) and HQ at 1-16-1 Shibata, Osaka stated, but real estate is its largest segment (JPY 368bn) and no line passes half: conglomerate at most, outside this task's category
+ComfortDelGro	held: "Registered Head Office" at 1 Pasir Panjang Road, Singapore; no exact dated headcount read (report PDF did not parse); listed, so revenue does not count
+Go-Ahead Group	held: head office at 160 Blackfriars Road, London stated; no recent dated revenue or headcount read
+Network Rail	held: ISSUED GLEIF HQ (Waterloo General Office, London); no dated headcount read on its own pages
+VIA Rail	staff only as a floor ("more than 3,000"); no HQ page read

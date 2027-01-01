@@ -1,6 +1,6 @@
 # Industrials, materials and logistics dataset
 
-**382 companies · 898 offices · 359 cities · 74 countries** (1 research round, 2027-01-01)
+**602 companies · 2,526 offices · 742 cities · 94 countries** (2 research rounds, 2027-01-01)
 
 Machinery and automation, chemicals and materials, metals and mining, construction and building products, logistics,
 airlines and shipping, and conglomerates and electrical groups. `SCHEMA.md` has the inclusion rule. In short, a company
@@ -23,3 +23,7 @@ line shows its offices only.
 ## Round 1 (2027-01-01, wave 71)
 
 Four agents. 382 firms: 85 in logistics and transport, 79 in metals and mining, 69 in chemicals and materials, 68 in construction and building products, 60 in machinery and automation, 21 conglomerates. 82 are American, 56 Japanese and 28 German. The largest by staff include Hitachi, Deutsche Bahn, Nippon Steel, Toshiba, Thyssenkrupp, Alstom, Sumitomo Corporation and MinebeaMitsumi. Most still show only their head office, and mining firms show offices only. Held because we found no size figure that meets the rule: Turner Construction, U.S. Steel, Georgia-Pacific and Steelcase. Dropped because its site refused us: Bucher.
+
+## Round 2 (2027-01-01, wave 72)
+
+Five agents. 220 more firms: 131 from a round on China (China State Construction, PowerChina, Baosteel, Wanhua Chemical, CIMC, Anhui Conch, Chalco and others), 71 mostly private or mid-size European and American firms (LyondellBasell, Trane Technologies, Kiewit, Salzgitter, Lanxess, Clariant, Bilfinger, Codelco, Stihl, Sonepar) and 18 in transport (Transdev, Austrian Post, DFDS, Posti, SJ, Keolis, An Post). Offices for 105 firms we held, among them Itochu +49, NX Group +48, MinebeaMitsumi +40, Daikin +38, Arkema +25 and Wacker +24. Held: Westports (only a principal place of business), Sunbelt Rentals (its site bars us), Zhongtai Chemical (on the US forced-labour list), Turner Construction, U.S. Steel, CIMIC, Koch and Bechtel, and 16 Chinese firms whose own sites gave no answer, such as MCC, HBIS and Huayou Cobalt. Left out: China Railway Construction and China Communications Construction, which are on a US Treasury list. Chinese firms were checked against that list only, and the forced-labour list was not checked for every firm.

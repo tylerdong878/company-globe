@@ -1,6 +1,6 @@
 # Consumer goods and retail dataset
 
-**228 companies · 451 offices · 221 cities · 45 countries** (1 research round, 2027-01-01)
+**335 companies · 1,085 offices · 421 cities · 65 countries** (2 research rounds, 2027-01-01)
 
 Food, drink and tobacco makers, household, personal care and beauty, apparel, footwear and luxury, retailers and
 supermarkets, restaurants and hospitality groups, and travel, leisure, toys and home goods. `SCHEMA.md` has the
@@ -22,3 +22,7 @@ casinos, warehouses, fulfilment centres, factories and farms are never mapped.
 ## Round 1 (2027-01-01, wave 71)
 
 Four agents. 228 firms: 82 food and drink makers, 76 retailers, 30 in fashion and luxury, 19 in personal care, 12 in restaurants and hospitality, 9 in leisure and home goods. 64 are American and 62 Japanese. The largest by staff include H&M, Danone, Heineken, Rossmann, Jumbo, S Group, Ajinomoto, Kao, Colruyt, Kirin, Asahi and Shiseido. Most still show only their head office. Dropped because its site refused us: Wynn.
+
+## Round 2 (2027-01-01, wave 72)
+
+Three agents. 107 more firms, 60 in retail, food, personal care and fashion (AB InBev, Ingka, Decathlon, Lidl, JYSK, Bestseller, Dr. Oetker, Savencia, Südzucker, Keurig Dr Pepper, Constellation Brands, Cencosud, Lawson, Kosé and others) and 47 in hospitality and leisure (Elior, SSP, TUI, Groupe SEB, Merlin, Vorwerk, Thule, Husqvarna, McDonald's Japan, Saizeriya, Bandai Namco, Yamaha Corporation, JTB, Kokuyo and others). 395 offices for 45 firms we held: Kao, Beiersdorf and FrieslandCampina +25 each, Kewpie +19, Arla +18. Held: Amer Sports, Carnival, NCLH, Albertsons, Macy's and Walmex (no usable HQ source), Greggs, Salling, Morrisons and Sanrio (no dated exact headcount), and Pop Mart. More than 50 sites refused us, among them Primark, Boots, Swarovski, Gucci, Louis Vuitton, Rolex and Japan Tobacco. Left for a person: whether CHS and Lantmännen (farm cooperatives) and Husqvarna, Voltas and V-Guard belong here.

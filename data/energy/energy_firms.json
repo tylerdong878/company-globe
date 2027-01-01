@@ -1241,6 +1241,55 @@
    ]
   },
   {
+   "name": "Andel",
+   "aliases": [
+    "Andel A.m.b.a.",
+    "SEAS-NVE"
+   ],
+   "native_name": null,
+   "website": "https://andel.dk/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "gas_utility",
+    "grid",
+    "distribution"
+   ],
+   "founded": null,
+   "hq_city": "Svinninge",
+   "hq_country": "Denmark",
+   "description": "Danish cooperative energy group. It sells electricity and gas, runs the Cerius and Radius power networks in eastern Denmark, and owns the charging company Clever.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 3102,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Svinninge",
+     "region": "Zealand",
+     "country": "Denmark",
+     "country_code": "DK",
+     "address": "Hovedgaden 36, 4520 Svinninge",
+     "lat": 55.72189,
+     "lng": 11.45977,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://aarsrapport.andel.dk/wp-content/uploads/Andel-UK-Aarsrapport-2025-tj8.pdf",
+    "https://api.gleif.org/api/v1/lei-records/549300O054MTV74R8T76"
+   ],
+   "confidence": "medium",
+   "id": "andel",
+   "segments": [
+    "e5_energy_offices_3"
+   ]
+  },
+  {
    "name": "Antero Resources",
    "aliases": [
     "Antero Resources Corporation",
@@ -1423,12 +1472,46 @@
      "lng": 151.21,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Brisbane",
+     "region": "QLD",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Levels 12 & 13, 80 Ann Street, Brisbane QLD 4000",
+     "lat": -27.4678,
+     "lng": 153.0281,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Melbourne",
+     "region": "VIC",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 6, 161 Collins Street, Melbourne VIC 3000",
+     "lat": -37.8136,
+     "lng": 144.9631,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Perth",
+     "region": "WA",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 12, 141 St Georges Terrace, Perth WA 6000",
+     "lat": -32.0,
+     "lng": 115.9,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/261700SS8OEHDOCOUJ33",
     "https://www.apa.com.au/contact-us",
-    "https://companiesmarketcap.com/apa-group/marketcap/"
+    "https://companiesmarketcap.com/apa-group/marketcap/",
+    "https://www.apa.com.au/contact-us/office-locations"
    ],
    "confidence": "medium",
    "id": "apa-group",
@@ -1936,6 +2019,72 @@
      "lng": -123.1139,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Burnaby",
+     "region": "BC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "6911 Southpoint Dr., Burnaby",
+     "lat": 49.267,
+     "lng": -122.967,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nanaimo",
+     "region": "British Columbia",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "400 Madsen Rd., Nanaimo",
+     "lat": 49.16416666666667,
+     "lng": -123.9363888888889,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Prince George",
+     "region": "British Columbia",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "3333 22 Ave., Prince George",
+     "lat": 53.91306,
+     "lng": -122.74528,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Surrey",
+     "region": "BC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "8475 128 St., Surrey",
+     "lat": 49.19,
+     "lng": -122.848889,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Vernon",
+     "region": "British Columbia",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1401 Kalamalka Lake Rd., Vernon",
+     "lat": 50.267,
+     "lng": -119.272,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Victoria",
+     "region": "BC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "4400 W Saanich Rd., Victoria",
+     "lat": 48.4283,
+     "lng": -123.3647,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -2729,11 +2878,23 @@
      "lng": 14.4378,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Amsterdam",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Elevion Group B.V., Herikerbergweg 157, 1101 CN Amsterdam",
+     "lat": 52.3731,
+     "lng": 4.8925,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/529900S5R9YHJHYKKG94",
-    "https://companiesmarketcap.com/cez-group/marketcap/"
+    "https://companiesmarketcap.com/cez-group/marketcap/",
+    "https://www.cez.cz/en/cez-group/cez-group/selected-companies/elevion-group/contact-information"
    ],
    "confidence": "medium",
    "id": "cez-group",
@@ -3061,12 +3222,46 @@
      "lng": 136.9,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Shizuoka",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒420-0064 静岡県静岡市葵区本通二丁目4番地の1",
+     "lat": 34.97556,
+     "lng": 138.38278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒100-0011 東京都千代田区内幸町二丁目2番1号 日本プレスセンタービル5階",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nisshin",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "人財開発センター, 〒470-0111 日進市米野木町南山840-1",
+     "lat": 35.131972222222224,
+     "lng": 137.03944444444446,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.chuden.co.jp/english/corporate/",
     "https://api.gleif.org/api/v1/lei-records/529900A76GOP0PGNHT63",
-    "https://companiesmarketcap.com/chubu-electric-power/marketcap/"
+    "https://companiesmarketcap.com/chubu-electric-power/marketcap/",
+    "https://www.chuden.co.jp/corporate/company/officelist/com_office/"
    ],
    "confidence": "medium",
    "id": "chubu-electric-power",
@@ -3110,11 +3305,78 @@
      "lng": 132.4519,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Tottori",
+     "region": "Tottori",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒680-0812 鳥取市新品治町1番地2",
+     "lat": 35.5,
+     "lng": 134.23333333333332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Matsue",
+     "region": "Shimane",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒690-8514 松江市母衣町115番地",
+     "lat": 35.46805555555556,
+     "lng": 133.04861111111111,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Okayama",
+     "region": "Okayama",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒700-0824 岡山市北区内山下1丁目11番1号 うちさんげ電気ビル",
+     "lat": 34.65,
+     "lng": 133.917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Yamaguchi",
+     "region": "Yamaguchi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒753-8506 山口市中央2丁目3番1号",
+     "lat": 34.17806,
+     "lng": 131.47389,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒100-0005 東京都千代田区丸の内1丁目7番12号 サピアタワー25階",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Higashihiroshima",
+     "region": "Hiroshima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "エネルギア総合研究所, 〒739-0046 東広島市鏡山3丁目9番1号",
+     "lat": 34.42639,
+     "lng": 132.74333,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.energia.co.jp/e/corp/data.html",
-    "https://www.energia.co.jp/e/ir/info/glance.html"
+    "https://www.energia.co.jp/e/ir/info/glance.html",
+    "https://www.energia.co.jp/office/index2.html"
    ],
    "confidence": "medium",
    "id": "chugoku-electric-power",
@@ -3159,12 +3421,35 @@
      "lng": 8.560148,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "Cologne",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Climeworks Deutschland GmbH, Sedanstrasse 31-33, 50668 Köln",
+     "lat": 50.93639,
+     "lng": 6.95278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Austin",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2043 South Lamar Boulevard, Austin, Texas 78704",
+     "lat": 30.2672,
+     "lng": -97.7431,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/54930006YPODWHHFXR63",
     "https://climeworks.com/press-release/climeworks-raises-usd-162m-to-scale-up-technology",
-    "https://climeworks.com/"
+    "https://climeworks.com/",
+    "https://climeworks.com/contact"
    ],
    "confidence": "high",
    "id": "climeworks",
@@ -3933,11 +4218,205 @@
      "lng": 2.297074,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "EDF Lab Asia-Pacific, 6 Temasek Boulevard, #25-01 Suntec Tower Four, Singapore 038986",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "EDF China R&D Centre",
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Karlsruhe",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "EIFER research centre",
+     "lat": 49.0092097,
+     "lng": 8.4039514,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Palo Alto",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "EDF Innovation Lab, 2650 Birch Street, Suite 150, Palo Alto, CA 94306",
+     "lat": 37.4419,
+     "lng": -122.143,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "San Diego",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "EDF power solutions North America, 15445 Innovation Dr., San Diego, CA 92128",
+     "lat": 32.715,
+     "lng": -117.1625,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Oakland",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "EDF power solutions, 1999 Harrison Street, Suite 675, Oakland, CA 94612",
+     "lat": 37.80444,
+     "lng": -122.27083,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Columbia",
+     "region": "MD",
+     "country": "United States",
+     "country_code": "US",
+     "address": "EDF power solutions, 6940 Columbia Gateway Drive, Suite 400, Columbia, MD 21046",
+     "lat": 39.2036,
+     "lng": -76.8569,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "West Lebanon",
+     "region": "New Hampshire",
+     "country": "United States",
+     "country_code": "US",
+     "address": "EDF power solutions, 5 Commerce Avenue, West Lebanon, NH 03784",
+     "lat": 43.649166666666666,
+     "lng": -72.31027777777777,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bloomington",
+     "region": "Minnesota",
+     "country": "United States",
+     "country_code": "US",
+     "address": "EDF power solutions, 3600 American Blvd. W., Bloomington, MN 55413",
+     "lat": 44.856708,
+     "lng": -93.32537,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Houston",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "EDF power solutions, 601 Travis Street, Suite 1700, Houston, TX 77002",
+     "lat": 29.7604,
+     "lng": -95.3698,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Montreal",
+     "region": "QC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "EDF power solutions, Suite 2000, 1010 rue de la Gauchetière Ouest, Montréal, QC H3B 2N2",
+     "lat": 45.5019,
+     "lng": -73.5674,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Calgary",
+     "region": "AB",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "EDF power solutions, Suite 1825, 330 5th Avenue SW, Calgary, AB T2P 0L4",
+     "lat": 51.0456,
+     "lng": -114.0575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": "ON",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "EDF power solutions, Suite 300, 53 Jarvis Street, Toronto, ON M5C 2H2",
+     "lat": 43.6532,
+     "lng": -79.3832,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": "CDMX",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "EDF power solutions, Col. Cuauhtémoc, 06500 Mexico City",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "EDF Trading, 3rd Floor, Cardinal Place, 80 Victoria Street, London SW1E 5JL",
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "EDF Trading Japan KK, Cross Office 805-807, 1-18-6 Nishi-Shinbashi, Minato-ku, Tokyo 105-0003",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Saint-Denis",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "EDF Trading, Site Cap Ampère, 1 place Pleyel, 93282 Saint-Denis Cedex",
+     "lat": 48.9356,
+     "lng": 2.3539,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300X3UK4GG3FNMO06",
-    "https://www.edf.fr/en/the-edf-group/edf-at-a-glance"
+    "https://www.edf.fr/en/the-edf-group/edf-at-a-glance",
+    "https://www.edf.fr/en/the-edf-group/edf-at-a-glance/promoting-our-low-carbon-model-around-the-world",
+    "https://www.edf.fr/en/the-edf-group/inventing-the-future-of-energy/r-d-global-expertise/our-activities/edf-lab-asia-pacific/presentation",
+    "https://www.edf.fr/en/the-edf-group/innovating-for-the-future/rd-global-expertise/our-activities/china-edf-rd-centre",
+    "https://www.edf.fr/en/the-edf-group/innovating-for-the-future/rd-global-expertise/edf-rd-research-areas/industry-world/eifer-edf-s-french-german-hydrogen-expertise/eifer-research-centre",
+    "https://www.edf-innovation-lab.com/contact/",
+    "https://www.edf-re.com/contact/",
+    "https://www.edftrading.com/contact"
    ],
    "confidence": "high",
    "id": "edf",
@@ -4080,6 +4559,39 @@
      "lng": -9.15,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Oviedo",
+     "region": "Asturias",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Plaza de la Gesta 2, 33007 Oviedo",
+     "lat": 43.36,
+     "lng": -5.845,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "São Paulo",
+     "region": "SP",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Rua Werner Von Siemens, 111, Prédio 1, Lapa, São Paulo 05069-010",
+     "lat": -23.5505,
+     "lng": -46.6333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": "Community of Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Parque Empresarial ADEQUA, Avda. de Burgos 89, Edif. 1, 28050 Madrid",
+     "lat": 40.4169,
+     "lng": -3.7033,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -4419,6 +4931,56 @@
    ]
   },
   {
+   "name": "Eneco",
+   "aliases": [
+    "N.V. Eneco",
+    "Eneco Group"
+   ],
+   "native_name": null,
+   "website": "https://www.eneco.nl",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "gas_utility",
+    "heat",
+    "renewables"
+   ],
+   "founded": null,
+   "hq_city": "Rotterdam",
+   "hq_country": "Netherlands",
+   "description": "Dutch energy company that generates and supplies electricity, gas and heat to homes and businesses in the Netherlands, Belgium and Germany, where it owns LichtBlick.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Not listed; owned by Mitsubishi Corporation and Chubu Electric Power",
+   "employees": 3780,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Rotterdam",
+     "region": "South Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Marten Meesweg 5, 3068 AV Rotterdam",
+     "lat": 51.92,
+     "lng": 4.48,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.eneco.nl/-/media/eneco-com/files/eneco-jaarverslag-2024.pdf?rev=73625d755ee8426790042c6bd3051ff4&sc_lang=nl-nl",
+    "https://www.eneco.nl/over-ons/wie-we-zijn/contact/",
+    "https://api.gleif.org/api/v1/lei-records/724500YXD2GHUYU76E05"
+   ],
+   "confidence": "medium",
+   "id": "eneco",
+   "segments": [
+    "e5_energy_offices_3"
+   ]
+  },
+  {
    "name": "Enel",
    "aliases": [
     "Enel S.p.A.",
@@ -4672,6 +5234,155 @@
    "id": "eneos-holdings",
    "segments": [
     "e2_energy_cov_2"
+   ]
+  },
+  {
+   "name": "enercity",
+   "aliases": [
+    "enercity AG",
+    "enercity Aktiengesellschaft",
+    "Stadtwerke Hannover"
+   ],
+   "native_name": null,
+   "website": "https://www.enercity.de/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "gas_utility",
+    "heat",
+    "renewables"
+   ],
+   "founded": null,
+   "hq_city": "Hanover",
+   "hq_country": "Germany",
+   "description": "Municipal energy company of Hanover, Germany. It supplies electricity, heat and drinking water, builds and runs wind and solar projects, and offers energy services and charging points.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 3983,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Hanover",
+     "region": "Lower Saxony",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Glockseeplatz 1, 30169 Hannover",
+     "lat": 52.367,
+     "lng": 9.717,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.enercity.de/konzern/veroeffentlichungen/2025",
+    "https://api.gleif.org/api/v1/lei-records/549300YTRYZPM57T3319"
+   ],
+   "confidence": "medium",
+   "id": "enercity",
+   "segments": [
+    "e5_energy_offices_3"
+   ]
+  },
+  {
+   "name": "Energie AG Oberösterreich",
+   "aliases": [
+    "Energie AG",
+    "Energie AG Oberoesterreich"
+   ],
+   "native_name": null,
+   "website": "https://www.energieag.at/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "heat",
+    "grid",
+    "water"
+   ],
+   "founded": null,
+   "hq_city": "Linz",
+   "hq_country": "Austria",
+   "description": "Utility group of Upper Austria. It generates and sells electricity, gas and heat, runs the regional grid, and has water, waste and telecoms businesses in Austria, the Czech Republic and northern Italy.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 5182,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Linz",
+     "region": "Upper Austria",
+     "country": "Austria",
+     "country_code": "AT",
+     "address": "Böhmerwaldstraße 3, 4020 Linz",
+     "lat": 48.3058,
+     "lng": 14.2864,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://reports.energieag.at/2025/annual-report/",
+    "https://www.energieag.at/impressum/",
+    "https://api.gleif.org/api/v1/lei-records/529900N8OA1GVSR5R946"
+   ],
+   "confidence": "medium",
+   "id": "energie-ag-oberosterreich",
+   "segments": [
+    "e5_energy_offices_3"
+   ]
+  },
+  {
+   "name": "Energie Steiermark",
+   "aliases": [
+    "Energie Steiermark AG",
+    "E-Steiermark"
+   ],
+   "native_name": null,
+   "website": "https://www.e-steiermark.com/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "gas_utility",
+    "heat",
+    "grid"
+   ],
+   "founded": null,
+   "hq_city": "Graz",
+   "hq_country": "Austria",
+   "description": "Energy company of the Austrian state of Styria. It sells electricity, natural gas and district heat and runs the electricity and gas networks in the region.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "State-owned, not listed",
+   "employees": 2288,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Graz",
+     "region": "Styria",
+     "country": "Austria",
+     "country_code": "AT",
+     "address": "Leonhardgürtel 10, 8010 Graz",
+     "lat": 47.0708,
+     "lng": 15.4386,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.e-steiermark.com/ueber-uns/unternehmen/zahlen-fakten",
+    "https://api.gleif.org/api/v1/lei-records/529900TRW25C535YJ717"
+   ],
+   "confidence": "medium",
+   "id": "energie-steiermark",
+   "segments": [
+    "e5_energy_offices_3"
    ]
   },
   {
@@ -4997,6 +5708,17 @@
      "lng": 9.26667,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Eni House, 10 Ebury Bridge Road, London",
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -5010,6 +5732,55 @@
    "id": "eni",
    "segments": [
     "e1_energy_cov_oilgas"
+   ]
+  },
+  {
+   "name": "ENTEGA",
+   "aliases": [
+    "ENTEGA AG"
+   ],
+   "native_name": null,
+   "website": "https://www.entega.ag",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "gas_utility",
+    "heat",
+    "renewables"
+   ],
+   "founded": null,
+   "hq_city": "Darmstadt",
+   "hq_country": "Germany",
+   "description": "Energy and infrastructure group in southern Hesse, Germany, majority-owned by the city of Darmstadt. It generates, trades and supplies electricity, gas and heat and runs regional networks.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 2458,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Darmstadt",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Frankfurter Straße 110, 64293 Darmstadt",
+     "lat": 49.8722,
+     "lng": 8.6528,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://entega-berichte.de/das-geschaeftsjahr-2025/zahlen-und-fakten",
+    "https://www.entega.ag/ueber-entega/konzern/anteilseigner/",
+    "https://api.gleif.org/api/v1/lei-records/529900D9HVTE7JWY8C51"
+   ],
+   "confidence": "high",
+   "id": "entega",
+   "segments": [
+    "e5_energy_offices_3"
    ]
   },
   {
@@ -6133,12 +6904,112 @@
      "lng": 126.95,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Anyang",
+     "region": "Gyeonggi",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "13F, LS Tower, 127 LS-ro, Dongan-gu, Anyang-si, Gyeonggi-do",
+     "lat": 37.383,
+     "lng": 126.933,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Busan",
+     "region": "Busan",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "1906, Centum Green Tower, 78 Centum jungang-ro, Haeundae-gu, Busan",
+     "lat": 35.18,
+     "lng": 129.075,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Daegu",
+     "region": "Daegu",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "#303, 3F Prugio Officetel, 23 Chimsan-ro 21-gil, Buk-gu, Daegu",
+     "lat": 35.8717,
+     "lng": 128.6017,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gwangju",
+     "region": "Gwangju",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "5F Hyundai Motor Company Bldg., 966 Mujin-daero, Seo-gu, Gwangju",
+     "lat": 35.1653,
+     "lng": 126.8486,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Daejeon",
+     "region": "Daejeon",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "#206, 2F Yulimfeelyou Bldg., 319 Daedeok-daero, Seo-gu, Daejeon",
+     "lat": 36.35,
+     "lng": 127.385,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Goyang",
+     "region": "Gyeonggi",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "#428, Dongmun Good Morning Tower 2, 358-25 Hosu-ro, Ilsandong-gu, Goyang-si",
+     "lat": 37.65,
+     "lng": 126.8,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Rm. 3208, Fl. 32, Changcheng Bldg, No. 3000 North Zhongshan Rd, Putuo District, Shanghai 200063",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santa Fe Springs",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "647 Santa Fe Springs Rd, Santa Fe Springs, CA 90670",
+     "lat": 33.9375,
+     "lng": -118.06722,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Peachtree Corners",
+     "region": "Georgia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "LSCUS Office, 6625 The Corners Parkway, Suite 400, Peachtree Corners, GA 30092",
+     "lat": 33.969893,
+     "lng": -84.221455,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300ODJOPK4IFL1Q15",
     "https://www.gaoncable.com/eng/",
-    "https://companiesmarketcap.com/gaon-cable/marketcap/"
+    "https://companiesmarketcap.com/gaon-cable/marketcap/",
+    "https://www.gaoncable.com/en/company/office"
    ],
    "confidence": "medium",
    "id": "gaon-cable",
@@ -6542,10 +7413,121 @@
      "lng": 141.3544,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Iwamizawa",
+     "region": "Hokkaido",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "岩見沢市5条東8丁目1番地91",
+     "lat": 43.2,
+     "lng": 141.78333333333333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Otaru",
+     "region": "Hokkaido",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "小樽市富岡1丁目9番1号",
+     "lat": 43.18333333333333,
+     "lng": 141.0,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Obihiro",
+     "region": "Hokkaido",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "帯広市西5条南7丁目2番地1",
+     "lat": 42.92388888888889,
+     "lng": 143.19611111111112,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kushiro",
+     "region": "Hokkaido",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "釧路市幸町8丁目1番地",
+     "lat": 42.985,
+     "lng": 144.38166666666666,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tomakomai",
+     "region": "Hokkaido",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "苫小牧市新中野町3丁目8番7号",
+     "lat": 42.63333333333333,
+     "lng": 141.6,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Muroran",
+     "region": "Hokkaido",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "室蘭市寿町1丁目6番25号",
+     "lat": 42.31666666666667,
+     "lng": 140.96666666666667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hakodate",
+     "region": "Hokkaido",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "函館市千歳町25番15号",
+     "lat": 41.76861111111111,
+     "lng": 140.7288888888889,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kitami",
+     "region": "Hokkaido",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "北見市北8条東1丁目2番地1",
+     "lat": 43.80305555555555,
+     "lng": 143.8947222222222,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "東京都千代田区丸の内1丁目6番5号 丸の内北口ビル内",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Asahikawa",
+     "region": "Hokkaido",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "旭川市4条通12丁目1444番地の1",
+     "lat": 43.766666666666666,
+     "lng": 142.36666666666667,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
-    "https://www.hepco.co.jp/english/company/corporateprofile.html"
+    "https://www.hepco.co.jp/english/company/corporateprofile.html",
+    "https://www.hepco.co.jp/corporate/company/office/index.html"
    ],
    "confidence": "medium",
    "id": "hokkaido-electric-power",
@@ -6590,11 +7572,100 @@
      "lng": 137.213694,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Takaoka",
+     "region": "Toyama",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒933-0057 高岡市広小路7番15号",
+     "lat": 36.7541,
+     "lng": 137.0257,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Uozu",
+     "region": "Toyama",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒937-0017 魚津市江口504番地",
+     "lat": 36.8273,
+     "lng": 137.4092,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kanazawa",
+     "region": "Ishikawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒920-0993 金沢市下本多町六番丁11番地",
+     "lat": 36.561056,
+     "lng": 136.656417,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nanao",
+     "region": "Ishikawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒926-8585 七尾市三島町61-7",
+     "lat": 37.04313888888889,
+     "lng": 136.96744444444445,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Komatsu",
+     "region": "Ishikawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒923-8548 小松市日の出町一丁目100番地 ウレシャス小松7階",
+     "lat": 36.40833333333333,
+     "lng": 136.44552777777778,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Fukui",
+     "region": "Fukui",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒910-8565 福井市日之出1丁目4番1号",
+     "lat": 36.064055555555555,
+     "lng": 136.21958333333333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Echizen",
+     "region": "Fukui",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒915-0091 越前市高木町第11号16番地1 丹南電気ビル",
+     "lat": 35.9035,
+     "lng": 136.16875,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒100-0013 東京都千代田区霞が関3-2-1 霞が関コモンゲート西館24階",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.rikuden.co.jp/company/",
-    "https://api.gleif.org/api/v1/lei-records/353800Z4ZNGBULYR8W57"
+    "https://api.gleif.org/api/v1/lei-records/353800Z4ZNGBULYR8W57",
+    "https://www.rikuden.co.jp/company/jigyosyo.html"
    ],
    "confidence": "medium",
    "id": "hokuriku-electric-power",
@@ -6637,12 +7708,59 @@
      "lng": -73.08472,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "St. Louis",
+     "region": "MO",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Aclara",
+     "lat": 38.6272,
+     "lng": -90.1978,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "130 Joo Seng Road, 03-02 Olivine Building, Singapore 368357",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Office 432, Building 6E B, Dubai Airport Free Zone, Dubai",
+     "lat": 25.0743,
+     "lng": 55.1886,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/54930088VDQ6840Y6597",
     "https://companiesmarketcap.com/hubbell/marketcap/",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=40%20Waterview%20Drive%2C%20Shelton%2C%20CT%2006484&benchmark=Public_AR_Current&format=json"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=40%20Waterview%20Drive%2C%20Shelton%2C%20CT%2006484&benchmark=Public_AR_Current&format=json",
+    "https://www.hubbell.com/hubbellpowersystems/en/office-and-plants/st-louis",
+    "https://www.hubbell.com/hubbellpowersystems/en/office-and-plants/shanghai-china",
+    "https://www.hubbell.com/gai-tronics/en/our-locations"
    ],
    "confidence": "high",
    "id": "hubbell",
@@ -6954,11 +8072,111 @@
      "lng": 139.6503,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Sapporo",
+     "region": "Hokkaido",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "18F Nihon Seimei Sapporo Building, 1-1 Kitasanjo Nishi 4-chome, Chuo-ku, Sapporo 060-0003",
+     "lat": 43.0619,
+     "lng": 141.3544,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sendai",
+     "region": "Miyagi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Oak Tree Ichibancho 8F, 4-1-1 Ichibancho, Aoba-ku, Sendai 980-0811",
+     "lat": 38.2682,
+     "lng": 140.8694,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "5F Horiuchi Building, 3-25-9 Meieki, Nakamura-ku, Nagoya 450-0002",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Osaka",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "HERBIS ENT Office Tower 18F, 2-2-22 Umeda, Kita-ku, Osaka 530-0001",
+     "lat": 34.6939,
+     "lng": 135.5022,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Takamatsu",
+     "region": "Kagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Ryobi Takamatsu Building 11F, 1-6-1 Bancho, Takamatsu 760-0017",
+     "lat": 34.35,
+     "lng": 134.05,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hiroshima",
+     "region": "Hiroshima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "AIC Hiroshima Building 10F, 12-1 Wakakusa-cho, Higashi-ku, Hiroshima 732-0053",
+     "lat": 34.3914,
+     "lng": 132.4519,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Fukuoka",
+     "region": "Fukuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tenjin Brick Cross North Building 16F, 1-14-18 Tenjin, Chuo-ku, Fukuoka 810-0001",
+     "lat": 33.59,
+     "lng": 130.4017,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chiba",
+     "region": "Chiba",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Technology & Engineering Center, World Business Garden Malibu East 34F, 2-6-1 Nakase, Mihama-ku, Chiba 261-7134",
+     "lat": 35.60727777777778,
+     "lng": 140.1063611111111,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Abu Dhabi",
+     "region": "Abu Dhabi",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "2404A, 24th Floor, Shining Tower, Al Khalidiya, Abu Dhabi",
+     "lat": 24.4539,
+     "lng": 54.3773,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300P0R46FF6DUA630",
-    "https://companiesmarketcap.com/idemitsu-kosan/marketcap/"
+    "https://companiesmarketcap.com/idemitsu-kosan/marketcap/",
+    "https://www.idemitsu.com/en/company/network/"
    ],
    "confidence": "medium",
    "id": "idemitsu-kosan",
@@ -7001,11 +8219,144 @@
      "lng": 139.6503,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Niigata",
+     "region": "Niigata",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "INPEX Niigata Building, 3-1 Higashi-Odori 1-chome, Niigata 950-8512",
+     "lat": 37.91611,
+     "lng": 139.03639,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Perth",
+     "region": "WA",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 11, 9 The Esplanade, Perth, Western Australia 6000",
+     "lat": -32.0,
+     "lng": 115.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Darwin",
+     "region": "NT",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 8, Mitchell Centre, 59 Mitchell Street, Darwin, Northern Territory 0800",
+     "lat": -12.4381,
+     "lng": 130.8411,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Abu Dhabi",
+     "region": "Abu Dhabi",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Etihad Tower 3, 40th Floor, Abu Dhabi",
+     "lat": 24.4539,
+     "lng": 54.3773,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jakarta",
+     "region": "Jakarta",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "Sentral Senayan I, 13th Floor, Jl. Asia Afrika No. 8, Jakarta 10270",
+     "lat": -6.18,
+     "lng": 106.83,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "12 Marina Boulevard, #32-02 Marina Bay Financial Centre Tower 3, Singapore 018982",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kuala Lumpur",
+     "region": "Federal Territory of Kuala Lumpur",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Level 40, Permata Sapura Tower, Jalan Pinang, 50088 Kuala Lumpur",
+     "lat": 3.1478,
+     "lng": 101.6953,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "3rd Floor, 3 St Helen's Place, London EC3A 6AB",
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lysaker",
+     "region": "",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": "INPEX Idemitsu Norge AS, Lysaker Torg 25, 1366 Lysaker",
+     "lat": 59.9127,
+     "lng": 10.6373,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Astana",
+     "region": "Astana",
+     "country": "Kazakhstan",
+     "country_code": "KZ",
+     "address": "Q Business Centre, 6th Floor, Block A, 15A Kabanbai Batyr Avenue, 010000 Astana",
+     "lat": 51.133,
+     "lng": 71.433,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Atyrau",
+     "region": "Atyrau Region",
+     "country": "Kazakhstan",
+     "country_code": "KZ",
+     "address": "Aiteke Bi Street 55, 2nd Floor, Office 18, Atyrau",
+     "lat": 47.11666666666667,
+     "lng": 51.88333333333333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Houston",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Williams Tower, 2800 Post Oak Blvd., Suite 2450, Houston, Texas 77056",
+     "lat": 29.7604,
+     "lng": -95.3698,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/353800VHYYADPR6MXQ47",
-    "https://companiesmarketcap.com/inpex/marketcap/"
+    "https://companiesmarketcap.com/inpex/marketcap/",
+    "https://www.inpex.com/english/company/branch.html"
    ],
    "confidence": "medium",
    "id": "inpex",
@@ -7594,11 +8945,100 @@
      "lng": 130.4017,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Kitakyushu",
+     "region": "Fukuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒802-8521 北九州市小倉北区米町2-3-1",
+     "lat": 33.883,
+     "lng": 130.883,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Saga",
+     "region": "Saga",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒840-0804 佐賀市神野東2-3-6",
+     "lat": 33.26361,
+     "lng": 130.30083,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagasaki",
+     "region": "Nagasaki",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒852-8509 長崎市城山町3-19",
+     "lat": 32.74472222222222,
+     "lng": 129.87361111111113,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Oita",
+     "region": "Oita",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒870-0026 大分市金池町2-3-4",
+     "lat": 33.2333,
+     "lng": 131.6067,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kumamoto",
+     "region": "Kumamoto",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒862-0951 熊本市中央区上水前寺1-6-36",
+     "lat": 32.8031,
+     "lng": 130.7078,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Miyazaki",
+     "region": "Miyazaki",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒880-8544 宮崎市橘通西4-2-23",
+     "lat": 31.9078,
+     "lng": 131.4203,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kagoshima",
+     "region": "Kagoshima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒890-8558 鹿児島市与次郎2-6-16",
+     "lat": 31.59694,
+     "lng": 130.55722,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒100-0006 東京都千代田区有楽町1-7-1 有楽町電気ビルヂング北館7階",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/549300BYNZPLKQVQH430",
-    "https://companiesmarketcap.com/kyushu-electric-power-company/marketcap/"
+    "https://companiesmarketcap.com/kyushu-electric-power-company/marketcap/",
+    "https://www.kyuden.co.jp/company/outline/branch.html"
    ],
    "confidence": "medium",
    "id": "kyushu-electric-power",
@@ -8217,12 +9657,35 @@
      "lng": 174.7772,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Auckland",
+     "region": "Auckland",
+     "country": "New Zealand",
+     "country_code": "NZ",
+     "address": null,
+     "lat": -36.8492,
+     "lng": 174.7653,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Christchurch",
+     "region": "Canterbury",
+     "country": "New Zealand",
+     "country_code": "NZ",
+     "address": null,
+     "lat": -43.5311,
+     "lng": 172.6361,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.meridianenergy.co.nz/about-us",
     "https://api.gleif.org/api/v1/lei-records/254900IFKXIGNCY3A092",
-    "https://companiesmarketcap.com/meridian-energy/marketcap/"
+    "https://companiesmarketcap.com/meridian-energy/marketcap/",
+    "https://www.meridianenergy.co.nz/careers/locations"
    ],
    "id": "meridian-energy",
    "segments": [
@@ -8562,6 +10025,50 @@
      "lng": 2.2683,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Saint-Herblain",
+     "region": "Pays de la Loire",
+     "country": "France",
+     "country_code": "FR",
+     "address": "10 quai Émile-Cormerais, 44800 Saint-Herblain",
+     "lat": 47.2122,
+     "lng": -1.6497,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lyon",
+     "region": "Auvergne-Rhône-Alpes",
+     "country": "France",
+     "country_code": "FR",
+     "address": "Site OXAYA, 10 rue Pierre Sémard, 69363 Lyon Cedex 07",
+     "lat": 45.7675,
+     "lng": 4.835,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nancy",
+     "region": "Grand Est",
+     "country": "France",
+     "country_code": "FR",
+     "address": "24 quai Sainte-Catherine, 54000 Nancy",
+     "lat": 48.6936,
+     "lng": 6.1846,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Annezin",
+     "region": "Hauts-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "2 boulevard de la République, 62232 Annezin",
+     "lat": 50.5342,
+     "lng": 2.6189,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -8655,15 +10162,16 @@
      "country": "United States",
      "country_code": "US",
      "address": "1414 15th Street, Columbus, NE 68601",
-     "lat": 32.4922,
-     "lng": -84.9403,
-     "precision": "city",
+     "lat": 41.431105,
+     "lng": -97.34447,
+     "precision": "address",
      "is_hq": true
     }
    ],
    "sources": [
     "https://www.nppd.com/about-us/our-facilities",
-    "https://docs.nppd.com/FileDownload.aspx?Filename=2025FinancialReport.pdf"
+    "https://docs.nppd.com/FileDownload.aspx?Filename=2025FinancialReport.pdf",
+    "https://geocoding.geo.census.gov/"
    ],
    "confidence": "high",
    "id": "nebraska-public-power-district",
@@ -8724,6 +10232,131 @@
    "id": "neste",
    "segments": [
     "e3_energy_cov_3"
+   ]
+  },
+  {
+   "name": "Netze BW",
+   "aliases": [
+    "Netze BW GmbH"
+   ],
+   "native_name": null,
+   "website": "https://www.netze-bw.de/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "gas_utility",
+    "grid",
+    "distribution"
+   ],
+   "founded": null,
+   "hq_city": "Stuttgart",
+   "hq_country": "Germany",
+   "description": "Distribution network operator in Baden-Württemberg, Germany. It plans and runs electricity and gas networks and the water network of the city of Stuttgart. It is part of EnBW.",
+   "parent": "EnBW",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 6109,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Stuttgart",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Schelmenwasenstraße 15, 70567 Stuttgart",
+     "lat": 48.7775,
+     "lng": 9.18,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Karlsruhe",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Durlacher Allee 93, 76131 Karlsruhe",
+     "lat": 49.0092097,
+     "lng": 8.4039514,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Biberach an der Riss",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Adolf-Pirrung-Straße 5-7, 88400 Biberach",
+     "lat": 48.1,
+     "lng": 9.783333333333333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tuttlingen",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Eltastraße 1-5, 78532 Tuttlingen",
+     "lat": 47.985,
+     "lng": 8.823333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kirchheim unter Teck",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Hahnweidstraße 44, 73230 Kirchheim/Teck",
+     "lat": 48.64833333333333,
+     "lng": 9.45111111111111,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Herrenberg",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Stuttgarter Straße 80-84, 71083 Herrenberg",
+     "lat": 48.59666666666667,
+     "lng": 8.870833333333334,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ettlingen",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Zeppelinstraße 15-19, 76275 Ettlingen",
+     "lat": 48.93333333333333,
+     "lng": 8.4,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Öhringen",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Meisterhausstraße 11, 74613 Öhringen",
+     "lat": 49.2,
+     "lng": 9.5,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.netze-bw.de/unternehmen/ueber-uns",
+    "https://www.netze-bw.de/unternehmen/standorte"
+   ],
+   "confidence": "high",
+   "id": "netze-bw",
+   "segments": [
+    "e5_energy_offices_3"
    ]
   },
   {
@@ -8979,12 +10612,46 @@
      "lng": -83.00056,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Lexington",
+     "region": "Kentucky",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Columbia Gas of Kentucky, 2001 Mercer Road, Lexington, KY 40511",
+     "lat": 38.04639,
+     "lng": -84.49694,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Canonsburg",
+     "region": "PA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Columbia Gas of Pennsylvania and Maryland, 121 Champion Way, Canonsburg, PA 15317",
+     "lat": 40.26194,
+     "lng": -80.185,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chester",
+     "region": "Virginia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Columbia Gas of Virginia, 1809 Coyote Drive, Chester, VA 23836",
+     "lat": 37.35333,
+     "lng": -77.43583,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.nisource.com/company",
     "https://api.gleif.org/api/v1/lei-records/549300D8GOWWH0SJB189",
-    "https://companiesmarketcap.com/nisource/marketcap/"
+    "https://companiesmarketcap.com/nisource/marketcap/",
+    "https://www.nisource.com/company/contact-us"
    ],
    "confidence": "high",
    "id": "nisource",
@@ -9073,12 +10740,178 @@
      "lng": 12.5683,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Malmö",
+     "region": "Skåne",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Arenagatan 21, 215 32 Malmö",
+     "lat": 55.6048,
+     "lng": 13.0051,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kista",
+     "region": "Stockholm County",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Knarrarnäsgatan 7, 164 40 Kista",
+     "lat": 59.4014,
+     "lng": 17.9444,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Uppsala",
+     "region": "Uppsala",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Kungsgatan 62, 753 18 Uppsala",
+     "lat": 59.85806,
+     "lng": 17.64472,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Växjö",
+     "region": "Kronoberg County",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Storgatan 26, 352 31 Växjö",
+     "lat": 56.87694444444445,
+     "lng": 14.809166666666668,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Oslo",
+     "region": "Oslo",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": "Birkelandsvej 26a, 1081 Oslo",
+     "lat": 59.91333,
+     "lng": 10.73889,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Berlin",
+     "region": "Berlin",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Ella-Barowsky-Str. 45-47, 10829 Berlin",
+     "lat": 52.52,
+     "lng": 13.405,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rotterdam",
+     "region": "South Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Weena 505, Unit B16.01, 3013 AL Rotterdam",
+     "lat": 51.92,
+     "lng": 4.48,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Barcelona",
+     "region": "Catalonia",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Carrer d'Enric Granados 135, 08008 Barcelona",
+     "lat": 41.3828,
+     "lng": 2.1769,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gdańsk",
+     "region": "Pomerania",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "Plac Porozumienia Gdańskiego 1, 80-864 Gdańsk",
+     "lat": 54.3475,
+     "lng": 18.6453,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kaunas",
+     "region": "Kaunas County",
+     "country": "Lithuania",
+     "country_code": "LT",
+     "address": "Jonavos st. 7, 44263 Kaunas",
+     "lat": 54.89722,
+     "lng": 23.88611,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Redcar",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Office H210, Wilton Centre, Redcar TS10 4RF",
+     "lat": 54.618,
+     "lng": -1.069,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Indigo Icon, 26th Floor, Office 2608, Jumeirah Lakes Towers, Dubai",
+     "lat": 25.0743,
+     "lng": 55.1886,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gurugram",
+     "region": "Haryana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Plot No. 170, Udyog Vihar Phase-1, Gurugram, Haryana 122021",
+     "lat": 28.4595,
+     "lng": 77.0266,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": "7th Floor, SKCL Triton Square, C3-C7 Thiru-Vi-Ka Industrial Estate, Guindy, Chennai 600032",
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cary",
+     "region": "NC",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1255 Crescent Green, Suite 450, Cary, North Carolina 27518",
+     "lat": 35.78194,
+     "lng": -78.82,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/529900197LKWCEQ0NL18",
     "https://companiesmarketcap.com/nkt/marketcap/",
-    "https://www.nkt.com/"
+    "https://www.nkt.com/",
+    "https://www.nkt.com/contact?tab=locations"
    ],
    "confidence": "high",
    "id": "nkt",
@@ -10774,6 +12607,72 @@
      "lng": 101.6953,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Guangzhou",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Room 1709, Pearl River Tower, No. 15 Zhujiang West Road, Tianhe District, Guangzhou 510623",
+     "lat": 23.13,
+     "lng": 113.26,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Yokohama",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "17F Nisseki Yokohama Building, 1-1-8 Sakuragi-cho, Naka-ku, Yokohama 231-0062",
+     "lat": 35.4442,
+     "lng": 139.6381,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Calgary",
+     "region": "AB",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1600, 215 Second St. SW, Calgary, Alberta T2P 1M4",
+     "lat": 51.0456,
+     "lng": -114.0575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Houston",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "4265 San Felipe Street, Suite 1100, Houston, TX 77027",
+     "lat": 29.7604,
+     "lng": -95.3698,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ashgabat",
+     "region": "",
+     "country": "Turkmenistan",
+     "country_code": "TM",
+     "address": "81 (Block-B) Turkmenbashy Shayolya, 744027 Ashgabat",
+     "lat": 37.9375,
+     "lng": 58.38,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "60 Ludgate Hill, London EC4M 7AW",
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -12000,13 +13899,59 @@
      "lng": -3.7038,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Houston",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 29.7604,
+     "lng": -95.3698,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": null,
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lima",
+     "region": "Lima",
+     "country": "Peru",
+     "country_code": "PE",
+     "address": null,
+     "lat": -12.06,
+     "lng": -77.0375,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Stavanger",
+     "region": "Rogaland",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": null,
+     "lat": 58.97,
+     "lng": 5.7314,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.repsol.com/",
     "https://www.repsol.com/en/footer/contact/index.cshtml",
     "https://companiesmarketcap.com/repsol/marketcap/",
-    "https://en.wikipedia.org/wiki/Repsol"
+    "https://en.wikipedia.org/wiki/Repsol",
+    "https://www.repsol.com/en/products-and-services/trading/our-offices/index.cshtml",
+    "https://www.repsol.com/en/about-us/where-we-work/repsol-worldwide/europe/index.cshtml"
    ],
    "confidence": "high",
    "id": "repsol",
@@ -12613,6 +14558,54 @@
    ]
   },
   {
+   "name": "Salzburg AG",
+   "aliases": [
+    "Salzburg AG für Energie, Verkehr und Telekommunikation"
+   ],
+   "native_name": null,
+   "website": "https://www.salzburg-ag.at/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "gas_utility",
+    "heat",
+    "grid"
+   ],
+   "founded": null,
+   "hq_city": "Salzburg",
+   "hq_country": "Austria",
+   "description": "Utility of the Austrian state of Salzburg. It supplies electricity, gas, district heat and water and also runs telecoms networks and local public transport.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 2880,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Salzburg",
+     "region": "Salzburg",
+     "country": "Austria",
+     "country_code": "AT",
+     "address": "Bayerhamerstraße 16, 5020 Salzburg",
+     "lat": 47.8,
+     "lng": 13.045,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.salzburg-ag.at/content/dam/web18/dokumente/unternehmen/Geschaeftsbericht_2025.pdf",
+    "https://api.gleif.org/api/v1/lei-records/5493000C4S664YT7T556"
+   ],
+   "confidence": "medium",
+   "id": "salzburg-ag",
+   "segments": [
+    "e5_energy_offices_3"
+   ]
+  },
+  {
    "name": "Santos",
    "aliases": [
     "Santos Limited",
@@ -13150,11 +15143,101 @@
      "lng": 134.05,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒100-0004 東京都千代田区大手町1丁目9番2号 大手町フィナンシャルシティ グランキューブ19階",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Matsuyama",
+     "region": "Ehime",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒790-8540 愛媛県松山市湊町6丁目6番地2",
+     "lat": 33.833333,
+     "lng": 132.766667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokushima",
+     "region": "Tokushima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒770-8555 徳島県徳島市寺島本町東2丁目29番地",
+     "lat": 34.067,
+     "lng": 134.55,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kōchi",
+     "region": "Kōchi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒780-8545 高知県高知市本町4丁目1番11号",
+     "lat": 33.55888888888889,
+     "lng": 133.5313888888889,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Marugame",
+     "region": "Kagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒763-0034 香川県丸亀市大手町3丁目2-1",
+     "lat": 34.28333333333333,
+     "lng": 133.8,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Yawatahama",
+     "region": "Ehime",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒796-0022 愛媛県八幡浜市駅前1丁目804番地2",
+     "lat": 33.46666666666667,
+     "lng": 132.41666666666666,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Saijo",
+     "region": "Ehime",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒793-0027 愛媛県西条市朔日市300-1",
+     "lat": 33.917,
+     "lng": 133.183,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Anan",
+     "region": "Tokushima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "〒774-0030 徳島県阿南市富岡町滝の下2-1",
+     "lat": 33.916666666666664,
+     "lng": 134.66666666666666,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/353800KWK6U7ZCIWXS64",
-    "https://www.yonden.co.jp/english/profile/profile.html"
+    "https://www.yonden.co.jp/english/profile/profile.html",
+    "https://www.yonden.co.jp/corporate/office/branch/",
+    "https://www.yonden.co.jp/corporate/office/branch_office.html"
    ],
    "confidence": "medium",
    "id": "shikoku-electric-power",
@@ -14036,12 +16119,192 @@
      "lng": 10.7389,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Düsseldorf",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Derendorfer Allee 2a, 40476 Düsseldorf",
+     "lat": 51.2256,
+     "lng": 6.7767,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "19th Floor, 22 Bishopsgate, London EC2N 4BQ",
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cork",
+     "region": "County Cork",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "Building 3400, Cork Airport Business Park, Cork T12 AE76",
+     "lat": 51.8972,
+     "lng": -8.47,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Foro Buonaparte 60, 20121 Milano",
+     "lat": 45.4669,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Amsterdam",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "ITO Toren, Gustav Mahlerplein 100, 1082 MA Amsterdam",
+     "lat": 52.3731,
+     "lng": 4.8925,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": "Community of Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "C. de Rosario Pino 14-16, 28020 Madrid",
+     "lat": 40.4169,
+     "lng": -3.7033,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Stockholm",
+     "region": "Stockholm",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Sveavägen 9, 111 57 Stockholm",
+     "lat": 59.3294,
+     "lng": 18.0686,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Istanbul",
+     "region": "Istanbul",
+     "country": "Turkey",
+     "country_code": "TR",
+     "address": "EMAAR Square No: 82F/58-59, Ünalan Mah. Libadiye Cad., 34700 Üsküdar, Istanbul",
+     "lat": 41.0064,
+     "lng": 28.9759,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lyon",
+     "region": "Auvergne-Rhône-Alpes",
+     "country": "France",
+     "country_code": "FR",
+     "address": "148 avenue Jean Jaurès, 69007 Lyon",
+     "lat": 45.7675,
+     "lng": 4.835,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "221 Main Street, Suite 1630, San Francisco, CA 94105",
+     "lat": 37.7749,
+     "lng": -122.4194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Florianópolis",
+     "region": "Santa Catarina",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Rod. José Carlos Daux - SC 401, nº 5.500, Torre Jurerê A, Florianópolis 88032-005",
+     "lat": -27.5954,
+     "lng": -48.548,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santiago",
+     "region": "Santiago Metropolitan",
+     "country": "Chile",
+     "country_code": "CL",
+     "address": "Av. Vitacura 2969, 7th Floor, Las Condes, Santiago",
+     "lat": -33.4375,
+     "lng": -70.65,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lima",
+     "region": "Lima",
+     "country": "Peru",
+     "country_code": "PE",
+     "address": "Av. Felipe Pardo y Aliaga 652, San Isidro, Lima 27",
+     "lat": -12.06,
+     "lng": -77.0375,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tirana",
+     "region": "Tirana County",
+     "country": "Albania",
+     "country_code": "AL",
+     "address": "ABA Business Centre, Office No. 1206, Papa Gjon Pali II Street, Tirana",
+     "lat": 41.32833,
+     "lng": 19.81806,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Warsaw",
+     "region": "Masovia",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": null,
+     "lat": 52.23,
+     "lng": 21.0111,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.statkraft.com/",
     "https://api.gleif.org/api/v1/lei-records/529900TH4OAW7WYG1777",
-    "https://www.statkraft.com/globalassets/0/.com/6-investor-relations/reports-and-presentations/2025/q4/annual-report-2025-statkraft-as.pdf"
+    "https://www.statkraft.com/globalassets/0/.com/6-investor-relations/reports-and-presentations/2025/q4/annual-report-2025-statkraft-as.pdf",
+    "https://www.statkraft.com/contacts/european-offices/germany-country-office/",
+    "https://www.statkraft.com/contacts/european-offices/united-kingdom-country-office/",
+    "https://www.statkraft.com/contacts/european-offices/ireland-country-office/",
+    "https://www.statkraft.com/contacts/european-offices/italy-country-office--milano/",
+    "https://www.statkraft.com/contacts/european-offices/the-netherlands-country-office/",
+    "https://www.statkraft.com/contacts/european-offices/spain-country-office/",
+    "https://www.statkraft.com/contacts/european-offices/sweden-country-office/",
+    "https://www.statkraft.com/contacts/european-offices/turkey-country-office/",
+    "https://www.statkraft.com/contacts/european-offices/france-country-office-lyon/",
+    "https://www.statkraft.com/contacts/other/usa-country-office/",
+    "https://www.statkraft.com/contacts/south-american-offices/brazil---country-office-statkraft/",
+    "https://www.statkraft.com/contacts/south-american-offices/chile-country-office/",
+    "https://www.statkraft.com/contacts/south-american-offices/peru-country-office/",
+    "https://www.statkraft.com/contacts/european-offices/albania-country-office/",
+    "https://www.statkraft.com/global-presence/poland/"
    ],
    "confidence": "high",
    "id": "statkraft",
@@ -14500,6 +16763,55 @@
    ]
   },
   {
+   "name": "swb",
+   "aliases": [
+    "swb AG",
+    "swb-Gruppe"
+   ],
+   "native_name": null,
+   "website": "https://www.swb.de/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "gas_utility",
+    "heat",
+    "water"
+   ],
+   "founded": null,
+   "hq_city": "Bremen",
+   "hq_country": "Germany",
+   "description": "Utility in Bremen and Bremerhaven, Germany. It supplies electricity, gas, district heat, drinking water and telecoms and is part of EWE.",
+   "parent": "EWE",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 2417,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Bremen",
+     "region": "Bremen",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Theodor-Heuss-Allee 20, 28215 Bremen",
+     "lat": 53.0758,
+     "lng": 8.8072,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.swb.de/ueber-swb/unternehmen/geschaeftsbericht",
+    "https://api.gleif.org/api/v1/lei-records/529900AQDJ2MD0XYN691"
+   ],
+   "confidence": "medium",
+   "id": "swb",
+   "segments": [
+    "e5_energy_offices_3"
+   ]
+  },
+  {
    "name": "Talen Energy",
    "aliases": [
     "Talen Energy Corporation"
@@ -14899,6 +17211,56 @@
    "id": "tc-energy",
    "segments": [
     "e1_energy_cov_oilgas"
+   ]
+  },
+  {
+   "name": "TEAG Thüringer Energie",
+   "aliases": [
+    "TEAG",
+    "TEAG Thüringer Energie AG",
+    "Thüringer Energie"
+   ],
+   "native_name": null,
+   "website": "https://www.teag.de/",
+   "category": "utility_power",
+   "tags": [
+    "electricity",
+    "gas_utility",
+    "heat",
+    "grid"
+   ],
+   "founded": null,
+   "hq_city": "Erfurt",
+   "hq_country": "Germany",
+   "description": "Energy group in Thuringia, Germany. It supplies electricity, natural gas and heat, runs regional electricity and gas networks, and builds fibre broadband.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 2368,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Erfurt",
+     "region": "Thuringia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Schwerborner Straße 30, 99087 Erfurt",
+     "lat": 50.9781,
+     "lng": 11.0289,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.teag.de/content/documents/teag_gb2025.pdf",
+    "https://api.gleif.org/api/v1/lei-records/529900A4JL2DOIUDHA85"
+   ],
+   "confidence": "medium",
+   "id": "teag-thuringer-energie",
+   "segments": [
+    "e5_energy_offices_3"
    ]
   },
   {
@@ -16037,6 +18399,17 @@
      "lng": 28.9759,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Tüpraş Trading UK, 6 Chesterfield Gardens, London W1J 5BQ",
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -16166,12 +18539,24 @@
      "lng": -77.1083,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Warrington",
+     "region": "Cheshire",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Birchwood Park",
+     "lat": 53.39,
+     "lng": -2.59,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.urenco.com/about/global-locations",
     "https://www.urenco.com/cdn/uploads/supporting-files/Urenco_2025_annual_report.pdf",
-    "https://api.gleif.org/api/v1/lei-records/XCJQ23OWIJNLHN7RQC93"
+    "https://api.gleif.org/api/v1/lei-records/XCJQ23OWIJNLHN7RQC93",
+    "https://www.urenco.com/about/global-locations/uk"
    ],
    "confidence": "high",
    "id": "urenco",
@@ -16308,11 +18693,80 @@
      "lng": 2.23833,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Algiers",
+     "region": "",
+     "country": "Algeria",
+     "country_code": "DZ",
+     "address": null,
+     "lat": 36.7325,
+     "lng": 3.087222,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Luanda",
+     "region": "Luanda",
+     "country": "Angola",
+     "country_code": "AO",
+     "address": "Rua Augusto Silveiro Ferreira, N°10/12, Floor 7, Luanda",
+     "lat": -8.82722,
+     "lng": 13.24389,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": "Gangnam District",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": null,
+     "lat": 37.49667,
+     "lng": 127.0275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": null,
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kuala Lumpur",
+     "region": "Federal Territory of Kuala Lumpur",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": null,
+     "lat": 3.1478,
+     "lng": 101.6953,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Aberdeen",
+     "region": "Scotland",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Brimmond House, Prime Four Business Park, Kingswells, Aberdeen AB15 8PU",
+     "lat": 57.15,
+     "lng": -2.11,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/969500P2Q1B47H4MCJ34",
-    "https://www.vallourec.com/app/uploads/2026/03/VALLOUREC-DEU-2025-ENG-MEL.pdf"
+    "https://www.vallourec.com/app/uploads/2026/03/VALLOUREC-DEU-2025-ENG-MEL.pdf",
+    "https://africa.vallourec.com/",
+    "https://asia-pacific.vallourec.com/",
+    "https://north-sea.vallourec.com/"
    ],
    "confidence": "high",
    "id": "vallourec",
@@ -16626,17 +19080,6 @@
      "is_hq": false
     },
     {
-     "city": "Portland",
-     "region": "CT",
-     "country": "United States",
-     "country_code": "US",
-     "address": "1417 NW Everett Street, Portland, OR 97209",
-     "lat": 41.5725,
-     "lng": -72.64056,
-     "precision": "city",
-     "is_hq": false
-    },
-    {
      "city": "São Paulo",
      "region": "SP",
      "country": "Brazil",
@@ -16756,6 +19199,17 @@
      "lng": 12.48278,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Portland",
+     "region": "Oregon",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1417 NW Everett Street, Portland, OR 97209",
+     "lat": 45.525091,
+     "lng": -122.685462,
+     "precision": "address",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -16763,7 +19217,8 @@
     "https://companiesmarketcap.com/vestas-wind-systems/marketcap/",
     "https://www.vestas.com/en/about/this-is-vestas",
     "https://www.vestas.com/en/about/our-locations/sales-and-service",
-    "https://www.vestas.com/en/about/our-locations/research"
+    "https://www.vestas.com/en/about/our-locations/research",
+    "https://geocoding.geo.census.gov/"
    ],
    "confidence": "high",
    "id": "vestas",
@@ -17322,13 +19777,69 @@
      "lng": 115.9,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Houston",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 29.7604,
+     "lng": -95.3698,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": "CDMX",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": null,
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": null,
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.woodside.com/",
     "https://api.gleif.org/api/v1/lei-records/2549005ZC5RXAOO7FH41",
     "https://companiesmarketcap.com/woodside-energy/marketcap/",
-    "https://en.wikipedia.org/wiki/Woodside_Energy"
+    "https://en.wikipedia.org/wiki/Woodside_Energy",
+    "https://www.woodside.com/contact"
    ],
    "confidence": "medium",
    "id": "woodside-energy",

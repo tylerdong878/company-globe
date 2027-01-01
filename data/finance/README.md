@@ -1,14 +1,14 @@
 # Finance dataset
 
-**348 companies · 2,002 offices · 283 cities · 68 countries** (5 research rounds, 2026-12-31 to 2027-01-01)
+**361 companies · 2,304 offices · 314 cities · 79 countries** (6 research rounds, 2026-12-31 to 2027-01-01)
 
 | Category | Companies |
 |---|---|
 | Universal and commercial banks | 176 |
-| Private equity, credit and venture | 63 |
-| Asset and wealth managers | 68 |
+| Private equity, credit and venture | 67 |
+| Asset and wealth managers | 73 |
 | Exchanges and market infrastructure | 13 |
-| Investment banks and brokers | 18 |
+| Investment banks and brokers | 22 |
 | Discretionary hedge funds | 10 |
 
 HQ countries: United States 81, China 16, United Kingdom 9, Japan 9, France 7, Canada 7, Germany 5, India 5, others 77.
@@ -60,3 +60,7 @@ One agent. 27 more firms: American Express, Synchrony, CITIC Securities, Huatai,
 ## Round 5 (2027-01-01, wave 70)
 
 Two agents, plus a shared offices agent. 67 more firms, 39 of them American: 26 private-capital firms, 23 asset managers, 11 banks, six hedge funds and one broker. Among them Absa, Techcombank, mBank, Mediobanca, Dexus, Santander Asset Management, First Eagle, GQG Partners, Monarch, 3i and AEW. 69 offices for seven firms we held: American Express, Scotiabank and TD +15 each, Fidelity +14.
+
+## Round 6 (2027-01-01, wave 72)
+
+One agent. 13 more firms: IG Group, ODDO BHF, Clarion Partners, Kennedy Wilson, L Catterton, MEAG, Industrial Securities, Changjiang Securities, Soochow Securities, Hartford Funds, Achmea Investment Management, MN and Harvest Partners. 230 offices for 15 firms we held: Mizuho +46, Deutsche Bank and HSBC +41 each, Sumitomo Mitsui +15. Held: Cetera (its asset figure looks regulatory) and TP ICAP (its report names only a UK and EMEA headquarters), and Castlelake, PGIM and J. Safra Sarasin. One wrong pin fixed: Sallie Mae was in Newark, New Jersey.

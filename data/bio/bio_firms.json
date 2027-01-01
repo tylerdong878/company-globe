@@ -2179,8 +2179,8 @@
      "country": "United States",
      "country_code": "US",
      "address": "265 Olinger Circle, Wilmington, OH 45177",
-     "lat": 42.55,
-     "lng": -71.167,
+     "lat": 39.44528,
+     "lng": -83.82861,
      "precision": "city",
      "is_hq": false
     }
@@ -2189,7 +2189,8 @@
     "https://www.alkermes.com/contact-us",
     "https://www.alkermes.com/about-us",
     "https://en.wikipedia.org/wiki/Alkermes_(company)",
-    "https://companiesmarketcap.com/alkermes/marketcap/"
+    "https://companiesmarketcap.com/alkermes/marketcap/",
+    "https://en.wikipedia.org/wiki/Wilmington"
    ],
    "confidence": "medium",
    "id": "alkermes",
@@ -7579,8 +7580,8 @@
      "country": "United States",
      "country_code": "US",
      "address": null,
-     "lat": 34.7111,
-     "lng": -86.7311,
+     "lat": 40.758044,
+     "lng": -74.417807,
      "precision": "city",
      "is_hq": false
     },
@@ -7734,7 +7735,8 @@
     "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS",
     "https://en.wikipedia.org/wiki/Boudry",
     "https://en.wikipedia.org/wiki/Devens,_Massachusetts",
-    "https://en.wikipedia.org/wiki/Summit,_New_Jersey"
+    "https://en.wikipedia.org/wiki/Summit,_New_Jersey",
+    "https://en.wikipedia.org/wiki/Madison"
    ],
    "confidence": "medium",
    "id": "bristol-myers-squibb",
@@ -13746,9 +13748,9 @@
      "country": "United States",
      "country_code": "US",
      "address": "2425 New Holland Pike, PO Box 12425, Lancaster PA 17601, United States",
-     "lat": 32.6022,
-     "lng": -96.775,
-     "precision": "city",
+     "lat": 40.084409,
+     "lng": -76.223813,
+     "precision": "address",
      "is_hq": false
     },
     {
@@ -14269,7 +14271,8 @@
     "https://en.wikipedia.org/wiki/Vejen",
     "https://en.wikipedia.org/wiki/Vimodrone",
     "https://en.wikipedia.org/wiki/Wiener_Neudorf",
-    "https://en.wikipedia.org/wiki/Wolverhampton"
+    "https://en.wikipedia.org/wiki/Wolverhampton",
+    "https://geocoding.geo.census.gov/"
    ],
    "confidence": "medium",
    "id": "eurofins-scientific",
@@ -14407,8 +14410,8 @@
      "country": "United States",
      "country_code": "US",
      "address": "5505 Endeavor Lane, Madison, WI 53719",
-     "lat": 34.7111,
-     "lng": -86.7311,
+     "lat": 43.07472,
+     "lng": -89.38417,
      "precision": "city",
      "is_hq": true
     },
@@ -14428,7 +14431,8 @@
     "https://www.exactsciences.com/about",
     "https://www.exactsciences.com/about/history",
     "https://www.exactsciences.com/about/contact",
-    "https://companiesmarketcap.com/exact-sciences/marketcap/"
+    "https://companiesmarketcap.com/exact-sciences/marketcap/",
+    "https://en.wikipedia.org/wiki/Madison"
    ],
    "confidence": "medium",
    "id": "exact-sciences",
@@ -18491,8 +18495,8 @@
      "country": "United States",
      "country_code": "US",
      "address": null,
-     "lat": 32.4922,
-     "lng": -84.9403,
+     "lat": 39.96222,
+     "lng": -83.00056,
      "precision": "city",
      "is_hq": false
     },
@@ -18551,7 +18555,8 @@
     "https://talents.hikma.com/us/en/search-results",
     "https://en.wikipedia.org/wiki/Sintra",
     "https://en.wikipedia.org/wiki/Cherry_Hill,_New_Jersey",
-    "https://www.hikma.com/media/wsnfgf3v/1-2025-annual-report.pdf"
+    "https://www.hikma.com/media/wsnfgf3v/1-2025-annual-report.pdf",
+    "https://en.wikipedia.org/wiki/Columbus"
    ],
    "confidence": "high",
    "id": "hikma-pharmaceuticals",
@@ -19877,8 +19882,8 @@
      "country": "United States",
      "country_code": "US",
      "address": "524 Genomic Drive, Madison, WI 53719",
-     "lat": 34.7111,
-     "lng": -86.7311,
+     "lat": 43.07472,
+     "lng": -89.38417,
      "precision": "city",
      "is_hq": false
     },
@@ -19975,7 +19980,8 @@
     "https://www.illumina.com/company/about-us.html",
     "https://www.illumina.com/company/contact-us/locations.html",
     "https://en.wikipedia.org/wiki/Illumina%2C_Inc.",
-    "https://companiesmarketcap.com/illumina/marketcap/"
+    "https://companiesmarketcap.com/illumina/marketcap/",
+    "https://en.wikipedia.org/wiki/Madison"
    ],
    "confidence": "high",
    "id": "illumina",

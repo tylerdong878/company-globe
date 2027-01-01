@@ -1,0 +1,10 @@
+name	reason
+Ocius Technology	ocius.com.au robots.txt (read 2026-12-25) sets Crawl-delay: 600 for ClaudeBot and anthropic-ai; treated like battery.com's 600-second delay, so no pages read
+Yonca-Onuk	www.yoncaonuk.com robots.txt gave no answer (status 0, 2026-12-25): stayed away per brief
+Sagar Defence Engineering	www.sagardefence.com/sitemap.xml points to sagardefence.in, whose robots.txt gave no answer (status 0, 2026-12-25): stayed away; en Wikipedia /wiki/Sagar_Defence_Engineering 404
+Avantel	www.avantel.in answered 403 on /sitemap.xml (2026-12-25): refusal, no further requests; en Wikipedia /wiki/Avantel_Limited 404
+Asisguard	asisguard.com.tr en/about-us and en/contact (read 2026-12-25): Ankara (ODTU MET BIM building, Cankaya) office and Yenimahalle factory; Songar drones, electro-optics; also lists Songar assault rifle and grenade launchers; no headcount, funding or listing stated; notability unproven
+Ayesas	ayesas.com tr/hakkimizda, tr/bize-ulasin, tr/kariyer (read 2026-12-25): Aydin Yazilim ve Elektronik Sanayi A.S., founded 1990, HQ and plant Oguz Cad. No:7 Sincan OSB, Ankara; avionics, command-control, electronics manufacturing; careers page gives only ratios (women share), no total headcount; notability unproven
+Uconsystem	uconsystem.com company/history.asp and organization.asp (read 2026-12-25): UAV and ground-control maker, incorporated 2001-06, 34015 Daejeon Yuseong-gu Techno 2-ro 40-9; an org chart total of 96 staff sits inside an HTML comment (not displayed, undated), so not used; no other stated headcount
+Intermarine	intermarine.it home, /about/ and /contact-us/ (read 2026-12-25): Intermarine S.p.A., Via Alta 100, 19038 Sarzana (SP); minehunters, fast patrol boats, fast ferries; no headcount stated on its own site
+Silentium Defence	silentiumdefence.com.au about-us, careers, contact-us (read 2026-12-25): passive radar, co-founded 2017 (James Palmer, Simon Palumbo named as co-founders); no headcount or funding total stated; notability unproven

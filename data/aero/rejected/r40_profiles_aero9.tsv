@@ -1,0 +1,73 @@
+name	reason
+Machina Labs	products: extract only names the RoboForming process and the Machina Rebellis launch; no product page read, left empty
+Digantara	founders/founded: wave-37 crawl of home and mission pages found no founder or year text
+Raphe mPhibr	founders/products: wave-37 crawl of /about found no founder or product text
+Allen Control Systems	founded: company page and blog posts give founders only, no year
+Smack Technologies	founded: about and journal pages give founders only, no year
+Gallatin AI	products/founded: company page text has no product names or year
+Blue Water Autonomy	products/founded: home and about-us pages give founders only (already set)
+Agon	founders/founded/products: home page had no matching text
+Scout AI	founded: wave-37 crawl reached no pages
+Kela Technologies	products: own home and About pages name no product (About gives founders and 2024, already held)
+ReOrbit	founders: own About page says founded 2019 in Helsinki but names no founder
+Vector	products: own home and Company pages name no product
+Optics11	founded/founders/products: About page mentions 'the founders' without names; only OptiFinder named as a product
+Hydrosat	founded/founders: own About page lists leadership with no founder label (Wim Bastiaanssen is founder of IrriWatch, not Hydrosat)
+NewSpace Research and Technologies	founded: homepage gives co-founders only, no year
+Pearson Engineering	founded/founders: own pages say 'Since 1985, we have delivered equipment' (not a founding statement); no founder named
+Mecaer Aviation Group	founders: About page says founded 1995 through a buy-out by private investors (no founder persons); products: only business-unit names
+Unibap Space Solutions	founders: About page timeline gives '2013 - company founded' but no founder names
+Radionor Communications	founders: About and news pages name no founder
+SASMOS HET Technologies	founded/founders/products: home, leadership and AVIRATA pages had no founder/year text; product names are business lines
+Huneed Technologies	founders/products: pages carry only MANET/FANET solution headings
+FFG Flensburger Fahrzeugbau	founded/founders: German homepage had no matching text; no about link found
+Flying Whales	founders: homepage gave no matching text and no about link
+TYTAN Technologies	founders/products: home and About pages had no founder or product names
+Foundry Robotics	founded/products: homepage only, no matching text
+Unimech Aerospace	founders/products: Company Overview and Leadership pages had no founder label or product names
+SatVu	founded: homepage names HotSat satellites but no founding year
+Tiberius Aerospace	founded: homepage had no year text
+Summa Defence	founded/founders/products: homepage had no matching text
+XTEND	founded/founders: homepage had no matching text
+Rivet Industries	founded: Company page had no year text
+Kencoa Aerospace	founders/products: company sub-pages had no matching English text
+Wingtra	founded: English Wikipedia 'Wingtra' is an aircraft article (WingtraOne, first flight 2015) with no company founding year
+Star Catcher Industries	products: own home and About pages name no product (About lists co-founders, already held)
+Unseenlabs	products: own Company and Solutions pages name only the BRO satellite series in passing; no product list
+Hadrian	products: own home and About pages name no product
+Hypersonica	products: own Company page names no product
+LeoLabs	products: own Platform and About pages name no product names in headings
+Zeno Power	products: About, Team and news pages name no branded product
+OMA (Officine Meccaniche Aeronautiche)	products: own product menu gives only categories (Actuation Systems, Braking Systems, Aerostructures)
+MilDef Group	products: own menu gives only categories (Tablets, Laptops, Displays, Routers)
+Schiebel	founders: own Company page says 'Founded in 1951 in Vienna' with no founder named
+Kongsberg Satellite Services	founders: own About page says KSAT was established in 2002 by the Norwegian Space Centre and Kongsberg Defence & Aerospace (institutions, no persons); products: none named
+Air Industries Group	founders/products: About and Products pages name no founder and only capability headings
+Bittium	founders: own home, blog and supplier pages name no founder
+Contec	products: own menu lists services (ground station hosting, image processing); SPACE STUDIO alone is too thin
+Kinéis	founders/products: homepage JSON-LD gives foundingDate 2018-07-31 only; solution pages are use-case headings
+Elixir Aircraft	products: own news names the Elixir and 'Program Equinox' (a programme, not yet a product); headcount 'More than 200' is a floor
+Secondo Mona	products: own menu gives only categories (Fuel systems, Landing gear equipment)
+AeroEdge	founders/products: Japanese company pages; no Latin-script founder name found
+Dynamit Nobel Defence	founders: company and news pages had no founder text
+Etienne Lacroix Group	founders/products: homepage had no matching text and no about link
+Star Catcher Industries	products: own Technology page names Star Catcher Network, Protostar and Sextant Alpha, which read as demonstrations, not products
+Hypersonica	products: own pages name only HS-1, a test vehicle
+DCX Systems	products: own Products page gives categories (Tactical Radar Systems etc.) and one named system (SEEFAR); too thin
+Spacety	products: own pages list services (SataaS, DaaS) only
+Cowboy Space Corporation	products: homepage headings (Big Iron Express, Trailhead) are not clearly products
+Blue Water Autonomy	products: homepage names only the Liberty Class ship
+Raphe mPhibr	products: own Technology page gives capabilities, no product names
+Kela Technologies	products: homepage gives categories only (Counter-UAS, UAS Payloads, Ground Robotics)
+TYTAN Technologies	products: homepage mentions two interceptors without names in headings
+Gallatin AI	products: own Product page names no product
+ArkEdge Space	products: own pages list services and the 6U satellite series only
+Hubble Network	products: homepage and use-case pages name no product
+Vannevar Labs	products: homepage gave no headings
+Firestorm Labs	products: homepage gave no headings (script-rendered)
+Reliable Robotics	products: homepage gave no headings (script-rendered)
+Volatus Aerospace	products/founders: homepage and MRO page give service headings only
+Agon	products: homepage heading 'Mission' only
+Summa Defence	products: pages name subsidiaries (Summa Drones, Lightspace Technologies), not products
+Zeno Power	products: Tech page names no branded system
+Machina Labs	products: homepage headings name no product

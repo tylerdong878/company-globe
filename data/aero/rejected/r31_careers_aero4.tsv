@@ -1,0 +1,34 @@
+name	reason
+Leonardo DRS	leonardodrs.com/careers/ answered 403 (2026-12-20); Workday guesses leonardodrs wd1/wd5 leonardo_drs_careers gave 422; one web search found only aggregators (CareerArc, The Ladders), no board link
+Iridium	www.iridium.com/careers 403; a web search shows its board is iCIMS careers-iridium.icims.com, whose robots.txt answered 504 (stay away); Workday guesses gave 422
+Melrose Industries	Workday guess gknaerospace wd3 GKNAerospace gave 422; homepage 403 in wave 30
+Exail	jobs.exail.com is a DigitalRecruiters Nuxt app; the job list loads from an API with a token embedded in the page (barred by the wave-26 rule); no count
+Austal	austaljobs.com links Workday austal.wd105/ASA (57 postings, Australia only: Henderson 30, Fremantle site 17); Austal USA's roles are elsewhere (austalusa.com/careers 404), so a group count would be partial (MBDA/KNDS precedent); left as is
+Patria	careers page has no job-board link in its HTML
+Aernnova	careers page has no job-board link in its HTML
+SSC Space	job-opportunities page has no job-board link in its HTML
+AAC Clyde Space	careers page answered 403
+Nammo	careers page answered 403
+Navantia	careers page has no job-board link in its HTML
+ideaForge	careers page has no job-board link in its HTML
+Colt CZ Group	careers page links a jobs.cz aggregator search only
+Magellan Aerospace	careers page has no job-board link in its HTML; Ashby guess 404
+Globalstar	careers page has no job-board link in its HTML
+Creotech Instruments	careers page has no job-board link in its HTML
+Satrec Initiative	careers page has no job-board link in its HTML
+Air Industries Group	careers page has no job-board link in its HTML
+Héroux-Devtek	careers page is an 839-byte script shell
+SABCA	links a SuccessFactors career2 site (renders by script); not counted
+Stoke Space	careers page has no job-board link in its HTML; Greenhouse and Ashby slug guesses 404
+Castelion	careers page has no job-board link in its HTML; slug guesses 404
+Merlin Labs	careers page has no job-board link in its HTML; slug guesses 404
+Parry Labs	careers page has no job-board link in its HTML; Greenhouse guess 404
+Heart Aerospace	careers page has no job-board link in its HTML; Ashby guess 404
+Fleet Space Technologies	careers page has no job-board link in its HTML; Lever guess 404
+EnduroSat	careers page has no job-board link in its HTML; Lever guess 404
+Quantum Systems	careers page answered 522
+Eve Air Mobility	careers page has no job-board link in its HTML; Greenhouse guess 404
+Horizon Aircraft	careers page has no job-board link in its HTML
+Volocopter	careers page has no job-board link in its HTML
+X-Bow Systems	Greenhouse guess 404; careers page not fetched
+Digantara	Lever guess 404; careers page not fetched

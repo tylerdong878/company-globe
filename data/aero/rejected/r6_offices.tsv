@@ -1,0 +1,42 @@
+name	reason
+Ukrainian Defense Industry	Not crawled: wartime Ukrainian defense plants are not pinned (sensitive-facility rule); same for Pivdenmash, KB Pivdenne, Motor Sich, Skyeton, Fire Point
+Munitions India	Its sites are ordnance and ammunition factories (Khadki, Aruvankadu, Cossipore ...), several in cantonments; not pinned as sensitive facilities
+Aviation Industry Corporation of China	Global Presence page names countries only, no sites
+China State Shipbuilding Corporation	robots.txt gave no usable answer; not fetched (also CASIC, CETC, China South Industries, Norinco, GIDS, SAMI, Havelsan, GRSE)
+Diehl Defence	diehl.com redirects to new.diehl.com, whose robots.txt disallows us
+Roketsan	robots.txt gave no usable answer; not fetched
+SNT Dynamics	robots.txt disallows us (also ARCA Savunma, PAL Indonesia, Plasan)
+ASC Pty Ltd	Homepage 403 (also EDGE Group); IAI and Rafael answered HTTP 247; Intuitive Machines redirect loop; Divergent robots no answer
+Viasat	Locations page is script-rendered (no sites in HTML); iCIMS board has no public API
+Exail	About and contact pages are script-rendered; "some 30 sites" not readable
+Eutelsat	Worldwide offices page is script-rendered
+Kawasaki Heavy Industries Aerospace Systems Company	Global Network page filters by script; no Aerospace works read
+Mitsubishi Heavy Industries Aircraft, Defense & Space	Komaki South Plant left out (Nagoya Airfield, shared with an air base); Kobe, Nagasaki, Sagamihara works not tied to the segment in the text read
+Elbit Systems	Subsidiaries in UK, Germany, Sweden, Switzerland etc. named without cities (Ulm only inferable from a phone code); only Porto Alegre added
+Leidos	Board labels Annapolis Junction, Odenton, Fort Meade (base-adjacent) and Shiloh (Scott AFB) left out; cap of 15 sites
+Destinus	Payerne (14 postings, airfield) and Valkenburg (3, former naval air base) left out as test/airfield sites
+Impulse Space	Mojave (7 postings) left out as a test site
+Rocket Factory Augsburg	Board office "RFA Portugal" (Porto) has no postings; Shetland launch site not pinned
+HawkEye 360	Board offices Aurora CO and Richardson TX have no postings; not added
+Varda Space Industries	Board offices Huntsville and Honolulu: 0 and 1 postings; not added
+Electra.aero	Springfield OH and Wichita KS: one single-city posting each; not added
+Allen Control Systems	Pflugerville label (3 postings) gives the street address 15700 Long Vista Dr, Austin TX 78728, inside our Austin; not added
+Epirus	Board office list (Huntsville, McLean, Norman, San Antonio, Tampa ...) without postings; not added
+Capella Space	Board office list is a long generic list; postings only in Louisville and San Francisco (held)
+Defense Unicorns	Postings mostly remote; board offices include military bases; nothing added
+JetZero	Wichita engineering office announced on homepage ("to open"); not added until open
+Dawn Aerospace	Oklahoma facility is at a spaceport (former air base); not added
+Stoke Space	Moses Lake is its test site; not added
+Astra	Cape Canaveral is a launch site on a Space Force station; not added
+Arianespace	Kourou launch base is a government facility; site says HQ is Les Mureaux (HQ conflict, not moved)
+SSC Space	Esrange is a range; subsidiaries named by country only
+Deutsche Aircraft	Velbert address on the support page has no stated role; not added
+Spacety	Spacety Luxembourg S.A. appears only as a trade-register line; not added
+Skyrora	"Glasgow HQ" is the Cumbernauld head office (Glasgow G68 postcode); nothing new
+Senior plc	Crumlin (UK; ambiguous between Wales and Northern Ireland), Lymington Precision Engineers and country-only businesses left out
+Zastava Arms	Novi Pazar is a service shop and the Belgrade line has no role; not added
+Milkor	Branches in UAE and Saudi Arabia named without cities
+Mazagon Dock Shipbuilders	Moscow office sits in the Embassy of India; not added
+ELT Group	Islamabad office in the Diplomatic Enclave left out
+Continental Aerospace Technologies	German facility St. Egidien: its English Wikipedia page has no coordinates; not added this round
+Hellenic Aerospace Industry	Plant at Schimatari; nothing new. Note: our existing Tanagra pin is next to Tanagra Air Base

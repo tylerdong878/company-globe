@@ -1,0 +1,14 @@
+name	reason
+Cohort plc	wave 45 (2026-12-26): ELAC SONAR's https://www.elac-sonar.de/career/alle-stellen lists 16 roles plus an 'Initiativbewerbung' entry, all at Kiel (already an office); a group count still needs Chess Dynamics and EM Solutions, which refuse us, so no line
+Wisk Aero	wave 45 (2026-12-26): wisk.aero/careers still links https://wisk.wd108.myworkdayjobs.com/Wisk_Careers; the cxs API answered HTTP 200 with total 0 and no facets (also 0 for search 'engineer'), the same as on 2026-12-09 and 2026-12-21; no new line written, a human should decide whether 0 is real
+Electro Optic Systems	wave 45 (2026-12-26): https://eos-aus.com/work-with-us/ (HTTP 200) titled 'Current Vacancies' but its HTML has no role list or board link; no count
+General Dynamics	wave 45 (2026-12-26): https://www.gd.com/careers/search/ (HTTP 200) is a Next.js page whose search runs in scripts and which shows a notice of 'technical difficulties impacting the ability to apply to select GD job openings'; no count
+Digantara	wave 45 (2026-12-26): https://www.digantara.co.in/careers (HTTP 200) is a Next.js page with no role list or board link in its HTML; no count
+Paramount Group	wave 45 (2026-12-26): https://www.paramountgroup.com/careers/ describes graduate opportunities and links a Smartsheet 'Apply now' form only; no role list
+Milkor	wave 45 (2026-12-26): https://milkor.com/careers/ (HTTP 200) lists positions under 'CENTURION / PRETORIA – MILKOR' (e.g. Business Development Manager) with an application-form PDF; not counted because wrap-up came before parsing; a later wave can count it
+Pindad	wave 45 (2026-12-26): https://www.pindad.com/career-info shows only 'JOB VACANCY 2020' and 'Job Vacancy 2019' notices at the top of its list; no current role list seen; no count
+Jamco	wave 45: page fetched just before wrap-up, not parsed
+ASMAR	wave 45: page fetched just before wrap-up, not parsed
+TUSAŞ Engine Industries	wave 45: Turkish /tr/kariyer page fetched just before wrap-up, not parsed
+Avibras	wave 45: page fetched just before wrap-up, not parsed
+SKY Perfect JSAT	wave 45: recruit page fetched just before wrap-up, not parsed

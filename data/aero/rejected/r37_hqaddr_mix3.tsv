@@ -1,0 +1,21 @@
+name	reason
+Brex	own site footer gives 2261 Market Street STE 85844, San Francisco (a mail-receiving suite, not an office) and a Salt Lake City office; no HQ office street address in San Francisco
+Flutterwave	own US privacy notice gives 2261 Market Street, Suite 85079, San Francisco (a mail-receiving suite, not an office)
+Kraken	own site JSON-LD gives 1603 Capitol Ave Suite 517B, Cheyenne (registered address in another city); no San Francisco address
+Algolia	own terms give 3790 El Camino Real, Unit #518, Palo Alto (a mailbox unit in another city); no San Francisco office address
+Vercel	own terms/JSON-LD give 440 N Barranca Ave #4133, Covina (a mailbox unit in another city); no San Francisco address
+MoonPay	own contact page gives 8 The Green, Suite B, Dover, DE (registered agent address); no Miami address
+Blockchain.com	own site gives the registered office Minshull House, 67 Wellington Road North, Stockport (not London)
+Rapyd	own contact page gives Parsonage Road, Takeley CM22 6PU (not London); no London street address found
+Visa	own global privacy notice gives 900 Metro Center Blvd., Foster City (another city than our San Francisco HQ); contact page gives only P.O. Box 8999 San Francisco
+Bilt Rewards	only state regulators' addresses on the licenses page; no HQ address
+Tensordyne	privacy policy lists other companies' addresses (vendors); no own HQ street address
+Veepee	own site gives Paris addresses (4 Place de Budapest; 60 rue la Boétie), not Saint-Denis
+Vatn Systems	own contact page gives Bristol, RI (500 Wood St) and Tiverton, RI (2139 Main Rd), not Portsmouth
+Uforce	own privacy/terms give the registered address 5 New Street Square, London EC4A 3TW, which looks like a law firm's office used as registered office; not used as the HQ
+AWS Center for Quantum Computing	only Amazon's Seattle address on served pages; no Pasadena address
+The Exploration Company	own imprint JSON-LD gives a Torino address; no Gauting street address found
+Unigroup Guoxin Microelectronics	own site gives a Beijing address (光华路乙10号院), not Tangshan
+Bosch Semiconductors	provider page gives the parent Robert Bosch GmbH address in Gerlingen (a division is not pinned at its parent's address)
+Evektor-Aerotechnik	own contact page gives Okružní 234, 293 06 Bradlec (not Kunovice)
+Whatnot	own legal page gives 2261 Market Street, STE 10754, San Francisco (a mail-receiving suite in another city); no Los Angeles address

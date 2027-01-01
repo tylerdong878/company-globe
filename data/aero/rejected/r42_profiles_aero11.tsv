@@ -1,0 +1,34 @@
+name	reason
+Chemring	employees: own site says 'employing approximately 2,500 people worldwide' (read 2026-12-25); our 2822 may be a more precise annual-report average, so not changed (human check).
+Beyond Gravity	employees: own About page 'Around 1,600 employees' vs RUAG International release 'workforce increased from 1,813 to 1,926' at end 2025; our 1900 left as is.
+Tekever	founders: own About page says 'Founded 25 years ago by Computer Scientists and Researchers in Artificial Intelligence...' but names nobody.
+Schiebel	founders: own Company page only says 'Founded in 1951 in Vienna'; no founder named.
+Creotech Instruments	founders: own About page says the predecessor was 'founded by alumni of the European Organization...' with no names.
+Allen Control Systems	founded: own Company page names founders (already in our data) but gives no year in the extract.
+Smack Technologies	founded: own site names Andrew Markoff and Clint Alanis (already in our data), no founding year.
+Wingtra	founded: own Company page lists two Founders (already in our data) but no year.
+Sidus Space	founded: own About page names Carol Craig as Founder & CEO (already in data); no year found.
+Unusual Machines	founded/founders: release boilerplate names brands (Fat Shark, Rotor Riot) but no year or founder.
+Karman Space & Defense	founded/founders: four release boilerplates and the Company page give neither.
+GomSpace	founders: own story page says 'The original founders of GomSpace meet as students at Aalborg University' without names; '260+ employees' is a floor.
+ReOrbit	employees: own About page '150+ Employees' is a floor; not used.
+Unseenlabs	employees: own About page '170+ employees' is a floor. Products: solutions pages name no products.
+Nammo	employees: own site 'more than' a figure (floor).
+Machina Labs	products: own pages name only RoboCraftsman (one product; task needs 2+).
+Hypersonica	products: own home page names only HS-1 (one test vehicle).
+Mercury Systems	products: sitemap product pages are board part numbers, not flagship product lines.
+Howmet Aerospace	products: product pages are fastener part families (generic), not flagship names.
+Woodward	products: product pages are generic (fuel pump, servovalve, air valves).
+MilDef Group	products: product pages are generic categories (laptops, displays, routers).
+Senior plc	products: product pages are generic categories (Aerospace Ducting, Bellows & Seals).
+Sonaca	products: own product-lines page is generic (machining, forming, composite).
+Data Patterns	products: own product page is mostly generic categories (COTS Boards, Radar, EW).
+DCX Systems	products: own product page headings are generic (Tactical Radar Systems, Counter-Drone Solutions).
+Paras Defence and Space Technologies	products: own product pages are generic categories.
+Secondo Mona	products: own product page is generic (Fuel Systems, Landing Gear Equipment).
+Latécoère	products: own pages generic (Harnais EWIS, Meubles avionique, Bancs de test).
+Melrose Industries	www.melroseplc.net answered HTTP 403 on the home page (04:26:48Z); nothing used.
+TransDigm Group	www.transdigm.com answered HTTP 403 (04:26:55Z); nothing used.
+Iridium	www.iridium.com answered HTTP 403 (04:26:55Z); nothing used.
+Plasan	www.plasan.com robots.txt bars us; nothing fetched.
+HEICO	www.heico.com answered HTTP 202 with a non-content page twice; treated as a refusal; nothing used.

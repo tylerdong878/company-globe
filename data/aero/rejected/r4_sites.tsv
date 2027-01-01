@@ -1,0 +1,31 @@
+name	reason
+Leonardo DRS: Frederick MD, Fort Walton Beach FL, Austin TX, Eagan MN, Bedford NS, High Ridge MO	Listed on leonardodrs.com/locations but left out under the 15-site cap (smaller or support sites).
+Leonardo DRS: Huntsville AL address	7200 Redstone Gateway sits beside Redstone Arsenal; pinned at Huntsville city centre only, address kept.
+Latécoère: Hamburg, Montréal, Toronto, Bristol, Seattle, Redmond, Los Angeles	Named on latecoere.aero implantation pages but left out under the 15-site cap.
+Latécoère: Toulouse Périole, Montredon, Mach One	Same city as the Toulouse HQ we hold.
+Latécoère: Hermosillo Parque Damoza	Second Hermosillo site; one Hermosillo pin added.
+Latécoère: Asia Service Hub, Comtek Advanced Structures	Pages name no city.
+Saab: East Syracuse (85 Collamer Crossings)	Second East Syracuse address; one pin added (5717 Enterprise Pkwy).
+Saab: Karlskrona, Kallinge, Ronneby, Trollhättan	Not named as current Saab sites in the pages read (Trollhättan is historic; Karlskrona shipyard sits by the naval base).
+Saab: Australia	saab.com/markets/australia/contact returned 404.
+Saab: Grayling MI munitions facility	Only a news story in the sitemap; not on the US contact page.
+Chemring: Sætre NO address	Pinned at Sætre (Asker) city level from English Wikipedia; the street has no number.
+Chemring: Salem NH	The Census geocoder matched a different street (1 Northwestern Dr); pinned at the Salem city centre instead.
+Oshkosh Defense: Killeen TX, Warren MI	Only 2008 and 2010 press releases; current status unknown.
+Hexcel: Salaise-sur-Sanne	Next to Roussillon, which we hold; near-duplicate pin.
+Hexcel: Les Avenières	Wikipedia says Hexcel 'is creating' an R&D site (2018-era text); current status unknown.
+Cohort plc: MASS, MCL, EID, Chess	Pages name counties or countries (Cambridgeshire, Lincolnshire, Surrey, Portugal), not cities.
+Magellan Aerospace: Glendale, Haverhill, Middletown, New York, Haley, Provence, Polska, UK Ltd, Euravia	Location pages give no state, town or address in their text; not pinned to avoid guessing.
+Hindustan Aeronautics Limited: AFS Ojhar, Kanpur Airport	Air force stations; HAL's Nashik and Kanpur divisions are pinned at the city centres only.
+Austal: Margate (Tasmania)	Wikipedia mentions a 2007 purchase only; current status unknown.
+ITP Aero: Stavanger	Aero Norway acquisition was 'expected to close in the first half of 2026'; not confirmed.
+Daher: Toulouse region	Wikipedia names a region, not a city.
+Cirrus Aircraft	Wikipedia lists states (Arizona, Florida, Michigan, Texas) but no cities beyond the ones we hold.
+Viasat	Locations page is script-built (only Carlsbad in the HTML); Wikipedia has no site list.
+Howmet Aerospace	Locations page loads countries by script; WordPress API holds only 4 wheel/contact pages; Wikipedia gives countries only.
+TransDigm Group	Global-locations page is a script map; the operating-units page names units but no cities.
+KNDS	knds.com contact page names countries only; Wikipedia KNDS, KNDS Deutschland and KNDS France pages gave no site sentences; knds.de and knds.fr have no sitemap.
+Leidos, Teledyne Technologies, L3Harris Technologies, Diehl Defence, Senior plc, HEICO, Bombardier, AeroVironment, Triumph Group, ST Engineering	No site list in the Wikipedia pages and sitemaps read this round.
+HawkEye 360, Momentus, DroneShield, Telesat	Job boards (Greenhouse/Lever) show only cities we already hold.
+Ukrainian Defense Industry, Pivdenmash	Left out on purpose (wartime plants).
+Elbit Systems, Israel Aerospace Industries, Rafael, Plasan, Israel Shipyards	Israeli defense plants left out per task.

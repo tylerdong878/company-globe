@@ -1,0 +1,27 @@
+name	reason
+Sentrycs	Pending scope per TASK.md (now Ondas' Sentrycs; Ondas site denies us): skipped, not re-checked 2026-12-20
+Atomos Space	atomosspace.com robots.txt denies us (2026-12-20)
+Quindar	quindar.space robots.txt denies us (2026-12-20)
+Venturi Space	venturispace.com robots.txt gave no usable answer / denies us (2026-12-20); domain itself not confirmed
+Mangata Networks	mangatanetworks.com serves a Wix 'ConnectYourDomain Error' 404 (2026-12-20); no live own site, activity not confirmed
+Skylock	skylocksys.com (Skylock, counter-drone, Israel): only a 51-200 range in JSON-LD; no stated headcount or USD 50m+ total (2026-12-20)
+Kayhan Space	kayhan.space home and /about state no headcount or funding total (2026-12-20)
+Aldoria	aldoria.com renders no headcount, founding or funding text to a plain fetch (2026-12-20)
+Air Space Intelligence	airspace-intelligence.com answers 429 Vercel Security Checkpoint (2026-12-20); not reached
+Supernal	supernal.aero home returns no text, /about 404 (2026-12-20); activity status not confirmed
+Nordic Unmanned	nordicunmanned.com/about: founded 2014, drone services; no headcount and no listing stated on the pages read (2026-12-20)
+Theseus	ycombinator.com/companies/theseus (2026-12-20): YC S24, Team Size 7, San Francisco; under 50 staff, no USD 50m+ total
+STM (Turkey)	stm.com.tr/en/about-stm (2026-12-20): founded 1991, Ankara (Çankaya); "highly qualified workforce" and "more than ten facilities" but no stated headcount
+Donaustahl	donaustahl.com/deep-dive/unternehmen/ (2026-12-20): founded 2019 by Stefan Thumann, refocused on drones and munitions 2023/24; no headcount or funding figure
+Germandrones	germandrones.com and /de (2026-12-20): no headcount, founding or funding text in the pages
+Xwing	xwing.com (2026-12-20): page title "Joby | Xwing"; now part of Joby Aviation, which is held
+Percepto	percepto.com home and /about (2026-12-20): no headcount or funding total stated
+Skydweller Aero	skydweller.aero/about (2026-12-20): HQ Oklahoma City, R&D in Spain and Mississippi; no headcount or funding total stated
+Dronamics	dronamics.com home has no figures; /about 404 (2026-12-20)
+Zone 5 Technologies	zone5tech.com (2026-12-20): HQ 827 Buckley Rd, San Luis Obispo, CA; no headcount or funding stated
+Seasats	seasats.com home (2026-12-20): no headcount or funding stated; /about 404
+Whisper Aero	whisper.aero home (2026-12-20): no headcount or funding stated
+Dufour Aerospace	dufour.aero and /about (2026-12-20): young start-up, no headcount or funding total stated
+Skyways	skyways.com home (2026-12-20): no headcount or funding stated
+Hylio	hyl.io home (2026-12-20): no headcount or funding stated; /about 404
+Excalibur Army	subsidiary of CSG (held, per known_aero.tsv); list under CSG

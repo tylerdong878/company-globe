@@ -1,0 +1,105 @@
+name	reason
+Teledyne Technologies	products: teledyne.com sitemap.xml answered a short reply that the wrapper counted as a refusal (probably a small XML file; see NOTES); not contacted again this wave
+Sonaca	products: own sitemap about, news and press pages (read 2026-12-26) give entities and contracts only, no named products
+Senior plc	products: own At a glance and Operating Businesses pages (read 2026-12-26) give division and business names only (Aerospace, Flexonics)
+Firestorm Labs	products/founders: homepage answered HTTP 200 with a near-empty script shell (29 characters); treated as a refusal
+Reliable Robotics	founders/products: sitemap.xml gave a short reply counted as a refusal by the wrapper (see NOTES); not contacted again
+Vannevar Labs	products: homepage answered HTTP 200 with a near-empty script shell (53 characters); treated as a refusal
+Hadrian	products: own About, mission and Series C pages (read 2026-12-26) describe factories and services only; homepage JSON-LD founder Chris Power matches our record
+Firehawk	products: own sitemap pages (read 2026-12-26) name no products; news boilerplate 'Firehawk, founded in 2019' matches our year
+Raphe mPhibr	founders/products: sitemap.xml short reply counted as a refusal by the wrapper (see NOTES); not contacted again
+Kinéis	products: www.kineis.com/en/ redirected to naju3124.odns.fr, whose robots.txt gave no answer; sitemap pages are use-case pages (IoT to locate, alert, monitor); JSON-LD foundingDate 2018-07-31 matches our year
+Lumir	founders/products: sitemap.xml short reply counted as a refusal by the wrapper (see NOTES)
+Huneed Technologies	founders/products: sitemap.xml short reply counted as a refusal by the wrapper (see NOTES)
+Victek	founders/products: homepage HTTP 200 with 5 characters of text; treated as a refusal
+Firstec	founders/products: own About pages (read 2026-12-26) are Korean only with no founder or named product in the extract
+Asia Pacific Satellite	founders/products: own sitemap URLs are opaque Korean board pages; Contec's group page (contec.kr/en/about/group/) says AP Satellite was 'established in June 2000' with main products 'satellite phones and baseband modems' (generic; year conflicts with our 2011, see NOTES)
+Unimech Aerospace	founders/products: own Company Overview and Leadership pages (read 2026-12-26) give no founder label and no product names
+Spacebel	founders/products: a child sitemap gave a short XML-like reply counted as a refusal by the wrapper (see NOTES)
+Agon	founded/products: www.agon.com /wp-sitemap.xml answered HTTP 403; nothing more sent
+Amca	products: own homepage and mission page (read 2026-12-26) describe 'a new engineering system', no named products
+Star Catcher Industries	products: own homepage names only the Star Catcher Network (a power-beaming service network); not written as a product, left for a human
+Kela Technologies	products: own sitemap pages (6 URLs, read 2026-12-26) name no products; About page 'founded in 2024' matches our year
+Hubble Network	products: own homepage, developer page and news posts (read 2026-12-26) name only the Hubble Network service itself and its developer kit
+Zeno Power	products: own homepage and news (read 2026-12-26) describe americium-241 and strontium-90 radioisotope Stirling generators without product names
+Karman Space & Defense	founded/founders/products: own Company page and news (read 2026-12-26) give no founding year, founder or product names
+Beyond Gravity	founded/founders/products: own product pages (read 2026-12-26) carry category titles only (Electronic Solutions, Mechanical Solutions for Satellites, Thermal Control Solutions)
+AeroEdge	founders/products: a child sitemap short reply counted as a refusal by the wrapper (see NOTES)
+Scout AI	founded: sitemap.xml short reply counted as a refusal by the wrapper (see NOTES)
+Smack Technologies	founded: own About and journal pages (read 2026-12-26) give no founding year; About lists Andy Markoff, Clint Alanis and Dan Gould as founders, matching our record
+XTEND	founded/founders: a child sitemap short reply counted as a refusal by the wrapper (see NOTES)
+Stark	founded/founders: own mission and news pages (read 2026-12-26) give neither; a web-search summary named Dr. André Schneider as 'Co-Founder and Board Member', but no fetched Stark page held that text, so nothing was written
+BlackSky	founded/founders: own Company page (read 2026-12-26) says only 'BlackSky was founded to dramatically accelerate Earth observation', no year or names
+Aalyria	founded/founders: sitemap.xml short reply counted as a refusal by the wrapper (see NOTES)
+Maris-Tech	founded: own press-release boilerplate (read 2026-12-26) says 'founded by veterans of the Israel technology sector', no year
+NewSpace Research and Technologies	founded: own sitemap (1,665 URLs) has no about or press paths matched; no year found
+Rivet Industries	founded: a child sitemap short reply counted as a refusal by the wrapper (see NOTES)
+Allen Control Systems	founded: own Company page and seed and Series B posts (read 2026-12-26) name the founders (matching our record) but no founding year
+Hydrosat	founded: sitemap.xml empty reply counted as a refusal by the wrapper (see NOTES)
+Unusual Machines	founded/founders: sitemap-index.xml short reply counted as a refusal by the wrapper (see NOTES)
+Quickstep	founded/founders/products: wp-sitemap.xml short reply counted as a refusal by the wrapper (see NOTES)
+Digantara	founders: own mission and solutions pages (read 2026-12-26) give no founder names
+Data Patterns	products: own product pages (read 2026-12-26) list categories (COTS Boards, Radar and Radar Subsystems, Electronic Warfare); NIUSAT is a past satellite project
+Paras Defence and Space Technologies	products/founders: own homepage links (read 2026-12-26) gave no product or founder pages
+PDW	founded: own company-mission timeline lists 'PDW founded' but its year tabs (2015-2026) are not tied to the entries in the HTML; not written
+Latécoère	products: own sitemap news and leadership pages (read 2026-12-26) name fuselage sections and programmes only
+Figeac Aéro	products: own sitemap pages (read 2026-12-26) name no products; JSON-LD founder Jean-Claude Maillard and foundingDate 1989 match our record
+Aequs	products: own pages (read 2026-12-26) give no product names; founder Aravind Melligeri and 2006 already held
+Secondo Mona	products: own product pages (read 2026-12-26) are categories (Fuel systems, Landing gear equipment, Engine equipment)
+OMA (Officine Meccaniche Aeronautiche)	products: own pages (read 2026-12-26) give product types (Pressure Relief and Regulating Valves), no names
+Ananth Technologies	products: own product pages (read 2026-12-26) carry only the generic title 'Aerospace & Defence'; About timeline founder Dr. Subba Rao Pavuluri (1992) already held
+Mecaer Aviation Group	founders/products: own About page (read 2026-12-26) 'Founded in 1995, through a buy-out by private investors' (matches our year), no persons or products
+SASMOS HET Technologies	founders/products: own Who we are page (read 2026-12-26) 'incorporated in 2007 by experts' (matches), no names
+SKY Perfect JSAT	founders/products: own business pages read are Japanese only (メディア事業, 宇宙事業), no Latin-script product names
+MilDef Group	products: only OneCIS is named on own solutions pages (a niche software line); hardware pages are categories. History page founders Tomas Odelid and Marianne Trolle (1997) already held
+Kencoa Aerospace	founders/products: own sitemap.xml listed no URLs
+Air Industries Group	founders/products: own About and press pages (read 2026-12-26) give no founder or product names
+ArkEdge Space	products: own news (read 2026-12-26) 'Founded: in July 2018' matches our year; no named products
+Unseenlabs	products: own Company page (read 2026-12-26) 'Founded in 2015 by the Galic brothers' (founders held); no named products; '170+ employees' is a floor
+Hindustan Shipyard	products: own sitemap.xml listed one URL
+Contec	products: own solution pages (read 2026-12-26) are services (Ground Station Turn-key Solution, Ground Station Hosting, EO/SAR image processing)
+CPI Aerostructures	products: own history page (read 2026-12-26) 'CPI was founded in 1980 by Arthur August' (held); builds structures for other firms' aircraft
+Summa Defence	products/founders: own product page 'ZEUS FPV drones' is one line of a multi-company group (vessels, tractors, dredgers), so not written; own news says 'Summa Defence was founded in 2025' vs our 2024 from fi Wikipedia (see NOTES)
+Spacety	products: own news boilerplate (read 2026-12-26) 'It was founded in 2016' matches; services only
+Aernnova	products/founders: own product pages (read 2026-12-26) are component types (Wings, Fuselage sections, Empennages, Moving Surfaces)
+ASMAR	founders/products: own sitemap (151 URLs, Spanish paths) matched no product or about paths
+Scanway	founded: own pages read give no founding year (co-founder record written separately)
+Garden Reach Shipbuilders & Engineers	founders: homepage gave no same-host links in the extract
+Goa Shipyard	founders: own Introduction page (read 2026-12-26) 'established in 1957' (matches), no founders
+Unibap Space Solutions	founders: own About page '2013 – company founded' (matches), no names
+KP Labs	founders: own About page 'Founded in 2016' (matches), no names
+Griffon Aerospace	founders: own pages (read 2026-12-26) label no founder
+Creotech Instruments	founders: own Company page (read 2026-12-26) says the predecessor was 'founded by alumni of the European Organization for Nuclear Research', no names; 2012 matches
+Epic Aircraft	founders: own JSON-LD foundingDate 2004 matches; no founder
+Evektor-Aerotechnik	founders: own sitemap.xml listed no URLs
+Nara Space Technology	founders: homepage (11 links, read 2026-12-26) gave no about or founder text
+Hypersonica	products: own homepage names only 'HS-1: our first hypersonic test vehicle' (a demonstrator, not a product)
+DCX Systems	products: own homepage lists radar categories plus SEEFAR, a railway obstacle-detection system (a niche line, not the main products)
+Axelspace	founders: own sitemap about/news pages (up to 10, read 2026-12-26) had no co-founder sentence naming the firm
+Radionor Communications	founders: own sitemap pages (4 selected, read 2026-12-26) had no founder sentence
+Tekever	founders: own About page and news (read 2026-12-26) give a story timeline, no founder names
+Electro Optic Systems	founders: own sitemap about/news pages (10 read, 2026-12-26) had no co-founder sentence naming EOS
+AAC Clyde Space	founders: own sitemap about/news pages (10 read, 2026-12-26) had no co-founder sentence
+UVision Air	founders: own sitemap pages (8 read, 2026-12-26) had no founder sentence
+INVISIO	founders: invisio.com sitemap.xml and sitemap_index.xml listed no URLs
+GomSpace	founders: own release boilerplate (read 2026-12-26) 'Founded in 2007, GomSpace is a global provider of small satellite solutions' (matches our year), no names
+Exail	founders: own sitemap about/news pages (8 read, 2026-12-26) had no co-founder sentence naming Exail
+Redwire	founders: own sitemap pages (8 read, 2026-12-26) had no founder sentence naming Redwire
+Meteksan Savunma	founders: own sitemap pages (6 read, 2026-12-26) had no founder sentence
+Kongsberg Satellite Services	founders: own sitemap pages (6 read, 2026-12-26) had no founder sentence (KSAT was set up by institutions)
+Sierra Nevada Corporation	founders: own release boilerplate (read 2026-12-26) 'Founded in 1963, SNC is owned by Executive Chairwoman Eren Ozmen and CEO Fatih Ozmen' - owners, not founders; 1963 matches
+Schiebel	founders: own Company page 'Founded in 1951 in Vienna' (matches), no founder name
+Mercury Systems	founders: c4 press/about crawl (read 2026-12-26) found no founder sentence before the wrap-up order stopped it
+SRC Inc.	founders: c4 crawl found no founder sentence before the wrap-up order
+Vantor	founders: c4 crawl found no founder sentence before the wrap-up order
+Ducommun	founders: c4 crawl found no founder sentence before the wrap-up order
+Exosens	founders: c4 crawl found no founder sentence before the wrap-up order
+Bittium	founders: c4 crawl found no founder sentence before the wrap-up order
+Chemring	founders: c4 crawl found no founder sentence before the wrap-up order
+Patria	founders: c4 crawl found no founder sentence before the wrap-up order
+Magellan Aerospace	founders: c4 crawl found no founder sentence before the wrap-up order
+Globalstar	founders: c4 crawl found no founder sentence naming Globalstar
+Jamco	founders: c4 crawl found no founder sentence before the wrap-up order
+Avibras	founders: own sitemap (70 URLs) had no about or news paths selected
+Israel Shipyards	founders: own sitemap pages (2 selected) had no founder sentence
+FFG Flensburger Fahrzeugbau	founders: own sitemap listed no URLs

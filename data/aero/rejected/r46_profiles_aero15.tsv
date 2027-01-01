@@ -1,0 +1,31 @@
+name	reason
+Renk	employees: ir.renk.com answered HTTP 403 (2026-12-26); renk.com domain treated as refusing for the rest of the wave; no dated headcount
+TKMS	employees: homepage counter renders '0 + employees worldwide' (animated floor, unusable); ir.tkmsgroup.com answered HTTP 200 with an empty body (2026-12-26), treated as a refusal for tkmsgroup.com
+China Electronics Technology Group Corporation	products: en.cetc.com.cn gave no robots.txt answer (stay away); www.cetc.com.cn homepage is Chinese only, no English product names
+China State Shipbuilding Corporation	products: en.cssc.net.cn and www.cssc.net.cn gave no robots.txt answer (2026-12-26): not contacted further
+XTEND	founded/founders: own homepage and Mission/About page (read 2026-12-26) give neither
+Stark	founded/founders: own /en and /en/mission pages (read 2026-12-26) give neither
+Digantara	founders: own homepage and /mission page (read 2026-12-26) give no founder names
+Wingtra	founded: own Company page (read 2026-12-26) names founders (already in data) but no founding year; en Wikipedia 'Wingtra' is an aircraft (WingtraOne) page with no company founding year
+Maris-Tech	founded: own About, Our Team and Join us pages (read 2026-12-26) give no founding year; en Wikipedia 404
+Rivet Industries	founded: own homepage and Company page (read 2026-12-26) give no founding year
+Allen Control Systems	founded: own Company page (read 2026-12-26) names founders (already in data), no founding year; en Wikipedia 404
+Foundry Robotics	founded: homepage answered HTTP 200 with an empty body (2026-12-26), treated as a refusal
+NewSpace Research and Technologies	founded: own homepage (read 2026-12-26) names co-founders (already in data) but no founding year
+Nara Space Technology	founders: own homepage (read 2026-12-26) gave no founder text
+KP Labs	founders: own About page (read 2026-12-26) says 'Founded in 2016' (matches ours), no founder names; pl Wikipedia 404
+Radionor Communications	founders: own pages (read 2026-12-26) say founded in Norway in 2000 (matches ours), no founder names
+ThinKom Solutions	founders: own About page timeline (read 2026-12-26) 'Company founded 2000' (matches ours), no founder names; en Wikipedia 404
+Axelspace	founders: own homepage (read 2026-12-26) says 'Members from the same team founded Axelspace in 2008' (year matches ours), no names
+Electro Optic Systems	founders: own homepage, board and executive pages (read 2026-12-26) give no founder names
+Schiebel	founders: own Company page (read 2026-12-26) 'Founded in 1951 in Vienna' (matches ours), no founder name
+GomSpace	founders: own pages and en Wikipedia infobox (read 2026-12-26) give no founder; Wikipedia founded 1 January 2007 matches ours
+Aviointeriors	founders: own site gave no answer (status 0, 2026-12-26); it Wikipedia 404
+Sierra Nevada Corporation	founders: en Wikipedia infobox (read 2026-12-26) gives Founded 1963 and key people, no founder field
+WB Group	founders: en Wikipedia infobox (read 2026-12-26) lists Piotr Wojciechowski only as key person, not founder; pl 'Grupa WB' 404
+Ducommun	founders: en Wikipedia infobox (read 2026-12-26) has no founder field
+Chemring	founders: en Wikipedia infobox (read 2026-12-26) has no founder field. employees: own homepage says 'approximately 2,500 people' (undated) while the Wikipedia infobox gives 2,716 (2026, citing results); not written, left for a human (ours 2822)
+Magellan Aerospace	founders: en Wikipedia infobox (read 2026-12-26) has no founder field. employees: infobox '3 723 employees (2025)' not traced to Magellan's own report before the wrap-up order (ours 3973)
+Avibras	founders: pt Wikipedia infobox (read 2026-12-26) lists João Verdi de Carvalho Leite under Pessoas-chave, not as founder
+Mercury Systems	founders: en Wikipedia 'Mercury_Systems' 404 (2026-12-26)
+Spacebel	founders: fr Wikipedia 404 (2026-12-26)

@@ -1,0 +1,15 @@
+name	reason
+Alta Ares	founders: homepage links a founders' memo PDF, which names no founders; no team page found (2026-12-20)
+Creotech Instruments	founders: company page says only "founded by alumni of CERN", no names (2026-12-20)
+Barnes Aerospace	founded: own about page gives Barnes Group's 1857 founding (parent), not the division's
+Mishra Dhatu Nigam	products: product sitemap lists generic categories only (superalloy, titanium alloys, armour product)
+Spacebel	products: services-products pages are generic categories (flight segment, ground segment, data management)
+Companhia Brasileira de Cartuchos	products: product sitemap lists 300+ cartridge SKUs (calibre/load codes), no product-line names
+Uforce	founders: company page says "Founded by Ukrainian seasoned technologists" without names (2026-12-20)
+MD Helicopters	founders/founded: leadership page founder mentions belong to other firms (Lakewood & Company); no year for MD Helicopters itself
+Draganfly	founders: own pages' founder mentions belong to partners' executives (Bluvec, CaptureTec, Talon Aerolytics)
+HII	founders: history page names founders of its shipyards (Huntington, Ingalls), not of HII (2011 spin-off)
+Tekever	founders: about page says founded by "Computer Scientists and Researchers" without names; three own news pages name no founders (1 web search used, 2026-12-20)
+Zen Technologies	founded: JSON-LD foundingDate 1993 found but founded not requested for this firm
+Epic Aircraft	founders: JSON-LD gives foundingDate 2004 only, no founder
+Kinéis	founders: JSON-LD gives foundingDate 2018-07-31 only, no founder

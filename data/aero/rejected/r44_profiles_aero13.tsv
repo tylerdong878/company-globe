@@ -1,0 +1,59 @@
+name	reason
+RTX	employees: own About RTX boilerplate (rtx.com press releases, 2025-2026, read 2026-12-25) says 'more than 185,000' / 'more than 180,000' global employees: floors, not written; no founders (2020 merger).
+Elbit Systems	employees: own About page and release boilerplate (read 2026-12-25) 'employs over 21,000 people' - a floor (we have 21000); no founder named.
+KNDS	employees: own About page (read 2026-12-25) '11,000+ Employees worldwide' and releases 'over 11,000' - floors; 'established in 2015' (already held); no founders (Franco-German merger).
+Kongsberg Gruppen	own About page (read 2026-12-25): founded 1814 (held), 'more than 7,500 employees' (a floor); no founder named.
+Sierra Nevada Corporation	own Who we are page and release boilerplate (read 2026-12-25): 'Founded in 1963, SNC is owned by Executive Chairwoman Eren Ozmen and CEO Fatih Ozmen' - owners, not named as founders; nothing written.
+MBDA	employees: own homepage About us block (read 2026-12-25) says 'MBDA and its 18,000 employees' while the same page's careers block says 'over 22,000 people'; conflicting, not written (we have 22000). A careers URL then answered 403, so mbda-systems.com was marked refused.
+Naval Group	own history page and release boilerplate (read 2026-12-25): no founder or headcount sentence.
+Navantia	own Heritage page (read 2026-12-25): shipyards' founding centuries only, no founders or headcount.
+Leonardo	own profile and history pages (read 2026-12-25): 'Formerly known as Finmeccanica, and since 2017 Leonardo' - no founders or headcount extracted.
+Turkish Aerospace	own homepage (read 2026-12-25): no sitemap, no founder or headcount text.
+Honeywell Aerospace	own homepage JSON-LD (read 2026-12-25) foundingDate 1906 (held); no founder; boilerplate gives no headcount.
+ArianeGroup	own Who we are pages (read 2026-12-25): no founder or headcount sentence extracted.
+Mazagon Dock Shipbuilders	own homepage (read 2026-12-25): no founder or headcount text.
+Global Industrial & Defence Solutions	own homepage and About page (read 2026-12-25): no founder or headcount text.
+Kinéis	fr.wikipedia infobox (read 2026-12-25): Création 2018, Effectif 60 with no date, shareholders only; nothing new.
+BlackSky	en.wikipedia 'BlackSky_Technology' 404 (2026-12-25).
+XTEND	en.wikipedia 'XTEND_(company)' 404 (2026-12-25).
+Stark	en.wikipedia 'Stark_(company)' 404 (2026-12-25).
+INVISIO	en.wikipedia 'INVISIO' 404 (2026-12-25).
+Aalyria	en.wikipedia 'Aalyria_Technologies' 404 (2026-12-25).
+Quickstep	en.wikipedia 'Quickstep_Technologies' 404 (2026-12-25).
+Radionor Communications	en.wikipedia 'Radionor_Communications' 404 (2026-12-25).
+Electro Optic Systems	en.wikipedia 'Electro_Optic_Systems_Holdings' 404 (2026-12-25).
+Red Cat Holdings	en.wikipedia 'Red_Cat_(company)' 404 (2026-12-25).
+AutoFlight	en.wikipedia 'AutoFlight_(company)' 404 (2026-12-25).
+Unusual Machines	en.wikipedia 'Unusual_Machines,_Inc.' 404 (2026-12-25).
+Curtiss-Wright	products: www.curtisswrightds.com redirected to defense-solutions.curtisswright.com, which answered HTTP 403 (2026-12-25); curtisswright.com marked refused, nothing more sent.
+Howmet Aerospace	products: own Alcoa Wheels site (alcoawheels.com, read 2026-12-25) names only the Alcoa Wheels brand; fewer than two product names.
+Aequs	products: own homepage (read 2026-12-25) gives segment headings only (Aerospace, Consumer, Forging); no product names.
+Hadrian	products: own homepage (read 2026-12-25) gives service headings only (Precision Components, Manufacturing-as-a-Service, Factories-as-a-Service).
+Telesat	employees: own About Us page (read 2026-12-25) states no headcount.
+Havelsan	own About Us page (read 2026-12-25): 'established in 1982' (held); no founder or headcount.
+IMBEL	firearms: held for a human decision
+Zastava Arms	firearms: held for a human decision
+Colt CZ Group	firearms: held for a human decision
+Indumil	firearms: held for a human decision
+Romarm	firearms: held for a human decision
+Chemring	employees: own homepage (read 2026-12-25) says 'employing approximately 2,500 people worldwide' (undated); we have 2822 - not changed, see NOTES.
+Nammo	employees: own homepage (read 2026-12-25) 'more than 5,000 employees' - a floor (we have 4100); not written.
+General Atomics	own About page (read 2026-12-25): 'founded in 1955 as a Division of General Dynamics and acquired by the Blue family in 1986'; no founder; 'over 14,000 employees' is a floor.
+Avio	employees: own homepage (read 2026-12-25) 'more than 1,500 employees' - a floor; not written.
+Exail	employees: own About page (read 2026-12-25) 'more than 2,200 people' - a floor.
+Exosens	employees: own homepage (read 2026-12-25) 'over 2,000 employees' - a floor.
+Embraer	employees: own corporate About page (read 2026-12-25) 'over 23,000 employees' - a floor (held 23000); founded 1969 already held.
+SRC Inc.	founded: release boilerplate (read 2026-12-25) says 'Since 1957, SRC's commitment to the customer ... has remained a core value' - implies 1957 but is not a founding statement; we have 1960. See NOTES.
+Skydio	own Company page (read 2026-12-25): '2014 Founded', co-founders Adam Bry and Abe Bachrach (not a target; not checked against our record).
+Saab	employees: own homepage (read 2026-12-25) 'Number of employees worldwide 30,000+' - a floor; not written (we have 26100); founded 1937 held.
+Rheinmetall	employees: own German homepage key-figure counters are script-animated (digits unreadable in the HTML, read 2026-12-25); nothing written.
+Fincantieri	employees: own 2025 results release boilerplate (read 2026-12-25) 'over 24,000 employees' - a floor.
+Redwire	employees: own About page (read 2026-12-25) says 'approximately 1,300 employees' while an April 2026 release boilerplate says 'approximately 1,400'; conflicting, left at 1300.
+QinetiQ	employees: own homepage (read 2026-12-25) 'More than 7,500 employees' - a floor.
+Rocket Lab	own site robots.txt bars us (2026-12-25); nothing fetched.
+Hexcel	own site robots.txt bars us (2026-12-25); nothing fetched.
+Leonardo DRS	www.leonardodrs.com answered HTTP 403 (2026-12-25); marked refused.
+ASC Pty Ltd	www.asc.com.au answered HTTP 403 (2026-12-25); marked refused.
+CAE	cae.com answered HTTP 403 on a results release (2026-12-25); marked refused.
+Rafael Advanced Defense Systems	www.rafael.co.il home answered an unusual status (247) on 2026-12-25; treated as a refusal, nothing more sent.
+B-SAT	founded/employees: own Corporation Profile (read 2026-12-25) gives Established April 13, 1993 and Employees 88 (as of 2026/7/1) - both already held.

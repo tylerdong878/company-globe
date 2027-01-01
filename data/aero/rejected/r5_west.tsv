@@ -1,0 +1,59 @@
+name	reason
+Umbra	umbra.space is script-rendered (r2); no new evidence this round (AIA lists "Umbra Lab, Inc." as a member, which is not a notability fact)
+Slingshot Aerospace	slingshot.space bars our crawler in robots.txt; not retried (AIA member)
+Lunar Outpost	lunaroutpost.com bars our crawler in robots.txt; not retried
+Kymeta	No dated headcount or post-2023 round: kymetacorp.com about and contact pages read (HQ 12277 134th Court NE, Redmond WA; Woodinville office); Wikipedia 275 (2022) is uncited
+Honeybee Robotics	honeybeerobotics.com now redirects to blueorigin.com, so it is folded into Blue Origin (Wikipedia: Blue Origin subsidiary, 284 staff in 2023; Longmont CO, Altadena CA, Greenbelt MD)
+Rocketdyne	en Wikipedia says the space business will be spun off as Rocketdyne in H2 2026 after AE Industrial Partners buys it from L3Harris (HQ Jupiter FL); closing not confirmed and rocketdyne.com is script-rendered (39 characters of text)
+Elveo	elveo.com bars our crawler; not retried
+Ligado Networks	Satellite operator (HQ 10802 Parkridge Blvd, Reston VA; operations HQ 1601 Telesat Court, Ottawa) owned by Centerbridge, Fortress and JPMorgan per Wikipedia; no headcount, funding total or listing found
+Comtech Telecommunications	HQ Chandler AZ (comtech.com about page); no en Wikipedia page found and listing and segment split not read from a fetched page; recheck
+ExoAnalytic Solutions	exoanalytic.com redirects to anduril.com/space: part of Anduril Industries
+Hydrosat	Only a $20M investment-and-grants round (2023, hydrosat.com news list); no total of USD 50m+ or headcount found
+GeoOptics	No headcount, funding or listing on geooptics.com (home, about, contact read)
+Ad Astra Rocket Company	No headcount, funding or listing on adastrarocket.com
+Merlin	Still unconfirmed: search results say the Inflection Point IV merger closed 2026-03-16 and MRLN trades on Nasdaq from 2026-03-17, but globenewswire.com and govconwire.com returned 403 and investors.merlinlabs.com 403; only a $105M round (2022, SiliconANGLE). HQ 100 Causeway Street Boston; test sites Kerikeri NZ, Smithfield RI, Bedford MA (merlinlabs.com/company)
+Bollinger Shipyards	Still no staff figure (Wikipedia infobox has none; bollingershipyards.com about page 404); likely qualifies
+Long Wall	No new evidence: lwall.com links Lever board 'longwall' and describes the Cyclops interceptor; no post-2023 round or dated headcount found
+Amazon Prime Air	Wikipedia lists only service areas (Lockeford CA, College Station TX), no HQ; not reached
+Elroy Air	HQ 415 East Grand Ave #201, South San Francisco (JSON-LD); no funding total or headcount found
+Natilus	natilus.co robots.txt gave no answer; stayed away
+CX2	No funding total or headcount on cx2.com (home, company, contact)
+Specter	Not identified: no website found and no SiliconANGLE result
+Perennial Autonomy	Not identified: no website found and no relevant SiliconANGLE result
+Warhound	Not identified: no SiliconANGLE result
+Skyfall	Not identified: no en Wikipedia page or website found
+Echodyne	echodyne.com still says "Shield to acquire Echodyne" ($5.3bn): purchase not closed; fold into Shield AI when it closes
+Leaf Space	Rounds stated on leaf.space (EUR 8M Series A 2020, EUR 35M Series B 2023) total under USD 50m; no headcount stated
+Sitael	sitael.com answered 202 with a bot challenge; not worked around
+Pangea Aerospace	pangeaaerospace.com bars our crawler in robots.txt
+Look Up Space	lookup.space has no staff or funding figures in its text; no news source found
+Ukrspecsystems	HQ Kyiv (Wikipedia); no headcount or funding on Wikipedia or ukrspecsystems.com
+Arsenal (Bulgaria)	arsenal-bg.com answered 403; no en Wikipedia page under Arsenal (company); not reached
+DOK-ING	Now Rheinmetall Unmanned Vehicles d.o.o. (en Wikipedia; 230 staff in 2024): part of Rheinmetall
+Akaer	akaer.com.br home and company pages have no figures; no en Wikipedia page
+NorthStar Earth & Space	HQ 384 Rue Saint-Jacques #300, Montreal; offices Luxembourg and 1751 Pinnacle Drive (US); no funding total or headcount on its site
+Wyvern	No figures on wyvern.space (home, about, contact)
+EarthDaily Analytics	HQ 33-1055 Canada Pl, Vancouver; US office 7365 Kirkwood Court; no funding total or headcount on earthdaily.com
+Volatus Aerospace	Listing not stated on the pages read (home, about, contact); recheck via its investor page
+ImageSat International	No listing or headcount on imagesatintl.com (home, company, contact)
+Plan-S	plan-s.com robots.txt gave no answer; stayed away
+Fergani Space	ferganispace.com/tr/ has no figures; not reached further
+COTECMAR	State-owned (Colombian Ministry of Defense) shipyard in Cartagena; no headcount in en/es Wikipedia or cotecmar.com; its Bocagrande plant is inside the ARC Bolívar naval base
+Astronautics Corporation of America	Likely qualifies (avionics; HQ 135 W Forest Hill Ave, Oak Creek WI; subsidiary Kearfott at 19 Chapin Road, Pine Brook NJ) but Wikipedia's 1,800 staff is undated and uncited
+Crane Aerospace & Electronics	Segment of Crane Company (industrial conglomerate, NYSE: CR); unit HQ not established from a fetched source
+Aireon	Wholly owned subsidiary of Iridium Communications (Wikipedia): list under Iridium
+Deimos	Acquired by Indra Sistemas on 2024-11-01 and merged with Indra Espacio (en Wikipedia): part of Indra
+Maritime Launch Services	TSX-listed (MAXQ) spaceport developer in Halifax building a site near Canso; no launch yet (borderline)
+Türksat	Satellite operator whose Wikipedia industry is media (pay TV, cable); no headcount found
+Servotronics	AIA member; no en Wikipedia page; not reached
+Qarbon Aerospace	AIA member; no en Wikipedia page; not reached
+Marotta Controls	AIA member; not reached
+Albany Engineered Composites	AIA member; unit of Albany International; not reached
+Barnes Aerospace	AIA member; unit of Barnes Group; not reached
+PPG Aerospace	AIA member; unit of PPG; not reached
+Chromalloy	AIA member; engine parts and repair, largely MRO; not reached
+StandardAero	AIA member; MRO business (excluded)
+Vertex Aerospace	AIA member; aircraft maintenance and logistics services (excluded)
+Jeppesen ForeFlight	AIA member; aviation software and data, not flight hardware
+LMI Aerospace	AIA member described as a Sonaca Group company: covered by the Sonaca record

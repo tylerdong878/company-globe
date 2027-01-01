@@ -1,0 +1,35 @@
+name	reason
+Uforce	founded: Companies House shows UFORCE GLOBAL LIMITED (16172901, London, SIC 64202 holding company) incorporated 2025-01-09, but uforce.com names no legal entity, so the match is unconfirmed and the business may predate the UK holding company; not used.
+Agon	founded: Companies House search for AGON lists only unrelated entities (AGON LIMITED NI607133 and others); agon.com home page names no legal entity; nothing usable.
+Garden Reach Shipbuilders & Engineers	employees: grse.in robots.txt disallows us (annual-reports and investors pages); not fetched.
+ideaForge	employees: ideaforgetech.com/investors and /investor-relations list no annual-report PDF links in static HTML.
+DCX Systems	employees: dcxindia.com/investors/ lists no annual-report PDF links in static HTML; /annual-reports/ is 404.
+Hindustan Shipyard	employees: hslvizag.in home and annual-reports pages list no annual-report PDF links in static HTML.
+Korea Aerospace Industries	employees: Wikipedia infobox rows [en.wikipedia 5,222 (March, 2024); ko.wikipedia 5,098명 (2023.12)]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+Zastava Arms	employees: Wikipedia infobox rows [en.wikipedia 2,507 (2023)]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+CEA Technologies	employees: Wikipedia infobox rows [en.wikipedia 600 ( 2023 )]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+China South Industries Group	employees: Wikipedia infobox rows [en.wikipedia 172,030 (December 2013); zh.wikipedia 20萬人以上]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+EDGE Group	employees: Wikipedia infobox rows [en.wikipedia 12,000+]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+Havelsan	employees: Wikipedia infobox rows [en.wikipedia 1222 (for the year 2008)]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+Indumil	employees: Wikipedia infobox rows [en.wikipedia 602; es.wikipedia 1413]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+Israel Aerospace Industries	employees: Wikipedia infobox rows [en.wikipedia 15,000; he.wikipedia כ־14,767 (בסוף 2024 )]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+Milkor	employees: Wikipedia infobox rows [en.wikipedia 450+]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+Norinco	employees: Wikipedia infobox rows [en.wikipedia 216,339 (2023); zh.wikipedia 204,378 (2020年); zh.wikipedia 204,378 (2020年)]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+Plasan	employees: Wikipedia infobox rows [en.wikipedia 650; he.wikipedia 650]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+Rafael Advanced Defense Systems	employees: Wikipedia infobox rows [en.wikipedia 10,000; he.wikipedia כ-10,000 (2025)]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+Magellan Aerospace	employees: Wikipedia infobox rows [en.wikipedia 3 723 employees (2025)]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+Astroscale	employees: Wikipedia infobox rows [ja.wikipedia 単独：31人 連結：494人 株式会社アストロスケール：159人 Astroscale Ltd（英）：185人 Astr]: its only citation is the 2024年4月期有価証券報告書 on contents.xj-storage.jp, whose robots.txt disallows us (and FY Apr 2024 is old); not used.
+Vertical Aerospace	employees: en.wikipedia row 330 (2022) cites an old annual report; too old.
+ACSL	employees: ja.wikipedia row (連結 65名) cites the 2021年3月期有価証券報告書 (eir-parts.net), too old to use.
+Aerospace Industrial Development Corporation	employees: Wikipedia infobox rows [zh.wikipedia 5,498人]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+EHang	employees: Wikipedia infobox rows [en.wikipedia 233 (2020); zh.wikipedia 230 (2020年)]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+Gilat Satellite Networks	employees: Wikipedia infobox rows [en.wikipedia 1,159 (2025); he.wikipedia 1,100 (2023)]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+Innospace	employees: Wikipedia infobox rows [ko.wikipedia 250명]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+iQPS	employees: i-qps.net/ir/library/ static HTML has no 有価証券報告書 PDF link; ja.wikipedia row (非連結 69人, 2025年5月末) has no footnote.
+Nara Space Technology	employees: Wikipedia infobox rows [ko.wikipedia 70 (2024)]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+Synspective	employees: synspective.com IR pages return 403; en.wikipedia row 200 (2024) has no footnote.
+Tekever	employees: Wikipedia infobox rows [en.wikipedia 1,200]: no footnote on the row (checked with refpeek.py for rows with recent dates); not used.
+Ovzon	employees: ovzon.com robots.txt disallows us on the investor pages; not fetched.
+INVISIO	employees: invisio.com/investors/ static HTML has no annual-report PDF link (reports-and-presentations path is 404); English Wikipedia has no article.
+Scanway	employees: scanway.pl/relacje-inwestorskie/ static HTML has no annual-report PDF link.
+Figeac Aéro	employees: figeac-aero.com/finance/ and /en/finance/ are 404; fr.wikipedia via en link not found.

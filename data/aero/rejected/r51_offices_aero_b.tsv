@@ -1,0 +1,14 @@
+name	reason
+EDePro	rocket-motor maker: HQ city only under the sensitive-site rules; not contacted
+AEVEX	makes loitering munitions (own homepage 2026-12-27: Atlas Loitering Munition, Precision Strike UAS): treated as a munitions maker, HQ city only, as Stark in wave 50; for a human: its news pages name facilities in Murrieta CA and Tampa FL plus new Florida and Virginia sites
+AnySignal	Ashby board (api.ashbyhq.com/posting-api/job-board/anysignal, linked from own careers page, 2026-12-27): 35 postings, all Los Angeles, CA (our HQ); no new office
+Hoffmann Propeller	own Our Location page (2026-12-27): single 5,700 m2 facility at Küpferlingstraße 9, 83022 Rosenheim (our HQ city); no new office; no allowed German geocoder for a street pin
+Exosens	contact, Exosens companies and investor overview pages (2026-12-27) name HQ Mérignac and production countries, no other cities (as wave 50); no office added
+FFG Flensburger Fahrzeugbau	own Kontakt and Standort Flensburg pages (2026-12-27) list only Werftstraße 24, Flensburg (our HQ); subsidiaries (Tochtergesellschaften) not pinned as parent offices; PPP projects GÜZ and Kappel are Bundeswehr sites (never pinned)
+Quickstep	own homepage and contact footer (c) 2026, read 2026-12-27: single 16,000 sqm plant at 361 Milperra Road, Bankstown Aerodrome (our HQ); no new office
+York Space Systems	homepage is JS-rendered (Wix), no locations in served HTML (2026-12-27); no new office
+Merlin Labs	own careers page (2026-12-27) lists HQ 100 Causeway Street, Boston (already address-pinned) and test facilities Kerikeri NZ, Smithfield RI, Bedford MA (test sites never pinned); roles load by script, board not found in served HTML or app bundle; no new office
+AeroEdge	own Access Map page (aeroedge.co.jp/company/access/, read 2026-12-27): HQ factory Ashikaga (held) and a Tokyo Satellite Office inside WORK STYLING (Mitsui Fudosan shared/serviced office) at Nihonbashi Mitsui Tower 6F; serviced office left out; no new office
+ACSL	own company page (read 2026-12-27) gives only the Edogawa, Tokyo HQ (development and manufacturing base, held); no new office
+ArkEdge Space	own site footer (read 2026-12-27) gives only the Ariake, Tokyo HQ (held); no new office
+Axelspace	company page is script-rendered, no locations in served HTML (2026-12-27); no new office

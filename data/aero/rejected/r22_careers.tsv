@@ -1,0 +1,10 @@
+name	reason
+Lockheed Martin	careers page links only lockheedmartin.eightfold.ai (robots.txt disallows, prior rounds); lockheedmartinjobs.com/search-jobs now redirects to a lockheedmartin.com 404 page (2026-12-19)
+General Dynamics	gd.com/careers/job-search redirects to gd.com/careers/search/, a Next.js page with a client-side search index; no public count read before the deadline (2026-12-19)
+Textron	careers.textron.com links textron.taleo.net careersection; Taleo not read before the deadline (2026-12-19)
+Rheinmetall	job list on Lumesse TalentLink (emea3.recruitmentplatform.com); no public count API used (2026-12-19)
+Fincantieri	Lumesse TalentLink (emea3.recruitmentplatform.com) syndicated list; no public count API used (2026-12-19)
+Elbit Systems	elbitsystemscareer.com shows no job board in its HTML (2026-12-19)
+Naval Group	join-us page shows no job board in its HTML (2026-12-19)
+Turkish Aerospace	kariyer.tusas.com links kariyer.net only; no count read (2026-12-19)
+ST Engineering	SuccessFactors jobs2web site renders jobs by script; no count in HTML (2026-12-19)

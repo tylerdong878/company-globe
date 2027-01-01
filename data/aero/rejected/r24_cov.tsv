@@ -1,0 +1,4 @@
+name	reason
+Magdrive	Own sites www.magdrive.co.uk and www.magdrive.com: robots.txt denies our agents (checked 2026-12-19). Leave out per brief.
+Sentrycs	sentrycs.com home read 2026-12-19: no headcount, founding year or funding figure in the page text; /about-us and /company give 404. sentrycs.com/news/ (read 2026-12-19) calls it "Ondas' Sentrycs": now owned by Ondas Holdings (not in any known_*.tsv). Check Ondas as the listed parent instead (criterion 1).
+Ondas Holdings	Own site www.ondas.com: robots.txt denies our agents (checked 2026-12-19). Leave out per brief. (Parent of Sentrycs.)

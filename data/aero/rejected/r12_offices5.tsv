@@ -1,0 +1,22 @@
+name	reason
+TransDigm Group	www.transdigm.com answers 403; investors.transdigm.com gives no robots.txt answer (stayed away); Wikipedia had no site list (wave 11)
+HEICO	heico.com answers 202 with a 168-byte bot-challenge body; Wikipedia had no site list (wave 11)
+Triumph Group	triumphgroup.com robots.txt bars us
+Gilat Satellite Networks	gilat.com answers 307 to itself (cookie loop), no content
+Arianespace	homepage and /contact/ (HTML and raw) name no office cities; Wikipedia had no office list (wave 11)
+CEA Technologies	homepage, /contact-us and /opportunities-at-cea carry no addresses or city names in HTML; sitemap has no location pages
+Milkor	about page names branches only by country (UAE, Saudi Arabia, two South African regional offices), no cities; contact block gives only the Centurion HQ
+Skyroot Aerospace	/contact is a launch-booking form with no address text
+AutoFlight	/en/contact and /zh/contact carry no address text (form only)
+Manna	about/contact pages name delivery markets (Dublin suburbs, Finland, Tulsa, Dallas next) but no offices; delivery operations are not offices
+Uforce	Ashby board 'uforce' (54 postings) gives London plus country-only locations (United States, Portugal, Poland, Virginia as a state); company page names no offices
+Kepler Communications	Lever board 'kepler': 16 Toronto postings, 1 'United States' only
+Escribano Mechanical & Engineering	emescribano.com gave no robots.txt answer, so it was left alone; no website held in our data
+Intuitive Machines	investors.intuitivemachines.com answers 403; main site returned 302 with empty body in wave 9
+Eutelsat	English Wikipedia names only the Paris HQ; worldwide-offices page is script-rendered (wave 9)
+Aero Engine Corporation of China	English Wikipedia infobox names only two subsidiaries (Xi'an Aero-Engine Corporation, Shenyang Aeroengine Research Institute) with no locations stated
+China Aerospace Science and Technology Corporation	English Wikipedia lists its academies (CALT, CAST, SAST, AALPT, SAAT) without stating their cities
+Red Cat Holdings	redcat.red homepage names no locations; job boards empty (wave 11)
+Firestorm Labs	launchfirestorm.com is a 4.5 KB script shell; no Greenhouse, Lever or Ashby board under firestormlabs, firestorm or launchfirestorm
+Volocopter	volocopter.com/en/contact carries no city or address text
+Axiom Space	Greenhouse board 'axiom' belongs to a different company (Chicago/Belfast); wave 11 found no Axiom Space board

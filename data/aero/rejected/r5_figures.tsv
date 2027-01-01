@@ -1,0 +1,25 @@
+name	reason
+Capella Space	funding total $239m (SiliconANGLE 2023-01-10) is 'according to data from Crunchbase': second-hand Crunchbase data, not used; Capella is now owned by IonQ
+Skydio	'raised $340 million to date' (SiliconANGLE 2021-02-28) is per Crunchbase and five years old; employees still missing
+Machina Labs	'raised a total of $46 million' (SiliconANGLE 2023-10-05) is stale and Machina's target field is employees, not funding
+Iridium	Wikipedia 975 employees (2025) cites only the 10-K on sec.gov; not used
+Leonardo DRS	Wikipedia 7,300 employees cites leonardodrs.com, which returns 403 to us; not verified
+Spire Global	Wikipedia 424 employees cites LinkedIn (blocked); not used
+Heart Aerospace	Wikipedia 126 employees (2023) cites Sifted (barred); not used
+Planet	Wikipedia 1,090 employees dated January 2023; too old
+Vertical Aerospace	Wikipedia 330 employees dated 2022; too old
+Honda Aircraft Company	Wikipedia '1,200+ as of October 2014'; too old
+China Electronics Technology Group Corporation	Wikipedia 150,000 employees cites a 2016 archived company page; too old
+Hispasat	Wikipedia 176 employees cites a 2012 company page; too old
+True Anomaly	SiliconANGLE 2026-04-28 gives only a plan to reach more than 1,000 employees, not a current count
+Portal Space Systems	own site says 'scaling from 40 to 100 people this year' (a hiring plan); not a stated headcount
+Vatn Systems	own site timeline '~15 full-time engineers' describes an early stage, not today's headcount
+Singularity	SiliconANGLE 2026-07-14 states roughly 65 employees (employees not a target field) and an $80m raise, but no total; founded not stated on an allowed source
+Viasat	GLEIF ViaSat, Inc. creationDate 1996-10-25 looks like a Delaware reincorporation, not the founding; not used
+Air Industries Group	GLEIF shows a Delaware entity (2006) and a Nevada entity (2013); neither is clearly the founding; not used
+Uforce	Companies House has Uforce Global Limited (2025-01-09, holding company), Uforce Trading Limited (2025-05-27) and Uforce UK Limited (2026-10-20) at one London address; nothing links them to uforce.com, so not used
+Alta Ares	recherche-entreprises (SIRENE) lists 'ALTA ARES' in Paris created 2026-10-15 and an investment vehicle 'ROUNDTABLE - ALTA ARES' (2024-01-04); the operating company's date is unclear, not used
+Agon	no Companies House match for Agon Technologies; GLEIF none
+Subaru Aerospace Company	Subaru's 第95期 有価証券報告書 PDF gives no text to pdftotext (image or unmapped fonts); segment headcount not read
+ShinMaywa Aircraft Division	ShinMaywa's 有価証券報告書 PDF (102_4_FR.pdf) gives no text to pdftotext; segment headcount not read
+Hadrian (security software)	SiliconANGLE 2026-10-06 'Hadrian raises $40M' is a different company (offensive-security AI); ignored for our Hadrian

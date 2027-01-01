@@ -1,0 +1,27 @@
+name	reason
+Rheinmetall	employees: own German homepage key figures 'Beschäftigte** ≈ 38.000' (Stand 31.12.2025, read 2026-12-26) matches our 38000; no change
+Textron	employees: own Company page 'approximately 34,000 employees' (read 2026-12-26) matches our 34000; no change
+Senior plc	products: own Aerospace/Flexonics product pages (read 2026-12-26) list only category labels (Aerospace Ducting, Bellows & Seals, Couplings and Valves...), no named products
+Sonaca	products: own About page 'Key products' per plant are customer programmes (A350 S19.1, A320 HTP, EVE-100 Wing), not Sonaca products; aerostructures supplier
+Aernnova	products: own product pages are component types (wings, fuselage sections, empennages, moving surfaces) listed by customer programme (A350 XWB, C-390...), no named products
+Latécoère	products: own pages list aerostructure and interconnection categories (portes d'avion, fuselages, harnais EWIS, meubles avionique); no named products. 'Le Groupe Latecoere emploie plus de 6 000' is a floor
+Figeac Aéro	products: own site (French) shows production means and financial news only; no named products
+Dassault Aviation	employees: homepage answered, then about/finance pages returned an 80-character page (treated as refusal, no more requests)
+Bombardier	employees: homepage returned an 81-character page (treated as refusal)
+Héroux-Devtek	employees: homepage returned an 80-character page (treated as refusal)
+TKMS	employees: /en/investor-relations and /en/ answered 404 (2026-12-26); no IR page found
+SKY Perfect JSAT	products: /en/ redirects to ?lang=en but serves Japanese headings only (read 2026-12-26); not used
+Indra	employees: own homepage '2025 employees 62,000+' (read 2026-12-26) is a floor, our 62396 kept; products: homepage names business areas (Defence, Space, Air Traffic, Mobility) and the IndraMind and Minsait business brands only; /en/defence-and-space and /en/air-traffic-and-mobility returned near-empty pages
+Teledyne Technologies	products: own homepage text (read 2026-12-26) names no products or brands (script-rendered); flir.com barred
+Norinco	products: not attempted (also makes firearms; held category, left for a human)
+Vector	products: own home and Company pages (read 2026-12-26) name no products; founding story 'founded in 2024' already held
+NewSpace Research and Technologies	founded: own homepage (read 2026-12-26) names co-founders Sameer Joshi and Julius Amrit, no founding year
+Rivet Industries	founded: own home, Company and product pages (read 2026-12-26) give no founding year
+Unibap Space Solutions	founders: own About page (read 2026-12-26) '2013 – company founded', no founder names
+Summa Defence	founders/products: own homepage and linked pages (read 2026-12-26) give no founder names or named products
+Aviointeriors	founders: own About page (read 2026-12-26) gives no founder; it.wikipedia 'Aviointeriors' 404; '250 employees' matches our record
+Mercury Systems	founders: en.wikipedia 'Mercury_Systems' 404 (2026-12-26)
+Senior plc	founders: en.wikipedia 'Senior_plc' infobox (read 2026-12-26) has Founded 1933 and no founder
+Sonaca	founders: en.wikipedia 'Sonaca' is an insect genus (same-name trap); not used
+Aernnova	founders: en.wikipedia 'Aernnova' redirects to Siemens Gamesa (wrong firm); not used
+Renk	employees: own company overview page (read 2026-12-26) gives no headcount; no investor page linked from renk.com/en/

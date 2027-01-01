@@ -1,0 +1,18 @@
+name	reason
+Alp Havacilik	listed in prior rejected rows as Alp Aviation: www.alpaviation.com robots.txt gave no answer in an earlier wave; stayed away (2026-12-31)
+Avcorp Industries	www.avcorp.com (2026-12-31) answers 302 to latecoere.aero/en/implantation/delta-canada: now part of Latécoère (held); listed under its acquirer
+Lürssen / NVL	www.nvl.de/en (2026-12-31) answers 301 to rheinmetall.com/en/company/subsidiaries/nvl: NVL is a Rheinmetall subsidiary (Rheinmetall held); Lürssen's largest line is yachts (earlier row)
+Tesat-Spacecom	www.tesat.de (2026-12-31) still serves only a "Website Maintenance" page (206 chars): no own-site facts readable; not contacted again
+Starpath	starpath.space (2026-12-31) serves only "Coming soon" (35 chars, near-empty: domain added to refused_hosts.txt): no own-site facts
+Skyborne	www.skybornetech.com robots.txt denies our crawler (t.py ROBOTS_DENY, 2026-12-31): left out under the robots rule
+Krishna Defence	krishnadefence.com (2026-12-31) is a "Launching Soon" placeholder page: no stated HQ, listing or headcount on an own site read
+Morpheus Space	morpheus.space/company (2026-12-31): founded 2018 in Dresden; "We raised a $28M Series A in 2022": no USD 50m total or post-2023 round stated, no headcount
+Carbonix	carbonix.com.au/about/ (2026-12-31): "Founded and headquartered in Sydney"; no headcount, listing or funding total stated on pages read
+Butler National	butlernational.com about/investing (2026-12-31): quoted on OTCQX (an OTC market, not an exchange listing); Aerospace segment includes MRO and a casino segment is also large; no stated headcount or segment split read
+Sintavia	sintavia.com home and newsroom (2026-12-31): no headcount or equity funding total stated (newsroom lists a $10M subordinated debt investment, Feb 2025)
+Turbotech	turbotech-aero.com home and careers (2026-12-31): no headcount, listing or funding total stated
+MSM Group	www.msmgroup.eu (2026-12-31) is a Czech medical-device distributor of the same name (same-name trap); the Slovak munitions group's own site was not found in time
+ESCO Technologies	escotechnologies.com home (2026-12-31) shows three segments (Aerospace & Defense, Utility Solutions, RF Test & Measurement) with no split; investor.escotechnologies.com answered 403 (domain refused): no evidence A&D is its largest line
+Animal Dynamics	www.animal-dynamics.com robots.txt denies our crawler (t.py ROBOTS_DENY, 2026-12-31)
+Lauak	lauak.com (2026-12-31) is Mecanizados Lauak, a Spanish machining shop founded 1995 (same-name trap for the French Lauak aerostructures group, whose own site was not found in time)
+TechPrecision	techprecision.com home, contact, governance, directors and reports pages (2026-12-31): holding company founded Feb 2006, Corporate Headquarters 1 Bella Drive, Westminster MA, divisions Ranor and Stadco are "US Defense-centric"; but no page read states its stock listing or a headcount (only SEC filings would): no notability evidence

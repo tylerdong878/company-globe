@@ -1,0 +1,51 @@
+name	reason
+Beyond Gravity	founded/products: own about, our-story and news pages (read 2026-12-24) give no founding year and only generic product categories; de Wikipedia page fetched, no infobox year parsed. Own about page says 'Around 1,600 employees' (our value 1900); not changed, left for a human.
+Karman Space & Defense	founded/founders/products: own company, locations, leadership and news pages (read 2026-12-24) give only award years, no founding year, founders or product names
+Unusual Machines	founded/founders: own overview milestones (read 2026-12-24) start at the Feb 2024 NYSE American listing; no founding year or founder
+Quickstep	founded/founders/products: own home and about pages (read 2026-12-24) give none; 'over 150 employees' is a floor
+Aalyria	founded/founders: homepage (read 2026-12-24) gives neither; sitemap has 2 URLs
+AutoFlight	founded/founders: three own news releases (read 2026-12-24) carry no founding boilerplate
+BlackSky	founded/founders: own Company page (read 2026-12-24) says only 'BlackSky was founded to dramatically accelerate Earth observation'; en Wikipedia 'BlackSky' is a disambiguation page
+constellr	founded/founders/products: own Company page timeline (read 2026-12-24) starts at 2022 ISS demonstrator; Solutions page lists missions, not named products
+Draganfly	founders: own about and team pages (read 2026-12-24) name no Draganfly founder (founder mentions are other firms); en Wikipedia 'Draganfly' 404
+MD Helicopters	founded/founders: own History page (read 2026-12-24) milestones give '1955 Hughes Tool Company Aircraft Division Founded', not MD Helicopters' own year
+Red Cat Holdings	founded/founders: own about page (read 2026-12-24) gives neither
+Reliable Robotics	founders/products: homepage script-rendered, no sitemap (read 2026-12-24)
+Scanway	founded/founders: own about-us and company-profile pages (read 2026-12-24) give only the October 2023 NewConnect debut
+Sidus Space	founded: own about page and three releases (read 2026-12-24) give only 'ISO Certified since 2012'
+Volatus Aerospace	all fields: host answered HTTP 403 on an insights page (2026-12-24); no further requests
+Axelspace	founders: own homepage (read 2026-12-24) says 'Members from the same team founded Axelspace in 2008', no names
+INVISIO	founders: own about page (read 2026-12-24) names none
+Epic Aircraft	founders: own about page (read 2026-12-24) gives the 2004 Epic LT debut, no founder
+Mercury Systems	founders/products: en Wikipedia 'Mercury_Computer_Systems' 404 (2026-12-24); not retried on own product pages (earlier waves' dead end)
+Schiebel	founders: own company page and en Wikipedia 'Schiebel' (read 2026-12-24) give 'Founded in 1951 in Vienna' with no founder name
+Bittium	founders: en Wikipedia 'Bittium' is a mollusc genus article (2026-12-24); own sitemap pages gave no founder names
+Mecaer Aviation Group	founders: own about page (read 2026-12-24): 'Founded in 1995, through a buy-out by private investors', no names; products are generic categories
+SASMOS HET Technologies	founders: own Who we are page says 'incorporated in 2007 by experts', no names
+ReOrbit	founders: own about and news pages (read 2026-12-24) name no founder; '150+ employees' is a floor
+Unibap Space Solutions	founders: own about page timeline (read 2026-12-24) '2013 company founded', no names
+Creotech Instruments	founders: own company page (read 2026-12-24): predecessor 'founded by alumni of CERN', no names
+GomSpace	founders: own The Story page (read 2026-12-24): 'The original founders of GomSpace meet as students at Aalborg University', no names
+KP Labs	founders: own about page (read 2026-12-24) names none
+Kencoa Aerospace	founders/products: own company pages (read 2026-12-24) render counters without values; no names
+Wingtra	founded: own company page (read 2026-12-24) gives no year
+Unseenlabs	products: own solutions and technology pages (read 2026-12-24) give only generic headings; '170+ employees' is a floor
+MilDef Group	products: only one named product (OneCIS) on own solutions pages; hardware pages list categories
+Elixir Aircraft	products: own aircraft page names only one product (the Elixir)
+DCX Systems	products: own products page names only one product (SEEFAR) beside generic radar categories
+Data Patterns	products: own products page lists categories and test systems, not named products
+Paras Defence and Space Technologies	products: own product pages list generic item types; '400+ Employees' is a floor
+Aernnova	products: own product pages list customer aircraft programmes, not Aernnova products
+Senior plc	products: own product pages list generic categories
+Sonaca	products: own capability pages list generic categories
+Spacebel	products: own services pages list generic categories
+SSC Space	products: own pages list services (ground stations, launch services)
+Summa Defence	products: own pages name subsidiaries (Summa Drones, LightSpace Technologies), not products
+Contec	products: only SPACE STUDIO is a Contec-named product; other names are KOMPSAT/ICEYE imagery it distributes
+PDW	founded: own Mission timeline (read 2026-12-24) lists 'PDW founded' but the year could not be tied to the entry in the extract
+Hubble Network	products: own news pages give none
+Star Catcher Industries	products: own technology page names only the Star Catcher Network
+Hypersonica	products: own technology page gives generic headings
+ARCA Savunma	all fields: robots.txt bars us (2026-12-24)
+ADASpace	all fields: homepage gave no answer (status 0)
+Gallatin AI	products: own product page gives a generic heading only

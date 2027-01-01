@@ -1,0 +1,10 @@
+name	reason
+Eutelsat	Own site JSON-LD gives 32 boulevard Gallieni, 92130 Issy-les-Moulineaux, a different commune from our HQ city Paris; not moved, left for a human
+Exotrail	Own legal notice gives 3 Rue Galvani, 91300 Massy, a different city from our HQ city Palaiseau; not moved, left for a human
+Heckler & Koch	HQ address is its firearms plant (Heckler & Koch Strasse 1, Oberndorf); skipped under the never-pin rule for munitions plants
+Hellenic Aerospace Industry	HQ city Tanagra sits beside an air base; site gives only an Athens office (2-4 Mesogion Ave); skipped under the never-pin rule
+TUSAŞ Engine Industries	Contact page lists several addresses with no clear HQ label; military engine plant; left for a human
+Tata Advanced Systems	Contact page gives 28 Barakhamba Road, New Delhi, a different city from our HQ city Hyderabad; not moved
+The Exploration Company	Imprint lists Torino JSON-LD and several street lines without a clear Gauting HQ address; skipped
+Tekever	Homepage lists several offices (UK, US, FR, DE) with no clear Lisbon HQ street address; skipped
+ArianeGroup	Only address found is the web host's (OVH, Roubaix) in the legal notice; skipped

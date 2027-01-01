@@ -1,0 +1,46 @@
+name	reason
+Aeronautics Defense Systems	homepage https://aeronautics-sys.com answered HTTP 403; no careers line
+Aerofugia	homepage https://www.aerofugia.com has no careers link; no board found
+magniX	homepage https://www.magnix.aero answered HTTP 202 with no content (bot check?); not retried; Greenhouse/Ashby/Lever slugs magnix and magnixaero not found
+Vector	homepage https://www.tfvector.com has no careers link; /careers redirects to /company
+NewSpace Research and Technologies	homepage https://newspace.co.in links no careers page (only a news article); not pursued
+Smack Technologies	careers page renders by script (as wave 34 found); no board found
+Liebherr-Aerospace	careers link is Liebherr group-wide job vacancies (SuccessFactors, per-country pages); no aerospace-only public count found
+Figeac Aéro	careers page links Cornerstone (figeac-aero.csod.com) career sites and carrieres.candidatus.com; Cornerstone's job search needs a token from the page script, not used
+DJI	we.dji.com page shows '0 Locations 0 Positions' placeholders filled by script; no count
+Aselsan	https://www.aselsan.com/en/career returned an empty body (script app); no count
+Hindustan Aeronautics Limited	https://hal-india.co.in/careers returned 35 characters of text (script app); no count
+Contec	careers page describes the recruitment process but lists no openings; no count
+Cochin Shipyard	careers page carries government recruitment notifications, not an open-role list; no count
+Bharat Dynamics	recruitments page carries government recruitment notices, not an open-role list; no count
+Munitions India	career page lists recruitment notices over 6 pages, not open roles; no count
+B-SAT	recruit pages describe new-graduate and staff hiring with no role list; no count
+JOUAV	career page links campus and social recruitment lists that load by script; no count
+Ananth Technologies	careers page lists no openings in its text; no count
+Ukrainian Defense Industry	career page shows only vacancy filters and a CV form; the list loads by script; no count
+Korea Aerospace Industries	recruit page links koreaaero.recruiter.co.kr, whose notice list loads by script; no count
+Mitsubishi Electric Space Systems	careers page links only country career pages of Mitsubishi Electric; no space-unit board
+Kawasaki Heavy Industries Aerospace Systems Company	global careers page has no job board link; no count
+Chang Guang Satellite Technology	jl1.cn personnel page has 846 characters of text and no role list; no count
+Aviation Industry Corporation of China	not tried (Chinese state group; earlier waves skipped it)
+Norinco	not tried (earlier waves skipped it)
+China State Shipbuilding Corporation	not tried (earlier waves skipped it)
+China Aerospace Science and Industry Corporation	not tried (earlier waves skipped it)
+Pivdenmash	not tried (earlier waves skipped it)
+China South Industries Group	not tried (earlier waves skipped it)
+Hanwha Aerospace	careers page (talent.do) describes the ideal candidate; no role list or board link; no count
+Hanwha Systems	recruit page (recruit3.do) has no role list or board link; no count
+Mazagon Dock Shipbuilders	executive career page carries a recruitment advertisement PDF, not an open-role list; no count
+China Electronics Technology Group Corporation	wecruit.hotjob.cn campus page returned no text (script app); no count
+Commercial Aircraft Corporation of China	English careers page is a talent-strategy text page with no role list; no count
+China Aerospace Science and Technology Corporation	English careers page has no role list; no count
+Mitsubishi Heavy Industries Aircraft, Defense & Space	not fetched: the link is MHI's group-wide Japanese recruit site, which gives no unit count
+IHI Aerospace	not fetched: the link is IHI's group-wide recruit site
+NEC Space Technologies	not fetched: the link is NEC's group-wide recruit site
+Subaru Aerospace Company	not fetched: the link is Subaru's group-wide recruit site
+Roketsan	retried: kariyer.roketsan.com.tr/jobs shows 14 roles per page and its paging is by script (page, p, pageIndex, PageNumber and sayfa parameters all return the first page); no total
+Melrose Industries	GKN Aerospace's site www.gknaerospace.com answered HTTP 403; not retried
+Intuitive Machines	homepage and /careers end in an HTTP 302 with no page; no count
+Parrot	https://www.parrot.com/en/jobs has 392 characters of text (script app); no board link
+Meteksan Savunma	kariyer page has no role list or board link
+Hyundai Rotem	homepage returned 771 bytes (script app); no careers link

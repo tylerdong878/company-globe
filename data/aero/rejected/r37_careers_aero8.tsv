@@ -1,0 +1,20 @@
+name	reason
+Kratos Defense & Security Solutions	open-roles page embeds kratosdefense.submit4jobs.com, a 2.5 KB script shell with no postings (2026-12-22)
+MyDefence	open-roles pages link only a LinkedIn jobs page (barred); no count (2026-12-22)
+Parry Labs	open-positions page links only LinkedIn jobs; no count (2026-12-22)
+Advanced Navigation	careers page loads a Rippling job-board embed by script and links LinkedIn; no count (2026-12-22)
+De Havilland Aircraft of Canada	careers page links a Dayforce candidate portal (can63.dayforcehcm.com) whose robots.txt bars the page for our agent (2026-12-22)
+FACC	jobs.facc.com/Vacancies answered HTTP 403 (2026-12-22); not retried
+Volocopter	careers page shows a '0 open positions' widget and a HiBob board link loaded by script; count not trusted (2026-12-22)
+Aequs	careers page links a Darwinbox board (peoplecultureaequs.darwinbox.in) that is an 884-byte script shell; one posting on aequs.com/jobs/; no count (2026-12-22)
+Unimech Aerospace	careers page (Next.js) shows no postings in its HTML (2026-12-22)
+Mecaer Aviation Group	homepage has no careers link (2026-12-22)
+Kencoa Aerospace	homepage has no careers link (2026-12-22)
+Kale Aero	homepage has no careers link (2026-12-22)
+Unibap Space Solutions	homepage has no careers link (2026-12-22)
+IMBEL	homepage has no careers link (2026-12-22)
+Strata Manufacturing	no careers link on the homepage; /careers/ returned an empty body (2026-12-22)
+Heart Aerospace	careers page shows only 'No open roles in this department right now' per department, filled by script; no count (2026-12-22)
+Arianespace	talent.arianespace.com/jobs (Teamtailor, linked from the careers page) shows no job links in its HTML; not counted as 0 without a check (2026-12-22)
+Patria (office)	Hämeenlinna (14 postings) and Halli (4) are not in our offices; not added: no pin source read before the deadline (Hämeenlinna not in known_pins; Halli is the Patria site at Halli airfield, a human should decide)
+Castelion (office)	Rio Rancho NM (71 postings: energetics, explosives safety) and Midland TX (9: solid rocket motors, test) not added as offices: likely munitions/test sites under the sensitive-site rule

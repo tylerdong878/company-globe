@@ -1,0 +1,23 @@
+name	reason
+Albany Engineered Composites	Own page says 'more than 5,600 employees around the world': that is Albany International (parent) as a whole, not the division.
+Liebherr-Aerospace	liebherr.com gives 'more than 55,000 employees' for the whole Liebherr Group, not the aerospace division.
+ShinMaywa Aircraft Division	shinmaywa.co.jp gives 従業員数（連結）7,307名 for the whole ShinMaywa group, not the aircraft division.
+Tata Advanced Systems	Own site's 'over 900 engineers and technicians' is the Boeing-TASL joint venture, not TASL.
+Tekever	Own site: 'nearly 100 employees in France by the end of 2026' is a France-only target, not a total.
+Portal Space Systems	Own site: 'scaling from 40 to 100 people this year' is a growth plan, not a headcount.
+Boom Supersonic	Company page '50 People Built a Supersonic Jet' is a talk title, not a current headcount.
+True Anomaly	About page has a HEADCOUNT counter filled by JavaScript; no number in the HTML.
+Rocket Factory Augsburg	About page 'Team Members 0 +' counter is filled by JavaScript; no usable number.
+Precision Castparts Corp.	Own history page 'PCC employs 7,500 people' is a 1987-1998 milestone, not current.
+Sidus Space	JSON-LD numberOfEmployees is a range (51-200); ranges not used.
+Fortem Technologies	Home page 'Roughly 600 engineers from' refers to partners in a truncated passage; not a Fortem headcount.
+Bombardier	bombardier.com serves an Incapsula bot wall to us (AIF PDF and pages); search-result figure 18,900 (2025 AIF) not used second-hand.
+Héroux-Devtek	herouxdevtek.com serves an Incapsula bot wall to us; figures seen only in search results not used.
+TransDigm Group	transdigm.com overview page returns HTTP 403; search-result figure not used.
+Vertical Aerospace	UK subsidiary Vertical Aerospace Group Ltd (12590994) 2025 full accounts are a scanned PDF with no text layer and xhtml gives HTTP 500; needs OCR.
+Uforce	Companies House UFORCE GLOBAL LIMITED (16172901) has filed no accounts yet.
+Barnes Aerospace	Own page 'founded in 1857' is Barnes Group (parent), not the aerospace unit; founded not set.
+MD Helicopters	Own history starts with Hughes Tool Company Aircraft Division 'Founded 1955'; the MD Helicopters company dates from later, so founded left for a human.
+Havelsan	robots.txt fetch failed (havelsan.com): stayed away.
+Makine ve Kimya Endüstrisi	robots.txt fetch failed (mke.gov.tr): stayed away.
+ARCA Savunma	robots.txt denies us (arcadefense.com.tr).

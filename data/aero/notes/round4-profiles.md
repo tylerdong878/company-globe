@@ -1,0 +1,42 @@
+# Round 4 profiles agent: products and founders
+
+## Output
+- `review.jsonl`: 196 update records (178 with `products`, 37 with `founders`). `python ../check.py review.jsonl aero` reports 0 issues.
+- No new companies, so no `raw.jsonl` or `rejected.tsv`.
+- Founders were also added for 11 firms that the target list flagged only for products but whose records have no founders (or, for Fleet Space, only one of two): Havoc AI, Fleet Space Technologies, MilDef Group, Hypersonica, Xona Space Systems, Scout AI, Smack Technologies, Blue Water Autonomy, Hidden Level, Parry Labs, Star Catcher Industries.
+
+## Method and sources
+1. English Wikipedia `/wiki/` pages (the first Wikipedia URL in each target's sources; one request per 1.2 s or slower): infobox Founders/Products and the "founded by" sentences. Infobox Products fields are mostly generic ("Aircraft, missiles"), so they were not copied. Instead, product names were checked against the page text: each name in `products` occurs literally on the cited page (a script confirmed every Wikipedia-sourced name against the page text, ignoring the reference list). Reliability: good for names, weaker for "current": Wikipedia lists mix current and past products, and I left out names the page presents as history or cancelled.
+2. Firm sites (via t.py, robots.txt obeyed): home, about, team/leadership and product pages; JSON-LD `founder` fields (Mach, Saildrone, Dominion Dynamics, Reflex, Hidden Level). Product names come from product-page headings and product-menu link text. Reliability: good for founders and startup product names; medium where the names come from menu link text alone (Digantara, PDW, Onebrief, BRINC).
+3. No web searches, no YC or SiliconANGLE lookups (not needed for the firms reached).
+
+## Borderline calls for a human
+- RTX founders: the Wikipedia infobox names Vannevar Bush, Laurence K. Marshall and Charles G. Smith (American Appliance Company, later Raytheon, 1922) and Frederick Rentschler (United Technologies, 1934). Our `founded` is 2020 (the merger). Drop the record if founders should mean the 2020 entity.
+- Interstellar Technologies: Wikipedia says its predecessor company was established in 2003 by Takafumi Horie. Not set, because the source names him as founder of the predecessor, not of the 2013 company.
+- MTU Aero Engines and ITP Aero `products` are engine programmes they make modules for (PW1000G, GEnx, EJ200, TP400, Trent), not engines of their own design. Safran's LEAP comes from CFM International (GE-Safran). Boxer is listed for both Rheinmetall and KNDS (a joint product). Hisar/Siper are listed for Aselsan, as Wikipedia does.
+- Pivdenmash (Cyclone-4M, Zenit) and KB Pivdenne (Cyclone-4M, Mayak, Hrim-2): the names are on the pages, but whether these are active programmes is not clear from the pages.
+- Left out on purpose: Fincantieri's Constellation class (programme status unclear), Austal's Independence class (not found in that form), QinetiQ's Zephyr (the page covers it as history), and Mazagon Dock's Kolkata and Shivalik classes (completed classes).
+- Founders from leadership pages can miss co-founders who have left. I added "and others" where the page gives only one co-founder (Castelion, True Anomaly, EchoStar, Cohort, Neros, Hidden Level) and to LeoLabs (two "Founder" titles; the extract was capped). The EchoStar history page says three people founded the firm, but my extract cut off after "Charlie". Parry Labs: "co-founded Parry Labs with John Parke..." was cut off. The board list on the same page gives "John “JD” Parkes", so I wrote "John Parkes".
+- Corporate formations with no founders to name, left empty: Safran, L3Harris, HII (Wikipedia only says the name honours two shipyard founders), KNDS, ArianeGroup, Navantia, Hensoldt, PGZ, Munitions India, Ukrainian Defense Industry, Colt CZ, ULA, Redwire, Exail, Vantor, De Havilland Canada, Space42, COMAC, China Satellite Network Group, CAS Space and Aero Engine Corporation of China.
+- Some of our own Wikipedia sources look wrong: InSpace and Contec point to a page about Hannam University, and Asia Pacific Satellite's page has "Founder = Taejo of Joseon". For Aernnova there is no English Wikipedia link, and the guessed title led to another firm. For Hanwha Systems, the guessed page's website did not match, so it was not used. Their sources should be checked.
+
+## Blocked or skipped
+- robots.txt disallows us: grupapgz.pl, ovzon.com, arcadefense.com.tr, ramon.space, hexcel.com.
+- robots.txt unreachable, so I stayed away: gids.com.pk, divergent3d.com, cas-space.com, chinasatnet.com.cn, i-space.com.cn.
+- HTTP 403: synspective.com.
+- No website in our data: Cambridge Aerospace, H55, Heaviside Industries, Singularity, Kraken Technology, Space42 (Wikipedia only), Stark (the guessed Wikipedia page did not match).
+
+## Not reached: products still missing (109)
+China State Shipbuilding Corporation, Indra, Leidos, Howmet Aerospace, Munitions India, Polska Grupa Zbrojeniowa, Melrose Industries, Teledyne Technologies, BWX Technologies, Woodward, Curtiss-Wright, Aernnova, Latécoère, Senior plc, Hanwha Systems, FACC, GMV, Mercury Systems, Astronics, Karman Space & Defense, Chemring, Jamco, ICEYE, Divergent Technologies, Beyond Gravity, Cohort plc, AST SpaceMobile, Ducommun, SABCA, Loft Orbital, Hadrian, Electro Optic Systems, Mishra Dhatu Nigam, SSC Space, Terra Drone, MilDef Group, Paras Defence and Space Technologies, Vannevar Labs, NEC Space Technologies, Unseenlabs, Firestorm Labs, Machina Labs, BlackSky, John Cockerill Defense, Turion Space, Vatn Systems, Cambridge Aerospace, Cowboy Space Corporation, Gallatin AI, Hexcel, Hypersonica, Magellan Aerospace, Ovzon, Reliable Robotics, Spacety, KT SAT, Quickstep, Zeno Power, GomSpace, Reflex Aerospace, Agon, Eve Air Mobility, Firehawk, Geespace, Heaviside Industries, Hellenic Aerospace Industry, Hubble Network, Liebherr-Aerospace, Smack Technologies, Terran Orbital, B-SAT, Singularity, Aero Engine Corporation of China, Air Industries Group, ARCA Savunma, ArkEdge Space, Asia Pacific Satellite, Blue Water Autonomy, China Electronics Technology Group Corporation, China South Industries Group, Contec, CPI Aerostructures, Figeac Aéro, Firstec, H55, HEICO, Hindustan Shipyard, Héroux-Devtek, Indumil, Kawasaki Heavy Industries Aerospace Systems Company, Kepler Communications, Kinéis, Kraken Technology, LeoLabs, Loar Group, Lumir, Norinco, Ramon.Space, Raphe mPhibr, Saudi Arabian Military Industries, SKY Perfect JSAT, Space42, Star Catcher Industries, Stark, TransDigm Group, Triumph Group, Uforce, Victek, Wing
+
+Most of these are component and structures makers whose sources name segments rather than product lines (Howmet, TransDigm, Triumph, Senior, Ducommun, Magellan, FACC, Latécoère, Figeac, CPI Aero, Héroux-Devtek, Quickstep, Loar, Liebherr-Aerospace), state groups whose pages give only categories (CSSC, CETC, Norinco, China South, SAMI, Indumil), or startups whose sites show missions or capabilities but no product names (Loft Orbital, Turion, Vatn, Firestorm, Unseenlabs, Terran Orbital, Gallatin, Smack, Agon, Firehawk, Hubble, Uforce).
+
+## Not reached: founders still missing (53)
+Safran, Ukrainian Defense Industry, HII, L3Harris Technologies, Global Industrial & Defence Solutions, Munitions India, Polska Grupa Zbrojeniowa, KNDS, ArianeGroup, Navantia, Hensoldt, Aernnova, Colt CZ Group, Vantor, United Launch Alliance, Redwire, Exail, De Havilland Aircraft of Canada, Divergent Technologies, Onebrief, Terra Drone, Air, SkyDrive, Unseenlabs, Firestorm Labs, Machina Labs, Turion Space, Vatn Systems, Interstellar Technologies, Cambridge Aerospace, Orienspace, Ovzon, Reliable Robotics, GomSpace, CAS Space, InSpace, ACSL, Aero Engine Corporation of China, ARCA Savunma, Asia Pacific Satellite, Axelspace, Chang Guang Satellite Technology, China Satellite Network Group, Commercial Aircraft Corporation of China, Contec, Creotech Instruments, i-Space, Kinéis, Lumir, Nara Space Technology, Space42, Synspective, UVision Air
+
+## Review on staging (2026-12-08)
+- RTX's founders (Raytheon's 1922 and United Technologies' 1934 founders) and Parry Labs' founder (pieced together
+  from a cut-off sentence) were dropped. EchoStar's list now ends with "and others", since its history page names
+  three founders and only Charlie Ergen was captured.
+- The Korean Wikipedia sources of InSpace (인스페이스), Contec (컨텍 (기업)) and Asia Pacific Satellite (AP위성) were
+  re-read: each page is about the company, so they stay. The mismatch above came from guessed English pages.

@@ -1,0 +1,62 @@
+name	reason
+General Dynamics	careers page https://www.gd.com/careers/ (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+Teledyne Technologies	careers page https://www.teledyne.com/careers (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+EchoStar	careers page https://www.echostar.com/careers (HTTP 200) uses icims (no public count API used)
+Viasat	careers page https://careers.viasat.com/ (HTTP 200) uses icims (no public count API used)
+Nammo	careers page https://www.nammo.com/careers/ (HTTP 200) uses csod (no public count API used)
+Chemring	careers page https://www.chemring.com/careers (HTTP 200) uses paylocity (no public count API used)
+Mercury Systems	careers page https://www.mrcy.com/careers (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+MDA Space	careers page https://mda.space/careers (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+Kratos Defense & Security Solutions	careers page https://www.kratosdefense.com/careers (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+Redwire	careers page https://rdw.com/careers/ (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+AM General	careers page https://www.amgeneral.com/careers/ (HTTP 200) uses ultipro (no public count API used)
+De Havilland Aircraft of Canada	careers page https://dehavilland.com/careers/ (HTTP 200) uses dayforce (no public count API used)
+Magellan Aerospace	careers page https://magellan.aero/careers/ (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+Air Industries Group	careers page https://airindustriesgroup.com/careers/ (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+Draganfly	careers page https://draganfly.com/careers/ (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+Eve Air Mobility	careers page https://www.eveairmobility.com/careers (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+Bombardier	careers page https://jobs.bombardier.com/ (HTTP 200) uses successfactors (no public count API used)
+CPI Aerostructures	careers page https://www.cpiaero.com/careers (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+Merlin Labs	careers page https://merlinlabs.com/careers/ (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+Barnes Aerospace	careers page https://barnesaero.com/careers/ (HTTP 200) uses ultipro (no public count API used)
+Martin-Baker	careers page https://martin-baker.com/careers/ (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+Panasonic Avionics	careers page https://www.panasonic.aero/join-us (HTTP 200) uses icims (no public count API used)
+Continental Aerospace Technologies	careers page https://continental.aero/careers/ (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+MD Helicopters	careers page https://www.mdhelicopters.com/about/careers/ (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+Piper Aircraft	careers page https://www.piper.com/careers/ (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+Williams International	careers page https://www.williams-int.com/careers/ (HTTP 200) uses ultipro (no public count API used)
+Aviation Industry Corporation of China	homepage HTML has no careers link and /careers, /en/careers gave no careers page
+China State Shipbuilding Corporation	cn/gov host
+China Aerospace Science and Industry Corporation	homepage http://www.casic.com: robots.txt bars us or gave no answer (ROBOTS_DENY(0)); not read
+BAE Systems	homepage https://www.baesystems.com returned HTTP 403
+Safran	homepage https://www.safran-group.com returned HTTP 403
+Global Industrial & Defence Solutions	homepage https://gids.com.pk: robots.txt bars us or gave no answer (ROBOTS_DENY(0)); not read
+Hindustan Aeronautics Limited	careers page https://hal-india.co.in/careers (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+Polska Grupa Zbrojeniowa	homepage https://grupapgz.pl/en: robots.txt bars us or gave no answer (ROBOTS_DENY(200)); not read
+Melrose Industries	homepage https://www.melroseplc.net returned HTTP 403
+Aselsan	careers page https://www.aselsan.com/en/career (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+Bharat Electronics	homepage HTML has no careers link and /careers, /en/careers gave no careers page
+Diehl Defence	homepage https://www.diehl.com/defence/en/: robots.txt bars us or gave no answer (ROBOTS_DENY_REDIRECT(new.diehl.com)); not read
+Hyundai Rotem	homepage HTML has no careers link and /careers, /en/careers gave no careers page
+Pivdenmash	homepage https://yuzhmash.com/en/: robots.txt bars us or gave no answer (ROBOTS_DENY(200)); not read
+Roketsan	homepage https://www.roketsan.com.tr: robots.txt bars us or gave no answer (ROBOTS_DENY(0)); not read
+ASC Pty Ltd	homepage https://www.asc.com.au returned HTTP 403
+GMV	homepage HTML has no careers link and /careers, /en/careers gave no careers page
+Leonardo DRS	homepage https://www.leonardodrs.com returned HTTP 403
+Hellenic Aerospace Industry	homepage HTML has no careers link and /careers, /en/careers gave no careers page
+Garden Reach Shipbuilders & Engineers	homepage https://www.grse.in: robots.txt bars us or gave no answer (ROBOTS_DENY(0)); not read
+Victek	homepage HTML has no careers link and /careers, /en/careers gave no careers page
+Korean Air Aerospace Division	homepage https://aerospace.koreanair.com: robots.txt bars us or gave no answer (ROBOTS_DENY(200)); not read
+Escribano Mechanical & Engineering	no website
+Loar Group	homepage HTML has no careers link and /careers, /en/careers gave no careers page
+Zastava Arms	homepage HTML has no careers link and /careers, /en/careers gave no careers page
+ARCA Savunma	homepage https://www.arcadefense.com.tr: robots.txt bars us or gave no answer (ROBOTS_DENY(200)); not read
+China South Industries Group	cn/gov host
+EDGE Group	homepage https://edgegroup.ae returned HTTP 403
+Havelsan	homepage https://www.havelsan.com/en: robots.txt bars us or gave no answer (ROBOTS_DENY(0)); not read
+Hindustan Shipyard	careers page https://hslvizag.in/careers (HTTP 200) links no job board in its served HTML (list probably loaded by script)
+Indumil	cn/gov host
+Israel Aerospace Industries	homepage HTML has no careers link and /careers, /en/careers gave no careers page
+Norinco	cn/gov host
+PAL Indonesia	homepage https://pal.co.id: robots.txt bars us or gave no answer (ROBOTS_DENY(200)); not read
+Plasan	homepage https://www.plasan.com: robots.txt bars us or gave no answer (ROBOTS_DENY(200)); not read

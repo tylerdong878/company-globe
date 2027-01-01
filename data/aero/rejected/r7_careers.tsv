@@ -1,0 +1,46 @@
+name	reason
+Cohort plc	Ashby board 'cohort' belongs to another company (postings in Naperville and Hyderabad)
+RTX	Personio 'rtx' is a Munich company, not RTX (RTX counted from its Workday gateway instead)
+ST Engineering	Personio 'stengg' is a Munich company, not ST Engineering
+MDA Space	Recruitee 'mda' is MDA Performance & Consulting (French training firm), not MDA Space
+Israel Shipyards	Greenhouse 'israel' is CGS Nexus Israel (0 postings)
+Archer Aviation	Greenhouse 'archer' is Archer Veterinary Clinic; Archer's careers page is JS-only
+Quantum Systems	Ashby 'quantum' is a London marketing firm; no board on Quantum Systems' careers page
+Astra	Ashby 'astra' is a fintech; Astra counted from the Rippling board its own careers page reads
+Space Forge	Greenhouse 'space' is 'Space Programs' (another firm); Workable widget account 456510 answered 429 (throttled), not retried
+Latitude	Greenhouse 'latitude' is Latitude AI (automotive); Latitude's careers page is on Notion
+Aero Vodochody	Lever 'aero' is Aero (US air-travel startup); vyrabimeletadla.jobs.cz robots.txt disallows us
+Parker Aerospace	Ashby 'parker' is a fintech; parker.com answers 403
+Sierra Space	Ashby 'sierra' is Sierra (AI agents); sierraspace Workday guesses found no tenant
+Horizon Aircraft	Lever 'horizon' is Horizon Robotics
+Heart Aerospace	Greenhouse board 'heartaerospace' (named Heart Aerospace) lists 0 postings and is not linked from its careers page; may be retired, so no count written
+Helsing	Greenhouse and Ashby boards 'helsing' name Helsing (165 postings) but Helsing was barred in earlier rounds; not used
+NanoAvionics	Personio XML feed nanoavionics.jobs.personio.de/xml lists 21 postings (Vilnius 18) but the board page answers 404 and we hold no careers link, so no line
+X-Bow Systems	ApplicantPro job-list endpoint returned an error; page is JS-rendered
+Volocopter	HiBob job-ad API answered 401; careers page shows no count
+SWISSto12	HiBob job-ad API answered 401
+John Cockerill Defense	group jobs2web search filtered to the 'John Cockerill Defense' department shows '0 offres'; filter may not apply server-side, left null
+Viasat	iCIMS portal careers-viasat.icims.com search returned no job ids; careers.viasat.com list is JS-rendered
+Nammo	Cornerstone (CSOD) career site: its search needs a session token from the page; not read
+OHB	Cornerstone (CSOD) career site: its search needs a session token from the page; not read
+Ducommun	Cornerstone (CSOD) career site: its search needs a session token from the page; not read
+Figeac Aéro	Cornerstone (CSOD) career site: its search needs a session token from the page; not read
+Quickstep	elmotalent board asdam.elmotalent.com.au: robots.txt disallows us
+Martin-Baker	Ciphr board mbapeople.ciphr-irecruit.com: robots.txt disallows us
+Mercury Systems	careers page no longer shows a board; Workday guesses (mrcy) found no tenant
+Parry Labs	open-positions page loads ADP by script; no cid in its HTML
+Exail	jobs.exail.com (Cegid) list is JS-rendered
+Elixir Aircraft	Taleez page lists no job links in its HTML
+Textron	Taleo careersection 'textron' seen; careers.textron.com/jobs is JS-rendered; Workday guesses found no tenant
+EchoStar	jobs.echostar.com list is JS-rendered (iCIMS Attract)
+Zipline	open-roles page links per-job pages only; Greenhouse/Lever/Ashby slugs not found
+BAE Systems	guessed Workday tenants (wd1/wd3/wd5) do not exist; no public board found by name
+Leonardo DRS	guessed Workday tenants (wd1/wd3/wd5) do not exist; no public board found by name
+Iridium	guessed Workday tenants (wd1/wd3/wd5) do not exist; no public board found by name
+Triumph Group	guessed Workday tenants (wd1/wd3/wd5) do not exist; no public board found by name
+Teledyne Technologies	guessed Workday tenants (wd1/wd3/wd5) do not exist; no public board found by name
+Kratos Defense & Security Solutions	guessed Workday tenants (wd1/wd3/wd5) do not exist; no public board found by name
+Melrose Industries	guessed Workday tenants (wd1/wd3/wd5) do not exist; no public board found by name
+Astronics	guessed Workday tenants (wd1/wd3/wd5) do not exist; no public board found by name
+HEICO	guessed Workday tenants (wd1/wd3/wd5) do not exist; no public board found by name
+Intuitive Machines	guessed Workday tenants (wd1/wd3/wd5) do not exist; no public board found by name

@@ -1,0 +1,50 @@
+name	reason
+Diehl Defence	diehl.com redirects to new.diehl.com, whose robots.txt bars us (2026-12-15)
+Sierra Space	sierraspace.com robots.txt bars us; left out like the TASK's barred firms
+D-Orbit	dorbit.space robots.txt gave no answer (stay away)
+Ramon.Space	ramon.space robots.txt bars us
+SNT Dynamics	hisntd.com robots.txt bars us
+Plasan	plasan.com robots.txt bars us
+EHang	ehang.com robots.txt gave no answer (stay away)
+ASC Pty Ltd	asc.com.au returned 403
+Synspective	synspective.com returned 403
+Quickstep	contact page lists only the Bankstown Airport facility, inside held HQ city Sydney
+Williams International	contact page and English Wikipedia name only Pontiac (held)
+Red Cat Holdings	contact page lists only South Salt Lake (held); subsidiaries' sites not checked
+Skyrora	contact page names only the head office
+Merlin Labs	contact page lists only Boston (held)
+York Space Systems	contact page lists only Denver (held)
+Kinéis	contact page lists only Ramonville-Saint-Agne (held)
+Latitude	site footer gives only Reims (held)
+Aero Vodochody	contact page lists only Odolena Voda (held)
+Wingcopter	contact page lists only Weiterstadt (held); Personio board earlier showed Weiterstadt only
+ISISPACE	contact page lists only Delft (held)
+Satrec Initiative	locations page lists two sites, both in Daejeon (held)
+CEA Technologies	contact page has a USA phone line but names no US city
+DCX Systems	contact page lists registered office and two manufacturing units, all in Bengaluru (held)
+Milkor	about page mentions branches in the UAE, Saudi Arabia and two South African regional offices without naming cities
+ACSL	company page gives only the Tokyo (Edogawa) address
+iQPS	company page gives only the Fukuoka address
+Asia Pacific Satellite	homepage footer gives only the Seoul address (held)
+Innospace	homepage footer gives only the Sejong address (held)
+Scanway	homepage gives only the Wrocław address (held)
+Dhruva Space	homepage gives only the Hyderabad address (held); /contact is 404
+Skyroot Aerospace	contact page holds no address text
+AIDC	location page holds only Taichung transport directions
+Eutelsat	worldwide-offices page is script-rendered (no office text or city names in the HTML)
+Bombardier	homepage is a 1 KB script shell; sitemap lists no location pages; English Wikipedia names no current facilities
+Arianespace	English Wikipedia names only Évry-Courcouronnes; Kourou is a launch site (barred)
+Axiom Space	Wikipedia's Houston and Los Angeles offices line is marked citation needed
+Intuitive Machines	site returns 302 with an empty body; Wikipedia names only Houston sites
+HawkEye 360	Greenhouse board and Wikipedia name only Herndon (held)
+ST Engineering	contact page holds no office text; Wikipedia's US HQ (Herndon) statement dates from 2001, not used
+Manna	contact page lists delivery service cities (Tulsa, Dallas, Dubai), not offices
+Volocopter	contact page and Wikipedia name only Bruchsal (held)
+AutoFlight	homepage text names no sites
+Aura Aero	contact page and homepage name no site addresses; mentions Florida backing without a city
+Victek	homepage is a script shell
+KT SAT	homepage is a script shell
+Lumir	homepage is a script shell
+Gilat Satellite Networks	Wikipedia says 16 local offices without naming cities; site returned 307 earlier
+Grob Aircraft	contact URL resolved to the homepage with no address text
+Avibras	wave-9c merge: Lorena site dropped; its role isn't stated and a rocket maker's outlying site may be a propellant or test site

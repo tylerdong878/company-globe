@@ -1,0 +1,24 @@
+name	reason
+Cohort plc	careers: https://www.cohortplc.com/careers/vacancies-cohort-plc (2026-12-22) says there are no open vacancies at Cohort headquarters; group openings sit on six subsidiaries' own sites (Chess, EID, ELAC SONAR, MASS, MCL, SEA); no group count written
+INVISIO	careers: invisio.easycruit.com (linked 'Vacant positions & Job Agent') answered an empty HTTP 202 on 2026-12-22; treated as a refusal, not contacted again
+Tata Advanced Systems	careers: /job-openings page renders roles by script (no roles in HTML, 2026-12-22); job search is chroma.tcsapps.com (TCS-hosted), not read
+Terma	careers: 'Apply for a job' links SuccessFactors career5.successfactors.eu (company=termaas); robots.txt disallows our agent for the job-listing URL (2026-12-22)
+Stoke Space	careers: https://www.stokespace.com/open-roles loads roles by script ('Loading open roles…'); no Greenhouse, Ashby or Lever board under 'stokespace' (2026-12-22)
+Globalstar	careers: 'Available Jobs' links recruiting.ultipro.com/GLO1008; robots.txt disallows our agent (2026-12-22)
+Magellan Aerospace	careers: job-search-wizard page frames a PCRecruiter board set by script (src about:blank); no roles in HTML (2026-12-22)
+ideaForge	careers: 'Join Us Now' links app.webbtree.com/company/ideaforge/jobs, an Angular app with no roles in HTML (2026-12-22)
+EDePro	careers page https://www.edepro.com/careers shows no role list in HTML (homepage carries a Pinpoint marker, board not found); rocket-motor maker, no offices beyond HQ in any case (2026-12-22)
+FFG Flensburger Fahrzeugbau	careers: 'Aktuelle Stellenangebote' page https://www.ffg-flensburg.de/de/karriere/stellenangebote/aktuelle-stellenangebote/ has no role list in its HTML (2026-12-22)
+Intracom Defense	careers: 'Job Opportunities' page lists indicative profiles only, no open-role list (2026-12-22)
+Wingtra	careers: https://wingtra.com/company/career/ 'Open positions' renders by script template; no roles in HTML (2026-12-22)
+SASMOS HET Technologies	careers: https://sasmos.com/join-our-team/open-positions/ has no role list in its HTML (2026-12-22)
+Avioane Craiova	careers: https://www.acv.ro/jobs/ is a news-category page of job announcements, not an open-role list (2026-12-22)
+Elsight	careers: page carries a Comeet widget (script-rendered, token-based API not used) (2026-12-22)
+OGMA	homepage https://www.ogma.pt showed no careers link in its HTML (2026-12-22)
+Nippon Avionics	careers link goes to avio-recruit.com (Japanese recruit site, no job board markers) (2026-12-22)
+OMA (Officine Meccaniche Aeronautiche)	careers page https://www.omafoligno.it/careers has no role list or board link (2026-12-22)
+Huneed Technologies	careers page https://www.huneed.com/careers (Korean notice page) has no board link (2026-12-22)
+CEA Technologies	careers: 'Search Jobs' frames myrecruit.actionhrm.com; robots.txt disallows our agent (2026-12-22)
+Summa Defence	careers: 'Rekrytointi' page https://summadefence.fi/summa-defence/rekrytointi/ shows no role list in its HTML (2026-12-22)
+Israel Shipyards	careers: English page links a Hebrew 'Explore Positions in Israel' page, not read before the deadline (2026-12-22)
+Secondo Mona	homepage https://www.secondomona.com shows no careers or job-board link in its HTML (2026-12-22)

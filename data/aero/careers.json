@@ -1,0 +1,4786 @@
+{
+ "checked": "2026-12-27",
+ "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday).",
+ "firms": {
+  "aac-clyde-space": {
+   "careers": "https://www.aac-clyde.space/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "aalyria": {
+   "careers": "https://www.aalyria.com/careers",
+   "students": null,
+   "jobs": 25,
+   "early": null,
+   "via": "rippling",
+   "checked": "2026-12-09"
+  },
+  "acsl": {
+   "careers": "https://www.acsl.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "advanced-navigation": {
+   "careers": "https://www.advancednavigation.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "aernnova": {
+   "careers": "https://www.aernnova.com/careers",
+   "students": null,
+   "jobs": 12,
+   "early": 3,
+   "via": "own site",
+   "cities": {
+    "Vitoria-Gasteiz": 4,
+    "São José dos Campos": 3,
+    "Ourense": 2,
+    "Madrid": 2,
+    "Getafe": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "aero-vodochody": {
+   "careers": "https://vyrabimeletadla.jobs.cz/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "aerovironment": {
+   "careers": "https://www.avinc.com/careers/",
+   "students": "https://www.avinc.com/careers/internships/",
+   "jobs": 391,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Albuquerque": 79,
+    "Simi Valley": 71,
+    "Huntsville": 41,
+    "Moorpark": 38,
+    "Germantown": 36,
+    "Petaluma": 33,
+    "Annapolis Junction": 29,
+    "San Diego": 29
+   },
+   "checked": "2026-12-09"
+  },
+  "aevex": {
+   "careers": "https://aevex.com/careers/",
+   "students": null,
+   "jobs": 42,
+   "early": 1,
+   "via": "greenhouse"
+  },
+  "agnikul-cosmos": {
+   "careers": "https://agnikul.in/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "agon-2": {
+   "careers": "https://www.agon.com/careers/",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "London Office": 6,
+    "Berlin Office": 2
+   },
+   "checked": "2026-12-07"
+  },
+  "air": {
+   "careers": "https://air.ai/careers",
+   "students": null,
+   "jobs": 37,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Arlington": 28,
+    "Pittsburgh": 22,
+    "Remote": 10,
+    "San Francisco": 7
+   },
+   "checked": "2026-12-07"
+  },
+  "air-industries-group": {
+   "careers": "https://airindustriesgroup.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "airbus": {
+   "careers": "https://www.airbus.com/en/careers",
+   "students": "https://www.airbus.com/en/careers/students-and-graduates/interns/internships-in-france",
+   "jobs": 2869,
+   "early": 398,
+   "via": "workday",
+   "cities": {
+    "Toulouse": 345,
+    "Getafe": 278,
+    "Bangalore": 198,
+    "Montreal": 159,
+    "Marseille": 137,
+    "Mobile": 94,
+    "Paris": 78,
+    "Albacete": 68
+   },
+   "checked": "2026-12-09"
+  },
+  "airo-group": {
+   "careers": "https://theairogroup.com/careers/",
+   "students": null,
+   "jobs": 13,
+   "early": null,
+   "via": "rippling",
+   "cities": {
+    "Phoenix": 9,
+    "McLean": 3,
+    "Remote": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "albany-engineered-composites": {
+   "careers": "https://www.albanyinnovativematerials.com/careers/",
+   "students": "https://www.albanyinnovativematerials.com/careers/internships/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "albedo": {
+   "careers": "https://albedo.com/company#join",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Broomfield": 10,
+    "Remote": 1,
+    "Washington DC": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "allen-control-systems": {
+   "careers": "https://www.allencontrolsystems.com/company#jobs",
+   "students": null,
+   "jobs": 19,
+   "early": 4,
+   "via": "ashby",
+   "cities": {
+    "Austin": 16,
+    "Pflugerville": 2,
+    "San Francisco": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "alta-ares": {
+   "careers": "https://www.altaares.com/careers",
+   "students": null,
+   "jobs": 45,
+   "early": 3,
+   "via": "ashby",
+   "cities": {
+    "Paris": 24,
+    "Toulouse": 13,
+    "Munich": 2,
+    "London": 2,
+    "Ottawa": 2,
+    "Toronto": 2,
+    "ALL": 1,
+    "Tokyo": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "am-general": {
+   "careers": "https://www.amgeneral.com/careers/",
+   "students": "https://www.amgeneral.com/careers/#internship-program",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "amazon-leo": {
+   "careers": "https://atoz.amazon/en-us/jobs/teams/devices-and-services/leo#origurl=https%3A%2F%2Famazon.jobs%2Fcontent%2Fen%2Fteams%2Fdevices-services%2Fleo",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "amca": {
+   "careers": "https://www.amca.com/careers",
+   "students": null,
+   "jobs": 35,
+   "early": 1,
+   "via": "own site",
+   "cities": {
+    "El Segundo": 29,
+    "Corona": 4,
+    "Washington": 2
+   },
+   "checked": "2026-12-26"
+  },
+  "ananth-technologies": {
+   "careers": "https://www.ananthtech.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "anduril-industries-2": {
+   "careers": "https://www.anduril.com/careers",
+   "students": null,
+   "jobs": 2605,
+   "early": 60,
+   "via": "greenhouse",
+   "cities": {
+    "Costa Mesa": 1411,
+    "Ashville": 170,
+    "Washington": 146,
+    "Irvine": 145,
+    "Santa Ana": 134,
+    "Waltham": 82,
+    "Seattle": 73,
+    "Fort Collins": 71
+   },
+   "checked": "2026-12-07"
+  },
+  "anysignal": {
+   "careers": "https://www.anysignal.com/careers/",
+   "students": null,
+   "jobs": 34,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Los Angeles": 34
+   }
+  },
+  "apex": {
+   "careers": "https://www.apexspace.com/careers",
+   "students": null,
+   "jobs": 141,
+   "early": 9,
+   "via": "ashby",
+   "cities": {
+    "Los Angeles": 138,
+    "Seattle": 17,
+    "Washington D.C": 6,
+    "Denver": 5,
+    "Remote": 4
+   },
+   "checked": "2026-12-07"
+  },
+  "applied-aerospace-defense": {
+   "careers": "https://applied-ad.com/join-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "apt-satellite": {
+   "careers": "https://www.apstar.com/career-development.html",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "archer-aviation": {
+   "careers": "https://archer.com/careers",
+   "students": null,
+   "jobs": 74,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Jose": 60,
+    "Salinas": 5,
+    "Arlington": 3,
+    "Huntington Beach": 2,
+    "Hawthorne": 1
+   },
+   "checked": "2026-12-20"
+  },
+  "argotec": {
+   "careers": "https://www.argotecgroup.com/join-us",
+   "students": null,
+   "jobs": 38,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "San Mauro Torinese": 24,
+    "Melbourne": 11,
+    "La Mirada": 4
+   },
+   "checked": "2026-12-21"
+  },
+  "arianegroup": {
+   "careers": "https://www.ariane.group/carriere/",
+   "students": null,
+   "jobs": 208,
+   "early": 109,
+   "via": "workday",
+   "cities": {
+    "Les Mureaux": 53,
+    "Saint-Médard-en-Jalles": 46,
+    "Vernon": 39,
+    "Le Haillan": 37,
+    "Lampoldshausen": 9,
+    "Kourou": 9,
+    "Bremen": 6,
+    "Taufkirchen": 5
+   },
+   "checked": "2026-12-09"
+  },
+  "arianespace": {
+   "careers": "https://www.arianespace.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-26"
+  },
+  "arkedge-space": {
+   "careers": "https://careers.arkedgespace.com/top",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "arquimea": {
+   "careers": "https://careers.arquimea.com/en-GB",
+   "students": null,
+   "jobs": 43,
+   "early": 2,
+   "via": "teamtailor",
+   "cities": {
+    "Torrejón de Ardoz": 25,
+    "Madrid": 13,
+    "Tenerife": 5
+   },
+   "checked": "2026-12-22"
+  },
+  "aselsan": {
+   "careers": "https://www.aselsan.com/en/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-17"
+  },
+  "asia-pacific-satellite": {
+   "careers": "https://www.apsi.co.kr/sub/sub07_01.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "asmar": {
+   "careers": "https://www.asmar.cl/trabaja-con-nosotros/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "ast-spacemobile": {
+   "careers": "https://ast-science.com/company/careers/",
+   "students": null,
+   "jobs": 264,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Midland": 137,
+    "Lanham": 34,
+    "Dallas": 28,
+    "Barcelona": 14,
+    "Hyderabad": 13,
+    "Homestead": 12,
+    "Remote": 11,
+    "Riga": 7
+   },
+   "checked": "2026-12-07"
+  },
+  "astra": {
+   "careers": "https://astra.com/careers",
+   "students": null,
+   "jobs": 25,
+   "early": null,
+   "via": "rippling",
+   "checked": "2026-12-14"
+  },
+  "astranis": {
+   "careers": "https://www.astranis.com/careers",
+   "students": "https://www.astranis.com/careers#internships",
+   "jobs": 164,
+   "early": 38,
+   "via": "greenhouse",
+   "cities": {
+    "San Francisco": 162,
+    "Washington": 2
+   },
+   "checked": "2026-12-07"
+  },
+  "astrobotic": {
+   "careers": "https://voyagertechnologies.com/company/join-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "astronics": {
+   "careers": "https://www.astronics.com/careers",
+   "students": null,
+   "jobs": 94,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "Redmond": 16,
+    "Clackamas": 13,
+    "East Aurora": 13,
+    "Orlando": 9,
+    "Kent": 8,
+    "Waukegan": 6,
+    "Kirkland": 6,
+    "Lebanon": 2
+   },
+   "checked": "2026-12-25"
+  },
+  "astroscale": {
+   "careers": "https://www.astroscale.com/en/careers",
+   "students": "https://astroscale.bamboohr.com/jobs/view.php?id=746",
+   "jobs": 51,
+   "early": null,
+   "via": "bamboohr",
+   "cities": {
+    "Tokyo": 31,
+    "Didcot": 15,
+    "Toulouse": 5
+   },
+   "checked": "2026-12-07"
+  },
+  "atlas-aerospace": {
+   "careers": "https://atlasuas.com/atlas/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "aura-aero": {
+   "careers": "https://www.aura-aero.com/carriere",
+   "students": null,
+   "jobs": 23,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-20"
+  },
+  "austal": {
+   "careers": "https://www.austaljobs.com/?utm_source=austal.com&utm_medium=menu&utm_campaign=recruitment",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "auterion": {
+   "careers": "https://auterion.com/company/careers/",
+   "students": null,
+   "jobs": 30,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "Munich": 13,
+    "Manassas": 7,
+    "Zurich": 6,
+    "Arlington": 2,
+    "San Francisco": 1,
+    "Amsterdam": 1
+   },
+   "checked": "2026-12-08"
+  },
+  "avibras": {
+   "careers": "https://avibrasaeroco.com/en/carreiras/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "avio": {
+   "careers": "https://www.avio.com/career",
+   "students": null,
+   "jobs": 10,
+   "early": 2,
+   "via": "inrecruiting",
+   "cities": {
+    "Colleferro": 10
+   },
+   "checked": "2026-12-22"
+  },
+  "aviointeriors": {
+   "careers": "https://aviointeriors.it/careers/",
+   "students": null,
+   "jobs": 5,
+   "early": 1,
+   "via": "own site",
+   "cities": {
+    "Latina": 5
+   },
+   "checked": "2026-12-26"
+  },
+  "axelspace": {
+   "careers": "https://www.axelspacehd.com/careers/",
+   "students": null,
+   "jobs": 17,
+   "early": null,
+   "via": "hrmos",
+   "checked": "2026-12-09"
+  },
+  "axiom-space": {
+   "careers": "https://www.axiomspace.com/careers",
+   "students": null,
+   "jobs": 220,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Houston": 214,
+    "Remote": 5
+   },
+   "checked": "2026-12-09"
+  },
+  "b-sat": {
+   "careers": "https://www.b-sat.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "babcock-international": {
+   "careers": "https://www.babcockinternational.com/careers/",
+   "students": null,
+   "jobs": 315,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-09"
+  },
+  "bae-systems": {
+   "careers": "https://jobs.baesystems.com/global/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "barnes-aerospace": {
+   "careers": "https://barnesaero.com/careers/",
+   "students": "https://barnesaero.com/careers/undergrads-interns-coops/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "baykar": {
+   "careers": "https://kariyer.baykartech.com/tr/",
+   "students": null,
+   "jobs": 148,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-20"
+  },
+  "beta-technologies": {
+   "careers": "https://beta.team/careers",
+   "students": null,
+   "jobs": 123,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "South Burlington": 119,
+    "Raleigh": 21,
+    "Plattsburgh": 19,
+    "Montréal": 3,
+    "Washington D.C.": 2,
+    "St. Albans": 1,
+    "Springfield": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "beyond-gravity": {
+   "careers": "https://www.beyondgravity.com/en/careers",
+   "students": "https://www.beyondgravity.com/en/early-careers-switzerland",
+   "jobs": 56,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-09"
+  },
+  "bharat-dynamics": {
+   "careers": "https://bdl-india.in/recruitments",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "bittium": {
+   "careers": "https://www.bittium.com/jobs/",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "Rekrytointi.com (bittium.rekrytointi.com)",
+   "cities": {
+    "Oulu": 6,
+    "Kajaani": 2
+   },
+   "checked": "2026-12-26"
+  },
+  "blacksky": {
+   "careers": "https://blacksky.com/company/careers/",
+   "students": null,
+   "jobs": 32,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Tukwila": 15,
+    "Herndon": 9,
+    "Remote": 8,
+    "Seattle": 7,
+    "Singapore": 2,
+    "New South Wales": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "blue-origin": {
+   "careers": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin",
+   "students": null,
+   "jobs": 1920,
+   "early": 30,
+   "via": "workday",
+   "cities": {
+    "Greater Seattle": 1054,
+    "Space Coast": 808,
+    "Huntsville": 460,
+    "Denver": 407,
+    "Los Angeles": 152,
+    "Reston": 106,
+    "Cupertino": 87,
+    "Hutto": 75
+   },
+   "checked": "2026-12-14"
+  },
+  "blue-water-autonomy": {
+   "careers": "https://ats.rippling.com/en-GB/blue-water-autonomy/jobs",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "rippling",
+   "checked": "2026-12-09"
+  },
+  "boeing": {
+   "careers": "https://jobs.boeing.com/",
+   "students": "https://jobs.boeing.com/internships",
+   "jobs": 1082,
+   "early": null,
+   "via": "radancy",
+   "cities": {
+    "Berkeley": 176,
+    "Wichita": 162,
+    "El Segundo": 139,
+    "Los Angeles": 123,
+    "Hazelwood": 80,
+    "North Charleston": 39,
+    "Huntsville": 38,
+    "Annapolis Junction": 31
+   },
+   "checked": "2026-12-09"
+  },
+  "bombardier": {
+   "careers": "https://jobs.bombardier.com/",
+   "students": "https://jobs.bombardier.com/go/Internships-&-New-Graduate-Programs/9387201/",
+   "jobs": 1044,
+   "early": 88,
+   "via": "successfactors",
+   "cities": {
+    "Dorval": 522,
+    "Saint-Laurent": 225,
+    "Wichita": 76,
+    "Colón": 44,
+    "Mississauga": 31,
+    "Windsor Locks": 28,
+    "Red Oak": 25,
+    "Westerham": 15
+   },
+   "checked": "2026-12-20"
+  },
+  "boom-supersonic": {
+   "careers": "https://boomsupersonic.com/careers",
+   "students": null,
+   "jobs": 26,
+   "early": null,
+   "via": "rippling",
+   "checked": "2026-12-09"
+  },
+  "brinc": {
+   "careers": "https://brincdrones.com/work-at-brinc/",
+   "students": null,
+   "jobs": 27,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Seattle": 23,
+    "USA": 5,
+    "Remote": 4
+   },
+   "checked": "2026-12-07"
+  },
+  "brm-aero": {
+   "careers": "https://bristell.com/about/careers/",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Kunovice": 5
+   },
+   "checked": "2026-12-22"
+  },
+  "bwx-technologies": {
+   "careers": "https://www.bwxt.com/careers/",
+   "students": "https://www.bwxt.com/careers/career-areas-skills/#students",
+   "jobs": 290,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-09"
+  },
+  "cae": {
+   "careers": "https://www.cae.com/careers",
+   "students": "https://www.cae.com/careers/students",
+   "jobs": 330,
+   "early": 10,
+   "via": "workday",
+   "cities": {
+    "Montreal": 59,
+    "Arlington": 31,
+    "Tampa": 30,
+    "Altus": 29,
+    "Homebush": 12,
+    "Ottawa": 12,
+    "Dallas": 11,
+    "Binghamton": 9
+   },
+   "checked": "2026-12-09"
+  },
+  "cambridge-aerospace": {
+   "careers": null,
+   "students": null,
+   "jobs": 45,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Cambridge": 37,
+    "Munich": 6,
+    "London": 5,
+    "Norfolk": 3
+   },
+   "checked": "2026-12-07"
+  },
+  "capella-space": {
+   "careers": "https://www.capellaspace.com/careers",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Louisville": 7,
+    "San Francisco": 4
+   },
+   "checked": "2026-12-07"
+  },
+  "carpenter-technology": {
+   "careers": "https://www.carpentertechnology.com/careers",
+   "students": null,
+   "jobs": 90,
+   "early": 18,
+   "via": "workday",
+   "cities": {
+    "Reading": 37,
+    "Tanner": 14,
+    "Latrobe": 8,
+    "Clearwater": 7,
+    "McBee": 7,
+    "Washington": 4,
+    "Deer Lake": 3,
+    "Elyria": 3
+   },
+   "checked": "2026-12-21"
+  },
+  "castelion": {
+   "careers": "https://www.castelion.com/careers/",
+   "students": null,
+   "jobs": 268,
+   "early": 11,
+   "via": "own site",
+   "cities": {
+    "Torrance": 215,
+    "Rio Rancho": 71,
+    "Allen": 15,
+    "Midland": 9,
+    "Washington": 4
+   },
+   "checked": "2026-12-22"
+  },
+  "cea-technologies": {
+   "careers": "https://www.cea.com.au/opportunities-at-cea/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "cesiumastro": {
+   "careers": "https://www.cesiumastro.com/careers",
+   "students": "https://www.cesiumastro.com/internships",
+   "jobs": 404,
+   "early": 15,
+   "via": "lever",
+   "cities": {
+    "Westminster": 157,
+    "Austin": 105,
+    "El Segundo": 73,
+    "Melbourne": 29,
+    "Munich": 11,
+    "Redondo Beach": 10,
+    "Milton Keynes": 6,
+    "Cambridge": 6
+   },
+   "checked": "2026-12-07"
+  },
+  "chang-guang-satellite-technology": {
+   "careers": "https://www.jl1.cn/personnel1.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "chaos-industries": {
+   "careers": "https://www.chaosinc.com/careers",
+   "students": null,
+   "jobs": 184,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "El Segundo": 122,
+    "Washington": 23,
+    "London": 13,
+    "San Francisco": 8,
+    "Los Angeles": 7,
+    "Hawthorne": 4,
+    "Washington D.C.": 3,
+    "Washington DC": 2
+   },
+   "checked": "2026-12-07"
+  },
+  "chemring": {
+   "careers": "https://www.chemring.com/careers",
+   "students": "https://www.chemring.com/careers/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "china-aerospace-science-and-technology-corporation": {
+   "careers": "https://english.spacechina.com/n17221/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "china-electronics-technology-group-corporation": {
+   "careers": "https://wecruit.hotjob.cn/SU6056ebe60dcad424d03e1c5b/mc/position/campus",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "cirrus-aircraft": {
+   "careers": "https://cirrusaircraft.com/careers/",
+   "students": null,
+   "jobs": 91,
+   "early": null,
+   "via": "icims",
+   "checked": "2026-12-14"
+  },
+  "cochin-shipyard": {
+   "careers": "https://cochinshipyard.in/Careers",
+   "students": "https://cochinshipyard.in/Cochin Shipyard Graduate Marine Engineering Programme",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "cohort-plc": {
+   "careers": "https://www.cohortplc.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "colt-cz-group": {
+   "careers": "https://www.coltczgroup.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "commercial-aircraft-corporation-of-china": {
+   "careers": "http://english.comac.cc/careers/TalentStrategy/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "companhia-brasileira-de-cartuchos": {
+   "careers": "https://www.cbc.com.br/trabalhe-conosco/",
+   "students": null,
+   "jobs": 34,
+   "early": 1,
+   "via": "gupy",
+   "cities": {
+    "Ribeirão Pires": 34
+   },
+   "checked": "2026-12-21"
+  },
+  "comrod": {
+   "careers": "https://www.comrod.com/about/careers/",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Asker": 3
+   },
+   "checked": "2026-12-25"
+  },
+  "constellr": {
+   "careers": "https://job-boards.eu.greenhouse.io/constellrgmbh",
+   "students": null,
+   "jobs": 38,
+   "early": 11,
+   "via": "greenhouse",
+   "cities": {
+    "Munich": 31,
+    "Berlin": 10,
+    "Remote": 6,
+    "Freiburg": 2
+   },
+   "checked": "2026-12-21"
+  },
+  "contec": {
+   "careers": "https://contec.kr/en/careers/talent/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "continental-aerospace-technologies": {
+   "careers": "https://continental.aero/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "cowboy-space-corporation": {
+   "careers": "https://jobs.ashbyhq.com/cowboyspace",
+   "students": null,
+   "jobs": 71,
+   "early": 3,
+   "via": "ashby",
+   "cities": {
+    "Kent": 55,
+    "San Carlos": 21
+   },
+   "checked": "2026-12-07"
+  },
+  "cpi-aerostructures": {
+   "careers": "https://www.cpiaero.com/careers",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-20"
+  },
+  "crane-aerospace-electronics": {
+   "careers": "https://www.craneae.com/careers",
+   "students": null,
+   "jobs": 135,
+   "early": 13,
+   "via": "workday",
+   "cities": {
+    "Lynnwood": 51,
+    "Burbank": 40,
+    "Elyria": 19,
+    "Fort Walton Beach": 14,
+    "West Caldwell": 8,
+    "Chandler": 5,
+    "Auburn": 5
+   },
+   "checked": "2026-12-15"
+  },
+  "creotech-instruments": {
+   "careers": "https://creotech.pl/en/career",
+   "students": null,
+   "jobs": 37,
+   "early": 1,
+   "via": "own site",
+   "cities": {
+    "Warsaw": 14,
+    "Piaseczno": 7,
+    "Cracow": 2,
+    "Bremen": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "csg": {
+   "careers": "https://csg.com/en/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "curtiss-wright": {
+   "careers": "https://curtisswright.com/careers",
+   "students": "https://curtisswright.com/careers/students-and-veterans",
+   "jobs": 376,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Remote": 104,
+    "Cheswick": 34,
+    "Pittsburgh": 30,
+    "East Farmingdale": 28,
+    "Middleburg Hts.": 18,
+    "Summerville": 17,
+    "Shelby": 15,
+    "Round Rock": 14
+   },
+   "checked": "2026-12-09"
+  },
+  "daher": {
+   "careers": "https://www.daher.com/jobs/",
+   "students": null,
+   "jobs": 283,
+   "early": null,
+   "via": "workday",
+   "checked": "2026-12-09"
+  },
+  "dassault-aviation": {
+   "careers": "https://www.dassault-aviation.com/en/group/careers/",
+   "students": "https://www.dassault-aviation.com/en/group/careers/meet-us/internships/",
+   "jobs": 115,
+   "early": 28,
+   "via": "talentsoft",
+   "cities": {
+    "Saint-Cloud": 36,
+    "Mérignac": 35,
+    "Argonay": 11,
+    "Cergy": 10,
+    "Seclin": 7,
+    "Martignas-sur-Jalle": 3,
+    "Biarritz": 1,
+    "Poitiers": 1
+   },
+   "checked": "2026-12-16"
+  },
+  "data-patterns": {
+   "careers": "https://www.datapatternsindia.com/careers/careers.php",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Chennai": 10,
+    "Thiruvananthapuram": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "dawn-aerospace": {
+   "careers": "https://www.dawnaerospace.com/careers",
+   "students": null,
+   "jobs": 26,
+   "early": null,
+   "via": "workable",
+   "cities": {
+    "Christchurch": 19,
+    "Delft": 6,
+    "Düsseldorf": 1,
+    "Remote": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "dcubed": {
+   "careers": "https://dcubed.space/company/careers/",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "personio",
+   "cities": {
+    "Germering": 2,
+    "Louisville": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "dcx-systems": {
+   "careers": "https://dcxindia.com/careers/",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "de-havilland-aircraft-of-canada": {
+   "careers": "https://dehavilland.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "deep-blue-aerospace": {
+   "careers": "https://www.dbaspace.com/recruitment_s.html",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Beijing": 6
+   },
+   "checked": "2026-12-21"
+  },
+  "defense-unicorns": {
+   "careers": "https://defenseunicorns.com/careers/",
+   "students": null,
+   "jobs": 41,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 32,
+    "Springfield": 4,
+    "San Francisco and Los Angeles CA": 1,
+    "United States": 1,
+    "San Antonio": 1,
+    "Denver": 1,
+    "Colorado Springs": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "deftech": {
+   "careers": "https://deftech.com.my/careers/",
+   "students": null,
+   "jobs": 1,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Shah Alam": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "delair": {
+   "careers": "https://delair.teamtailor.com/jobs",
+   "students": null,
+   "jobs": 20,
+   "early": 3,
+   "via": "teamtailor",
+   "cities": {
+    "Toulouse": 13,
+    "Grenoble": 5,
+    "Marseille": 2
+   },
+   "checked": "2026-12-20"
+  },
+  "denel": {
+   "careers": "https://www.denel.co.za/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-26"
+  },
+  "destinus": {
+   "careers": "https://apply.workable.com/destinusgroup/",
+   "students": null,
+   "jobs": 154,
+   "early": 1,
+   "via": "workable",
+   "cities": {
+    "Zürich": 39,
+    "Hengelo": 35,
+    "Madrid": 33,
+    "Payerne": 14,
+    "Katwijk aan Zee": 11,
+    "Remote": 4,
+    "Munich": 4,
+    "Born": 4
+   },
+   "checked": "2026-12-07"
+  },
+  "deutsche-aircraft": {
+   "careers": "https://www.deutscheaircraft.com/careers",
+   "students": null,
+   "jobs": 22,
+   "early": null,
+   "via": "dvinci",
+   "checked": "2026-12-14"
+  },
+  "dhruva-space": {
+   "careers": "https://www.dhruvaspace.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "diamond-aircraft-industries": {
+   "careers": "https://www.diamondaircraft.com/en/about-diamond/careers/overview/",
+   "students": "https://www.diamondaircraft.com/en/about-diamond/careers/apprenticeship-internships/",
+   "jobs": 5,
+   "early": null,
+   "via": "dayforce",
+   "checked": "2026-12-14"
+  },
+  "digantara": {
+   "careers": "https://www.digantara.co.in/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "dji": {
+   "careers": "https://we.dji.com/index_en.html?site=brandsite&from=nav",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "dominion-dynamics": {
+   "careers": "https://www.defendthedominion.com/careers",
+   "students": null,
+   "jobs": 25,
+   "early": 1,
+   "via": "ashby",
+   "cities": {
+    "Ottawa": 25,
+    "Montreal": 11,
+    "Toronto": 6
+   },
+   "checked": "2026-12-07"
+  },
+  "draganfly": {
+   "careers": "https://draganfly.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "droneshield": {
+   "careers": "https://www.droneshield.com/careers",
+   "students": null,
+   "jobs": 23,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Sydney": 11,
+    "Warrenton": 6,
+    "Norfolk": 1,
+    "San Diego": 1,
+    "Sacramento": 1,
+    "Los Angeles": 1,
+    "Canberra": 1,
+    "Remote": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "ducommun": {
+   "careers": "https://www.ducommun.com/careers/CareersHome.aspx/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "dynamit-nobel-defence": {
+   "careers": "https://karriere.dn-defence.com/stellenangebote.html",
+   "students": null,
+   "jobs": 63,
+   "early": null,
+   "via": "rexx",
+   "cities": {
+    "Burbach": 44,
+    "Flintbek": 12,
+    "Leipzig": 6,
+    "Berlin": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "eaglenxt": {
+   "careers": "https://eaglenxt.com/about/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-26"
+  },
+  "echostar": {
+   "careers": "https://www.echostar.com/careers",
+   "students": "https://www.echostar.com/careers/early-career",
+   "jobs": 787,
+   "early": null,
+   "via": "directapply"
+  },
+  "eidel": {
+   "careers": "https://eidel.no/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "elbit-systems": {
+   "careers": "https://elbitsystemscareer.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "eldis-pardubice": {
+   "careers": "https://www.eldis.cz/volne-pozice",
+   "students": null,
+   "jobs": 30,
+   "early": null,
+   "via": "own site"
+  },
+  "electra-aero": {
+   "careers": "https://electra.aero/careers",
+   "students": null,
+   "jobs": 32,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Manassas": 27,
+    "Olten": 3,
+    "Springfield": 2,
+    "Wichita": 2,
+    "Philadelphia": 1,
+    "Remote": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "electro-optic-systems": {
+   "careers": "https://eos-aus.com/work-with-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "elixir-aircraft": {
+   "careers": "https://elixir-aircraft.taleez.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "elroy-air": {
+   "careers": "https://elroyair.com/company/careers",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Byron": 7
+   },
+   "checked": "2026-12-26"
+  },
+  "elsight": {
+   "careers": "https://www.elsight.com/careers/",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "comeet",
+   "cities": {
+    "Ramat Gan": 4
+   },
+   "checked": "2026-12-26"
+  },
+  "elt-group": {
+   "careers": "https://www.eltgroup.net/people-careers/join-us/",
+   "students": null,
+   "jobs": 57,
+   "early": 1,
+   "via": "successfactors",
+   "checked": "2026-12-22"
+  },
+  "embention": {
+   "careers": "https://www.embention.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "embraer": {
+   "careers": "https://www.embraer.com/corporate-careers/en/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "endurosat": {
+   "careers": "https://www.endurosat.com/careers/",
+   "students": null,
+   "jobs": 58,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Sofia": 23,
+    "Los Angeles": 14,
+    "Tokyo": 6,
+    "Denver": 5,
+    "Berlin": 3,
+    "Luxembourg": 2,
+    "Toulouse": 2,
+    "Naples": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "epic-aircraft": {
+   "careers": "https://epicaircraft.com/careers/",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "acquiretm",
+   "checked": "2026-12-14"
+  },
+  "epirus": {
+   "careers": "https://www.epirusinc.com/careers",
+   "students": null,
+   "jobs": 44,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Torrance": 42,
+    "Washington": 1,
+    "Lawton": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "etienne-lacroix-group": {
+   "careers": "https://www.etienne-lacroix.com/recrutement.php",
+   "students": null,
+   "jobs": 8,
+   "early": 1,
+   "via": "own site",
+   "cities": {
+    "Mérignac": 3,
+    "Muret": 1,
+    "Sainte-Foy-de-Peyrolières": 1,
+    "Ibos": 1,
+    "Poitiers": 1,
+    "Buc": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "eutelsat": {
+   "careers": "https://www.eutelsat.com/group/careers",
+   "students": "https://www.eutelsat.com/group/careers#accordion-1409",
+   "jobs": 102,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-09"
+  },
+  "eve-air-mobility": {
+   "careers": "https://www.eveairmobility.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "exail": {
+   "careers": "https://www.exail.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "exosens": {
+   "careers": "https://www.exosens.com/careers/job-offers",
+   "students": null,
+   "jobs": 35,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-22"
+  },
+  "exotrail": {
+   "careers": "https://careers.exotrail.com/",
+   "students": null,
+   "jobs": 22,
+   "early": null,
+   "via": "teamtailor",
+   "checked": "2026-12-14"
+  },
+  "facc": {
+   "careers": "https://www.facc.com/en/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "figeac-aero": {
+   "careers": "https://www.figeac-aero.com/fr/categorie/carrieres",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "fincantieri": {
+   "careers": "https://www.fincantieri.com/en/people/work-with-us/open-positions",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "firefly-aerospace": {
+   "careers": "https://fireflyspace.com/careers/",
+   "students": null,
+   "jobs": 191,
+   "early": 23,
+   "via": "workday",
+   "cities": {
+    "Cedar Park": 94,
+    "Briggs": 91
+   },
+   "checked": "2026-12-09"
+  },
+  "firestorm-labs": {
+   "careers": "https://jobs.gem.com/firestorm",
+   "students": null,
+   "jobs": 76,
+   "early": 6,
+   "via": "gem",
+   "cities": {
+    "San Diego": 74,
+    "Rome": 2
+   },
+   "checked": "2026-12-07"
+  },
+  "firstec": {
+   "careers": "https://www.firsteccom.co.kr/recruit/recruit_01",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "fleet-space-technologies": {
+   "careers": "https://www.fleetspace.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "flying-whales": {
+   "careers": "https://www.flying-whales.com/offres-demploi/",
+   "students": null,
+   "jobs": 40,
+   "early": 6,
+   "via": "own site",
+   "cities": {
+    "Suresnes": 30,
+    "Montréal": 7,
+    "Bordeaux": 3,
+    "Agen": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "fn-herstal": {
+   "careers": "https://jobs.fnbrowninggroup.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "fnss-defence-systems": {
+   "careers": "https://www.fnss.com.tr/en/career/career-at-fnss",
+   "students": "https://www.fnss.com.tr/en/career/our-collaborations-students",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "fortem-technologies": {
+   "careers": "https://recruiting.paylocity.com/recruiting/jobs/All/fa9b835a-8112-420d-9c09-631d7b67b31c/FORTEM-TECHNOLOGIES",
+   "students": null,
+   "jobs": 18,
+   "early": 1,
+   "via": "paylocity",
+   "cities": {
+    "Lindon": 15,
+    "Huntsville": 1
+   },
+   "checked": "2026-12-09"
+  },
+  "forterra-2": {
+   "careers": "https://www.forterra.com/careers",
+   "students": null,
+   "jobs": 67,
+   "early": null,
+   "via": "rippling",
+   "checked": "2026-12-14"
+  },
+  "foundry-robotics": {
+   "careers": "https://jobs.ashbyhq.com/foundry-robotics",
+   "students": null,
+   "jobs": 30,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Emeryville": 29,
+    "Remote": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "galactic-energy": {
+   "careers": "https://www.galactic-energy.cn/index.php/List/cid/13",
+   "students": "https://www.galactic-energy.cn/index.php/List/cid/12",
+   "jobs": 52,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Beijing": 48
+   },
+   "checked": "2026-12-21"
+  },
+  "gallatin-ai": {
+   "careers": "https://www.gallatin.ai/careers",
+   "students": null,
+   "jobs": 25,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "El Segundo": 21,
+    "Austin": 19,
+    "Washington": 16,
+    "San Francisco": 9,
+    "New York City": 6,
+    "Palo Alto": 5,
+    "Remote": 3,
+    "Colorado": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "ge-aerospace": {
+   "careers": "https://careers.geaerospace.com/global/en/home",
+   "students": "https://careers.geaerospace.com/global/en/global-students-new-graduates",
+   "jobs": 577,
+   "early": 55,
+   "via": "workday",
+   "cities": {
+    "Evendale": 135,
+    "Lynn": 40,
+    "Bohemia": 23,
+    "Remote": 20,
+    "Grand Rapids": 19,
+    "Norwich": 18,
+    "Loves Park": 16,
+    "Niskayuna": 15
+   },
+   "checked": "2026-12-09"
+  },
+  "geespace": {
+   "careers": "https://www.geespace.com/join-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "general-atomics": {
+   "careers": "https://sjobs.brassring.com/TGNewUI/Search/Home/Home?partnerid=25539&siteid=5313",
+   "students": "https://www.ga.com/about/energy-group-internships",
+   "jobs": 973,
+   "early": null,
+   "via": "brassring",
+   "checked": "2026-12-21"
+  },
+  "general-dynamics": {
+   "careers": "https://www.gd.com/careers/",
+   "students": "https://www.gd.com/careers/interns/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "gilmour-space-technologies": {
+   "careers": "https://www.gspace.com/career",
+   "students": "https://www.gspace.com/career#internships",
+   "jobs": 10,
+   "early": null,
+   "via": "myrecruitmentplus",
+   "checked": "2026-12-20"
+  },
+  "globalstar": {
+   "careers": "https://www.globalstar.com/en-us/corporate/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "gmv": {
+   "careers": "https://www.gmv.com/en/talent",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "goa-shipyard": {
+   "careers": "https://goashipyard.ibtexamination.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "gomspace": {
+   "careers": "https://gomspace.com/open-positions/",
+   "students": null,
+   "jobs": 22,
+   "early": 1,
+   "via": "hr-on",
+   "cities": {
+    "Aalborg": 13,
+    "Esch-sur-Alzette": 5,
+    "Toulouse": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "grob-aircraft": {
+   "careers": "https://grob-aircraft.com/en/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "hadrian": {
+   "careers": "https://www.hadrian.co/careers",
+   "students": null,
+   "jobs": 200,
+   "early": 3,
+   "via": "ashby",
+   "cities": {
+    "Los Angeles": 171,
+    "San Francisco Bay Area": 102,
+    "Washington": 11,
+    "Mesa": 9,
+    "Cherokee": 7,
+    "Seattle/Bellevue Area": 5,
+    "Dallas": 4,
+    "Texarkana": 4
+   },
+   "checked": "2026-12-07"
+  },
+  "hanwha-aerospace": {
+   "careers": "https://www.hanwhaaerospace.com/kor/careers/talent.do",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "hanwha-systems": {
+   "careers": "https://www.hanwhasystems.com/kr/recruit/recruit3.do",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "harmattan-ai": {
+   "careers": "https://us.harmattan.ai/careers/",
+   "students": null,
+   "jobs": 205,
+   "early": 16,
+   "via": "ashby",
+   "cities": {
+    "Paris": 86,
+    "Lausanne": 48,
+    "Rabat": 24,
+    "Orly": 18,
+    "Zurich": 18,
+    "Austin": 14,
+    "Abu Dhabi": 5,
+    "London": 3
+   },
+   "checked": "2026-12-07"
+  },
+  "havoc-ai-2": {
+   "careers": "https://www.havocai.com/careers",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "North Kingstown": 3,
+    "San Diego": 3,
+    "Austin": 1
+   },
+   "checked": "2026-12-08"
+  },
+  "hawkeye-360": {
+   "careers": "https://www.he360.com/careers/",
+   "students": null,
+   "jobs": 33,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Herndon": 29,
+    "European Union": 2,
+    "Japan": 1,
+    "Middle East": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "heart-aerospace": {
+   "careers": "https://www.heartaerospace.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "heckler-koch": {
+   "careers": "https://www.heckler-koch.com/de/Karriere/HK%20als%20Arbeitgeber",
+   "students": "https://www.heckler-koch.com/de/Karriere/Ausbildung%20-%20Studium",
+   "jobs": 39,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-22"
+  },
+  "helibras": {
+   "careers": "https://www.helibras.com.br/pt-br/carreiras",
+   "students": null,
+   "jobs": 15,
+   "early": 1,
+   "via": "workday (Airbus group board, Company filter)",
+   "cities": {
+    "Itajubá": 9,
+    "Sao Paulo Area": 5,
+    "Rio De Janeiro": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "hemeria": {
+   "careers": "https://hemeriagroup.recruitee.com/",
+   "students": null,
+   "jobs": 33,
+   "early": 8,
+   "via": "recruitee",
+   "cities": {
+    "Toulouse": 18,
+    "Angoulême": 7,
+    "Ayguesvives": 5,
+    "Villebon-Sur-Yvette": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "hensoldt": {
+   "careers": "https://jobs.hensoldt.net/",
+   "students": null,
+   "jobs": 492,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-09"
+  },
+  "hermeus": {
+   "careers": "https://www.hermeus.com/careers",
+   "students": "https://www.hermeus.com/internships",
+   "jobs": 79,
+   "early": 20,
+   "via": "lever",
+   "cities": {
+    "Los Angeles": 62,
+    "Atlanta": 20,
+    "Washington": 3,
+    "Jacksonville": 3,
+    "Remote": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "heroux-devtek": {
+   "careers": "https://www.herouxdevtek.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "heven-aerotech": {
+   "careers": "https://hevenaerotech.com/work-with-us/",
+   "students": null,
+   "jobs": 20,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Bingen": 8,
+    "Winchester": 7,
+    "Sterling": 5
+   },
+   "checked": "2026-12-07"
+  },
+  "hidden-level": {
+   "careers": "https://www.hiddenlevel.com/careers",
+   "students": null,
+   "jobs": 19,
+   "early": 2,
+   "via": "adp",
+   "cities": {
+    "Syracuse": 13,
+    "Remote": 3,
+    "East Syracuse": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "hii": {
+   "careers": "https://www.hii.com/careers",
+   "students": "https://www.hii.com/careers/students-early-career",
+   "jobs": 992,
+   "early": 18,
+   "via": "successfactors,jobs2web",
+   "cities": {
+    "Newport News": 272,
+    "Goose Creek": 72,
+    "Pascagoula": 61,
+    "Virginia Beach": 46,
+    "Columbia": 35,
+    "Pocasset": 33,
+    "Chesapeake": 26,
+    "Fairfax": 26
+   },
+   "checked": "2026-12-16"
+  },
+  "hindustan-aeronautics-limited": {
+   "careers": "https://hal-india.co.in/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-17"
+  },
+  "hindustan-shipyard": {
+   "careers": "https://hslvizag.in/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-17"
+  },
+  "hispasat": {
+   "careers": "https://iahtgs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_1/",
+   "students": null,
+   "jobs": 35,
+   "early": null,
+   "via": "oracle_hcm",
+   "checked": "2026-12-14"
+  },
+  "hoffmann-propeller": {
+   "careers": "https://www.hoffmann-prop.com/en/jobs",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Rosenheim": 6
+   }
+  },
+  "honeywell-aerospace": {
+   "careers": "https://www.honeywellaerospace.com/us/en/company/careers",
+   "students": null,
+   "jobs": 827,
+   "early": null,
+   "via": "oracle_hcm",
+   "cities": {
+    "Phoenix": 207,
+    "Torrance": 49,
+    "Clearwater": 47,
+    "Minneapolis": 43
+   },
+   "checked": "2026-12-09"
+  },
+  "horizon-aircraft": {
+   "careers": "https://www.horizonaircraft.com/careers/",
+   "students": null,
+   "jobs": 18,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Ottawa": 9,
+    "Toronto-Kawartha": 7,
+    "Montreal": 5
+   },
+   "checked": "2026-12-21"
+  },
+  "howmet-aerospace": {
+   "careers": "https://www.howmet.com/joinus/",
+   "students": null,
+   "jobs": 820,
+   "early": null,
+   "via": "oracle_hcm",
+   "cities": {
+    "Whitehall": 128,
+    "Dover": 80,
+    "Hampton": 74
+   },
+   "checked": "2026-12-09"
+  },
+  "hubble-network": {
+   "careers": "https://hubble.com/careers",
+   "students": null,
+   "jobs": 19,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Seattle": 11,
+    "San Francisco": 9,
+    "Remote": 3
+   },
+   "checked": "2026-12-07"
+  },
+  "hydrosat": {
+   "careers": "https://hydrosat.com/careers/",
+   "students": null,
+   "jobs": 10,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Luxembourg": 4,
+    "Remote": 4,
+    "Carlsbad": 3,
+    "Athens": 2,
+    "Wageningen": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "hyimpulse": {
+   "careers": "https://www.hyimpulse.de/career",
+   "students": null,
+   "jobs": 35,
+   "early": 1,
+   "via": "personio",
+   "cities": {
+    "Neuenstadt am Kocher": 24,
+    "Glasgow": 14,
+    "Ottobrunn": 6,
+    "Nordrhein-Westfalen": 5
+   },
+   "checked": "2026-12-07"
+  },
+  "hypersonica": {
+   "careers": "https://www.hypersonica.com/en/careers/",
+   "students": null,
+   "jobs": 87,
+   "early": 3,
+   "via": "lever",
+   "cities": {
+    "Munich": 62,
+    "London": 30,
+    "Ontario": 11,
+    "Berlin": 6,
+    "Ottawa": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "iceye": {
+   "careers": "https://www.iceye.com/careers",
+   "students": null,
+   "jobs": 194,
+   "early": 4,
+   "via": "ashby",
+   "cities": {
+    "Espoo": 89,
+    "Valencia": 35,
+    "Warsaw": 29,
+    "Athens": 13,
+    "Tokyo": 12,
+    "Berlin": 10,
+    "Lisbon": 8,
+    "Remote": 6
+   },
+   "checked": "2026-12-07"
+  },
+  "ideaforge": {
+   "careers": "https://ideaforgetech.com/career",
+   "students": null,
+   "jobs": 54,
+   "early": 2,
+   "via": "Webbtree",
+   "cities": {
+    "Navi Mumbai": 44,
+    "Bengaluru": 8,
+    "Delhi": 1,
+    "North East": 1
+   },
+   "checked": "2026-12-23"
+  },
+  "ihi-aerospace": {
+   "careers": "https://www.ihi.co.jp/recruit/",
+   "students": "https://www.ihi.co.jp/recruit/ihi/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "impulse-space": {
+   "careers": "https://www.impulsespace.com/careers",
+   "students": null,
+   "jobs": 220,
+   "early": 14,
+   "via": "pinpoint",
+   "cities": {
+    "Redondo Beach": 199,
+    "Boulder County": 13,
+    "Mojave": 7,
+    "Washington DC": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "indra": {
+   "careers": "https://careers.indragroup.com/",
+   "students": null,
+   "jobs": 603,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-09"
+  },
+  "insitu": {
+   "careers": "https://www.insitu.com/careers",
+   "students": null,
+   "jobs": 23,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Bingen": 23
+   },
+   "checked": "2026-12-21"
+  },
+  "interstellar-technologies": {
+   "careers": "https://www.istellartech.com/careers",
+   "students": "https://herp.careers/v1/istellartech/requisition-groups/bbfa822e-7971-4269-b262-1996c0dc8eea",
+   "jobs": 18,
+   "early": null,
+   "via": "herp",
+   "checked": "2026-12-14"
+  },
+  "inversion-space": {
+   "careers": "https://www.inversionspace.com/careers",
+   "students": null,
+   "jobs": 51,
+   "early": 6,
+   "via": "greenhouse",
+   "cities": {
+    "Playa Vista": 51
+   },
+   "checked": "2026-12-07"
+  },
+  "invisio": {
+   "careers": "https://invisio.com/company/jobs-careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "iqps": {
+   "careers": "https://i-qps.net/recruitment/",
+   "students": null,
+   "jobs": 19,
+   "early": null,
+   "via": "hrmos",
+   "checked": "2026-12-09"
+  },
+  "irving-shipbuilding": {
+   "careers": "https://shipsforcanada.ca/opportunities",
+   "students": null,
+   "jobs": 53,
+   "early": 10,
+   "via": "oracle hcm",
+   "cities": {
+    "Halifax": 36,
+    "Dartmouth": 17
+   },
+   "checked": "2026-12-26"
+  },
+  "isispace": {
+   "careers": "https://isispace.recruitee.com/",
+   "students": null,
+   "jobs": 29,
+   "early": 6,
+   "via": "recruitee",
+   "cities": {
+    "Delft": 29
+   },
+   "checked": "2026-12-14"
+  },
+  "ispace": {
+   "careers": "https://www.ispace-inc.com/career-overview/",
+   "students": "https://www.ispace-inc.com/careers/internship-program-en/",
+   "jobs": 53,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Tokyo": 31,
+    "Luxembourg": 12,
+    "Englewood": 10
+   },
+   "checked": "2026-12-07"
+  },
+  "israel-shipyards": {
+   "careers": "https://www.israel-shipyards.com/career/",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-24"
+  },
+  "itp-aero": {
+   "careers": "https://careers.itpaero.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "jamco": {
+   "careers": "https://www.jamco.co.jp/ja/recruit.html",
+   "students": "https://www.jamco.co.jp/ja/recruit/entry/new.html",
+   "jobs": 4,
+   "early": 1,
+   "via": "own site",
+   "cities": {
+    "Tachikawa": 3
+   },
+   "checked": "2026-12-26"
+  },
+  "jetzero": {
+   "careers": "https://jobs.gem.com/jetzero",
+   "students": null,
+   "jobs": 19,
+   "early": null,
+   "via": "gem",
+   "checked": "2026-12-07"
+  },
+  "joby-aviation": {
+   "careers": "https://www.jobyaviation.com/careers",
+   "students": null,
+   "jobs": 134,
+   "early": null,
+   "via": "icims",
+   "checked": "2026-12-14"
+  },
+  "john-cockerill-defense": {
+   "careers": "https://careers.johncockerill.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_title=&optionsFacetsDD_zip=&optionsFacetsDD_department=&optionsFacetsDD_dept=John+Cockerill+Defense",
+   "students": "https://defense.johncockerill.com/en/campus-john-cockerill/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "jouav": {
+   "careers": "https://www.jouav.com/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "k2-space": {
+   "careers": "https://www.k2space.com/careers",
+   "students": null,
+   "jobs": 251,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Los Angeles": 199,
+    "Remote": 27,
+    "Seattle": 23,
+    "Washington": 1,
+    "Bellevue": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "kacific": {
+   "careers": "https://kacific.com/career/",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "kaman": {
+   "careers": "https://kaman.com/contact/careers/",
+   "students": null,
+   "jobs": 57,
+   "early": 6,
+   "via": "adp",
+   "cities": {
+    "Bloomfield": 15,
+    "Long Beach": 8,
+    "Tempe": 8,
+    "Lake Forest": 5,
+    "San Fernando": 4,
+    "San Clemente": 3,
+    "Colorado Springs": 3,
+    "Fountain": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "karman-space-defense": {
+   "careers": "https://job-boards.greenhouse.io/karmanspacedefense",
+   "students": "https://karman-sd.com/careers/internships/",
+   "jobs": 268,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Seattle": 121,
+    "Huntington Beach": 53,
+    "Corona": 30,
+    "South El Monte": 30,
+    "Salt Lake City": 24,
+    "Brea": 18,
+    "Gulfport": 15,
+    "Arlington": 12
+   },
+   "checked": "2026-12-07"
+  },
+  "kawasaki-heavy-industries-aerospace-systems-company": {
+   "careers": "https://global.kawasaki.com/en/corp/careers/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "kela-technologies": {
+   "careers": "https://kela.io/careers",
+   "students": null,
+   "jobs": 60,
+   "early": 1,
+   "via": "comeet",
+   "cities": {
+    "Tel Aviv": 28,
+    "Washington": 13,
+    "Los Angeles": 12,
+    "Abu Dhabi": 4,
+    "Gan HaShomron": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "kepler-communications": {
+   "careers": "https://kepler.space/careers/",
+   "students": null,
+   "jobs": 13,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Toronto": 12,
+    "Canada": 2,
+    "United States": 2,
+    "Remote": 2,
+    "Germany": 1,
+    "United Kingdom": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "kineis": {
+   "careers": "https://kineis.com/recrutement/",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "softy",
+   "checked": "2026-12-21"
+  },
+  "knds": {
+   "careers": "https://knds.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "kongsberg-gruppen": {
+   "careers": "https://www.kongsberg.com/careers/",
+   "students": "https://www.kongsberg.com/careers/students/",
+   "jobs": 67,
+   "early": null,
+   "via": "own_site",
+   "checked": "2026-12-16"
+  },
+  "kongsberg-satellite-services": {
+   "careers": "https://karriere.ksat.no/",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "SAP SuccessFactors (careers.ksat.no)",
+   "cities": {
+    "Tromsø": 4,
+    "Oslo": 2,
+    "Svalbard": 1
+   },
+   "checked": "2026-12-25"
+  },
+  "korea-aerospace-industries": {
+   "careers": "https://www.koreaaero.com/KO/Recruit/TypeOfTalent.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "kp-labs": {
+   "careers": "https://www.kplabs.space/career",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Gliwice": 4,
+    "Remote": 1
+   },
+   "checked": "2026-12-25"
+  },
+  "kratos-defense-security-solutions": {
+   "careers": "https://www.kratosdefense.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "kt-sat": {
+   "careers": "https://www.ktsat.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "l3harris-technologies": {
+   "careers": "https://careers.l3harris.com/en",
+   "students": "https://careers.l3harris.com/new-grads-and-interns",
+   "jobs": 2179,
+   "early": null,
+   "via": "radancy",
+   "cities": {
+    "Palm Bay": 245,
+    "Salt Lake City": 205,
+    "Rochester": 195,
+    "Camden": 162,
+    "Huntsville": 160,
+    "Greenville": 114,
+    "Melbourne": 114,
+    "Canoga Park": 79
+   },
+   "checked": "2026-12-09"
+  },
+  "landspace": {
+   "careers": "https://uq1h428xyc.jobs.feishu.cn/index",
+   "students": "https://uq1h428xyc.jobs.feishu.cn/522146/position/list",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "latecoere": {
+   "careers": "https://careers.latecoere.aero/?locale=fr_FR",
+   "students": null,
+   "jobs": 13,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-09"
+  },
+  "latitude": {
+   "careers": "https://www.latitude.eu/jobs/",
+   "students": null,
+   "jobs": 17,
+   "early": 4,
+   "via": "hollo",
+   "cities": {
+    "Reims": 16
+   },
+   "checked": "2026-12-22"
+  },
+  "leidos": {
+   "careers": "https://careers.leidos.com/",
+   "students": "https://careers.leidos.com/pages/intern-and-new-graduate-jobs",
+   "jobs": 2342,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Huntsville": 286,
+    "Remote": 212,
+    "Chantilly": 147,
+    "Reston": 107,
+    "Bethesda": 102,
+    "Annapolis Junction": 93,
+    "Canberra": 90,
+    "Alexandria": 71
+   },
+   "checked": "2026-12-14"
+  },
+  "leolabs": {
+   "careers": "https://leolabs.space/careers/",
+   "students": null,
+   "jobs": 43,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Menlo Park": 24,
+    "Remote": 15,
+    "Chantilly": 3,
+    "Denver": 3,
+    "Washington DC Metro": 1,
+    "Colorado": 1
+   },
+   "checked": "2026-12-08"
+  },
+  "leonardo": {
+   "careers": "https://www.leonardo.com/en/careers",
+   "students": "https://www.leonardo.com/en/careers/students-and-graduates",
+   "jobs": 814,
+   "early": 35,
+   "via": "workday",
+   "cities": {
+    "Edinburgh": 140,
+    "Rome": 123,
+    "Luton": 116,
+    "Turin": 106,
+    "Southampton": 68,
+    "Bristol": 60,
+    "Basildon": 49,
+    "Newcastle": 46
+   },
+   "checked": "2026-12-09"
+  },
+  "liebherr-aerospace": {
+   "careers": "https://www.liebherr.com/en-us/careers/careers-4294637",
+   "students": "https://www.liebherr.com/en-us/careers/students-4294676",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "lig-defense-aerospace": {
+   "careers": "https://www.ligdefenseaerospace.com/people/jobs.do",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "lockheed-martin": {
+   "careers": "https://www.lockheedmartin.com/en-us/careers/index.html",
+   "students": "https://www.lockheedmartin.com/en-us/careers/candidates/students-early-careers.html",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "loft-orbital": {
+   "careers": "https://loftorbital.com/careers/",
+   "students": null,
+   "jobs": 83,
+   "early": 5,
+   "via": "lever",
+   "cities": {
+    "Golden": 30,
+    "Toulouse": 22,
+    "San Francisco": 17,
+    "Abu Dhabi": 16,
+    "Remote": 5
+   },
+   "checked": "2026-12-07"
+  },
+  "lumir": {
+   "careers": "https://www.lumir-inc.com/recruit",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "lyntris": {
+   "careers": "https://www.lyntris.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "mach-industries": {
+   "careers": "https://machindustries.com/careers",
+   "students": null,
+   "jobs": 190,
+   "early": 17,
+   "via": "greenhouse",
+   "cities": {
+    "Huntington Beach": 153,
+    "Victorville": 28,
+    "San Francisco": 16,
+    "San Luis Obispo": 10
+   },
+   "checked": "2026-12-07"
+  },
+  "machina-labs": {
+   "careers": "https://machinalabs.ai/careers",
+   "students": null,
+   "jobs": 34,
+   "early": 1,
+   "via": "lever",
+   "cities": {
+    "Chatsworth": 33,
+    "Remote": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "magellan-aerospace": {
+   "careers": "https://magellan.aero/careers/",
+   "students": null,
+   "jobs": 116,
+   "early": 3,
+   "via": "SuccessFactors (North America) and PCRecruiter (Europe, APAC)",
+   "cities": {
+    "Winnipeg": 22,
+    "Llay": 15,
+    "Mississauga": 12,
+    "Corona": 9,
+    "Glendale": 9,
+    "West Babylon": 8,
+    "Marignane": 5,
+    "Haley Station": 5
+   },
+   "checked": "2026-12-23"
+  },
+  "makine-ve-kimya-endustrisi": {
+   "careers": "https://kariyer.mke.gov.tr/ilanlar",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "manna": {
+   "careers": "https://www.manna.aero/careers",
+   "students": null,
+   "jobs": 9,
+   "early": null,
+   "via": "workable",
+   "checked": "2026-12-14"
+  },
+  "marine-alutech": {
+   "careers": "https://www.marinealutech.com/careers/",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "own site"
+  },
+  "maris-tech": {
+   "careers": "https://www.maris-tech.com/about/join-us/",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-26"
+  },
+  "martin-baker": {
+   "careers": "https://martin-baker.com/careers/",
+   "students": "https://martin-baker.com/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "mazagon-dock-shipbuilders": {
+   "careers": "https://mazagondock.in/English/career/Career-Executives",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "mbda": {
+   "careers": "https://mbda.wd3.myworkdayjobs.com/it-IT/MBDA-Italy",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "md-helicopters": {
+   "careers": "https://www.mdhelicopters.com/about/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "mda-space": {
+   "careers": "https://mda.space/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "mercury-systems": {
+   "careers": "https://www.mrcy.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "merlin-labs": {
+   "careers": "https://merlinlabs.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "mildef-group": {
+   "careers": "https://careers.mildef.com/",
+   "students": "https://careers.mildef.com/pages/students",
+   "jobs": 33,
+   "early": null,
+   "via": "teamtailor",
+   "checked": "2026-12-14"
+  },
+  "milkor": {
+   "careers": "https://milkor.com/careers/",
+   "students": null,
+   "jobs": 34,
+   "early": 3,
+   "via": "own site",
+   "cities": {
+    "Cape Town": 23,
+    "Centurion": 11
+   },
+   "checked": "2026-12-26"
+  },
+  "mishra-dhatu-nigam": {
+   "careers": "https://midhani-india.in/department_hrd/career-at-midhani/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "mitsubishi-electric-space-systems": {
+   "careers": "https://www.mitsubishielectric.com/en/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "mitsubishi-heavy-industries-aircraft-defense-space": {
+   "careers": "https://www.mhi.com/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "momentus": {
+   "careers": "https://job-boards.greenhouse.io/momentus",
+   "students": null,
+   "jobs": 15,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Jose": 15
+   },
+   "checked": "2026-12-07"
+  },
+  "moog": {
+   "careers": "https://www.moog.com/careers.html",
+   "students": "https://www.moog.com/careers/students-and-early-careers.html",
+   "jobs": 544,
+   "early": 18,
+   "via": "workday",
+   "cities": {
+    "Buffalo": 213,
+    "Blacksburg": 41,
+    "Tewkesbury": 40,
+    "Torrance": 37,
+    "Phoenix": 33,
+    "Salt Lake City": 27,
+    "Wolverhampton": 19,
+    "Baguio City": 15
+   },
+   "checked": "2026-12-09"
+  },
+  "mtu-aero-engines": {
+   "careers": "https://www.mtu.de/careers/",
+   "students": "https://www.mtu.de/careers/students/",
+   "jobs": 372,
+   "early": 167,
+   "via": "own_site",
+   "cities": {
+    "Munich": 162,
+    "Hannover": 79,
+    "Ludwigsfelde": 46,
+    "Fort Worth": 27,
+    "Jasionka": 19,
+    "Nova Pazova": 17,
+    "Delta": 11,
+    "Rzeszów": 4
+   },
+   "checked": "2026-12-16"
+  },
+  "munitions-india": {
+   "careers": "https://munitionsindia.in/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "muon-space": {
+   "careers": "https://www.muonspace.com/careers/",
+   "students": null,
+   "jobs": 121,
+   "early": 13,
+   "via": "greenhouse",
+   "cities": {
+    "San Jose": 77,
+    "Remote": 15,
+    "Mountain View": 14,
+    "Northern VA": 9,
+    "Denver": 4,
+    "Woodbridge": 2
+   },
+   "checked": "2026-12-07"
+  },
+  "nammo": {
+   "careers": "https://www.nammo.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "nanoavionics": {
+   "careers": "https://nanoavionics.com/our-careers/",
+   "students": null,
+   "jobs": 24,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-20"
+  },
+  "nara-space-technology": {
+   "careers": "https://www.naraspace.com/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "naval-group": {
+   "careers": "https://www.naval-group.com/en/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "navantia": {
+   "careers": "https://www.navantia.es/en/careers/",
+   "students": null,
+   "jobs": 103,
+   "early": null,
+   "via": "jobs2web",
+   "cities": {
+    "San Fernando": 43,
+    "Puerto Real": 23,
+    "Madrid": 16,
+    "Cádiz": 6,
+    "Ferrol": 6,
+    "Fene": 3,
+    "Cartagena": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "nec-space-technologies": {
+   "careers": "https://group.nec/global/ja/recruit/",
+   "students": "https://group.nec/global/ja/recruit/nec-newgraduate/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "neros-technologies": {
+   "careers": "https://www.neros.tech/careers",
+   "students": null,
+   "jobs": 112,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Torrance": 96,
+    "Ukraine Office": 7,
+    "Washington": 3,
+    "Swindon": 3,
+    "Remote": 2,
+    "Tennessee": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "nextvision-stabilized-systems": {
+   "careers": "https://nextvision-sys.com/careers/",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "niloos",
+   "checked": "2026-12-22"
+  },
+  "nilesat": {
+   "careers": "https://nilesat.org/company/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "norsk-titanium": {
+   "careers": "https://www.norsktitanium.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "northwood-space": {
+   "careers": "https://www.northwoodspace.io/careers",
+   "students": null,
+   "jobs": 64,
+   "early": 2,
+   "via": "ashby",
+   "cities": {
+    "Torrance": 64,
+    "Washington D.C.": 10
+   },
+   "checked": "2026-12-07"
+  },
+  "observable-space": {
+   "careers": "https://jobs.ashbyhq.com/observable-space",
+   "students": null,
+   "jobs": 28,
+   "early": 1,
+   "via": "ashby",
+   "cities": {
+    "Los Angeles": 26,
+    "Detroit": 2,
+    "Adrian": 1,
+    "Deerfield": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "ohb": {
+   "careers": "https://career-ohb.csod.com/ux/ats/careersite/4/home?c=career-ohb&lang=de-DE",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "onebrief": {
+   "careers": "https://www.onebrief.com/careers",
+   "students": null,
+   "jobs": 42,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Remote": 25,
+    "United States": 24,
+    "Wiesbaden": 3,
+    "Orlando": 3,
+    "Colorado Springs": 3,
+    "Hybrid": 2,
+    "Joint Base Langley-Eustis": 1,
+    "Honolulu": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "open-cosmos": {
+   "careers": "https://www.open-cosmos.com/careers",
+   "students": null,
+   "jobs": 64,
+   "early": 1,
+   "via": "pinpoint",
+   "cities": {
+    "Didcot": 10,
+    "Barcelona": 6,
+    "Pallini": 6,
+    "Porto": 4,
+    "Coimbra": 2,
+    "Buenos Aires": 1,
+    "Munich": 1
+   },
+   "checked": "2026-12-20"
+  },
+  "optics11": {
+   "careers": "https://optics11.com/career/",
+   "students": null,
+   "jobs": 23,
+   "early": null,
+   "via": "recruitee",
+   "cities": {
+    "Amsterdam": 23
+   },
+   "checked": "2026-12-26"
+  },
+  "orbcomm": {
+   "careers": "https://www.orbcomm.com/careers",
+   "students": null,
+   "jobs": 17,
+   "early": null,
+   "via": "adp",
+   "cities": {
+    "Ottawa": 4,
+    "Sterling": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "orienspace": {
+   "careers": "https://www.orienspace.com/joinPage",
+   "students": null,
+   "jobs": 12,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Beijing": 12
+   },
+   "checked": "2026-12-21"
+  },
+  "oshkosh-defense": {
+   "careers": "https://oshkoshdefense.com/careers/",
+   "students": null,
+   "jobs": 49,
+   "early": 12,
+   "via": "workday",
+   "cities": {
+    "Spartanburg": 34,
+    "Oshkosh": 17,
+    "Remote": 2,
+    "Warren": 1,
+    "Greer": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "overland-ai-2": {
+   "careers": "https://www.overland.ai/careers",
+   "students": null,
+   "jobs": 63,
+   "early": null,
+   "via": "rippling",
+   "checked": "2026-12-09"
+  },
+  "palantir-technologies": {
+   "careers": "https://www.palantir.com/careers/",
+   "students": null,
+   "jobs": 302,
+   "early": 81,
+   "via": "lever",
+   "cities": {
+    "New York": 102,
+    "Washington": 68,
+    "London": 42,
+    "Palo Alto": 28,
+    "Seattle": 11,
+    "Denver": 9,
+    "Singapore": 5,
+    "Seoul": 5
+   },
+   "checked": "2026-12-07"
+  },
+  "panasonic-avionics": {
+   "careers": "https://www.panasonic.aero/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "paramount-group": {
+   "careers": "https://www.paramountgroup.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "paras-defence-and-space-technologies": {
+   "careers": "https://parasdefence.com/career",
+   "students": null,
+   "jobs": 28,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "parry-labs": {
+   "careers": "https://parrylabs.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "patria": {
+   "careers": "https://www.patriagroup.com/working-with-patria/why-work-with-us",
+   "students": null,
+   "jobs": 29,
+   "early": null,
+   "via": "teamtailor",
+   "cities": {
+    "Hämeenlinna": 14,
+    "Tampere": 14,
+    "Halli": 4,
+    "Helsinki": 3,
+    "Utti": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "pdw": {
+   "careers": "https://ats.rippling.com/pdwcareers/jobs",
+   "students": null,
+   "jobs": 31,
+   "early": null,
+   "via": "rippling",
+   "checked": "2026-12-09"
+  },
+  "pearson-engineering": {
+   "careers": "https://www.pearson-eng.com/careers/",
+   "students": null,
+   "jobs": 9,
+   "early": null,
+   "via": "eploy",
+   "cities": {
+    "Newcastle upon Tyne": 9
+   },
+   "checked": "2026-12-22"
+  },
+  "pilatus-aircraft": {
+   "careers": "https://www.pilatus-aircraft.com/en/jobs",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "pindad": {
+   "careers": "https://www.pindad.com/career-info",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "piper-aircraft": {
+   "careers": "https://www.piper.com/careers/",
+   "students": null,
+   "jobs": 96,
+   "early": 6,
+   "via": "irecruit",
+   "checked": "2026-12-20"
+  },
+  "planet": {
+   "careers": "https://www.planet.com/company/careers/",
+   "students": null,
+   "jobs": 109,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "San Francisco": 27,
+    "Remote": 25,
+    "Berlin": 19,
+    "Arlington": 12,
+    "Ljubljana": 9,
+    "Haarlem": 6,
+    "Denver": 3,
+    "Washington": 2
+   },
+   "checked": "2026-12-07"
+  },
+  "pld-space": {
+   "careers": "https://www.pldspace.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "polaris-raumflugzeuge": {
+   "careers": "https://www.polaris-raumflugzeuge.de/career",
+   "students": null,
+   "jobs": 13,
+   "early": 1,
+   "via": "personio",
+   "cities": {
+    "Bremen": 13
+   },
+   "checked": "2026-12-22"
+  },
+  "portal-space-systems": {
+   "careers": "https://www.portalsystems.space/careers",
+   "students": null,
+   "jobs": 24,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Bothell": 24
+   },
+   "checked": "2026-12-07"
+  },
+  "poseidon-aerospace": {
+   "careers": "https://www.poseidonaero.com/careers",
+   "students": null,
+   "jobs": 22,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Alameda": 21,
+    "Washington": 1
+   }
+  },
+  "powerus": {
+   "careers": "https://www.power.us/careers",
+   "students": "https://www.power.us/careers/internships",
+   "jobs": 79,
+   "early": null,
+   "via": "own site"
+  },
+  "prodrone": {
+   "careers": "https://www.prodrone.com/en/careers",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-26"
+  },
+  "pzl-mielec": {
+   "careers": "https://pzlmielec.pl/kariera/oferty-pracy",
+   "students": "https://pzlmielec.pl/kariera/studenci-i-absolwenci",
+   "jobs": 1,
+   "early": null,
+   "via": "own site with eRecruiter forms",
+   "cities": {
+    "Mielec": 1
+   },
+   "checked": "2026-12-25"
+  },
+  "qinetiq": {
+   "careers": "https://www.qinetiq.com/en/careers",
+   "students": "https://www.qinetiq.com/en/careers/early-careers",
+   "jobs": 194,
+   "early": null,
+   "via": "successfactors,jobs2web",
+   "checked": "2026-12-15"
+  },
+  "quantum-space": {
+   "careers": "https://job-boards.greenhouse.io/quantumspacellc",
+   "students": null,
+   "jobs": 52,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Rockville": 40,
+    "Hawthorne": 30,
+    "Tulsa": 13,
+    "Remote": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "quantum-systems": {
+   "careers": "https://quantum-systems.com/career-at-quantum-systems/",
+   "students": null,
+   "jobs": 214,
+   "early": 17,
+   "via": "recruitee",
+   "cities": {
+    "Gilching": 140,
+    "Kyiv": 24,
+    "Tallinn": 12,
+    "Brașov": 11,
+    "Göppingen": 8,
+    "Landshut": 6,
+    "Weßling": 4,
+    "Rostock": 3
+   },
+   "checked": "2026-12-26"
+  },
+  "quickstep": {
+   "careers": "https://www.quickstep.com.au/working-with-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "radionor-communications": {
+   "careers": "https://radionor.no/about-us/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "raphe-mphibr": {
+   "careers": "https://www.raphe.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "red-cat-holdings": {
+   "careers": "https://redcat.red/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "redwire": {
+   "careers": "https://rdw.com/careers/",
+   "students": null,
+   "jobs": 97,
+   "early": 3,
+   "via": "own site",
+   "cities": {
+    "Goleta": 29,
+    "Chantilly": 15,
+    "Littleton": 13,
+    "Kruibeke": 12,
+    "Marlborough": 7,
+    "Albuquerque": 7,
+    "Remote": 5,
+    "Longmont": 4
+   },
+   "checked": "2026-12-22"
+  },
+  "reflect-orbital": {
+   "careers": "https://www.reflectorbital.com/careers",
+   "students": null,
+   "jobs": 16,
+   "early": 5,
+   "via": "ashby",
+   "cities": {
+    "Hawthorne": 15,
+    "Washington": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "reflex-aerospace": {
+   "careers": "https://www.reflexaerospace.com/careers",
+   "students": null,
+   "jobs": 20,
+   "early": null,
+   "via": "personio",
+   "cities": {
+    "Berlin": 17,
+    "München": 8,
+    "Ottobrunn": 3
+   },
+   "checked": "2026-12-07"
+  },
+  "regent": {
+   "careers": "https://www.regentcraft.com/careers",
+   "students": null,
+   "jobs": 85,
+   "early": 23,
+   "via": "ashby",
+   "cities": {
+    "North Kingstown": 82,
+    "Washington": 3
+   },
+   "checked": "2026-12-21"
+  },
+  "relativity-space": {
+   "careers": "https://www.relativityspace.com/careers",
+   "students": null,
+   "jobs": 400,
+   "early": 20,
+   "via": "greenhouse",
+   "cities": {
+    "Long Beach": 332,
+    "Cape Canaveral": 37
+   },
+   "checked": "2026-12-14"
+  },
+  "reliable-robotics-2": {
+   "careers": "https://reliable.co/careers",
+   "students": null,
+   "jobs": 73,
+   "early": 16,
+   "via": "ashby",
+   "cities": {
+    "Mountain View": 61,
+    "Remote": 21,
+    "Seattle": 18,
+    "San Diego": 12,
+    "San Martin": 4,
+    "Albuquerque": 2
+   },
+   "checked": "2026-12-07"
+  },
+  "renk": {
+   "careers": "https://www.renk.com/en/career/why-renk",
+   "students": "https://www.renk.com/en/career/career-at-renk#Apprenticesandstudents",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "reorbit": {
+   "careers": "https://careers.reorbit.space/jobs",
+   "students": null,
+   "jobs": 20,
+   "early": null,
+   "via": "teamtailor",
+   "cities": {
+    "Helsinki": 18,
+    "Bengaluru": 13
+   },
+   "checked": "2026-12-21"
+  },
+  "rheinmetall": {
+   "careers": "https://www.rheinmetall.com/de/karriere/aktuelle-stellenangebote",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "rivet-industries": {
+   "careers": "https://jobs.ashbyhq.com/rivet",
+   "students": null,
+   "jobs": 39,
+   "early": 3,
+   "via": "ashby",
+   "cities": {
+    "San Jose": 22,
+    "Washington": 11,
+    "Bellevue": 4,
+    "Los Angeles": 2
+   },
+   "checked": "2026-12-21"
+  },
+  "robin-radar-systems": {
+   "careers": "https://careers.robinradar.com/vacancies",
+   "students": null,
+   "jobs": 22,
+   "early": 1,
+   "via": "ashby",
+   "cities": {
+    "Delft": 19,
+    "Dulles": 3
+   },
+   "checked": "2026-12-26"
+  },
+  "robinson-helicopter-company": {
+   "careers": "https://www.robinsonheli.com/mission/getting-the-job-done",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "rocket-factory-augsburg": {
+   "careers": "https://www.rfa.space/career/",
+   "students": null,
+   "jobs": 65,
+   "early": 19,
+   "via": "greenhouse",
+   "cities": {
+    "Augsburg": 59,
+    "Shetland Islands": 3,
+    "Inverness": 3
+   },
+   "checked": "2026-12-08"
+  },
+  "rolls-royce": {
+   "careers": "https://careers.rolls-royce.com/en",
+   "students": "https://careers.rolls-royce.com/en/students-and-graduates",
+   "jobs": 540,
+   "early": null,
+   "via": "workday",
+   "checked": "2026-12-14"
+  },
+  "rtx": {
+   "careers": "https://careers.rtx.com/global/en",
+   "students": null,
+   "jobs": 3579,
+   "early": 91,
+   "via": "workday",
+   "cities": {
+    "Tucson": 243,
+    "Mckinney": 179,
+    "Tewksbury": 173,
+    "Cedar Rapids": 164,
+    "Andover": 154,
+    "Marlborough": 110,
+    "El Segundo": 105,
+    "Woburn": 77
+   },
+   "checked": "2026-12-14"
+  },
+  "saab": {
+   "careers": "https://www.saab.com/career",
+   "students": "https://www.saab.com/career/students",
+   "jobs": 566,
+   "early": 4,
+   "via": "own portal",
+   "checked": "2026-12-09"
+  },
+  "sabca": {
+   "careers": "https://www.sabca.be/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "saildrone": {
+   "careers": "https://www.saildrone.com/careers",
+   "students": null,
+   "jobs": 44,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Alameda": 32,
+    "Dubai": 4,
+    "Washington": 3,
+    "Abu Dhabi": 3,
+    "Remote": 1
+   },
+   "checked": "2026-12-16"
+  },
+  "saronic-2": {
+   "careers": "https://www.saronic.com/careers",
+   "students": null,
+   "jobs": 323,
+   "early": 10,
+   "via": "ashby",
+   "cities": {
+    "Austin": 221,
+    "Franklin": 55,
+    "Arlington": 27,
+    "Brownsville": 23,
+    "New Orleans": 20,
+    "San Diego": 19,
+    "Virginia Beach": 10,
+    "Remote": 7
+   },
+   "checked": "2026-12-07"
+  },
+  "satellogic": {
+   "careers": "https://satellogic.com/company/careers/",
+   "students": null,
+   "jobs": 10,
+   "early": null,
+   "via": "bamboohr",
+   "cities": {
+    "Buenos Aires": 2,
+    "Buenos Aires / Cordoba": 2
+   },
+   "checked": "2026-12-09"
+  },
+  "satlantis": {
+   "careers": "https://satlantis.com/careers/",
+   "students": null,
+   "jobs": 15,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Bilbao": 14,
+    "Gainesville": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "satrec-initiative": {
+   "careers": "https://www.satreci.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "satvu": {
+   "careers": "https://www.satellitevu.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "scanway": {
+   "careers": "https://scanway.pl/kariera/",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Wrocław": 3
+   }
+  },
+  "schiebel": {
+   "careers": "https://career.schiebel.net/",
+   "students": null,
+   "jobs": 9,
+   "early": 2,
+   "via": "rexx",
+   "cities": {
+    "Wiener Neustadt": 5,
+    "Vienna": 4
+   },
+   "checked": "2026-12-22"
+  },
+  "scout-ai-2": {
+   "careers": "https://scoutco.ai/company/",
+   "students": null,
+   "jobs": 41,
+   "early": 6,
+   "via": "ashby",
+   "cities": {
+    "Sunnyvale": 30,
+    "Paso Robles": 8,
+    "Remote": 7,
+    "Washington D.C.": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "senior-plc": {
+   "careers": "https://careers.smartrecruiters.com/SeniorPlc1",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "sensofusion": {
+   "careers": "https://careers.sensofusion.com/jobs",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": "teamtailor",
+   "cities": {
+    "Vantaa": 6,
+    "Canada": 3,
+    "United Kingdom": 2
+   },
+   "checked": "2026-12-21"
+  },
+  "sentrycs": {
+   "careers": "https://sentrycs.com/careers/",
+   "students": null,
+   "jobs": 20,
+   "early": null,
+   "via": "own site (Comeet positions)",
+   "cities": {
+    "Tel Aviv": 11,
+    "Huntsville": 3,
+    "Central Europe": 2,
+    "Insignito": 2,
+    "APAC": 1,
+    "United States": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "ses": {
+   "careers": "https://www.ses.com/company/careers",
+   "students": "https://www.ses.com/company/careers/interns-students",
+   "jobs": 115,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-09"
+  },
+  "shield-ai-2": {
+   "careers": "https://shield.ai/careers/",
+   "students": null,
+   "jobs": 704,
+   "early": 33,
+   "via": "ashby",
+   "cities": {
+    "Seattle": 216,
+    "Dallas": 174,
+    "San Diego": 126,
+    "Arlington": 109,
+    "Remote": 33,
+    "San Mateo": 33,
+    "Melbourne": 30,
+    "London": 25
+   },
+   "checked": "2026-12-07"
+  },
+  "shinmaywa-aircraft-division": {
+   "careers": "https://www.shinmaywa.co.jp/recruit.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "sidus-space": {
+   "careers": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=274f5796-403b-41e3-b324-309840b20c85&ccId=19000101_000001&lang=en_US",
+   "students": null,
+   "jobs": 10,
+   "early": null,
+   "via": "adp",
+   "cities": {
+    "Cape Canaveral": 10
+   },
+   "checked": "2026-12-14"
+  },
+  "sierra-nevada-corporation": {
+   "careers": "https://www.sncorp.com/careers",
+   "students": "https://www.sncorp.com/careers/students-early-career",
+   "jobs": 366,
+   "early": 11,
+   "via": "workday",
+   "cities": {
+    "Lone Tree": 147,
+    "Plano": 62,
+    "Sparks": 51,
+    "Hagerstown": 44,
+    "Dayton": 42,
+    "Shalimar": 20,
+    "Clovis": 13,
+    "Greenville": 13
+   },
+   "checked": "2026-12-09"
+  },
+  "sky-perfect-jsat": {
+   "careers": "https://www.skyperfectjsat.space/recruit",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "skydio-2": {
+   "careers": "https://www.skydio.com/careers",
+   "students": null,
+   "jobs": 184,
+   "early": 27,
+   "via": "ashby",
+   "cities": {
+    "San Mateo": 90,
+    "Remote": 54,
+    "Hayward": 22,
+    "Zurich": 11,
+    "Tampere": 3,
+    "Tokyo": 3,
+    "US CA San Mateo": 2,
+    "Singapore": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "skydrive": {
+   "careers": "https://skydrive.co.jp/careers/",
+   "students": null,
+   "jobs": 70,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Aichi": 45,
+    "Tokyo": 17,
+    "Toyoyama": 16,
+    "Osaka": 5,
+    "Iwata": 3,
+    "Toyota Base": 2,
+    "USA": 1,
+    "Nagoya": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "skyeton": {
+   "careers": "https://skyeton.com/vacancy/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "skyroot-aerospace": {
+   "careers": "https://www.skyroot.in/careers",
+   "students": null,
+   "jobs": 49,
+   "early": null,
+   "via": "zoho recruit",
+   "cities": {
+    "Hyderabad": 49
+   },
+   "checked": "2026-12-20"
+  },
+  "skyrora": {
+   "careers": "https://skyrora.com/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-22"
+  },
+  "skyryse": {
+   "careers": "https://www.skyryse.com/careers",
+   "students": null,
+   "jobs": 26,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "El Segundo": 23,
+    "Camarillo": 3
+   },
+   "checked": "2026-12-20"
+  },
+  "smack-technologies": {
+   "careers": "https://smacktechnologies.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "sonaca": {
+   "careers": "https://www.sonaca.com/jobs/",
+   "students": null,
+   "jobs": 69,
+   "early": 2,
+   "via": "workday",
+   "cities": {
+    "St. Charles": 12,
+    "Charleroi": 10,
+    "Mirabel": 10,
+    "Auburn": 8,
+    "Cottonwood Falls": 8,
+    "Washington, MO": 7,
+    "Vista": 5,
+    "San Diego": 4
+   },
+   "checked": "2026-12-14"
+  },
+  "space-forge": {
+   "careers": "https://www.spaceforge.com/careers",
+   "students": null,
+   "jobs": 14,
+   "early": null,
+   "via": "workable",
+   "cities": {
+    "Cardiff": 14
+   },
+   "checked": "2026-12-20"
+  },
+  "spacebel": {
+   "careers": "https://career.spacebel.com/en/index.aspx",
+   "students": null,
+   "jobs": 14,
+   "early": 1,
+   "via": "own site",
+   "cities": {
+    "Hoeilaart": 6,
+    "Liège": 5,
+    "Labège": 3,
+    "Brussels": 1,
+    "Toulouse": 1
+   },
+   "checked": "2026-12-20"
+  },
+  "spacex": {
+   "careers": "https://www.spacex.com/careers/",
+   "students": null,
+   "jobs": 3374,
+   "early": 50,
+   "via": "greenhouse",
+   "cities": {
+    "Hawthorne": 803,
+    "Bastrop": 567,
+    "Starbase": 495,
+    "Redmond": 393,
+    "Palo Alto": 224,
+    "Memphis": 155,
+    "Cape Canaveral": 154,
+    "Washington": 85
+   },
+   "checked": "2026-12-07"
+  },
+  "spire-global": {
+   "careers": "https://spire.com/careers/",
+   "students": null,
+   "jobs": 21,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Boulder": 6,
+    "Washington": 5,
+    "Washington DC": 4,
+    "Munich": 3,
+    "Glasgow": 3
+   },
+   "checked": "2026-12-07"
+  },
+  "src-inc": {
+   "careers": "https://www.srcinc.com/careers",
+   "students": null,
+   "jobs": 76,
+   "early": 5,
+   "via": "jobvite",
+   "cities": {
+    "Syracuse": 38,
+    "Fairborn": 11,
+    "San Antonio": 6,
+    "Washington": 1,
+    "Tampa": 1,
+    "Miami": 1
+   },
+   "checked": "2026-12-20"
+  },
+  "ssc-space": {
+   "careers": "https://sscspace.com/career/job-opportunities/",
+   "students": "https://sscspace.com/career/student/",
+   "jobs": 76,
+   "early": 4,
+   "via": "own site",
+   "cities": {
+    "Solna": 17,
+    "Gilching": 10,
+    "Spring House, PA": 8,
+    "Kiruna": 8,
+    "Darmstadt": 5,
+    "Milan": 3,
+    "Madrid ESAC": 2,
+    "Noordwijk ESTEC": 2
+   },
+   "checked": "2026-12-22"
+  },
+  "st-engineering": {
+   "careers": "https://www.stengg.com/en/careers/",
+   "students": "https://www.stengg.com/en/careers/internship-programme/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "star-catcher-industries": {
+   "careers": "https://www.star-catcher.com/careers",
+   "students": "https://www.star-catcher.com/internships",
+   "jobs": 43,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Jacksonville": 43
+   },
+   "checked": "2026-12-07"
+  },
+  "starcloud": {
+   "careers": "https://starcloud.octbr.ai/",
+   "students": null,
+   "jobs": 18,
+   "early": null,
+   "via": "octbr",
+   "cities": {
+    "Woodinville": 18
+   },
+   "checked": "2026-12-21"
+  },
+  "starfish-space": {
+   "careers": "https://www.starfishspace.com/careers/",
+   "students": null,
+   "jobs": 14,
+   "early": 7,
+   "via": "ashby",
+   "cities": {
+    "Tukwila": 13,
+    "Littleton": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "stark": {
+   "careers": "https://stark-defence.com/en/career",
+   "students": null,
+   "jobs": 182,
+   "early": 8,
+   "via": "greenhouse",
+   "cities": {
+    "Munich": 87,
+    "Berlin": 45,
+    "Kyiv": 19,
+    "Thessaloniki": 18,
+    "Stockholm": 5,
+    "Swindon": 3,
+    "Oxford": 1,
+    "Gotha": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "stoke-space": {
+   "careers": "https://www.stokespace.com/careers",
+   "students": "https://www.stokespace.com/internships",
+   "jobs": 77,
+   "early": 4,
+   "via": "Greenhouse",
+   "cities": {
+    "Kent": 61,
+    "Cape Canaveral": 9,
+    "Moses Lake": 8
+   },
+   "checked": "2026-12-23"
+  },
+  "stratolaunch": {
+   "careers": "https://www.stratolaunch.com/careers/",
+   "students": null,
+   "jobs": 85,
+   "early": 8,
+   "via": "greenhouse",
+   "cities": {
+    "Mojave": 85
+   },
+   "checked": "2026-12-08"
+  },
+  "subaru-aerospace-company": {
+   "careers": "https://www.subaru.co.jp/recruit/",
+   "students": "https://www.subaru.co.jp/recruit/guide/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "swissto12": {
+   "careers": "https://swissto12.com/careers/",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "hibob",
+   "cities": {
+    "Lausanne": 5
+   },
+   "checked": "2026-12-20"
+  },
+  "tata-advanced-systems": {
+   "careers": "https://www.tataadvancedsystems.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "tekever": {
+   "careers": "https://careers.tekever.com/",
+   "students": null,
+   "jobs": 123,
+   "early": null,
+   "via": "teamtailor",
+   "checked": "2026-12-14"
+  },
+  "teledyne-technologies": {
+   "careers": "https://www.teledyne.com/careers",
+   "students": null,
+   "jobs": 844,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Huntsville": 98,
+    "Rancho Cordova": 48,
+    "Goleta": 47,
+    "Billerica": 30,
+    "Wilsonville": 28,
+    "Mountain View": 27,
+    "Waterloo": 25,
+    "Bromont": 24
+   },
+   "checked": "2026-12-19"
+  },
+  "telesat": {
+   "careers": "https://www.telesat.com/careers/",
+   "students": null,
+   "jobs": 52,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Ottawa": 40,
+    "Bethesda": 5,
+    "Remote": 5,
+    "Gatineau": 4,
+    "London": 1,
+    "Florida": 1,
+    "Melbourne": 1,
+    "Sydney": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "terma": {
+   "careers": "https://www.terma.com/join-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "terra-drone": {
+   "careers": "https://terra-drone.net/recruit",
+   "students": "https://terra-drone.net/terrapost/21312",
+   "jobs": 29,
+   "early": null,
+   "via": "herp",
+   "checked": "2026-12-15"
+  },
+  "terra-industries": {
+   "careers": "https://www.terraindustries.co/careers",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "London": 3,
+    "Abuja": 1
+   }
+  },
+  "terran-orbital": {
+   "careers": "https://terranorbital.com/careers/",
+   "students": null,
+   "jobs": 21,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Irvine": 19,
+    "Santa Maria": 2
+   },
+   "checked": "2026-12-07"
+  },
+  "textron": {
+   "careers": "https://careers.textron.com/",
+   "students": "https://careers.textron.com/interns-and-entry-level/",
+   "jobs": 513,
+   "early": 45,
+   "via": "taleo",
+   "cities": {
+    "Hunt Valley": 75,
+    "Wilmington": 70,
+    "Wichita": 60,
+    "Fort Worth": 37,
+    "Augusta": 26,
+    "Mirabel": 25,
+    "New Orleans": 19,
+    "Williamsport": 15
+   },
+   "checked": "2026-12-20"
+  },
+  "thales": {
+   "careers": "https://careers.thalesgroup.com/global/en",
+   "students": "https://careers.thalesgroup.com/global/en/studentandgraduates2",
+   "jobs": 3562,
+   "early": null,
+   "via": "phenom",
+   "cities": {
+    "Élancourt": 305,
+    "Toulouse": 287,
+    "Vélizy-Villacoublay": 269,
+    "Limours": 156,
+    "Gennevilliers": 131,
+    "Brest": 111,
+    "La Ferté-Saint-Aubin": 107,
+    "Bordeaux": 106
+   },
+   "checked": "2026-12-09"
+  },
+  "the-exploration-company": {
+   "careers": "https://www.exploration.space/careers",
+   "students": "https://www.exploration.space/internships",
+   "jobs": 131,
+   "early": 8,
+   "via": "ashby",
+   "cities": {
+    "Munich": 73,
+    "Bordeaux": 50,
+    "Houston": 13,
+    "Turin": 11,
+    "California": 3,
+    "Luxembourg": 3,
+    "Düsseldorf": 2,
+    "France": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "thinkom-solutions": {
+   "careers": "https://www.thinkom.com/careers",
+   "students": null,
+   "jobs": 17,
+   "early": null,
+   "via": "bamboohr",
+   "cities": {
+    "Hawthorne": 14,
+    "Oklahoma City": 3
+   },
+   "checked": "2026-12-17"
+  },
+  "tiberius-aerospace": {
+   "careers": "https://www.tiberius.com/join-us",
+   "students": null,
+   "jobs": 31,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Orange County": 17,
+    "Tucson": 11,
+    "Newport Beach": 2,
+    "Remote": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "tkms": {
+   "careers": "https://www.tkmsgroup.com/career",
+   "students": "https://www.tkmsgroup.com/career/undergraduates-and-graduates",
+   "jobs": 284,
+   "early": null,
+   "via": "talentlink",
+   "checked": "2026-12-09"
+  },
+  "tomorrow-io": {
+   "careers": "https://www.tomorrow.io/careers/",
+   "students": null,
+   "jobs": 18,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Golden": 6,
+    "Remote": 4,
+    "Boston": 4,
+    "Washington": 2,
+    "21 Ha'Arba'a St.": 1,
+    "Caribbean": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "true-anomaly": {
+   "careers": "https://www.trueanomaly.space/careers",
+   "students": null,
+   "jobs": 215,
+   "early": 3,
+   "via": "greenhouse",
+   "cities": {
+    "Long Beach": 189,
+    "Denver": 169,
+    "Washington": 49,
+    "Colorado Springs": 9,
+    "Remote": 2,
+    "Washington DC": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "turion-space": {
+   "careers": "https://www.turionspace.com/careers",
+   "students": null,
+   "jobs": 15,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Irvine": 13,
+    "CA": 2
+   },
+   "checked": "2026-12-07"
+  },
+  "turkish-aerospace": {
+   "careers": "https://kariyer.tusas.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-09"
+  },
+  "tusas-engine-industries": {
+   "careers": "https://www.tei.com.tr/en/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "tytan-technologies": {
+   "careers": "https://www.tytan-technologies.com/careers",
+   "students": null,
+   "jobs": 47,
+   "early": 2,
+   "via": "recruitee",
+   "cities": {
+    "Munich": 42,
+    "Berlin": 5
+   },
+   "checked": "2026-12-21"
+  },
+  "uforce": {
+   "careers": "https://www.uforce.com/careers",
+   "students": null,
+   "jobs": 53,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Remote": 22,
+    "United Kingdom - London": 20,
+    "United States": 18,
+    "United Kingdom": 11,
+    "Portugal": 7,
+    "Virginia": 4,
+    "Poland": 4,
+    "Germany": 2
+   },
+   "checked": "2026-12-07"
+  },
+  "ukrainian-defense-industry": {
+   "careers": "https://ukroboronprom.com.ua/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "united-launch-alliance": {
+   "careers": "https://jobs.ulalaunch.com/",
+   "students": "https://www.ulalaunch.com/careers/internships",
+   "jobs": 165,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-09"
+  },
+  "unseenlabs": {
+   "careers": "https://careers.werecruit.io/en/unseenlabs",
+   "students": null,
+   "jobs": 37,
+   "early": null,
+   "via": "werecruit",
+   "checked": "2026-12-14"
+  },
+  "unusual-machines": {
+   "careers": "https://www.unusualmachines.com/careers/",
+   "students": null,
+   "jobs": 20,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Orlando": 15,
+    "Torrance": 5
+   },
+   "checked": "2026-12-21"
+  },
+  "ursa-major": {
+   "careers": "https://ursamajor.com/careers/",
+   "students": null,
+   "jobs": 137,
+   "early": 7,
+   "via": "greenhouse",
+   "cities": {
+    "Berthoud": 118,
+    "Longmont": 12,
+    "Remote": 4,
+    "Youngstown": 1,
+    "Galeton": 1,
+    "Washington D.C.": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "uvision-air": {
+   "careers": "https://uvisionuav.com/careers/",
+   "students": null,
+   "jobs": 13,
+   "early": null,
+   "via": "comeet",
+   "checked": "2026-12-20"
+  },
+  "vannevar-labs": {
+   "careers": "https://www.vannevarlabs.com/careers/open-roles/",
+   "students": null,
+   "jobs": 34,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 19,
+    "Washington": 10,
+    "San Diego": 4,
+    "Tampa": 3,
+    "Norfolk": 2,
+    "Honolulu": 1,
+    "Minneapolis": 1,
+    "Raleigh": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "vantor": {
+   "careers": "https://vantor.com/careers/",
+   "students": null,
+   "jobs": 157,
+   "early": 1,
+   "via": "workday",
+   "cities": {
+    "Westminster": 53,
+    "Herndon": 49,
+    "Remote": 25,
+    "McLean": 14,
+    "El Segundo": 13,
+    "Longmont": 8,
+    "Arlington": 6,
+    "Reston": 6
+   },
+   "checked": "2026-12-09"
+  },
+  "varda-space-industries": {
+   "careers": "https://www.varda.com/careers",
+   "students": null,
+   "jobs": 116,
+   "early": 15,
+   "via": "greenhouse",
+   "cities": {
+    "El Segundo": 114,
+    "Washington": 2,
+    "Honolulu": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "vast-2": {
+   "careers": "https://www.vastspace.com/careers",
+   "students": null,
+   "jobs": 200,
+   "early": 3,
+   "via": "greenhouse",
+   "cities": {
+    "Long Beach": 183,
+    "Hawthorne": 7,
+    "Mojave": 6,
+    "Paris": 3,
+    "Houston": 1,
+    "Washington": 1,
+    "Pennsylvania": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "vatn-systems": {
+   "careers": "https://www.vatn.com/careers",
+   "students": null,
+   "jobs": 16,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Bristol RI": 10,
+    "Bristol": 3,
+    "Washington D.C.": 1,
+    "Washington D.C": 1,
+    "Tiverton RI": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "venus-aerospace": {
+   "careers": "https://www.venusaero.com/careers",
+   "students": null,
+   "jobs": 25,
+   "early": 1,
+   "via": "lever",
+   "cities": {
+    "Houston": 21,
+    "Remote": 3,
+    "Oceanside": 1
+   },
+   "checked": "2026-12-07"
+  },
+  "vertical-aerospace": {
+   "careers": "https://jobs.ashbyhq.com/vertical-aerospace",
+   "students": null,
+   "jobs": 9,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Bristol": 7,
+    "Remote": 2
+   },
+   "checked": "2026-12-14"
+  },
+  "viasat": {
+   "careers": "https://careers.viasat.com/",
+   "students": "https://careers.viasat.com/earlycareers",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "virgin-galactic": {
+   "careers": "https://vgcareers.virgingalactic.com/global/en/",
+   "students": null,
+   "jobs": 65,
+   "early": null,
+   "via": "phenom",
+   "cities": {
+    "Truth or Consequences": 29,
+    "Tustin": 25,
+    "Phoenix-Mesa": 6,
+    "Mojave": 4,
+    "Las Cruces": 1
+   },
+   "checked": "2026-12-09"
+  },
+  "volant-aerotech": {
+   "careers": "https://www.volantaerotech.com/join.html",
+   "students": null,
+   "jobs": 9,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Shanghai": 7,
+    "Zigong": 2
+   },
+   "checked": "2026-12-26"
+  },
+  "volatus-aerospace": {
+   "careers": "https://volatusaerospace.com/careers/",
+   "students": null,
+   "jobs": 10,
+   "early": null,
+   "via": "bamboohr",
+   "cities": {
+    "Edmonton": 5,
+    "Hampshire": 3,
+    "Mirabel": 1,
+    "Vaughan": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "volocopter": {
+   "careers": "https://www.volocopter.com/en/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-08"
+  },
+  "voyager-technologies": {
+   "careers": "https://voyagertechnologies.com/company/join-us/",
+   "students": null,
+   "jobs": 202,
+   "early": 7,
+   "via": "greenhouse",
+   "cities": {
+    "Long Beach": 37,
+    "Remote": 35,
+    "Folsom": 33,
+    "Pittsburgh": 30,
+    "San Diego": 29,
+    "Reno": 27,
+    "Pueblo": 27,
+    "Huntsville": 12
+   },
+   "checked": "2026-12-07"
+  },
+  "wb-group": {
+   "careers": "https://kariera.wbgroup.com/",
+   "students": null,
+   "jobs": 54,
+   "early": null,
+   "via": "softgarden"
+  },
+  "weibel-scientific": {
+   "careers": "https://www.weibelradars.com/open-positions/",
+   "students": null,
+   "jobs": 26,
+   "early": 3,
+   "via": "hr-manager",
+   "checked": "2026-12-22"
+  },
+  "williams-international": {
+   "careers": "https://www.williams-int.com/careers/",
+   "students": "https://www.williams-int.com/internships/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "wing": {
+   "careers": "https://wing.com/careers",
+   "students": "https://wing.com/careers/internships",
+   "jobs": 43,
+   "early": 3,
+   "via": "greenhouse",
+   "cities": {
+    "Palo Alto": 31,
+    "Remote": 12,
+    "Dallas": 2,
+    "Durham": 2
+   },
+   "checked": "2026-12-08"
+  },
+  "wingcopter": {
+   "careers": "https://wingcopter.com/careers",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "personio",
+   "cities": {
+    "Weiterstadt": 8
+   },
+   "checked": "2026-12-07"
+  },
+  "wingtra": {
+   "careers": "https://wingtra.com/company/career/",
+   "students": null,
+   "jobs": 8,
+   "early": 1,
+   "via": "lever",
+   "cities": {
+    "Zurich": 7,
+    "Remote": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "wisk-aero": {
+   "careers": "https://wisk.aero/careers",
+   "students": "https://wisk.aero/internships",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-26"
+  },
+  "woodward": {
+   "careers": "https://www.woodward.com/careers/",
+   "students": null,
+   "jobs": 170,
+   "early": 4,
+   "via": "workday",
+   "cities": {
+    "Niles": 37,
+    "Rockford": 32,
+    "Niepolomice": 14,
+    "Glatten": 13,
+    "Aken": 12,
+    "Zeeland": 9,
+    "Stuttgart": 8,
+    "Peterborough": 7
+   },
+   "checked": "2026-12-09"
+  },
+  "x-bow-systems": {
+   "careers": "https://xbowsystems.applicantpro.com/jobs/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "xona-space-systems": {
+   "careers": "https://www.xonaspace.com/careers#openings",
+   "students": null,
+   "jobs": 61,
+   "early": 1,
+   "via": "ashby",
+   "cities": {
+    "Burlingame": 50,
+    "Montreal": 9,
+    "London": 2
+   },
+   "checked": "2026-12-07"
+  },
+  "xtend": {
+   "careers": "https://xtend.me/careers/",
+   "students": null,
+   "jobs": 19,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Tampa": 11,
+    "Tel Aviv": 7,
+    "Swindon": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "zen-technologies": {
+   "careers": "https://www.zentechnologies.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-07"
+  },
+  "zeno-power": {
+   "careers": "https://www.zenopower.com/careers",
+   "students": null,
+   "jobs": 22,
+   "early": null,
+   "via": "breezy",
+   "cities": {
+    "Seattle": 13,
+    "Washington": 7,
+    "Sunol": 2
+   },
+   "checked": "2026-12-09"
+  },
+  "zipline-2": {
+   "careers": "https://www.zipline.com/careers",
+   "students": null,
+   "jobs": 263,
+   "early": 8,
+   "via": "greenhouse",
+   "cities": {
+    "South San Francisco": 182,
+    "Dallas-Fort Worth": 22,
+    "Phoenix": 13,
+    "Abidjan": 12,
+    "Atlanta": 12,
+    "Houston": 10,
+    "Kigali": 10,
+    "Austin": 9
+   },
+   "checked": "2026-12-20"
+  }
+ }
+}

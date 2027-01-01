@@ -1,0 +1,5 @@
+name	reason
+Eldis Pardubice	not re-scanned in wave 44 (wave 41 found no job links in its careers HTML); left for a later wave
+ST Engineering	wave 44 (2026-12-25): careers page links careers.stengg.com/search/ (Singapore) and careers.stengg.us (US); both are SuccessFactors sites that render jobs by script (no count or /job/ links in the HTML); no count
+ITP Aero	wave 44 (2026-12-25): careers.itpaero.com/search/ (SuccessFactors) renders its results by script; no count in the HTML; /services/ is robots-barred
+Cohort plc	wave 44: ELAC SONAR /career/alle-stellen not fetched (wrap-up); a group count still needs Chess Dynamics and EM Solutions, which refuse us

@@ -1,0 +1,14 @@
+name	reason
+Sea Machines Robotics	seamachines.com robots.txt denies our crawler (t.py ROBOTS_DENY, 2026-12-31): left out under the robots rule
+Carnegie Robotics	carnegierobotics.com/about.html (2026-12-31): Pittsburgh maker of stereo cameras, positioning sensors, rugged computers and autonomy for commercial firms and the DoD; mainly a robotics-component supplier, not flight hardware or a defence system maker, and no stated headcount or funding (no outside investment): out of scope / not notable
+Overwatch Imaging	overwatchimaging.com/about (2026-12-31): founded 2016, HQ Hood River OR, second office Nashville; no stated headcount (only a team list) and no stated funding total: not notable by schema
+MatrixSpace	matrixspace.com about and newsroom pages (2026-12-31) state no headcount and no funding total; the USD 58m total is only in an aggregator CSV: not notable on an allowed source
+Hoverfly Technologies	hoverflytech.com about/press (2026-12-31): a USD 20m Series B (PR Newswire link); no stated headcount or total of USD 50m+: not notable by schema
+Terradepth	terradepth.com/company (2026-12-31): HQ Panama City Beach FL, ocean data platform; no stated headcount or funding total: not notable on its own pages
+Striveworks	striveworks.com home/contact (2026-12-31): /about and /company answer 404; no headcount, HQ or funding stated on its site; MLOps software for the Army is a scope question too: not written
+Sedaro	sedaro.com/about (2026-12-31): no headcount, HQ statement or funding total found: not notable on its own pages
+SpektreWorks	spektreworks.com (2026-12-31): home page states no headcount, HQ or funding; munitions maker (HQ city only at most) and not notable on its own site
+CoAspire	coaspire.com (2026-12-31): missile maker founded 2013; home page states no headcount, HQ city or funding total: not notable on its own site (would be HQ city only under the munitions rule)
+Tesat-Spacecom	www.tesat.de (2026-12-31) serves only a "Website Maintenance" page; /en/ answers 404: no own-site facts readable this wave (Airbus subsidiary, distinct brand; retry later)
+Doncasters	doncasters.com robots.txt denies our crawler (t.py ROBOTS_DENY, 2026-12-31): left out under the robots rule
+PBS Velká Bíteš	pbs.cz robots.txt denies our crawler (t.py ROBOTS_DENY, 2026-12-31): left out under the robots rule

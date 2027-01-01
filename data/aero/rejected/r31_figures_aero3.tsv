@@ -1,0 +1,55 @@
+name	reason
+Volatus Aerospace	Own investor host investor.volatusaerospace.com (found by web search) returns HTTP 403 to us for the annual-results page and the FYE 2024 AIF PDF; volatusaerospace.com/investors/ also 403. Not worked around.
+Draganfly	investor.draganfly.com home and Filings page link no Annual Information Form PDF; the August 2026 investor deck (own site) states no headcount; about/team pages have none.
+Astroscale	IR library and legal-disclosure list (ja/ir/news?category=legalDisclosure) carry no PDF links in HTML (JavaScript); about/careers pages state no headcount. Search snippet's 60 staff is Astroscale U.S. only (2023), not the group.
+ACSL	Own 有価証券報告書 page (acsl.co.jp/ir/library/securities/) links no PDF in its HTML; no headcount on the IR top page.
+iQPS	Own company page (i-qps.net/company/) gives 設立 2005年6月 but no headcount; securities-report archive page links no PDF in its HTML.
+Lumir	Home page fetched; no headcount stated and no about/IR links found in HTML.
+Innospace	Home and company page (sub03_01) state no headcount.
+Asia Pacific Satellite	Company pages (sub01_01, sub01_05) state no headcount.
+EHang	ir.ehang.com returns HTTP 403; www.ehang.com has no 公司简介/关于我们 text link; annual report is a 20-F (SEC filing, not usable).
+China South Industries Group	csgc.com.cn did not answer (robots.txt fetch failed): stayed away.
+Galactic Energy	Own 公司简介 page (index.php/List/cid/10) has no staff figure.
+LandSpace	Own about.html has no staff figure.
+Commercial Aircraft Corporation of China	Chinese 公司简介 page (comac.cc/gywm/gsjj/) has no staff figure (same as wave 30).
+China Aerospace Science and Technology Corporation	www.spacechina.com home page has no 集团简介 text link (same as wave 30).
+AutoFlight	Home page has no 公司简介/关于我们 text link and states no headcount or founding year.
+i-Space	www.i-space.com.cn did not answer (robots.txt fetch failed): stayed away.
+TCab Tech	www.tcabtech.com did not answer (robots.txt fetch failed): stayed away.
+Geespace	geespace.com/about/ did not answer.
+Garden Reach Shipbuilders & Engineers	grse.in robots.txt fetch failed: stayed away.
+EDGE Group	edgegroup.ae returns HTTP 403.
+Israel Aerospace Industries	iai.co.il returns a 247-byte block page.
+Kratos Defense & Security Solutions	Own home/about/investor pages state no headcount (one link 403); 10-K figures are SEC-only, not used.
+AeroVironment	Own pages state no headcount; investor subpages return HTTP 403.
+Voyager Technologies	Home and about pages state no headcount.
+CEA Technologies	Home and about pages state no headcount.
+Firstec	Recruit and company pages state no 임직원 count.
+Victek	Home page states no headcount.
+Zastava Arms	Home page states no headcount.
+Indumil	English home page states no headcount.
+Instalaza	Home page states no headcount.
+Venus Aerospace	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Firehawk	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Aalyria	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Agon	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Xona Space Systems	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Alta Ares	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Hubble Network	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Scanway	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+CHAOS Industries	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Parry Labs	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+constellr	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Gallatin AI	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Blue Water Autonomy	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Allen Control Systems	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Smack Technologies	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Scout AI	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Electra.aero	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Red Cat Holdings	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Fortem Technologies	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Unusual Machines	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Sidus Space	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+Northwood Space	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+PDW	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.
+BlackSky	Founded missing: own home and about pages (and JSON-LD) state no founding year; founded not set.

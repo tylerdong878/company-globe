@@ -1,0 +1,21 @@
+name	reason
+Martin-Baker	Companies House full accounts to 31 Mar 2026 (filed 10 Dec 2026) are a scanned PDF with no text layer (34 characters from pdftotext); no OCR available
+Uforce	Companies House UFORCE GLOBAL LIMITED (16172901, holding company, incorporated Jan 2025) has filed no accounts yet; not confirmed as the same firm
+Agon	No Companies House entity matching the defence firm found by name search
+Portal Space Systems	Own home page says "scaling from 40 to 100 people this year": a hiring target, not a headcount
+PDW	Only figure found ("approximately 40 engineers") describes an acquired team in a press release, not PDW headcount
+Quantum Systems	Own US careers page gives "more than 130 employees" for the US subsidiary only, not the group
+Aero Engine Corporation of China	Only figure found (about 2,500 staff) is for the subsidiary AECC Commercial Aircraft Engine (acae.aecc.cn), not the group
+Tekever	Own site gives only a France figure (nearly 100 employees in France by end-2026), not the group
+Vertical Aerospace	Companies House: Vertical Aerospace Group Ltd (12590994) full accounts to 31 Dec 2025 are a PDF with no text layer (51 characters); the Cayman parent (FC040942) shows no accounts filing
+Tata Advanced Systems	Own home page says TASL "employs over 900 engineers and technicians": a subset of staff, not total headcount
+Rocket Factory Augsburg	About page team-member counter is rendered by JavaScript (shows 0+)
+ACSL	The only securities-report PDF found is a Yahoo Finance Japan copy (not linked from acsl.co.jp) and it has no text layer
+UVision Air	Only headcount on its partners page is SAIC boilerplate (24,000), not UVision
+Bombardier	2025 Financial Report PDF on bombardier.com returned an 83-character stub to our fetcher (as the employee-overview page did in round 4); the search snippet figure was not used
+TransDigm Group	transdigm.com overview page returned 403; no annual-report PDF found by search
+Barnes Aerospace	Only founding year found (1857) belongs to the parent Barnes Group, not the division
+ShinMaywa Aircraft Division	Own home page gives only the consolidated group headcount (7,307, FY2025), not the aircraft division
+Terran Orbital	Only figure found (around 50 employees) is for its subsidiary Tyvak International
+Korea Aerospace Industries	Company overview pages (KO and EN) state no headcount in static HTML
+Albany Engineered Composites (4,400 employees)	the figure may describe all of Albany International; left out (wave 7 merge)

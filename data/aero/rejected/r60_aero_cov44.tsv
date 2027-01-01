@@ -1,0 +1,11 @@
+name	reason
+Cubic	cubic.com (2026-12-31): t.py flagged a bot-check/block page on the first request; domain refused, no own-site facts
+Otto Fuchs	otto-fuchs.com/en/company (2026-12-31): non-ferrous metals group serving aerospace, automotive, construction and industry; aerospace not shown as its largest line, no stated headcount read
+Ontic	ontic.com home page (2026-12-31): "2,000 employees and growing" is undated (and floor-like); not listed, no funding total: no qualifying notability evidence (also part aftermarket/MRO)
+CubCrafters	cubcrafters.com/about (2026-12-31): "more than one hundred sixty" people is a floor headcount, which does not count for notability; private, no funding total
+Stemme	stemme.com/about.html (2026-12-31): motor-glider maker in Strausberg; no headcount, listing or funding total stated on pages read
+Autoflug	autoflug.com history and career pages (2026-12-31): founded 1919, HQ Rellingen; no stated headcount on pages read
+Plath	plath.de and career.plathgroup.com (2026-12-31): family-owned SIGINT group HQ Hamburg; no stated headcount or other notability evidence on pages read
+Electric Power Systems	epsenergy.com about/contact (2026-12-31): North Logan UT aviation batteries; no stated headcount or funding total on own site
+Sika Interplant	sikaglobal.com home, facilities, contact and investors pages (2026-12-31): BSE-listed, A&D and automotive; no page read states a headquarters or gives an address (the about-us page answered a near-empty body), so no stated HQ
+Mahindra Aerospace	www.mahindraaerospace.com robots.txt denies our crawler (t.py ROBOTS_DENY, 2026-12-31): left out under the robots rule

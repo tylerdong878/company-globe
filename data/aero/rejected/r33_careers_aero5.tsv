@@ -1,0 +1,27 @@
+name	reason
+Northrop Grumman	www.northropgrumman.com robots.txt bars our agent for /careers (2026-12-20); left out
+Red Cat Holdings	careers page links a Paycom board (www.paycomonline.net); Paycom's robots.txt disallows the jobs page for our agent (2026-12-20)
+MD Helicopters	careers page links a Paycom board; Paycom's robots.txt disallows it for our agent (2026-12-20)
+Martin-Baker	careers page links mbapeople.ciphr-irecruit.com; that host's robots.txt disallows the vacancy list for our agent (2026-12-20)
+Continental Aerospace Technologies	North American roles on recruitingbypaycor.com (robots.txt disallows our agent); European roles on continentaldiesel.com not checked (2026-12-20)
+Panasonic Avionics	careers page links careers.na.panasonic.com/avionics; that host's robots.txt could not be read (no answer), so it was left alone (2026-12-20)
+Agnikul Cosmos	careers page lists no job board, only an e-mail address (2026-12-20)
+Amazon Leo	amazon.jobs team page returned 404 (2026-12-20); no count
+Embraer	already decided in wave 9: its corporate careers page links one US-only Breezy board (49 postings on 2026-12-20, all US), count left null
+Williams International	careers page links an UltiPro/UKG JobBoard; UltiPro's robots.txt disallows the LoadSearchResults endpoint (wave 25 finding)
+Barnes Aerospace	careers page links several UltiPro/UKG JobBoards; robots.txt disallows the search endpoint
+Ducommun	Cornerstone (csod) career site; its search API needs a token embedded in the page, which we don't use
+OHB	Cornerstone (csod) career site; its search API needs a token embedded in the page, which we don't use
+CSG	careers page links csg.jobs.cz; the job list there renders by script, no count in the page (2026-12-20)
+Aero Vodochody	vyrabimeletadla.jobs.cz shows 'Volná místa 0' in its menu but the list renders by script; count not trusted (2026-12-20)
+Draganfly	careers page embeds a Rippling job board through obfuscated script; no board slug found (2026-12-20)
+Mercury Systems	careers page links ADP myjobs (myjobs.adp.com/mercurysystemscareers); no public count route tried in time
+Chemring	careers page links four Paylocity boards for US units only (Alloy Surfaces, Chemring Energetic Devices, CSES, Kilgore Flares); not the group total
+Zen Technologies	careers page's 'View open positions' anchors to an in-page section with no job board found (2026-12-20)
+Satlantis	careers page's open-positions section renders by script; no postings in the page (2026-12-20)
+Latitude	job board https://www.latitude.eu/jobs/ shows 10 job cards but 11 distinct apply.hollo.io links; count left for a human (2026-12-20)
+PLD Space	no job links found on the careers page (2026-12-20)
+Dhruva Space	no job links found on the careers page (2026-12-20)
+Kinéis	careers page is a paginated post list (/recrutement/page/2/); not counted in time
+Skyrora	careers page anchors to an in-page vacancies section; not parsed in time
+Grob Aircraft	careers page answered HTTP 401 (2026-12-20)

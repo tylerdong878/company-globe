@@ -1,0 +1,9 @@
+name	reason
+L3Harris Technologies	No new sites: l3harris.com/contact-us lists only the Melbourne HQ address and country names; careers.l3harris.com (Radancy) is partly robots-barred; Workday tenant guesses answered 422; English Wikipedia names no current site list beyond held Melbourne and Rockwall.
+NXP Semiconductors	No new sites: www.nxp.com answered 404 to our fetcher for every page tried, home page included (2026-12-18); Workday tenant guesses answered 422; Wikipedia fab list adds only a Jilin joint venture (left out).
+ST Engineering	No new sites: stengg.com/en/contact/ has no addresses; English Wikipedia gives only joint ventures and defence/ordnance facilities (left out).
+STMicroelectronics	Not tried: www.st.com robots.txt gave no answer in earlier rounds (stay away); Wikipedia fab list rows match held sites.
+Infineon Technologies	No new sites: Wikipedia fab list (open plants) rows all held; jobs.infineon.com robots-barred; locations URL guess 404.
+Vishay Intertechnology	No new sites: vishay.com/en/company/locations/ 404; jobs.vishay.com robots-barred.
+onsemi	Skipped: already holds 24 offices (cap 25).
+Synopsys	Skipped: already holds 25 offices (cap 25).

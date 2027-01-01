@@ -1,0 +1,273 @@
+name	reason
+China Electronics Technology Group Corporation	skipped dead-end host (rounds 6/8)
+Rheinmetall	no job board found on the careers page (HTTP 200)
+Ukrainian Defense Industry	no job board found on the careers page (HTTP 200)
+Lockheed Martin	jobs on lockheedmartin.eightfold.ai; robots.txt disallows our user agent there
+General Dynamics	no job board found on the careers page (HTTP 200)
+Textron	portal(s) seen: taleo
+Fincantieri	no job board found on the careers page (HTTP 200)
+Naval Group	no job board found on the careers page (HTTP 200)
+MBDA	count kept null as in round 5: Workday tenant 'mbda' sites MBDA-Italy (313 postings) and MBDA-UK (219; UK 216, Spain 3) read 2026-12-15, but MBDA-France answered 403 and no German site was found, so no firm-wide total (board offices go to review.jsonl)
+Embraer	breezy board embraer.breezy.hr (51 postings, 2026-12-15) holds only Embraer's US roles (Melbourne FL, Nashville, Macon ...); not a firm-wide count
+Turkish Aerospace	no job board found on the careers page (HTTP 200)
+Teledyne Technologies	no job board found on the careers page (HTTP 200)
+Munitions India	no job board found on the careers page (HTTP 200)
+Dassault Aviation	no job board found on the careers page (HTTP 200)
+Elbit Systems	no job board found on the careers page (HTTP 200)
+HII	SuccessFactors site jobs.hii-tsd.com (633 postings, 2026-12-15) is the Technical Solutions/Mission Technologies division's board only; shipyard roles are elsewhere
+DJI	no job board found on the careers page (HTTP 200)
+General Atomics	portal(s) seen: brassring
+KNDS	Teamtailor board kndsuk.teamtailor.com (14 postings, 2026-12-15) is KNDS UK only
+CSG	robots.txt disallows csg.jobs.cz
+MTU Aero Engines	no job board found on the careers page (HTTP 200)
+Baykar	no job board found on the careers page (HTTP 200)
+Kongsberg Gruppen	no job board found on the careers page (HTTP 200)
+ST Engineering	SuccessFactors site careers.stengg.com renders its job list by script; no count in the page HTML
+Hanwha Aerospace	no job board found on the careers page (HTTP 200)
+Mitsubishi Heavy Industries Aircraft, Defense & Space	SuccessFactors site mhicareers.com (356 postings) is Mitsubishi Heavy Industries' Americas board, not the Japanese division
+Mazagon Dock Shipbuilders	no job board found on the careers page (HTTP 200)
+Colt CZ Group	no job board found on the careers page (HTTP 200)
+Navantia	no job board found on the careers page (HTTP 200)
+Viasat	iCIMS boards (careers-viasat.icims.com); robots.txt disallows the job search pages for us
+Nammo	portal(s) seen: csod
+Aernnova	no job board found on the careers page (HTTP 200)
+Senior plc	SmartRecruiters board SeniorPlc1 found, but api.smartrecruiters.com robots.txt disallows us
+Hanwha Systems	no job board found on the careers page (HTTP 200)
+Chemring	Paylocity board (32 postings, all Chester Township NJ, 2026-12-15) is one US unit's board only
+Austal	no job board found on the careers page (HTTP 200)
+Kawasaki Heavy Industries Aerospace Systems Company	no job board found on the careers page (HTTP 200)
+Cochin Shipyard	no job board found on the careers page (HTTP 200)
+Mercury Systems	no job board found on the careers page (HTTP 200)
+MDA Space	robots.txt disallows recruiting.ultipro.ca
+Exail	no job board found on the careers page (HTTP 200)
+Denel	no job board found on the careers page (HTTP 200)
+ITP Aero	SuccessFactors site careers.itpaero.com renders its job list by script (no count in the page HTML), and robots.txt on career5.successfactors.eu disallows the classic board (2026-12-15)
+Paramount Group	no job board found on the careers page (HTTP 200)
+Bharat Dynamics	no job board found on the careers page (HTTP 200)
+Patria	no job board found on the careers page (HTTP 200)
+ASMAR	no job board found on the careers page (HTTP 200)
+WB Group	no job board found on the careers page (HTTP 200)
+Astronics	no job board found on the careers page (HTTP 200)
+Renk	no job board found on the careers page (HTTP 200)
+Electro Optic Systems	no job board found on the careers page (HTTP 200)
+FACC	no job board found on the careers page (HTTP 200)
+Ducommun	portal(s) seen: csod
+OHB	skipped dead-end host (rounds 6/8)
+Cohort plc	no job board found on the careers page (HTTP 200)
+Kratos Defense & Security Solutions	no job board found on the careers page (HTTP 200)
+TUSAŞ Engine Industries	no job board found on the careers page (HTTP 200)
+Pilatus Aircraft	SuccessFactors classic board (company PILSSF1P); robots.txt on career5.successfactors.eu disallows us (2026-12-15)
+ELT Group	no job board found on the careers page (HTTP 200)
+INVISIO	no job board found on the careers page (HTTP 200)
+Goa Shipyard	no job board found on the careers page (HTTP 200)
+Bittium	no job board found on the careers page (HTTP 200)
+LIG Defense & Aerospace	no job board found on the careers page (HTTP 200)
+Data Patterns	no job board found on the careers page (HTTP 200)
+Jamco	no job board found on the careers page (HTTP 200)
+Firstec	no job board found on the careers page (HTTP 200)
+Korea Aerospace Industries	no job board found on the careers page (HTTP 200)
+Heckler & Koch	no job board found on the careers page (HTTP 200)
+Redwire	no job board found on the careers page (HTTP 200)
+Avibras	no job board found on the careers page (HTTP 200)
+Tata Advanced Systems	robots.txt disallows www.tataadvancedsystems.com
+Pindad	no job board found on the careers page (HTTP 200)
+FNSS Defence Systems	no job board found on the careers page (HTTP 200)
+De Havilland Aircraft of Canada	robots.txt disallows can63.dayforcehcm.com
+Terma	SuccessFactors classic board (company termaas); robots.txt on career5.successfactors.eu disallows us (2026-12-15)
+DefTech	no job board found on the careers page (HTTP 200)
+Avio	no job board found on the careers page (HTTP 200)
+AM General	portal(s) seen: ultipro; count failed: ultipro ROBOTS_DENY(200) 
+Schiebel	no job board found on the careers page (HTTP 200)
+CEA Technologies	no job board found on the careers page (HTTP 200)
+Makine ve Kimya Endüstrisi	no job board found on the careers page (HTTP 200)
+Milkor	no job board found on the careers page (HTTP 200)
+SKY Perfect JSAT	no job board found on the careers page (HTTP 200)
+Aero Vodochody	skipped dead-end host (rounds 6/8)
+Mishra Dhatu Nigam	no job board found on the careers page (HTTP 200)
+SSC Space	no job board found on the careers page (HTTP 200)
+AAC Clyde Space	no job board found on the careers page (HTTP 200)
+EchoStar	portal(s) seen: icims
+JOUAV	no job board found on the careers page (HTTP 200)
+John Cockerill Defense	careers.johncockerill.com (186 postings) is the John Cockerill group-wide board (energy, industry, defense), not the defense unit
+Globalstar	portal(s) seen: ultipro; count failed: ultipro ROBOTS_DENY(200) 
+Magellan Aerospace	no job board found on the careers page (HTTP 200)
+Creotech Instruments	no job board found on the careers page (HTTP 200)
+Zen Technologies	no job board found on the careers page (HTTP 200)
+IHI Aerospace	no job board found on the careers page (HTTP 200)
+Satrec Initiative	no job board found on the careers page (HTTP 200)
+Archer Aviation	no job board found on the careers page (HTTP 200)
+FN Herstal	count failed: jobs2web https://jobs.fnbrowninggroup.com/search/?q=&sortColumn=refere
+APT Satellite	no job board found on the careers page (HTTP 200)
+Figeac Aéro	portal(s) seen: csod
+Amazon Leo	no job board found on the careers page (HTTP 200)
+Ananth Technologies	no job board found on the careers page (HTTP 200)
+Eve Air Mobility	robots.txt disallows www.eveairmobility.com
+Zipline	no job board found on the careers page (HTTP 200)
+Draganfly	no job board found on the careers page (HTTP 200)
+Air Industries Group	no job board found on the careers page (HTTP 200)
+Contec	no job board found on the careers page (HTTP 200)
+ACSL	no job board found on the careers page (HTTP 200)
+Asia Pacific Satellite	no job board found on the careers page (HTTP 200)
+CPI Aerostructures	no job board found on the careers page (HTTP 200)
+Lumir	no job board found on the careers page (HTTP 200)
+SABCA	SuccessFactors classic board (company sabcasa); robots.txt on career2.successfactors.eu disallows us (2026-12-15)
+Red Cat Holdings	no job board found on the careers page (HTTP 200)
+X-Bow Systems	no job board found on the careers page (HTTP 200)
+ideaForge	no job board found on the careers page (HTTP 200)
+NEC Space Technologies	no job board found on the careers page (HTTP 200)
+Horizon Aircraft	no job board found on the careers page (HTTP 200)
+Deep Blue Aerospace	no job board found on the careers page (HTTP 200)
+Nara Space Technology	no job board found on the careers page (HTTP 200)
+Fleet Space Technologies	no job board found on the careers page (HTTP 200)
+Skyroot Aerospace	no job board found on the careers page (HTTP 200)
+Paras Defence and Space Technologies	no job board found on the careers page (HTTP 200)
+Elixir Aircraft	no job board found on the careers page (HTTP 200)
+Castelion	no job board found on the careers page (HTTP 200)
+Bombardier	portal(s) seen: successfactors; count failed: jobs2web https://jobs.bombardier.com/search/?q=&sortColumn=referenceda
+Skyeton	no job board found on the careers page (HTTP 200)
+Parry Labs	portal(s) seen: adp
+Saildrone	no job board found on the careers page (HTTP 200)
+Open Cosmos	no job board found on the careers page (HTTP 200)
+EnduroSat	no job board found on the careers page (HTTP 200)
+Dhruva Space	no job board found on the careers page (HTTP 200)
+Stoke Space	no job board found on the careers page (HTTP 200)
+Agnikul Cosmos	no job board found on the careers page (HTTP 200)
+Digantara	no job board found on the careers page (HTTP 200)
+Astrobotic	greenhouse board voyagertechnologiesinc (194 postings) is parent Voyager Technologies' board; postings are not Astrobotic's alone
+Martin-Baker	no job board found on the careers page (HTTP 200)
+Geespace	no job board found on the careers page (HTTP 200)
+Orienspace	no job board found on the careers page (HTTP 200)
+Space Forge	no job board found on the careers page (HTTP 200)
+Grob Aircraft	count failed: teamtailor none
+Quantum Systems	portal(s) seen: recruitee
+Heart Aerospace	no job board found on the careers page (HTTP 200)
+Arianespace	portal(s) seen: teamtailor; count failed: teamtailor none; teamtailor none
+ThinKom Solutions	no job board found on the careers page (HTTP 200)
+Skyrora	no job board found on the careers page (HTTP 200)
+Panasonic Avionics	portal(s) seen: icims
+ArkEdge Space	no job board found on the careers page (HTTP 200)
+Latitude	no job board found on the careers page (HTTP 200)
+Gilmour Space Technologies	no job board found on the careers page (HTTP 200)
+Quickstep	portal(s) seen: csod
+Raphe mPhibr	no job board found on the careers page (HTTP 200)
+Volocopter	no job board found on the careers page (HTTP 200)
+Liebherr-Aerospace	SuccessFactors board LiMySLive is the Liebherr group-wide board, not the aerospace unit alone
+Smack Technologies	no job board found on the careers page (HTTP 200)
+Subaru Aerospace Company	no job board found on the careers page (HTTP 403)
+Aura Aero	no job board found on the careers page (HTTP 200)
+B-SAT	no job board found on the careers page (HTTP 200)
+Chang Guang Satellite Technology	no job board found on the careers page (HTTP 200)
+Commercial Aircraft Corporation of China	no job board found on the careers page (HTTP 200)
+China Aerospace Science and Technology Corporation	no job board found on the careers page (HTTP 200)
+LandSpace	skipped dead-end host (rounds 6/8)
+Continental Aerospace Technologies	robots.txt disallows recruitingbypaycor.com
+UVision Air	no job board found on the careers page (HTTP 200)
+Galactic Energy	no job board found on the careers page (HTTP 200)
+MD Helicopters	no job board found on the careers page (HTTP 200)
+Mitsubishi Electric Space Systems	no job board found on the careers page (HTTP 200)
+Kinéis	no job board found on the careers page (HTTP 200)
+PLD Space	no job board found on the careers page (HTTP 200)
+Robinson Helicopter Company	robots.txt disallows www.paycomonline.net
+Piper Aircraft	no job board found on the careers page (HTTP 200)
+SWISSto12	no job board found on the careers page (HTTP 200)
+Starcloud	no job board found on the careers page (HTTP 200)
+Williams International	portal(s) seen: ultipro; count failed: ultipro ROBOTS_DENY(200) 
+Kacific	no job board found on the careers page (HTTP 200)
+Northrop Grumman	skipped dead-end host (rounds 6/8)
+China State Shipbuilding Corporation	no careers link
+China Aerospace Science and Industry Corporation	no careers link
+BAE Systems	no careers link
+Safran	no careers link
+Global Industrial & Defence Solutions	no careers link
+Polska Grupa Zbrojeniowa	no careers link
+Melrose Industries	no careers link
+Pivdenmash	no careers link
+Roketsan	no careers link
+Diehl Defence	no careers link
+Rocket Lab	skipped dead-end host (rounds 6/8)
+ASC Pty Ltd	no careers link
+Leonardo DRS	no careers link
+Garden Reach Shipbuilders & Engineers	no careers link
+Aselsan	no careers link
+Korean Air Aerospace Division	no careers link
+Aviation Industry Corporation of China	no careers link
+Escribano Mechanical & Engineering	no website
+Hyundai Rotem	no careers link
+GMV	no careers link
+ARCA Savunma	no careers link
+Israel Shipyards	count not found (careers line added without a count): no job board found on the careers page (HTTP 200)
+Bharat Electronics	no careers link
+China South Industries Group	no careers link
+Victek	no careers link
+Havelsan	no careers link
+EDGE Group	no careers link
+Israel Aerospace Industries	no careers link
+Norinco	no careers link
+PAL Indonesia	no careers link
+Loar Group	no careers link
+Plasan	no careers link
+Helsing	skipped dead-end host (rounds 6/8)
+Hindustan Aeronautics Limited	no careers link
+Hexcel	skipped dead-end host (rounds 6/8)
+Rafael Advanced Defense Systems	no careers link
+Saudi Arabian Military Industries	no careers link
+Ovzon	no careers link
+Iridium	no careers link
+Intuitive Machines	no careers link
+EHang	no careers link
+Gilat Satellite Networks	no careers link
+HEICO	no careers link
+Innospace	careers board on greetinghr.com, a dead-end host from earlier rounds (not fetched)
+Aerospace Industrial Development Corporation	path /careers lands on an error page (aidc.com.tw httpErrors 404 page)
+Merlin Labs	count not found (careers line added without a count): no job board found on the careers page (HTTP 200)
+Hindustan Shipyard	no careers link
+Spacecom	no careers link
+Hellenic Aerospace Industry	no careers link
+Indumil	no careers link
+TransDigm Group	no careers link
+Isar Aerospace	skipped dead-end host (rounds 6/8)
+Synspective	no careers link
+Zastava Arms	no careers link
+Divergent Technologies	no careers link
+Barnes Aerospace	count not found (careers line added without a count): portal(s) seen: ultipro; count failed: ultipro ROBOTS_DENY(200) ; ultipro ROBOTS_DENY(200) 
+DCX Systems	count not found (careers line added without a count): no job board found on the careers page (HTTP 200)
+Albany Engineered Composites	count not found (careers line added without a count): no job board found on the careers page (HTTP 200)
+York Space Systems	no careers link
+Scanway	no careers link
+Satlantis	count not found (careers line added without a count): no job board found on the careers page (HTTP 200)
+NanoAvionics	count not found (careers line added without a count): no job board found on the careers page (HTTP 200)
+Pixxel	no careers link
+CAS Space	no careers link
+Heaviside Industries	no website
+Spacebel	count not found (careers line added without a count): no job board found on the careers page (HTTP 200)
+Singularity	no website
+Kraken Technology	no website
+Firehawk	careers link jobs.appone.com/firehawkaerospace answers 404
+GomSpace	no careers link
+China Satellite Network Group	no careers link
+KT SAT	count not found (careers line added without a count): no job board found on the careers page (HTTP 200)
+D-Orbit	no careers link
+H55	no website
+InSpace	no careers link
+Aero Engine Corporation of China	homepage link is a single recruitment notice, not a careers page
+Spacety	no careers link
+Honda Aircraft Company	no careers link
+i-Space	no careers link
+KB Pivdenne	no careers link
+Ramon.Space	no careers link
+Shanghai Spacecom Satellite Technology	no website
+Motor Sich	no careers link
+Space42	no website
+Space Pioneer	no careers link
+Stark	no website
+Fábrica Argentina de Aviones	homepage match is a news article, not a careers page
+Sierra Space	no careers link
+TCab Tech	no careers link
+Triumph Group	no careers link
+Héroux-Devtek	count not found (careers line added without a count): no job board found on the careers page (HTTP 200)
+Tecnam	no careers link
+Lanteris Space Systems	no careers link
+AutoFlight	no careers link
+SpinLaunch	no careers link
+Indonesian Aerospace	no careers link
+ShinMaywa Aircraft Division	not reached: reader still on this row at the deadline, process stopped by PID

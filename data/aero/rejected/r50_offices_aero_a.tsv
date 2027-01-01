@@ -1,0 +1,62 @@
+name	reason
+IMBEL	firearms: held
+Indumil	firearms: held
+Romarm	firearms: held
+HEICO	robots-barred/refusing (BRIEF wave 43: www.heico.com); not contacted
+TransDigm Group	robots-barred/refusing (BRIEF wave 43: www.transdigm.com); not contacted
+Plasan	refusing (BRIEF wave 43: www.plasan.com); not contacted
+Rafael Advanced Defense Systems	refusing (BRIEF wave 44: rafael.co.il); not contacted
+ASC Pty Ltd	refusing (BRIEF wave 44: asc.com.au); naval yards also sensitive; not contacted
+ADASpace	refusing (BRIEF wave 42/44: adaspace.com); not contacted
+ARCA Savunma	refusing (BRIEF wave 42); not contacted
+Victek	refusing (BRIEF wave 50: victek.co.kr); not contacted
+PLD Space	refusing (BRIEF wave 50: www.pldspace.com); not contacted
+Foundry Robotics	refusing (BRIEF wave 47: foundryrobotics.com); not contacted
+Firestorm Labs	refusing (BRIEF wave 50: launchfirestorm.com); not contacted
+Aviointeriors	refusing (BRIEF wave 47: aviointeriors.it); not contacted
+Skyeton	robots-barred (BRIEF wave 35); not contacted
+Synspective	refusing (BRIEF wave 37: synspective.com); not contacted
+China Aerospace Science and Industry Corporation	no answer (BRIEF wave 44: CASIC's site); missile maker, HQ only; not contacted
+China Electronics Technology Group Corporation	refusing (BRIEF wave 47: en.cetc.com.cn); not contacted
+Norinco	munitions maker: HQ city only (sensitive-site rule); no offices added
+Roketsan	rocket-motor/missile maker: HQ city only (sensitive-site rule); no offices added
+Munitions India	munitions maker: HQ city only (sensitive-site rule); no offices added
+Companhia Brasileira de Cartuchos	ammunition maker: HQ city only (sensitive-site rule); no offices added
+Etienne Lacroix Group	pyrotechnics maker: HQ city only (sensitive-site rule); no offices added
+Avibras	rocket/munitions maker: HQ city only (sensitive-site rule); no offices added
+Dynamit Nobel Defence	munitions maker: HQ city only (sensitive-site rule); no offices added
+Instalaza	munitions maker: HQ city only (sensitive-site rule); no offices added
+Makine ve Kimya Endüstrisi	munitions and firearms maker: HQ city only (sensitive-site rule); no offices added
+Firehawk	rocket-motor maker: HQ city only (sensitive-site rule); no offices added
+Ukrainian Defense Industry	Ukrainian arms maker: HQ city only (no Ukrainian production sites); no offices added
+KB Pivdenne	Ukrainian rocket/missile design bureau: HQ city only; no offices added
+Motor Sich	Ukrainian military engine maker: HQ city only (no Ukrainian production sites); no offices added
+Global Industrial & Defence Solutions	state arms maker (Pakistan): munitions/missile sites sensitive; HQ only; no offices added
+Goa Shipyard	naval shipyard: never pin naval yards; no offices added
+Hindustan Shipyard	naval shipyard: never pin naval yards; no offices added
+Israel Shipyards	naval shipyard: never pin naval yards; no offices added
+ASMAR	naval shipyards: never pin naval yards; no offices added
+Aviation Industry Corporation of China	state military aircraft prime; factories are sensitive and run by separately listed subsidiaries; not reached
+Aero Engine Corporation of China	state military engine maker; factories sensitive and run by subsidiaries; not reached
+China South Industries Group	state arms maker (munitions/firearms); HQ only; not contacted
+China Aerospace Science and Technology Corporation	state missile and launch prime; sites sensitive; not contacted
+Stark	loitering-munition maker: HQ city only (sensitive-site rule); its own page gives a production facility near Munich, a UK facility and a Ukrainian site without cities; no offices added
+Baykar	armed-UAV and missile maker (own site lists KEMANKEŞ cruise missile): HQ city only; no offices added
+Stoke Space	board: Cape Canaveral postings are the launch site and Moses Lake the test site (never pinned); no new office
+Elroy Air	board and own pages: Byron, CA is its flight-test facility (test sites never pinned); Abu Dhabi plant is a joint venture; no new office
+Merlin Labs	own facilities page lists test facilities only (Kerikeri, North Central State Airport, Hanscom Airfield); no new office
+Gilmour Space Technologies	own page lists Gold Coast HQ and Bowen Orbital Spaceport (launch site, never pinned); no new office
+Exosens	own about page names production countries but no cities; no office added
+Evektor-Aerotechnik	site leads to www.evektor.com (Evektor engineering group) whose contact page lists offices in Zlín, Brno, Mladá Boleslav and Kvasiny for automotive/consumer design; group offices, not the aircraft maker's: held for a human
+Observable Space	board: Detroit/Adrian/Deerfield MI have 1 posting each (under 2); no new office
+Starfish Space	board: Littleton, CO has 1 posting; no new office
+Intuitive Machines	homepage redirect loop (too many redirects); not retried
+HawkEye 360	www.he360.com answered 403; not retried
+EDGE Group	edgegroup.ae answered 403; not retried
+Israel Aerospace Industries	www.iai.co.il answered non-standard status 247; treated as refusal
+Gilat Satellite Networks	www.gilat.com answered 307 without a Location (cookie gate); treated as refusal
+Lumir	www.lumir-inc.com returned a near-empty page; treated as refusal
+EHang	www.ehang.com robots.txt gave no answer (stay away)
+i-Space	www.i-space.com.cn robots.txt gave no answer (stay away)
+China Satellite Network Group	robots.txt gave no answer (stay away)
+D-Orbit	www.dorbit.space robots.txt gave no answer (stay away)

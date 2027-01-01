@@ -1,0 +1,15 @@
+name	reason
+China State Shipbuilding Corporation	HQ address not pinned: state naval shipbuilder; Chinese site not fetched (no allowed CN geocoder, sensitive-facility rule)
+SpaceX	HQ is Starbase, a launch site; not pinned per the never-pin rule
+Goa Shipyard	HQ is a naval shipyard; not pinned per the never-pin rule
+Hindustan Shipyard	HQ is a naval shipyard; not pinned per the never-pin rule
+PAL Indonesia	HQ is a naval shipyard (Surabaya); not pinned per the never-pin rule
+Companhia Brasileira de Cartuchos	HQ is an ammunition plant (Ribeirão Pires); not pinned per the never-pin rule
+Roketsan	HQ is a missile/rocket plant (Elmadağ, Ankara); not pinned per the never-pin rule
+Pivdenmash	HQ is a missile/rocket plant (Dnipro); not pinned per the never-pin rule
+Rafael Advanced Defense Systems	HQ is a sensitive weapons-development facility; not pinned per the never-pin rule
+Amazon Leo	Own legal pages give 410 Terry Avenue North, Seattle (Amazon's legal address), not Redmond; HQ city not moved
+CHAOS Industries	Privacy policy gives 12831 Weber Way, Hawthorne, CA 90250, not Los Angeles; not moved, human to decide
+Havoc AI	Privacy policy gives 56 Broad St STE 14130, Boston, MA 02109, not Providence; not moved
+Wing	Terms give Wing Aviation LLC, 3400 Hillview Avenue, Palo Alto, CA 94304, not Mountain View; not moved
+Epirus	Only a P.O. Box (Redondo Beach) found on its site

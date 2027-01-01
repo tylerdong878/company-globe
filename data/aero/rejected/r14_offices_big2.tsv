@@ -1,0 +1,14 @@
+name	reason
+JCET	worldwide-locations page lists manufacturing sites in Jiangyin, Suqian, Chuzhou, Incheon, Singapore and Shanghai; all already held
+Wolfspeed	locations page US sites (Durham, Fayetteville, Marcy, Siler City) held; Research Triangle Park adjoins held Durham; international entries unlabelled (likely sales offices)
+Hensoldt	local-contacts page lists only South African addresses and Taufkirchen, all held
+Kongsberg Gruppen	contact page gives only the Kongsberg head office (held)
+NXP Semiconductors	worldwide-locations URL and about page return 404
+SK hynix	globalNetwork page 404 (JS site); not reached otherwise
+Leonardo	contacts page gives only the Rome registered office (held)
+Rolls-Royce	where-we-operate page text is product menus; no site list parsed
+Textron	textron-locations page renders by script (3 KB text, no sites)
+Dassault Aviation	worldwide-presence and history/sites pages list no current sites
+Naval Group	implantations page lists Brest, Toulon, Nantes-Indret etc.; Brest and Toulon sit inside naval bases, left out under the no-military-base rule
+Skyworks Solutions	About/Locations page text is product menus; not parsed in time
+ASMPT	contacts page text is news listings; not parsed in time

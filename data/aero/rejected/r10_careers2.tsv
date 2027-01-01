@@ -1,0 +1,23 @@
+name	reason
+General Dynamics	careers page (gd.com/careers, read 2026-12-16) has an in-page search and links only gd.com pages; no job board host found; count left null
+Teledyne Technologies	careers page links only Teledyne FLIR's Workday site (flircareers), one business unit; partial, count left null
+Rheinmetall	job list is a script-rendered Nuxt page; only a Lumesse TalentLink search-agent link (rheinmetall.recruitmentplatform.com) found; no count read
+Elbit Systems	elbitsystemscareer.com is a 10 KB script shell with no job links or board host
+Embraer	embraer.izirh.io (Brazil) is a script app behind an API not read; embraer.breezy.hr (US only, 47 postings 2026-12-16) is partial; count left null; US offices sent to review.jsonl
+Naval Group	join-us page links no job board host
+Fincantieri	open-positions page links Lumesse TalentLink (emea3.recruitmentplatform.com) apply sessions only; no list read
+ST Engineering	careers.stengg.com and careers.stengg.us are SuccessFactors jobs2web sites rendered by a React widget; no count in HTML (as round 9)
+ITP Aero	careers.itpaero.com jobs2web search rendered by script; no count in HTML (as round 9)
+Baykar	kariyer.baykartech.com open-positions list is templated by script (5 links in HTML); no total
+Turkish Aerospace	kariyer.tusas.com/ise-alim lists postings by script; no count in HTML
+Renk	job-opportunities page splits into Europe/America sub-pages; not read in time
+Exail	jobs.exail.com/en/annonces is a script-rendered Nuxt page; no count in HTML
+Senior plc	SmartRecruiters board SeniorPlc1 linked, but api.smartrecruiters.com bars us (round 9); not read through other hosts
+Mercury Systems	ADP Recruiting (myjobs.adp.com) has no public count (prior rounds)
+MDA Space	UltiPro boards bar us by robots.txt (round 9)
+Nammo	Cornerstone board (refused in round 7) and Hirebridge US-only boards; not read
+Chemring	per-unit Paylocity boards only (partial; round 9)
+CSG	csg.jobs.cz bars us by robots.txt (round 9)
+Mitsubishi Heavy Industries Aircraft, Defense & Space	SEARCH JOBS links mhicareers.com, MHI's Americas board (wrong entity; round 9)
+Patria	careers.patriagroup.com connect page only; not read in time
+FACC	jobs.facc.com shows login/initiative pages; job list is a script widget on the careers page

@@ -1,0 +1,4 @@
+name	reason
+Tata Advanced Systems	careers page links chroma.tcsapps.com/webhcm/tslt/careers (TCS iON portal, HTTP 200), whose job list loads by script; www.tataadvancedsystems.com/job-openings shows a single 'Database Administrator' card, not a full list; no count (2026-12-23)
+Israel Shipyards	English /career/ page has no role list; its 'Explore Positions in Israel' link goes to the Hebrew page /he/קריירה/, not fetched before wrap-up (2026-12-23)
+Cohort plc	/careers/vacancies-cohort-plc shows no role list in its HTML (feed loads in a resized iframe by script); the seven subsidiaries' careers pages (Chess, EID, ELAC SONAR, EM Solutions, MASS, MCL, SEA) were not fetched before wrap-up (2026-12-23)

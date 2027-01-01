@@ -1,0 +1,97 @@
+name	reason
+Pershing Square	pershingsquareholdings.com answered 403 (refused); persq.com is a login portal with no HQ or AUM statement
+TCI Fund Management	robots.txt on tcifund.com denies us
+Anchorage Capital Group	robots.txt on anchoragecap.com denies us
+Soroban Capital Partners	sorobancapital.com returned a near-empty page (refusal)
+Glenview Capital Management	glenviewcapital.com gave no robots.txt answer (stay away)
+D1 Capital Partners	d1capital.com gave no robots.txt answer (stay away)
+Arini Capital Management	arinicapital.com gave no robots.txt answer (stay away)
+Pentwater Capital Management	robots.txt on pentwater.com denies us
+Maverick Capital	in known_quant.tsv as Maverick Quantitative (alias Maverick Capital): stays in quant
+Marshall Wace	in known_quant.tsv (multi_strategy): stays in quant
+Dymon Asia Capital	in known_quant.tsv (multi_strat): stays in quant
+Baupost Group	own site states Boston address but no AUM figure; no dated AUM from an allowed source
+Third Point	own site gives address and founding year but no AUM figure; no dated AUM from an allowed source
+Tiger Global Management	own site states New York HQ but no AUM figure; no dated AUM from an allowed source
+Coatue Management	own site lists offices but no AUM figure; no dated AUM from an allowed source
+Davidson Kempner Capital Management	own site is a script-rendered shell with no readable facts (627 characters); no HQ or AUM statement obtained
+Farallon Capital Management	own homepage gives USD 44bn capital under management with no date (and 350+ employees, a floor): no dated AUM; also describes itself as multi-strategy
+Trian Fund Management	own site gives offices but no AUM figure
+ValueAct Capital	own site gives no address or AUM in readable text
+Starboard Value	own site gives offices but no AUM figure
+Cevian Capital	own site lists offices but no AUM figure
+Lansdowne Partners	own site states London head office but no AUM figure
+Caxton Associates	own site lists offices but no AUM figure
+Moore Capital Management	own site gives New York address only; no AUM figure
+AKO Capital	own site states London base and founding but no AUM figure
+JANA Partners	own site states New York HQ but no AUM figure
+Sachem Head Capital Management	own site gives address and founding but no AUM figure
+Kingdon Capital Management	own site states New York HQ but no AUM figure
+Taconic Capital Advisors	own site gives address and founding but no AUM figure
+Toscafund Asset Management	own site states London HQ but no AUM figure
+Brigade Capital Management	own site states New York HQ and founder but no AUM figure
+Alkeon Capital Management	own site gives no address or AUM in readable text
+Polar Asset Management Partners	multi-strategy platform (29 PM teams): quant/multi-strategy scope; AUM USD 6.2bn at 30 Nov 2026
+Discovery Capital Management	own site gives AUM USD 3.5bn (below the USD 5bn hedge fund bar)
+Oasis Management	own site is a script-rendered shell with no readable facts
+Sand Grove Capital Management	own site is a script-rendered shell with no readable facts
+Durable Capital Partners	own site gives address only; no AUM figure
+Light Street Capital Management	own site gives address only; no AUM figure
+Pharo Management	own site gives no AUM or HQ in readable text
+Pelham Capital	own site gives no AUM figure
+Aspex Management	own site is a script-rendered shell with no readable facts
+Snow Lake Capital	snowlakecapital.com returned a near-empty page (refusal)
+Suvretta Capital Management	suvretta.com gave no robots.txt answer (stay away)
+Eminence Capital	eminencecapital.com gave no robots.txt answer (stay away)
+Alphadyne Asset Management	alphadyneim.com gave no robots.txt answer (stay away)
+Sona Asset Management	sonaim.com gave no robots.txt answer (stay away)
+Tybourne Capital Management	tybournecap.com gave no robots.txt answer (stay away)
+Corvex Management	corvexcap.com gave no robots.txt answer (stay away)
+Beach Point Capital Management	beachpointcapital.com gave no robots.txt answer (stay away)
+Sculptor Capital Management	USD 38bn at 30 Sep 2026 on own site, but a Rithm Capital subsidiary whose lines are credit, real estate and multi-strategy: left for the private-capital slice or a human (multi-strategy is quant scope)
+Silver Point Capital	credit manager (direct lending, capital solutions) with over USD 51bn: private-credit slice (finance_cov_pc)
+GoldenTree Asset Management	credit manager with USD 75bn+ (private credit, CLOs, structured credit): private-credit slice (finance_cov_pc)
+Napier Park Global Capital	First Eagle alternative-credit affiliate (USD 39bn incl. CLOs): private-credit slice
+CVC Marathon	Marathon Asset Management now operates as CVC Marathon, part of CVC: private-credit slice
+Gramercy Funds Management	USD 7.4bn at 30 Sep 2026 but HQ unclear (site lists West Palm Beach first, GLEIF fund records give Greenwich) and much of its business is EM private lending; held
+Canyon Partners	own site gives USD 29bn+ AUM with no date (and 200+ staff, a floor); credit and real estate lines may also put it in the private-capital slice
+SPX Capital	own site renders its AUM figures by script (no readable figure)
+JGP	own site gives R$32bn AUM with no date
+Ibiuna Investimentos	own site gives more than R$14bn AUM (below USD 5bn)
+Cyrus Capital Partners	own site gives USD 3.559bn at 30 Sep 2025 (below USD 5bn)
+Haidar Capital Management	own site gives no AUM figure
+L1 Capital	own homepage gives no firm AUM figure
+Mason Capital Management	own site gives no AUM figure
+Emso Asset Management	own homepage gives no AUM figure
+Ellington Management Group	own site gives no AUM figure
+Hildene Capital Management	own homepage gives no AUM figure in readable text
+Axonic Capital	own homepage gives no AUM figure in readable text
+Mudrick Capital Management	own site gives no AUM figure
+Regal Partners	robots.txt on regalpartners.com denies us
+Contrarian Capital Management	robots.txt on contrariancapital.com denies us
+Glendon Capital Management	robots.txt on glendoncap.com denies us
+Autonomy Capital	robots.txt on autonomycapital.com denies us
+Kirkoswald Asset Management	kirkoswaldcapital.com gave no robots.txt answer (stay away)
+Kite Lake Capital Management	kitelakecapital.com gave no robots.txt answer (stay away)
+Valinor Management	valinorcap.com gave no robots.txt answer (stay away)
+SRS Investment Management	srsim.com is on the barred-hosts list
+Cat Rock Capital Management	catrockcapital.com is on the barred-hosts list
+Trium Capital	trium-capital.com answered HTTP 202 (refusal)
+Chenavari Investment Managers	chenavari.com answered HTTP 202 (refusal)
+Algebris Investments	algebris.com answered HTTP 403 (refusal)
+Symmetry Investments	own site gives no AUM figure
+Greenwoods Asset Management	own site returned no readable text
+Cheyne Capital	USD 15.0bn at 30 Sep 2026 and 184 staff on own site, but its largest line may be real estate credit (private-capital slice): held for a human
+Lansdowne Partners	its UK Stewardship Code report (2026) says it manages c. USD 10.5bn through equity long-only and venture capital funds: no longer a hedge fund by its own description, and below the USD 100bn asset-manager bar
+Alpha Wave Global	USD 29bn private equity, private credit and insurance manager: private-capital slice
+Hildene Capital Management	structured and asset-based credit and insurance manager (USD 19bn+, undated): private-capital slice
+Senator Investment Group	own site gives USD 3.5bn AUM (below USD 5bn)
+Valiant Capital Management	own site gives USD 2.5bn AUM (below USD 5bn)
+AKO Capital	(also) its 2025 TCFD report and MIFIDPRU 8 disclosure give no AUM figure
+Waratah Capital Advisors	own site gives no AUM figure
+Hound Partners	houndpartners.com gave no robots.txt answer (stay away)
+PointState Capital	pointstate.com gave no robots.txt answer (stay away)
+Luxor Capital Group	luxorcap.com gave no robots.txt answer (stay away)
+Teng Yue Partners	robots.txt on tengyuepartners.com denies us
+Hengistbury Investment Partners	hengistburyinvestment.com returned a near-empty page (refusal)
+CarVal Investors	carval.com answered with a redirect only; not followed (credit/special situations, likely private-capital slice)

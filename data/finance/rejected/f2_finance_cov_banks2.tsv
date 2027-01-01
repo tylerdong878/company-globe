@@ -1,0 +1,42 @@
+name	reason
+Alpha Services and Holdings	own site alphaholdings.gr answered HTTP 403 (refused): stays out
+Halyk Bank	own site halykbank.kz answered HTTP 403 (refused): stays out
+Shanghai Commercial and Savings Bank	own site scsb.com.tw gave no robots.txt answer (stay away); GLEIF HQ Taipei and USD 7.24bn market cap were found
+Glacier Bancorp	own site glacierbancorp.com answered HTTP 403 (refused): stays out
+Banca Transilvania	own site bancatransilvania.ro answered HTTP 403 (refused): stays out
+Unicaja Banco	own site unicajabanco.com answered HTTP 403 (refused): stays out
+Hachijuni Bank	own site 82bank.co.jp answered HTTP 403 (refused): stays out
+Ringkjøbing Landbobank	own site rlb.dk (landbobanken.dk redirects there) answered HTTP 403 (refused): stays out
+First National of Nebraska	quoted only over the counter (OTCID: FINN; Wikipedia infobox), not on a stock exchange; USD 5.24bn market cap; no dated headcount found: held for a human (bar 1 reads "listed on a stock exchange")
+Chang Hwa Commercial Bank	two ACTIVE GLEIF records give different HQ addresses (Taichung, No. 38 Sec. 2 Ziyou Rd; Taipei, 5F No. 57 Sec. 2 Zhongshan N. Rd) and its own homepage is JavaScript-only: no single stated HQ; held
+SinoPac Financial Holdings	USD 15.18bn; GLEIF has only the subsidiary Bank SinoPac (No. 306 Bade Road, Taipei), no record for the holding; its about pages give history but no HQ address: held
+Bank of Shanghai	USD 20.91bn; no GLEIF record for the bank; own homepage bosc.cn returned no text (script-rendered): held
+Banco do Brasil	USD 14.82bn; ri.bb.com.br homepage is script-rendered with no links or HQ text; GLEIF search found no record of the bank itself: held again
+Piraeus Financial Holdings	own site piraeusholdings.gr did not answer within the crawl window (no reply); GLEIF record of the holding is INACTIVE/RETIRED: not written
+Bank of Jiangsu	own site jsbchina.cn answered 522 in wave 63 (stay away): not contacted
+China Everbright Bank	robots.txt of cebbank.com denies us (wave 63): not contacted
+Federal Bank	own site (federalbank.co.in redirects to federal.bank.in) served a Radware bot-check page: refused, added to refused_hosts.txt by hand
+IndusInd Bank	indusind.com gave no robots.txt answer (stay away)
+Yes Bank	yes.bank.in gave no robots.txt answer (stay away)
+Bank of Maharashtra	bankofmaharashtra.bank.in gave no robots.txt answer (stay away)
+Bank of India	bankofindia.bank.in answered HTTP 403 (refused)
+AU Small Finance Bank	au.bank.in answered HTTP 403 (refused)
+RBL Bank	USD 6.77bn; GLEIF HQ field gives Shahupuri, Kolhapur (its registered office), while its operations are run from Mumbai; no own page stating HQ read: held
+Indian Bank	USD 12.16bn; own pages mention a "Corporate Office, Chennai" only in news items, with no address or headquarters statement; no GLEIF record of the bank found: held
+Bank of Baroda	USD 16.00bn; the only "Head Office" address found on its site (Baroda House, 90 Muthithi Road) is its Kenyan subsidiary's Nairobi office (same-name trap); no group HQ statement read: held
+IDBI Bank	own homepage and linked pages gave no HQ statement; no GLEIF record of the bank found: held
+Indian Overseas Bank	own homepage and linked pages gave no HQ statement; no GLEIF record of the bank found: held
+Kyoto Financial Group	company page gave no readable head-office text (script-rendered) and no GLEIF record found: not written
+Iyogin Holdings	company page gave no readable head-office text and no GLEIF record found: not written
+Masraf Al Rayan	no HQ statement on its English homepage and no GLEIF record of the bank itself: not written
+BAWAG Group	about page gave no HQ statement and GLEIF search gave no record of the group: not written
+Central Bancompany	homepage gave no HQ statement and GLEIF search found no record: not written
+KakaoBank	USD 7.89bn; internet-only bank in the Kakao group (Kakao is in known_tech): scope call (tech vs finance) for a human; not researched
+Halkbank	Turkish state bank, USD 5.59bn: not researched this round (time)
+Comerica	not checked this round; Fifth Third's acquisition should be checked before any record (absorbed firms are out)
+Barclays	home.barclays pages read (who-we-are, contact-us, investor news) give only "Registered office for all: 1 Churchill Place, London E14 5HP", never "headquarters": held per TASK rule
+Lloyds Banking Group	lloydsbankinggroup.com who-we-are page gave no headquarters statement: held per TASK rule
+Skandinaviska Enskilda Banken	sebgroup.com/about-seb answered 404; no headquarters page found this round: held per TASK rule
+Bank of Qingdao	robots.txt of qdccb.com denies us: stays out
+Bank of Suzhou	USD 6.40bn; homepage and linked pages gave no head-office address: held
+Bank of Changsha	USD 6.17bn; pages read name a "总行营业部" (head-office branch) but give no head-office address: held

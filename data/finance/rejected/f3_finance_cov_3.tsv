@@ -1,0 +1,14 @@
+name	reason
+China Construction Bank	ccb.com is on barred_hosts.txt (refused us or robots-denied in wave 63); stays out (USD 458.38bn, companiesmarketcap)
+National Australia Bank	nab.com.au is on barred_hosts.txt (refused us or robots-denied in wave 63); stays out (USD 71.76bn)
+Banco Sabadell	grupbancsabadell.com robots.txt denies our agents (t.py ROBOTS_DENY); stays out although GLEIF SI5RG2M0WQQLZCXKRM20 gives an ISSUED HQ in Sabadell and market cap USD 17.05bn
+Saudi Awwal Bank	sab.com robots.txt denies our agents; stays out (GLEIF 558600TQS0WENZUC5190 HQ Riyadh, USD 17.92bn as The Saudi British Bank)
+Banca Mediolanum	mediolanum.com answered HTTP 403 (domain now refused); stays out (GLEIF HQ Basiglio, USD 16.89bn)
+Riyad Bank	riyadbank.com robots.txt denies our agents; stays out (GLEIF HQ is a PO box in Riyadh, USD 21.84bn)
+Mirae Asset Global Investments	investments.miraeasset.com answered HTTP 403 (miraeasset.com refused); stays out although GLEIF 988400XS10PE37QW6R37 gives an ISSUED HQ (Grand Seoul Building, Jongno-gu, Seoul)
+E Fund Management	held: GLEIF 254900CUR8CWXNKSKE37 (ISSUED) gives HQ 47-53/F Yuehai Financial Centre, 21 Zhujiang West Road, Guangzhou, but its homepage's AUM (CNY 4.4tn / "USD 652 bn total AuM") carries no date; not listed and no dated headcount
+KGI Financial Holding	held for a scope call: GLEIF ISSUED HQ No. 135 Dunhua N. Rd, Taipei and USD 14.29bn (companiesmarketcap), but the group includes a large life insurer (China Life Insurance, Taiwan) and its largest segment by revenue was not checked (may be insurance)
+Lion Finance Group	held: the plc's ISSUED GLEIF HQ is 29 Farm Street, London, while it operates as Bank of Georgia (Tbilisi) and Ameriabank (Yerevan); by the wave 57 rule a holding office away from where the firm operates is not a headquarters. USD 7.52bn (companiesmarketcap banks page 3)
+Banco Davivienda	GLEIF ISSUED HQ (Avenida El Dorado 68C-61, Bogota) found, but no market cap of USD 5bn+ (not on companiesmarketcap's bank or financial-services lists above USD 5bn) and no dated headcount read; not written
+Vietcombank	already rejected before; one web search for a dated market cap (Vietnamese news sites) found none; still out
+FinecoBank	left for a scope call (online bank and broker, like Avanza, which was left for the tech dataset); USD 14.16bn

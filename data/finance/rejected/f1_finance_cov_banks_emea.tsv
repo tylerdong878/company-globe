@@ -1,0 +1,25 @@
+name	reason
+Bank Leumi	robots.txt on leumi.co.il denies us: left out per TASK rule
+Emirates NBD	own site answered 403 (refused); no GLEIF record of the bank itself found, so no stated HQ: held
+Abu Dhabi Commercial Bank	own site answered 403 (refused); no GLEIF match found: held
+Eurobank Ergasias	own site answered 403 (refused); no GLEIF match for the holding or bank: held
+Commercial International Bank	own site served a bot-check page (refused); no GLEIF match: held
+Attijariwafa bank	own site answered 403 (refused); GLEIF match was only its European subsidiary: held
+Al Rajhi Bank	own site gave a near-empty reply (refused); only GLEIF record is LAPSED with an Amman legal address: held
+Absa Group	HQ found (GLEIF) but no dated market-cap source reached (not on the companiesmarketcap lists fetched): not written
+Groupe BPCE	unlisted cooperative group; 110,000 employees on its profile page not clearly dated: held (needs dated 10,000+ staff)
+Rabobank	unlisted cooperative; own site answered 403 and no dated headcount: held
+DZ Bank	unlisted cooperative central bank; no dated headcount found on its site: held
+Nationwide Building Society	mutual building society; head office found (Swindon) but no dated headcount: held
+CaixaBank	GLEIF HQ field gives the Valencia registered office while its corporate centre is in Barcelona; own site gave no HQ page: held for a human
+Bank of Ireland Group	own site states only a registered office (2 College Green, Dublin); no GLEIF match: held
+Boubyan Bank	GLEIF HQ and market cap found, but its own website was not confirmed: not written
+Mediobanca	largest line may be wealth management or corporate and investment banking: left to finance_cov_ib / finance_cov_am
+Garanti BBVA	no GLEIF HQ match and own site gave only a homepage; also a BBVA subsidiary: not reached
+Israel Discount Bank	no GLEIF match; site not crawled: not reached
+Piraeus Financial Holdings	no GLEIF match; site not crawled: not reached
+Alpha Services and Holdings	no GLEIF match; site not crawled: not reached
+Abu Dhabi Islamic Bank	no GLEIF match; site not crawled: not reached
+Halyk Bank	Kazakhstan: Asia-Pacific/Central Asia slice, left to finance_cov_banks_apac
+QNB Finansbank	listed subsidiary of QNB (recorded); not written separately
+Santander Bank Polska / ING Bank Slaski / Erste Bank Polska	listed subsidiaries of groups recorded here; not written separately this round

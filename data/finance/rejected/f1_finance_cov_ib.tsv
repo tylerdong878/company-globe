@@ -1,0 +1,35 @@
+name	reason
+Lazard	market cap below USD 5bn: USD 4.74bn at end-2025 and 3.55bn in Dec 2026 (companiesmarketcap.com/lazard/marketcap/, read 2026-12-31); no dated non-SEC headcount found
+Perella Weinberg	its site pwpartners.com refused us (HTTP 403); also below the bar (Wikipedia: 700 staff in 2024; not in companiesmarketcap USD 5bn+ lists)
+Charles Schwab	aboutschwab.com refused us (HTTP 403); left out this round (market cap USD 159.5bn per companiesmarketcap, so a later pass from schwab.com pages could add it)
+Houlihan Lokey	hl.com answered with a bot-check page (refusal); left out (market cap USD 8.59bn per companiesmarketcap)
+BTG Pactual	btgpactual.com refused us (HTTP 403); left out
+Raymond James	raymondjames.com gave no robots.txt answer (stay away); left out
+Nomura	nomuraholdings.com refused us (HTTP 403) and nomura.com served an empty page; left out
+SBI Holdings	sbigroup.co.jp refused us (HTTP 403); left out
+Motilal Oswal	motilaloswalgroup.com gave no robots.txt answer; left out
+XP Inc.	xpinc.com is on the barred list (wave 55); left out
+Centerview Partners	private with no dated headcount or AUM: no notability bar shown
+William Blair	private; no dated headcount of 2,000+ (Wikipedia gives 1,400+): no notability bar shown
+Rothschild & Co	private since 2023; its pages give c.1,600 advisory professionals, no dated total headcount: no notability bar shown
+Cantor Fitzgerald	cantor.com robots.txt bars us; left out
+BGC Group	bgcg.com robots.txt bars us; left out
+Robert W. Baird	private; its page gives only a floor ("more than 5,400 associates"), no dated headcount: no notability bar shown
+StoneX Group	stonex.com refused us (HTTP 403); left out (market cap USD 5.23bn at end-2025 per companiesmarketcap.com/stonex-group/marketcap/)
+Canaccord Genuity	canaccordgenuity.com answered with a bot-check page (refusal); left out
+NH Investment & Securities	nhqv.com robots.txt bars us; left out
+Mirae Asset Securities	securities.miraeasset.com gave no robots.txt answer; left out
+Orient Securities	dfzq.com.cn served a near-empty page (refusal); left out
+CITIC Securities	held for a human: its 2025 annual report gives a Shenzhen registered address and two office addresses (Beijing and Shenzhen) and no page calls either a headquarters
+Yuanta Financial Holding	held for a human: own pages describe "balanced strength in securities and banking" (largest segment unclear, may be the APAC-banks slice) and give a "company address", not a headquarters
+Edward Jones	its about pages render by script (no text served); no dated headcount or HQ statement read
+Huatai Securities	its English site serves an empty script shell; no own-page HQ or headcount read
+Guotai Haitong	gtht.com serves an empty script shell; no own-page HQ or headcount read
+GF Securities	gf.com.cn serves a script shell; nothing read
+CSC Financial	csc108.com serves a script shell; nothing read
+China Galaxy Securities	chinastock.com.cn serves a script shell; nothing read
+Guosen Securities	guosen.com.cn about page holds navigation only; no HQ or headcount read
+Swissquote	online bank and broker: fintech-type platform like Interactive Brokers (tech dataset); left for a scope call
+Nordnet	online broker platform: fintech-type (tech dataset); left for a scope call
+Avanza Bank	online broker platform: fintech-type (tech dataset); left for a scope call
+East Money Information	financial portal plus online brokerage: fintech-type (tech dataset); left for a scope call

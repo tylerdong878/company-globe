@@ -1,0 +1,15 @@
+name	reason
+Aegon Asset Management	robots.txt on www.aegonam.com denies us (ROBOTS_DENY); left out
+Janus Henderson	no page or active register record names a group headquarters (GLEIF fulltext hit is an inactive employee-trust record in Guernsey); who-we-are page gives USD 500bn AUM at 30 Sep 2026, rounded to the nearest 50bn; not written
+Columbia Threadneedle Investments	held: HQ unclear (no page calls an office the headquarters; GLEIF records found are subsidiaries in London and Dubai); AUM USD 692bn at 30 Sep 2026 on its About us page; parent Ameriprise Financial (in known_finance)
+M&G	held for a scope decision: M&G plc combines asset management with a large life and with-profits (insurance) business, and its segment revenue was not checked; About page gives GBP 375.9bn AUM at 31 Dec 2025, 38 locations
+Lombard Odier	HQ is stated (Chemin Messidor 1, 1293 Bellevue, on lombardodier.com) but no AUM and no dated exact headcount on the pages fetched; not written
+Insight Investment	no firm-level AUM figure found on the pages fetched (BNY subsidiary); not written
+3i Group	already in rejected_before; re-checked as a TASK lead: head office 1 Knightsbridge, London (own international-presence page, GLEIF active), 223 people (undated), but no allowed market-cap source found (not in companiesmarketcap's financial-services pages 4-5; at-a-glance page gives none); not written
+Quilter	no AUM, market cap or dated headcount on the quilter.com pages fetched; not written
+LGT	lgt.com pages fetched give no AUM or dated headcount; not written
+Union Investment	homepage returned only 45 characters of text (script shell or near-empty page); treated as a refusal and added to refused_hosts.txt by hand
+Mackenzie Investments	www.mackenzieinvestments.com answered HTTP 403 (refusal; domain now in refused_hosts.txt); left out
+Manulife Investment Management	www.manulifeim.com answered HTTP 403 (refusal; domain now in refused_hosts.txt); left out
+Swiss Life Asset Managers	www.swisslife-am.com answered HTTP 403 (refusal; domain now in refused_hosts.txt); left out
+Anima	animasgr.it home page gives only a registered office (sede legale, Corso Garibaldi 99, Milan) and no AUM in the text read; not written

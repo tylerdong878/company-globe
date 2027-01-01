@@ -1,0 +1,55 @@
+name	reason
+Shinhan Financial Group	own site shinhangroup.com gave no robots.txt answer (stay away); not researched further
+Hana Financial Group	own site hanafn.com answered HTTP 522 (no answer); not researched further
+Maybank	own site maybank.com gave no answer to robots.txt (stay away); held, not written
+Woori Financial Group	own site woorifg.com refused us (HTTP 403)
+Bank Rakyat Indonesia	own site bri.co.id answered with a bot-check page (refused)
+CIMB	own site cimb.com refused us (HTTP 403)
+Resona Holdings	own site resona-gr.co.jp refused us (HTTP 403)
+Bangkok Bank	own site bangkokbank.com refused us (HTTP 403)
+Kasikornbank	own site kasikornbank.com refused us (HTTP 403)
+Canara Bank	own site canarabank.bank.in answered HTTP 202 (refused)
+Punjab National Bank	own site pnb.bank.in gave no robots.txt answer
+Bank Mandiri	own site bankmandiri.co.id gave no robots.txt answer
+Public Bank Berhad	own site pbebank.com gave no robots.txt answer
+Bank of Jiangsu	own site jsbchina.cn robots.txt answered 522 (no answer)
+Industrial Bank (China)	own site cib.com.cn returned a near-empty page (refused)
+Bank of Baroda	t.py marked the whole bank.in suffix refused after canarabank.bank.in's 202, so bankofbaroda.bank.in could not be read further; not written
+Macquarie Group	investment bank / asset manager: finance_cov_ib slice, not a universal bank
+CITIC Securities	broker: finance_cov_ib slice
+Guotai Junan Securities	broker: finance_cov_ib slice
+Fubon Financial	insurance is its largest line (Fubon Life): insurer, out of scope
+Cathay Financial Holding	insurance is its largest line (Cathay Life): insurer, out of scope
+Sberbank	Russian state bank (excluded) and not Asia-Pacific
+Sumitomo Mitsui Trust Group	own profile (smtg.jp) gives HQ 1-4-1 Marunouchi but no headcount; no dated market cap found (not on companiesmarketcap's bank lists; guessed CMC page 404): notability source missing this round
+SinoPac Financial Holdings	listed, USD 15.18bn (companiesmarketcap) but no HQ statement found on its about page and no GLEIF match
+Bank of Shanghai	USD 20.91bn (companiesmarketcap); no GLEIF match and own site's /zh/ page not read
+Bank of Chengdu	GLEIF record LAPSED (city only, not a stated HQ); own pages not read
+China CITIC Bank	GLEIF record LAPSED; own site's about link is JavaScript-only
+Bank of China (Hong Kong)	no HQ statement found on bochk.com pages read and no GLEIF match
+Vietcombank	GLEIF HQ found but no market cap located on companiesmarketcap's bank lists read
+VietinBank	GLEIF HQ found but no market cap located on companiesmarketcap's bank lists read
+Techcombank	GLEIF HQ found but no market cap located on companiesmarketcap's bank lists read
+China Everbright Bank	cebbank.com robots.txt denies our agents
+Chongqing Rural Commercial Bank	cqrcb.com gave no robots.txt answer
+Taishin Financial Holding	taishinholdings.com.tw gave no robots.txt answer
+Hua Nan Financial Holdings	hnfhc.com.tw gave no robots.txt answer
+Taiwan Cooperative Financial	tcfhc.com.tw gave no robots.txt answer
+BIDV	bidv.com.vn gave no robots.txt answer
+SBI Shinsei Bank	own site refused us (HTTP 403)
+Fukuoka Financial Group	own site refused us (HTTP 403)
+First Financial Holding	own site refused us (HTTP 403)
+BDO Unibank	own site refused us (HTTP 403)
+Krung Thai Bank	own site answered with a bot-check page
+Bank Negara Indonesia	own site answered with a bot-check page
+Bank of East Asia	own site answered with a bot-check page
+SCB X	GLEIF record LAPSED; HQ page not read
+Hang Seng Bank	HSBC subsidiary delisted in 2026; no 2025 market-cap source or dated own headcount read this round
+Suncorp	insurer (out of scope)
+Yuanta Financial Holding	securities brokerage is its largest line: finance_cov_ib slice
+Nomura Holdings	investment bank: finance_cov_ib slice
+Daiwa Securities Group	broker: finance_cov_ib slice
+Shinkin Central Bank	central institution of cooperative shinkin banks: cooperative bank, held for a human scope call
+Rakuten Bank	online bank in the Rakuten group: possible fintech (tech dataset); held for a human
+Bendigo and Adelaide Bank	market cap USD 3.79bn (companiesmarketcap), below bar 1; regional bank
+Bank of Queensland	market cap USD 2.94bn (companiesmarketcap), below bar 1; regional bank

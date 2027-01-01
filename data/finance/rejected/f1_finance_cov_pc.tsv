@@ -1,0 +1,64 @@
+name	reason
+Carlyle	Own site (carlyle.com) answered HTTP 403 on the first request; left out, domain marked refused
+Warburg Pincus	Own site (warburgpincus.com) answered HTTP 403 on the first request; left out, domain marked refused
+Ares Management	robots.txt on aresmgmt.com bars our agents; left out per TASK rule
+Bridgepoint	Own site (bridgepointgroup.com) answered HTTP 403; left out
+StepStone Group	Own site served a bot-check page; left out, domain marked refused
+Kayne Anderson	Own site (kayneanderson.com) answered HTTP 403; left out
+Accel	robots.txt on accel.com bars our agents; left out
+Insight Partners	Only figure stated is "$90B in regulatory assets under management" (31 Dec 2025), an SEC regulatory measure that does not count; no other bar shown
+Sequoia Capital	Its site states no AUM or headcount; no dated bar from an allowed source
+CVC Capital Partners	Held for a human: HQ not stated on its own pages (GLEIF HQ field gives IFC1 St Helier, Jersey; its Jersey office is a trust-company office). Listed Euronext Amsterdam; AUM EUR 239bn at 30 Sep 2026 (cvc.com)
+Vista Equity Partners	Held for a human: HQ unclear (contact page lists Austin first and never calls it HQ; GLEIF fund records give c/o Vista Equity Partners Management, 1111 Broadway, Oakland). AUM USD 101bn+ at 30 Sep 2026
+Silver Lake	Held: no page found calling any office its HQ (GLEIF record gives a registered-agent address in Wilmington); AUM USD 131bn (AUM and committed capital) at 30 Sep 2026
+HPS Investment Partners	Held: acquired by BlackRock in 2025 but its own site (read 31 Dec 2026) does not name the parent; AUM USD 201bn at 30 Sep 2026. Parent and own-brand status need a human call (asset-manager slice may cover BlackRock)
+Golub Capital	Held: HQ unclear (contact page lists New York first, GLEIF CLO records give c/o Golub Capital LLC, 150 S. Wacker Drive, Chicago); capital under management USD 95bn+ (gross, incl. leverage) at 1 Oct 2026
+Permira	AUM not dated on its site (EUR 100bn total committed capital, no date)
+Cinven	Site states only funds raised (>EUR 50bn), no AUM or headcount
+Oaktree Capital Management	No dated AUM found on its fetched pages (only a 2019 figure); Brookfield-owned
+Clayton, Dubilier & Rice	No AUM found on its fetched pages
+Hg	AUM "USD 110bn+" not dated on its site; "over 400 employees"
+Apax Partners	No total AUM found on fetched pages
+BC Partners	AUM "c. EUR 35bn" not dated on its site
+Eurazeo	No AUM found in the fetched pages (HQ 66 rue Pierre Charron, Paris, stated); not reached further
+3i Group	No AUM (investment company); market-cap source not found in time
+PAI Partners	AUM EUR 25bn not dated on its site
+Triton Partners	Site states only capital raised (EUR 25bn+), no AUM
+PAG	HQ not stated (GLEIF: PAG Holdings in St Helier, adviser in Singapore); AUM USD 60bn+ at 30 Jun 2026
+TA Associates	Site states only capital raised (USD 65bn), no AUM
+Francisco Partners	Site states only capital raised (USD 75bn+), no AUM; over 150 employees
+Platinum Equity	AUM "~USD 48bn" not dated on fetched pages
+I Squared Capital	AUM USD 60bn not dated on its site (HQ Miami since 2018 per its history page)
+Fortress Investment Group	No AUM found on fetched pages
+Lightspeed Venture Partners	AUM "more than USD 65B" not dated on its site
+Index Ventures	No AUM or headcount on fetched pages
+Kleiner Perkins	No AUM or headcount on fetched pages
+Founders Fund	No AUM or headcount on fetched pages
+Thrive Capital	Homepage returned almost no text; no data
+Lexington Partners	Site gives "total capitalization", not AUM; a Franklin Templeton unit
+Antares Capital	Site gives "capital under management & administration" (includes administered assets), not AUM
+Audax Group	Site gives separate private equity (USD 20.1bn) and private debt (USD 30.0bn) AUM, no firm total
+MBK Partners	USD 33bn capital managed, not dated on its site
+HongShan	No AUM in fetched pages
+Hillhouse Investment	No AUM in fetched pages
+Nordic Capital	No AUM in fetched pages
+Hines	Own site (hines.com) answered HTTP 403; left out
+Gaw Capital	Own site (gawcapital.com) answered HTTP 403; left out
+Astorg	Own site (astorg.com) answered HTTP 429; left out
+Kohlberg & Company	AUM USD 19bn on its site, below the USD 20bn private-capital bar
+Thomas H. Lee Partners	Site gives equity capital managed or deployed, not AUM
+Summit Partners	AUM USD 44bn+ not dated on its site
+Bessemer Venture Partners	AUM USD 20bn not dated on its site
+H.I.G. Capital	USD 76bn capital under management (total commitments) not dated on its site; HQ Miami stated
+Genstar Capital	AUM about USD 51bn not dated on its about page
+American Securities	AUM USD 23bn+ not dated on fetched pages (HQ 590 Madison Avenue stated)
+Benefit Street Partners	HQ not stated on fetched pages; AUM USD 98bn at 30 Sep 2026, Franklin Templeton unit
+Churchill Asset Management	Site gives committed capital (USD 66bn), not AUM; Nuveen unit
+Arcmont Asset Management	Site gives capital raised, not AUM; Nuveen unit
+Global Infrastructure Partners	Part of BlackRock since 1 Oct 2024
+Pemberton Asset Management	HQ unclear (London office listed first, GLEIF fund records give Luxembourg); AUM USD 34.0bn at 30 Sep 2026
+Patria Investments	AUM "over USD 62bn" not dated on its site
+CapitaLand Investment	Borderline scope (real estate investment business may be its largest revenue line); left for a human
+LGT Capital Partners	No AUM on fetched pages
+Onex	Site returned no usable text
+IK Partners	Site gives capital raised only

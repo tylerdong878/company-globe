@@ -1,0 +1,29 @@
+name	reason
+BNY	www.bny.com answered HTTP 403 (refusal); no data from its site, so no stated HQ this wave
+PNC Financial Services	pnc.com gave no robots.txt answer (status 0): stay away per brief
+BMO (Bank of Montreal)	bmo.com gave no robots.txt answer (status 0): stay away per brief
+Itaú Unibanco	itau.com.br answered HTTP 403 (refusal) on the investor-relations page
+Bancolombia (Grupo Cibest)	grupocibest.com robots.txt disallows our agents
+Huntington Bancshares	huntington.com answered HTTP 403 (refusal)
+Citizens Financial Group	citizensbank.com answered HTTP 403 (refusal)
+Regions Financial	regions.com returned a bot-check page (refusal)
+KeyCorp	key.com gave no robots.txt answer (status 0): stay away
+Ally Financial	ally.com robots.txt disallows our agents
+Banco de Chile	bancochile.cl gave no robots.txt answer (status 0): stay away
+Nu Holdings (Nubank)	already in known_tech.tsv (fintech)
+SoFi	already in known_tech.tsv (fintech)
+Morgan Stanley	investment bank / broker: finance_cov_ib slice
+Goldman Sachs	investment bank: finance_cov_ib slice
+Charles Schwab	broker and wealth platform: finance_cov_ib slice
+BTG Pactual	investment bank: finance_cov_ib slice
+PJT Partners	investment bank: finance_cov_ib slice
+Banco Santander Brasil	subsidiary of Banco Santander recruiting under the parent's Santander brand: stays inside the parent (finance_cov_banks_emea)
+Banco Santander-Chile	subsidiary of Banco Santander under the parent's brand: stays inside the parent
+Banco Itaú Chile	subsidiary of Itaú Unibanco under the parent's brand; parent's site refused us
+Bank OZK	market cap USD 4.62bn at December 2026 (companiesmarketcap.com), below bar 1; no other dated bar found
+Banco Macro	market cap USD 3.62bn at December 2026 (companiesmarketcap.com), below bar 1; no other dated bar found
+Banorte (Grupo Financiero Banorte)	held: GLEIF lists its main bank (Banco Mercantil del Norte) HQ in Mexico City and other units in Monterrey; no group page stating HQ found
+Banco do Brasil	no HQ statement found (IR pages render by script; GLEIF record is a DUPLICATE); market cap USD 14.80bn Dec 2026 clears bar 1
+Pinnacle Financial Partners	GLEIF HQ is a c/o-person address in Atlanta after the Synovus merger; website not checked; held
+Commerce Bancshares	no stated HQ found (GLEIF name search failed; commercebank.com pages give no HQ); cap USD 6.54bn
+SouthState	GLEIF record found only for SouthState Bank N.A. (Winter Haven), not the listed holding company; cap USD 8.31bn

@@ -1,0 +1,15 @@
+name	reason
+PIMCO	pimco.com answered HTTP 403 (refusal); no data taken from other sources for it this wave
+Julius Baer	juliusbaer.com answered HTTP 403 (refusal)
+Fidelity International	fidelityinternational.com answered HTTP 403 (refusal)
+Nuveen	nuveen.com served a block page ('Your request was blocked'); no stated HQ from an allowed page
+Dimensional Fund Advisors	already in known_quant.tsv (quant_asset_manager): stays in quant
+Geode Capital Management	already in known_quant.tsv (quant_asset_manager): stays in quant
+Neuberger Berman	nb.com answered HTTP 429 (refusal)
+Fisher Investments	fisherinvestments.com answered HTTP 429 (refusal)
+American Century Investments	americancentury.com served a bot-check/block page (refusal)
+Artisan Partners	artisanpartners.com robots.txt disallows us
+Mitsubishi UFJ Asset Management	no dated bar: AUM only 'over JPY 62 trillion' (undated floor), 925 staff (May 2026), unlisted subsidiary of MUFG
+SEI Investments	out of slice: largest lines are investment processing/fund administration technology (borderline fintech or market_infra), not asset management; held for a human
+EFG International	efginternational.com answered HTTP 403 (refusal)
+HDFC Asset Management	hdfcfund.com answered HTTP 403 (refusal)

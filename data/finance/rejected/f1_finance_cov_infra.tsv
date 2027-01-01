@@ -1,0 +1,27 @@
+name	reason
+CME Group	site refused us (cmegroup.com HTTP 403 on first request); no stated HQ from an allowed source
+S&P Global	site refused us (spglobal.com HTTP 403 on first request); no stated HQ from an allowed source
+National Stock Exchange of India	site refused us (nseindia.com HTTP 403); unlisted, no allowed source for HQ or headcount
+Euroclear	euroclear.com robots.txt denies our crawler (leave out)
+MSCI	site refused us (msci.com and ir.msci.com HTTP 403)
+FactSet	site refused us (factset.com and investor.factset.com HTTP 403)
+Singapore Exchange	site refused us (investorrelations.sgx.com HTTP 403; sgx.com refused); homepage was a JS shell with no HQ text
+Multi Commodity Exchange of India	site refused us (mcxindia.com HTTP 403)
+BSE	bseindia.com is on the never-contact list (barred_hosts.txt)
+Korea Exchange	krx.co.kr is on the never-contact list (barred_hosts.txt)
+Morningstar	morningstar.com is on the never-contact list (refused us in wave 44)
+Bloomberg L.P.	barred by the BRIEF (its site refuses us)
+Nasdaq	www.nasdaq.com gave no robots.txt answer (stay away) and ir.nasdaq.com answered HTTP 403; no allowed source for a stated HQ
+ASX	asx.com.au answered HTTP 401 before a page stating its headquarters was found (contact page gives only an investor-support mail address); domain now refused
+DTCC	unlisted; only headcount found is a 2020 floor ("more than 4,500"), and the 2023 notice names a "principal place of business" (570 Washington Blvd, Jersey City), not a headquarters
+Fitch Ratings	Hearst-owned; Fitch Group's history page gives only a floor ("over 5,000 employees"); no dated exact headcount found
+Computershare	held: share registry, employee-plan and corporate-trust administrator; not clearly exchange, clearing, depository, data, index or ratings infrastructure (USD 19.3bn market cap on companiesmarketcap.com)
+Equifax	out of slice: consumer and commercial credit bureau, not a securities rating agency or market-data provider (held for a human if bureaus are wanted)
+TransUnion	out of slice: consumer credit bureau (same call as Equifax)
+Experian	out of slice: consumer credit bureau; experianplc.com refused us in wave 62
+Coinbase	in known_tech.tsv (crypto exchange stays in tech)
+Broadridge Financial Solutions	in known_tech.tsv
+MIAX (Miami International Holdings)	below the bar: USD 3.8bn market cap on companiesmarketcap.com (2026-12-31); no 2025-26 figure of USD 5bn+ found
+CRISIL	crisil.com robots.txt denies our crawler (leave out)
+Saudi Tadawul Group	tadawulgroup.sa and saudiexchange.sa answered HTTP 403
+London Metal Exchange	lme.com answered HTTP 403 (also an HKEX subsidiary)

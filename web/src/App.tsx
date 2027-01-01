@@ -1013,7 +1013,11 @@ export default function App() {
                           {VERTICAL.parts.some((p) => p.key === 'energy') &&
                             ' Energy and climate companies were checked against a written rule for who is in; only their offices and R&D centres are mapped, never refineries, power plants, nuclear sites, pipelines, substations, dams, LNG terminals or offshore platforms.'}
                           {VERTICAL.parts.some((p) => p.key === 'medtech') &&
-                            ' Medical-device and healthtech companies were checked against a written rule for who is in; hospitals, clinics and other places where patients are seen are not mapped.'}{' '}
+                            ' Medical-device and healthtech companies were checked against a written rule for who is in; hospitals, clinics and other places where patients are seen are not mapped.'}
+                          {VERTICAL.parts.some((p) => p.key === 'consumer') &&
+                            ' Consumer goods and retail companies were checked against a written rule for who is in; only their offices, design studios and R&D centres are mapped, never shops, restaurants, hotels or warehouses.'}
+                          {VERTICAL.parts.some((p) => p.key === 'industrial') &&
+                            ' Industrial, materials and logistics companies were checked against a written rule for who is in; mines, smelters, hazardous chemical plants, ports, airports, rail yards and depots are not mapped, and companies with a defence line show offices only.'}{' '}
                           The tier list covers quant firms only.
                         </p>
                       )}
@@ -1061,6 +1065,25 @@ export default function App() {
                       health companies in the AI one. Offices, size and founding years come from the companies’ own sites and
                       annual reports; hospitals, clinics and other places where patients are seen are never mapped. Each card
                       lists its sources and how sure we are.
+                    </p>
+                  ) : VERTICAL.key === 'consumer' ? (
+                    <p className="fine">
+                      Companies were checked one by one against a written rule for who is in (listed and worth $5bn or more,
+                      2,000 or more staff, or private and valued at $1bn or more since 2021 or with $1bn or more in revenue).
+                      Online marketplaces, delivery apps and online travel are in the tech dataset, consumer-health groups in the
+                      biotech and pharma one and airlines in the industrial one. Offices, size and founding years come from the
+                      companies’ own sites and annual reports. Only offices, design studios and R&D centres are mapped: shops,
+                      restaurants, hotels, factories and warehouses never are. Each card lists its sources and how sure we are.
+                    </p>
+                  ) : VERTICAL.key === 'industrial' ? (
+                    <p className="fine">
+                      Companies were checked one by one against a written rule for who is in (listed and worth $5bn or more,
+                      2,000 or more staff, or private and valued at $1bn or more since 2021 or with $1bn or more in revenue).
+                      Power and grid equipment makers are in the energy dataset, trucks and off-highway machinery in the
+                      automotive one, chip materials in the semiconductor one and engineering consultancies in the consulting
+                      one. Offices, size and founding years come from the companies’ own sites and annual reports. Mines,
+                      smelters, hazardous chemical plants, ports, airports, rail yards and depots are never mapped, and companies
+                      with a defence line show their offices only. Each card lists its sources and how sure we are.
                     </p>
                   ) : VERTICAL.key === 'bio' ? (
                     <p className="fine">

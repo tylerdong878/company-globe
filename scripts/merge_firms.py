@@ -9,7 +9,7 @@ scalar fields taken from the higher-confidence record.
 A vertical with a <key>_count.json (a new one starts with it, see scripts/verticals.py) gets its firm count rewritten
 there, which the web app reads to leave out a dataset with no firms yet.
 
-Usage: python scripts/merge_firms.py [--vertical quant|ai|aero|semi|quantum|tech|bio|finance|consulting|auto|energy|medtech] [--report]
+Usage: python scripts/merge_firms.py [--vertical quant|ai|aero|semi|quantum|tech|bio|finance|consulting|auto|energy|medtech|consumer|industrial] [--report]
 """
 from __future__ import annotations
 
@@ -478,7 +478,7 @@ def main() -> None:
         problems.append(f"short_names.json: no firm named {name!r}")
     used_ids: set[str] = set()
     # The app's combined view loads every dataset at once, so ids must be unique across them. Datasets earlier in
-    # VERTICALS keep their ids (quant, then AI, aerospace, semiconductors, quantum, tech, bio, finance, consulting, auto, energy, medtech): a firm whose slug an earlier dataset has taken gets a
+    # VERTICALS keep their ids (quant, then AI, aerospace, semiconductors, quantum, tech, bio, finance, consulting, auto, energy, medtech, consumer, industrial): a firm whose slug an earlier dataset has taken gets a
     # suffix, and a new firm that collides with a later dataset's id is reported.
     order = list(VERTICALS)
     later: dict[str, set[str]] = {}

@@ -15,6 +15,7 @@ const FAMILIES: { key: string; label: string; members: string[] }[] = [
   { key: 'tech', label: 'Tech & AI', members: ['ai', 'tech'] },
   { key: 'hard', label: 'Hard tech', members: ['semi', 'quantum', 'aero', 'auto', 'energy'] },
   { key: 'health', label: 'Health & life sciences', members: ['bio', 'medtech'] },
+  { key: 'goods', label: 'Consumer & industrial', members: ['consumer', 'industrial'] },
 ];
 
 interface Props {

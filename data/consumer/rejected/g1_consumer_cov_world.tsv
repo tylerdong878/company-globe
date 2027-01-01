@@ -1,0 +1,58 @@
+name	reason
+Nestlé	own site nestle.com returned 403
+Unilever	own site unilever.com returned 403
+Hermès	own site hermes.com returned 403
+British American Tobacco	own site bat.com returned 403
+Coca-Cola Europacific Partners	own site cocacolaep.com returned 403
+Coca-Cola HBC	own site coca-colahellenic.com returned 403
+Tesco	own site tescoplc.com returned 403
+Imperial Brands	own site imperialbrandsplc.com returned 403
+Associated British Foods (Primark)	own site abf.co.uk returned 403
+The Magnum Ice Cream Company	own site magnumicecream.com returned 403
+Moncler	own site monclergroup.com returned 403
+Carrefour	own site carrefour.com returned 403
+Barry Callebaut	own site barry-callebaut.com returned 403
+Burberry	own site burberryplc.com returned 403
+Metro AG	own site metroag.de returned 403
+Edeka	own site verbund.edeka returned 403
+Rewe Group	own site rewe-group.com returned 403
+Coop (Switzerland)	own site coop.ch returned 403
+Migros	own site migros.ch returned 403
+Mercadona	own site mercadona.es returned 403
+Chanel	own site chanel.com returned 403
+Aldi Süd	own site aldi-sued.de returned 403
+Coopérative U	own site magasins-u.com returned 403
+Asda	own site asda.com returned 403
+Specsavers	own site specsavers.com returned 403
+Barilla	own site barillagroup.com returned 403
+El Corte Inglés	own site elcorteingles.es returned 403
+Dia	own site diacorporate.com returned 403
+Lego	own site lego.com returned 403
+Miele	own site miele.com returned 403
+Compass Group	own site compass-group.com returned 403
+Mitchells & Butlers	own site mbplc.com returned 403
+Meliá Hotels International	own site meliahotelsinternational.com returned 403
+Minor Hotels Europe & Americas	own site minor-hotels.com returned 403
+Campari Group	own site camparigroup.com served a bot check
+Co-op Group	own site co-operative.coop served a bot check
+Premier Foods	own site premierfoods.co.uk gave an empty reply; market cap also under USD 5bn
+Carlsberg	own site's robots.txt bars us
+JD Sports	own site's robots.txt bars us
+Swatch Group	own site's robots.txt did not answer
+Electrolux	own site's robots.txt did not answer
+Esselunga	own site's robots.txt did not answer
+EssilorLuxottica	own site gave near-empty pages; treated as refused
+Frasers Group	own site gave near-empty pages; treated as refused
+Fazer	own site gave near-empty pages; treated as refused
+dm-drogerie markt	own site gave near-empty pages; treated as refused
+Henkel	Adhesive Technologies outsells its consumer brands, so it belongs in industrial
+DMK Group	merged into Arla Foods
+Tate & Lyle	food ingredients for manufacturers, not consumer goods
+Kerry Group	food ingredients for manufacturers, not consumer goods
+Givaudan	flavour and fragrance supplier to manufacturers, not consumer goods
+DSM-Firmenich	ingredient supplier to manufacturers, not consumer goods
+Rational AG	professional kitchen equipment, not consumer goods
+Christian Dior SE	holding company of LVMH, which is in raw.jsonl
+Zalando	online platform; task brief puts it in tech
+Delivery Hero	online platform; belongs in tech
+Auto Trader Group	online marketplace; belongs in tech

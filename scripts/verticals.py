@@ -100,6 +100,21 @@ VERTICALS = {
         "categories": ["device_major", "cardio_surgical", "diagnostics_imaging", "digital_health", "hospital_supplies",
                        "wearables_neuro"],
     },
+    "consumer": {
+        "dir": "data/consumer",
+        "firms": "consumer_firms.json",
+        "offices_csv": "consumer_offices.csv",
+        "logos": "web/public/logos-consumer",
+        "categories": ["food_drink", "personal_care", "fashion_luxury", "retail", "restaurants_hospitality", "leisure_home"],
+    },
+    "industrial": {
+        "dir": "data/industrial",
+        "firms": "industrial_firms.json",
+        "offices_csv": "industrial_offices.csv",
+        "logos": "web/public/logos-industrial",
+        "categories": ["machinery_automation", "chemicals_materials", "metals_mining", "construction_building",
+                       "logistics_transport", "conglomerate"],
+    },
 }
 
 

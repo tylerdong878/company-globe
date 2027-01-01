@@ -1,7 +1,7 @@
 /* ui_usability (wave 66): the dataset picker, filter presets and the phone toolbar. Own file; uses styles.css tokens. */
 
 .dsp {
-  padding: 0 0 2px;
+  padding: 8px 0 2px;
 }
 .dsp-bar {
   display: flex;

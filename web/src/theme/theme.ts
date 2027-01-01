@@ -58,12 +58,15 @@ export function onThemeChange(fn: (t: Theme) => void): () => void {
   return () => window.removeEventListener(EVENT, h);
 }
 
-/** Deeper light-theme variants of the dataset and category colours that fall under 3:1 on white (same hue). */
+/** Deeper light-theme variants of the dataset and category colours that fall under 3:1 on white (same hue), plus the consumer
+ *  dataset's sage, nudged away from the tech and aerospace greens' light variants (3.1:1). */
 export const LIGHT_VARIANT: Record<string, string> = {
   '#58d068': '#2f9440',
+  '#6c9856': '#769e5e',
   '#9887ef': '#7560e0',
   '#a8f0d0': '#27916d',
   '#d28e05': '#ad7400',
+  '#dca600': '#9e4c00',
   '#e9a6ff': '#b055d4',
   '#f2e030': '#8f8100',
 };

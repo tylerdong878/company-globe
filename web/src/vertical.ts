@@ -23,6 +23,10 @@ import energyFirmsUrl from '../../data/energy/energy_firms.json?url';
 import energyCareersUrl from '../../data/energy/careers.json?url';
 import medtechFirmsUrl from '../../data/medtech/medtech_firms.json?url';
 import medtechCareersUrl from '../../data/medtech/careers.json?url';
+import consumerFirmsUrl from '../../data/consumer/consumer_firms.json?url';
+import consumerCareersUrl from '../../data/consumer/careers.json?url';
+import industrialFirmsUrl from '../../data/industrial/industrial_firms.json?url';
+import industrialCareersUrl from '../../data/industrial/careers.json?url';
 
 /** One category of firm; colours come from the validated six-hue palette, in fixed order. */
 export interface Category {
@@ -36,7 +40,8 @@ export interface Category {
 
 /** The single datasets; the 'all' view combines them. */
 export type Sector =
-  | 'quant' | 'ai' | 'aero' | 'semi' | 'quantum' | 'tech' | 'bio' | 'finance' | 'consulting' | 'auto' | 'energy' | 'medtech';
+  | 'quant' | 'ai' | 'aero' | 'semi' | 'quantum' | 'tech' | 'bio' | 'finance' | 'consulting' | 'auto' | 'energy' | 'medtech'
+  | 'consumer' | 'industrial';
 
 /** A dataset the app can show. The pipeline's matching config is scripts/verticals.py. */
 export interface Vertical {
@@ -68,8 +73,8 @@ export interface Vertical {
 }
 
 const PALETTE = ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#9887ef'];
-/** The aerospace, semiconductor, quantum, tech, biotech, finance, consulting, automotive, energy and medtech sectors'
- *  colours in the combined view (see ALL). */
+/** The aerospace, semiconductor, quantum, tech, biotech, finance, consulting, automotive, energy, medtech, consumer
+ *  and industrial sectors' colours in the combined view (see ALL). */
 const AERO_COLOR = '#a8f0d0';
 const SEMI_COLOR = '#e9a6ff';
 const QUANTUM_COLOR = '#f2e030';
@@ -80,6 +85,8 @@ const CONSULTING_COLOR = '#724ea8';
 const AUTO_COLOR = '#d24ecc';
 const ENERGY_COLOR = '#3c6d18';
 const MEDTECH_COLOR = '#4040fc';
+const CONSUMER_COLOR = '#6c9856';
+const INDUSTRIAL_COLOR = '#dca600';
 
 const QUANT: Vertical = {
   key: 'quant',
@@ -387,6 +394,56 @@ const MEDTECH: Vertical = {
   parts: [],
 };
 MEDTECH.parts = [MEDTECH];
+const CONSUMER: Vertical = {
+  key: 'consumer',
+  file: 'consumer-retail-companies',
+  label: 'Consumer goods & retail',
+  noun: 'consumer goods and retail companies',
+  short: 'Consumer',
+  about: 'food, drink and tobacco makers, household, personal-care and beauty brands, apparel, footwear and luxury groups, retailers and supermarkets, restaurant and hotel groups, and travel, leisure, toy and home-goods companies',
+  tagExamples: 'supermarkets, luxury, snacks',
+  firmsUrl: consumerFirmsUrl,
+  logos: 'logos-consumer',
+  tiersUrl: null,
+  careersUrl: consumerCareersUrl,
+  size: 'funding',
+  storage: 'cg-consumer',
+  categories: [
+    { key: 'retail', label: 'Retailers & supermarkets', short: 'Retailers', color: PALETTE[0], sector: 'consumer' },
+    { key: 'food_drink', label: 'Food, drink & tobacco makers', short: 'Food & drink', color: PALETTE[1], sector: 'consumer' },
+    { key: 'fashion_luxury', label: 'Apparel, footwear & luxury', short: 'Fashion / luxury', color: PALETTE[2], sector: 'consumer' },
+    { key: 'restaurants_hospitality', label: 'Restaurants & hospitality groups', short: 'Restaurants / hotels', color: PALETTE[3], sector: 'consumer' },
+    { key: 'leisure_home', label: 'Travel, leisure, toys & home goods', short: 'Leisure / home', color: PALETTE[4], sector: 'consumer' },
+    { key: 'personal_care', label: 'Household, personal care & beauty', short: 'Personal care', color: PALETTE[5], sector: 'consumer' },
+  ],
+  parts: [],
+};
+CONSUMER.parts = [CONSUMER];
+const INDUSTRIAL: Vertical = {
+  key: 'industrial',
+  file: 'industrial-companies',
+  label: 'Industrials, materials & logistics',
+  noun: 'industrial, materials and logistics companies',
+  short: 'Industrial',
+  about: 'machinery and automation makers, chemicals and materials companies, metals and mining companies, construction and building-products companies, logistics companies, airlines and shipping lines, and diversified and electrical industrial groups',
+  tagExamples: 'robots, steel, airline',
+  firmsUrl: industrialFirmsUrl,
+  logos: 'logos-industrial',
+  tiersUrl: null,
+  careersUrl: industrialCareersUrl,
+  size: 'funding',
+  storage: 'cg-industrial',
+  categories: [
+    { key: 'machinery_automation', label: 'Machinery & automation', short: 'Machinery', color: PALETTE[0], sector: 'industrial' },
+    { key: 'chemicals_materials', label: 'Chemicals & materials', short: 'Chemicals', color: PALETTE[1], sector: 'industrial' },
+    { key: 'construction_building', label: 'Construction & building products', short: 'Construction', color: PALETTE[2], sector: 'industrial' },
+    { key: 'logistics_transport', label: 'Logistics, airlines & shipping', short: 'Logistics', color: PALETTE[3], sector: 'industrial' },
+    { key: 'metals_mining', label: 'Metals & mining', short: 'Metals / mining', color: PALETTE[4], sector: 'industrial' },
+    { key: 'conglomerate', label: 'Conglomerates & electrical groups', short: 'Conglomerates', color: PALETTE[5], sector: 'industrial' },
+  ],
+  parts: [],
+};
+INDUSTRIAL.parts = [INDUSTRIAL];
 
 /** Firm counts from the count files a new dataset carries (`<key>_count.json` beside its firm file, kept by
  *  scripts/merge_firms.py). A dataset whose count is 0 is left out of the switcher and the combined view until its
@@ -401,18 +458,19 @@ const SHOW_EMPTY = import.meta.env.VITE_SHOW_EMPTY_DATASETS === '1';
 const hasFirms = (v: Vertical) =>
   SHOW_EMPTY || !Object.entries(COUNTS).some(([path, c]) => path.endsWith(`/${v.key}_count.json`) && !(c.firms > 0));
 /** The single datasets with firms to show, in their fixed order. */
-const SHOWN = [QUANT, AI, AERO, SEMI, QUANTUM, TECH, BIO, FINANCE, CONSULTING, AUTO, ENERGY, MEDTECH].filter(hasFirms);
+const SHOWN = [QUANT, AI, AERO, SEMI, QUANTUM, TECH, BIO, FINANCE, CONSULTING, AUTO, ENERGY, MEDTECH, CONSUMER, INDUSTRIAL].filter(hasFirms);
 
 /** A sector's colour in the combined view: its filter heading and its pins. */
 export const SECTOR_COLOR: Record<Sector, string> = {
   quant: PALETTE[0], ai: PALETTE[1], aero: AERO_COLOR, semi: SEMI_COLOR, quantum: QUANTUM_COLOR, tech: TECH_COLOR, bio: BIO_COLOR,
   finance: FINANCE_COLOR, consulting: CONSULTING_COLOR, auto: AUTO_COLOR, energy: ENERGY_COLOR, medtech: MEDTECH_COLOR,
+  consumer: CONSUMER_COLOR, industrial: INDUSTRIAL_COLOR,
 };
 
 /** A sector's colour in words, for the map key. */
 const SECTOR_HUE: Record<Sector, string> = {
   quant: 'blue', ai: 'orange', aero: 'mint', semi: 'lavender', quantum: 'yellow', tech: 'green', bio: 'mauve', finance: 'red',
-  consulting: 'violet', auto: 'magenta', energy: 'olive', medtech: 'indigo',
+  consulting: 'violet', auto: 'magenta', energy: 'olive', medtech: 'indigo', consumer: 'sage', industrial: 'amber',
 };
 
 /** "a, b and c". */
@@ -438,10 +496,10 @@ export function sectorRing(firms: readonly { sector: Sector }[]): string | undef
 /** One tag example per dataset for the combined view's filter box. */
 const ALL_TAG: Record<Sector, string> = {
   quant: 'options', ai: 'llm', aero: 'evtol', semi: 'gpu', quantum: 'qkd', tech: 'payments', bio: 'oncology', finance: 'etf',
-  consulting: 'audit', auto: 'bev', energy: 'smr', medtech: 'cgm',
+  consulting: 'audit', auto: 'bev', energy: 'smr', medtech: 'cgm', consumer: 'luxury', industrial: 'airline',
 };
 
-/** Every dataset on one map. Forty-two category hues can't be told apart, so colour shows the sector and each category
+/** Every dataset on one map. Dozens of category hues can't be told apart, so colour shows the sector and each category
  *  keeps its text label. Quant and AI take the palette's first two hues, its most separable pair; aerospace takes a
  *  pale mint, chosen because no palette hue stays apart from both under every colour-vision deficiency (worst-case
  *  CVD ΔE 24.7 in OKLab against the other two; the palette's aqua fell to 3.9 against blue under tritanopia).
@@ -460,8 +518,13 @@ const ALL_TAG: Record<Sector, string> = {
  *  and each other (every CVD simulation and normal vision, all pairs, since pins of any two sectors can touch): energy's
  *  worst case is ΔE 8.0 (protanopia, against the red; tritanopia 8.1 against the violet) and 23.0 with normal vision,
  *  medtech's 9.3 (protanopia, against the magenta) and 15.7 with normal vision (against the violet); both sit inside
- *  the lightness band and chroma floor, at 3.1:1 and 3.0:1 on the dark surface. Only datasets with firms take part
- *  (see SHOWN). */
+ *  the lightness band and chroma floor, at 3.1:1 and 3.0:1 on the dark surface. Consumer
+ *  takes a sage and industrial an amber, the best pair in the same search against all twelve that keeps 15 or more
+ *  with normal vision: the sage's worst case is ΔE 7.3 (protanopia, against the orange; deuteranopia 7.4 against the
+ *  red) and 15.1 with normal vision (against the olive), the amber's 6.5 (deuteranopia, against the green) and 15.0
+ *  with normal vision (against the yellow), at 5.6:1 and 8.6:1 on the dark surface. Both sit in the validator's 6-8
+ *  band, so the text labels beside the colours matter; the amber is lighter than its lightness band, as the yellow
+ *  and green are. Only datasets with firms take part (see SHOWN). */
 const ALL: Vertical = {
   key: 'all',
   file: 'companies',
@@ -485,7 +548,7 @@ export const VERTICALS: Vertical[] = [ALL, ...SHOWN];
 
 /** The view in the page's query string (?vertical=quant, ?vertical=ai, ?vertical=aero, ?vertical=semi,
  *  ?vertical=quantum, ?vertical=tech, ?vertical=bio, ?vertical=finance, ?vertical=consulting, ?vertical=auto,
- *  ?vertical=energy, ?vertical=medtech); all
+ *  ?vertical=energy, ?vertical=medtech, ?vertical=consumer, ?vertical=industrial); all
  *  datasets by default (and for a dataset with no firms yet). Switching reloads the page. */
 export const VERTICAL: Vertical = (() => {
   const want = typeof location === 'undefined' ? null : new URLSearchParams(location.search).get('vertical');
@@ -497,6 +560,7 @@ export const SECTOR_LABEL: Record<Sector, string> = {
   quant: 'Quant', ai: 'AI', aero: 'Aerospace', semi: 'Semiconductors', quantum: 'Quantum', tech: 'Tech', bio: 'Biotech & pharma',
   finance: 'Finance', consulting: 'Consulting & professional services', auto: 'Automotive & mobility',
   energy: 'Energy & climate', medtech: 'Medical devices & healthtech',
+  consumer: 'Consumer goods & retail', industrial: 'Industrials, materials & logistics',
 };
 
 /** The page URL for another view (its own state starts fresh, so the hash is dropped). */

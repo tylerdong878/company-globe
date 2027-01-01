@@ -1,0 +1,78 @@
+name	reason
+Mitsubishi Corporation	own site refused the fetch (403 or similar); see refused_hosts.txt
+Mitsui Chemicals	own site refused the fetch (403 or similar); see refused_hosts.txt
+East Japan Railway Company	own site refused the fetch (403 or similar); see refused_hosts.txt
+Japan Airlines	own site refused the fetch (403 or similar); see refused_hosts.txt
+Korean Air	own site refused the fetch (403 or similar); see refused_hosts.txt
+Formosa Chemicals & Fibre	own site refused the fetch (403 or similar); see refused_hosts.txt
+EVA Air	own site refused the fetch (403 or similar); see refused_hosts.txt
+China Airlines	own site refused the fetch (403 or similar); see refused_hosts.txt
+Taiwan Cement	own site refused the fetch (403 or similar); see refused_hosts.txt
+BHP	own site refused the fetch (403 or similar); see refused_hosts.txt
+South32	own site refused the fetch (403 or similar); see refused_hosts.txt
+Jardine Matheson	own site refused the fetch (403 or similar); see refused_hosts.txt
+OOIL	own site refused the fetch (403 or similar); see refused_hosts.txt
+Tokyo Metro	own site refused the fetch (403 or similar); see refused_hosts.txt
+LS Corp	own site returned a near-empty page; treated as a refusal
+CMOC Group	own site returned a near-empty page; treated as a refusal
+China State Construction International	own site returned a near-empty page; treated as a refusal
+Wan Hai Lines	own site returned a bot check or block page; treated as a refusal
+Swire Pacific	own site returned a bot check or block page; treated as a refusal
+Sibanye-Stillwater	own site returned a bot check or block page; treated as a refusal
+Harmony Gold	own site returned a bot check or block page; treated as a refusal
+JFE Holdings	own site returned a bot check or block page; treated as a refusal
+Lynas Rare Earths	own site answered 202; treated as a refusal
+Omron	host already on the barred list
+Ebara	host already on the barred list
+Hitachi Construction Machinery	host already on the barred list
+Monotaro	host already on the barred list
+SMC Corporation	robots.txt on the firm's own site bars us
+HMM	robots.txt on the firm's own site bars us
+CJ Logistics	robots.txt on the firm's own site bars us
+Evergreen Marine	robots.txt on the firm's own site bars us
+China Steel Corporation	robots.txt on the firm's own site bars us
+Hiwin	robots.txt on the firm's own site bars us
+Tianqi Lithium	robots.txt on the firm's own site bars us
+SCG	robots.txt on the firm's own site bars us
+Şişecam	robots.txt on the firm's own site bars us
+OCP Group	robots.txt on the firm's own site bars us
+PLS	robots.txt on the firm's own site bars us
+Hanjin KAL	robots.txt on the firm's own site bars us
+Kingboard Holdings	robots.txt on the firm's own site bars us
+POSCO Holdings	own site or its robots.txt gave no usable answer; not fetched
+Nitto Denko	own site or its robots.txt gave no usable answer; not fetched
+CRRC	own site or its robots.txt gave no usable answer; not fetched
+SF Holding	own site or its robots.txt gave no usable answer; not fetched
+EcoPro BM	own site or its robots.txt gave no usable answer; not fetched
+Etihad Airways	own site or its robots.txt gave no usable answer; not fetched
+Qatar Airways	own site or its robots.txt gave no usable answer; not fetched
+Turkish Airlines	own site or its robots.txt gave no usable answer; not fetched
+IndiGo	own site or its robots.txt gave no usable answer; not fetched
+China Shenhua Energy	own site or its robots.txt gave no usable answer; not fetched
+China Hongqiao	own site or its robots.txt gave no usable answer; not fetched
+Spring Airlines	own site or its robots.txt gave no usable answer; not fetched
+Rongsheng Petrochemical	own site or its robots.txt gave no usable answer; not fetched
+Petronas Chemicals Group	own site or its robots.txt gave no usable answer; not fetched
+Haitian International	own site or its robots.txt gave no usable answer; not fetched
+Samsung E&A	own site or its robots.txt gave no usable answer; not fetched
+Ganfeng Lithium	own site or its robots.txt gave no usable answer; not fetched
+Shanghai International Port Group	own site or its robots.txt gave no usable answer; not fetched
+CITIC Pacific Special Steel	own site or its robots.txt gave no usable answer; not fetched
+China Railway Construction	on OFAC's NS-CMIC list
+China Communications Construction	on OFAC's NS-CMIC list
+Orica	explosives maker
+Solar Industries India	explosives maker
+Hengli Petrochemical	oil refining is the largest line
+Keppel	asset manager and energy infrastructure, not industrial
+San Miguel	fuel and energy are the largest line
+Siemens India	unit of Siemens, hires under the Siemens brand
+IHI	aero engines and defence; belongs to the aerospace dataset
+JX Advanced Metals	semiconductor materials are the main business; belongs to the semiconductor dataset
+ALS	laboratory testing services, outside the category list
+Keisei Electric Railway	market cap peaked at USD 4.99bn in 2025/26; no dated staff figure found
+Infroneer Holdings	market cap peaked at USD 4.73bn in 2025/26; no dated staff figure found
+Bahri	market cap peaked at USD 4.85bn in 2025/26; no exact dated staff figure
+Exxaro	market cap below USD 5bn in 2025/26; no dated staff figure found
+Air New Zealand	market cap below USD 5bn; no exact dated staff figure found
+Singapore Post	only a rounded staff figure
+Ethiopian Airlines	no HQ source or dated revenue or staff figure on the pages that opened

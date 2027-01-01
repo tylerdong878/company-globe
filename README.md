@@ -1,7 +1,7 @@
 # Company Globe
 
-A map of company offices on a 3D globe that zooms down to street level. It covers about 5,150 companies and 20,200
-offices in twelve datasets, from quant firms and AI labs to banks, chipmakers, carmakers and energy companies. Alongside
+A map of company offices on a 3D globe that zooms down to street level. It covers about 6,100 companies and 24,600
+offices in fourteen datasets, from quant firms and AI labs to banks, chipmakers, retailers and airlines. Alongside
 the map are a filterable list of every company (with a shortlist that doubles as an application tracker), a stats view,
 side-by-side comparison and an evidence-based tier list of firms as employers.
 
@@ -23,17 +23,20 @@ Company logos aren't in this repo. The app shows a placeholder for each until yo
 | Aerospace, space and defense | `data/aero/` (`aero_firms.json`) | 593 companies and 2,498 offices after 62 rounds, with careers data: launch, satellites and spacecraft, aircraft and eVTOL, defense primes, defense tech, engines and systems. See `data/aero/README.md`. |
 | Semiconductors | `data/semi/` (`semi_firms.json`) | 770 companies and 3,197 offices after 57 rounds, with careers data: chip designers, chip makers and memory, foundries and packaging, equipment, EDA and IP, wafers and materials. See `data/semi/README.md`. |
 | Quantum technology | `data/quantum/` (`quantum_firms.json`) | 96 companies and 269 offices after 27 rounds, with careers data: superconducting, trapped-ion and neutral-atom, and photonic and spin quantum computers, quantum software, sensing and networking, cryogenics and control hardware. See `data/quantum/README.md`. |
-| Tech and software | `data/tech/` (`tech_firms.json`) | 534 companies and 4,302 offices after 58 rounds, with careers data: big tech and hardware, business software, consumer internet and games, fintech, cloud and developer tools, cybersecurity. See `data/tech/README.md`. |
+| Tech and software | `data/tech/` (`tech_firms.json`) | 534 companies and 4,434 offices after 59 rounds, with careers data: big tech and hardware, business software, consumer internet and games, fintech, cloud and developer tools, cybersecurity. See `data/tech/README.md`. |
 | Biotech and pharma | `data/bio/` (`bio_firms.json`) | 460 companies and 2,606 offices after 12 rounds, with careers data: big pharma, biotechs, generics and specialty pharma, CDMOs and CROs, life-science tools and diagnostics, techbio. See `data/bio/README.md`. |
-| Banks and finance | `data/finance/` (`finance_firms.json`) | 281 companies and 1,601 offices after 4 rounds: investment banks, universal banks, asset managers, private equity and credit, discretionary hedge funds, exchanges and market infrastructure. See `data/finance/README.md`. |
-| Consulting and professional services | `data/consulting/` (`consulting_firms.json`) | 51 companies and 713 offices after 5 rounds: Strategy consultancies, the Big Four and audit networks, IT services, economic and litigation consultancies, engineering and design consultancies, HR and actuarial consultancies. See `data/consulting/SCHEMA.md`. |
-| Automotive and mobility | `data/auto/` (`auto_firms.json`) | 103 companies and 595 offices after 5 rounds: Automakers, EV makers, suppliers, batteries and charging, trucks and off-highway machinery, autonomy and mobility. See `data/auto/SCHEMA.md`. |
-| Energy and climate | `data/energy/` (`energy_firms.json`) | 207 companies and 558 offices after 3 rounds: oil, gas and integrated energy, utilities and power, renewables, nuclear and fusion, grid, storage and electrification, climate tech and carbon. Offices and R&D centres only. See `data/energy/SCHEMA.md`. |
-| Medical devices and healthtech | `data/medtech/` (`medtech_firms.json`) | 55 companies and 329 offices after 3 rounds: large device makers, cardio, surgical and orthopaedic devices, imaging and diagnostic equipment, digital health and health IT, consumables and hospital supplies, wearables, diabetes and neurotech. See `data/medtech/SCHEMA.md`. |
+| Banks and finance | `data/finance/` (`finance_firms.json`) | 348 companies and 2,002 offices after 5 rounds: investment banks, universal banks, asset managers, private equity and credit, discretionary hedge funds, exchanges and market infrastructure. See `data/finance/README.md`. |
+| Consulting and professional services | `data/consulting/` (`consulting_firms.json`) | 51 companies and 941 offices after 6 rounds: Strategy consultancies, the Big Four and audit networks, IT services, economic and litigation consultancies, engineering and design consultancies, HR and actuarial consultancies. See `data/consulting/SCHEMA.md`. |
+| Automotive and mobility | `data/auto/` (`auto_firms.json`) | 139 companies and 899 offices after 6 rounds: Automakers, EV makers, suppliers, batteries and charging, trucks and off-highway machinery, autonomy and mobility. See `data/auto/SCHEMA.md`. |
+| Energy and climate | `data/energy/` (`energy_firms.json`) | 259 companies and 698 offices after 4 rounds: oil, gas and integrated energy, utilities and power, renewables, nuclear and fusion, grid, storage and electrification, climate tech and carbon. Offices and R&D centres only. See `data/energy/SCHEMA.md`. |
+| Medical devices and healthtech | `data/medtech/` (`medtech_firms.json`) | 70 companies and 433 offices after 4 rounds: large device makers, cardio, surgical and orthopaedic devices, imaging and diagnostic equipment, digital health and health IT, consumables and hospital supplies, wearables, diabetes and neurotech. See `data/medtech/SCHEMA.md`. |
+| Consumer goods and retail | `data/consumer/` (`consumer_firms.json`) | 228 companies and 451 offices after 1 round: food, drink and tobacco, household and personal care, apparel, footwear and luxury, retailers and supermarkets, restaurants and hotels, travel, leisure, toys and home goods. Offices, design studios and R&D centres only. See `data/consumer/SCHEMA.md`. |
+| Industrials, materials and logistics | `data/industrial/` (`industrial_firms.json`) | 382 companies and 898 offices after 1 round: machinery and automation, chemicals and materials, metals and mining, construction and building products, logistics, airlines and shipping, conglomerates and electrical groups. See `data/industrial/SCHEMA.md`. |
 
-The app opens on all twelve together, and the dataset picker narrows it to any combination. `?vertical=<name>` opens one
+The app opens on all fourteen together, and the dataset picker narrows it to any combination. `?vertical=<name>` opens one
 dataset alone, as does the switcher beside the brand. The scripts take `--vertical <name>` too. The names are `quant`,
-`ai`, `aero`, `semi`, `quantum`, `tech`, `bio`, `finance`, `consulting`, `auto`, `energy` and `medtech`.
+`ai`, `aero`, `semi`, `quantum`, `tech`, `bio`, `finance`, `consulting`, `auto`, `energy`, `medtech`,
+`consumer` and `industrial`.
 All verticals share
 the pipeline (`scripts/verticals.py`) and the app (`web/src/vertical.ts`).
 

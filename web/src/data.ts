@@ -133,7 +133,9 @@ const LEVERED = new Set<CategoryKey>(['quant_hedge_fund', 'multi_strategy', 'pro
 
 /** Rough prominence (headcount, money, office footprint), used to order lists and decide who gets a label.
  *  Log scales so one giant figure doesn't swamp everything. Quant: AUM, where prop firms (no AUM) use headcount
- *  instead and gross regulatory AUM of leveraged funds is scaled down to roughly net. AI: funding raised. */
+ *  instead and gross regulatory AUM of leveraged funds is scaled down to roughly net. Elsewhere: funding raised, or a
+ *  fifth of AUM for asset managers; a listed firm, which shows no funding, gets a flat bonus. Offices count on a log
+ *  scale too, or a consultancy with 80 listed branches would outrank Samsung. */
 export function firmWeight(f: Firm): number {
   let w = weights.get(f);
   if (w === undefined) {
@@ -141,14 +143,15 @@ export function firmWeight(f: Firm): number {
     const gross = f.aum_basis === 'regulatory' && LEVERED.has(f.category);
     const aum =
       f.sector !== 'quant'
-        ? (f.funding_usd_bn ?? 0)
+        ? Math.max(f.funding_usd_bn ?? 0, (f.aum_usd_bn ?? 0) / 5)
         : f.aum_usd_bn != null
           ? f.aum_usd_bn * (gross ? 0.3 : 1)
           : f.category === 'prop_trading'
             ? emp / 30
             : 0;
     const conf = f.confidence === 'high' ? 3 : f.confidence === 'medium' ? 1.2 : 0;
-    w = 12 * Math.log10(1 + emp) + 8 * Math.log10(1 + aum) + 6 * Math.sqrt(f.offices.length) + conf;
+    const listed = f.sector !== 'quant' && !f.funding_usd_bn && f.tags.includes('public') ? 8 : 0;
+    w = 12 * Math.log10(1 + emp) + 8 * Math.log10(1 + aum) + 12 * Math.log10(1 + f.offices.length) + listed + conf;
     weights.set(f, w);
   }
   return w;
@@ -204,12 +207,16 @@ const nameKey = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 // designer, Multiverse Computing a quantum software company) shows as that domain's, and keeps its AI category as a
 // second membership.
 const IDENTITY: Record<Sector, number> = {
-  quant: 0, aero: 1, semi: 2, quantum: 3, tech: 4, bio: 5, finance: 6, consulting: 7, auto: 8, energy: 9, medtech: 10, ai: 11,
+  quant: 0, aero: 1, semi: 2, quantum: 3, tech: 4, bio: 5, finance: 6, consulting: 7, auto: 8, energy: 9, medtech: 10, consumer: 11, industrial: 12, ai: 13,
 };
 /** A unit is never merged into its parent, though they may share a website host (Microsoft Research in the AI dataset
  *  lives at microsoft.com/…/research, Microsoft in the tech dataset at microsoft.com). */
 const unitOf = (a: Firm, b: Firm) =>
   !!a.parent && [b.name, ...b.aliases].some((n) => nameKey(n) === nameKey(a.parent as string));
+/** Two differently named units of one parent are separate too (Carl Zeiss SMT and Carl Zeiss Meditec share zeiss.com). */
+const siblingOf = (a: Firm, b: Firm) =>
+  !!a.parent && !!b.parent && nameKey(a.parent) === nameKey(b.parent) &&
+  ![a.name, ...a.aliases].some((n) => [b.name, ...b.aliases].some((m) => nameKey(m) === nameKey(n)));
 const CONF = { high: 3, medium: 2, low: 1 } as const;
 const FILL = ['native_name', 'website', 'founded', 'employees', 'funding_usd_bn', 'funding_note', 'parent', 'short_name', 'aum_usd_bn', 'aum_note', 'aum_basis'] as const;
 const FILL_LISTS = ['founders', 'products', 'notable_models'] as const;
@@ -229,7 +236,7 @@ function mergeAcross(firms: Firm[]): Firm[] {
       const other = byName === undefined ? undefined : groups[byName][0];
       if (other && !(other.website && f.website && hostKey(other.website) !== hostKey(f.website))) g = byName;
     }
-    if (g === undefined || groups[g].some((x) => x.sector === f.sector || unitOf(x, f) || unitOf(f, x))) {
+    if (g === undefined || groups[g].some((x) => x.sector === f.sector || unitOf(x, f) || unitOf(f, x) || siblingOf(x, f))) {
       g = groups.length;
       groups.push([f]);
     } else groups[g].push(f);

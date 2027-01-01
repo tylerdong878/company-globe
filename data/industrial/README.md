@@ -1,0 +1,25 @@
+# Industrials, materials and logistics dataset
+
+**382 companies · 898 offices · 359 cities · 74 countries** (1 research round, 2027-01-01)
+
+Machinery and automation, chemicals and materials, metals and mining, construction and building products, logistics,
+airlines and shipping, and conglomerates and electrical groups. `SCHEMA.md` has the inclusion rule. In short, a company
+must be in one of six categories (`machinery_automation`, `chemicals_materials`, `metals_mining`,
+`construction_building`, `logistics_transport`, `conglomerate`) and be notable, meaning any of these:
+- listed, with a market capitalisation of $5bn or more at some date in 2025 or 2026
+- 2,000+ staff, as a dated exact figure
+- private, and valued at $1bn or more since 2021, or with $300m or more raised in total and a round since 2023, or
+  with stated revenue of $1bn or more in its latest fiscal year
+
+A firm already in another dataset stays there: power and grid equipment makers are in the energy dataset (ABB,
+Schneider Electric), trucks and off-highway machinery in the automotive one (Komatsu, Deere), chip materials in the
+semiconductor one (Shin-Etsu Chemical, Entegris), aircraft and defense makers in the aerospace one and engineering
+consultancies in the consulting one. The largest segment by revenue decides.
+
+Headquarters, offices, R&D centres and ordinary factories are mapped. Mines, smelters, tailings sites, explosives and
+hazardous chemical plants, ports, airports, rail yards, depots and warehouses never are, and a firm with a defence
+line shows its offices only.
+
+## Round 1 (2027-01-01, wave 71)
+
+Four agents. 382 firms: 85 in logistics and transport, 79 in metals and mining, 69 in chemicals and materials, 68 in construction and building products, 60 in machinery and automation, 21 conglomerates. 82 are American, 56 Japanese and 28 German. The largest by staff include Hitachi, Deutsche Bahn, Nippon Steel, Toshiba, Thyssenkrupp, Alstom, Sumitomo Corporation and MinebeaMitsumi. Most still show only their head office, and mining firms show offices only. Held because we found no size figure that meets the rule: Turner Construction, U.S. Steel, Georgia-Pacific and Steelcase. Dropped because its site refused us: Bucher.

@@ -1,0 +1,501 @@
+/* The explore features (Features.tsx, CityPanel, SavedPanel, Onboarding, the tier-tile and office-row extras). */
+
+/* Saved and Surprise-me buttons: top right on desktop; on phones under the zoom-out button (map) or top right. */
+.fx-tools {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 9;
+  display: flex;
+  gap: 6px;
+}
+/* Desktop map: bottom left of the map, beside the side panel (the top right holds the map's own controls). */
+.fx-tools.on-map:not(.phone) {
+  top: auto;
+  right: auto;
+  bottom: 14px;
+}
+.fx-tools.phone.on-map {
+  top: 58px;
+  right: auto;
+  left: 12px;
+  flex-direction: column;
+}
+.fx-tools.phone:not(.on-map) {
+  top: auto;
+  bottom: 14px;
+  right: 14px;
+  flex-direction: column;
+}
+.fx-tool {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 38px;
+  min-width: 38px;
+  padding: 0 11px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-pill);
+  background: var(--panel-solid);
+  color: var(--text);
+  box-shadow: 0 2px 10px var(--shade-59);
+  font-size: var(--fs-md);
+  justify-content: center;
+}
+.fx-tool:hover {
+  background: var(--surface-4);
+}
+.fx-tool svg {
+  width: 18px;
+  height: 18px;
+}
+.fx-tool.has > span:first-child {
+  color: var(--gold-text);
+}
+.fx-tool-n {
+  font-variant-numeric: tabular-nums;
+  color: var(--text-2);
+}
+
+/* City panel: a side panel on desktop, a sheet over the map on phones. */
+.fx-city {
+  position: fixed;
+  top: 64px;
+  right: 12px;
+  bottom: 12px;
+  width: 360px;
+  max-width: calc(100vw - 24px);
+  z-index: 12;
+  display: flex;
+  flex-direction: column;
+  background: var(--panel-solid);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 30px var(--shade-80);
+  overflow: hidden;
+}
+.fx-city.phone {
+  top: 56px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: auto;
+  max-width: none;
+  border-radius: 14px 14px 0 0;
+  z-index: 25;
+}
+.fx-city-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 14px 14px 6px;
+}
+.fx-city-title {
+  flex: 1;
+  min-width: 0;
+}
+.fx-kicker {
+  margin: 0;
+  font-size: var(--fs-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+.fx-city-head h2 {
+  margin: 2px 0 2px;
+  font-size: var(--fs-2xl);
+  outline: none;
+}
+.fx-city-meta {
+  margin: 0;
+  color: var(--text-2);
+  font-size: var(--fs-md);
+}
+.fx-city-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 4px 14px 8px;
+}
+.fx-city-filter {
+  display: block;
+  padding: 0 14px 8px;
+}
+.fx-city-filter input {
+  width: 100%;
+  height: 34px;
+  padding: 0 10px;
+  font: inherit;
+  color: var(--text);
+  background: var(--raised);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+}
+.fx-city-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 8px 14px;
+  overscroll-behavior: contain;
+}
+.fx-city-mix {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 0 6px 6px;
+  padding: 0;
+  list-style: none;
+}
+.fx-city-mix a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-pill);
+  font-size: var(--fs-sm);
+  color: var(--text);
+  text-decoration: none;
+}
+.fx-city-mix a:hover {
+  background: var(--hover);
+}
+.fx-city .swatch,
+.fx-city-mix .swatch {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+}
+.fx-city .count {
+  color: var(--text-3);
+  font-variant-numeric: tabular-nums;
+}
+.fx-city-group {
+  scroll-margin-top: 4px;
+}
+.fx-city-group h3 {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 8px 0 2px;
+  padding: 6px 6px;
+  font-size: var(--fs-md);
+  background: var(--panel-solid);
+}
+.fx-city-group ul,
+.fx-saved-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.fx-city-group li,
+.fx-saved-list li {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: var(--r-md);
+}
+.fx-city-group li.on {
+  background: var(--accent-bg);
+}
+.fx-row {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 6px;
+  border-radius: var(--r-md);
+}
+.fx-row:hover {
+  background: var(--hover);
+}
+.fx-row-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.fx-row-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.fx-row-sub {
+  font-size: var(--fs-sm);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.fx-roles {
+  flex: none;
+  margin-left: auto;
+  padding: 1px 7px;
+  border-radius: var(--r-pill);
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--ok-text);
+  background: var(--ok-bg);
+  white-space: nowrap;
+}
+.fx-star,
+.fx-remove {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--r-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  color: var(--text-3);
+}
+.fx-star:hover,
+.fx-remove:hover {
+  background: var(--hover);
+  color: var(--text);
+}
+.fx-star.on {
+  color: var(--gold-text);
+}
+.fx-more {
+  margin: 6px 6px 0;
+}
+.fx-hidden {
+  display: block;
+  margin: 12px 6px 0;
+}
+.fx-empty {
+  padding: 12px 8px;
+}
+.fx-empty p {
+  margin: 0 0 6px;
+}
+
+/* Phone: after opening a company from the city panel, a button back to it. */
+.fx-city-pill {
+  position: fixed;
+  top: 58px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 12;
+  display: flex;
+  border: 1px solid var(--border);
+  border-radius: var(--r-pill);
+  background: var(--panel-solid);
+  box-shadow: 0 2px 10px var(--shade-80);
+}
+.fx-city-pill button {
+  padding: 8px 12px;
+  font-size: var(--fs-md);
+  white-space: nowrap;
+}
+.fx-city-pill button + button {
+  border-left: 1px solid var(--border);
+  padding: 8px 12px;
+}
+
+/* The saved-list dialog. */
+.fx-modal-wrap {
+  position: fixed;
+  inset: 0;
+  z-index: 31;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 64px 16px 16px;
+  background: var(--shade-80);
+}
+.fx-modal {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(560px, 100%);
+  max-height: calc(100vh - 80px);
+  background: var(--panel-solid);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 12px 40px var(--shade-99);
+  overflow: hidden;
+}
+.fx-modal-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 16px 16px 6px;
+}
+.fx-modal-head > div {
+  flex: 1;
+}
+.fx-modal-head h2 {
+  margin: 0 0 4px;
+  font-size: var(--fs-xl);
+}
+.fx-modal-head .fine {
+  margin: 0;
+}
+.fx-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px 16px 10px;
+  border-bottom: 1px solid var(--border);
+}
+.fx-saved-list {
+  overflow-y: auto;
+  padding: 6px 8px 12px;
+}
+.fx-status {
+  flex: none;
+  max-width: 118px;
+  height: 30px;
+  font: inherit;
+  font-size: var(--fs-sm);
+  color: var(--text);
+  background: var(--raised);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+}
+.fx-status option {
+  background: var(--panel-solid);
+}
+
+/* The first-visit tour. */
+.fx-tour {
+  position: fixed;
+  inset: 0;
+  z-index: 28;
+  pointer-events: none;
+}
+.fx-tour-spot {
+  position: fixed;
+  border-radius: 12px;
+  box-shadow: 0 0 0 2px var(--accent), 0 0 0 9999px var(--shade-73);
+  transition: all 0.25s ease;
+}
+.fx-tour-dim {
+  position: fixed;
+  inset: 0;
+  background: var(--shade-73);
+}
+.fx-tour-note {
+  position: fixed;
+  pointer-events: auto;
+  padding: 14px 16px 12px;
+  background: var(--panel-solid);
+  border: 1px solid var(--accent);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px var(--shade-99);
+  transition: top 0.25s ease, left 0.25s ease;
+}
+.fx-tour-note h2 {
+  margin: 2px 0 4px;
+  font-size: var(--fs-lg);
+}
+.fx-tour-note p:not(.fx-kicker) {
+  margin: 0 0 10px;
+  color: var(--text-2);
+}
+.fx-tour-dots {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+.fx-tour-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--border);
+}
+.fx-tour-dots span.on {
+  background: var(--accent);
+}
+.fx-tour-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.fx-grow {
+  flex: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fx-tour-spot,
+  .fx-tour-note {
+    transition: none;
+  }
+}
+
+/* Tier tiles: a star to save, beside the tile (a button can't sit inside the tile's own button). */
+.tier-tiles li.fx-has-star {
+  position: relative;
+}
+.fx-tile-star {
+  position: absolute;
+  top: 0;
+  right: 2px;
+  z-index: 1;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--r-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-base);
+  line-height: 1;
+  color: var(--text-2);
+  background: var(--panel-solid);
+  border: 1px solid var(--border);
+  opacity: 0;
+}
+.fx-tile-star.on {
+  opacity: 1;
+  color: var(--gold-text);
+}
+.tier-tiles li:hover .fx-tile-star,
+.tier-tiles li:focus-within .fx-tile-star {
+  opacity: 1;
+}
+@media (hover: none) {
+  .fx-tile-star {
+    opacity: 0.85;
+  }
+}
+
+/* A firm card's office rows: a second button for every company in that city. */
+.offices li.fx-office {
+  display: flex;
+  align-items: stretch;
+  gap: 2px;
+}
+.offices li.fx-office > button:first-child {
+  flex: 1 1 auto;
+  width: auto;
+  min-width: 0;
+}
+.offices li.fx-office > button.fx-office-city {
+  width: auto;
+  display: inline-flex;
+  flex-direction: row;
+  flex: none;
+  align-self: center;
+  padding: 4px 8px;
+  border-radius: var(--r-sm);
+  font-size: var(--fs-sm);
+  color: var(--accent);
+  white-space: nowrap;
+}
+.fx-office-city:hover {
+  background: var(--hover);
+}
+
+/* The map's "firms here" list: open the whole city. */
+.fx-pick-city {
+  margin: 0 0 8px;
+}

@@ -3,3 +3,6 @@ __pycache__/
 data/address_check.json
 node_modules/
 web/dist/
+web/public/logos*/
+scripts/links3.txt
+scripts/pg_rec.txt

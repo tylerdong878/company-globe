@@ -1,0 +1,411 @@
+/* ui_usability (wave 66): the dataset picker, filter presets and the phone toolbar. Own file; uses styles.css tokens. */
+
+.dsp {
+  padding: 0 0 2px;
+}
+.dsp-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.dsp-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 32px;
+  max-width: 100%;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--raised);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+}
+.dsp-trigger:hover {
+  background: var(--hover);
+}
+.dsp-trigger.set {
+  border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+.dsp-trigger .dsp-sum {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+.dsp-trigger .count,
+.dsp .count,
+.dsp-pop .count {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-3);
+  font-variant-numeric: tabular-nums;
+}
+.dsp-ico,
+.dsp-trigger > svg:last-child {
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+.dsp-pop svg.up,
+.dsp svg.up {
+  transform: rotate(180deg);
+}
+.dsp-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 26px;
+  padding: 0 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--raised);
+  font-size: 12px;
+}
+.dsp-pill:hover {
+  background: var(--hover);
+}
+.dsp .swatch,
+.dsp-pop .swatch {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  flex: none;
+}
+.dsp-clear {
+  font-size: 12px;
+  color: var(--accent);
+  background: none;
+  border: 0;
+  padding: 4px 2px;
+}
+
+/* The menu (portalled to the body). */
+.dsp-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+}
+.dsp-layer.sheet {
+  background: #0009;
+}
+.dsp-pop {
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--panel-solid);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 18px 50px #000a;
+  color: var(--text);
+  font-size: 13px;
+  overflow: hidden;
+  animation: dsp-in 0.14s ease-out;
+}
+.dsp-layer.sheet .dsp-pop {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  max-height: 82vh;
+  border-radius: 16px 16px 0 0;
+}
+@keyframes dsp-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dsp-pop {
+    animation: none;
+  }
+}
+.dsp-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 12px 14px 6px;
+}
+.dsp-head strong {
+  font-size: 14px;
+}
+.dsp-head .muted {
+  color: var(--text-3);
+  font-size: 12px;
+}
+.dsp-x {
+  margin-left: auto;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: none;
+  border: 0;
+  color: var(--text-2);
+  font-size: 20px;
+  line-height: 1;
+}
+.dsp-x:hover {
+  background: var(--hover);
+}
+.dsp-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 12px 8px;
+  padding: 0 10px;
+  height: 36px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--raised);
+}
+.dsp-search svg {
+  width: 15px;
+  height: 15px;
+  color: var(--text-3);
+  flex: none;
+}
+.dsp-search input {
+  flex: 1;
+  min-width: 0;
+  background: none;
+  border: 0;
+  outline: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 14px;
+}
+.dsp-search:focus-within {
+  border-color: var(--accent);
+}
+.dsp-list {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 2px 8px 8px;
+  min-height: 0;
+  flex: 1;
+}
+.dsp-family {
+  padding: 6px 0 4px;
+  border-top: 1px solid var(--border);
+}
+.dsp-fam-head,
+.dsp-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.dsp-check {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 34px;
+  padding: 4px 6px;
+  border-radius: 8px;
+  background: none;
+  border: 0;
+  color: var(--text);
+  text-align: left;
+  font: inherit;
+}
+.dsp-check:hover,
+.dsp-cat:hover {
+  background: var(--hover);
+}
+.dsp-check .dsp-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dsp-fam {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-2);
+  font-weight: 600;
+  min-height: 30px;
+}
+.dsp-all {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+.dsp-part .dsp-check {
+  padding-left: 14px;
+}
+.dsp-part.zero .dsp-name {
+  color: var(--text-3);
+}
+.dsp-box {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 4px;
+  border: 1.5px solid var(--text-3);
+}
+.dsp-box svg {
+  width: 11px;
+  height: 11px;
+}
+.dsp-box.on,
+.dsp-box.mixed {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #06101d;
+}
+.dsp-only {
+  flex: none;
+  height: 26px;
+  padding: 0 8px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background: none;
+  color: var(--text-3);
+  font-size: 11px;
+}
+.dsp-only:hover,
+.dsp-only:focus-visible {
+  color: var(--text);
+  border-color: var(--border);
+}
+.dsp-exp {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: none;
+  border: 0;
+  color: var(--text-2);
+  display: grid;
+  place-items: center;
+}
+.dsp-exp svg {
+  width: 14px;
+  height: 14px;
+}
+.dsp-exp:hover {
+  background: var(--hover);
+}
+.dsp-cats {
+  display: flex;
+  flex-direction: column;
+  padding: 0 0 4px 34px;
+}
+.dsp-cat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 30px;
+  padding: 3px 6px;
+  border-radius: 7px;
+  background: none;
+  border: 0;
+  color: var(--text);
+  text-align: left;
+  font: inherit;
+  font-size: 12.5px;
+}
+.dsp-cat .count {
+  margin-left: auto;
+}
+.dsp-cat.zero {
+  color: var(--text-3);
+}
+.dsp-none {
+  padding: 14px 8px;
+  color: var(--text-3);
+}
+.dsp-foot {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-top: 1px solid var(--border);
+}
+.dsp-foot .muted {
+  color: var(--text-3);
+  font-size: 12px;
+}
+.dsp-done {
+  margin-left: auto;
+  background: var(--accent);
+  color: #06101d;
+  border-color: var(--accent);
+  font-weight: 600;
+}
+.dsp-layer.sheet .dsp-foot {
+  padding-bottom: max(10px, env(safe-area-inset-bottom));
+}
+.dsp-pop button:focus-visible,
+.dsp button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+/* Phones, off the map: Saved and Surprise me become a toolbar along the bottom, and the page ends above it, so the
+   two buttons never sit over chart values or table rows. */
+@media (max-width: 760px) {
+  .app.phone .page-wrap {
+    bottom: 52px;
+  }
+  .app.phone .fx-tools.phone:not(.on-map) {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 52px;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+    padding: 0 12px max(0px, env(safe-area-inset-bottom));
+    background: var(--panel-solid);
+    border-top: 1px solid var(--border);
+    z-index: 7;
+  }
+  .app.phone:has(.fx-tools.phone:not(.on-map)) .cmp-tray {
+    bottom: 60px;
+  }
+}
+
+/* Filter presets (saved filter sets) and the live result line. */
+.fp {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+.fp-result {
+  font-weight: 600;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+.fp-result.zero {
+  color: #f0a35e;
+}
+.fp select,
+.fp button {
+  height: 28px;
+  font-size: 12px;
+}
+.fp .link {
+  background: none;
+  border: 0;
+  color: var(--accent);
+  padding: 0 4px;
+}
+
+/* Zero-result notes list the filters to remove, lined up with the note's text. */
+.page.stats .empty-note .active-filters {
+  justify-content: flex-start;
+  margin: 8px 0 12px;
+}

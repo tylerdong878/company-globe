@@ -1,0 +1,430 @@
+/* ---------- Charts (Stats view, List summary, firm card, Compare): hand-written SVG, one look everywhere ----------
+   The chart surface is the solid panel (var(--panel-solid)); styles.css retunes the chart tokens for the light theme; the one-hue series blue and the category and
+   region palette are the validated dark steps (see web/src/charts/palette.ts). */
+
+.cg-host {
+  position: relative;
+  --cg-series: var(--blue-500);
+  --cg-series-hot: var(--blue-400);
+  --cg-series-on: var(--blue-300);
+  --cg-grid: var(--ov-14);
+  --cg-base: var(--ov-38);
+  --cg-dim: var(--cg-dim-c, #3a4352);
+}
+
+/* The readout: value first and strong, the label after it in the secondary ink. */
+.cg-tip {
+  position: absolute;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  width: max-content;
+  max-width: 280px;
+  padding: 6px 9px;
+  transform: translate(-50%, calc(-100% - 6px));
+  border-radius: var(--r-md);
+  border: 1px solid var(--border);
+  background: var(--surface-3);
+  box-shadow: 0 8px 22px var(--shade-80);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.cg-tip b {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--fs-md);
+  color: var(--text);
+}
+
+.cg-tip span {
+  white-space: normal;
+  font-size: 11.5px;
+  color: var(--text-2);
+}
+
+.cg-tip.below {
+  transform: translate(-50%, 6px);
+}
+
+/* A short line key in the series colour, not a box. */
+.cg-tip-key {
+  display: inline-block;
+  width: 12px;
+  height: 3px;
+  border-radius: 2px;
+}
+
+/* ---------- ranked horizontal bars ---------- */
+
+.cg-bars {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cg-bar-row {
+  display: grid;
+  grid-template-columns: minmax(80px, 38%) 1fr auto;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 3px 4px;
+  border-radius: var(--r-sm);
+  font-size: 12.5px;
+  color: var(--text);
+}
+
+button.cg-bar-row:hover,
+.cg-bar-row:focus-visible {
+  background: var(--hover);
+}
+
+.cg-bar-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.cg-bar-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cg-bar-row.on .cg-bar-text::after {
+  content: ' ✓';
+  color: var(--accent);
+}
+
+.cg-bar-svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+
+.cg-bar-row:hover .cg-mark,
+.cg-bar-row:focus-visible .cg-mark {
+  filter: brightness(1.2);
+}
+
+.cg-bar-val {
+  min-width: 34px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-2);
+}
+
+/* ---------- columns ---------- */
+
+.cg-cols {
+  width: 100%;
+}
+
+.cg-cols svg {
+  display: block;
+  overflow: visible;
+}
+
+.cg-grid {
+  stroke: var(--cg-grid);
+  stroke-width: 1;
+  shape-rendering: crispEdges;
+}
+
+.cg-base {
+  stroke: var(--cg-base);
+  stroke-width: 1;
+  shape-rendering: crispEdges;
+}
+
+.cg-tick {
+  fill: var(--text-3);
+  font-size: 10.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.cg-col .cg-mark {
+  fill: var(--cg-series);
+}
+
+.cg-col.hot .cg-mark {
+  fill: var(--cg-series-hot);
+}
+
+.cg-cols.has-on .cg-col:not(.on) .cg-mark {
+  fill: var(--cg-dim);
+}
+
+.cg-cols.has-on .cg-col.hot:not(.on) .cg-mark {
+  fill: var(--cg-dim-hot-c, #566173);
+}
+
+.cg-hit {
+  fill: transparent;
+  cursor: pointer;
+  outline: none;
+}
+
+.cg-hit[role='img'] {
+  cursor: default;
+}
+
+.cg-hit:focus-visible {
+  stroke: var(--accent);
+  stroke-width: 1.5;
+  rx: 4px;
+}
+
+/* ---------- segmented bar ---------- */
+
+.cg-seg svg {
+  display: block;
+}
+
+.cg-segpart {
+  outline: none;
+}
+
+.cg-segpart[role='button'] {
+  cursor: pointer;
+}
+
+.cg-segpart:hover .cg-mark {
+  filter: brightness(1.15);
+}
+
+.cg-seg.has-on .cg-segpart:not(.on) {
+  opacity: 0.45;
+}
+
+.cg-segpart:focus-visible .cg-mark,
+.cg-segpart.on .cg-mark {
+  stroke: var(--text);
+  stroke-width: 2;
+}
+
+.cg-seg-text {
+  font-size: 11.5px;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.cg-seg-text.light {
+  fill: #ffffff;
+}
+
+.cg-seg-text.dark {
+  fill: #0b0b0b;
+}
+
+.cg-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 12px;
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 11.5px;
+  color: var(--text-2);
+}
+
+.cg-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.cg-legend li.on {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.cg-legend i {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+.cg-legend-n {
+  color: var(--text-3);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- cards and table view ---------- */
+
+.cg-card {
+  min-width: 0;
+  padding: 12px 14px 10px;
+  border-radius: var(--radius);
+  border: 1px solid var(--ov-12);
+  background: var(--panel-solid);
+}
+
+.cg-card.wide {
+  grid-column: 1 / -1;
+}
+
+.cg-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 2px;
+}
+
+.cg-card-head h3 {
+  margin: 0;
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--text);
+}
+
+.cg-sub {
+  margin: 0 0 8px;
+  font-size: 11.5px;
+  color: var(--text-3);
+}
+
+.cg-table-btn {
+  flex: none;
+  padding: 2px 9px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--border);
+  font-size: 11.5px;
+  color: var(--text-2);
+}
+
+.cg-table-btn:hover {
+  color: var(--text);
+  background: var(--hover);
+}
+
+.cg-table-btn[aria-pressed='true'] {
+  color: var(--text);
+  border-color: var(--accent);
+}
+
+.cg-table-wrap {
+  max-height: 340px;
+  overflow: auto;
+}
+
+.cg-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+}
+
+.cg-table th,
+.cg-table td {
+  padding: 4px 6px;
+  border-bottom: 1px solid var(--ov-0f);
+  text-align: left;
+  font-weight: 400;
+}
+
+.cg-table thead th {
+  position: sticky;
+  top: 0;
+  background: var(--panel-solid);
+  color: var(--text-3);
+  font-size: 11.5px;
+}
+
+.cg-table tbody th {
+  color: var(--text);
+}
+
+.cg-table .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-2);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cg-mark {
+    transition: fill 0.15s ease, filter 0.15s ease;
+  }
+}
+
+@media (forced-colors: active) {
+  .cg-mark {
+    fill: CanvasText !important;
+  }
+
+  .cg-col.on .cg-mark,
+  .cg-col.hot .cg-mark {
+    fill: Highlight !important;
+  }
+
+  .cg-hit:focus-visible,
+  .cg-segpart:focus-visible .cg-mark {
+    stroke: Highlight;
+  }
+}
+
+/* ---------- the firm card's footprint chart (OfficeMix) ---------- */
+
+.office-mix {
+  margin: 2px 0 12px;
+}
+
+.office-mix-title {
+  margin: 0 0 6px;
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+}
+
+/* ---------- Compare's charts (CompareCharts): one small chart per measure ---------- */
+
+.cmp-charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  gap: 10px;
+  margin: 0 0 14px;
+}
+
+.cmp-charts .cg-card {
+  background: var(--surface-0);
+}
+
+.cg-dot {
+  fill: var(--cg-series);
+  stroke: var(--panel-solid);
+  stroke-width: 2;
+}
+
+.cg-bar-row:hover .cg-dot,
+.cg-bar-row:focus-visible .cg-dot {
+  fill: var(--cg-series-hot);
+}
+
+.cg-dot-axis {
+  display: grid;
+  grid-template-columns: minmax(80px, 38%) 1fr auto;
+  gap: 8px;
+  padding: 0 4px;
+  height: 16px;
+}
+
+.cg-dot-axis > span:last-child {
+  min-width: 34px;
+}
+
+.cg-dot-ticks {
+  position: relative;
+  border-top: 1px solid var(--cg-base);
+}
+
+.cg-dot-ticks span {
+  position: absolute;
+  top: 2px;
+  transform: translateX(-50%);
+  font-size: 10.5px;
+  color: var(--text-3);
+  font-variant-numeric: tabular-nums;
+}
+.cmp-charts { position: sticky; left: 0; }

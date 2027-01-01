@@ -1,0 +1,224 @@
+/* ---------- ui_graphics: space behind the globe, density control and legend ---------- */
+
+/* Deep space behind the map's transparent canvas, with stars on a pseudo-element (painted before the canvas, which
+   is positioned after it) so they can fade out as the map zooms in. */
+.map.space {
+  background: radial-gradient(ellipse at 62% 45%, #0f1c31 0%, #070c17 42%, #02040a 100%);
+}
+
+.map.space {
+  overflow: hidden;
+}
+
+/* The drift is a transform on an oversized layer (it moves at most ~300 px), not a background-position change, so
+   the browser composites it instead of repainting the whole sky on every frame of a spin or pan. */
+.map.space::before {
+  content: '';
+  position: absolute;
+  inset: -320px;
+  pointer-events: none;
+  background-image: var(--stars);
+  background-size: 768px 768px;
+  transform: translate3d(var(--stars-x, 0), var(--stars-y, 0), 0);
+  opacity: var(--stars-o, 1);
+  will-change: transform, opacity;
+}
+
+/* ----- density switch: Pins / Heat / 3D ----- */
+.density {
+  /* Under the Saved / Surprise-me buttons at the top right. */
+  position: absolute;
+  top: 60px;
+  right: 12px;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  pointer-events: none;
+}
+
+.density > * {
+  pointer-events: auto;
+}
+
+.density-seg {
+  display: flex;
+  padding: 3px;
+  gap: 2px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--panel);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 6px 20px #0006;
+}
+
+.density-seg button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px 5px 9px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-2);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s;
+}
+
+.density-seg button svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+}
+
+.density-seg button:hover {
+  background: var(--hover);
+  color: var(--text);
+}
+
+.density-seg button.on {
+  background: var(--accent);
+  color: #08111d;
+}
+
+.density-seg button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.density-legend {
+  width: 236px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--panel);
+  backdrop-filter: blur(10px);
+  color: var(--text-2);
+  font-size: 11.5px;
+  line-height: 1.4;
+  box-shadow: 0 6px 20px #0006;
+  animation: density-in 0.22s ease-out;
+}
+
+.dl-ramp {
+  height: 8px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, rgba(38, 78, 168, 0.6), #338ced 25%, #22b8c9 45%, #8fdc6a 65%, #f2d243 82%, #fde68a);
+}
+
+.dl-ends {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 3px;
+}
+
+.dl-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.dl-row + .dl-row {
+  margin-top: 4px;
+}
+
+.dl-muted {
+  color: var(--text-3);
+}
+
+.dl-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  flex: none;
+  height: 14px;
+}
+
+.dl-bars i {
+  display: block;
+  width: 5px;
+  border-radius: 1px;
+  background: linear-gradient(#cfe3ff, #6aabf1);
+}
+
+@keyframes density-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+/* Phones: under the location button at the top right, icons with short labels. */
+.app.phone .density {
+  top: 54px;
+  right: 10px;
+}
+
+.app.phone .density .density-seg {
+  flex-direction: column;
+  border-radius: 14px;
+}
+
+.app.phone .density .density-seg button {
+  flex-direction: column;
+  gap: 1px;
+  padding: 6px 7px;
+  border-radius: 11px;
+  font-size: 10px;
+}
+
+.app.phone .density .density-seg button svg {
+  width: 16px;
+  height: 16px;
+}
+
+.app.phone .density .density-legend {
+  width: 190px;
+  font-size: 11px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .density-legend {
+    animation: none;
+  }
+
+  .density-seg button {
+    transition: none;
+  }
+}
+
+/* ---------- ui_map2 (wave 66): site line on street chips, light-theme map ---------- */
+
+/* One of a firm's several sites in a city: a small second line under the firm's name on its street chip. */
+.pin .pin-site {
+  display: block;
+  margin-top: 1px;
+  overflow: hidden;
+  color: var(--text-2, #9aa6b8);
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pin-logo .pin-site {
+  display: none;
+}
+
+/* Light theme: a pale sky behind the globe instead of deep space, no stars, and a heat ramp that ends in deep red. */
+:root[data-theme='light'] .map.space {
+  background: radial-gradient(ellipse at 62% 45%, #f4f8fc 0%, #dfe9f4 48%, #c8d7e8 100%);
+}
+
+:root[data-theme='light'] .map.space::before {
+  opacity: 0;
+}
+
+:root[data-theme='light'] .dl-ramp {
+  background: linear-gradient(90deg, rgba(60, 120, 220, 0.45), #2696d6 25%, #1fa39a 45%, #e9b22f 65%, #e86a2c 82%, #b8213d);
+}

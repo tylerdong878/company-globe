@@ -1,0 +1,133 @@
+/* ---------- Stats view (Stats.tsx): filters, headline figures, then a grid of chart cards ---------- */
+
+.page.stats {
+  overflow: hidden;
+}
+
+.stats-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 0 20px 32px;
+  overscroll-behavior: contain;
+}
+
+.stats-scroll > * {
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.stats-tools {
+  padding-top: 6px;
+}
+
+.stats-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin-bottom: 6px;
+}
+
+.stats-actions .btn .count {
+  margin-left: 6px;
+}
+
+.stats-hint {
+  font-size: 11.5px;
+}
+
+.stats-filters select {
+  max-width: 220px;
+}
+
+.stats-hero {
+  display: grid;
+  grid-template-columns: minmax(200px, 1.6fr) repeat(auto-fit, minmax(118px, 1fr));
+  gap: 8px;
+  margin-top: 8px;
+  margin-bottom: 12px;
+}
+
+.stats-hero > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  border: 1px solid var(--ov-12);
+  background: var(--panel-solid);
+}
+
+.stats-hero dt {
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+}
+
+.stats-hero dd {
+  margin: 2px 0 0;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--text);
+}
+
+/* The one hero figure of the view (48px, the same sans, proportional figures). */
+.stats-hero .hero dd:not(.stats-note) {
+  font-size: 48px;
+  line-height: 1.05;
+}
+
+.stats-hero dd.stats-note {
+  margin-top: 3px;
+  font-size: 11.5px;
+  font-weight: 400;
+  color: var(--text-3);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr));
+  gap: 12px;
+}
+
+.stats-more {
+  margin-top: 6px;
+  font-size: var(--fs-sm);
+}
+
+.stats-foot {
+  margin-top: 16px;
+}
+
+.page.stats .empty-note {
+  padding: 24px 0;
+}
+
+@media (max-width: 760px) {
+  .stats-scroll {
+    padding: 0 12px 24px;
+  }
+
+  .stats-hero {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stats-hero .hero {
+    grid-column: 1 / -1;
+  }
+
+  .stats-hero dd {
+    font-size: 22px;
+  }
+
+  .stats-hint {
+    display: none;
+  }
+
+  .stats-row .cat-chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+}

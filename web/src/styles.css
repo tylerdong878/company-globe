@@ -1,0 +1,5608 @@
+/* ---------- design tokens ----------
+   One set of colour, surface, text, type, spacing, radius and shadow tokens. The dark theme is the default; the light
+   theme (html[data-theme='light'], set by theme/theme.ts) redefines the colours only. Rules below use the tokens, so
+   nothing should hard-code a colour except logo tiles and the map's own overlays (chips, leaders, bubbles), which sit
+   on the basemap rather than on a panel. */
+:root {
+  color-scheme: dark;
+  /* page and panels */
+  --bg: #04070d;
+  --bg-glow: #0b1424;
+  --bg-f5: #04070df5;
+  --bg-e0: #04070de0;
+  --bg-0: #04070d00;
+  --panel: #0d1117d6;
+  --panel-solid: #0d1117;
+  --panel-70: #0d1117b3;
+  --panel-strong: #0c1119eb;
+  --surface-0: #060b14;
+  --surface-1: #0f141c;
+  --surface-1-0: #0f141c00;
+  --surface-2: #121923;
+  --surface-3: #161c26;
+  --surface-4: #1f2733;
+  /* overlays: white on dark, ink on light (the number is the hex alpha) */
+  --ov-05: #ffffff05;
+  --ov-0a: #ffffff0a;
+  --ov-0d: #ffffff0d;
+  --ov-0f: #ffffff0f;
+  --ov-12: #ffffff12;
+  --ov-14: #ffffff14;
+  --ov-1a: #ffffff1a;
+  --ov-1c: #ffffff1c;
+  --ov-1f: #ffffff1f;
+  --ov-24: #ffffff24;
+  --ov-2e: #ffffff2e;
+  --ov-33: #ffffff33;
+  --ov-38: #ffffff38;
+  --ov-4d: #ffffff4d;
+  --ov-59: #ffffff59;
+  --ov-66: #ffffff66;
+  --raised: var(--ov-0d);
+  --hover: var(--ov-14);
+  --pressed: var(--ov-1f);
+  --border: var(--ov-1a);
+  --border-strong: var(--ov-2e);
+  /* shadows and scrims (the number is the hex alpha of black) */
+  --shade-59: #00000059;
+  --shade-66: #00000066;
+  --shade-73: #00000073;
+  --shade-80: #00000080;
+  --shade-88: #00000088;
+  --shade-99: #00000099;
+  --shade-a0: #000000a0;
+  --shade-a6: #000000a6;
+  --scrim: #00000099;
+  --shadow-sm: 0 1px 2px #0000004d, 0 2px 8px #00000040;
+  --shadow-md: 0 6px 20px #00000066;
+  --shadow-lg: 0 14px 44px #00000099;
+  /* text */
+  --text: #eef2f7;
+  --text-strong: #ffffff;
+  --text-2: #a3afbf;
+  --text-3: #8592a3;
+  /* accent (links, focus, the selected state) */
+  --accent: #6aabf1;
+  --accent-bg: #6aabf124;
+  --accent-line: #6aabf180;
+  --accent-ring: #9cc3f529;
+  --blue-500: #338ced;
+  --blue-400: #5aa2f0;
+  --blue-300: #8cbff5;
+  --on-accent: #06101d;
+  --focus: #8cbff5;
+  --gold: #e9c46a;
+  --gold-text: #f1d58a;
+  --ok-bg: #3fb9501f;
+  --ok-text: #9fe0b0;
+  /* map overlays (on the basemap, so they don't follow the panel theme) */
+  --chip-bg: #f4f6f9;
+  --chip-text: #191919;
+  --leader: #e2eaf557;
+  /* type scale */
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  --fs-xs: 11px;
+  --fs-sm: 12px;
+  --fs-md: 13px;
+  --fs-base: 14px;
+  --fs-lg: 16px;
+  --fs-xl: 18px;
+  --fs-2xl: 20px;
+  --fs-3xl: 24px;
+  /* spacing (4px steps) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  /* radii */
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r-md: 8px;
+  --radius: 10px;
+  --r-lg: 14px;
+  --r-pill: 999px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  color: var(--text);
+  background: var(--bg);
+  font-family: var(--font);
+  font-size: var(--fs-base);
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* The light theme: cool paper surfaces, ink overlays, a deeper accent so links keep 4.5:1. */
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #eef1f5;
+  --bg-glow: #f8fafc;
+  --bg-f5: #eef1f5f5;
+  --bg-e0: #eef1f5e0;
+  --bg-0: #eef1f500;
+  --panel: #ffffffeb;
+  --panel-solid: #ffffff;
+  --panel-70: #ffffffc7;
+  --panel-strong: #fffffff2;
+  --surface-0: #f3f5f8;
+  --surface-1: #ffffff;
+  --surface-1-0: #ffffff00;
+  --surface-2: #f6f8fb;
+  --surface-3: #ffffff;
+  --surface-4: #e6ebf1;
+  --ov-05: #0f172a05;
+  --ov-0a: #0f172a08;
+  --ov-0d: #0f172a0a;
+  --ov-0f: #0f172a0c;
+  --ov-12: #0f172a0f;
+  --ov-14: #0f172a10;
+  --ov-1a: #0f172a1a;
+  --ov-1c: #0f172a1c;
+  --ov-1f: #0f172a1f;
+  --ov-24: #0f172a1f;
+  --ov-2e: #0f172a2e;
+  --ov-33: #0f172a33;
+  --ov-38: #0f172a38;
+  --ov-4d: #0f172a4d;
+  --ov-59: #0f172a59;
+  --ov-66: #0f172a66;
+  --border: #0f172a1f;
+  --border-strong: #0f172a38;
+  --shade-59: #0f172a1f;
+  --shade-66: #0f172a24;
+  --shade-73: #0f172a26;
+  --shade-80: #0f172a29;
+  --shade-88: #0f172a2e;
+  --shade-99: #0f172a33;
+  --shade-a0: #0f172a33;
+  --shade-a6: #0f172a38;
+  --scrim: #0f172a59;
+  --shadow-sm: 0 1px 2px #0f172a14, 0 2px 8px #0f172a0f;
+  --shadow-md: 0 6px 20px #0f172a1f;
+  --shadow-lg: 0 14px 44px #0f172a2e;
+  --text: #0f172a;
+  --text-strong: #020617;
+  --text-2: #3f4b5e;
+  --text-3: #5a6577;
+  --accent: #1c62bd;
+  --accent-bg: #1c62bd17;
+  --accent-line: #1c62bd80;
+  --accent-ring: #1c62bd2e;
+  --blue-500: #1f6fd1;
+  --blue-400: #2a7ee0;
+  --blue-300: #1c62bd;
+  --on-accent: #ffffff;
+  --focus: #1c62bd;
+  --gold: #b07f0c;
+  --gold-text: #865f00;
+  --ok-bg: #1a8a3a1a;
+  --ok-text: #17692e;
+}
+
+/* Light theme: small colour marks (swatches, dots) get a thin ink edge, so pale dataset colours (aero mint, quantum
+   yellow, semis lavender) still stand out 3:1 from a white surface. */
+:root[data-theme='light'] .swatch,
+:root[data-theme='light'] .k-donut {
+  box-shadow: inset 0 0 0 1px #0f172a4d;
+}
+
+:root[data-theme='light'] {
+  /* charts.css: the dimmed (not picked) bars */
+  --cg-dim-c: #cdd5df;
+  --cg-dim-hot-c: #9aa6b6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+body {
+  background: radial-gradient(ellipse at 60% 40%, var(--bg-glow) 0%, var(--bg) 70%);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+  background: 0 0;
+  border: 0;
+  padding: 0;
+}
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--accent);
+}
+
+.muted {
+  color: var(--text-3);
+}
+
+.fine {
+  color: var(--text-3);
+  font-size: var(--fs-sm);
+}
+
+.swatch {
+  border-radius: 3px;
+  flex: none;
+  width: 10px;
+  height: 10px;
+  display: inline-block;
+}
+
+.count {
+  font-variant-numeric: tabular-nums;
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+}
+
+.app {
+  height: 100%;
+  position: relative;
+}
+
+/* ---------- panels ---------- */
+
+.splash {
+  color: var(--text-2);
+  pointer-events: none;
+  place-items: center;
+  display: grid;
+  position: absolute;
+  inset: 0;
+}
+
+.panel {
+  background: var(--panel);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border);
+  z-index: 5;
+  border-radius: var(--r-lg);
+  position: absolute;
+  box-shadow: 0 10px 40px var(--shade-73);
+}
+
+.icon-btn {
+  width: 28px;
+  height: 28px;
+  color: var(--text-2);
+  border-radius: var(--r-md);
+  flex: none;
+  place-items: center;
+  font-size: var(--fs-xl);
+  display: grid;
+}
+
+.icon-btn:hover {
+  background: var(--hover);
+  color: var(--text);
+}
+
+.link {
+  color: var(--accent);
+  font-size: var(--fs-sm);
+}
+
+/* ---------- firm details (left panel, and the floating panel over the logo poster) ---------- */
+
+.firm {
+  z-index: 8;
+  width: 364px;
+  max-height: calc(100% - 32px);
+  padding: var(--sp-4);
+  top: 16px;
+  right: 16px;
+  overflow-y: auto;
+}
+
+.firm-head {
+  align-items: flex-start;
+  gap: var(--sp-3);
+  display: flex;
+}
+
+.firm-title {
+  flex: 1;
+  min-width: 0;
+}
+
+.firm-title h2 {
+  font-size: var(--fs-xl);
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.native {
+  color: var(--text-2);
+  font-size: var(--fs-md);
+}
+
+.cat {
+  color: var(--text-2);
+  align-items: center;
+  gap: 6px;
+  margin-top: var(--sp-1);
+  font-size: var(--fs-sm);
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.cat-also {
+  align-items: center;
+  gap: 6px;
+  display: inline-flex;
+}
+
+.stats {
+  border-radius: var(--radius);
+  background: var(--raised);
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 16px;
+  margin: 16px 0 6px;
+  padding: var(--sp-3);
+  display: grid;
+}
+
+.stats dt {
+  color: var(--text-3);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  font-size: var(--fs-xs);
+}
+
+.stats dd {
+  margin: 0;
+  font-weight: 550;
+}
+
+.note-mark {
+  color: var(--text-3);
+  cursor: help;
+  font-weight: 400;
+}
+
+.desc {
+  color: var(--text-2);
+  margin: var(--sp-3) 0;
+}
+
+.site {
+  margin-bottom: var(--sp-2);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.site:hover {
+  text-decoration: underline;
+}
+
+.firm-body h3 {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-3);
+  margin: 16px 0 6px;
+}
+
+.offices {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.offices button {
+  border-radius: 7px;
+  flex-direction: column;
+  width: 100%;
+  padding: 6px 8px;
+  display: flex;
+}
+
+.offices button:hover {
+  background: var(--hover);
+}
+
+.office-addr {
+  color: var(--text-3);
+  font-size: var(--fs-sm);
+}
+
+.badge {
+  color: var(--text);
+  vertical-align: 1px;
+  background: var(--ov-1f);
+  border-radius: 4px;
+  margin-left: 6px;
+  padding: 1px 5px;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+.aliases {
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+}
+
+.sources {
+  color: var(--text-2);
+  margin-top: var(--sp-4);
+  font-size: var(--fs-sm);
+}
+
+.sources summary {
+  cursor: pointer;
+}
+
+.sources ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+
+/* ---------- logos ---------- */
+
+.logo {
+  background: #fff;
+  border-radius: 22%;
+  flex: none;
+  place-items: center;
+  display: inline-grid;
+  overflow: hidden;
+}
+
+.logo img {
+  object-fit: contain;
+  width: 86%;
+  height: 86%;
+}
+
+.logo-mono {
+  color: #f1f4f8;
+  letter-spacing: -.02em;
+  background: #3a4556;
+  font-weight: 650;
+}
+
+/* ---------- logo poster (leader-line city map) ---------- */
+
+.citymap {
+  z-index: 6;
+  background: var(--bg);
+  animation: .35s fade-in;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.citymap>.citymap-map {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+
+.citymap-overlay {
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+
+.leader {
+  fill: none;
+  stroke: var(--leader);
+  stroke-width: 1px;
+}
+
+.leader.on {
+  stroke: #fff;
+  stroke-width: 1.6px;
+}
+
+.dot {
+  stroke: var(--panel-solid);
+  stroke-width: 1.5px;
+}
+
+.dot.hq {
+  stroke: #f4f6f9;
+  stroke-width: 2px;
+}
+
+.dot-hit {
+  border-radius: 50%;
+  width: 14px;
+  height: 14px;
+  position: absolute;
+}
+
+.chip {
+  background: var(--chip-bg);
+  color: var(--chip-text);
+  box-shadow: inset 3px 0 0 var(--cat), 0 2px 8px var(--shade-59);
+  border-radius: 7px;
+  align-items: center;
+  gap: 7px;
+  padding: 0 8px 0 9px;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  transition: transform .12s;
+  display: flex;
+  position: absolute;
+}
+
+.chip.compact {
+  gap: 5px;
+  padding: 0 6px 0 8px;
+  font-size: var(--fs-xs);
+}
+
+.chip:hover,
+.chip.on {
+  box-shadow: inset 3px 0 0 var(--cat), 0 0 0 2px #fff, 0 4px 14px var(--shade-80);
+  z-index: 2;
+  transform: scale(1.04);
+}
+
+.chip .logo {
+  background: 0 0;
+}
+
+.chip .logo-mono {
+  color: #2a3340;
+  background: #dfe4ea;
+}
+
+.chip-name {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.chip.static {
+  flex: none;
+  width: 150px;
+  height: 26px;
+  position: relative;
+}
+
+.chip.static:hover,
+.chip.static.on {
+  transform: none;
+}
+
+.tray {
+  border: 1px solid var(--border);
+  background: var(--panel);
+  -webkit-backdrop-filter: blur(10px);
+  z-index: 3;
+  border-radius: 12px;
+  align-items: center;
+  gap: 10px;
+  height: 46px;
+  padding: 0 10px;
+  display: flex;
+  position: absolute;
+  left: 14px;
+}
+
+.tray-label {
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--text-3);
+  flex: none;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+}
+
+.tray-chips {
+  scrollbar-width: thin;
+  gap: 6px;
+  padding: 8px 2px;
+  display: flex;
+  overflow-x: auto;
+}
+
+.citymap-head {
+  z-index: 3;
+  /* Solid enough that street names don't show through the title. */
+  background: linear-gradient(var(--bg-f5), var(--bg-e0) 75%, var(--bg-0));
+  align-items: center;
+  gap: 18px;
+  min-height: 92px;
+  padding: 0 var(--sp-4);
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.back {
+  border: 1px solid var(--border);
+  background: var(--panel);
+  border-radius: 9px;
+  flex: none;
+  padding: 7px 12px;
+  font-weight: 550;
+}
+
+.back:hover {
+  background: var(--hover);
+}
+
+.citymap-title h1 {
+  letter-spacing: -.01em;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.citymap-title h1 span {
+  color: var(--text-3);
+  font-size: var(--fs-base);
+  font-weight: 500;
+}
+
+.citymap-title p {
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+}
+
+.legend {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-left: auto;
+  display: flex;
+}
+
+.legend-item {
+  border: 1px solid var(--border);
+  background: var(--panel);
+  border-radius: var(--r-pill);
+  align-items: center;
+  gap: 6px;
+  padding: 4px 9px;
+  font-size: var(--fs-sm);
+  display: flex;
+}
+
+.legend-item:hover {
+  background: var(--hover);
+}
+
+.legend-item.off {
+  opacity: .45;
+}
+
+.legend-item.off .swatch {
+  box-shadow: inset 0 0 0 1.5px var(--text-3);
+  background: 0 0!important;
+}
+
+.maplibregl-ctrl-attrib {
+  font-size: 10px;
+}
+
+@media (max-width: 760px) {
+  .firm {
+    width: auto;
+    max-height: 62%;
+    inset: auto 12px 12px;
+  }
+
+  .citymap-head {
+    flex-wrap: wrap;
+    gap: var(--sp-2) var(--sp-3);
+    min-height: 0;
+    padding: 10px 12px;
+  }
+
+  .legend {
+    scrollbar-width: none;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    width: 100%;
+    margin-left: 0;
+    overflow-x: auto;
+  }
+
+  .legend-item {
+    flex: none;
+  }
+
+  .citymap-title p .muted,
+  .tray-label {
+    display: none;
+  }
+
+  .legend-item {
+    padding: 3px 7px;
+    font-size: var(--fs-xs);
+  }
+}
+
+/* ---------- map ---------- */
+
+.map {
+  position: absolute;
+  inset: 0;
+}
+
+.map .maplibregl-canvas {
+  outline: none;
+}
+
+.maplibregl-ctrl-group {
+  background: var(--panel-solid) !important;
+  border: 1px solid var(--border);
+  box-shadow: 0 6px 20px var(--shade-66) !important;
+}
+
+.maplibregl-ctrl-group button + button {
+  border-top: 1px solid var(--border) !important;
+}
+
+.maplibregl-ctrl-group button .maplibregl-ctrl-icon {
+  filter: invert(1) brightness(0.9);
+}
+
+.maplibregl-ctrl-attrib {
+  background: var(--panel-70) !important;
+  color: var(--text-3);
+}
+
+.maplibregl-ctrl-attrib a {
+  color: var(--text-2);
+}
+
+.maplibregl-ctrl-attrib-button {
+  filter: invert(1);
+}
+
+/* Logo chips on the map (city zoom). The category colour sits on the dot and the chip's edge; text stays neutral. */
+.pin {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 26px;
+  max-width: 190px;
+  padding: 0 9px 0 3px;
+  border-radius: var(--r-md);
+  background: var(--panel-strong);
+  border: 1px solid var(--ov-1f);
+  border-left: 2px solid var(--c);
+  color: var(--text);
+  font-size: var(--fs-sm);
+  font-weight: 550;
+  white-space: nowrap;
+  box-shadow: 0 2px 10px var(--shade-73);
+}
+
+.pin .logo {
+  width: 20px;
+  height: 20px;
+  font-size: 9px;
+  border-radius: 5px;
+}
+
+.pin-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pin:hover {
+  z-index: 3;
+  border-color: var(--ov-66);
+  border-left-color: var(--c);
+}
+
+.pin.on {
+  z-index: 2;
+  border-color: var(--c);
+  box-shadow: 0 0 0 1.5px var(--c), 0 2px 10px var(--shade-73);
+}
+
+.tip-popup {
+  pointer-events: none;
+}
+
+.tip-popup .maplibregl-popup-content {
+  background: var(--panel-solid);
+  color: var(--text-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 9px 11px;
+  font: 12px/1.45 system-ui, -apple-system, 'Segoe UI', sans-serif;
+  box-shadow: 0 8px 28px var(--shade-80);
+}
+
+.tip-popup .maplibregl-popup-tip {
+  display: none;
+}
+
+.tip-title {
+  color: var(--text);
+  font-size: var(--fs-md);
+  font-weight: 650;
+}
+
+.tip-title span {
+  color: var(--text-3);
+  font-weight: 400;
+}
+
+.tip-list {
+  list-style: none;
+  margin: 5px 0 0;
+  padding: 0;
+}
+
+.tip-list li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tip-list i {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  flex: none;
+}
+
+.tip-hint {
+  margin-top: var(--sp-1);
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+}
+
+/* ---------- main panel ---------- */
+
+.panel {
+  backdrop-filter: blur(14px);
+}
+
+.panel.main {
+  top: 12px;
+  left: 12px;
+  bottom: 12px;
+  width: 380px;
+  display: flex;
+  flex-direction: column;
+  padding: 14px 14px 0;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.panel.main.closed {
+  transform: translateX(calc(-100% - 24px));
+  opacity: 0;
+  pointer-events: none;
+}
+
+.panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.brand svg {
+  width: 20px;
+  height: 20px;
+  color: var(--accent);
+}
+
+.brand h1 {
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+
+.tag {
+  font-size: var(--fs-xs);
+  padding: 1px 7px;
+  border-radius: var(--r-pill);
+  background: var(--raised);
+  border: 1px solid var(--border);
+  color: var(--text-2);
+}
+
+.icon-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.search {
+  position: relative;
+}
+
+.search-icon {
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  transform: translateY(-50%);
+  color: var(--text-3);
+  pointer-events: none;
+}
+
+.search input {
+  width: 100%;
+  height: 40px;
+  padding: 0 34px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--ov-0f);
+  color: var(--text);
+  font: inherit;
+  outline: none;
+}
+
+.search input:focus {
+  border-color: var(--accent);
+  background: var(--ov-14);
+}
+
+.search input::placeholder {
+  color: var(--text-3);
+}
+
+.search input::-webkit-search-cancel-button {
+  filter: invert(1) opacity(0.5);
+}
+
+.search-kbd {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 2px 6px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font: 11px/1 ui-monospace, monospace;
+  color: var(--text-3);
+  pointer-events: none;
+}
+
+.results {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 20;
+  list-style: none;
+  margin: 0;
+  padding: 6px;
+  max-height: min(60vh, 520px);
+  overflow-y: auto;
+  background: var(--panel-solid);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 14px 40px var(--shade-99);
+}
+
+.results.empty {
+  padding: 10px 12px;
+  font-size: var(--fs-md);
+  color: var(--text-3);
+}
+
+.results button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 7px 8px;
+  border-radius: var(--r-md);
+}
+
+.results button.on {
+  background: var(--hover);
+}
+
+.r-main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.r-name {
+  font-weight: 550;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.r-sub {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.r-sub .swatch {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+}
+
+.r-pin {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  flex: none;
+  border-radius: 7px;
+  background: var(--raised);
+  color: var(--accent);
+}
+
+.r-pin svg {
+  width: 16px;
+  height: 16px;
+}
+
+.r-aum {
+  flex: none;
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.cat-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 4px;
+}
+
+.cat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 26px;
+  padding: 0 9px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--border);
+  background: var(--raised);
+  font-size: var(--fs-sm);
+}
+
+.cat-chip:hover {
+  background: var(--hover);
+}
+
+.cat-chip .count {
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+}
+
+.cat-chip.off {
+  color: var(--text-3);
+  background: transparent;
+}
+
+.cat-chip.off .swatch {
+  background: transparent !important;
+  box-shadow: inset 0 0 0 1.5px var(--text-3);
+}
+
+.cat-chips .link {
+  padding: 0 6px;
+}
+
+.panel-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  margin: 8px -14px 0;
+  padding: 0 14px 14px;
+  border-top: 1px solid var(--border);
+  overscroll-behavior: contain;
+}
+
+.list-head {
+  padding: var(--sp-3) 0 var(--sp-2);
+}
+
+.list-head h2 {
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.list-head h2 .muted {
+  font-weight: 400;
+}
+
+.list-head p {
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+}
+
+.jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 10px;
+}
+
+.jump button {
+  padding: 3px 9px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--raised);
+  font-size: var(--fs-sm);
+}
+
+.jump button:hover {
+  background: var(--hover);
+}
+
+.jump .count {
+  margin-left: 3px;
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+}
+
+.firm-list {
+  list-style: none;
+  margin: 0 -6px;
+  padding: 0;
+}
+
+.firm-list button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 7px 6px;
+  border-radius: var(--r-md);
+}
+
+.firm-list button:hover,
+.firm-list button:focus-visible {
+  background: var(--hover);
+}
+
+.more {
+  width: 100%;
+  margin-top: var(--sp-2);
+  padding: var(--sp-2);
+  border-radius: var(--r-md);
+  border: 1px solid var(--border);
+  color: var(--text-2);
+  font-size: var(--fs-md);
+  text-align: center;
+}
+
+.more:hover {
+  background: var(--hover);
+}
+
+.empty-note {
+  padding: var(--sp-3) 0;
+  font-size: var(--fs-md);
+  color: var(--text-3);
+}
+
+.back-link {
+  padding: 10px 0 8px;
+  font-size: var(--fs-md);
+  color: var(--text-2);
+}
+
+.back-link:hover {
+  color: var(--text);
+}
+
+.firm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin-top: var(--sp-3);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 11px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--border);
+  background: var(--raised);
+  color: var(--text);
+  font-size: var(--fs-md);
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: var(--hover);
+}
+
+.firm .back-link {
+  padding-top: 0;
+}
+
+.panel-toggle {
+  position: absolute;
+  top: 50%;
+  z-index: 6;
+  width: 20px;
+  height: 46px;
+  transform: translateY(-50%);
+  border-radius: 0 8px 8px 0;
+  border: 1px solid var(--border);
+  border-left: 0;
+  background: var(--panel);
+  color: var(--text-2);
+  font-size: var(--fs-lg);
+  text-align: center;
+  transition: left 0.25s ease;
+}
+
+.panel-toggle:hover {
+  color: var(--text);
+}
+
+.poster-btn {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  height: 38px;
+  padding: 0 var(--sp-4);
+  transform: translateX(-50%);
+  border-radius: var(--r-pill);
+  background: var(--chip-bg);
+  color: var(--chip-text);
+  font-size: var(--fs-md);
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 8px 26px var(--shade-80);
+  transition: left 0.25s ease;
+}
+
+.poster-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.grabber {
+  display: none;
+}
+
+/* ---------- phones: the panel becomes a bottom sheet ---------- */
+
+@media (max-width: 760px) {
+  .panel.main.sheet {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    padding: 0 var(--sp-3);
+    border-radius: 16px 16px 0 0;
+    border-bottom: 0;
+    transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+    will-change: transform;
+  }
+
+  .panel.main.sheet.dragging {
+    transition: none;
+  }
+
+  .sheet .grabber,
+  .sheet .panel-head,
+  .sheet .list-head {
+    touch-action: none;
+  }
+
+  .grabber {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 22px;
+    flex: none;
+  }
+
+  .grabber span {
+    width: 38px;
+    height: 4px;
+    border-radius: 2px;
+    background: var(--ov-4d);
+  }
+
+  .panel-body {
+    margin: 8px -12px 0;
+    padding: 0 var(--sp-3) var(--sp-3);
+  }
+
+  .cat-chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .cat-chip {
+    flex: none;
+  }
+
+  .search-kbd {
+    display: none;
+  }
+
+  .maplibregl-ctrl-bottom-right {
+    top: 8px;
+    bottom: auto;
+  }
+
+  .maplibregl-ctrl-bottom-right .maplibregl-ctrl-group {
+    display: none;
+  }
+
+  .poster-btn {
+    left: 50%;
+  }
+}
+
+/* ---------- list sort + map key ---------- */
+
+.list-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--sp-3);
+}
+
+.sort {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+}
+
+.sort select {
+  height: 26px;
+  padding: 0 6px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--panel-solid);
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-sm);
+}
+
+.panel-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 0 -14px;
+  padding: 9px 14px 11px;
+  border-top: 1px solid var(--border);
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+}
+
+.panel-foot span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.panel-foot i {
+  display: inline-block;
+  flex: none;
+  border-radius: 50%;
+}
+
+.k-bubble {
+  width: 12px;
+  height: 12px;
+  background: #e8eef7;
+  box-shadow: 0 0 0 3px var(--accent-ring);
+}
+
+.k-dot {
+  width: 9px;
+  height: 9px;
+  background: var(--text-2);
+  box-shadow: 0 0 0 1.2px var(--panel-solid);
+}
+
+.k-ring {
+  width: 9px;
+  height: 9px;
+  box-shadow: inset 0 0 0 2px var(--text-2);
+}
+
+@media (max-width: 760px) {
+  .panel-foot {
+    margin: 0 -12px;
+    padding: 8px 12px 10px;
+  }
+}
+
+/* ---------- round 6: panel diet, chips, crumbs, place card, search groups ---------- */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.panel-head {
+  position: relative;
+}
+
+button.brand {
+  border-radius: var(--r-md);
+  padding: 2px 4px 2px 0;
+}
+
+button.brand:hover h1 {
+  color: var(--text-strong);
+}
+
+.head-actions {
+  display: flex;
+  gap: 2px;
+}
+
+.key-pop {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  z-index: 30;
+  width: 300px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--panel-solid);
+  box-shadow: 0 14px 40px var(--shade-99);
+  font-size: 12.5px;
+  color: var(--text-2);
+}
+
+.key-pop p {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-bottom: var(--sp-2);
+}
+
+.key-pop p.fine {
+  display: block;
+  margin: var(--sp-1) 0 0;
+}
+
+.key-pop i {
+  margin-top: 3px;
+  flex: none;
+  border-radius: 50%;
+}
+
+.k-donut {
+  width: 16px;
+  height: 16px;
+  background: conic-gradient(var(--blue-500) 0 40%, #e76624 0 65%, #00a888 0 80%, #d28e05 0 90%, #e24d8b 0 100%);
+  -webkit-mask: radial-gradient(circle, transparent 4px, #000 4.5px);
+  mask: radial-gradient(circle, transparent 4px, #000 4.5px);
+}
+
+/* Category chips: one scrolling row. None selected = everything shown; selected chips get a check. */
+.cat-chips {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin: 10px -14px 2px;
+  padding: 0 14px 2px;
+  -webkit-mask: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 24px), transparent);
+  mask: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 24px), transparent);
+}
+
+.cat-chips::-webkit-scrollbar {
+  display: none;
+}
+
+.cat-chip {
+  flex: none;
+}
+
+.cat-chip.on {
+  background: var(--ov-24);
+  border-color: var(--ov-59);
+  color: var(--text-strong);
+}
+
+.cat-chip .check {
+  width: 12px;
+  height: 12px;
+}
+
+.cat-chip.off {
+  color: var(--text-3);
+  background: transparent;
+}
+
+.cat-chip.off .swatch {
+  background: transparent !important;
+  box-shadow: inset 0 0 0 1.5px var(--text-3);
+}
+
+.cat-chip.clear {
+  color: var(--accent);
+  background: transparent;
+  border-color: transparent;
+}
+
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.crumbs .sep {
+  margin: 0 6px;
+  color: var(--text-3);
+  font-weight: 400;
+}
+
+.crumbs button {
+  color: var(--text-2);
+  font-weight: 500;
+}
+
+.crumbs button:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+
+.crumbs .here {
+  color: var(--text);
+}
+
+.firm-list button.hot {
+  background: var(--hover);
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+
+.empty-note p {
+  margin-bottom: 10px;
+}
+
+.empty-actions {
+  display: flex;
+  gap: var(--sp-2);
+}
+
+/* Skeleton rows while the data loads. */
+.skeleton li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 6px;
+}
+
+.sk-logo,
+.sk-lines span {
+  background: linear-gradient(90deg, var(--ov-0d) 25%, var(--ov-1c) 50%, var(--ov-0d) 75%);
+  background-size: 300% 100%;
+  animation: shimmer 1.4s infinite linear;
+}
+
+.sk-logo {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  flex: none;
+}
+
+.sk-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.sk-lines span {
+  height: 10px;
+  border-radius: 4px;
+  width: 70%;
+}
+
+.sk-lines span + span {
+  width: 45%;
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+/* Place card. */
+.firm-top {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  margin: 0 -14px;
+  padding: 0 14px 10px;
+  background: linear-gradient(var(--surface-1) 85%, var(--surface-1-0));
+}
+
+.firm-head .close {
+  margin-left: auto;
+}
+
+.btn.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+
+.btn.primary:hover {
+  background: var(--blue-300);
+}
+
+.site-line {
+  margin: -6px 0 6px;
+}
+
+.offices button:focus-visible,
+.offices button:hover {
+  background: var(--hover);
+}
+
+/* Search results as grouped options. */
+.r-group {
+  padding: var(--sp-2) var(--sp-2) var(--sp-1);
+  font-size: 10.5px;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.r-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 8px;
+  border-radius: var(--r-md);
+  cursor: pointer;
+}
+
+.r-item.on {
+  background: var(--hover);
+}
+
+.r-name b {
+  color: var(--text-strong);
+  font-weight: 750;
+  text-decoration: underline;
+  text-decoration-color: var(--accent-line);
+  text-underline-offset: 2px;
+}
+
+/* Street-level markers: full chip, logo bubble, +N for shared buildings. */
+.pin {
+  height: 30px;
+  padding: 0 10px 0 3px;
+  gap: 7px;
+  animation: pin-in 0.18s ease-out;
+  transition: filter 0.15s ease;
+}
+
+.pin .logo {
+  width: 24px;
+  height: 24px;
+  font-size: 10px;
+  border-radius: var(--r-sm);
+}
+
+.pin-logo {
+  padding: 0 3px;
+  border-radius: 15px;
+}
+
+.pin-logo .logo {
+  border-radius: 50%;
+}
+
+.pin-logo .pin-name {
+  display: none;
+}
+
+.pin-logo:hover .pin-name {
+  display: inline;
+  padding-right: 7px;
+}
+
+.pin-more {
+  padding: 1px 6px;
+  border-radius: 9px;
+  background: var(--ov-1f);
+  color: var(--text-2);
+  font-size: var(--fs-xs);
+  font-weight: 650;
+}
+
+.pin-logo .pin-more {
+  margin-right: 3px;
+}
+
+/* MapLibre sets an inline opacity on markers (for globe occlusion), so hide/dim with visibility and filter instead. */
+.map.zooming .pin {
+  visibility: hidden;
+}
+
+.map.has-sel .pin:not(.on) {
+  filter: opacity(0.3) saturate(0.6);
+}
+
+.map.has-sel .pin:not(.on):hover {
+  filter: none;
+}
+
+@keyframes pin-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+}
+
+/* First-run hint. */
+.hint {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: calc(100% - 32px);
+  padding: 8px 8px 8px 14px;
+  transform: translateX(-50%);
+  border-radius: var(--r-pill);
+  border: 1px solid var(--border);
+  background: var(--panel);
+  backdrop-filter: blur(14px);
+  font-size: 12.5px;
+  color: var(--text-2);
+  white-space: nowrap;
+  box-shadow: 0 8px 26px var(--shade-80);
+  animation: pin-in 0.3s ease-out;
+}
+
+.hint button {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  text-align: center;
+  color: var(--text-3);
+}
+
+.hint button:hover {
+  background: var(--hover);
+  color: var(--text);
+}
+
+.fab-reset {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--panel);
+  backdrop-filter: blur(14px);
+  color: var(--text-2);
+}
+
+.fab-reset svg {
+  width: 18px;
+  height: 18px;
+}
+
+@media (max-width: 760px) {
+  .cat-chips {
+    margin: 8px -12px 2px;
+    padding: 0 12px 2px;
+  }
+
+  .firm-top {
+    margin: 0 -12px;
+    padding: 0 12px 10px;
+  }
+
+  .hint {
+    white-space: normal;
+    border-radius: var(--r-lg);
+  }
+
+  .key-pop {
+    width: min(300px, calc(100vw - 40px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pin,
+  .hint,
+  .panel.main,
+  .sk-logo,
+  .sk-lines span {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Poster: dark chips to match the map's markers; leaders tinted by category, faint until hovered. */
+.citymap .chip {
+  background: var(--panel-strong);
+  color: var(--text);
+  box-shadow: inset 3px 0 0 var(--cat), 0 0 0 1px var(--ov-1f), 0 2px 10px var(--shade-80);
+}
+
+.citymap .chip.on {
+  box-shadow: inset 3px 0 0 var(--cat), 0 0 0 1.5px #ffffff, 0 2px 10px var(--shade-80);
+}
+
+.leader {
+  stroke-opacity: 0.42;
+}
+
+.leader.on {
+  stroke-opacity: 1;
+  stroke-width: 1.8px;
+}
+
+/* ---------- round 7: list column labels, AUM basis, poster link, office regions ---------- */
+
+/* Desktop: the category chips wrap onto two rows so none hide off the edge. */
+@media (min-width: 761px) {
+  .cat-chips {
+    flex-wrap: wrap;
+    overflow: visible;
+    margin: 10px 0 2px;
+    padding: 0;
+    -webkit-mask: none;
+    mask: none;
+  }
+
+  /* Slightly tighter chips so the six categories fit on two rows. */
+  .cat-chip {
+    gap: 5px;
+    padding: 0 7px;
+  }
+}
+
+/* Ancestors in the breadcrumb are smaller so "World › United States › New York" fits on one line. */
+.crumbs > span:not(:last-child) {
+  font-size: var(--fs-sm);
+}
+
+.crumbs .sep {
+  margin: 0 var(--sp-1);
+}
+
+.list-head > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.list-cols {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 var(--sp-2) var(--sp-1);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.r-tag {
+  margin-left: var(--sp-1);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.poster-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  height: 28px;
+  margin-top: var(--sp-2);
+  padding: 0 11px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-pill);
+  background: var(--raised);
+  color: var(--text);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.poster-link:hover {
+  background: var(--hover);
+}
+
+.poster-link svg {
+  width: 14px;
+  height: 14px;
+}
+
+.office-group > ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.office-region {
+  display: block;
+  padding: 10px 8px 2px;
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+/* Poster chips are dark, so logos get the same white tile as in the list (dark logos vanished otherwise). */
+.citymap .chip .logo:not(.logo-mono) {
+  background: #fff;
+}
+
+/* The firm hovered in the list: a bold ring on its street-level marker, the rest fade back. (No transform here:
+   MapLibre positions markers with it.) */
+.pin.hot {
+  z-index: 4;
+  border-color: var(--c);
+  box-shadow: 0 0 0 2px var(--c), 0 0 0 6px var(--ov-24), 0 4px 16px var(--shade-a6);
+}
+
+.map.has-hot .pin:not(.hot):not(.on) {
+  /* Darken rather than fade, so the map's dots don't show through the chips. */
+  filter: brightness(0.55) saturate(0.7);
+}
+
+/* ---------- pages: view tabs, the list ---------- */
+
+.view-tabs {
+  position: absolute;
+  z-index: 9;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: var(--r-pill);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 6px 24px var(--shade-59);
+}
+
+.view-tabs button {
+  height: 30px;
+  padding: 0 14px;
+  border-radius: var(--r-pill);
+  font-size: var(--fs-md);
+  color: var(--text-2);
+  white-space: nowrap;
+}
+
+.view-tabs button:hover {
+  color: var(--text);
+  background: var(--hover);
+}
+
+.view-tabs button.on {
+  color: var(--on-accent);
+  background: var(--accent);
+  font-weight: 600;
+}
+
+/* On the map the tabs sit over the globe, centred in the space right of the panel. */
+@media (min-width: 761px) {
+  .view-tabs.on-map {
+    left: calc(50% + 202px);
+  }
+}
+
+.page-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  background: radial-gradient(ellipse at 50% 0%, var(--bg-glow) 0%, var(--bg) 60%);
+  animation: 0.2s fade-in;
+}
+
+.page-wrap[hidden] {
+  display: none;
+}
+
+.page-bar {
+  position: absolute;
+  z-index: 8;
+  top: 0;
+  left: 0;
+  height: 58px;
+  padding: 0 var(--sp-5);
+  display: flex;
+  align-items: center;
+}
+
+.page {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding-top: 58px;
+  transition: padding-right 0.2s ease;
+}
+
+.page-firm {
+  z-index: 8;
+  top: 58px;
+  max-height: calc(100% - 74px);
+}
+
+.dir-tools,
+.dir-scroll > * {
+  width: 100%;
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* The tools have their own side padding; the table's comes from its scroller. */
+.dir-tools {
+  max-width: 1280px;
+}
+
+.phone-only .swatch {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 5px;
+}
+
+.dir-tools {
+  padding: 6px 20px 0;
+}
+
+.dir-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+}
+
+.dir-row .cat-chips {
+  margin: 10px 0 6px;
+}
+
+.dir-search {
+  position: relative;
+  flex: 1 1 320px;
+  max-width: 520px;
+}
+
+.dir-search svg {
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  transform: translateY(-50%);
+  color: var(--text-3);
+  pointer-events: none;
+}
+
+.dir-search input {
+  width: 100%;
+  height: 36px;
+  padding: 0 12px 0 34px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--raised);
+  color: var(--text);
+  font: inherit;
+}
+
+.dir-search input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.dir-where {
+  display: flex;
+  gap: 6px;
+}
+
+.dir-where select,
+.dir-sort select {
+  height: 36px;
+  max-width: 230px;
+  padding: 0 var(--sp-2);
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--panel-solid);
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-md);
+}
+
+.dir-meta {
+  justify-content: space-between;
+  padding: 2px 0 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.dir-meta p {
+  flex: 1;
+  color: var(--text-2);
+  font-size: var(--fs-md);
+}
+
+.dir-meta .link {
+  margin-left: 10px;
+  font-size: var(--fs-md);
+}
+
+.dir-meta .btn {
+  height: 30px;
+}
+
+.dir-sort {
+  display: flex;
+}
+
+/* Size, founding year, listing and careers filters: a second row under the search. */
+.dir-facets {
+  gap: 6px;
+  margin-top: var(--sp-2);
+}
+
+.dir-facets select {
+  height: 34px;
+  max-width: 230px;
+  padding: 0 var(--sp-2);
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--panel-solid);
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-md);
+}
+
+/* A set filter keeps its own text in the box and is listed in the chips under the categories. */
+.dir-facets select.set {
+  border-color: var(--accent);
+}
+
+/* The filters in force, each removable on its own. */
+.dir-active {
+  margin: 0 0 6px;
+}
+
+.active-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+/* "Clear all" rides at the end of the chips, wrapping with them rather than onto a line of its own. */
+.active-filters .clear-all {
+  margin-left: var(--sp-1);
+  font-size: var(--fs-md);
+  white-space: nowrap;
+}
+
+.dir-meta .clear-all {
+  white-space: nowrap;
+}
+
+.af-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 26px;
+  padding: 0 10px;
+  border-radius: 13px;
+  border: 1px solid var(--border);
+  background: var(--raised);
+  color: var(--text);
+  font-size: var(--fs-sm);
+}
+
+.af-chip:hover,
+.af-chip:focus-visible {
+  border-color: var(--accent);
+}
+
+.af-chip span {
+  color: var(--text-2);
+  font-size: var(--fs-base);
+  line-height: 1;
+}
+
+.empty-note .active-filters {
+  justify-content: center;
+  margin: 12px 0 14px;
+}
+
+/* Open roles link to the firm's careers page. */
+.jobs-link {
+  color: inherit;
+  text-decoration: none;
+  text-underline-offset: 2px;
+}
+
+.jobs-link:hover,
+.jobs-link:focus-visible {
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+}
+
+/* The early-career count, a quiet suffix after the open roles. */
+.jobs-early {
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+  white-space: nowrap;
+}
+
+.dir-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 0 var(--sp-5) var(--sp-6);
+  overscroll-behavior: contain;
+}
+
+.dir-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--fs-md);
+}
+
+.dir-table th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 0;
+  background: var(--surface-0);
+  border-bottom: 1px solid var(--border);
+  font-weight: 500;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.dir-table th button,
+.dir-table th.c-rank,
+.dir-table th.c-site {
+  display: block;
+  width: 100%;
+  padding: 9px 10px 7px;
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-3);
+  text-align: inherit;
+}
+
+.dir-table th button:hover {
+  color: var(--text);
+}
+
+.dir-table th[aria-sort] button {
+  color: var(--text);
+}
+
+.dir-table th .arrow {
+  display: inline-block;
+  min-width: 1em;
+}
+
+.dir-table td {
+  padding: 5px 10px;
+  border-bottom: 1px solid var(--ov-0f);
+  white-space: nowrap;
+  color: var(--text-2);
+}
+
+.dir-table tbody tr {
+  cursor: pointer;
+}
+
+.dir-table tbody tr:hover td {
+  background: var(--hover);
+}
+
+.dir-table tbody tr.on td {
+  background: var(--accent-bg);
+}
+
+.dir-table .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.dir-table .c-rank {
+  width: 44px;
+  color: var(--text-3);
+  font-size: var(--fs-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.dir-table td.c-name {
+  width: 100%;
+  max-width: 0;
+  min-width: 240px;
+  color: var(--text);
+}
+
+.c-name button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+}
+
+.c-name .r-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.c-category .swatch {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 7px;
+}
+
+.c-site a {
+  color: var(--text-3);
+  font-size: var(--fs-sm);
+  text-decoration: none;
+}
+
+.c-site a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.native-inline {
+  color: var(--text-3);
+}
+
+.phone-only,
+.r-sub.phone-only {
+  display: none;
+}
+
+.dir-more {
+  padding-top: var(--sp-1);
+}
+
+.dir-foot {
+  padding: 14px 0 0;
+}
+
+@media (max-width: 760px) {
+  .page-bar {
+    padding: 0 14px;
+  }
+
+  .page-bar h1,
+  .page-bar .tag {
+    display: none;
+  }
+
+  .view-tabs button {
+    padding: 0 var(--sp-3);
+  }
+
+  .dir-tools {
+    padding: var(--sp-1) var(--sp-3) 0;
+  }
+
+  .dir-scroll {
+    padding: 0 var(--sp-3) var(--sp-5);
+  }
+
+  .dir-where {
+    flex: 1 1 100%;
+  }
+
+  .dir-where select {
+    flex: 1;
+    max-width: none;
+  }
+
+  .dir-row .cat-chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin-right: -12px;
+  }
+
+  .dir-sort {
+    display: flex;
+  }
+
+  .dir-meta .btn {
+    display: none;
+  }
+
+  .dir-table thead,
+  .dir-table .c-rank,
+  .dir-table .c-category,
+  .dir-table .c-hq,
+  .dir-table .c-offices,
+  .dir-table .c-founded,
+  .dir-table .c-employees,
+  .dir-table .c-site {
+    display: none;
+  }
+
+  .dir-table td {
+    padding: 7px 4px;
+  }
+
+  .dir-table td.c-name {
+    min-width: 0;
+  }
+
+  .phone-only {
+    display: inline;
+  }
+
+  .r-sub.phone-only {
+    display: flex;
+  }
+
+  .page-firm.phone-card {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    max-height: 82%;
+    border-radius: 16px 16px 0 0;
+    border-bottom: 0;
+  }
+}
+
+/* ---------- tier list ---------- */
+
+/* Tiers are ordinal, so they get one neutral ramp (brightest = top) instead of hues, which already mean category. */
+:root {
+  --tier-1: #f1f4f8;
+  --tier-2: #c3ccd8;
+  --tier-3: #939eae;
+  --tier-4: #687384;
+  --tier-5: #485261;
+  --tier-ink: #0b1018;
+  --tier-ink-lo: #eef2f7;
+}
+
+/* Light theme: the ramp runs the other way (darkest = top), so the top tier still has the most contrast. */
+:root[data-theme='light'] {
+  --tier-1: #1e293b;
+  --tier-2: #3b4a60;
+  --tier-3: #66758a;
+  --tier-4: #a9b4c3;
+  --tier-5: #d3d9e2;
+  --tier-ink: #ffffff;
+  --tier-ink-lo: #0f172a;
+}
+
+.tier-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 22px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 5px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--tier-ink);
+  background: var(--tier-3);
+}
+
+.tier-badge.t-1 { background: var(--tier-1); }
+.tier-badge.t-2 { background: var(--tier-2); }
+.tier-badge.t-3 { background: var(--tier-3); }
+.tier-badge.t-4 { background: var(--tier-4); color: var(--tier-ink-lo); }
+.tier-badge.t-5 { background: var(--tier-5); color: var(--tier-ink-lo); }
+
+.tier-board {
+  margin-left: 5px;
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.tier-line {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin: var(--sp-3) 0 var(--sp-1);
+  padding: 10px 12px;
+  border-radius: var(--radius);
+  background: var(--raised);
+  border: 1px solid var(--border);
+  font-size: var(--fs-md);
+  color: var(--text-2);
+}
+
+.tier-line b {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.tier-line .link {
+  font-size: var(--fs-md);
+}
+
+.tier-line {
+  flex-wrap: wrap;
+}
+
+.tier-line > p {
+  flex: 1;
+  min-width: 0;
+}
+
+.tier-facts {
+  flex: 1 1 100%;
+  margin: 2px 0 0;
+  padding-left: 32px;
+  font-size: 12.5px;
+}
+
+.tier-facts div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 6px;
+  margin: 3px 0;
+}
+
+.tier-facts dt {
+  color: var(--text-3);
+}
+
+.tier-facts dt::after {
+  content: ':';
+}
+
+.tier-facts dd {
+  margin: 0;
+  color: var(--text);
+}
+
+.tier-facts dd a {
+  font-size: 11.5px;
+  text-decoration: none;
+}
+
+.tier-facts dd a:hover {
+  text-decoration: underline;
+}
+
+.tier-line details {
+  flex: 1 1 100%;
+  padding-left: 32px;
+  font-size: 12.5px;
+}
+
+.tier-line summary {
+  cursor: pointer;
+  color: var(--text-3);
+}
+
+.tier-line ul {
+  margin: 6px 0 0;
+  padding-left: var(--sp-4);
+}
+
+.tier-line li {
+  margin: 2px 0;
+}
+
+.tiers-scroll {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 0 20px 32px;
+  overscroll-behavior: contain;
+}
+
+.tiers-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.tiers-head {
+  padding: 10px 0 6px;
+}
+
+.tiers-head h2 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.tiers-head p {
+  max-width: 760px;
+  margin-top: var(--sp-1);
+  color: var(--text-2);
+}
+
+.board-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.board-tabs button {
+  height: 30px;
+  padding: 0 var(--sp-3);
+  border-radius: var(--r-md);
+  border: 1px solid var(--border);
+  background: var(--raised);
+  font-size: var(--fs-md);
+  color: var(--text-2);
+}
+
+.board-tabs button:hover {
+  background: var(--hover);
+  color: var(--text);
+}
+
+.board-tabs button.on {
+  color: var(--text);
+  border-color: var(--accent);
+  background: var(--accent-bg);
+}
+
+.board-tabs .count {
+  margin-left: 6px;
+}
+
+.board-note {
+  margin-top: var(--sp-2);
+  max-width: 760px;
+}
+
+/* The board of tier rows (its own class: .tier-board is the List's small board label). */
+.tier-grid {
+  margin-top: 6px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.tier-row {
+  display: flex;
+  min-height: 92px;
+  border-top: 1px solid var(--border);
+}
+
+.tier-row:first-child {
+  border-top: 0;
+}
+
+.tier-label {
+  flex: none;
+  width: 92px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 8px 6px;
+  color: var(--tier-ink);
+  background: var(--tier-3);
+  text-align: center;
+}
+
+.tier-label span {
+  font-size: 26px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.tier-label small {
+  font-size: 10.5px;
+  line-height: 1.25;
+  opacity: 0.8;
+}
+
+.tier-row.t-1 .tier-label { background: var(--tier-1); }
+.tier-row.t-2 .tier-label { background: var(--tier-2); }
+.tier-row.t-3 .tier-label { background: var(--tier-3); }
+.tier-row.t-4 .tier-label { background: var(--tier-4); color: var(--tier-ink-lo); }
+.tier-row.t-5 .tier-label { background: var(--tier-5); color: var(--tier-ink-lo); }
+
+.tier-tiles {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: var(--sp-1);
+  margin: 0;
+  padding: var(--sp-2);
+  list-style: none;
+  background: var(--ov-05);
+}
+
+.tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  width: 84px;
+  padding: 8px 4px 6px;
+  border-radius: 9px;
+  text-align: center;
+}
+
+/* A thin category stripe under each logo: the colour is backed by the name in the tooltip and the card. */
+.tile::after {
+  content: '';
+  position: absolute;
+  left: 30px;
+  right: 30px;
+  top: 55px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--c);
+}
+
+.tile:hover,
+.tile:focus-visible {
+  background: var(--hover);
+}
+
+.tile.on {
+  background: var(--accent-bg);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.tile .logo {
+  border-radius: 9px;
+}
+
+.tile-name {
+  margin-top: var(--sp-1);
+  max-width: 100%;
+  font-size: 11.5px;
+  line-height: 1.2;
+  color: var(--text);
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.tier-none {
+  align-self: center;
+  padding: 0 var(--sp-2);
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+}
+
+.tier-method {
+  margin-top: 28px;
+  max-width: 860px;
+  color: var(--text-2);
+}
+
+.tier-method h3 {
+  margin: 18px 0 6px;
+  font-size: var(--fs-sm);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-3);
+  font-weight: 600;
+}
+
+.tier-method p + p {
+  margin-top: var(--sp-2);
+}
+
+.tier-sources {
+  margin: 0;
+  padding-left: var(--sp-5);
+  font-size: var(--fs-md);
+}
+
+.tier-sources li {
+  margin: 3px 0;
+}
+
+.tiers-empty {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .tiers-scroll {
+    padding: 0 var(--sp-3) var(--sp-6);
+  }
+
+  .tiers-head h2 {
+    font-size: 19px;
+  }
+
+  .tier-label {
+    width: 46px;
+  }
+
+  .tier-label small {
+    display: none;
+  }
+
+  .tile {
+    width: 68px;
+  }
+
+  .tile .logo {
+    width: 36px !important;
+    height: 36px !important;
+  }
+
+  .tile::after {
+    left: 24px;
+    right: 24px;
+    top: 47px;
+  }
+
+  .tiers .cat-chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+}
+
+/* Tier list: tools row, borderline tiles, the hover card, single-source view. */
+.tier-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-1) var(--sp-3);
+}
+
+.tier-view select {
+  max-width: 260px;
+}
+
+.tier-legend {
+  margin: var(--sp-1) 0 var(--sp-2);
+}
+
+.legend-borderline {
+  display: inline-block;
+  vertical-align: -3px;
+  margin-right: var(--sp-1);
+  width: 18px;
+  height: 14px;
+  border-radius: 4px;
+  border: 1.5px dashed var(--text-2);
+}
+
+.tile.borderline {
+  outline: 1.5px dashed var(--ov-59);
+  outline-offset: -3px;
+}
+
+.tile-rank {
+  position: absolute;
+  top: 3px;
+  left: 6px;
+  z-index: 1;
+  min-width: 18px;
+  padding: 0 var(--sp-1);
+  border-radius: 9px;
+  background: var(--panel-solid);
+  border: 1px solid var(--border);
+  font-size: 10.5px;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-2);
+}
+
+.tier-other {
+  align-self: center;
+  max-width: 120px;
+  padding: var(--sp-1) var(--sp-2);
+  border-radius: 7px;
+  border: 1px dashed var(--border);
+  font-size: 11.5px;
+  color: var(--text-3);
+}
+
+.tier-label .src-label {
+  font-size: var(--fs-md);
+  font-weight: 700;
+  line-height: 1.2;
+  word-break: break-word;
+}
+
+.tier-tip {
+  position: fixed;
+  z-index: 20;
+  transform: translate(-50%, -100%);
+  width: 300px;
+  max-width: calc(100vw - 24px);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px;
+  border-radius: var(--radius);
+  background: var(--panel-solid);
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 30px var(--shade-80);
+  font-size: 12.5px;
+  color: var(--text-2);
+  pointer-events: none;
+}
+
+.tier-tip.below {
+  transform: translate(-50%, 0);
+}
+
+.tier-tip strong {
+  color: var(--text);
+  font-size: 13.5px;
+}
+
+.tier-tip b {
+  color: var(--text);
+}
+
+.tier-tip ul {
+  margin: 2px 0;
+  padding-left: var(--sp-4);
+}
+
+@media (hover: none) {
+  .tier-tip {
+    display: none;
+  }
+}
+
+/* The viewer's shortlist. */
+.btn.save.on,
+.btn.save-filter.on {
+  border-color: var(--gold);
+  color: var(--gold-text);
+}
+
+.save-filter .count {
+  margin-left: 2px;
+}
+
+.dir-table .c-save {
+  width: 34px;
+  padding: 0 6px;
+  text-align: center;
+}
+
+.star {
+  width: 26px;
+  height: 26px;
+  border-radius: var(--r-sm);
+  font-size: 15px;
+  line-height: 1;
+  text-align: center;
+  color: var(--text-3);
+}
+
+.star:hover {
+  background: var(--hover);
+  color: var(--text);
+}
+
+.star.on {
+  color: var(--gold-text);
+}
+
+.tile-saved {
+  position: absolute;
+  top: 3px;
+  right: 8px;
+  z-index: 1;
+  font-size: var(--fs-sm);
+  color: var(--gold-text);
+}
+
+@media (max-width: 760px) {
+  .dir-table .c-save {
+    display: table-cell;
+  }
+}
+
+@media (max-width: 760px) {
+  .dir-meta .btn.save-filter {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-1);
+  }
+}
+
+/* Careers: the hiring line on the firm card, the Open roles column. */
+.hiring {
+  margin: 10px 0 2px;
+  font-size: var(--fs-md);
+  color: var(--text-2);
+}
+
+.hiring b {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.hiring .fine {
+  display: block;
+  margin: 6px 0 0;
+}
+
+/* The card's hiring facts: a compact key-value block. */
+.hiring h3 {
+  margin-top: var(--sp-1);
+}
+
+dl.hire-kv {
+  margin-top: var(--sp-1);
+}
+
+dl.hire-kv dt {
+  white-space: nowrap;
+}
+
+dl.hire-kv dd b {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 760px) {
+  .dir-table .c-jobs {
+    display: none;
+  }
+}
+
+.src-why {
+  display: block;
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+  font-style: italic;
+}
+
+/* Tier badge in the map panel's list. */
+.tier-badge.mini {
+  min-width: 17px;
+  height: 16px;
+  margin-left: 6px;
+  padding: 0 var(--sp-1);
+  border-radius: 4px;
+  font-size: 10px;
+  vertical-align: 1px;
+}
+
+/* Compare saved firms. */
+.cmp-wrap {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  padding: var(--sp-6);
+  background: var(--shade-99);
+  animation: 0.15s fade-in;
+}
+
+.cmp {
+  position: relative;
+  width: min(1200px, 100%);
+  max-height: calc(100vh - 48px);
+  display: flex;
+  flex-direction: column;
+  padding: 16px 18px;
+  background: var(--panel-solid);
+}
+
+.cmp-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  padding-right: 32px;
+  margin-bottom: 10px;
+}
+
+.cmp-head h2 {
+  font-size: var(--fs-xl);
+}
+
+.cmp-head .close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+
+.cmp-scroll {
+  overflow: auto;
+  min-height: 0;
+}
+
+.cmp-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--fs-md);
+  min-width: 100%;
+}
+
+.cmp-table th,
+.cmp-table td {
+  padding: var(--sp-2) var(--sp-3);
+  border-bottom: 1px solid var(--ov-12);
+  text-align: left;
+  vertical-align: top;
+  min-width: 150px;
+}
+
+.cmp-table tbody th {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  min-width: 140px;
+  background: var(--panel-solid);
+  color: var(--text-3);
+  font-weight: 500;
+  font-size: var(--fs-sm);
+}
+
+.cmp-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--panel-solid);
+}
+
+.cmp-firm {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-weight: 600;
+  color: var(--text);
+}
+
+.cmp-firm:hover span {
+  text-decoration: underline;
+}
+
+.cmp-remove {
+  margin-top: var(--sp-1);
+  font-size: 11.5px;
+}
+
+.cmp-sub {
+  display: block;
+  font-size: 11.5px;
+  color: var(--text-3);
+}
+
+.cmp-table .tier-badge {
+  margin-right: 6px;
+}
+
+@media (max-width: 760px) {
+  .cmp-wrap {
+    padding: 0;
+  }
+
+  .cmp {
+    max-height: 100vh;
+    height: 100%;
+    border-radius: 0;
+  }
+
+  .dir-meta .btn.save-filter {
+    font-size: var(--fs-sm);
+  }
+}
+
+/* White icons get a dark tile, wherever logos otherwise sit on white. */
+.logo.logo-light,
+.citymap .chip .logo.logo-light {
+  background: #1b2330 !important;
+}
+
+/* Recruiting: application timing, early programs, interview stages. */
+.recruiting {
+  margin: 10px 0 4px;
+  font-size: var(--fs-md);
+  color: var(--text-2);
+}
+
+.recruiting h3 {
+  margin-top: var(--sp-1);
+}
+
+.recruiting p {
+  margin: var(--sp-1) 0;
+}
+
+.recruiting b {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.programs {
+  margin: var(--sp-1) 0;
+  padding-left: 18px;
+}
+
+.programs li {
+  margin: 3px 0;
+}
+
+.programs .muted {
+  display: block;
+  font-size: var(--fs-sm);
+}
+
+/* List page: Table / Recruiting calendar switch, and the calendar. */
+.view-switch {
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--raised);
+}
+
+.view-switch button {
+  height: 28px;
+  padding: 0 var(--sp-3);
+  border-radius: 7px;
+  font-size: var(--fs-md);
+  color: var(--text-2);
+  white-space: nowrap;
+}
+
+.view-switch button.on {
+  color: var(--text);
+  background: var(--accent-bg);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.cal-head {
+  padding: 10px 0 6px;
+}
+
+.cal-head .fine {
+  max-width: 860px;
+  margin-top: var(--sp-2);
+}
+
+.cal-month {
+  display: flex;
+  border-top: 1px solid var(--border);
+}
+
+.cal-month h3 {
+  flex: none;
+  width: 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  color: var(--text);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.cal-month h3 small {
+  font-size: var(--fs-xs);
+  font-weight: 400;
+  color: var(--text-3);
+}
+
+.cal-tier {
+  position: absolute;
+  top: 3px;
+  left: 6px;
+  z-index: 1;
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .view-switch {
+    flex: 1 1 100%;
+  }
+
+  .view-switch button {
+    flex: 1;
+  }
+
+  .cal-month h3 {
+    width: 48px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 760px) {
+  /* Three selects don't fit one phone row: the tier filter takes its own. */
+  .dir-where {
+    flex-wrap: wrap;
+  }
+
+  .dir-where select {
+    flex: 1 1 40%;
+    min-width: 0;
+  }
+
+  .dir-where .place-add,
+  .dir-where .tier-select {
+    flex-basis: 100%;
+  }
+}
+
+/* Map panel: the filters it shares with the List. A Filters button unfolds the same menus; the chips of those in
+   force stay in view while they're folded. */
+.map-filters {
+  margin: 0 0 10px;
+}
+
+/* Pressed or open: the same gold as the List's Saved and Hiring buttons (their own class, so List selectors and
+   styles don't reach them). */
+.btn.mf-btn.on {
+  border-color: var(--gold);
+  color: var(--gold-text);
+}
+
+.mf-btn .count {
+  margin-left: 2px;
+  min-width: 18px;
+  padding: 0 5px;
+  border-radius: 9px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  text-align: center;
+}
+
+.mf-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mf-bar .btn {
+  gap: 6px;
+  height: 26px;
+  font-size: var(--fs-sm);
+}
+
+.mf-bar .link {
+  font-size: var(--fs-sm);
+}
+
+.mf-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-top: var(--sp-2);
+}
+
+.mf-grid[hidden] {
+  display: none;
+}
+
+.mf-grid select {
+  min-width: 0;
+  height: 30px;
+  padding: 0 6px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--border);
+  background: var(--panel-solid);
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-sm);
+}
+
+.mf-grid select.set {
+  border-color: var(--accent);
+}
+
+/* "Or another place" and the early-career toggle each take a row. */
+.mf-grid .place-add,
+.mf-grid .btn {
+  grid-column: 1 / -1;
+}
+
+.mf-grid .btn {
+  justify-self: start;
+  font-size: var(--fs-sm);
+}
+
+.map-filters .active-filters {
+  margin-top: var(--sp-2);
+}
+
+/* Map panel: Sort and the tier filter stacked at the right of the list head. */
+.list-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--sp-1);
+}
+
+@media (max-width: 760px) {
+  /* Phones hide the zoom buttons (pinch instead) but keep the locate button. */
+  .maplibregl-ctrl-bottom-right .maplibregl-ctrl-group:has(.maplibregl-ctrl-geolocate) {
+    display: block;
+  }
+}
+
+/* Firm card: the tier chip in the header, strategy tags, and similar firms. */
+.tier-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  margin-left: 6px;
+  padding: 1px 7px 1px 3px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--border);
+  color: var(--text-2);
+  font-size: 11.5px;
+}
+
+.tier-chip .tier-badge.mini {
+  margin-left: 0;
+}
+
+.tier-chip:hover {
+  color: var(--text);
+  border-color: var(--text-3);
+}
+
+.firm-body .desc {
+  margin: var(--sp-3) 0 var(--sp-2);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0 0 var(--sp-1);
+  padding: 0;
+  list-style: none;
+}
+
+.tags span,
+.tags button {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: var(--r-pill);
+  background: var(--raised);
+  border: 1px solid var(--border);
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+  line-height: 18px;
+}
+
+.tags button:hover {
+  color: var(--text);
+  border-color: var(--text-3);
+}
+
+.programs .more-li {
+  list-style: none;
+  margin-left: -18px;
+}
+
+.similar {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.similar button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 5px 8px;
+  border-radius: 7px;
+  text-align: left;
+}
+
+.similar button:hover {
+  background: var(--hover);
+}
+
+.sim-main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.sim-name {
+  color: var(--text);
+  font-weight: 550;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sim-main .muted {
+  font-size: var(--fs-sm);
+}
+
+/* The firm card's category line wraps under a long name; the tier chip follows the category. */
+.firm-title .cat {
+  flex-wrap: wrap;
+  row-gap: var(--sp-1);
+}
+
+.firm-title .cat .tier-chip {
+  margin-left: 2px;
+}
+
+/* Floating firm cards scroll inside 16px of padding: pin the sticky header to the very top, not 16px down. */
+.panel.firm .firm-top {
+  top: -16px;
+  margin: -16px -16px 0;
+  padding: 16px 16px 10px;
+}
+
+@media (max-width: 760px) {
+  /* Phones: let a long firm name take two lines instead of cutting it off. */
+  .dir-table .c-name .r-name {
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    line-height: 1.3;
+  }
+
+  .dir-table .c-name .r-sub {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+/* The map key popover's "About the data" part. */
+.key-pop .about {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.key-pop .about h3 {
+  margin: 0 0 var(--sp-1);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.key-pop .about p.fine {
+  margin: 0 0 6px;
+  line-height: 1.45;
+}
+
+/* The List page's Filters button exists for phones only. */
+.filters-btn {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .dir-tools .dir-search {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .filters-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex: none;
+    height: 40px;
+  }
+
+  .filters-btn .count {
+    min-width: 18px;
+    padding: 0 5px;
+    border-radius: 9px;
+    background: var(--accent);
+    color: var(--on-accent);
+    font-size: var(--fs-xs);
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .dir:not(.filters-open) .dir-where,
+  .dir:not(.filters-open) .dir-facets,
+  .dir:not(.filters-open) .view-switch {
+    display: none;
+  }
+
+  .dir-facets select {
+    flex: 1 1 40%;
+    min-width: 0;
+    max-width: none;
+  }
+}
+
+@media (max-width: 760px) {
+  /* Pay columns need the width; phones keep name, tier and AUM, and the card has the pay. */
+  .dir-table .c-grad,
+  .dir-table .c-intern {
+    display: none;
+  }
+}
+
+/* The map landmark wraps the map without boxing it. */
+.map-main { display: contents; }
+
+/* Application status (the viewer's own, per saved firm). */
+.status-select {
+  appearance: auto;
+  padding-right: var(--sp-2);
+  cursor: pointer;
+}
+.app-status {
+  display: inline-block;
+  margin-left: var(--sp-2);
+  padding: 1px 7px;
+  border-radius: var(--r-pill);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  line-height: 16px;
+  vertical-align: 1px;
+  white-space: nowrap;
+  color: var(--text);
+  background: rgba(148, 163, 184, 0.18);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+}
+.app-status.s-applied { background: rgba(96, 165, 250, 0.16); border-color: rgba(96, 165, 250, 0.45); }
+.app-status.s-interviewing { background: rgba(251, 191, 36, 0.14); border-color: rgba(251, 191, 36, 0.45); }
+.app-status.s-offer { background: rgba(52, 211, 153, 0.16); border-color: rgba(52, 211, 153, 0.5); }
+.app-status.s-closed { color: var(--text-2); }
+
+/* Which companies: the dataset switcher beside the brand (each dataset is its own page load). */
+.vertical-switch {
+  font: inherit;
+  font-size: var(--fs-xs);
+  line-height: 16px;
+  padding: 1px 4px 1px 7px;
+  border-radius: var(--r-pill);
+  background: var(--raised);
+  border: 1px solid var(--border);
+  color: var(--text-2);
+  cursor: pointer;
+  max-width: 140px;
+}
+.vertical-switch:hover {
+  color: var(--text);
+  border-color: var(--text-3);
+}
+.vertical-switch:focus-visible {
+  outline: 2px solid var(--accent, var(--blue-500));
+  outline-offset: 2px;
+}
+
+/* AI vertical: the model families a company releases. */
+/* Products, models and founders: short labelled lines under the tags. */
+dl.kv {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 10px;
+  margin: 10px 0 0;
+  font-size: var(--fs-md);
+  line-height: 1.45;
+}
+dl.kv > div {
+  display: contents;
+}
+dl.kv dt {
+  padding-top: 2px;
+  font-size: var(--fs-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-3);
+}
+dl.kv dd {
+  margin: 0;
+  color: var(--text);
+}
+dl.kv .kv-item {
+  white-space: nowrap;
+}
+.pin-approx {
+  color: var(--text-3);
+  font-style: italic;
+}
+.funding-note {
+  margin-top: 6px;
+}
+
+/* Combined view: one row per dataset, led by a button that shows only that dataset; each row scrolls sideways. */
+.cat-chips.grouped {
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  overflow: visible;
+  gap: 6px;
+  margin: 10px 0 4px;
+  padding: 0;
+  -webkit-mask: none;
+  mask: none;
+}
+
+.cat-group {
+  display: flex;
+  gap: 6px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-mask: linear-gradient(90deg, #000 calc(100% - 24px), transparent);
+  mask: linear-gradient(90deg, #000 calc(100% - 24px), transparent);
+}
+
+.cat-group::-webkit-scrollbar {
+  display: none;
+}
+
+.cat-group .cat-chip {
+  flex: none;
+}
+
+.cat-chip.sector {
+  font-weight: 600;
+  border-color: var(--text-3);
+}
+
+/* A listed AI company has no funding total: "Public" in place of the figure, quieter than a number. */
+.r-aum.listed,
+td.c-aum.listed {
+  color: var(--text-3);
+  font-weight: 500;
+}
+
+/* ---------- Search: recent, countries, categories, every match ---------- */
+.r-group {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.r-clear {
+  padding: 1px 6px;
+  border-radius: 5px;
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--accent);
+}
+
+.r-clear:hover {
+  background: var(--hover);
+}
+
+.r-cat .swatch {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+}
+
+.r-item.r-all {
+  margin-top: var(--sp-1);
+  border-top: 1px solid var(--border);
+  border-radius: 0 0 8px 8px;
+}
+
+/* ---------- Keyboard shortcuts dialog ---------- */
+.keys {
+  position: relative;
+  width: min(760px, 100%);
+  max-height: calc(100vh - 48px);
+  overflow: auto;
+  padding: 16px 20px 14px;
+  background: var(--panel-solid);
+}
+
+.keys-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 6px 28px;
+}
+
+.keys h3 {
+  margin: 10px 0 6px;
+  font-size: var(--fs-xs);
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.keys dl {
+  margin: 0;
+}
+
+.keys dl > div {
+  display: flex;
+  align-items: baseline;
+  gap: var(--sp-3);
+  padding: 5px 0;
+  border-bottom: 1px solid var(--ov-0f);
+}
+
+.keys dt {
+  flex: none;
+  min-width: 92px;
+  white-space: nowrap;
+}
+
+.keys dd {
+  margin: 0;
+  color: var(--text-2);
+  font-size: var(--fs-md);
+}
+
+.keys kbd {
+  display: inline-block;
+  min-width: 22px;
+  padding: 2px 6px;
+  border: 1px solid var(--ov-2e);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  background: var(--raised);
+  font: 12px/1.3 ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: var(--text);
+  text-align: center;
+}
+
+.keys .plus {
+  margin: 0 var(--sp-1);
+  color: var(--text-3);
+  font-size: var(--fs-sm);
+}
+
+.keys > .fine {
+  margin: var(--sp-3) 0 0;
+}
+
+.page-keys {
+  margin-left: var(--sp-2);
+}
+
+/* ---------- Compare: tray, toggles and extras ---------- */
+.cmp-tray {
+  position: absolute;
+  z-index: 9;
+  bottom: 18px;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 12px 7px 8px;
+  transform: translateX(-50%);
+  border-radius: var(--r-lg);
+  border: 1px solid var(--border);
+  background: var(--panel-solid);
+  box-shadow: 0 10px 34px var(--shade-a6);
+  animation: pin-in 0.2s ease-out;
+}
+
+.cmp-tray ul {
+  display: flex;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cmp-tray-firm {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: var(--raised);
+}
+
+.cmp-tray-firm .x {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  display: grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--surface-4);
+  color: var(--text);
+  font-size: var(--fs-sm);
+  line-height: 1;
+  opacity: 0;
+  transition: opacity 0.12s;
+}
+
+.cmp-tray-firm:hover .x,
+.cmp-tray-firm:focus-visible .x {
+  opacity: 1;
+}
+
+.cmp-tray-gap {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  border: 1px dashed var(--ov-33);
+}
+
+.cmp-tray .btn.primary:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.cmp-copy {
+  margin-left: auto;
+}
+
+.cmp-desc {
+  display: block;
+  max-width: 300px;
+  white-space: normal;
+  color: var(--text-2);
+}
+
+.btn.on {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.cmp-toggle {
+  width: 26px;
+  height: 26px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: var(--r-sm);
+  color: var(--text-3);
+  vertical-align: middle;
+}
+
+.cmp-toggle svg {
+  width: 15px;
+  height: 15px;
+}
+
+.cmp-toggle:hover {
+  background: var(--hover);
+  color: var(--text);
+}
+
+.cmp-toggle.on {
+  color: var(--accent);
+}
+
+.dir-table .c-save {
+  width: auto;
+  white-space: nowrap;
+}
+
+/* ---------- Firm card: offices by country, roles per office ---------- */
+.office-countries {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: var(--sp-1) 0 var(--sp-2);
+}
+
+.office-countries button {
+  padding: 2px 8px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--raised);
+  font-size: var(--fs-sm);
+}
+
+.office-countries button:hover {
+  background: var(--hover);
+}
+
+.office-countries button.on {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.office-countries .count {
+  margin-left: 2px;
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+}
+
+.office-roles {
+  margin-left: var(--sp-2);
+  padding: 0 6px;
+  border-radius: 5px;
+  background: var(--accent-bg);
+  color: var(--accent);
+  font-size: var(--fs-xs);
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+/* ---------- List: columns menu, extra columns, summary ---------- */
+.col-menu {
+  position: relative;
+}
+
+.col-pop {
+  position: absolute;
+  z-index: 12;
+  top: calc(100% + 6px);
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 210px;
+  padding: var(--sp-2);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--panel-solid);
+  box-shadow: 0 14px 40px var(--shade-99);
+}
+
+.col-pop label {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: 5px 6px;
+  border-radius: 7px;
+  font-size: var(--fs-md);
+  cursor: pointer;
+}
+
+.col-pop label:hover {
+  background: var(--hover);
+}
+
+.col-pop input {
+  accent-color: var(--accent);
+}
+
+.col-pop .link {
+  align-self: flex-start;
+  margin: 4px 6px 2px;
+}
+
+.dir-table td.c-text {
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dir-table .c-website a {
+  color: var(--text-2);
+  text-decoration: none;
+}
+
+.dir-table .c-website a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.dir-meta .reach {
+  font-size: var(--fs-md);
+}
+
+.btn.summary-btn.on {
+  border-color: var(--accent);
+  color: var(--text);
+  background: var(--accent-bg);
+}
+
+.ins {
+  position: relative;
+  padding: 12px 10px 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.ins-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: var(--sp-2);
+  margin: 0 0 var(--sp-3);
+}
+
+.ins-tiles > div {
+  padding: 9px 12px;
+  border-radius: var(--radius);
+  background: var(--raised);
+}
+
+.ins-tiles dt {
+  font-size: var(--fs-sm);
+  color: var(--text-3);
+}
+
+.ins-tiles dd {
+  margin: 2px 0 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.ins-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 10px;
+}
+
+.ins-card {
+  padding: 10px 12px 8px;
+  border-radius: var(--radius);
+  border: 1px solid var(--ov-12);
+}
+
+.ins-card h3 {
+  margin: 0 0 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-2);
+}
+
+.ins-card h3 .muted {
+  font-weight: 400;
+  font-size: 11.5px;
+}
+
+.ins-bars {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ins-bars button {
+  display: grid;
+  grid-template-columns: minmax(70px, 34%) 1fr auto;
+  align-items: center;
+  gap: var(--sp-2);
+  width: 100%;
+  padding: 3px 4px;
+  border-radius: var(--r-sm);
+  font-size: 12.5px;
+}
+
+.ins-bars button:hover:not(:disabled),
+.ins-bars button:focus-visible {
+  background: var(--hover);
+}
+
+.ins-bars button:disabled {
+  cursor: default;
+}
+
+.ins-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text);
+}
+
+.ins-track {
+  display: block;
+  height: 10px;
+}
+
+/* One hue for magnitude (the palette's validated blue on the dark surface); 4px rounded data end, square baseline. */
+.ins-bar {
+  display: block;
+  height: 100%;
+  border-radius: 0 4px 4px 0;
+  background: var(--blue-500);
+}
+
+.ins-bars button:hover .ins-bar,
+.ins-bars button:focus-visible .ins-bar {
+  background: var(--blue-400);
+}
+
+.ins-bars button.on .ins-name::after {
+  content: ' ✓';
+  color: var(--accent);
+}
+
+.ins-val {
+  min-width: 34px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-2);
+}
+
+.ins-cols {
+  display: flex;
+  align-items: stretch;
+  gap: 2px;
+  height: 150px;
+  padding-top: var(--sp-1);
+}
+
+.ins-cols button {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 1px 2px;
+  border-radius: var(--r-sm);
+}
+
+.ins-cols button:hover,
+.ins-cols button:focus-visible {
+  background: var(--hover);
+}
+
+.ins-col-area {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  border-bottom: 1px solid var(--ov-24);
+}
+
+.ins-col {
+  display: block;
+  width: min(24px, 80%);
+  border-radius: 4px 4px 0 0;
+  background: var(--blue-500);
+}
+
+.ins-cols button:hover .ins-col,
+.ins-cols button:focus-visible .ins-col {
+  background: var(--blue-400);
+}
+
+.ins-cols button.on .ins-col {
+  background: var(--blue-300);
+}
+
+.ins-cols button.on .ins-col-label {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.ins-col-label {
+  margin-top: var(--sp-1);
+  font-size: 10.5px;
+  color: var(--text-3);
+  white-space: nowrap;
+}
+
+.ins-col-val {
+  font-size: 10.5px;
+  color: var(--text-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.ins-tip {
+  position: absolute;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  padding: 6px 9px;
+  transform: translate(-50%, calc(-100% - 6px));
+  border-radius: var(--r-md);
+  border: 1px solid var(--border);
+  background: var(--surface-3);
+  box-shadow: 0 8px 22px var(--shade-80);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.ins-tip b {
+  font-size: var(--fs-md);
+  color: var(--text);
+}
+
+.ins-tip span {
+  font-size: 11.5px;
+  color: var(--text-2);
+}
+
+@media (max-width: 760px) {
+  .dir-table .c-countries,
+  .dir-table .c-early,
+  .dir-table .c-founders,
+  .dir-table .c-products,
+  .dir-table .c-website {
+    display: none;
+  }
+
+  .dir-meta .btn.summary-btn {
+    display: inline-flex;
+  }
+
+  .dir-meta .reach {
+    display: none;
+  }
+
+  .cmp-tray {
+    max-width: calc(100% - 24px);
+  }
+
+  .ins-tiles dd {
+    font-size: var(--fs-xl);
+  }
+}
+
+@media (forced-colors: active) {
+  .ins-bar,
+  .ins-col {
+    background: CanvasText;
+  }
+}
+
+/* ---------- UI pass: map panel, firm card, search ---------- */
+
+/* Panel header: the title never wraps; the dataset menu gives way first. */
+.panel-head {
+  gap: var(--sp-2);
+}
+
+.panel-head .brand {
+  flex: none;
+}
+
+.panel-head .brand h1 {
+  white-space: nowrap;
+}
+
+.panel-head .vertical-switch {
+  flex: 0 1 auto;
+  min-width: 0;
+  text-overflow: ellipsis;
+}
+
+.panel-head .head-actions {
+  margin-left: auto;
+}
+
+/* Menus in the map panel and on the firm card get the same focus ring as buttons. */
+.panel.main select:focus-visible,
+.firm-body select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Map panel list head: where you are and the count on their own lines, Sort and Show side by side under them. */
+.panel.main .list-head {
+  flex-wrap: wrap;
+  align-items: flex-start;
+  row-gap: var(--sp-2);
+}
+
+.panel.main .list-head > div:first-child {
+  flex: 1 1 100%;
+}
+
+.panel.main .list-head p {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.panel.main .list-controls {
+  flex: 1 1 100%;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+}
+
+.panel.main .jump {
+  margin: 2px 0 10px;
+}
+
+/* Attribution: readable text on the dark chip (MapLibre's own rule makes the plain words near-black). */
+.maplibregl-ctrl.maplibregl-ctrl-attrib,
+.maplibregl-ctrl-attrib-inner {
+  color: var(--text-2);
+}
+
+/* Firm card: each category is one unit, so a wrapped line never starts with a separator. */
+.firm-title .cat {
+  column-gap: 10px;
+}
+
+.cat-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+/* Main actions in one row of buttons; the secondary ones as quiet links under them. */
+.firm-actions {
+  gap: 6px;
+}
+
+.firm-actions .btn {
+  height: 32px;
+  padding: 0 var(--sp-3);
+}
+
+.firm-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 14px;
+  margin-top: 9px;
+  font-size: 12.5px;
+}
+
+.firm-links a,
+.firm-links button {
+  color: var(--text-2);
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.firm-links a:hover,
+.firm-links button:hover {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Key facts: HQ across the top, then founded / size / staff in three columns. */
+.firm-body .stats {
+  grid-template-columns: repeat(3, minmax(0, auto));
+  justify-content: space-between;
+  gap: 10px 14px;
+  margin: 14px 0 6px;
+  padding: 11px 14px 12px;
+  border: 1px solid var(--border);
+}
+
+.firm-body .stats .wide {
+  grid-column: 1 / -1;
+}
+
+.firm-body .stats dt {
+  margin-bottom: 1px;
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.firm-body .stats dd {
+  font-size: var(--fs-base);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Sections of the card (offices, similar firms, other names) are divided, so the eye can jump between them. */
+.firm-body > h3 {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+/* The sticky card header fades only at its very edge, so scrolled text never shows through under the category line. */
+.firm-top {
+  background: linear-gradient(var(--surface-1) calc(100% - 6px), var(--surface-1-0));
+}
+
+.office-countries .more-countries {
+  border-style: dashed;
+  background: transparent;
+  color: var(--accent);
+}
+
+/* Search: the matched letters in the accent; a size figure at the right of company rows; a no-match note; key hints. */
+.r-name b {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.r-item .r-aum {
+  margin-left: var(--sp-2);
+}
+
+.r-none {
+  padding: 10px 10px 6px;
+  font-size: var(--fs-md);
+  color: var(--text-2);
+}
+
+.r-foot {
+  position: sticky;
+  bottom: -6px;
+  display: flex;
+  gap: 14px;
+  margin: 6px -6px -6px;
+  padding: 7px 12px;
+  border-top: 1px solid var(--border);
+  border-radius: 0 0 12px 12px;
+  background: var(--panel-solid);
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+}
+
+.r-foot kbd {
+  display: inline-block;
+  min-width: 16px;
+  margin-right: 3px;
+  padding: 1px 4px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font: 10.5px/1.2 ui-monospace, monospace;
+  text-align: center;
+  color: var(--text-2);
+}
+
+@media (max-width: 760px), (hover: none) {
+  .r-foot {
+    display: none;
+  }
+}
+
+/* Map key: a colour legend instead of colours in words, and a popover that scrolls instead of running off screen. */
+.key-pop {
+  width: min(320px, calc(100vw - 40px));
+  max-height: min(72vh, 600px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.key-legend {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px 12px;
+  margin: 0 0 var(--sp-3);
+  padding: 0;
+  list-style: none;
+  color: var(--text);
+}
+
+.key-legend li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  font-size: var(--fs-sm);
+}
+
+@media (max-width: 760px) {
+  .panel.main .jump {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin: 2px -12px 10px;
+    padding: 0 var(--sp-3);
+  }
+
+  .panel.main .jump button {
+    flex: none;
+  }
+}
+
+/* ---------- Tier list for every view: employer tiers or by size, "Not yet ranked", capped rows ---------- */
+.tier-modes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin-top: 10px;
+}
+
+.tier-modes .board-tabs {
+  margin-top: 0;
+}
+
+.tier-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin: 6px 0 2px;
+}
+
+.tier-filters .link {
+  font-size: var(--fs-md);
+}
+
+/* Firms no pooled list places yet: a quieter label, a dense grid. */
+.tier-row.t-un .tier-label {
+  background: var(--ov-0a);
+  color: var(--text-2);
+  border-right: 1px solid var(--border);
+}
+
+.tier-row.t-un .tier-label span {
+  font-size: var(--fs-md);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.tile.small {
+  width: 72px;
+  gap: 3px;
+  padding: 6px 3px 5px;
+}
+
+.tile.small::after {
+  left: 26px;
+  right: 26px;
+  top: 41px;
+}
+
+.tile.small .tile-name {
+  font-size: var(--fs-xs);
+}
+
+.tier-more {
+  display: flex;
+  align-items: center;
+  padding: 0 var(--sp-2);
+}
+
+.tier-more .btn {
+  height: 32px;
+  white-space: nowrap;
+}
+
+.tiers-empty .btn {
+  margin-top: var(--sp-3);
+}
+
+@media (max-width: 760px) {
+  .tier-row.t-un .tier-label span {
+    font-size: 10.5px;
+  }
+
+  .tile.small {
+    width: 60px;
+  }
+
+  .tile.small .logo {
+    width: 30px !important;
+    height: 30px !important;
+  }
+
+  .tile.small::after {
+    left: 21px;
+    right: 21px;
+    top: 39px;
+  }
+}
+
+/* ---------- List & tier list: compact category chips (a dataset row; categories unfold under it) ---------- */
+.cat-chips.compact {
+  gap: var(--sp-2);
+}
+
+.cat-sectors {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.cat-chips.compact .cat-group {
+  flex-wrap: wrap;
+  align-items: center;
+  overflow: visible;
+  padding-left: 10px;
+  border-left: 2px solid var(--border);
+  -webkit-mask: none;
+  mask: none;
+}
+
+.cat-group-label {
+  min-width: 52px;
+  margin-right: 2px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.cat-chip.cat-more {
+  gap: var(--sp-1);
+  color: var(--text-2);
+  background: transparent;
+  border-style: dashed;
+}
+
+.cat-chip.cat-more:hover {
+  color: var(--text);
+}
+
+.cat-chip.cat-more svg {
+  width: 12px;
+  height: 12px;
+  transition: transform 0.15s;
+}
+
+.cat-chip.cat-more svg.up {
+  transform: rotate(180deg);
+}
+
+/* Some of a dataset's categories picked: the button reads as partly on. */
+.cat-chip.sector.part {
+  border-color: var(--ov-59);
+  color: var(--text);
+  background: var(--ov-12);
+}
+
+/* A category with nothing under the other filters fades back, so the ones that apply stand out. */
+.cat-chip.zero {
+  opacity: 0.45;
+}
+
+.cat-chip.zero:hover,
+.cat-chip.zero:focus-visible {
+  opacity: 1;
+}
+
+@media (max-width: 760px) {
+  .dir-row .cat-chips.compact,
+  .tiers .cat-chips.compact {
+    overflow: visible;
+    margin-right: 0;
+  }
+
+  .cat-group-label {
+    flex: 1 1 100%;
+  }
+}
+
+/* ---------- Compare: the tray never covers the last rows; the dialog fits a phone ---------- */
+body:has(.cmp-tray) .dir-scroll,
+body:has(.cmp-tray) .tiers-scroll {
+  padding-bottom: 96px;
+}
+
+.cmp-tray .btn {
+  white-space: nowrap;
+}
+
+/* The grid track grew to the table's width on narrow screens, pushing the close button off-screen. */
+.cmp-wrap {
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+}
+
+.cmp-table tbody tr:hover td,
+.cmp-table tbody tr:hover th {
+  background: var(--surface-3);
+}
+
+@media (max-width: 760px) {
+  .cmp {
+    padding: 14px 12px 0;
+  }
+
+  .cmp-head {
+    padding-right: 40px;
+  }
+
+  .cmp-head .close {
+    top: 8px;
+    right: 8px;
+    width: 36px;
+    height: 36px;
+  }
+
+  .cmp-table th,
+  .cmp-table td {
+    min-width: 132px;
+    padding: 8px 10px;
+  }
+
+  .cmp-table tbody th {
+    min-width: 92px;
+    max-width: 92px;
+    white-space: normal;
+  }
+
+  .cmp-tray {
+    gap: var(--sp-2);
+    max-width: calc(100vw - 16px);
+  }
+}
+
+/* ---------- List: the empty state ---------- */
+.dir-scroll > .empty-note {
+  max-width: 560px;
+  margin: 40px auto 8px;
+  padding: 28px 24px;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  text-align: center;
+  font-size: var(--fs-base);
+  color: var(--text-2);
+}
+
+.dir-scroll > .empty-note p {
+  margin-bottom: var(--sp-1);
+}
+
+.dir-scroll > .empty-note .btn {
+  height: 34px;
+  padding: 0 var(--sp-4);
+}
+
+/* ---------- List: the Table / Calendar switch sits with the other view controls; a table that fits ---------- */
+.dir-meta .view-switch {
+  padding: 2px;
+}
+
+.dir-meta .view-switch button {
+  height: 24px;
+  padding: 0 10px;
+}
+
+/* Long headquarters names truncate (the full name is in the card) so the table fits 1,240px without clipping the
+   save and compare buttons at the right edge. */
+.dir-table td.c-hq {
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.dir-table td {
+  padding-left: var(--sp-2);
+  padding-right: var(--sp-2);
+}
+
+.dir-table th button {
+  padding-left: var(--sp-2);
+  padding-right: var(--sp-2);
+}
+
+/* Phones: tall tier rows keep their letter in view, at the top of the row and pinned while it scrolls past. */
+@media (max-width: 760px) {
+  .tier-label {
+    justify-content: flex-start;
+    padding-top: 14px;
+  }
+
+  .tier-label > span {
+    position: sticky;
+    top: 10px;
+  }
+}
+
+/* One dataset's category chips: where they scroll sideways (phones), the hidden side fades out firmly and a
+   chevron button scrolls on. On desktop the chips wrap, so neither shows. */
+.cat-scroll {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+}
+
+.cat-scroll.more-r .cat-chips {
+  -webkit-mask: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 76px), transparent calc(100% - 26px));
+  mask: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 76px), transparent calc(100% - 26px));
+}
+
+.cat-scroll.more-l .cat-chips {
+  -webkit-mask: linear-gradient(90deg, transparent 0, transparent 10px, #000 48px, #000 calc(100% - 76px), transparent calc(100% - 26px));
+  mask: linear-gradient(90deg, transparent 0, transparent 10px, #000 48px, #000 calc(100% - 76px), transparent calc(100% - 26px));
+}
+
+.cat-scroll.more-l:not(.more-r) .cat-chips {
+  -webkit-mask: linear-gradient(90deg, transparent 0, transparent 10px, #000 48px);
+  mask: linear-gradient(90deg, transparent 0, transparent 10px, #000 48px);
+}
+
+.cat-scroll-btn {
+  position: absolute;
+  top: 50%;
+  right: -6px;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--panel-solid);
+  color: var(--text);
+  box-shadow: 0 2px 8px var(--shade-88);
+  cursor: pointer;
+}
+
+.cat-scroll-btn:hover,
+.cat-scroll-btn:focus-visible {
+  border-color: var(--accent);
+}
+
+.cat-scroll-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.cat-scroll-btn svg.back {
+  transform: scaleX(-1);
+}
+
+.dir-row .cat-scroll-btn {
+  right: -4px;
+}
+
+@media (min-width: 761px) {
+  .cat-scroll .cat-chips,
+  .cat-scroll.more-l .cat-chips,
+  .cat-scroll.more-r .cat-chips {
+    -webkit-mask: none;
+    mask: none;
+  }
+}
+
+/* An exact "from–to" range for staff or founding year, next to its menu. */
+.range-boxes {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-1);
+  height: 34px;
+  padding: 0 6px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--panel-solid);
+  color: var(--text-2, var(--text));
+  font-size: var(--fs-md);
+}
+
+.range-boxes.set {
+  border-color: var(--accent);
+}
+
+.range-boxes input {
+  width: 64px;
+  height: 26px;
+  padding: 0 6px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+}
+
+/* The company search off the map (Ctrl+K on the List and Tier list): a box near the top, its results below. */
+.page-search {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 12vh 16px 16px;
+  background: var(--shade-80);
+  animation: 0.15s fade-in;
+}
+
+.page-search-box {
+  width: min(560px, 100%);
+  padding: 10px;
+  border-radius: var(--r-lg);
+  border: 1px solid var(--border);
+  background: var(--panel-solid);
+  box-shadow: 0 18px 50px var(--shade-a0);
+}
+
+.page-search-box .search input {
+  height: 44px;
+  font-size: 15px;
+}
+
+/* ---------- ui_charts (wave 63): four view tabs (Map, List, Tier list, Stats) on a phone ---------- */
+@media (max-width: 760px) {
+  .view-tabs button {
+    padding: 0 10px;
+    font-size: 12.5px;
+  }
+
+  /* On the List, Tier list and Stats pages the tabs sit right of the logo and dataset menu, clear of both. */
+  .app:has(.page-bar) .view-tabs {
+    left: auto;
+    right: 8px;
+    transform: none;
+  }
+}
+
+/* ---------- ui_visual (wave 66): the firm card ----------
+   A strong header (logo, name, dataset and category, HQ), one row of buttons, key facts as tiles, then sections
+   (Overview, Offices, Hiring, Similar) divided by a rule and a small heading. Office rows are a two-column grid, so
+   the City button never sits over the place name. */
+.firm-body .firm-head {
+  gap: var(--sp-3);
+  align-items: flex-start;
+}
+
+.firm-body .firm-head .logo {
+  box-shadow: 0 0 0 1px var(--border);
+}
+
+.firm-body .firm-title h2 {
+  font-size: var(--fs-2xl);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  color: var(--text-strong);
+}
+
+.firm-body .firm-title .cat {
+  margin-top: 5px;
+  row-gap: 3px;
+}
+
+.fd-ds {
+  color: var(--text-3);
+  font-weight: 600;
+}
+
+.fd-ds::after {
+  content: ' · ';
+  font-weight: 400;
+  white-space: pre;
+}
+
+.firm-body .firm-title .cat-item {
+  align-items: baseline;
+}
+
+.firm-body .firm-title .cat-item .swatch {
+  align-self: center;
+}
+
+.fd-hq {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 5px;
+  color: var(--text-2);
+  font-size: var(--fs-sm);
+}
+
+.fd-hq svg {
+  flex: none;
+  width: 13px;
+  height: 13px;
+  color: var(--text-3);
+}
+
+/* Buttons: one height, one radius, one weight; the primary one filled with the accent. */
+.firm-body .firm-actions {
+  gap: var(--sp-2);
+  margin-top: var(--sp-3);
+}
+
+.firm-body .firm-actions .btn {
+  height: 32px;
+  padding: 0 var(--sp-3);
+  border-radius: var(--r-md);
+  font-size: var(--fs-md);
+  font-weight: 550;
+  transition: background-color 0.12s, border-color 0.12s;
+}
+
+.firm-body .firm-actions .btn:hover {
+  border-color: var(--border-strong);
+}
+
+.firm-body .firm-actions .btn.primary:hover {
+  background: var(--blue-400);
+  border-color: var(--blue-400);
+  color: var(--on-accent);
+}
+
+.firm-body .firm-links {
+  margin-top: var(--sp-2);
+  font-size: var(--fs-sm);
+}
+
+/* Key facts: tiles with a small label over a tabular figure. */
+.firm-body .stats {
+  grid-template-columns: repeat(auto-fit, minmax(92px, 1fr));
+  gap: 1px;
+  margin: var(--sp-4) 0 var(--sp-2);
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--border);
+}
+
+.firm-body .stats > div {
+  padding: 9px 12px 10px;
+  background: var(--surface-2);
+}
+
+.firm-body .stats dt {
+  margin-bottom: 2px;
+  font-size: 10.5px;
+  font-weight: 600;
+}
+
+.firm-body .stats dd {
+  font-size: var(--fs-lg);
+  font-weight: 650;
+  color: var(--text-strong);
+}
+
+/* Section headings: a rule above, small caps, the count muted. */
+.firm-body h3.fd-h {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: var(--sp-5) 0 var(--sp-2);
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-2);
+}
+
+.firm-body h3.fd-h .muted {
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  font-size: var(--fs-sm);
+}
+
+.firm-body .fd-h + .desc {
+  margin-top: 0;
+}
+
+.firm-body .desc {
+  color: var(--text);
+  line-height: 1.55;
+}
+
+.firm-body .hiring {
+  margin-top: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+/* Long labelled lines wrap inside the card instead of running past its edge. */
+.firm-body dl.kv {
+  grid-template-columns: max-content minmax(0, 1fr);
+}
+
+.firm-body dl.kv dd {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Office rows. */
+.firm-body .offices {
+  display: grid;
+  gap: 1px;
+}
+
+.firm-body .offices li.fx-office {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--sp-2);
+  padding-right: var(--sp-1);
+  border-radius: var(--r-md);
+  transition: background-color 0.12s;
+}
+
+.firm-body .offices li.fx-office:hover,
+.firm-body .offices li.fx-office:focus-within {
+  background: var(--hover);
+}
+
+.firm-body .offices li.fx-office > button:first-child {
+  width: 100%;
+  min-width: 0;
+  gap: 1px;
+  padding: 7px 8px;
+  border-radius: var(--r-md);
+  background: none;
+}
+
+.firm-body .offices .office-city {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0;
+  row-gap: 2px;
+  line-height: 1.35;
+}
+
+.firm-body .offices .oc-name {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.firm-body .offices .office-city .badge,
+.firm-body .offices .office-city .office-roles {
+  margin-left: 6px;
+  align-self: center;
+}
+
+.firm-body .offices .office-addr {
+  display: block;
+  margin-top: 1px;
+  color: var(--text-3);
+  font-size: var(--fs-sm);
+  line-height: 1.35;
+}
+
+.firm-body .offices li.fx-office > button.fx-office-city {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  height: 24px;
+  padding: 0 6px 0 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-pill);
+  background: var(--surface-2);
+  color: var(--text-2);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+}
+
+.firm-body .offices li.fx-office > button.fx-office-city svg {
+  width: 11px;
+  height: 11px;
+}
+
+.firm-body .offices li.fx-office > button.fx-office-city:hover,
+.firm-body .offices li.fx-office > button.fx-office-city:focus-visible {
+  border-color: var(--accent-line);
+  color: var(--accent);
+  background: var(--accent-bg);
+}
+
+.firm-body .office-region {
+  display: block;
+  margin: 10px 8px 2px;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+/* Similar firms: rows with the logo, like the list. */
+.firm-body .similar button {
+  border-radius: var(--r-md);
+  transition: background-color 0.12s;
+}
+
+.firm-body .similar button:hover,
+.firm-body .similar button:focus-visible {
+  background: var(--hover);
+}
+
+/* The card's sticky header sits on the panel's own surface in both themes. */
+.panel.firm .firm-top,
+.firm-body .firm-top {
+  background: linear-gradient(var(--surface-1) calc(100% - 6px), var(--surface-1-0));
+}
+
+/* ---------- ui_visual (wave 66): light-theme legibility and shared polish ---------- */
+/* Small legend swatches get a thin ink edge in the light theme (the pale colours' deeper variants are at the end). */
+:root[data-theme='light'] .cg-legend i,
+:root[data-theme='light'] .cg-legend .swatch,
+:root[data-theme='light'] .cat-chip .swatch,
+:root[data-theme='light'] .key-legend .swatch {
+  box-shadow: inset 0 0 0 1px #0f172a59;
+}
+
+:root[data-theme='light'] .cg-bar-row:hover .cg-mark,
+:root[data-theme='light'] .cg-bar-row:focus-visible .cg-mark {
+  filter: brightness(0.9);
+}
+
+/* Light theme: panels are solid paper with a soft shadow instead of a dark glass blur. */
+:root[data-theme='light'] .panel {
+  box-shadow: 0 1px 2px #0f172a14, 0 10px 32px #0f172a1f;
+}
+
+:root[data-theme='light'] body {
+  background: var(--bg);
+}
+
+/* Tier list: each tier's label is a tinted column with a strong edge in the tier's ramp colour, not a solid slab
+   (the bright top-tier slab outshone the logos). The letter carries the tier, so colour is not the only cue. */
+.tier-row.t-1 { --tier-c: var(--tier-1); }
+.tier-row.t-2 { --tier-c: var(--tier-2); }
+.tier-row.t-3 { --tier-c: var(--tier-3); }
+.tier-row.t-4 { --tier-c: var(--tier-4); }
+.tier-row.t-5 { --tier-c: var(--tier-5); }
+
+.tier-row:not(.t-un) .tier-label {
+  background: color-mix(in srgb, var(--tier-c, var(--tier-3)) 13%, var(--surface-1));
+  color: var(--text-2);
+  border-right: 1px solid var(--border);
+  box-shadow: inset 4px 0 0 var(--tier-c, var(--tier-3));
+}
+
+.tier-row:not(.t-un) .tier-label span {
+  color: var(--text-strong);
+}
+
+/* Tier tiles: the save star is a small round button with a hairline, so on touch screens (where it always shows)
+   it reads as a control on the tile's corner rather than a square cut out of the logo. */
+.tier-tiles .fx-tile-star {
+  top: 1px;
+  right: 6px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  font-size: var(--fs-sm);
+}
+
+/* Light theme: white logo tiles get a hairline so they don't melt into the white card. */
+:root[data-theme='light'] .logo:not(.logo-mono) {
+  outline: 1px solid #0f172a1a;
+  outline-offset: -1px;
+}
+
+/* One focus ring everywhere (selects and textareas too). */
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Buttons and rows ease their hover colour rather than snapping. */
+.btn,
+.icon-btn,
+.cat-chip,
+.dir-table tbody td,
+.view-tabs button {
+  transition: background-color 0.12s var(--ease), border-color 0.12s var(--ease), color 0.12s var(--ease);
+}
+
+.btn:active,
+.icon-btn:active {
+  background: var(--pressed);
+}
+
+.btn:disabled,
+.icon-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* The selected list row gets an accent edge as well as a tint (colour is not the only cue). */
+.dir-table tbody tr.on td:first-child {
+  box-shadow: inset 3px 0 0 var(--accent);
+}
+
+.theme-toggle svg {
+  width: 17px;
+  height: 17px;
+}
+
+.page-bar .page-theme {
+  margin-left: 2px;
+}
+
+/* Light theme: components pass dataset and category colours through themedColor() (theme/useTheme.ts), which swaps
+   the six under 3:1 on white for deeper variants and re-renders on a theme change; the map and its key keep the
+   originals. Every swatch also gets a faint edge in light mode, so a pale one set by code that does not theme its
+   colours still has a visible boundary. */
+:root[data-theme='light'] .swatch {
+  box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.22);
+}
+
+/* ---------- ui_polish (wave 67): one button family and one input look ----------
+   Buttons: .btn (the default, raised), .btn.primary / .btn-primary (accent fill), .btn.ghost / .btn-ghost (no fill
+   until hover) and .btn-icon (a square icon button; .icon-btn is the same look at 28px). Inputs: .input, and the
+   existing text inputs and selects share the token border, surface, radius and focus colour. Sizes are unchanged, so
+   the filter bar keeps its layout. */
+.btn,
+.icon-btn,
+.btn-icon {
+  cursor: pointer;
+  transition: background-color 0.12s var(--ease), border-color 0.12s var(--ease), color 0.12s var(--ease);
+}
+.btn:focus-visible,
+.icon-btn:focus-visible,
+.btn-icon:focus-visible {
+  outline: 2px solid var(--focus, var(--accent));
+  outline-offset: 2px;
+}
+.btn:disabled,
+.btn[aria-disabled='true'] {
+  opacity: 0.5;
+  cursor: default;
+}
+.btn:disabled:hover {
+  background: var(--raised);
+}
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+.btn-primary:hover {
+  background: var(--blue-300);
+}
+.btn.ghost,
+.btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--text-2);
+}
+.btn.ghost:hover,
+.btn-ghost:hover {
+  background: var(--hover);
+  color: var(--text);
+}
+.btn-icon {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--r-md);
+  background: transparent;
+  color: var(--text-2);
+}
+.btn-icon:hover {
+  background: var(--hover);
+  color: var(--text);
+}
+.btn-icon svg {
+  width: 16px;
+  height: 16px;
+}
+.input {
+  height: 30px;
+  padding: 0 var(--sp-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--raised);
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-md);
+}
+.input::placeholder,
+.range-boxes input::placeholder {
+  color: var(--text-3);
+}
+.input:focus,
+.range-boxes input:focus,
+.sort select:focus,
+.dir-sort select:focus {
+  border-color: var(--accent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .icon-btn,
+  .btn-icon {
+    transition: none;
+  }
+}
+/* Headings and panels focused by code (tabindex="-1", e.g. a city panel's title on open) take focus for screen
+   readers without drawing the keyboard ring; real controls keep theirs. */
+[tabindex='-1']:focus:not(:focus-visible),
+h2[tabindex='-1']:focus-visible {
+  outline: none;
+}
+/* Compare on a phone: the copy-link button starts its own row at the left edge (under the note) rather than floating
+   alone at the right. */
+@media (max-width: 760px) {
+  .cmp-copy {
+    margin-left: 0;
+  }
+}

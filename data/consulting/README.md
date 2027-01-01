@@ -1,0 +1,40 @@
+# Consulting and professional services dataset
+
+**36 companies · 256 offices** (4 research rounds, 2026-12-31 to 2027-01-01)
+
+Management and strategy consultancies, the Big Four and other audit and advisory networks, technology consulting and
+IT services firms, economic and litigation consultancies, engineering and design consultancies, and HR, actuarial and
+benefits consultancies. `SCHEMA.md` has the inclusion rule. In short, a company must be in one of six categories
+(`strategy`, `audit_advisory`, `tech_consulting`, `economic_litigation`, `engineering_design`, `hr_actuarial`) and be
+notable, meaning any of these:
+- listed, with a market capitalisation of $5bn or more at some date in 2025 or 2026
+- 2,000+ staff, as a dated figure
+- private, with revenue of $1bn or more in its latest fiscal year (network-wide for audit networks)
+- for strategy and economic or litigation consultancies, 500+ staff, or a place on the latest Vault Consulting 50 or
+  Vault's ranking of its practice area
+
+A firm already in another dataset stays there: IBM is in the tech dataset, Leidos and Palantir in the aerospace one,
+and IQVIA and the other CROs in the biotech one. Software companies, market-research and ratings firms, insurance
+brokers, staffing agencies, contact-centre outsourcers, law firms, advertising groups, construction contractors and
+testing and certification firms are out. Client sites, government and secure facilities and data centres are never
+mapped.
+
+The app leaves this dataset out (no entry in the dataset switcher, no group in "All companies") while
+`consulting_count.json` says it has no firms; `python scripts/merge_firms.py --vertical consulting` keeps that file up
+to date.
+
+## Round 1 (2026-12-31, wave 65)
+
+One short agent run. Accenture, Capgemini, Wipro, HCLTech, Cognizant, Jacobs and AECOM. McKinsey's robots.txt bars us, and BCG, PwC, Infosys, TCS and EPAM refused us (HTTP 403), so they are not in yet.
+
+## Round 2 (2027-01-01, wave 66)
+
+Two agents. Advisory: BDO, RSM, Bain & Company, Roland Berger, Simon-Kucher, Analysis Group, Ankura, WSP Global, Tetra Tech, AtkinsRéalis, Sweco and Booz Allen Hamilton. Technology consulting and IT services: NTT DATA, CGI, Genpact, Tech Mahindra, LTM, Coforge, Mphasis, Hexaware Technologies, Reply, Nomura Research Institute, TISI, BIPROGY, NS Solutions and ITOCHU Techno-Solutions. Held: Grant Thornton, Brattle and Gensler (only a lapsed GLEIF record names the HQ), KPMG (the GLEIF record is a related entity's), Kroll (undated headcount), Guidehouse ("approximately" headcount), Deloitte and EY (no page names an HQ) and FTI Consulting. Stantec, Alvarez & Marsal, L.E.K., WTW and Milliman refused us, and Egon Zehnder's robots.txt bars us.
+
+## Round 3 (2027-01-01, wave 67)
+
+One agent. Huron (its careers page gives a dated floor of 3,300 employees, which clears the strategy bar), SCSK and Fuji Soft, plus 15 offices for Ankura and 9 regional offices for AECOM. Ankura's own locations page calls Washington, DC its main office, while our HQ (New York) comes from GLEIF; this is left for a person to decide. Held: L&T Technology Services (floor headcount), NERA, Kearney and Oliver Wyman (no HQ source for the firm itself), PA Consulting (approximate headcount).
+
+## Round 4 (2027-01-01, wave 68)
+
+Offices only: WSP Global +15 (its largest cities, from an office list of 538).

@@ -1,0 +1,30 @@
+name	reason
+Gartner	scope: SCHEMA_consulting excludes market-research, data and ratings firms and names Gartner
+Stantec	stantec.com answered HTTP 403 (refused, wave 66): no own-site data
+WTW	wtwco.com answered HTTP 429 (refused, wave 66): no own-site data; also its largest segment (HWC vs risk broking) unchecked
+Alvarez & Marsal	alvarezandmarsal.com answered HTTP 403 (refused, wave 66): no own-site data
+Milliman	milliman.com served a bot-check/block page (wave 66): no own-site data
+Egon Zehnder	egonzehnder.com robots.txt denies us (wave 66): no own-site data
+L.E.K. Consulting	lek.com answered HTTP 403 (refused, wave 66): no own-site data
+Deloitte	held: bar 3 met (aggregate global revenue US$74.5bn for FY ending 31 May 2026, deloitte.com/global/en/about/press-room/global-revenue-announcement.html) but no own page or active GLEIF record naming a headquarters address for Deloitte Touche Tohmatsu Limited
+EY	held: bar 3 met (US$57b for FY ending June 2026; 415,182 people, ey.com newsroom 8 Oct 2026) but no own page or GLEIF record naming a headquarters for Ernst & Young Global Limited
+FTI Consulting	held for a human: bar 1 met ($5.55bn on Dec 31 2026, companiesmarketcap) but the only HQ source is an active GLEIF record (FTI CONSULTING, INC., 16701 Melford Blvd Suite 200, Bowie MD) that may be stale; no own page names an HQ
+Compass Lexecon	held: bar 4 met ("more than 700 employees", founded 1977, parent FTI Consulting) but no own page or GLEIF record names its headquarters
+Cornerstone Research	held: own office list with street addresses (cornerstone.com/about/offices/) but no HQ statement and no headcount or Vault source read
+Oliver Wyman	held: no HQ statement or headcount on pages read (press boilerplate gives only Marsh figures)
+Kearney	held: only a privacy-policy contact address (A.T. Kearney, Inc., 227 West Monroe Street, Chicago); no HQ statement or notability figure read
+NERA	held: bar 4 met ("more than 500 professionals", nera.com/about.html) but no HQ statement or GLEIF record found
+Forvis Mazars	held: "40000 professionals worldwide" undated; no network revenue or HQ statement read
+Arcadis	held: GLEIF HQ Parnassusweg 793 Amsterdam (ACTIVE/ISSUED); market cap below $5bn at end-2025/2026 per prior notes; "34,000+ Arcadians" is a floor; no dated exact headcount read
+Korn Ferry	held: GLEIF HQ 1900 Avenue of the Stars Suite 2600 Los Angeles (ACTIVE/ISSUED); founded 1969 by Lester B. Korn and Richard M. Ferry (kornferry.com/about-us/our-story); market cap below bar; headcount only a floor ("Our 11,000+ colleagues", global-offices page), which does not count for hr_actuarial
+Worley	market cap $3.50bn as of Jan 2027 (companiesmarketcap) below bar 1; not pursued
+CRA International	market cap $1.47bn (companiesmarketcap list); crai.com/about-us gave no headcount
+Mercer	no HQ statement or qualifying figure on mercer.com/about pages read
+Arup	only a LAPSED GLEIF record (8 Fitzroy Street, London); arup.com about page gave no figures
+Mott MacDonald	only LAPSED or subsidiary GLEIF records; no figures on mottmac.com/en/about-us/
+Berkeley Research Group	thinkbrg.com about and news pages gave no HQ or headcount
+Spencer Stuart	no HQ or headcount on spencerstuart.com/who-we-are; GLEIF records lapsed or subsidiaries
+AlixPartners	held: HQ stated ("New York (Head Office)", alixpartners.com/get-in-touch/offices/; "Founded in 1981, AlixPartners is headquartered in New York", newsroom boilerplate 2026) but no headcount or Vault source read for bar 4
+Huron	held: HQ stated ("Chicago, Illinois Global Headquarters 550 W. Van Buren Street Suite 1700", huronconsultinggroup.com/en/locations) but market cap $2.82bn (companiesmarketcap list) and no headcount found for bar 4
+Heidrick & Struggles	heidrick.com offices and about pages gave no HQ statement or dated headcount in the time available
+Russell Reynolds Associates	russellreynolds.com who-we-are and locations pages gave no HQ statement or headcount

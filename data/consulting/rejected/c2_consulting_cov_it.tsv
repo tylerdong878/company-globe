@@ -1,0 +1,15 @@
+name	reason
+Globant	globant.com answered HTTP 403 (refused): no own-site data
+Persistent Systems	persistent.com redirected /about-us/ to a Radware bot-manager check (validate.perfdrive.com): treated as a refusal
+Indra	already in known_aero.tsv (Indra, defense_prime): stays there
+Concentrix	schema excludes contact-centre outsourcers whose largest line is customer service
+TaskUs	schema excludes contact-centre outsourcers whose largest line is customer service
+Kyndryl	held: investors.kyndryl.com answered HTTP 403 (kyndryl.com now refused) after www.kyndryl.com pages were read; full record kept in held_kyndryl.jsonl for a human
+DXC Technology	not notable by our bars: market cap $2.49bn end-2025 and $2.23bn end-2026 (companiesmarketcap); own site gives only a floor ("115,000+ employees")
+Endava	not notable by our bars: market cap $0.35bn end-2025 (companiesmarketcap); no dated exact headcount found on its site (HQ 125 Old Broad Street, London is stated)
+Unisys	not notable by our bars: market cap $0.20bn end-2025 (companiesmarketcap); no dated exact headcount found on its own site
+Softtek	not notable by our bars: Global HQ in Monterrey is stated (softtek.com/contact) but no dated headcount or revenue figure found; private
+Sopra Steria	held: market cap $3.52bn end-2025 and $4.19bn end-2026 (below bar); site says "51,000 employees ... revenue of €5.6 billion in 2025", a round figure not dated exactly; a human may accept it
+Alten	alten.com answered HTTP 403 (refused): no own-site data
+Virtusa	virtusa.com answered HTTP 403 (refused): no own-site data
+Samsung SDS	held: HQ stated (Jamsil West Campus, 125 Olympic-ro 35-gil, Songpa-gu, Seoul; samsungsds.com worldwide directory) and market cap $9.22bn end-2025, but its largest segment (IT services vs logistics) was not read from a segment table; employees 26,157 on its overview page is undated

@@ -1,0 +1,4302 @@
+{
+ "firms": [
+  {
+   "name": "Accenture",
+   "aliases": [
+    "Accenture plc"
+   ],
+   "native_name": null,
+   "website": "https://www.accenture.com",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "outsourcing",
+    "strategy",
+    "digital",
+    "cloud",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Dublin",
+   "hq_country": "Ireland",
+   "description": "Accenture is a professional services company offering strategy, technology, data and AI consulting, managed services and operations to large companies and governments.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NYSE (ACN)",
+   "employees": 815000,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Dublin",
+     "region": "Leinster",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "1 Grand Canal Square, Grand Canal Harbour, Dublin 2, D02 P820",
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://newsroom.accenture.com/fact-sheet",
+    "https://www.accenture.com/content/dam/accenture/final/accenture-com/document-2/Accenture-Certificate-UKAS.pdf",
+    "https://companiesmarketcap.com/accenture/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "accenture",
+   "segments": [
+    "c1_consulting_cov_1"
+   ]
+  },
+  {
+   "name": "AECOM",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://aecom.com",
+   "category": "engineering_design",
+   "tags": [
+    "engineering",
+    "infrastructure",
+    "architecture",
+    "project_management",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Dallas",
+   "hq_country": "United States",
+   "description": "AECOM is an infrastructure consulting firm providing planning, engineering, design and program management for transportation, water, energy, buildings and cities.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Publicly listed company",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Dallas",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "13355 Noel Rd #400, Dallas, Texas 75240",
+     "lat": 32.929007,
+     "lng": -96.818122,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Los Angeles",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "300 South Grand, Suite 900, Los Angeles, CA 90071",
+     "lat": 34.052942,
+     "lng": -118.251191,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Markham",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "AECOM Canada ULC, 105 Commerce Valley Drive West, 8th Floor, Markham, Ontario L3T 7N9",
+     "lat": 43.8767,
+     "lng": -79.2633,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Aldgate Tower, 2 Leman Street, London E1 8FA",
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Abu Dhabi",
+     "region": "",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "International Tower, Capital Gate, PO Box 53, Abu Dhabi",
+     "lat": 24.4539,
+     "lng": 54.3773,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Riyadh",
+     "region": "",
+     "country": "Saudi Arabia",
+     "country_code": "SA",
+     "address": "Saudi Arabia RHQ, The Business Gate, BN 7555, 3rd Floor, Airport Road, Qurtubah District, Riyadh 13244",
+     "lat": 24.6383,
+     "lng": 46.715,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Asia headquarters, 19/F, Tower A, 83 King Lam Street, Cheung Sha Wan, Kowloon, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "300 Beach Road, #23-00 The Concourse, Singapore 199555",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brisbane",
+     "region": "Queensland",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 8, 540 Wickham Street, Fortitude Valley, QLD 4006",
+     "lat": -27.4678,
+     "lng": 153.0281,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gurugram",
+     "region": "Haryana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "9th Floor, Infinity Tower C, DLF Cyber City, DLF Phase II, Gurgaon, Haryana 122002",
+     "lat": 28.4595,
+     "lng": 77.0266,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://aecom.com/contact-us/",
+    "https://companiesmarketcap.com/aecom/marketcap/",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=13355%20Noel%20Rd%2C%20Dallas%2C%20TX%2075240&benchmark=Public_AR_Current&format=json",
+    "https://aecom.com/offices/",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=300%20South%20Grand%20Avenue%2C%20Los%20Angeles%2C%20CA%2090071&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "high",
+   "id": "aecom",
+   "segments": [
+    "c1_consulting_cov_1"
+   ]
+  },
+  {
+   "name": "Analysis Group",
+   "aliases": [
+    "Analysis Group, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.analysisgroup.com",
+   "category": "economic_litigation",
+   "tags": [
+    "economics",
+    "litigation",
+    "antitrust",
+    "partnership"
+   ],
+   "founded": 1981,
+   "hq_city": "Boston",
+   "hq_country": "United States",
+   "description": "Analysis Group is an economics consulting firm providing economic, financial, health care analytics and strategy expertise to law firms, companies and government agencies in litigation, regulation and business strategy.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Private company",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Boston",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "111 Huntington Avenue, 14th Floor, Boston, MA 02199",
+     "lat": 42.346165,
+     "lng": -71.080938,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 41.8781,
+     "lng": -87.6298,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dallas",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 32.7767,
+     "lng": -96.797,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Denver",
+     "region": "CO",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 39.7392,
+     "lng": -104.9903,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 34.0522,
+     "lng": -118.2437,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Menlo Park",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.4528,
+     "lng": -122.1833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.7749,
+     "lng": -122.4194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Washington",
+     "region": "DC",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 38.9072,
+     "lng": -77.0369,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brussels",
+     "region": "Brussels",
+     "country": "Belgium",
+     "country_code": "BE",
+     "address": null,
+     "lat": 50.84667,
+     "lng": 4.3525,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Montreal",
+     "region": "QC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 45.5019,
+     "lng": -73.5674,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Ile-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": null,
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": "ON",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 43.6532,
+     "lng": -79.3832,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300NZ46OY4YL0LN14",
+    "https://www.analysisgroup.com/about/",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=111%20Huntington%20Avenue%2C%20Boston%2C%20MA%2002199&benchmark=Public_AR_Current&format=json",
+    "https://www.analysisgroup.com/about/locations/"
+   ],
+   "confidence": "high",
+   "id": "analysis-group",
+   "segments": [
+    "c2_consulting_cov_adv"
+   ]
+  },
+  {
+   "name": "Ankura",
+   "aliases": [
+    "Ankura Consulting Group",
+    "Ankura Consulting Group, LLC"
+   ],
+   "native_name": null,
+   "website": "https://ankura.com",
+   "category": "economic_litigation",
+   "tags": [
+    "restructuring",
+    "forensic",
+    "investigations",
+    "litigation",
+    "risk_advisory"
+   ],
+   "founded": null,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Ankura is a business advisory and expert services firm offering disputes, forensics and investigations, turnaround and restructuring, risk and compliance and strategy services, with projects in more than 115 countries.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Private company",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "28 Liberty Street, New York, NY 10005",
+     "lat": 40.707875,
+     "lng": -74.008562,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Washington",
+     "region": "District of Columbia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Ankura - Main Office, 2000 K Street NW, 12th Floor, Washington, DC 20006",
+     "lat": 38.902468,
+     "lng": -77.044971,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "150 North Riverside Plaza, Suite 2400, Chicago, IL 60606",
+     "lat": 41.8781,
+     "lng": -87.6298,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Boston",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "265 Franklin Street, 10th Floor, Suite 1005, Boston, MA 02110",
+     "lat": 42.35664,
+     "lng": -71.053606,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Los Angeles",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "555 S Flower St., Suite 4220, Los Angeles, CA 90071",
+     "lat": 34.050816,
+     "lng": -118.256869,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "San Francisco",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "425 California Street, Suite 2600, San Francisco, CA 94104",
+     "lat": 37.792949,
+     "lng": -122.401545,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Dallas",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2021 McKinney Avenue, Suite 340, Dallas, TX 75201",
+     "lat": 32.790956,
+     "lng": -96.803557,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Houston",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2 Houston Center, 909 Fannin Street, Suite 2450, Houston, TX 77010",
+     "lat": 29.757024,
+     "lng": -95.363485,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Atlanta",
+     "region": "Georgia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1180 West Peachtree Street NW, Suite 550, Atlanta, GA 30309",
+     "lat": 33.786956,
+     "lng": -84.387875,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "100 King Street West, Suite 5600, Toronto, ON M5X 1C9",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "1 Angel Court, Level 3, London EC2R 7HJ",
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Riyadh",
+     "region": "",
+     "country": "Saudi Arabia",
+     "country_code": "SA",
+     "address": "Synergy, East Building, Level 1, Al Malqa, Riyadh 11683 (Regional Headquarters for MENA)",
+     "lat": 24.6383,
+     "lng": 46.715,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Index Tower, Unit 1701, DIFC, Dubai",
+     "lat": 25.2048,
+     "lng": 55.2708,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Suite 1901, Two Taikoo Place, 979 King's Road, Quarry Bay, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "Level 24, CapitaGreen, 138 Market Street, Singapore 048946",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "New South Wales",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 8, 333 George Street, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300VJ5EU1KWD54I45",
+    "https://ankura.com/",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=28%20Liberty%20Street%2C%20New%20York%2C%20NY%2010005&benchmark=Public_AR_Current&format=json",
+    "https://ankura.com/locations",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2000%20K%20Street%20NW%2C%20Washington%2C%20DC%2020006&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=265%20Franklin%20Street%2C%20Boston%2C%20MA%2002110&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=555%20S%20Flower%20St%2C%20Los%20Angeles%2C%20CA%2090071&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=425%20California%20Street%2C%20San%20Francisco%2C%20CA%2094104&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2021%20McKinney%20Avenue%2C%20Dallas%2C%20TX%2075201&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=909%20Fannin%20Street%2C%20Houston%2C%20TX%2077010&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1180%20West%20Peachtree%20Street%20NW%2C%20Atlanta%2C%20GA%2030309&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "high",
+   "id": "ankura",
+   "segments": [
+    "c2_consulting_cov_adv"
+   ]
+  },
+  {
+   "name": "AtkinsRéalis",
+   "aliases": [
+    "AtkinsRéalis Group Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.atkinsrealis.com",
+   "category": "engineering_design",
+   "tags": [
+    "engineering",
+    "infrastructure",
+    "project_management",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Montreal",
+   "hq_country": "Canada",
+   "description": "AtkinsRéalis is a Canadian engineering services and nuclear company that designs and manages transport, building, water and power infrastructure projects and provides nuclear reactor technology and services.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Publicly listed (ticker ATRL.TO)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Montreal",
+     "region": "Quebec",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "455 Boulevard René-Lévesque West, Montréal H2Z 1Z3",
+     "lat": 45.504314,
+     "lng": -73.565559,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/UL01OYG5OMLM5G6CFM03",
+    "https://companiesmarketcap.com/atkinsrealis/marketcap/",
+    "https://www.geolocator.api.geo.ca/geolocation/en/locate?q=455%20Boulevard%20Ren%C3%A9-L%C3%A9vesque%20Ouest%2C%20Montr%C3%A9al%2C%20QC%20H2Z%201Z3"
+   ],
+   "confidence": "medium",
+   "id": "atkinsrealis",
+   "segments": [
+    "c2_consulting_cov_adv"
+   ]
+  },
+  {
+   "name": "Bain & Company",
+   "aliases": [
+    "Bain",
+    "Bain & Company, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.bain.com",
+   "category": "strategy",
+   "tags": [
+    "strategy",
+    "operations",
+    "due_diligence",
+    "digital",
+    "partnership"
+   ],
+   "founded": 1973,
+   "hq_city": "Boston",
+   "hq_country": "United States",
+   "description": "Bain & Company is a global management consultancy that advises companies, private equity firms and their portfolio companies on strategy, operations, technology and transformation.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Private company",
+   "employees": 19000,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "131 Dartmouth Street, Boston, MA 02116",
+     "lat": 42.346742,
+     "lng": -71.075599,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 41.8781,
+     "lng": -87.6298,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.7749,
+     "lng": -122.4194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 34.0522,
+     "lng": -118.2437,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Washington",
+     "region": "DC",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 38.9072,
+     "lng": -77.0369,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dallas",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 32.7767,
+     "lng": -96.797,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 33.7489,
+     "lng": -84.39,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": "ON",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 43.6532,
+     "lng": -79.3832,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": "CDMX",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": null,
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "São Paulo",
+     "region": "SP",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": null,
+     "lat": -23.55,
+     "lng": -46.6333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Buenos Aires",
+     "region": "Buenos Aires",
+     "country": "Argentina",
+     "country_code": "AR",
+     "address": null,
+     "lat": -34.6039,
+     "lng": -58.3814,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Ile-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": null,
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Munich",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 48.1371,
+     "lng": 11.5754,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 50.1106,
+     "lng": 8.6822,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Berlin",
+     "region": "Berlin",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 52.52,
+     "lng": 13.405,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": "Community of Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": null,
+     "lat": 40.4169,
+     "lng": -3.7033,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": null,
+     "lat": 45.4669,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Amsterdam",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": null,
+     "lat": 52.3731,
+     "lng": 4.8925,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brussels",
+     "region": "Brussels",
+     "country": "Belgium",
+     "country_code": "BE",
+     "address": null,
+     "lat": 50.84667,
+     "lng": 4.3525,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Stockholm",
+     "region": "Stockholm County",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": null,
+     "lat": 59.32944,
+     "lng": 18.06861,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rome",
+     "region": "Lazio",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": null,
+     "lat": 41.89333,
+     "lng": 12.48278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Copenhagen",
+     "region": "Capital Region",
+     "country": "Denmark",
+     "country_code": "DK",
+     "address": null,
+     "lat": 55.6761,
+     "lng": 12.5683,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Istanbul",
+     "region": "Istanbul",
+     "country": "Turkey",
+     "country_code": "TR",
+     "address": null,
+     "lat": 41.0064,
+     "lng": 28.9759,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Johannesburg",
+     "region": "Gauteng",
+     "country": "South Africa",
+     "country_code": "ZA",
+     "address": null,
+     "lat": -26.205,
+     "lng": 28.0497,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.bain.com/about/media-center/press-releases/2026/refiners-could-raise-profit-margins-by-$2---$3-per-barrel-through-four-resilience-strategies/",
+    "https://api.gleif.org/api/v1/lei-records/5493001J35BUFVBYEB57",
+    "https://www.bain.com/about/",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=131%20Dartmouth%20Street%2C%20Boston%2C%20MA%2002116&benchmark=Public_AR_Current&format=json",
+    "https://en.wikipedia.org/wiki/Stockholm"
+   ],
+   "confidence": "high",
+   "id": "bain-company",
+   "segments": [
+    "c2_consulting_cov_adv"
+   ]
+  },
+  {
+   "name": "BDO",
+   "aliases": [
+    "BDO International",
+    "BDO International Limited",
+    "BDO Global"
+   ],
+   "native_name": null,
+   "website": "https://www.bdo.global",
+   "category": "audit_advisory",
+   "tags": [
+    "audit",
+    "tax",
+    "outsourcing",
+    "risk_advisory",
+    "partnership"
+   ],
+   "founded": null,
+   "hq_city": "Zaventem",
+   "hq_country": "Belgium",
+   "description": "BDO is an international network of independent public accounting, tax and advisory firms working under the BDO name in 172 countries and territories, coordinated from the BDO Global Office in Zaventem, Belgium.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Network of independent member firms",
+   "employees": 100958,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Zaventem",
+     "region": "Flemish Brabant",
+     "country": "Belgium",
+     "country_code": "BE",
+     "address": null,
+     "lat": 50.867,
+     "lng": 4.467,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.bdo.global/en-gb/about/governance",
+    "https://www.bdo.global/en-gb/about",
+    "https://en.wikipedia.org/wiki/Zaventem"
+   ],
+   "confidence": "high",
+   "id": "bdo",
+   "segments": [
+    "c2_consulting_cov_adv"
+   ]
+  },
+  {
+   "name": "BIPROGY",
+   "aliases": [
+    "BIPROGY Inc.",
+    "Nihon Unisys"
+   ],
+   "native_name": null,
+   "website": "https://www.biprogy.com/e/",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "outsourcing",
+    "cloud",
+    "public"
+   ],
+   "founded": 1958,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "BIPROGY is a Japanese IT services company providing cloud and outsourcing services, software development, system integration and computer and network systems for companies and public bodies.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Publicly listed company",
+   "employees": 8801,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-1-1 Toyosu, Koto-ku, Tokyo 135-8560",
+     "lat": 35.6614,
+     "lng": 139.791733,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Osaka",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kansai regional headquarters, Osaka City",
+     "lat": 34.6939,
+     "lng": 135.5022,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Chubu regional headquarters, Nagoya City",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Fukuoka",
+     "region": "Fukuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kyushu regional headquarters, Fukuoka City",
+     "lat": 33.59,
+     "lng": 130.4017,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sapporo",
+     "region": "Hokkaido",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hokkaido regional office, Sapporo City",
+     "lat": 43.0619,
+     "lng": 141.3544,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sendai",
+     "region": "Miyagi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tohoku regional office, Sendai City",
+     "lat": 38.2682,
+     "lng": 140.8694,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Niigata",
+     "region": "Niigata",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Niigata regional office, Niigata City",
+     "lat": 37.91611,
+     "lng": 139.03639,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kanazawa",
+     "region": "Ishikawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hokuriku regional office, Kanazawa City",
+     "lat": 36.561056,
+     "lng": 136.656417,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shizuoka",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shizuoka regional office, Shizuoka City",
+     "lat": 34.97556,
+     "lng": 138.38278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hiroshima",
+     "region": "Hiroshima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Chugoku regional office, Hiroshima City",
+     "lat": 34.3914,
+     "lng": 132.4519,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.biprogy.com/e/about/profile.html",
+    "https://companiesmarketcap.com/biprogy/marketcap/",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B1%9F%E6%9D%B1%E5%8C%BA%E8%B1%8A%E6%B4%B2%E4%B8%80%E4%B8%81%E7%9B%AE1-1"
+   ],
+   "confidence": "high",
+   "id": "biprogy",
+   "segments": [
+    "c2_consulting_cov_it"
+   ]
+  },
+  {
+   "name": "Booz Allen Hamilton",
+   "aliases": [
+    "Booz Allen",
+    "Booz Allen Hamilton Holding Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.boozallen.com",
+   "category": "tech_consulting",
+   "tags": [
+    "government",
+    "it_services",
+    "cybersecurity",
+    "engineering",
+    "public",
+    "consulting"
+   ],
+   "founded": null,
+   "hq_city": "McLean",
+   "hq_country": "United States",
+   "description": "Booz Allen Hamilton is a US consulting firm providing consulting, analytics, engineering and digital modernization services to defense, intelligence and civil government agencies.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Publicly listed (ticker BAH)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "McLean",
+     "region": "Virginia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "8283 Greensboro Drive, McLean, Virginia 22102",
+     "lat": 38.923273,
+     "lng": -77.231063,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/529900JPV47PIUWMA015",
+    "https://www.boozallen.com/about.html",
+    "https://companiesmarketcap.com/booz-allen-hamilton/marketcap/",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8283%20Greensboro%20Drive%2C%20McLean%2C%20VA%2022102&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8283%20Greensboro%20Dr%2C%20McLean%2C%20VA%2022102&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "high",
+   "id": "booz-allen-hamilton",
+   "segments": [
+    "c2_consulting_cov_adv",
+    "c2_consulting_cov_it"
+   ]
+  },
+  {
+   "name": "Capgemini",
+   "aliases": [
+    "Capgemini SE",
+    "Capgemini Group"
+   ],
+   "native_name": null,
+   "website": "https://www.capgemini.com",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "digital",
+    "cloud",
+    "engineering",
+    "public"
+   ],
+   "founded": 1967,
+   "hq_city": "Paris",
+   "hq_country": "France",
+   "description": "Capgemini is a French IT services and consulting group that provides strategy, technology, engineering and outsourcing services to companies and governments.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Euronext Paris (CAP)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Capgemini Invent",
+    "Capgemini Engineering"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Paris",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "11 rue de Tilsitt, 75017 Paris",
+     "lat": 48.874789,
+     "lng": 2.293494,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.capgemini.com/contact-us/",
+    "https://www.capgemini.com/about-us/who-we-are/",
+    "https://companiesmarketcap.com/capgemini/marketcap/",
+    "https://data.geopf.fr/geocodage/search?q=11%20rue%20de%20Tilsitt%2075017%20Paris&limit=1"
+   ],
+   "confidence": "high",
+   "id": "capgemini",
+   "segments": [
+    "c1_consulting_cov_1"
+   ]
+  },
+  {
+   "name": "CGI",
+   "aliases": [
+    "CGI Inc.",
+    "CGI Group"
+   ],
+   "native_name": null,
+   "website": "https://www.cgi.com",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "outsourcing",
+    "consulting",
+    "government",
+    "public"
+   ],
+   "founded": 1976,
+   "hq_city": "Montreal",
+   "hq_country": "Canada",
+   "description": "CGI is a Canadian IT and business consulting services firm providing consulting, systems integration and managed IT and business process services to companies and governments.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NYSE (GIB) and TSX (GIB.A)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Montreal",
+     "region": "Quebec",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1350 René-Lévesque Blvd West, 20th floor, Montréal, QC H3G 1T4",
+     "lat": 45.5089,
+     "lng": -73.5542,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Toronto",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "250 Yonge Street, Suite 2000, Toronto, ON M5B 2L7",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ottawa",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "55 Metcalfe Street, Suite 250, Ottawa, ON K1P 6L5",
+     "lat": 45.4247,
+     "lng": -75.695,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Fairfax",
+     "region": "Virginia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "11325 Random Hills Road, 8th Floor, Fairfax, VA 22030",
+     "lat": 38.856017,
+     "lng": -77.337417,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Lafayette",
+     "region": "Louisiana",
+     "country": "United States",
+     "country_code": "US",
+     "address": "102 Versailles Boulevard, Lafayette, LA 70501",
+     "lat": 30.224778,
+     "lng": -92.022952,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "14th Floor, 20 Fenchurch Street, London EC3M 3BY",
+     "lat": 51.511398,
+     "lng": -0.083507,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Puteaux",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "10-12 cours Michelet, 92800 Puteaux (CGI head office in France)",
+     "lat": 48.8877,
+     "lng": 2.247101,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Helsinki",
+     "region": "Uusimaa",
+     "country": "Finland",
+     "country_code": "FI",
+     "address": "Karvaamokuja 2, 00381 Helsinki",
+     "lat": 60.1666,
+     "lng": 24.9435,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Stockholm",
+     "region": "Stockholm",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Franzéngatan 6, 112 51 Stockholm",
+     "lat": 59.3293,
+     "lng": 18.0686,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rotterdam",
+     "region": "South Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "De Lotus (head office in the Netherlands), George Hintzenweg 89, 3068 AX Rotterdam",
+     "lat": 51.92,
+     "lng": 4.48,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bengaluru",
+     "region": "Karnataka",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Divyasree Technopolis, 124-125 Yemlur P.O., Off Old Airport Road, Bangalore 560037",
+     "lat": 12.9789,
+     "lng": 77.5917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hyderabad",
+     "region": "Telangana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Skyview 20, Sy. No. 83/1, Raidurgam, Hyderabad 500018",
+     "lat": 17.3617,
+     "lng": 78.4747,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.cgi.com/en/about-us/locations",
+    "https://www.cgi.com/en/investors",
+    "https://www.cgi.com/en/about-us",
+    "https://companiesmarketcap.com/cgi/marketcap/",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=11325%20Random%20Hills%20Rd%2C%20Fairfax%2C%20VA%2022030&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=102%20Versailles%20Blvd%2C%20Lafayette%2C%20LA%2070501&benchmark=Public_AR_Current&format=json",
+    "https://api.postcodes.io/postcodes/EC3M3BY",
+    "https://data.geopf.fr/geocodage/search?q=10%20cours%20Michelet%2092800%20Puteaux&limit=1"
+   ],
+   "confidence": "high",
+   "id": "cgi",
+   "segments": [
+    "c2_consulting_cov_it"
+   ]
+  },
+  {
+   "name": "Coforge",
+   "aliases": [
+    "Coforge Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.coforge.com",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "digital",
+    "cloud",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Gurugram",
+   "hq_country": "India",
+   "description": "Coforge is an Indian IT services company providing AI-led software engineering, cloud, data and IT services, mainly to banking, insurance, travel and public-sector clients.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NSE (COFORGE)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Gurugram",
+     "region": "Haryana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Plot No. 13, Udyog Vihar Phase IV, Sector 18, Gurugram 122015",
+     "lat": 28.4646,
+     "lng": 77.0299,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Greater Noida",
+     "region": "Uttar Pradesh",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Plot No. TZ 2 & 2A, Sector Tech Zone, Greater Noida 201308",
+     "lat": 28.47,
+     "lng": 77.51,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hyderabad",
+     "region": "Telangana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Gachibowli, Hyderabad, Telangana 500019",
+     "lat": 17.3617,
+     "lng": 78.4747,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": "2nd floor, Module 7, North Block, Phase 2, IG3 Infra Ltd. IT SEZ, Pallavaram-Thoraipakkam, Chennai 600097",
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "PENN 1, One Penn Plaza, 250 W. 34th Street, Floor 15, Suite 1518, New York, NY 10119",
+     "lat": 40.751553,
+     "lng": -73.992108,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": "Mexico City",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Torre New York Life, Av. Paseo de la Reforma 342, Floor 20, Cuauhtémoc, Mexico City",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "The Prime Tower, Plot No. 68, Business Bay, Dubai",
+     "lat": 25.2048,
+     "lng": 55.2708,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/3358004YL9JGBNP4KF72",
+    "https://www.coforge.com/who-we-are/global-presence",
+    "https://www.coforge.com/who-we-are",
+    "https://companiesmarketcap.com/coforge/marketcap/",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=250%20W%2034th%20St%2C%20New%20York%2C%20NY%2010119&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "medium",
+   "id": "coforge",
+   "segments": [
+    "c2_consulting_cov_it"
+   ]
+  },
+  {
+   "name": "Cognizant",
+   "aliases": [
+    "Cognizant Technology Solutions",
+    "Cognizant Technology Solutions Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.cognizant.com",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "outsourcing",
+    "digital",
+    "cloud",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Teaneck",
+   "hq_country": "United States",
+   "description": "Cognizant is an IT services company providing consulting, software engineering, systems integration and business process services to large enterprises.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (CTSH)",
+   "employees": 359900,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Teaneck",
+     "region": "NJ",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.890317,
+     "lng": -74.011478,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Hudson Yards",
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://careers.cognizant.com/us-en/locations/",
+    "https://www.cognizant.com/en_us/about/documents/cognizant-q3-2026-corporate-factsheet.pdf",
+    "https://www.cognizant.com/us/en/about-cognizant",
+    "https://companiesmarketcap.com/wipro/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "cognizant",
+   "segments": [
+    "c1_consulting_cov_1"
+   ]
+  },
+  {
+   "name": "Fuji Soft",
+   "aliases": [
+    "FUJI SOFT INCORPORATED"
+   ],
+   "native_name": "富士ソフト株式会社",
+   "website": "https://www.fsi.co.jp/e/",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration"
+   ],
+   "founded": 1970,
+   "hq_city": "Yokohama",
+   "hq_country": "Japan",
+   "description": "Fuji Soft is a Japanese IT services company headquartered in Yokohama that develops software and systems for businesses, combining IT, operational technology and AI.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Private company; delisted from the Tokyo Stock Exchange Prime Market on May 16, 2025",
+   "employees": 20678,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Yokohama",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-1 Sakuragi-cho, Naka-ku, Yokohama-shi, Kanagawa 231-8008",
+     "lat": 35.4442,
+     "lng": 139.6381,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shiodome Office, 2-15-1 Higashi-Shinbashi, Minato-ku, Tokyo 105-0021",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sapporo",
+     "region": "Hokkaido",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Sapporo Office, SAPPORO ARCH BUILDING, 6-11-1 Minami 2-jo Nishi, Chuo-ku, Sapporo, Hokkaido 060-0062",
+     "lat": 43.0619,
+     "lng": 141.3544,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Utsunomiya",
+     "region": "Tochigi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Utsunomiya Office, Miyamirai Square, 2-15 Miyamirai, Utsunomiya-shi, Tochigi 321-0969",
+     "lat": 36.555,
+     "lng": 139.8825,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Saitama",
+     "region": "Saitama",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Omiya Office, 2-26 Nakacho, Omiya-ku, Saitama-shi, Saitama 330-0845",
+     "lat": 35.86139,
+     "lng": 139.64556,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shin-Nagoya Office, 4-21-10 Meieki, Nakamura-ku, Nagoya-shi, Aichi 450-0002",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kariya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kariya Office, SOUTH SQUARE KARIYA, 1-23 Minami-Sakuramachi, Kariya-shi, Aichi 448-0841",
+     "lat": 34.9893,
+     "lng": 137.0021,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Osaka",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shin-Osaka Ekimae Office, Prime Place Shin-Osaka, 7-6-15 Nishi-Nakajima, Yodogawa-ku, Osaka 532-0011",
+     "lat": 34.6939,
+     "lng": 135.5022,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kobe",
+     "region": "Hyogo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kobe Office, Sannomiya Building South Wing, 7-1-15 Gokodori, Chuo-ku, Kobe-shi, Hyogo 651-0087",
+     "lat": 34.69,
+     "lng": 135.19556,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hiroshima",
+     "region": "Hiroshima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hiroshima Office, Kureshin Hiroshima Building, 2-6 Mikawa-cho, Naka-ku, Hiroshima 730-0029",
+     "lat": 34.3914,
+     "lng": 132.4519,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Fukuoka",
+     "region": "Fukuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shin-Fukuoka Office, 3-3-7 Hakataeki-Higashi, Hakata-ku, Fukuoka 812-0013",
+     "lat": 33.59,
+     "lng": 130.4017,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kitakyushu",
+     "region": "Fukuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kitakyushu Office, Oita Bank / Meiji Yasuda Life Building, 1-1-21 Yone-machi, Kokurakita-ku, Kitakyushu 802-0003",
+     "lat": 33.883,
+     "lng": 130.883,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kumamoto",
+     "region": "Kumamoto",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kumamoto Office, MY Kumamoto Building, 1-7 Hanabata-cho, Chuo-ku, Kumamoto 860-0806",
+     "lat": 32.8031,
+     "lng": 130.7078,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Naha",
+     "region": "Okinawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Okinawa Development Center, JR Kyushu Naha Building, 2-3-15 Kume, Naha-shi, Okinawa 900-0033",
+     "lat": 26.212222,
+     "lng": 127.679167,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hsinchu",
+     "region": "",
+     "country": "Taiwan",
+     "country_code": "TW",
+     "address": "Taipei Office, 5th Floor, No. 178, Sec. 2, Gongdao 5th Road, East District, Hsinchu City 300",
+     "lat": 24.817,
+     "lng": 120.983,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.fsi.co.jp/e/company/about.html",
+    "https://www.fsi.co.jp/e/company/network.html"
+   ],
+   "confidence": "high",
+   "id": "fuji-soft",
+   "segments": [
+    "c3_consulting_cov_3"
+   ]
+  },
+  {
+   "name": "Genpact",
+   "aliases": [
+    "Genpact Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.genpact.com",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "outsourcing",
+    "digital",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Genpact is a professional services firm that runs and transforms business processes for large companies, providing data, AI, technology and operations services from delivery centres worldwide.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Publicly listed company",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "521 5th Ave, 14th Floor, New York, NY 10175",
+     "lat": 40.754441,
+     "lng": -73.9801,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "24th Floor, 110 Bishopsgate, London EC2N 4AY",
+     "lat": 51.516378,
+     "lng": -0.081179,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Gurugram",
+     "region": "Haryana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Kore Tech Park, Southern Peripheral Road, Sector 69, Gurugram 122018",
+     "lat": 28.4646,
+     "lng": 77.0299,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Noida",
+     "region": "Uttar Pradesh",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Stellar 135 Building, Plot No. 5 & 6, Sector 135, Noida 201304",
+     "lat": 28.5355,
+     "lng": 77.391,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hyderabad",
+     "region": "Telangana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "4th and 7th Floor, DSL Abacus IT Park, Industrial Development Area, Hyderabad",
+     "lat": 17.3617,
+     "lng": 78.4747,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kolkata",
+     "region": "West Bengal",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Imagine Tech Park, Plot No. 6, Block DP, Sector V, Kolkata",
+     "lat": 22.5726,
+     "lng": 88.3639,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bengaluru",
+     "region": "Karnataka",
+     "country": "India",
+     "country_code": "IN",
+     "address": "18th Main Road, 1st A Cross, 6th Block, Koramangala, Bengaluru 560095",
+     "lat": 12.9789,
+     "lng": 77.5917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": "One Paramount, Mount Poonamallee High Road, Manapakkam, Porur, Chennai 600116",
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jaipur",
+     "region": "Rajasthan",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Jawaharlal Nehru Marg, Malviya Nagar, Jaipur 302017",
+     "lat": 26.9124,
+     "lng": 75.7873,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cluj-Napoca",
+     "region": "Cluj",
+     "country": "Romania",
+     "country_code": "RO",
+     "address": "United Business Center One, Str. Theodor Mihali nr. 64, 400591 Cluj-Napoca",
+     "lat": 46.767,
+     "lng": 23.583,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bucharest",
+     "region": "Bucharest",
+     "country": "Romania",
+     "country_code": "RO",
+     "address": "Hermes Business Campus, Building A, 5-7 Dimitrie Pompeiu Blvd, Bucharest 020335",
+     "lat": 44.4268,
+     "lng": 26.1025,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Budapest",
+     "region": "Budapest",
+     "country": "Hungary",
+     "country_code": "HU",
+     "address": "Váci Greens Offices, Bldg. A, Váci út 117-119, 1138 Budapest",
+     "lat": 47.4979,
+     "lng": 19.0402,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dalian",
+     "region": "Liaoning",
+     "country": "China",
+     "country_code": "CN",
+     "address": "No. 30 East Road, Software Park, Dalian",
+     "lat": 38.9,
+     "lng": 121.6,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Guatemala City",
+     "region": "Guatemala",
+     "country": "Guatemala",
+     "country_code": "GT",
+     "address": "Av. Petapa 40-35, Zona 12, Colonia Santa Elisa, Guatemala City",
+     "lat": 14.6417,
+     "lng": -90.5133,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.genpact.com/about-us/locations",
+    "https://www.genpact.com/about-us",
+    "https://companiesmarketcap.com/genpact/marketcap/",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=521%205th%20Ave%2C%20New%20York%2C%20NY%2010175&benchmark=Public_AR_Current&format=json",
+    "https://api.postcodes.io/postcodes/EC2N4AY"
+   ],
+   "confidence": "high",
+   "id": "genpact",
+   "segments": [
+    "c2_consulting_cov_it"
+   ]
+  },
+  {
+   "name": "HCLTech",
+   "aliases": [
+    "HCL Technologies",
+    "HCL Technologies Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.hcltech.com",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "outsourcing",
+    "digital",
+    "cloud",
+    "engineering",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Noida",
+   "hq_country": "India",
+   "description": "HCLTech is an Indian IT services company providing digital, engineering, cloud, AI and software services, with global delivery centres in about 60 countries.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NSE (HCLTECH)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Noida",
+     "region": "Uttar Pradesh",
+     "country": "India",
+     "country_code": "IN",
+     "address": null,
+     "lat": 28.5355,
+     "lng": 77.391,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.hcltech.com/about-us",
+    "https://companiesmarketcap.com/hcl-technologies/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "hcltech",
+   "segments": [
+    "c1_consulting_cov_1"
+   ]
+  },
+  {
+   "name": "Hexaware Technologies",
+   "aliases": [
+    "Hexaware",
+    "Hexaware Technologies Limited"
+   ],
+   "native_name": null,
+   "website": "https://hexaware.com",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "cloud",
+    "digital",
+    "outsourcing",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Navi Mumbai",
+   "hq_country": "India",
+   "description": "Hexaware is an Indian IT services company providing software development, cloud, data and AI services and IT operations for large companies, most of them in the Americas.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NSE (HEXT)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Navi Mumbai",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "8th Floor, 13th Level, Q1, Loma Co-Developers1, Plot No. Gen-4/1, TTC Industrial Area, Ghansoli, Navi Mumbai 400710",
+     "lat": 19.08,
+     "lng": 73.01,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/335800ZHALNQ1Q2JCP43",
+    "https://hexaware.com/investor-relations/",
+    "https://hexaware.com/about-us/",
+    "https://companiesmarketcap.com/hexaware-technologies/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "hexaware-technologies",
+   "segments": [
+    "c2_consulting_cov_it"
+   ]
+  },
+  {
+   "name": "Huron",
+   "aliases": [
+    "Huron Consulting Group",
+    "Huron Consulting Group Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.huronconsultinggroup.com",
+   "category": "strategy",
+   "tags": [
+    "strategy",
+    "operations",
+    "digital",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Chicago",
+   "hq_country": "United States",
+   "description": "Huron is a global professional services firm that helps private- and public-sector organisations improve performance, carry out transformation and pursue growth, combining industry expertise with analytics and technology.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Publicly listed company",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Chicago",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "550 W. Van Buren Street, Suite 1700, Chicago, IL 60607",
+     "lat": 41.8768,
+     "lng": -87.641777,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1166 Avenue of the Americas, Suite 300, New York, NY 10036",
+     "lat": 40.757309,
+     "lng": -73.982227,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Washington",
+     "region": "District of Columbia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1800 M Street NW, Suite 550S, Washington, DC 20036",
+     "lat": 38.905598,
+     "lng": -77.04176,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Dallas",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2651 N. Harwood, Suite 200, Dallas, TX 75201",
+     "lat": 32.792569,
+     "lng": -96.806785,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Denver",
+     "region": "Colorado",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1331 17th Street, Suite 345, Denver, CO 80202",
+     "lat": 39.750635,
+     "lng": -104.996727,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Columbus",
+     "region": "Ohio",
+     "country": "United States",
+     "country_code": "US",
+     "address": "375 N. Front Street, Suite 125, Columbus, OH 43215",
+     "lat": 39.969873,
+     "lng": -83.004007,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "55 University Ave, Suite 1701, Toronto, ON M5J 2H7",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Montreal",
+     "region": "Quebec",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1155 Metcalfe Street, Suite 1500, Montreal, QC H3B 2V6",
+     "lat": 45.5089,
+     "lng": -73.5542,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bengaluru",
+     "region": "Karnataka",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Primeco Towers, Block A, Bannerughatta Main Road, Arekere MICO Layout, Bengaluru, Karnataka 560076",
+     "lat": 12.9716,
+     "lng": 77.5946,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Altius C Block, Plot 1, 2nd Floor, Olympia Technology Park, Guindy, Chennai 600032",
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Noida",
+     "region": "Uttar Pradesh",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Candor Tech Space, Tower 5, Sector 62, 14th Floor, Noida 201309",
+     "lat": 28.5355,
+     "lng": 77.391,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Pune",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Amar Tech Park, 5th Floor, Patil Nagar, Balewadi, Pune, Maharashtra 411045",
+     "lat": 18.52028,
+     "lng": 73.85667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "The Central, 8 Eu Tong Seng Road, 15th Floor, Suite 89, Singapore 059818",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Riyadh",
+     "region": "Riyadh Province",
+     "country": "Saudi Arabia",
+     "country_code": "SA",
+     "address": "Nimer Center, No. 7, Olaya Street, Al Olaya District, Riyadh 12214",
+     "lat": 24.6383,
+     "lng": 46.715,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "One Canada Square, Studio 14, Canary Wharf, London E14 5AA",
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "27 Rue de Surène, 4th Floor, Paris 75008",
+     "lat": 48.8567,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.huronconsultinggroup.com/en/locations",
+    "https://www.huronconsultinggroup.com/en/careers",
+    "https://api.gleif.org/api/v1/lei-records/549300NGVB9H6TKTLE36",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=550%20W%20Van%20Buren%20Street%2C%20Chicago%2C%20IL%2060607&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1166%20Avenue%20of%20the%20Americas%2C%20New%20York%2C%20NY%2010036&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1800%20M%20Street%20NW%2C%20Washington%2C%20DC%2020036&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2651%20N%20Harwood%20St%2C%20Dallas%2C%20TX%2075201&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1331%2017th%20Street%2C%20Denver%2C%20CO%2080202&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=375%20N%20Front%20Street%2C%20Columbus%2C%20OH%2043215&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "medium",
+   "id": "huron",
+   "segments": [
+    "c3_consulting_cov_3"
+   ]
+  },
+  {
+   "name": "ITOCHU Techno-Solutions",
+   "aliases": [
+    "CTC",
+    "ITOCHU Techno-Solutions Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.ctc-g.co.jp/en/",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "cloud",
+    "outsourcing",
+    "division"
+   ],
+   "founded": 1972,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "ITOCHU Techno-Solutions (CTC) is a Japanese IT services and systems integration company that sells, builds and operates IT systems and networks for companies, majority-owned by ITOCHU.",
+   "parent": "ITOCHU",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 12862,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kamiyacho Trust Tower, 4-1-1 Toranomon, Minato-ku, Tokyo 105-6950",
+     "lat": 35.665405,
+     "lng": 139.744537,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "CTC Nagoya Office",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Osaka",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "CTC Osaka Office",
+     "lat": 34.6939,
+     "lng": 135.5022,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.ctc-g.co.jp/en/company/about/corporate/profile.html",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E8%99%8E%E3%83%8E%E9%96%80%E5%9B%9B%E4%B8%81%E7%9B%AE1-1"
+   ],
+   "confidence": "medium",
+   "id": "itochu-techno-solutions",
+   "segments": [
+    "c2_consulting_cov_it"
+   ]
+  },
+  {
+   "name": "Jacobs",
+   "aliases": [
+    "Jacobs Solutions",
+    "Jacobs Solutions Inc.",
+    "Jacobs Engineering Group"
+   ],
+   "native_name": null,
+   "website": "https://www.jacobs.com",
+   "category": "engineering_design",
+   "tags": [
+    "engineering",
+    "infrastructure",
+    "project_management",
+    "environmental",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Dallas",
+   "hq_country": "United States",
+   "description": "Jacobs is an engineering and consulting company that plans, designs and manages infrastructure, water, transportation and advanced manufacturing projects for public and private clients.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Publicly listed (ticker J)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Dallas",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1999 Bryan Street, Suite 3500, Dallas, TX 75201",
+     "lat": 32.784656,
+     "lng": -96.796685,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.jacobs.com/contact",
+    "https://www.jacobs.com/about/company-overview",
+    "https://companiesmarketcap.com/jacobs-engineering/marketcap/",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1999%20Bryan%20Street%2C%20Dallas%2C%20TX%2075201&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "high",
+   "id": "jacobs",
+   "segments": [
+    "c1_consulting_cov_1"
+   ]
+  },
+  {
+   "name": "LTM",
+   "aliases": [
+    "LTM Limited",
+    "LTIMindtree",
+    "LTIMindtree Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.ltm.com",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "digital",
+    "cloud",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Mumbai",
+   "hq_country": "India",
+   "description": "LTM, formerly LTIMindtree, is an Indian IT services and consulting company providing technology consulting, digital engineering, cloud, data and AI services to large companies.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NSE (LTM)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Mumbai",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "L&T House, Ballard Estate, Mumbai 400001",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/335800DY1I1WFHVV6T22",
+    "https://www.ltm.com/about-us",
+    "https://companiesmarketcap.com/ltimindtree/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "ltm",
+   "segments": [
+    "c2_consulting_cov_it"
+   ]
+  },
+  {
+   "name": "Mphasis",
+   "aliases": [
+    "Mphasis Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.mphasis.com",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "cloud",
+    "digital",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Bengaluru",
+   "hq_country": "India",
+   "description": "Mphasis is an Indian IT services company providing cloud, AI, application and infrastructure services, mainly to banking, insurance and other large enterprise clients.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NSE (MPHASIS)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Bengaluru",
+     "region": "Karnataka",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Bagmane World Technology Centre, Marathahalli Outer Ring Road, Doddanakundi Village, Mahadevapura, Bangalore 560048",
+     "lat": 12.9789,
+     "lng": 77.5917,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "6 Battery Road, Level 42, Singapore 049909",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Pune",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "EON Free Zone, Cluster C, Kharadi Knowledge Park, Kharadi, Pune",
+     "lat": 18.5211,
+     "lng": 73.8553,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": "DLF SEZ IT Park, Tower 1B, Level 1-5, 1/124 Shivaji Garden, Manapakkam, Mount Poonamallee Road, Chennai",
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Infinity IT Park, Unit No. 102, B wing, Building No. 4, 239 General A K Vaidya Marg, Dindoshi, Malad (East), Mumbai 400097",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hyderabad",
+     "region": "Telangana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Skyview 20, Tower 9, Units 1801 and 1802, Hyderabad",
+     "lat": 17.3617,
+     "lng": 78.4747,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mangaluru",
+     "region": "Karnataka",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Techbay, PL Compound, Morgan's Gate, 22-5-750, Jeppu Ferry Road, Mangalore 575001",
+     "lat": 12.8717,
+     "lng": 74.8425,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Noida",
+     "region": "Uttar Pradesh",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Office 6, 2nd Floor, Stellar 1425, Plot No. 5, Sector 142, Noida",
+     "lat": 28.5355,
+     "lng": 77.391,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Mphasis UK Limited, 1 Ropemaker Street, London EC2Y 9HT",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Mphasis Corporation, 41 Madison Avenue, 35th Floor, New York, NY 10010",
+     "lat": 40.742628,
+     "lng": -73.986616,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/335800NSYTIQLQKUYP62",
+    "https://www.mphasis.com/home/corporate/contactus.html",
+    "https://companiesmarketcap.com/mphasis/marketcap/",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=41%20Madison%20Ave%2C%20New%20York%2C%20NY%2010010&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "medium",
+   "id": "mphasis",
+   "segments": [
+    "c2_consulting_cov_it"
+   ]
+  },
+  {
+   "name": "Nomura Research Institute",
+   "aliases": [
+    "NRI",
+    "Nomura Research Institute, Ltd."
+   ],
+   "native_name": "野村総合研究所",
+   "website": "https://www.nri.com",
+   "category": "tech_consulting",
+   "tags": [
+    "consulting",
+    "it_services",
+    "systems_integration",
+    "outsourcing",
+    "public"
+   ],
+   "founded": 1965,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Nomura Research Institute is a Japanese consulting and IT services company providing management consulting, financial and industrial IT solutions and IT platform services.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Publicly listed company",
+   "employees": 16894,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Otemachi Financial City Grand Cube, 1-9-2 Otemachi, Chiyoda-ku, Tokyo 100-0004",
+     "lat": 35.688286,
+     "lng": 139.765411,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Yokohama",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "NRI Yokohama Center",
+     "lat": 35.4442,
+     "lng": 139.6381,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Osaka",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "NRI Osaka Center",
+     "lat": 34.6939,
+     "lng": 135.5022,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Nomura Research Institute (Beijing), Ltd.",
+     "lat": 39.9057,
+     "lng": 116.3913,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Nomura Research Institute Shanghai Limited",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dalian",
+     "region": "Liaoning",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Nomura Research Institute (Dalian), Ltd.",
+     "lat": 38.9,
+     "lng": 121.6,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chengdu",
+     "region": "Sichuan",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Nomura Research Institute (Beijing), Ltd. Chengdu Branch",
+     "lat": 30.6599,
+     "lng": 104.0633,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Nomura Research Institute Hong Kong Limited",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kolkata",
+     "region": "West Bengal",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Nomura Research Institute Financial Technologies India Pvt. Ltd.",
+     "lat": 22.5726,
+     "lng": 88.3639,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jakarta",
+     "region": "Jakarta",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "Nomura Research Institute Indonesia",
+     "lat": -6.2088,
+     "lng": 106.8456,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": "Seoul",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "Nomura Research Institute Seoul Co., Ltd.",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Manila",
+     "region": "Metro Manila",
+     "country": "Philippines",
+     "country_code": "PH",
+     "address": "Nomura Research Institute Singapore Pte. Ltd. Manila Branch",
+     "lat": 14.5958,
+     "lng": 120.9772,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "Nomura Research Institute Asia Pacific Private Limited",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Taipei",
+     "region": "Taipei",
+     "country": "Taiwan",
+     "country_code": "TW",
+     "address": "Nomura Research Institute Taiwan Co., Ltd.",
+     "lat": 25.033,
+     "lng": 121.5654,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bangkok",
+     "region": "Bangkok",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "Nomura Research Institute Thailand",
+     "lat": 13.7563,
+     "lng": 100.5018,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "New South Wales",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "NRI Australia Limited Sydney Office",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Melbourne",
+     "region": "Victoria",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "NRI Australia Limited Melbourne Office",
+     "lat": -37.8142,
+     "lng": 144.9631,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brisbane",
+     "region": "Queensland",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "NRI Australia Limited Brisbane Office",
+     "lat": -27.4678,
+     "lng": 153.0281,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Perth",
+     "region": "Western Australia",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "NRI Australia Limited Perth Office",
+     "lat": -32.0,
+     "lng": 115.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Canberra",
+     "region": "Australian Capital Territory",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "NRI Australia Limited Canberra Office",
+     "lat": -35.2931,
+     "lng": 149.1269,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Nomura Research Institute Europe Limited",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Nomura Research Institute America, Inc.",
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dallas",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Core BTS Dallas Office",
+     "lat": 32.7767,
+     "lng": -96.797,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Indianapolis",
+     "region": "Indiana",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Core BTS Indianapolis Office (Core BTS headquarters)",
+     "lat": 39.7686,
+     "lng": -86.1581,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.nri.com/en/company/info.html",
+    "https://www.nri.com/en/company/map/index.html",
+    "https://companiesmarketcap.com/nomura-research-institute/marketcap/",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%A4%A7%E6%89%8B%E7%94%BA%E4%B8%80%E4%B8%81%E7%9B%AE9-2"
+   ],
+   "confidence": "high",
+   "id": "nomura-research-institute",
+   "segments": [
+    "c2_consulting_cov_it"
+   ]
+  },
+  {
+   "name": "NS Solutions",
+   "aliases": [
+    "NS Solutions Corporation",
+    "NSSOL"
+   ],
+   "native_name": null,
+   "website": "https://www.nssol.nipponsteel.com/en/",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "consulting",
+    "outsourcing"
+   ],
+   "founded": 1980,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "NS Solutions is a Japanese IT services company providing business and information-system consulting, system design, development, operation and maintenance, and IT outsourcing services.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 10276,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Toranomon Hills Business Tower, 1-17-1 Toranomon, Minato-ku, Tokyo 105-6417",
+     "lat": 35.667774,
+     "lng": 139.749924,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.nssol.nipponsteel.com/en/corporate/overview.html",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E8%99%8E%E3%83%8E%E9%96%80%E4%B8%80%E4%B8%81%E7%9B%AE17-1"
+   ],
+   "confidence": "high",
+   "id": "ns-solutions",
+   "segments": [
+    "c2_consulting_cov_it"
+   ]
+  },
+  {
+   "name": "NTT DATA",
+   "aliases": [
+    "NTT DATA Group",
+    "NTT DATA Group Corporation",
+    "NTT Data"
+   ],
+   "native_name": null,
+   "website": "https://www.nttdata.com",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "outsourcing",
+    "consulting",
+    "digital",
+    "cloud"
+   ],
+   "founded": 1988,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "NTT DATA is a Japanese IT and business services company, part of NTT Group, providing consulting, industry solutions, business process services, IT modernization and managed services in over 70 countries.",
+   "parent": "NTT",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 201140,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Toyosu Center Building, 3-3-3 Toyosu, Koto-ku, Tokyo 135-6033",
+     "lat": 35.656506,
+     "lng": 139.796036,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.nttdata.com/global/en/about-us/profile",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B1%9F%E6%9D%B1%E5%8C%BA%E8%B1%8A%E6%B4%B2%E4%B8%89%E4%B8%81%E7%9B%AE3-3"
+   ],
+   "confidence": "high",
+   "id": "ntt-data",
+   "segments": [
+    "c2_consulting_cov_it"
+   ]
+  },
+  {
+   "name": "Reply",
+   "aliases": [
+    "Reply S.p.A."
+   ],
+   "native_name": null,
+   "website": "https://www.reply.com",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "digital",
+    "cloud",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Turin",
+   "hq_country": "Italy",
+   "description": "Reply is an Italian group of specialised technology consulting companies that help large companies build business models and systems based on AI, cloud, data, digital media and the Internet of Things.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Euronext Milan (REY)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Turin",
+     "region": "Piedmont",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Corso Francia 110, 10143 Torino",
+     "lat": 45.0792,
+     "lng": 7.6761,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via Castellanza 11, 20151 Milan",
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rome",
+     "region": "Lazio",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via Giorgione 59, 00147 Rome",
+     "lat": 41.8933,
+     "lng": 12.4828,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bari",
+     "region": "Apulia",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Piazza Aldo Moro 37, 70121 Bari",
+     "lat": 41.12528,
+     "lng": 16.86667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "36-38 Grosvenor Gardens, London SW1W 0EB (UK headquarters)",
+     "lat": 51.49641,
+     "lng": -0.146346,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Munich",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Luise-Ullrich-Straße 14, 80636 Munich",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hamburg",
+     "region": "Hamburg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Admiralitätstraße 59, 20459 Hamburg",
+     "lat": 53.55,
+     "lng": 10.0,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Uhlandstr. 2, 60314 Frankfurt",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Berlin",
+     "region": "Berlin",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Lützowstraße 106, 10785 Berlin",
+     "lat": 52.52,
+     "lng": 13.405,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Düsseldorf",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Hansaallee 299, 40549 Düsseldorf",
+     "lat": 51.2256,
+     "lng": 6.7767,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "33 Rue de Châteaudun, 75009 Paris",
+     "lat": 48.875995,
+     "lng": 2.336693,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Brussels",
+     "region": "Brussels-Capital",
+     "country": "Belgium",
+     "country_code": "BE",
+     "address": "Rue de Loxum 25, 1000 Brussels",
+     "lat": 50.8467,
+     "lng": 4.3525,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "71 South Wacker Dr, Suite 2150, Chicago, IL 60606",
+     "lat": 41.880882,
+     "lng": -87.636663,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Atlanta",
+     "region": "Georgia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "3500 Lenox Rd NE, Suite 1200, Atlanta, GA 30326",
+     "lat": 33.84874,
+     "lng": -84.360786,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/815600DAEFB0388F3521",
+    "https://www.reply.com/en/contacts",
+    "https://companiesmarketcap.com/reply/marketcap/",
+    "https://www.reply.com/en/offices",
+    "https://api.postcodes.io/postcodes/SW1W0EB",
+    "https://data.geopf.fr/geocodage/search?q=33%20Rue%20de%20Chateaudun%2075009%20Paris&limit=1",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=71%20S%20Wacker%20Dr%2C%20Chicago%2C%20IL%2060606&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3500%20Lenox%20Rd%20NE%2C%20Atlanta%2C%20GA%2030326&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "medium",
+   "id": "reply",
+   "segments": [
+    "c2_consulting_cov_it"
+   ]
+  },
+  {
+   "name": "Roland Berger",
+   "aliases": [
+    "Roland Berger GmbH",
+    "Roland Berger Holding GmbH & Co. KGaA"
+   ],
+   "native_name": null,
+   "website": "https://www.rolandberger.com",
+   "category": "strategy",
+   "tags": [
+    "strategy",
+    "operations",
+    "restructuring"
+   ],
+   "founded": 1967,
+   "hq_city": "Munich",
+   "hq_country": "Germany",
+   "description": "Roland Berger is a Munich-based management consultancy of European origin that advises companies and public institutions on strategy, operations, restructuring and transformation programmes worldwide.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Private company",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Munich",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Sederanger 1, 80538 Munich",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.rolandberger.com/en/about",
+    "https://www.rolandberger.com/en/media/2026/real-estate-compass-2027",
+    "https://api.gleif.org/api/v1/lei-records/529900MVLSREKDS7IQ75"
+   ],
+   "confidence": "high",
+   "id": "roland-berger",
+   "segments": [
+    "c2_consulting_cov_adv"
+   ]
+  },
+  {
+   "name": "RSM",
+   "aliases": [
+    "RSM International",
+    "RSM International Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.rsm.global",
+   "category": "audit_advisory",
+   "tags": [
+    "audit",
+    "tax",
+    "risk_advisory",
+    "partnership"
+   ],
+   "founded": null,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "description": "RSM is a global network of independent audit, tax and consulting firms with member firms in 120 countries, administered by RSM International Limited in London.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Network of independent member firms",
+   "employees": 56000,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "200 Aldersgate Street, London EC1A 4HD",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.rsm.global/office/global-executive-office",
+    "https://www.rsm.global/global-annual-review-2025",
+    "https://www.rsm.global/about-us",
+    "https://api.gleif.org/api/v1/lei-records/213800RNXPUKSPZ2MA41"
+   ],
+   "confidence": "high",
+   "id": "rsm",
+   "segments": [
+    "c2_consulting_cov_adv"
+   ]
+  },
+  {
+   "name": "SCSK",
+   "aliases": [
+    "SCSK Corporation"
+   ],
+   "native_name": "SCSK株式会社",
+   "website": "https://www.scsk.jp/index_en.html",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "outsourcing"
+   ],
+   "founded": 1969,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "SCSK is a Japanese IT services company in the Sumitomo Corporation group that provides systems integration, IT infrastructure and outsourcing services to client companies.",
+   "parent": "Sumitomo Corporation",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 21015,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Toyosu Front, 3-2-20, Toyosu, Koto-ku, Tokyo 135-8110",
+     "lat": 35.656315,
+     "lng": 139.795486,
+     "precision": "address",
+     "is_hq": true,
+     "site": "Toyosu"
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "SCSK LINK SQUARE, Tokyo Midtown Yaesu, Yaesu Central Tower, 2-2-1 Yaesu, Chuo-ku, Tokyo 104-0028",
+     "lat": 35.679695,
+     "lng": 139.769165,
+     "precision": "address",
+     "is_hq": false,
+     "site": "Yaesu"
+    },
+    {
+     "city": "Osaka",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Nishinihon Kitahama Office, Osaka Shoken Torihikijo Bldg., 1-8-16 Kitahama, Chuo-ku, Osaka 541-0041",
+     "lat": 34.6939,
+     "lng": 135.5022,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toyonaka",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Nishinihon Senri Office, Sumitomo Corporation Senri Bldg., 1-2-2 Shinsenri Nishimachi, Toyonaka-shi, Osaka 560-0083",
+     "lat": 34.783,
+     "lng": 135.467,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagoya",
+     "region": "",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Chubu Office, SC Fushimi Bldg., 2-16-26 Nishiki, Naka-ku, Nagoya-shi, Aichi 460-0003",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hiroshima",
+     "region": "Hiroshima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hiroshima Office, Hiroshima High Bldg. 21, 3-1 Kanayama-cho, Naka-ku, Hiroshima 730-0022",
+     "lat": 34.3914,
+     "lng": 132.4519,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Fukuoka",
+     "region": "Fukuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kyushu Office, CONNECT SQUARE HAKATA, 1-17-1 Hakataekihigashi, Hakata-ku, Fukuoka 812-0013",
+     "lat": 33.59,
+     "lng": 130.4017,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tama",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tama Center Office, SCSK Tama Center Bldg., 2-3 Sannoushita, Tama-shi, Tokyo 206-0042",
+     "lat": 35.6369,
+     "lng": 139.4463,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sapporo",
+     "region": "Hokkaido",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "SCSK Group Sapporo Center Office, Urbannet Sapporo Link Tower, 1-4 Kita 1-jo Nishi 5-chome, Chuo-ku, Sapporo, Hokkaido 060-0001",
+     "lat": 43.0619,
+     "lng": 141.3544,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.scsk.jp/corp_en/outline.html",
+    "https://www.scsk.jp/corp_en/base.html",
+    "https://www.scsk.jp/corp_en/history.html",
+    "https://www.scsk.jp/index_en.html",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B1%9F%E6%9D%B1%E5%8C%BA%E8%B1%8A%E6%B4%B2%E4%B8%89%E4%B8%81%E7%9B%AE2-20",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%85%AB%E9%87%8D%E6%B4%B2%E4%BA%8C%E4%B8%81%E7%9B%AE2-1"
+   ],
+   "confidence": "high",
+   "id": "scsk",
+   "segments": [
+    "c3_consulting_cov_3"
+   ]
+  },
+  {
+   "name": "Simon-Kucher",
+   "aliases": [
+    "Simon-Kucher & Partners",
+    "Simon Kucher & Partner Strategy & Marketing Consultants GmbH"
+   ],
+   "native_name": null,
+   "website": "https://www.simon-kucher.com",
+   "category": "strategy",
+   "tags": [
+    "strategy",
+    "pricing",
+    "partnership"
+   ],
+   "founded": 1985,
+   "hq_city": "Bonn",
+   "hq_country": "Germany",
+   "description": "Simon-Kucher is a global strategy and management consultancy specialising in pricing, commercial strategy and growth for companies in 30+ countries.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Private company",
+   "employees": null,
+   "founders": [
+    "Hermann Simon",
+    "Eckhard Kucher",
+    "Karl-Heinz Sebastian"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Bonn",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 50.7353,
+     "lng": 7.1022,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.simon-kucher.com/en/legal-notice",
+    "https://www.simon-kucher.com/en/who-we-are/about-us"
+   ],
+   "confidence": "high",
+   "id": "simon-kucher",
+   "segments": [
+    "c2_consulting_cov_adv"
+   ]
+  },
+  {
+   "name": "Sweco",
+   "aliases": [
+    "Sweco AB"
+   ],
+   "native_name": null,
+   "website": "https://www.swecogroup.com",
+   "category": "engineering_design",
+   "tags": [
+    "engineering",
+    "architecture",
+    "environmental",
+    "infrastructure",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Stockholm",
+   "hq_country": "Sweden",
+   "description": "Sweco is a Swedish engineering and architecture consultancy that plans and designs buildings, urban areas, transport infrastructure, water and energy systems for public and private clients across Europe.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq Stockholm",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Stockholm",
+     "region": "Stockholm County",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Gjörwellsgatan 22, 112 60 Stockholm",
+     "lat": 59.32944,
+     "lng": 18.06861,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.swecogroup.com/contact-us/",
+    "https://www.swecogroup.com/about-us/",
+    "https://companiesmarketcap.com/sweco/marketcap/",
+    "https://en.wikipedia.org/wiki/Stockholm"
+   ],
+   "confidence": "high",
+   "id": "sweco",
+   "segments": [
+    "c2_consulting_cov_adv"
+   ]
+  },
+  {
+   "name": "Tech Mahindra",
+   "aliases": [
+    "Tech Mahindra Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.techmahindra.com",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "outsourcing",
+    "consulting",
+    "digital",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Pune",
+   "hq_country": "India",
+   "description": "Tech Mahindra is an Indian IT consulting and systems integration company, part of the Mahindra Group, providing digital, network, cloud, AI and business process services in over 90 countries.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NSE (TECHM)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Pune",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Plot No. 1, Rajiv Gandhi Infotech Park, Phase 3, Hinjewadi MIDC SEZ, Pune 411057",
+     "lat": 18.5211,
+     "lng": 73.8553,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Noida",
+     "region": "Uttar Pradesh",
+     "country": "India",
+     "country_code": "IN",
+     "address": "SDF B1-B2-C1, Noida Special Economic Zone, Phase II, Noida, Uttar Pradesh 201305",
+     "lat": 28.5355,
+     "lng": 77.391,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Wing I & II, Oberoi Garden Estate, Off Saki Vihar Road, Chandivali, Andheri (East), Mumbai 400072",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hyderabad",
+     "region": "Telangana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Infocity, Unit No. 12, Plot No. 35 & 36, Hitech City Layout, Madhapur, Hyderabad 500081",
+     "lat": 17.3617,
+     "lng": 78.4747,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Survey No. 602/3, ELCOT Special Economic Zone, 138 Sholinganallur Village, Chennai 600119",
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bengaluru",
+     "region": "Karnataka",
+     "country": "India",
+     "country_code": "IN",
+     "address": "RMZ Ecoworld, Tower 4A & 4B, Fourth Floor, Marathahalli Outer Ring Road, Bengaluru 560103",
+     "lat": 12.9789,
+     "lng": 77.5917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kolkata",
+     "region": "West Bengal",
+     "country": "India",
+     "country_code": "IN",
+     "address": "DLF IT Park, Phase II, Tower 1B & 1C, Premises No. II F/1, Rajarhat, Kolkata",
+     "lat": 22.5726,
+     "lng": 88.3639,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagpur",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "SEZ Unit, MIHAN SEZ, Telhara Village, Nagpur 441108",
+     "lat": 21.1498,
+     "lng": 79.0806,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Visakhapatnam",
+     "region": "Andhra Pradesh",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Survey No. 44 P, Near Bullaiah College, New Resapuvanipalem Village, Visakhapatnam 530003",
+     "lat": 17.6939,
+     "lng": 83.2922,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "63 Queen Victoria Street, London EC4N 4UA",
+     "lat": 51.51211,
+     "lng": -0.094128,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "530 7th Ave, Suite 801, New York, NY",
+     "lat": 40.753778,
+     "lng": -73.988681,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Boston",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "179 Lincoln Street, 5th Floor, Boston, MA 02111",
+     "lat": 42.350396,
+     "lng": -71.058833,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "New South Wales",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Suite 502, Level 5, 100 Pacific Highway, North Sydney NSW 2060",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "Plaza 8 @ CBP, #04-04/05/06, 1 Changi Business Park Crescent, Singapore 486025",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/3358005FZUZ1I25XQH69",
+    "https://www.techmahindra.com/contact-us/",
+    "https://www.techmahindra.com/about-us/",
+    "https://companiesmarketcap.com/tech-mahindra/marketcap/",
+    "https://api.postcodes.io/postcodes/EC4N4UA",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=530%207th%20Ave%2C%20New%20York%2C%20NY%2010018&benchmark=Public_AR_Current&format=json",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=179%20Lincoln%20St%2C%20Boston%2C%20MA%2002111&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "medium",
+   "id": "tech-mahindra",
+   "segments": [
+    "c2_consulting_cov_it"
+   ]
+  },
+  {
+   "name": "Tetra Tech",
+   "aliases": [
+    "Tetra Tech, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.tetratech.com",
+   "category": "engineering_design",
+   "tags": [
+    "engineering",
+    "environmental",
+    "infrastructure",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Pasadena",
+   "hq_country": "United States",
+   "description": "Tetra Tech is a US consulting and engineering firm providing technical services in water, the environment and sustainable infrastructure for government and commercial clients worldwide.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Publicly listed (ticker TTEK)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Pasadena",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "3475 East Foothill Boulevard, Pasadena, California 91107",
+     "lat": 34.150184,
+     "lng": -118.078701,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.tetratech.com/contact/",
+    "https://www.tetratech.com/about/",
+    "https://companiesmarketcap.com/tetra-tech/marketcap/",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3475%20East%20Foothill%20Boulevard%2C%20Pasadena%2C%20CA%2091107&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "high",
+   "id": "tetra-tech",
+   "segments": [
+    "c2_consulting_cov_adv"
+   ]
+  },
+  {
+   "name": "TISI",
+   "aliases": [
+    "TISI Inc.",
+    "TIS Inc.",
+    "TIS INTEC Group",
+    "TIS"
+   ],
+   "native_name": null,
+   "website": "https://www.tisi.jp/en/",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "outsourcing",
+    "public"
+   ],
+   "founded": 1971,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "TISI, formed by the 2026 merger of TIS and INTEC, is a Japanese IT services company providing systems integration, outsourcing and payment and other IT services for companies and public bodies.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange Prime (3626)",
+   "employees": 21598,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Sumitomo Fudosan Shinjuku Grand Tower, 8-17-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo 160-0023",
+     "lat": 35.695877,
+     "lng": 139.690445,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Toyama",
+     "region": "Toyama",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tower111, 5-5 Ushijima-Shinmachi, Toyama-shi, Toyama 930-8577 (Toyama Head Office)",
+     "lat": 36.695917,
+     "lng": 137.213694,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Nagoya Lucent Tower, 6-1 Ushijima-cho, Nishi-ku, Nagoya-shi, Aichi 451-0046 (Nagoya Head Office)",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Osaka",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shin-Daibiru Building, 1-2-1 Dojimahama, Kita-ku, Osaka-shi, Osaka 530-0004 (Osaka Head Office)",
+     "lat": 34.6939,
+     "lng": 135.5022,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Yokohama",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "GRC Yokohama Bay Research Park, 1-1-25 Shin-Urashima-cho, Kanagawa-ku, Yokohama-shi, Kanagawa 221-8520",
+     "lat": 35.4442,
+     "lng": 139.6381,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sapporo",
+     "region": "Hokkaido",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Minami-Odori Building N1, 9-3-1 Kita1jo-nishi, Chuo-ku, Sapporo-shi, Hokkaido 060-0001",
+     "lat": 43.0619,
+     "lng": 141.3544,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.tisi.jp/en/company/information/index.html",
+    "https://www.tisi.jp/en/company/network/index.html",
+    "https://www.tisi.jp/documents/en/news/2026/20260714_1.pdf",
+    "https://companiesmarketcap.com/tis/marketcap/",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF%E5%85%AB%E4%B8%81%E7%9B%AE17-1"
+   ],
+   "confidence": "high",
+   "id": "tisi",
+   "segments": [
+    "c2_consulting_cov_it"
+   ]
+  },
+  {
+   "name": "Wipro",
+   "aliases": [
+    "Wipro Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.wipro.com",
+   "category": "tech_consulting",
+   "tags": [
+    "it_services",
+    "systems_integration",
+    "outsourcing",
+    "digital",
+    "cloud",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Bengaluru",
+   "hq_country": "India",
+   "description": "Wipro is an Indian IT services company providing consulting, cloud, cybersecurity, data, engineering and business process services to large companies worldwide.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NYSE (WIT) and in India",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Bengaluru",
+     "region": "Karnataka",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Doddakannelli, Sarjapur Road, Bengaluru 560035",
+     "lat": 12.9716,
+     "lng": 77.5946,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.wipro.com/contact-wipro/",
+    "https://www.wipro.com/about-us/",
+    "https://companiesmarketcap.com/wipro/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "wipro",
+   "segments": [
+    "c1_consulting_cov_1"
+   ]
+  },
+  {
+   "name": "WSP Global",
+   "aliases": [
+    "WSP",
+    "Groupe WSP Global Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.wsp.com",
+   "category": "engineering_design",
+   "tags": [
+    "engineering",
+    "environmental",
+    "infrastructure",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Montreal",
+   "hq_country": "Canada",
+   "description": "WSP is a Canadian engineering and professional services firm that plans and designs transport, infrastructure, buildings, environmental, water and energy projects for governments and companies.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Publicly listed (ticker WSP.TO)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Montreal",
+     "region": "Quebec",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1600 René-Lévesque Blvd. West, 11th Floor, Montréal H3H 1P9",
+     "lat": 45.493781,
+     "lng": -73.574961,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Toronto",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "25 York Street, Toronto, Ontario M5J 2V5",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Calgary",
+     "region": "Alberta",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "237 - 4th Avenue SW, Fifth Avenue Place - West Tower, Calgary, Alberta T2P 4K3",
+     "lat": 51.0456,
+     "lng": -114.0575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Vancouver",
+     "region": "British Columbia",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "#1000 - 840 Howe Street (Robson Court), Vancouver, British Columbia V6Z 2M1",
+     "lat": 49.2608,
+     "lng": -123.1139,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ottawa",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "2611 Queensview Drive, Ottawa, Ontario K2B 6B7",
+     "lat": 45.4247,
+     "lng": -75.695,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "New South Wales",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "L27, World Square, 680 George Street, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Melbourne",
+     "region": "Victoria",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "L11, 567 Collins Street, Melbourne VIC 3000",
+     "lat": -37.8142,
+     "lng": 144.9631,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Stockholm",
+     "region": "Stockholm",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Stambanegatan 17, 117 60 Stockholm",
+     "lat": 59.3293,
+     "lng": 18.0686,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "40 Avenue des Terroirs de France, 75611 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": "Community of Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Jerez 3, Chamartín, 28016 Madrid",
+     "lat": 40.4168,
+     "lng": -3.7038,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "11 North Buona Vista Drive, The Metropolis Tower 2, #06-07, Singapore 138589",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "U-Bora Tower, Office Unit 2703 A&B, Dubai",
+     "lat": 25.2048,
+     "lng": 55.2708,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bengaluru",
+     "region": "Karnataka",
+     "country": "India",
+     "country_code": "IN",
+     "address": "M2 Building, Manyata Tech Park, Nagavara Outer Ring Road, Bengaluru, Karnataka 560045",
+     "lat": 12.9789,
+     "lng": 77.5917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "30 N. LaSalle Street, Chicago, Illinois 60602",
+     "lat": 41.8781,
+     "lng": -87.6298,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Los Angeles",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "888 South Figueroa, Los Angeles, California 90017",
+     "lat": 34.0522,
+     "lng": -118.2437,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Boston",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "100 Summer Street, Boston, Massachusetts 02110",
+     "lat": 42.3601,
+     "lng": -71.0589,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300IQ87LU6X6ERQ78",
+    "https://www.wsp.com/en-gl/who-we-are",
+    "https://companiesmarketcap.com/wsp-global/marketcap/",
+    "https://www.geolocator.api.geo.ca/geolocation/en/locate?q=1600%20boul%20Ren%C3%A9-L%C3%A9vesque%20Ouest%2C%20Montr%C3%A9al",
+    "https://www.wsp.com/en-gl/contact-us/offices"
+   ],
+   "confidence": "high",
+   "id": "wsp-global",
+   "segments": [
+    "c2_consulting_cov_adv"
+   ]
+  }
+ ]
+}

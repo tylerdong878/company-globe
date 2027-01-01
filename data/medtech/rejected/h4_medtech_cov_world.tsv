@@ -1,0 +1,83 @@
+name	reason
+Top Glove	host barred (../barred_hosts.txt)
+Kossan Rubber Industries	kossan.com.my bot check, refused
+Hartalega	no dated exact headcount found; cap under $1bn
+Sri Trang Gloves	IR host gave no robots answer; no dated headcount
+Ansell	only a "15,000+" floor; cap $4.31B / $3.42B; four corporate headquarters named
+Poly Medicure	robots.txt denies
+Ypsomed	robots.txt denies (cap would qualify: $5.64B / $7.35B)
+InBody	robots.txt denies
+Vatech	no robots.txt answer
+Samsung Medison	samsunghealthcare.com near-empty reply, refused
+Osstem Implant	script-only near-empty pages
+SonoScape	near-empty reply, refused (3,133 staff in its annual report)
+Edan Instruments	HTTP 202, refused (2,475 staff in its annual report)
+Modern Dental Group	near-empty reply, refused
+Shinva Medical	no robots.txt answer
+Zhende Medical	no robots.txt answer
+Ovctek China	own site gave no robots.txt answer (3,752 staff)
+Micro-Tech (Nanjing)	own site gave no robots.txt answer; HQ not stated (2,433 staff)
+Cofoe Medical	no robots.txt answer (5,081 staff)
+Sinocare	HELD: 5,010 staff but no HQ statement found; GLEIF lapsed
+Jafron Biomedical	HELD: 2,301 staff but no HQ statement; English site gave no robots.txt answer
+Haohai Biological Technology	HELD: 2,110 staff; largest line unclear (aesthetics, eye care, fillers); site near-empty
+Zhonghong Medical	HELD: 3,884 staff; HQ not stated; GLEIF lapsed
+Kindly Medical (KDL)	HELD: 3,495 staff; site answered 410; GLEIF lapsed
+Winner Medical	consumer goods are the larger segment
+WEGO Orthopaedic	1,988 staff, under the bar
+Andon Health	1,249 staff, under the bar
+Wandong Medical	under 2,000 staff
+Contec Medical Systems	1,712 staff, under the bar
+Aohua Endoscopy	1,159 staff, under the bar
+Chunli Medical	1,078 staff, under the bar
+BMC Medical	923 staff, under the bar
+Baolaite	1,242 staff, under the bar
+Shangrong Medical	1,322 staff, under the bar
+Nidek	1,663 staff, under the bar
+Nikkiso	8,302 staff but medical is not clearly the largest segment
+PHC Holdings	HELD: 8,647 staff at 31 March 2026; segment table not read, diagnostics and life science may be largest
+Waystar	investors.waystar.com HTTP 403, whole domain refused (cap qualified)
+Fisher & Paykel Healthcare	robots.txt 503
+Vantive	robots.txt denies
+LINET	robots.txt denies
+Coltene	robots.txt denies
+Kardium	robots.txt denies
+Zoll Medical	subsidiary of Asahi Kasei; no HQ or headcount page found
+Cordis	only a "5,000+" floor
+Carestream Health	only "almost 4,000"
+Medela	only "approximately 1,500"
+AtriCure	cap $3.06B / $2.00B, under the bar
+Integer Holdings	contract manufacturer
+UFP Technologies	contract manufacturer
+Hologic	HELD: cap qualifies ($16.6B / $17.0B) but diagnostics may be the largest segment; GLEIF address is an agent
+TransMedics	host barred
+Headway	host barred
+Zocdoc	host barred
+athenahealth	host barred
+Omron Healthcare	parent host refused
+GC Corporation	robots.txt 503
+A&D Holon	no robots.txt answer
+HistoSonics	HELD: valued about $2.25bn (August 2025) but no own page calls an address its headquarters
+Neuralink	HELD: own $650m Series E page (June 2025) but no HQ statement on its pages
+El.En.	1,441 staff at 30 June 2026, under the bar
+Permobil	1,987 staff (2025 report), just under the bar
+Hamilton Medical	only "over 850"
+medi	only "around 3,000"
+Bauerfeind	only "around 2,600"
+Hollister	HQ Libertyville stated, but no headcount in its 2025 sustainability report or site pages read
+Thuasne	company pages 404; no headcount found
+Loewenstein Medical	HQ Bad Ems stated; no headcount found
+Paul Hartmann	host barred (hartmann.info)
+Planmeca	only "over 4,300"
+Brainlab	no headcount found on the pages read
+Vygon	no headcount found
+Lohmann & Rauscher	no dated exact headcount found
+Cook Medical	"12,000" is undated and rounded; private, no valuation
+LifeTech Scientific	headcount not shown in the pages read
+Sword Health	HTTP 429, whole domain refused
+Flo Health	robots.txt denies
+Strive Health	robots.txt denies
+eClinicalWorks	"6,500" is undated and also given as "6,500+"
+Spring Health	HELD: $3.3bn valuation (2024) but no HQ statement found
+Maven Clinic	HELD: $1.7bn valuation (October 2024) but no HQ statement found
+Ro	HELD: valued $7bn (February 2022) but no HQ statement found

@@ -2347,6 +2347,7 @@
     "https://www.allianzgi.com/en/capability-landing/equities/systematic-equity"
    ],
    "confidence": "medium",
+   "parent": "Allianz Global Investors",
    "aum_basis": "reported",
    "short_name": "AllianzGI Systematic",
    "id": "allianz-global-investors-systematic-equity",
@@ -2393,9 +2394,11 @@
     "https://allspringglobal.com/insights/allspring-systematic-edge/",
     "https://allspringglobal.com/biographies/peter-weidner",
     "https://diversityjobs.com/career/7766521/Portfolio-Analyst-California-Los-Angeles",
-    "https://www.allspringglobal.com/investments/equity/teams/systematic-edge-equity/"
+    "https://www.allspringglobal.com/investments/equity/teams/systematic-edge-equity/",
+    "https://www.allspringglobal.com"
    ],
    "confidence": "medium",
+   "parent": "Allspring Global Investments",
    "aum_basis": null,
    "id": "allspring-systematic-edge",
    "segments": [
@@ -7649,6 +7652,7 @@
     "https://careers.blackrock.com/job/london/associate-quantitative-researcher-systematic-active-equity/45831/99017512480"
    ],
    "confidence": "high",
+   "parent": "BlackRock",
    "aum_basis": "reported",
    "id": "blackrock-systematic",
    "segments": [
@@ -31650,6 +31654,7 @@
     "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E5%85%AD%E6%9C%AC%E6%9C%A86-10-1"
    ],
    "confidence": "medium",
+   "parent": "Invesco",
    "aum_basis": null,
    "id": "invesco-quantitative-strategies",
    "segments": [
@@ -34802,9 +34807,11 @@
     }
    ],
    "sources": [
-    "https://www.jupiteram.com/ie/en/professional/investment-teams/systematic-equities"
+    "https://www.jupiteram.com/ie/en/professional/investment-teams/systematic-equities",
+    "https://www.jupiteram.com"
    ],
    "confidence": "medium",
+   "parent": "Jupiter Asset Management",
    "aum_basis": null,
    "id": "jupiter-systematic-equities",
    "segments": [
@@ -45658,6 +45665,7 @@
    ],
    "confidence": "medium",
    "aum_note": "Form ADV regulatory AUM (gross), Item 5F, latest ADV filed Dec 2025",
+   "parent": "Franklin Templeton",
    "aum_basis": "regulatory",
    "id": "o-shaughnessy-asset-management",
    "segments": [
@@ -56319,6 +56327,7 @@
     "https://www.robeco.com/en-int/about-us"
    ],
    "confidence": "medium",
+   "parent": "Robeco",
    "aum_basis": "reported",
    "short_name": "Robeco QI",
    "id": "robeco-quantitative-investing",
@@ -58240,6 +58249,7 @@
     "https://www.als.gov.hk/lookup?q=Two%20Pacific%20Place%2C%2088%20Queensway"
    ],
    "confidence": "medium",
+   "parent": "Schroders",
    "aum_basis": "reported",
    "id": "schroders-qep",
    "segments": [

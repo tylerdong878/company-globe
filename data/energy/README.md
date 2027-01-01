@@ -1,6 +1,6 @@
 # Energy and climate dataset
 
-**207 companies · 558 offices · 262 cities · 65 countries** (3 research rounds, 2027-01-01)
+**259 companies · 698 offices · 316 cities · 71 countries** (4 research rounds, 2027-01-01)
 
 Oil, gas and integrated energy, utilities and power, renewables developers and manufacturers, nuclear and fusion,
 grid, storage and electrification, and climate tech and carbon. `SCHEMA.md` has the inclusion rule. In short, a
@@ -33,3 +33,7 @@ Two agents. 15 more firms: Bharat Petroleum, ONGC, Inpex, ENEOS, Idemitsu Kosan,
 ## Round 3 (2027-01-01, wave 69)
 
 Two agents. 61 more firms: 15 unlisted utilities and grid operators that publish a dated staff figure (EDF, JERA, Vattenfall, Hydro-Québec, Orano, Urenco, EWE, ESB, Alliander, Amprion, Statnett and others), 37 listed firms (Reliance Industries, WEC, DTE, AES, EDP, Neste, A2A, LONGi, TechnipFMC, Technip Energies, Tüpraş, Origin Energy and others) and nine private ones (Octopus Energy, TerraPower, Climeworks, Base Power, Stegra, Zenobē, Proxima Fusion, Aalo Atomics and Intersect, a Google unit since 2026). 219 offices for 39 firms we held, from their own pages: Legrand +25, RWE, SSE, Sungrow and Vestas +15 each, Nordex +13, Enel +10. Held: Antora Energy (only a headline gives its round), Valar Atomics, Radiant, EnerVenue, Sunfire, Statkraft, Axpo, Baker Hughes and nVent. Thirty-three sites refused us, among them PTT, Halliburton, Tenaris, X-energy, Canadian Solar, General Fusion and ADNOC. Left for a person: Oil India (Noida or New Delhi), Centrica (Windsor or Reading) and NTPC Green Energy (New Delhi or Greater Noida).
+
+## Round 4 (2027-01-01, wave 70)
+
+Three agents, plus one shared with auto, finance and medtech that looked for offices. 52 more firms, 29 of them utilities and 16 in oil and gas: CFE, Sonatrach, Petronas, KazMunayGas, Eskom, Provincial Electricity Authority, MVM, TAURON, Vallourec, Chugoku Electric Power, Helmerich & Payne, Stadtwerke München, HEP, RTE and others. 32 offices for seven firms we held: Alliander +10, Vattenfall +8, BKW +6. Held: Sunfire and Energie AG Oberösterreich (no size figure that meets the rule). Dropped because its site refused us: PetroChina.

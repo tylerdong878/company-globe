@@ -1,0 +1,117 @@
+name	reason
+Fuji Electric	own site fujielectric.com answered HTTP 403 part-way through this run: out (record withdrawn; cap USD 11.02bn end-2025, HQ and dated headcount had been read before the refusal)
+CNOOC	held: GLEIF HQ is a Hong Kong office of a mainland-run firm, no own head-office line read; also needs a sanctions check (US NS-CMIC list)
+China Shenhua	www.csec.com gave no robots.txt answer: stayed away (also a coal miner first)
+Coal India	out of scope: coal miner (GLEIF ISSUED, Kolkata)
+Huaneng Power International	held: own homepage gives an address (Huaneng Building, Beijing) without calling it the head office, and lists a December 2026 notice that the office address changed
+Huadian Power International	www.hdpi.com.cn gave no robots.txt answer; GLEIF LAPSED
+Datang International Power Generation	held: own contact page gives 9 Guangningbo Street, Beijing, not called a headquarters; cap USD 9.87bn end-2025
+CGN Power	no new HQ source; also needs a sanctions check (US NS-CMIC list names its parent)
+China National Nuclear Power	cnnp.com.cn is barred; also needs a sanctions check (US NS-CMIC list names its parent)
+GD Power Development	own site 600795.com.cn answered HTTP 403
+ENN Energy	held: GLEIF HQ is a Hong Kong suite for a Langfang-run firm; no own head-office line read; cap USD 10.06bn end-2025
+ENN Natural Gas	held: own contact page gives a Langfang address (118 Huaxiang Road), not called a headquarters; cap USD 9.25bn end-2025
+Kunlun Energy	held: GLEIF LAPSED (Bermuda agent) and no HQ line on its contact or profile pages; cap USD 8.29bn end-2025
+China Resources Gas	held: own contact page lists Hong Kong and Shenzhen offices, neither called the headquarters; cap USD 6.61bn end-2025
+China Gas Holdings	not written: cap USD 5.49bn end-2025, no HQ page read
+China Yangtze Power / SPIC / State Grid / Zhejiang Zheneng / Sichuan Chuantou / Guanghui Energy	no usable robots.txt answer from their sites: stayed away
+China Southern Power Grid	robots.txt denies us (www.csg.cn)
+JinkoSolar	own site jinkosolar.com (ir. host) answered HTTP 403: out
+GCL Technology	held: HQ stated on own contact page (Suzhou), but cap USD 4.58bn end-2025 / 1.61bn end-2026 is under the bar and no dated headcount was read
+Xinjiang Daqo New Energy / Daqo	cap USD 8.22bn end-2025 but www.xjdqsolar.com gave no answer; GLEIF of the US-listed parent LAPSED
+Dongfang Electric	robots.txt denies us (www.dongfang.com); cap USD 12.29bn end-2025
+Shanghai Electric	robots.txt request answered 521: stayed away; cap USD 19.00bn end-2025
+Astronergy (Chint)	own site astronergy.com answered HTTP 403
+Hengtong Optic-Electric	hengtonggroup.com.cn gave no robots.txt answer; cap USD 8.96bn end-2025
+TBEA	held: contact and about pages give no headquarters line; no market-cap page under slug tbea
+Deye	held: contact block gives a Ningbo address, not called a headquarters; no market-cap page found
+GoodWe	HQ stated (93 Tayuan Road, Suzhou) but no market-cap page or dated headcount found
+Sineng Electric	HQ stated (6 Hehui Road, Wuxi) but no market-cap page or dated headcount found
+Jereh	held: "over 10,000 employees" is a floor; no HQ line or market-cap page found
+Hithium	held: contact page gives no HQ line; no dated valuation read
+Shenergy	own site shenergy.com.cn answered HTTP 403
+Formosa Petrochemical / Fortune Electric	own sites are on the barred list
+Taipower	own site answered HTTP 202
+CPC Corporation, Taiwan	held: state-owned, no HQ line or dated headcount read on its English homepage
+Shihlin Electric	robots.txt denies us; cap USD 2.85bn
+Toho Gas	every page of tohogas.co.jp answers a 404 "homepage not available to you" page: treated as a refusal; cap USD 2.75bn end-2025
+Japex	own site answered HTTP 403
+Okinawa Electric	own site answered HTTP 403
+Saibu Gas / Nippon Gas	own sites answered HTTP 403
+Cosmo Energy	below bar: cap under USD 5bn; the dated headcount on its page (267, March 2026) is the holding company only; HQ 1-7-1 Kyobashi, Tokyo
+Daihen	held: 4,542 staff (March 2026) and Osaka head office on its own page, but the segment table (power equipment v welding and semiconductor parts) was not read
+Iwatani	held: 12,113 staff (March 2026) and Osaka head office on its own page, but the segment table (LPG v industrial gases) was not read
+Furukawa Electric	out of scope on the usual view that automotive and electronics lead revenue (49,112 staff, Tokyo); segment table not read
+NGK Insulators	out of scope: automotive ceramics come first in its own business description
+Toyo Engineering / Toenec	out of scope: engineering and construction contractors
+Itochu Enex	no bar shown: 559 non-consolidated staff
+Korea Gas	kogas.or.kr redirects us to an admin alert page: treated as no answer (GLEIF ISSUED, Daegu)
+GS Caltex	held: GLEIF ISSUED (Seoul) but unlisted and no dated headcount read
+Hanwha Solutions	held: cap USD 3.17bn end-2025; no dated headcount read (GLEIF ISSUED, Seoul)
+Doosan Enerbility	held again: HQ Changwon is stated on its own terms page, but the segment table v Doosan Bobcat was not read
+LS Cable & System	robots.txt denies us (www.lscns.com)
+Taihan Cable & Solution	held: main office Anyang (own page, GLEIF ISSUED) but no market-cap page or dated headcount found
+KHNP / Korea District Heating	robots.txt denies us or gave no answer
+HD Hyundai Oilbank / GS Energy	own sites answered HTTP 403
+KEPCO E&C / Korea Southern Power / SK Gas / Sanil Electric	own sites gave near-empty pages: refusals
+Hitachi Energy India	held: GLEIF ISSUED (Bengaluru) and cap USD 9.10bn end-2025, but it trades under the Hitachi Energy brand (unit rule)
+Siemens Energy India	held: GLEIF ISSUED (Mumbai) but trades under the brand of Omterra (Siemens Energy), which we hold (unit rule)
+Nuclear Power Corporation of India	held: GLEIF ISSUED (Mumbai) but no dated headcount read
+SJVN	no market-cap page found; GLEIF ISSUED (Shimla)
+NLC India	nlcindia.in gave no robots.txt answer; cap USD 3.1bn
+Greenko	held: HQ Hyderabad on its own page, but the funding figures there are old press extracts, not a 2023+ round
+ReNew	held: two headquarters blocks (Gurugram; UK registered office c/o an agent), no cap or dated headcount read
+PLN	web.pln.co.id gave no robots.txt answer
+Pertamina	held: GLEIF LAPSED and own contact page gives an address without calling it the head office
+Medco Energi	no bar shown (head office Jakarta stated on own page)
+Alamtri (Adaro)	no bar shown: cap USD 3.5bn; coal first
+Barito Renewables	held: no market-cap page, GLEIF record or HQ line found
+Meralco	held again: no HQ line on its homepage or investor contact page; no market-cap page
+Aboitiz Power	below bar: cap USD 4.66bn end-2025 / 4.87bn end-2026 (head office Makati on own page)
+Petron	no bar shown (GLEIF ISSUED, Mandaluyong; no dated headcount)
+First Gen / NGCP	own sites answered HTTP 403
+Global Power Synergy / B.Grimm / Ratch / EGCO / Banpu / Thai Oil	no bar shown: caps under USD 5bn, no dated headcount of 2,000+ read
+IRPC	own site answered HTTP 403
+EGAT	held: 53 Charan Sanitwong Road, Bang Kruai head office and 14,903 employees on its at-a-glance page, but the figure carries no date and its annual-report PDFs exceed the fetch size cap
+PEA / MEA (Thailand)	held: head offices in Bangkok on own pages, no dated headcount read
+Petrovietnam	held: "~60,000" employees is approximate; its page gives an address (18 Lang Ha, Hanoi) without calling it the head office
+PV Gas	robots.txt denies us (www.pvgas.com.vn)
+Binh Son Refining	no bar shown; head office Quang Ngai on own page
+Petronas Gas	www.petronasgas.com robots.txt answered 502: stayed away; cap USD 8.98bn end-2025
+Sarawak Energy	own site answered HTTP 403
+Seatrium	own investor site answered HTTP 202
+QatarEnergy	robots.txt denies us
+Bapco Energies	contact pages redirect to a bot manager: treated as a refusal
+ADNOC Gas	held again: no HQ line on its home or investor contact page; GLEIF LAPSED
+ADNOC Logistics & Services	held: cap USD 11.80bn end-2025 but no HQ line read and shipping and logistics may put it out of scope
+Masdar	held: HQ stated (Masdar City, Abu Dhabi; GLEIF ISSUED) but it is unlisted and no dated headcount was read
+Kuwait Petroleum Corp / Kuwait Oil Company	no HQ line or dated headcount read (the KOC page was empty)
+KNPC	held: 6,573 staff on its own page without a year; its head office is at Ahmadi
+Kahramaa	held: head office Doha on own page; no dated headcount; also a water utility
+OQ / PDO	held: head offices in Muscat on own pages; no dated headcount (OQ's report PDF did not load)
+Arabian Drilling	cap under USD 5bn; no dated headcount read
+Riyadh Cables	own site answered HTTP 202; cap USD 5.21bn end-2025
+Sasol	held: GLEIF ISSUED (Sandton) and cap USD 7.07bn end-2026, but chemicals may be its largest line; segment table not read
+NNPC	held: corporate HQ Abuja on own page and GLEIF ISSUED, but the host of its annual reports is closed to us by robots.txt, so no dated headcount
+Seplat / Electricity Company of Ghana	own sites refused us (HTTP 403 / 202)
+Oando / KenGen	no bar shown
+Sonelgaz / ZESCO	no dated headcount read
+SOCAR	no HQ line or dated headcount read
+CFE	held: GLEIF ISSUED (Paseo de la Reforma 164, Mexico City); a search result quotes 92,307 active workers at end-2025 from its stock-exchange filing, but bmv.com.mx gave no robots.txt answer so it was not opened
+Pemex	robots.txt denies us
+Engie Brasil / Enel Chile	own sites are on the barred list
+CPFL	held again: no HQ line on its site or investor pages; cap USD 11.06bn end-2025
+Copel	held again: own pages give Rua José Izidoro Biazetto 158, Curitiba, not called a headquarters; GLEIF LAPSED; 4,583 staff undated
+Taesa	held: companiesmarketcap gives USD 2.56bn end-2025 and 7.12bn end-2026, an unlikely jump; no HQ line read
+Auren / Raízen (gruporaizen.com) / CGE / Chilquinta	own sites answered HTTP 403
+Eneva	held: GLEIF ISSUED (Rio de Janeiro) but no market-cap page or dated headcount found
+Neoenergia	held again: no HQ line or market-cap page found
+Grupo Energía Bogotá	held: "over 2,300 employees" is a floor; no market-cap page found
+EPM	held: main office Medellín on own page and GLEIF ISSUED; no dated headcount read (its sustainability site bars us)
+Colbún / Pampa Energía / Central Puerto	below bar: caps under USD 5bn
+Petroperú	held: GLEIF ISSUED (Lima); no total headcount found in its 2025 annual report
+Petroecuador	no robots.txt answer
+Tecpetrol	"6,500 employees and contractors" includes contractors
+Enlight Renewable Energy	robots.txt of enlightenergy.com denies us; cap USD 5.80bn end-2025
+OPC Energy	held: no HQ line found on its Hebrew pages; cap USD 6.88bn end-2025
+NHPC / JERA / Enel Américas / YTL Power / Tüpraş / SDIC Power	already written by another wave 69-70 agent: left out

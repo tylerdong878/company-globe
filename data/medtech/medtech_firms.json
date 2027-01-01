@@ -324,6 +324,54 @@
    ]
   },
   {
+   "name": "Allmed Medical",
+   "aliases": [
+    "Allmed Medical Products Co., Ltd."
+   ],
+   "native_name": "奥美医疗用品股份有限公司",
+   "website": "https://www.allmed.cn",
+   "category": "hospital_supplies",
+   "tags": [
+    "wound_care",
+    "surgical_dressings",
+    "public"
+   ],
+   "founded": 1997,
+   "hq_city": "Zhijiang",
+   "hq_country": "China",
+   "description": "Chinese maker of surgical and wound dressings, gauze, masks and other disposable medical textiles, mostly for export.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shenzhen Stock Exchange (002950)",
+   "employees": 6158,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Zhijiang",
+     "region": "Hubei",
+     "country": "China",
+     "country_code": "CN",
+     "address": "No. 18 Qixing Avenue, Majiadian, Zhijiang, Hubei",
+     "lat": 30.426,
+     "lng": 111.761,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://pdf.dfcfw.com/pdf/H2_AN202604271821625484_1.pdf",
+    "https://www.allmed.cn/",
+    "https://en.wikipedia.org/wiki/Zhijiang%2C_Hubei"
+   ],
+   "confidence": "high",
+   "id": "allmed-medical",
+   "segments": [
+    "h4_medtech_cov_world"
+   ]
+  },
+  {
    "name": "Ambu",
    "aliases": [
     "Ambu A/S"
@@ -533,6 +581,61 @@
      "lng": -69.9361,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Mississauga",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "90-350 Matheson Blvd. West, Mississauga, ON L5R 3R3",
+     "lat": 43.6,
+     "lng": -79.65,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tiel",
+     "region": "Gelderland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Biezenwei 21, 4004 MB Tiel",
+     "lat": 51.88333,
+     "lng": 5.43333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "1401, 1410 Remi Commercio, Plot No. 14, Shah Industrial Estate, Off Veera Desai Road, Andheri (W), Mumbai 400053",
+     "lat": 19.076,
+     "lng": 72.8777,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "9th Floor, Landic Toranomon 2nd Building, 3-7-8 Toranomon, Minato-ku, Tokyo 105-0001",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ballerup",
+     "region": "Capital Region",
+     "country": "Denmark",
+     "country_code": "DK",
+     "address": "Industriparken 21A, 2750 Ballerup",
+     "lat": 55.73333,
+     "lng": 12.36667,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -540,7 +643,9 @@
     "https://www.arjo.com/int/about-us/our-history/",
     "https://companiesmarketcap.com/arjo-ab/marketcap/",
     "https://en.wikipedia.org/wiki/Magog,_Quebec",
-    "https://en.wikipedia.org/wiki/Santo_Domingo"
+    "https://en.wikipedia.org/wiki/Santo_Domingo",
+    "https://www.arjo.com/int/about-us/",
+    "https://www.arjo.com/int/about-us/investors/"
    ],
    "confidence": "high",
    "id": "arjo",
@@ -753,6 +858,55 @@
    "id": "bausch-lomb",
    "segments": [
     "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Bluesail Medical",
+   "aliases": [
+    "Blue Sail Medical Co., Ltd.",
+    "Bluesail"
+   ],
+   "native_name": "蓝帆医疗股份有限公司",
+   "website": "http://www.bluesail.cn",
+   "category": "hospital_supplies",
+   "tags": [
+    "gloves",
+    "cardiovascular",
+    "stents",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Zibo",
+   "hq_country": "China",
+   "description": "Chinese maker of disposable nitrile, PVC and latex gloves, with coronary stents and heart valves and first-aid kits as smaller lines.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shenzhen Stock Exchange (002382)",
+   "employees": 8962,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Zibo",
+     "region": "Shandong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "No. 48 Yinuo Road, Jixia Subdistrict, Linzi District, Zibo, Shandong",
+     "lat": 36.8138,
+     "lng": 118.055,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://pdf.dfcfw.com/pdf/H2_AN202604281821705042_1.pdf",
+    "http://www.bluesail.cn/"
+   ],
+   "confidence": "high",
+   "id": "bluesail-medical",
+   "segments": [
+    "h4_medtech_cov_world"
    ]
   },
   {
@@ -1026,13 +1180,91 @@
      "lng": 121.4737,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Oberkochen",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 48.7839,
+     "lng": 10.1053,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Berlin",
+     "region": "Berlin",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 52.52,
+     "lng": 13.405,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ontario",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 34.0528,
+     "lng": -117.6278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Suzhou",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.3,
+     "lng": 120.6194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Guangzhou",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 23.13,
+     "lng": 113.26,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Périgny",
+     "region": "Nouvelle-Aquitaine",
+     "country": "France",
+     "country_code": "FR",
+     "address": null,
+     "lat": 46.1533,
+     "lng": -1.0953,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Livingston",
+     "region": "Scotland",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 55.8834,
+     "lng": -3.5157,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.zeiss.com/meditec-ag/en/about-us.html",
     "https://www.zeiss.com/content/dam/med-ag/investor-relations/financial-publications/afx_annual_financial_statements_fy202526.pdf",
     "https://api.gleif.org/api/v1/lei-records/529900GRL4MZ8NMOOK95",
-    "https://companiesmarketcap.com/carl-zeiss-meditec/marketcap/"
+    "https://companiesmarketcap.com/carl-zeiss-meditec/marketcap/",
+    "https://www.zeiss.com/meditec-ag/en/media-news/press-releases/2026/annual-report.html"
    ],
    "confidence": "high",
    "id": "carl-zeiss-meditec",
@@ -1714,6 +1946,55 @@
    ]
   },
   {
+   "name": "Double Medical",
+   "aliases": [
+    "Double Medical Technology Inc.",
+    "Double Medical Technology"
+   ],
+   "native_name": "大博医疗科技股份有限公司",
+   "website": "https://www.double-medical.com",
+   "category": "cardio_surgical",
+   "tags": [
+    "orthopaedics",
+    "trauma",
+    "spine",
+    "public"
+   ],
+   "founded": 2004,
+   "hq_city": "Xiamen",
+   "hq_country": "China",
+   "description": "Chinese maker of orthopaedic trauma, spine and joint implants, plus minimally invasive surgery, neurosurgery and dental consumables.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shenzhen Stock Exchange (002901)",
+   "employees": 4704,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Xiamen",
+     "region": "Fujian",
+     "country": "China",
+     "country_code": "CN",
+     "address": "No. 18 Shanbianhong East Road, Haicang District, Xiamen, Fujian 361027",
+     "lat": 24.4796,
+     "lng": 118.0889,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://pdf.dfcfw.com/pdf/H2_AN202604231821505452_1.pdf",
+    "https://www.double-medical.com/"
+   ],
+   "confidence": "high",
+   "id": "double-medical",
+   "segments": [
+    "h4_medtech_cov_world"
+   ]
+  },
+  {
    "name": "Edwards Lifesciences",
    "aliases": [
     "Edwards Lifesciences Corporation"
@@ -1996,6 +2277,105 @@
    "id": "elekta",
    "segments": [
     "h3_medtech_cov_3"
+   ]
+  },
+  {
+   "name": "Embla Medical",
+   "aliases": [
+    "Embla Medical hf.",
+    "Össur",
+    "Ossur"
+   ],
+   "native_name": null,
+   "website": "https://www.emblamedical.com",
+   "category": "cardio_surgical",
+   "tags": [
+    "orthopaedics",
+    "prosthetics",
+    "bracing",
+    "public"
+   ],
+   "founded": 1971,
+   "hq_city": "Reykjavík",
+   "hq_country": "Iceland",
+   "description": "Icelandic maker of prosthetic limbs, braces and supports under the Össur, College Park and other brands, which also runs orthotic and prosthetic patient care.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq Copenhagen (EMBLA)",
+   "employees": 4328,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Reykjavík",
+     "region": "Capital Region",
+     "country": "Iceland",
+     "country_code": "IS",
+     "address": "Grjótháls 5, 110 Reykjavík",
+     "lat": 64.14583,
+     "lng": -21.9425,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.emblamedical.com/about-us",
+    "https://media.ossur.com/image/upload/embla-investor-relations/financial-reports/2025/annual-report-2025/annual-report-2025.pdf",
+    "https://api.gleif.org/api/v1/lei-records/213800K2AVTAFWJ4DP64"
+   ],
+   "confidence": "high",
+   "id": "embla-medical",
+   "segments": [
+    "h4_medtech_cov_world"
+   ]
+  },
+  {
+   "name": "Eyebright Medical",
+   "aliases": [
+    "Eyebright Medical Technology (Beijing) Co., Ltd."
+   ],
+   "native_name": "爱博诺德（北京）医疗科技股份有限公司",
+   "website": "https://www.ebmedical.com",
+   "category": "cardio_surgical",
+   "tags": [
+    "ophthalmology",
+    "intraocular_lenses",
+    "contact_lenses",
+    "public"
+   ],
+   "founded": 2010,
+   "hq_city": "Beijing",
+   "hq_country": "China",
+   "description": "Chinese maker of intraocular lenses for cataract surgery, overnight orthokeratology lenses for myopia and soft contact lenses.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shanghai Stock Exchange STAR Market (688050)",
+   "employees": 2331,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "No. 9 Xingchang Road, Changping District, Beijing 102200",
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://pdf.dfcfw.com/pdf/H2_AN202604221821465044_1.pdf",
+    "https://www.ebmedical.com/en/"
+   ],
+   "confidence": "medium",
+   "id": "eyebright-medical",
+   "segments": [
+    "h4_medtech_cov_world"
    ]
   },
   {
@@ -2781,6 +3161,54 @@
    ]
   },
   {
+   "name": "Haier Biomedical",
+   "aliases": [
+    "Qingdao Haier Biomedical Co., Ltd."
+   ],
+   "native_name": "青岛海尔生物医疗股份有限公司",
+   "website": "https://www.haierbiomedical.com",
+   "category": "hospital_supplies",
+   "tags": [
+    "cold_storage",
+    "blood_management",
+    "laboratory_equipment",
+    "public"
+   ],
+   "founded": 2005,
+   "hq_city": "Qingdao",
+   "hq_country": "China",
+   "description": "Chinese maker of ultra-low-temperature freezers, vaccine and blood storage, lab equipment and hospital medication-management systems.",
+   "parent": "Haier Group",
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shanghai Stock Exchange STAR Market (688139)",
+   "employees": 2945,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Qingdao",
+     "region": "Shandong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Haier Biomedical Industrial Park, No. 280 Fengyuan Road, High-tech Zone, Qingdao 266114",
+     "lat": 36.0669,
+     "lng": 120.3827,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://pdf.dfcfw.com/pdf/H2_AN202603271820808706_1.pdf",
+    "https://www.haierbiomedical.com/"
+   ],
+   "confidence": "medium",
+   "id": "haier-biomedical",
+   "segments": [
+    "h4_medtech_cov_world"
+   ]
+  },
+  {
    "name": "Hinge Health",
    "aliases": [
     "Hinge Health, Inc."
@@ -2851,6 +3279,80 @@
    ]
   },
   {
+   "name": "IBA",
+   "aliases": [
+    "Ion Beam Applications",
+    "Ion Beam Applications SA",
+    "IBA Worldwide"
+   ],
+   "native_name": null,
+   "website": "https://www.iba-worldwide.com",
+   "category": "diagnostics_imaging",
+   "tags": [
+    "radiotherapy",
+    "proton_therapy",
+    "dosimetry",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Louvain-la-Neuve",
+   "hq_country": "Belgium",
+   "description": "Belgian maker of proton therapy systems for cancer treatment, radiation dosimetry tools, and particle accelerators for medical imaging and industrial use.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Euronext Brussels (IBAB)",
+   "employees": 2290,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Louvain-la-Neuve",
+     "region": "Walloon Brabant",
+     "country": "Belgium",
+     "country_code": "BE",
+     "address": null,
+     "lat": 50.6678,
+     "lng": 4.6117,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Building 22, Yard 18, Kechuang 13th Street, Beijing Economic and Technological Development Zone, 100176",
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Herndon",
+     "region": "Virginia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "470 Spring Park Place, Suite 700, Herndon, VA 20170",
+     "lat": 38.962404,
+     "lng": -77.37792,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.iba-worldwide.com/contact-us",
+    "https://www.iba-worldwide.com/sites/default/files/2026-04/iba_5009_ra_2025_coulage_en-web2.pdf",
+    "https://api.gleif.org/api/v1/lei-records/5493002RVRZ1S3CPUI26",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=470%20Spring%20Park%20Place,%20Herndon,%20VA%2020170&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "high",
+   "id": "iba",
+   "segments": [
+    "h4_medtech_cov_world"
+   ]
+  },
+  {
    "name": "Insulet",
    "aliases": [
     "Insulet Corporation"
@@ -2911,6 +3413,169 @@
    "id": "insulet",
    "segments": [
     "h1_medtech_cov_more"
+   ]
+  },
+  {
+   "name": "Intco Medical",
+   "aliases": [
+    "Intco Medical Technology Co., Ltd.",
+    "INTCO"
+   ],
+   "native_name": "英科医疗科技股份有限公司",
+   "website": "https://www.intcomedical.com",
+   "category": "hospital_supplies",
+   "tags": [
+    "gloves",
+    "wheelchairs",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Zibo",
+   "hq_country": "China",
+   "description": "Chinese maker of disposable nitrile and vinyl gloves, wheelchairs, hot and cold packs and electrode pads for hospitals, care homes and industry.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shenzhen Stock Exchange (300677)",
+   "employees": 10982,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Zibo",
+     "region": "Shandong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "No. 29 Zhangliu Road, Zhangdian District, Zibo, Shandong",
+     "lat": 36.8138,
+     "lng": 118.055,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Building 16, No. 2168 Chenhang Road, Pujiang Hi-Tech Square, Shanghai 201114",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Suite 1606, 16th Floor, Tower 2, The Gateway, Harbour City",
+     "lat": 22.3,
+     "lng": 114.2,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Vaughan",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Unit 3G, 64 Jardin Dr, Vaughan, ON L4L 3P3",
+     "lat": 43.85278,
+     "lng": -79.53528,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Essen",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Am Thyssenhaus 1-3, 45128 Essen",
+     "lat": 51.450833,
+     "lng": 7.013056,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Room 801 Shokai Bldg, 3-16-5 Shibuya, Shibuya-ku, Tokyo",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kuala Lumpur",
+     "region": "Kuala Lumpur",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "No 32.1, Level 32, Menara AIA Sentral, 30 Jalan Sultan Ismail, 50250 Kuala Lumpur",
+     "lat": 3.1478,
+     "lng": 101.6953,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.intcomedical.com/contact-us/",
+    "https://pdf.dfcfw.com/pdf/H2_AN202504231661186303_1.pdf",
+    "https://www.intcomedical.com/about-us/company-overview/"
+   ],
+   "confidence": "high",
+   "id": "intco-medical",
+   "segments": [
+    "h4_medtech_cov_world"
+   ]
+  },
+  {
+   "name": "iRay Group",
+   "aliases": [
+    "iRay Technology",
+    "iRay"
+   ],
+   "native_name": "奕瑞电子科技集团股份有限公司",
+   "website": "https://www.iraygroup.com",
+   "category": "diagnostics_imaging",
+   "tags": [
+    "imaging",
+    "x_ray_detectors",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Shanghai",
+   "hq_country": "China",
+   "description": "Chinese maker of digital X-ray detectors, generators and X-ray tubes used in medical, dental, veterinary and industrial imaging systems.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shanghai Stock Exchange STAR Market (688301)",
+   "employees": 2292,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "No. 999 Huanqiao Road, Pudong New Area, Shanghai 201315",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://pdf.dfcfw.com/pdf/H2_AN202603301820878716_1.pdf",
+    "https://www.iraygroup.com/"
+   ],
+   "confidence": "medium",
+   "id": "iray-group",
+   "segments": [
+    "h4_medtech_cov_world"
    ]
   },
   {
@@ -3175,12 +3840,24 @@
      "lng": 139.769501,
      "precision": "address",
      "is_hq": false
+    },
+    {
+     "city": "Osaka",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "4th Floor, Nakanoshima Qross, 4-3-51 Nakanoshima, Kita-ku, Osaka 530-0005",
+     "lat": 34.6939,
+     "lng": 135.5022,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://mani.co.jp/en/company/about/profile/",
     "https://mani.co.jp/en/company/about/location/",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=栃木県宇都宮市清原工業団地8-3"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=栃木県宇都宮市清原工業団地8-3",
+    "https://mani.co.jp/en/company/about/history/"
    ],
    "confidence": "high",
    "id": "mani",
@@ -3237,6 +3914,149 @@
      "lng": 8.879118,
      "precision": "address",
      "is_hq": false
+    },
+    {
+     "city": "Franklin",
+     "region": "Tennessee",
+     "country": "United States",
+     "country_code": "US",
+     "address": "6640 Carothers Pkwy, Franklin, TN 37067",
+     "lat": 35.940382,
+     "lng": -86.8104,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Sarasota",
+     "region": "Florida",
+     "country": "United States",
+     "country_code": "US",
+     "address": "6423 Parkland Dr, Sarasota, FL 34243",
+     "lat": 27.428482,
+     "lng": -82.53313,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Nanterre",
+     "region": "",
+     "country": "France",
+     "country_code": "FR",
+     "address": "55 Avenue des Champs Pierreux, Nanterre",
+     "lat": 48.8988,
+     "lng": 2.1969,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Göppingen",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Jahnstrasse 86, Göppingen",
+     "lat": 48.7025,
+     "lng": 9.65278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Assago",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via del Mulino 1, Assago",
+     "lat": 45.4,
+     "lng": 9.133,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kojimachi-Nakata Bldg. 2F, Tokyo",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Unit A1, 16 Mars Road, Sydney",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hinckley",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "16 Greenfields Business Park, Wheatfield Way, Hinckley",
+     "lat": 52.5413,
+     "lng": -1.3725,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nivelles",
+     "region": "Walloon Brabant",
+     "country": "Belgium",
+     "country_code": "BE",
+     "address": "Rue de l'Industrie 30/B, Nivelles",
+     "lat": 50.583,
+     "lng": 4.317,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nijmegen",
+     "region": "Gelderland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Cargadoorweg 31, Nijmegen",
+     "lat": 51.8475,
+     "lng": 5.8625,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Supreme Business Park, Wing B, 5th Floor, Mumbai",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kitchener",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "31 McBrine Drive, Unit 11, Kitchener, ON",
+     "lat": 43.41861,
+     "lng": -80.47278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seekirchen am Wallersee",
+     "region": "Salzburg",
+     "country": "Austria",
+     "country_code": "AT",
+     "address": "Gewerbestraße 1a, Seekirchen",
+     "lat": 47.9,
+     "lng": 13.13333,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -3244,7 +4064,8 @@
     "https://www.medacta.com/EN/key-figures",
     "https://www.medacta.com/EN/about-us",
     "https://api.gleif.org/api/v1/lei-records/506700P2PFU3A3DROC14",
-    "https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=Strada%20Regina%20Castel%20San%20Pietro&type=locations&origins=address&sr=4326"
+    "https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=Strada%20Regina%20Castel%20San%20Pietro&type=locations&origins=address&sr=4326",
+    "https://www.medacta.com/EN/locations"
    ],
    "confidence": "high",
    "id": "medacta",
@@ -3341,6 +4162,94 @@
      "lng": 135.490692,
      "precision": "address",
      "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "8 International Business Park, Singapore 609925",
+     "lat": 1.283,
+     "lng": 103.833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kulim",
+     "region": "Kedah",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "No. 2, Jalan Hi-Tech 16, Kulim Hi-Tech Park, 09090 Kulim, Kedah",
+     "lat": 5.333,
+     "lng": 100.583,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "69 boulevard Haussmann, 75008 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "2nd Floor, Office No C-201, Kailas Esplande, LBS Marg, Ghatkopar West, Mumbai 400086",
+     "lat": 19.076,
+     "lng": 72.8777,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jakarta",
+     "region": "Jakarta",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "Wisma Abadi, Jl. Balikpapan No. 31, Unit B5, Petojo Selatan, Jakarta Pusat 10160",
+     "lat": -6.18,
+     "lng": 106.83,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": "Seoul",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "Ace High-end Tower, 61 Digital-ro 26-gil, Guro-gu, Seoul 08389",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Wuxi",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Building 6, No. 9 Huanpu Road, Xinwu District, Wuxi",
+     "lat": 31.5492,
+     "lng": 120.0572,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dalian",
+     "region": "Liaoning",
+     "country": "China",
+     "country_code": "CN",
+     "address": "18F Shenmao Building, No. 147 Zhongshan Road, Xigang District, Dalian",
+     "lat": 38.9,
+     "lng": 121.6,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -3348,7 +4257,11 @@
     "https://www.menicon.co.jp/company/info/locations/",
     "https://www.menicon.co.jp/company/info/history/",
     "https://www.menicon.co.jp/company/images/csr/policy/esg-data.pdf",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=愛知県名古屋市中区葵3-21-19"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=愛知県名古屋市中区葵3-21-19",
+    "https://www.menicon.com/corporate/about/corporate-information",
+    "https://www.menicon.com/corporate/about/global-presence",
+    "https://www.menicon.com/hubfs/00%20Global%20official%20website/Corporate%20website/4%20Social%20Contribution%20and%20Sustainability/Sustainability%20reports/%E7%B5%B1%E5%90%88%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%882026_1030.pdf?hsLang=en",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E4%B8%AD%E5%8C%BA%E8%91%B5%E4%B8%89%E4%B8%81%E7%9B%AE21%E7%95%AA19%E5%8F%B7"
    ],
    "confidence": "medium",
    "id": "menicon",
@@ -3415,6 +4328,149 @@
      "lng": -75.291882,
      "precision": "address",
      "is_hq": false
+    },
+    {
+     "city": "Bonn",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Bornheimer Str. 135-137, 53119 Bonn",
+     "lat": 50.7353,
+     "lng": 7.1022,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": "Community of Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Paseo de la Castellana, 141, 28046 Madrid",
+     "lat": 40.4168,
+     "lng": -3.7038,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Piazza Tre Torri 2, 20145 Milano",
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Warsaw",
+     "region": "Masovian Voivodeship",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "ul. Towarowa 28, 00-839 Warsaw",
+     "lat": 52.2297,
+     "lng": 21.0122,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Budapest",
+     "region": null,
+     "country": "Hungary",
+     "country_code": "HU",
+     "address": "Kacsa utca 15-23, 1027 Budapest",
+     "lat": 47.4979,
+     "lng": 19.0402,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Istanbul",
+     "region": null,
+     "country": "Turkey",
+     "country_code": "TR",
+     "address": "Fatih Sultan Mehmet Mah. Poligon Cad. No: 9 A, Umraniye, Istanbul",
+     "lat": 41.0064,
+     "lng": 28.9759,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "São Paulo",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Ed. Igarassu, Rua Surubim 577, Andar 211/212, Cidade Monções, 04571-050 São Paulo",
+     "lat": -23.5505,
+     "lng": -46.6333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": null,
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Presidente Miguel Alemán No. 193, Piso 1, Col. Escandón II Sección, 11800 Mexico City",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Buenos Aires",
+     "region": null,
+     "country": "Argentina",
+     "country_code": "AR",
+     "address": "25 de Mayo 555, piso 22, Buenos Aires",
+     "lat": -34.6037,
+     "lng": -58.3816,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ho Chi Minh City",
+     "region": null,
+     "country": "Vietnam",
+     "country_code": "VN",
+     "address": "1st Floor, Packsimex Building, 52 Dong Du, Ben Nghe Ward, District 1, Ho Chi Minh City",
+     "lat": 10.7756,
+     "lng": 106.7019,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kuala Lumpur",
+     "region": null,
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "T3-16-03, 3 Towers, No. 296, Jalan Ampang, 50450 Kuala Lumpur",
+     "lat": 3.139,
+     "lng": 101.6869,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jakarta",
+     "region": null,
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "Intiland Tower Floor 19, Jalan Jenderal Sudirman, Plot 32, Jakarta 10220",
+     "lat": -6.2088,
+     "lng": 106.8456,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dhaka",
+     "region": null,
+     "country": "Bangladesh",
+     "country_code": "BD",
+     "address": "69/K, K.K. Bhaban, 3rd Floor, Green Rd., Panthapath, Dhaka 1205",
+     "lat": 23.7644,
+     "lng": 90.3889,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -3422,7 +4478,9 @@
     "https://www.merillife.com/about-us",
     "https://www.biospectrumindia.com/public/news/57/26404/adia-to-invest-usd-200-million-in-meril.html",
     "https://api.gleif.org/api/v1/lei-records/335800BQF88HD5GUIB49",
-    "https://en.wikipedia.org/wiki/Vapi"
+    "https://en.wikipedia.org/wiki/Vapi",
+    "https://www.outlookindia.com/hub4business/abu-dhabi-investment-authority-adia-to-invest-usd-200-million-in-meril",
+    "https://en.wikipedia.org/wiki/Bethlehem%2C_Pennsylvania"
    ],
    "confidence": "high",
    "id": "meril-life-sciences",
@@ -3554,6 +4612,63 @@
    "id": "merit-medical",
    "segments": [
     "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "MiniMed Group",
+   "aliases": [
+    "MiniMed",
+    "Medtronic Diabetes"
+   ],
+   "native_name": null,
+   "website": "https://www.minimed.com",
+   "category": "wearables_neuro",
+   "tags": [
+    "diabetes",
+    "insulin_pump",
+    "cgm",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Northridge",
+   "hq_country": "United States",
+   "description": "American maker of insulin pumps, glucose sensors and insulin-pen systems for people with diabetes.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (MMED)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "MiniMed 780G",
+    "MiniMed Flex",
+    "MiniMed Go",
+    "Simplera Sync"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Northridge",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "18000 Devonshire St, Northridge, CA 91325",
+     "lat": 34.257209,
+     "lng": -118.524518,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.minimed.com/en-us/international-locations",
+    "https://investors.minimed.com",
+    "https://www.minimed.com/en-us/about-us",
+    "https://companiesmarketcap.com/minimed-group/marketcap/",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=18000%20Devonshire%20St,%20Northridge,%20CA%2091325&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "high",
+   "id": "minimed-group",
+   "segments": [
+    "h4_medtech_cov_world"
    ]
   },
   {
@@ -3911,6 +5026,224 @@
    ]
   },
   {
+   "name": "Ottobock",
+   "aliases": [
+    "Ottobock SE & Co. KGaA",
+    "Otto Bock",
+    "Otto Bock HealthCare"
+   ],
+   "native_name": null,
+   "website": "https://corporate.ottobock.com",
+   "category": "device_major",
+   "tags": [
+    "prosthetics",
+    "orthotics",
+    "wheelchairs",
+    "exoskeletons"
+   ],
+   "founded": 1919,
+   "hq_city": "Duderstadt",
+   "hq_country": "Germany",
+   "description": "German maker of prostheses, orthoses, wheelchairs and exoskeletons, sold to orthopaedic workshops; it also runs its own network of patient care centres.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed in Frankfurt (OBCK)",
+   "employees": 10365,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Duderstadt",
+     "region": "Lower Saxony",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Max-Näder-Str. 15, 37115 Duderstadt",
+     "lat": 51.5125,
+     "lng": 10.25972,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Vienna",
+     "region": null,
+     "country": "Austria",
+     "country_code": "AT",
+     "address": "Brehmstraße 16, 1110 Vienna",
+     "lat": 48.2083,
+     "lng": 16.3725,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sofia",
+     "region": null,
+     "country": "Bulgaria",
+     "country_code": "BG",
+     "address": "18A Parva Balgarska armia Str., 1220 Sofia",
+     "lat": 42.6977,
+     "lng": 23.3219,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Algiers",
+     "region": null,
+     "country": "Algeria",
+     "country_code": "DZ",
+     "address": "Route nationale n°36 de Ouled Fayet 83C, Algiers",
+     "lat": 36.7325,
+     "lng": 3.087222,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Midrand",
+     "region": "Gauteng",
+     "country": "South Africa",
+     "country_code": "ZA",
+     "address": "657 James Crescent, Block A, Mount Royal Office Park, 1685 Midrand",
+     "lat": -25.99917,
+     "lng": 28.12639,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Valinhos",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Alameda Maria Tereza 4036, Bairro Dois Córregos, 13278-181 Valinhos",
+     "lat": -22.970556,
+     "lng": -46.995833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santiago",
+     "region": null,
+     "country": "Chile",
+     "country_code": "CL",
+     "address": "Américo Vespucio Norte 1385 (Modulo 13), Quilicura, Santiago",
+     "lat": -33.4375,
+     "lng": -70.65,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bogotá",
+     "region": null,
+     "country": "Colombia",
+     "country_code": "CO",
+     "address": "Carrera 22 No 164-34, Bogotá",
+     "lat": 4.7111,
+     "lng": -74.0722,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": null,
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Prolongación Calle 18 No. 178-A, Col. San Pedro de los Pinos, 01180 Mexico City",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Austin",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "11809 Domain Drive, Suite 400, Austin, TX 78758",
+     "lat": 30.2672,
+     "lng": -97.7431,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": null,
+     "country": "China",
+     "country_code": "CN",
+     "address": "108/209, Block D, Di Park, No. 20 Guanghua Street, Chaoyang District, Beijing 100023",
+     "lat": 39.9057,
+     "lng": 116.3913,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": null,
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Unit 301, 3/F Tower A, One HarbourGate, 18 Hung Luen Road, Hung Hom, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "202, 2nd Floor, Delphi, C-Wing, Orchard Avenue, Hiranandani Business Park, Powai, Mumbai 400076",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shiba Daimon Bldg. 4F, 1-9-9 Shibadaimon, Minato-ku, Tokyo 105-0012",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": null,
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "617-624, Achasan-ro 17-gil, Seongdong-gu, Seoul 04799",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "190 Middle Road, Fortune Centre 12-07, Singapore 188979",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://corporate.ottobock.com/en/media/media-information",
+    "https://corporate.ottobock.com/en/company/locations",
+    "https://assets.ctfassets.net/6ip7bnhvpajs/5iwhNLif4o4EfrOnUrcR75/dec7cf448ce1e1698e25e7949c5605b1/2026_03_19_Ottobock_GB25_EN_NFR_FINAL.pdf",
+    "https://companiesmarketcap.com/ottobock/marketcap/",
+    "https://en.wikipedia.org/wiki/Duderstadt"
+   ],
+   "confidence": "high",
+   "id": "ottobock",
+   "segments": [
+    "h4_medtech_cov_world"
+   ]
+  },
+  {
    "name": "Paramount Bed",
    "aliases": [
     "Paramount Bed Holdings",
@@ -3942,13 +5275,91 @@
      "lng": 139.845352,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "Bekasi",
+     "region": "West Java",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "MM2100 Industrial Town Block M-1-1, Cikarang Barat, Bekasi 17530",
+     "lat": -6.2349,
+     "lng": 106.9923,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Wuxi",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "A-105 Xinmei Road, Wuxi National High-tech Zone, Wuxi",
+     "lat": 31.5492,
+     "lng": 120.0572,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bangkok",
+     "region": "",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "1007 Srinakarin Rd., Suanluang, Bangkok 10250",
+     "lat": 13.7563,
+     "lng": 100.5018,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "10 Kallang Ave #13-16, Aperia Tower 2, Singapore 339510",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": "",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Av. Insurgentes Sur 664, Piso 2 A, Col. del Valle Centro, 03100 Ciudad de México",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Laguna Hills",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "23046 Avenida De La Carlota, Suite 125, Laguna Hills, CA 92653",
+     "lat": 33.627326,
+     "lng": -117.721939,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Bawal",
+     "region": "Haryana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Plot no. 319, Sector 3, Phase II, Industrial Estate Bawal, Rewari, Haryana 123501",
+     "lat": 28.08,
+     "lng": 76.58,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.paramountbed-hd.co.jp/company/outline/",
     "https://www.paramount.co.jp/company/outline",
     "https://www.paramountbed-hd.co.jp/ir/",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=東京都江東区東砂2-14-5"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=東京都江東区東砂2-14-5",
+    "https://www.paramountbed-hd.co.jp/company/group/"
    ],
    "confidence": "high",
    "id": "paramount-bed",
@@ -4285,6 +5696,56 @@
    ]
   },
   {
+   "name": "Sanxin Medical",
+   "aliases": [
+    "Jiangxi Sanxin Medtec Co., Ltd.",
+    "Jiangxi Sanxin Medtec"
+   ],
+   "native_name": "江西三鑫医疗科技股份有限公司",
+   "website": "https://www.sanxin-med.com",
+   "category": "hospital_supplies",
+   "tags": [
+    "dialysis",
+    "infusion",
+    "cardiac_surgery",
+    "public"
+   ],
+   "founded": 1997,
+   "hq_city": "Nanchang",
+   "hq_country": "China",
+   "description": "Chinese maker of dialysis membranes, tubing and machines, infusion and injection sets, and disposables for open-heart surgery.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shenzhen Stock Exchange (300453)",
+   "employees": 2297,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Nanchang",
+     "region": "Jiangxi",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Fushan Avenue, Xiaolan Economic Development Zone, Nanchang County, Jiangxi",
+     "lat": 28.683,
+     "lng": 115.858,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://pdf.dfcfw.com/pdf/H2_AN202604261821590520_1.pdf",
+    "https://en.wikipedia.org/wiki/Nanchang",
+    "https://www.sanxin-med.com/"
+   ],
+   "confidence": "high",
+   "id": "sanxin-medical",
+   "segments": [
+    "h4_medtech_cov_world"
+   ]
+  },
+  {
    "name": "Science Corporation",
    "aliases": [
     "Science Corp",
@@ -4333,11 +5794,23 @@
      "lng": 2.3522,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Research Triangle Park",
+     "region": "North Carolina",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 35.90806,
+     "lng": -78.86278,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://science.xyz/company/",
-    "https://science.xyz/news/series-d/"
+    "https://science.xyz/news/series-d/",
+    "https://science.xyz/news/series-c/"
    ],
    "confidence": "high",
    "id": "science-corporation",
@@ -4992,6 +6465,105 @@
      "lng": -81.304455,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "St. Louis",
+     "region": "Missouri",
+     "country": "United States",
+     "country_code": "US",
+     "address": "7501 Page Avenue, St. Louis, MO 63133",
+     "lat": 38.62722,
+     "lng": -90.19778,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Plymouth",
+     "region": "Minnesota",
+     "country": "United States",
+     "country_code": "US",
+     "address": "14605 28th Ave N, Plymouth, MN 55447",
+     "lat": 45.010414,
+     "lng": -93.465498,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Conroe",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "3150 Pollok Dr, Conroe, TX 77303",
+     "lat": 30.351928,
+     "lng": -95.450109,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Richmond",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "503 Canal Boulevard, Richmond, CA 94804",
+     "lat": 37.92493,
+     "lng": -122.378279,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Quebec City",
+     "region": "Quebec",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "490 Boul. Armand-Paris, Quebec, QC G1C 8A3",
+     "lat": 46.81389,
+     "lng": -71.20806,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Guadalupe",
+     "region": "Nuevo León",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Parque Industrial Guadalupe, Av. Avante #790, Guadalupe, NL",
+     "lat": 25.6775,
+     "lng": -100.25972,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Leicester",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Chancery House, Rayns Way, Syston, Leicester LE7 1PF",
+     "lat": 52.6361,
+     "lng": -1.1331,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bishop's Stortford",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Unit 7 & 8 Dunmow Road, Bishop's Stortford CM23 5GZ",
+     "lat": 51.872,
+     "lng": 0.1725,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Pomezia",
+     "region": "Lazio",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via Laurentina 169, 00071 Pomezia",
+     "lat": 41.683,
+     "lng": 12.5,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -5483,6 +7055,57 @@
    ]
   },
   {
+   "name": "Well Lead Medical",
+   "aliases": [
+    "Well Lead Medical Co., Ltd.",
+    "Well Lead"
+   ],
+   "native_name": "广州维力医疗器械股份有限公司",
+   "website": "https://www.wellead.com",
+   "category": "hospital_supplies",
+   "tags": [
+    "catheters",
+    "anaesthesia",
+    "urology",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Guangzhou",
+   "hq_country": "China",
+   "description": "Chinese maker of urinary catheters, anaesthesia airway tubes, urological stone-surgery tools, respiratory and haemodialysis consumables.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shanghai Stock Exchange (603309)",
+   "employees": 2849,
+   "founders": [],
+   "products": [
+    "ClearPetra"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Guangzhou",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "No. 47 Guomao Avenue South, Hualong Town, Panyu District, Guangzhou 511434",
+     "lat": 23.13,
+     "lng": 113.26,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://pdf.dfcfw.com/pdf/H2_AN202604221821449125_1.pdf",
+    "https://www.wellead.com/en/"
+   ],
+   "confidence": "high",
+   "id": "well-lead-medical",
+   "segments": [
+    "h4_medtech_cov_world"
+   ]
+  },
+  {
    "name": "WS Audiology",
    "aliases": [
     "WSA",
@@ -5574,6 +7197,28 @@
      "lng": 120.6194,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 41.8781,
+     "lng": -87.6298,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Biñan",
+     "region": "Laguna",
+     "country": "Philippines",
+     "country_code": "PH",
+     "address": null,
+     "lat": 14.33,
+     "lng": 121.08,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -5582,12 +7227,112 @@
     "https://www.wsa.com/investors/reports/",
     "https://api.gleif.org/api/v1/lei-records/549300FM1G5Q7DY0FQ65",
     "https://en.wikipedia.org/wiki/Lynge,_Aller%C3%B8d",
-    "https://en.wikipedia.org/wiki/Erlangen"
+    "https://en.wikipedia.org/wiki/Erlangen",
+    "https://www.wsa.com/",
+    "https://www.wsa.com/investors/",
+    "https://en.wikipedia.org/wiki/Lynge%2C_Aller%C3%B8d"
    ],
    "confidence": "high",
    "id": "ws-audiology",
    "segments": [
     "h3_medtech_cov_3"
+   ]
+  },
+  {
+   "name": "Xiangyu Medical",
+   "aliases": [
+    "Henan Xiangyu Medical Equipment Co., Ltd."
+   ],
+   "native_name": "河南翔宇医疗设备股份有限公司",
+   "website": "https://www.xyyl.com",
+   "category": "hospital_supplies",
+   "tags": [
+    "rehabilitation",
+    "physiotherapy",
+    "public"
+   ],
+   "founded": 2002,
+   "hq_city": "Neihuang",
+   "hq_country": "China",
+   "description": "Chinese maker of rehabilitation equipment for hospitals: physiotherapy devices, training and assessment systems, and shockwave units.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shanghai Stock Exchange STAR Market (688626)",
+   "employees": 2195,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Neihuang",
+     "region": "Henan",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Middle section of Diku Avenue, Neihuang County, Anyang, Henan",
+     "lat": 35.972,
+     "lng": 114.901,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://pdf.dfcfw.com/pdf/H2_AN202604231821513670_1.pdf",
+    "https://www.xyyl.com/",
+    "https://en.wikipedia.org/wiki/Neihuang_County"
+   ],
+   "confidence": "high",
+   "id": "xiangyu-medical",
+   "segments": [
+    "h4_medtech_cov_world"
+   ]
+  },
+  {
+   "name": "Yuwell",
+   "aliases": [
+    "Jiangsu Yuyue Medical Equipment & Supply Co., Ltd.",
+    "Yuyue Medical"
+   ],
+   "native_name": "江苏鱼跃医疗设备股份有限公司",
+   "website": "https://www.yuwell.com",
+   "category": "hospital_supplies",
+   "tags": [
+    "respiratory",
+    "home_health",
+    "blood_glucose",
+    "public"
+   ],
+   "founded": 1998,
+   "hq_city": "Danyang",
+   "hq_country": "China",
+   "description": "Chinese maker of oxygen concentrators, ventilators, blood pressure monitors, glucose meters, defibrillators and other devices for homes and hospitals.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shenzhen Stock Exchange (002223)",
+   "employees": 6676,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Danyang",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "No. 1 Baisheng Road, Development Zone, Danyang, Jiangsu 212300",
+     "lat": 32.0,
+     "lng": 119.586,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://pdf.dfcfw.com/pdf/H2_AN202604241821559626_1.pdf",
+    "https://en.wikipedia.org/wiki/Danyang%2C_Jiangsu"
+   ],
+   "confidence": "medium",
+   "id": "yuwell",
+   "segments": [
+    "h4_medtech_cov_world"
    ]
   },
   {

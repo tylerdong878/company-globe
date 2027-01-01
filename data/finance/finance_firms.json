@@ -1,6 +1,156 @@
 {
  "firms": [
   {
+   "name": "360 ONE",
+   "aliases": [
+    "360 ONE WAM",
+    "360 ONE WAM Limited",
+    "IIFL Wealth"
+   ],
+   "native_name": null,
+   "website": "https://www.360.one",
+   "category": "asset_manager",
+   "tags": [
+    "wealth_management",
+    "mutual_funds",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Mumbai",
+   "hq_country": "India",
+   "description": "Indian wealth and asset manager serving wealthy families, institutions and companies through advisory, mutual funds, alternative funds and lending.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NSE (360ONE)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Mumbai",
+     "region": null,
+     "country": "India",
+     "country_code": "IN",
+     "address": "360 ONE Centre, Kamala City, Senapati Bapat Marg, Lower Parel, Mumbai 400013",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.360.one/about-us",
+    "https://www.360.one/wealth/reach-us",
+    "https://api.gleif.org/api/v1/lei-records/335800DDYMCDBO5OLL32",
+    "https://companiesmarketcap.com/india/largest-companies-in-india-by-market-cap/?page=2"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "360-one",
+   "segments": [
+    "f5_finance_cov_world"
+   ]
+  },
+  {
+   "name": "3i Group",
+   "aliases": [
+    "3i",
+    "3i Group plc"
+   ],
+   "native_name": null,
+   "website": "https://www.3i.com",
+   "category": "private_capital",
+   "tags": [
+    "buyout",
+    "growth_equity",
+    "infrastructure",
+    "public"
+   ],
+   "founded": 1945,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "description": "London-based investment company that invests in mid-market private equity and infrastructure businesses in Europe and North America.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on LSE (III)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "1 Knightsbridge, London SW1X 7LX",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Amsterdam",
+     "region": null,
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Cornelis Schuytstraat 74, 1071 JL Amsterdam",
+     "lat": 52.3676,
+     "lng": 4.9041,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "OpernTurm, Bockenheimer Landstraße 2-4, 60306 Frankfurt am Main",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": null,
+     "country": "United States",
+     "country_code": "US",
+     "address": "300 Park Avenue, 23rd Floor, New York, NY 10022",
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": "29 rue de Berri, 75008 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.3i.com/about-us/our-international-presence/",
+    "https://www.3i.com/about-us/our-history/",
+    "https://www.3i.com/about-us/at-a-glance/",
+    "https://companiesmarketcap.com/united-kingdom/largest-companies-in-the-uk-by-market-cap/?page=1"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "3i-group",
+   "segments": [
+    "f5_finance_cov_world"
+   ]
+  },
+  {
    "name": "Aberdeen Group",
    "aliases": [
     "abrdn",
@@ -271,6 +421,104 @@
    "id": "abn-amro",
    "segments": [
     "f1_finance_cov_banks_emea"
+   ]
+  },
+  {
+   "name": "Absa Group",
+   "aliases": [
+    "Absa",
+    "Absa Group Limited",
+    "Barclays Africa Group"
+   ],
+   "native_name": null,
+   "website": "https://www.absa.africa",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "wealth_management",
+    "public"
+   ],
+   "founded": 1986,
+   "hq_city": "Johannesburg",
+   "hq_country": "South Africa",
+   "description": "South African banking group offering retail, business, corporate and investment banking, insurance and wealth management across twelve African countries.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on JSE (ABG)",
+   "employees": 37033,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Johannesburg",
+     "region": null,
+     "country": "South Africa",
+     "country_code": "ZA",
+     "address": "7th Floor, Absa Towers West, 15 Troye Street, Johannesburg 2001",
+     "lat": -26.20444,
+     "lng": 28.04556,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "40 Bank Street, London E14 5NR",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": null,
+     "country": "United States",
+     "country_code": "US",
+     "address": "610 5th Avenue, Suite 405, New York, NY 10020",
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": null,
+     "country": "China",
+     "country_code": "CN",
+     "address": "Level 52, China World Tower A, 1 Jianguomenwai Avenue, Chaoyang District, Beijing 100020",
+     "lat": 39.9057,
+     "lng": 116.3913,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Prague",
+     "region": null,
+     "country": "Czech Republic",
+     "country_code": "CZ",
+     "address": "Milevská 2095/5, Krč, 140 00 Prague 4",
+     "lat": 50.0755,
+     "lng": 14.4378,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.absa.africa/about-us/country-operations/",
+    "https://www.absa.africa/wp-content/uploads/2026/04/Absa-Group-Limited-Integrated-Report.pdf",
+    "https://api.gleif.org/api/v1/lei-records/2138006IPPRD4N6XLT30",
+    "https://en.wikipedia.org/wiki/Absa_Group"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "absa-group",
+   "segments": [
+    "f5_finance_cov_world"
    ]
   },
   {
@@ -747,6 +995,219 @@
    "id": "advent-international",
    "segments": [
     "f1_finance_cov_pc"
+   ]
+  },
+  {
+   "name": "AEW Capital Management",
+   "aliases": [
+    "AEW"
+   ],
+   "native_name": null,
+   "website": "https://www.aew.com",
+   "category": "private_capital",
+   "tags": [
+    "real_estate"
+   ],
+   "founded": null,
+   "hq_city": "Boston",
+   "hq_country": "United States",
+   "description": "Real estate investment manager running private equity, debt and listed property strategies in North America, Europe and Asia Pacific.",
+   "parent": "Natixis Investment Managers",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2 Seaport Lane, Boston, MA 02210",
+     "lat": 42.349633,
+     "lng": -71.041009,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2121 Avenue of the Stars, Suite 3200, Los Angeles, CA 90067",
+     "lat": 34.054967,
+     "lng": -118.412448,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Denver",
+     "region": "CO",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1400 Wewatta Street, Suite 360, Denver, CO 80202",
+     "lat": 39.751056,
+     "lng": -105.003611,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "8 Bishopsgate, Level 42, London EC2N 4BQ",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": null,
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Amsterdam",
+     "region": null,
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Hildegard von Bingenstraat 44, 1081 LH Amsterdam",
+     "lat": 52.3676,
+     "lng": 4.9041,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Düsseldorf",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Steinstraße 1-3, 40212 Düsseldorf",
+     "lat": 51.2256,
+     "lng": 6.7767,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Neue Mainzer Str. 66, 60311 Frankfurt am Main",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Luxembourg",
+     "region": null,
+     "country": "Luxembourg",
+     "country_code": "LU",
+     "address": "35A boulevard Joseph II, L-1840 Luxembourg",
+     "lat": 49.6114,
+     "lng": 6.13,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": null,
+     "country": "Spain",
+     "country_code": "ES",
+     "address": null,
+     "lat": 40.4168,
+     "lng": -3.7038,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": null,
+     "country": "Italy",
+     "country_code": "IT",
+     "address": null,
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Warsaw",
+     "region": null,
+     "country": "Poland",
+     "country_code": "PL",
+     "address": null,
+     "lat": 52.2297,
+     "lng": 21.0122,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": null,
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Jardine House, 1 Connaught Place, Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": null,
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "518 Teheran-ro, Gangnam-gu, Seoul 06180",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": null,
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": null,
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.aew.com/",
+    "https://www.aew.com/about/contact",
+    "https://api.gleif.org/api/v1/lei-records/3B5ZL2FZXBHXIJJQRR52"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 82.4,
+   "aum_note": "USD 82.4bn at 30 Sep 2026, including AEW Europe, firm website",
+   "id": "aew-capital-management",
+   "segments": [
+    "f5_finance_cov_us"
    ]
   },
   {
@@ -1574,6 +2035,219 @@
    ]
   },
   {
+   "name": "Allspring Global Investments",
+   "aliases": [
+    "Allspring"
+   ],
+   "native_name": null,
+   "website": "https://www.allspringglobal.com",
+   "category": "asset_manager",
+   "tags": [
+    "mutual_funds",
+    "fixed_income"
+   ],
+   "founded": null,
+   "hq_city": "Charlotte",
+   "hq_country": "United States",
+   "description": "Independent asset manager running fixed income, equity, multi-asset and money-market strategies for institutions, intermediaries and individual investors.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Charlotte",
+     "region": "NC",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1415 Vantage Park, 3rd Floor, Charlotte, NC 28203",
+     "lat": 35.22722,
+     "lng": -80.84306,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "101 Seaport Blvd., 11th Floor, Boston, MA 02210",
+     "lat": 42.350094,
+     "lng": -71.042116,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "330 Madison Avenue, 35th Floor, New York, NY 10017",
+     "lat": 40.753459,
+     "lng": -73.978886,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Richmond",
+     "region": "VA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1402 Roseneath Rd, 2nd Floor, Richmond, VA 23230",
+     "lat": 37.569163,
+     "lng": -77.474785,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "525 Market Street, 12th Floor, San Francisco, CA 94105",
+     "lat": 37.790498,
+     "lng": -122.399628,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Minneapolis",
+     "region": "MN",
+     "country": "United States",
+     "country_code": "US",
+     "address": "800 LaSalle Avenue, Suite 1400, Minneapolis, MN 55402",
+     "lat": 44.976471,
+     "lng": -93.274609,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Milwaukee",
+     "region": "WI",
+     "country": "United States",
+     "country_code": "US",
+     "address": "417 E Chicago Street, Milwaukee, WI 53202",
+     "lat": 43.03268,
+     "lng": -87.905557,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "St. Louis",
+     "region": "MO",
+     "country": "United States",
+     "country_code": "US",
+     "address": "500 N Broadway, Suite 1650, St. Louis, MO 63102",
+     "lat": 38.629444,
+     "lng": -90.188336,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Indianapolis",
+     "region": "IN",
+     "country": "United States",
+     "country_code": "US",
+     "address": "310 East 96th Street, Suite 325, Indianapolis, IN 46240",
+     "lat": 39.927142,
+     "lng": -86.152329,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Lake Oswego",
+     "region": "OR",
+     "country": "United States",
+     "country_code": "US",
+     "address": "5335 Meadows Road, Suite 290, Lake Oswego, OR 97035",
+     "lat": 45.417731,
+     "lng": -122.733703,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Walnut Creek",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2001 N Main Street, Suite 600, Walnut Creek, CA 94596",
+     "lat": 37.906439,
+     "lng": -122.064553,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "30 Cannon Street, 3rd Floor, London EC4M 6XH",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Mainzer Landstraße 1, 60329 Frankfurt am Main",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": null,
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "15/F, AIA Central, 1 Connaught Road Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "88 Market Street, #21-29A CapitaSpring, Singapore 048948",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-8-3 Marunouchi, Chiyoda-ku, Tokyo 100-0005",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.allspringglobal.com/about-us/",
+    "https://www.allspringglobal.com/"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 603,
+   "aum_note": "USD 603bn assets under advisement at 30 Sep 2026 (discretionary and non-discretionary), firm website",
+   "id": "allspring-global-investments",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "American Express",
    "aliases": [
     "American Express Company",
@@ -1612,6 +2286,171 @@
      "lng": -74.006,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": "",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Phoenix",
+     "region": "Arizona",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 33.4483,
+     "lng": -112.0739,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Salt Lake City",
+     "region": "Utah",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7608,
+     "lng": -111.8911,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": null,
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": null,
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": "",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": null,
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": null,
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bengaluru",
+     "region": "",
+     "country": "India",
+     "country_code": "IN",
+     "address": null,
+     "lat": 12.9789,
+     "lng": 77.5917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": null,
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brighton",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 50.8208,
+     "lng": -0.1375,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": "",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": null,
+     "lat": 40.4168,
+     "lng": -3.7038,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": "",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Palo Alto",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.4419,
+     "lng": -122.143,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Charlotte",
+     "region": "North Carolina",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 35.22722,
+     "lng": -80.84306,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -1619,7 +2458,8 @@
     "https://www.americanexpress.com/en-us/company/our-business/",
     "https://www.americanexpress.com/en-us/company/",
     "https://en.wikipedia.org/wiki/American_Express",
-    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=1"
+    "https://companiesmarketcap.com/financial-services/largest-financial-service-companies-by-market-cap/?page=1",
+    "https://www.americanexpress.com/en-us/careers/locations/index.html/?intlink=us-amex-career-en-us-home-location"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -3037,6 +3877,138 @@
    "id": "ardian",
    "segments": [
     "f1_finance_cov_pc"
+   ]
+  },
+  {
+   "name": "AssetMark",
+   "aliases": [
+    "AssetMark, Inc.",
+    "AssetMark Financial Holdings"
+   ],
+   "native_name": null,
+   "website": "https://www.assetmark.com",
+   "category": "asset_manager",
+   "tags": [
+    "wealth_management"
+   ],
+   "founded": 1996,
+   "hq_city": "Concord",
+   "hq_country": "United States",
+   "description": "Wealth platform giving independent financial advisers managed portfolios, investment strategies, custody, technology and practice support.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Concord",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1655 Grant Street, Suite 1000, Concord, CA 94520",
+     "lat": 37.974856,
+     "lng": -122.031337,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Phoenix",
+     "region": "AZ",
+     "country": "United States",
+     "country_code": "US",
+     "address": "3200 N. Central Avenue, 7th Floor, Phoenix, AZ 85012",
+     "lat": 33.485333,
+     "lng": -112.073849,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "200 W Madison Street, Suite 2200, Chicago, IL 60606",
+     "lat": 41.882002,
+     "lng": -87.633902,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Charlotte",
+     "region": "NC",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2825 South Boulevard, Suite 500, Charlotte, NC 28209",
+     "lat": 35.199527,
+     "lng": -80.867186,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.assetmark.com/about",
+    "https://api.gleif.org/api/v1/lei-records/549300I37LWKSDSJ5585"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 180,
+   "aum_note": "USD 180bn+ of platform assets at 30 Jun 2026, firm website",
+   "id": "assetmark",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
+   "name": "Atlantic Union Bankshares",
+   "aliases": [
+    "Atlantic Union Bank"
+   ],
+   "native_name": null,
+   "website": "https://www.atlanticunionbank.com",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "wealth_management",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Richmond",
+   "hq_country": "United States",
+   "description": "Holding company for Atlantic Union Bank, a commercial bank serving consumers and businesses in Virginia, Maryland, North Carolina and Washington, DC.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NYSE (AUB)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Richmond",
+     "region": "VA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.5408,
+     "lng": -77.4367,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://investors.atlanticunionbank.com/",
+    "https://www.atlanticunionbank.com/",
+    "https://companiesmarketcap.com/atlantic-union-bankshares/marketcap/"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "atlantic-union-bankshares",
+   "segments": [
+    "f5_finance_cov_us"
    ]
   },
   {
@@ -5567,6 +6539,98 @@
    ]
   },
   {
+   "name": "Bayview Asset Management",
+   "aliases": [
+    "Bayview",
+    "Bayview Asset Management, LLC"
+   ],
+   "native_name": null,
+   "website": "https://www.bayview.com",
+   "category": "private_capital",
+   "tags": [
+    "credit",
+    "real_estate"
+   ],
+   "founded": 1993,
+   "hq_city": "Coral Gables",
+   "hq_country": "United States",
+   "description": "Alternative investment firm focused on residential, consumer and commercial credit, including whole loans, credit risk transfer, structured products and mortgage servicing rights.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Coral Gables",
+     "region": "FL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "4425 Ponce de Leon Boulevard, Coral Gables, FL 33146",
+     "lat": 25.7314,
+     "lng": -80.258327,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Geneva",
+     "region": null,
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": null,
+     "lat": 46.2018,
+     "lng": 6.1466,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Luxembourg",
+     "region": null,
+     "country": "Luxembourg",
+     "country_code": "LU",
+     "address": null,
+     "lat": 49.6114,
+     "lng": 6.13,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.bayview.com/"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 49.7,
+   "aum_note": "USD 49.7bn at 30 Sep 2026, firm website",
+   "id": "bayview-asset-management",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "BBVA",
    "aliases": [
     "Banco Bilbao Vizcaya Argentaria",
@@ -5759,6 +6823,177 @@
    "id": "bbva",
    "segments": [
     "f1_finance_cov_banks_emea"
+   ]
+  },
+  {
+   "name": "BGO",
+   "aliases": [
+    "BentallGreenOak",
+    "GreenOak"
+   ],
+   "native_name": null,
+   "website": "https://www.bgo.com",
+   "category": "private_capital",
+   "tags": [
+    "real_estate",
+    "private_credit"
+   ],
+   "founded": null,
+   "hq_city": "Miami Beach",
+   "hq_country": "United States",
+   "description": "Real estate investment manager running equity and debt strategies and property services for institutional and insurance clients in North America, Europe and Asia.",
+   "parent": "Sun Life",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Miami Beach",
+     "region": "FL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "555 Washington Avenue, Suite 240, Miami Beach, FL 33139",
+     "lat": 25.775056,
+     "lng": -80.133971,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "399 Park Avenue, 18th Floor, New York, NY 10022",
+     "lat": 40.759551,
+     "lng": -73.972164,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": null,
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1 York Street, Suite 1100, Toronto, ON M5J 0B6",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "72 Welbeck Street, London W1G 0AY",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Aoyama Building, 7th Floor, 1-2-3 Kita Aoyama, Minato-ku, Tokyo 107-0061",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "100 High Street, Suite 1800, Boston, MA 02110",
+     "lat": 42.354196,
+     "lng": -71.055238,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Santa Monica",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "100 Wilshire Blvd., Suite 270, Santa Monica, CA 90401",
+     "lat": 34.0195,
+     "lng": -118.4912,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1 California Street, Suite 1920, San Francisco, CA 94111",
+     "lat": 37.793598,
+     "lng": -122.39645,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Seattle",
+     "region": "WA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "601 Union St, Suite 5401, Seattle, WA 98101",
+     "lat": 47.610598,
+     "lng": -122.332331,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Bethesda",
+     "region": "MD",
+     "country": "United States",
+     "country_code": "US",
+     "address": "7315 Wisconsin Avenue, Suite 200W, Bethesda, MD 20814",
+     "lat": 38.982415,
+     "lng": -77.093174,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Calgary",
+     "region": null,
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "330 5th Avenue SW, Suite 2600, Calgary, AB T2P 0L4",
+     "lat": 51.0456,
+     "lng": -114.0575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Edmonton",
+     "region": null,
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "4803 87 Street, Suite 100, Edmonton, AB T6E 0V3",
+     "lat": 53.5344,
+     "lng": -113.4903,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.bgo.com/",
+    "https://bgo.com/contact-us",
+    "https://www.bgo.com/global-investment-platform"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 101,
+   "aum_note": "USD 101bn at 30 Sep 2026, firm website",
+   "id": "bgo",
+   "segments": [
+    "f5_finance_cov_us"
    ]
   },
   {
@@ -6568,12 +7803,37 @@
      "lng": 114.1588,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": null,
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 39.9057,
+     "lng": 116.3913,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": null,
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.bosera.com/english/index.html (headquarters, Hong Kong subsidiary, AUM)",
     "https://api.gleif.org/api/v1/lei-records/254900IISXKJ23FRVA82",
-    "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip"
+    "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
+    "https://www.bosera.com/english/index.html",
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_ch.htm",
+    "https://www.bosera.com/column/index.do?classid=0002000200020004"
    ],
    "confidence": "high",
    "aum_usd_bn": 220.4,
@@ -6581,6 +7841,97 @@
    "id": "bosera-asset-management",
    "segments": [
     "f4_finance_cov_4"
+   ]
+  },
+  {
+   "name": "Boston Partners",
+   "aliases": [
+    "Boston Partners Global Investors"
+   ],
+   "native_name": null,
+   "website": "https://www.bostonpartners.com",
+   "category": "asset_manager",
+   "tags": [
+    "long_short_equity"
+   ],
+   "founded": null,
+   "hq_city": "Boston",
+   "hq_country": "United States",
+   "description": "Value equity manager running US, global and long/short equity strategies for institutions and fund investors, including the WPG Partners small-cap team.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 191,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "One Beacon Street, 30th Floor, Boston, MA 02108",
+     "lat": 42.358163,
+     "lng": -71.060407,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "60 East 42nd Street, Suite 1550, New York, NY 10165",
+     "lat": 40.752636,
+     "lng": -73.979051,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "350 South Grand Avenue, Suite 1550, Los Angeles, CA 90071",
+     "lat": 34.052126,
+     "lng": -118.251952,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Greenbrae",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "100 Drakes Landing Road, Suite 360, Greenbrae, CA 94904",
+     "lat": 37.943707,
+     "lng": -122.517909,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "32 Cornhill, 4th Floor, London EC3V 3SG",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.boston-partners.com/about-us/",
+    "https://www.bostonpartners.com/contact/"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 149.3,
+   "aum_note": "USD 149.3bn at 30 Sep 2026, firm website",
+   "id": "boston-partners",
+   "segments": [
+    "f5_finance_cov_us"
    ]
   },
   {
@@ -6632,6 +7983,78 @@
    "id": "boubyan-bank",
    "segments": [
     "f2_finance_cov_banks2"
+   ]
+  },
+  {
+   "name": "Bouwinvest",
+   "aliases": [
+    "Bouwinvest Real Estate Investors"
+   ],
+   "native_name": null,
+   "website": "https://bouwinvest.com",
+   "category": "private_capital",
+   "tags": [
+    "real_estate"
+   ],
+   "founded": null,
+   "hq_city": "Amsterdam",
+   "hq_country": "Netherlands",
+   "description": "Dutch real-estate investment manager running residential, retail, office and healthcare funds and international mandates for institutional investors.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Amsterdam",
+     "region": null,
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "La Guardiaweg 4, 1043 DG Amsterdam",
+     "lat": 52.3676,
+     "lng": 4.9041,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Sydney",
+     "region": null,
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "5 Martin Place, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": null,
+     "country": "United States",
+     "country_code": "US",
+     "address": "1230 Avenue of the Americas, 16th Floor, Suite 1627, New York, NY 10020",
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://bouwinvest.com/",
+    "https://bouwinvest.com/about-us/",
+    "https://bouwinvest.com/contact/",
+    "https://search.gleif.org/#/record/724500DNRZD6KJJAMI37",
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 21.1,
+   "aum_note": "EUR 18.5bn at half-year 2026 (30 Jun 2026), company site",
+   "id": "bouwinvest",
+   "segments": [
+    "f5_finance_cov_world"
    ]
   },
   {
@@ -7227,6 +8650,190 @@
    ]
   },
   {
+   "name": "CBRE Investment Management",
+   "aliases": [
+    "CBRE IM",
+    "CBRE Global Investors"
+   ],
+   "native_name": null,
+   "website": "https://www.cbreim.com",
+   "category": "private_capital",
+   "tags": [
+    "real_estate",
+    "infrastructure"
+   ],
+   "founded": null,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Real assets manager investing in real estate and infrastructure equity, credit and listed securities for institutions and private clients.",
+   "parent": "CBRE Group",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "390 Park Avenue, 9th Floor, New York, NY 10022",
+     "lat": 40.75945,
+     "lng": -73.972412,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.cbreim.com/",
+    "https://www.cbreim.com/about-us",
+    "https://www.cbreim.com/contact-us"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 155.5,
+   "aum_note": "USD 155.5bn at 30 Sep 2026, firm website",
+   "id": "cbre-investment-management",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
+   "name": "Centerbridge Partners",
+   "aliases": [
+    "Centerbridge"
+   ],
+   "native_name": null,
+   "website": "https://www.centerbridge.com",
+   "category": "private_capital",
+   "tags": [
+    "buyout",
+    "private_credit",
+    "real_estate"
+   ],
+   "founded": 2005,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Private investment firm combining private equity, private credit and real estate strategies for institutional investors.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "375 Park Avenue, New York, NY 10152",
+     "lat": 40.758771,
+     "lng": -73.972736,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "10 New Burlington Street, 2nd Floor, London W1S 3BE",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Luxembourg",
+     "region": null,
+     "country": "Luxembourg",
+     "country_code": "LU",
+     "address": "8-10 rue Genistre, L-1623 Luxembourg",
+     "lat": 49.6114,
+     "lng": 6.13,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": null,
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "45/F, Lee Garden One, 33 Hysan Avenue, Causeway Bay, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.centerbridge.com/",
+    "https://www.centerbridge.com/contact",
+    "https://www.centerbridge.com/our-firm",
+    "https://api.gleif.org/api/v1/lei-records/549300ZL7JBNXD8MIL95"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 52,
+   "aum_note": "USD 52bn at 30 Sep 2026, firm website",
+   "id": "centerbridge-partners",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
+   "name": "Central Bancompany",
+   "aliases": [
+    "Central Bank (Missouri)"
+   ],
+   "native_name": null,
+   "website": "https://www.centralbank.net",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Jefferson City",
+   "hq_country": "United States",
+   "description": "Missouri-based bank holding company whose Central Bank offers consumer, commercial and wealth services across several Midwestern and neighbouring states.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (CBC)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Jefferson City",
+     "region": "MO",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 38.56778,
+     "lng": -92.17583,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.centralbank.net/central-bancompany/",
+    "https://companiesmarketcap.com/central-bancompany/marketcap/",
+    "https://en.wikipedia.org/wiki/Jefferson_City,_Missouri"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "central-bancompany",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "Cerberus Capital Management",
    "aliases": [
     "Cerberus"
@@ -7373,6 +8980,117 @@
    "id": "cerberus-capital-management",
    "segments": [
     "f1_finance_cov_pc"
+   ]
+  },
+  {
+   "name": "Charter Hall",
+   "aliases": [
+    "Charter Hall Group"
+   ],
+   "native_name": null,
+   "website": "https://www.charterhall.com.au",
+   "category": "private_capital",
+   "tags": [
+    "real_estate",
+    "public"
+   ],
+   "founded": 1991,
+   "hq_city": "Sydney",
+   "hq_country": "Australia",
+   "description": "Australian property fund manager investing in industrial, office, convenience retail and social infrastructure property for institutions and private investors.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on ASX (CHC)",
+   "employees": null,
+   "founders": [
+    "André Biet",
+    "David Southon",
+    "Cedric Fuchs"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Sydney",
+     "region": null,
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 20, No. 1 Martin Place, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Melbourne",
+     "region": null,
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 23, 130 Lonsdale Street, Melbourne VIC 3000",
+     "lat": -37.8142,
+     "lng": 144.9631,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brisbane",
+     "region": "QLD",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 3, The Annex, 275 George Street, Brisbane QLD 4000",
+     "lat": -27.4678,
+     "lng": 153.0281,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Perth",
+     "region": "WA",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 1, 306 Murray Street, Perth WA 6000",
+     "lat": -32.0,
+     "lng": 115.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Adelaide",
+     "region": "SA",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "GPO Exchange, 10 Franklin Street, Adelaide SA 5000",
+     "lat": -34.9275,
+     "lng": 138.6,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Canberra",
+     "region": "ACT",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 5, 4 Mort Street, Canberra ACT 2601",
+     "lat": -35.2931,
+     "lng": 149.1269,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.charterhall.com.au/contact-us",
+    "https://www.charterhall.com.au/investor-centre/Charter-Hall-Group/results-presentations",
+    "https://www.charterhall.com.au/why-charter-hall/people-and-values/About-Us",
+    "https://en.wikipedia.org/wiki/Charter_Hall_Group",
+    "https://companiesmarketcap.com/australia/largest-companies-in-australia-by-market-cap/?page=1",
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_al.htm"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 65.2,
+   "aum_note": "AUD 94.3bn funds under management at 30 Jun 2026, FY26 results page",
+   "id": "charter-hall",
+   "segments": [
+    "f5_finance_cov_world"
    ]
   },
   {
@@ -7682,6 +9400,102 @@
    "id": "china-zheshang-bank",
    "segments": [
     "f1_finance_cov_banks_apac"
+   ]
+  },
+  {
+   "name": "CI Financial",
+   "aliases": [
+    "CI Financial Corp.",
+    "CI Global Asset Management"
+   ],
+   "native_name": null,
+   "website": "https://www.cifinancial.com",
+   "category": "asset_manager",
+   "tags": [
+    "wealth_management",
+    "mutual_funds",
+    "etf"
+   ],
+   "founded": 1965,
+   "hq_city": "Toronto",
+   "hq_country": "Canada",
+   "description": "Canadian asset and wealth management group offering funds, financial advice and private-wealth services to investors and advisers.",
+   "parent": "Mubadala Capital",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Toronto",
+     "region": null,
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "15 York Street, 2nd Floor, Toronto, ON M5J 0A3",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.3601,
+     "lng": -71.0589,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": null,
+     "country": "Australia",
+     "country_code": "AU",
+     "address": null,
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brisbane",
+     "region": null,
+     "country": "Australia",
+     "country_code": "AU",
+     "address": null,
+     "lat": -27.4678,
+     "lng": 153.0281,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": null,
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": null,
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.cifinancial.com/",
+    "https://www.cifinancial.com/ci-financial/ca/en/contact-us.html",
+    "https://www.cifinancial.com/ci-financial/ca/en/about-us.html",
+    "https://api.gleif.org/api/v1/lei-records/549300M9W7JJQSVCEM78"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 400,
+   "aum_note": "CAD 550bn+ at August 2025 (about USD 400bn), firm website",
+   "id": "ci-financial",
+   "segments": [
+    "f5_finance_cov_us"
    ]
   },
   {
@@ -8368,6 +10182,61 @@
    ]
   },
   {
+   "name": "Commercial Bank (Qatar)",
+   "aliases": [
+    "The Commercial Bank (P.S.Q.C.)",
+    "Commercial Bank of Qatar",
+    "CBQ"
+   ],
+   "native_name": null,
+   "website": "https://www.cbq.qa",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "public"
+   ],
+   "founded": 1975,
+   "hq_city": "Doha",
+   "hq_country": "Qatar",
+   "description": "Qatari conventional bank offering personal, corporate and premium banking, trade finance and investment services.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on the Qatar Stock Exchange (CBQK)",
+   "employees": null,
+   "founders": [
+    "Hussain Alfardan"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Doha",
+     "region": null,
+     "country": "Qatar",
+     "country_code": "QA",
+     "address": "Commercial Bank Plaza, Building No. 14, Zone No. 60, Street No. 945, Doha",
+     "lat": 25.2867,
+     "lng": 51.5333,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.cbq.com.qa/en/about-us/who-we-are",
+    "https://api.gleif.org/api/v1/lei-records/2138004FUUD4I7X8H721",
+    "https://en.wikipedia.org/wiki/Commercial_Bank_of_Qatar",
+    "https://companiesmarketcap.com/qatar/largest-companies-in-qatar-by-market-cap/?page=1"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "commercial-bank-qatar",
+   "segments": [
+    "f5_finance_cov_world"
+   ]
+  },
+  {
    "name": "Commercial Bank of Dubai",
    "aliases": [
     "CBD",
@@ -8666,13 +10535,70 @@
      "lng": -72.67417,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "22 Boston Wharf Road, 7th Floor, Boston, MA 02210",
+     "lat": 42.349917,
+     "lng": -71.047025,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "250 Park Avenue, 15th Floor, New York, NY 10177",
+     "lat": 40.755047,
+     "lng": -73.975625,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "24 Monument Street, London EC3R 8AJ",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cologne",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Gertrudenstrasse 30-36, 50667 Cologne",
+     "lat": 50.9364,
+     "lng": 6.9528,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": null,
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Man Yee Building, 68 Des Voeux Road Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.conning.com/about-us",
     "https://api.gleif.org/api/v1/lei-records/549300ZOGI4KK37BDV40",
     "https://api.gleif.org/api/v1/lei-records/549300Z270AD04I6HY87",
-    "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut"
+    "https://en.wikipedia.org/wiki/Hartford%2C_Connecticut",
+    "https://www.conning.com/about-us/contact-us",
+    "https://en.wikipedia.org/wiki/Hartford,_Connecticut"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -9841,6 +11767,59 @@
    ]
   },
   {
+   "name": "DekaBank",
+   "aliases": [
+    "Deka-Gruppe",
+    "Deka Group",
+    "DekaBank Deutsche Girozentrale"
+   ],
+   "native_name": null,
+   "website": "https://www.deka.de",
+   "category": "asset_manager",
+   "tags": [
+    "mutual_funds",
+    "real_estate",
+    "savings_banks_group"
+   ],
+   "founded": null,
+   "hq_city": "Frankfurt",
+   "hq_country": "Germany",
+   "description": "Securities house of the German savings banks, running investment funds, real-estate funds and certificates for retail and institutional clients.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Owned by the German savings banks (Sparkassen-Finanzgruppe)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Frankfurt",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Große Gallusstraße 14, 60315 Frankfurt am Main",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.deka.de/deka-gruppe/footer-deka-gruppe/impressum",
+    "https://www.deka.de/deka-gruppe/media-and-research/presseportal/pressearchiv/2026/anleger-setzen-beim-vermoegensaufbau-weiter-auf-die-deka",
+    "https://search.gleif.org/#/record/0W2PZJM8XOY22M4GG883",
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 551.8,
+   "aum_note": "EUR 486.4bn at 30 Sep 2026, nine-month results release of 17 Nov 2026",
+   "id": "dekabank",
+   "segments": [
+    "f5_finance_cov_world"
+   ]
+  },
+  {
    "name": "Deutsche Bank",
    "aliases": [
     "Deutsche Bank AG"
@@ -10155,6 +12134,323 @@
    ]
   },
   {
+   "name": "Dexus",
+   "aliases": [
+    "Dexus Funds Management"
+   ],
+   "native_name": null,
+   "website": "https://www.dexus.com",
+   "category": "private_capital",
+   "tags": [
+    "real_estate",
+    "infrastructure"
+   ],
+   "founded": null,
+   "hq_city": "Sydney",
+   "hq_country": "Australia",
+   "description": "Australian real-asset group that owns property and manages office, industrial, healthcare, retail and infrastructure funds for third-party investors.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on the ASX (DXS)",
+   "employees": 836,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Sydney",
+     "region": null,
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 30, Quay Quarter Tower, 50 Bridge Street, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Melbourne",
+     "region": null,
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 5, 80 Collins Street, South Tower, Melbourne VIC 3000",
+     "lat": -37.8142,
+     "lng": 144.9631,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brisbane",
+     "region": "QLD",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 12, Waterfront Place, 1 Eagle Street, Brisbane QLD 4000",
+     "lat": -27.4678,
+     "lng": 153.0281,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Perth",
+     "region": "WA",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 16, 240 St Georges Terrace, Perth WA 6000",
+     "lat": -32.0,
+     "lng": 115.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Auckland",
+     "region": null,
+     "country": "New Zealand",
+     "country_code": "NZ",
+     "address": "Level 8, 139 Quay Street, Auckland 1010",
+     "lat": -36.8485,
+     "lng": 174.7633,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.dexus.com/who-we-are.html",
+    "https://www.dexus.com/get-in-touch.html",
+    "https://search.gleif.org/#/record/5493005UQQH1RQ203J59",
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_al.htm"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": 35.5,
+   "aum_note": "AUD 51.4bn total funds under management at 30 Jun 2026, of which AUD 36.1bn managed for third parties, company who-we-are page",
+   "id": "dexus",
+   "segments": [
+    "f5_finance_cov_world"
+   ]
+  },
+  {
+   "name": "Diameter Capital Partners",
+   "aliases": [
+    "Diameter",
+    "Diameter Capital Partners LP"
+   ],
+   "native_name": null,
+   "website": "https://www.diametercap.com",
+   "category": "hedge_fund",
+   "tags": [
+    "credit",
+    "event_driven"
+   ],
+   "founded": 2017,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Global credit manager running a long/short credit fund, drawdown dislocation funds and structured credit vehicles.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [
+    "Scott Goodwin",
+    "Jonathan Lewinsohn"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "50 Hudson Yards, 66th Floor, New York, NY 10001",
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "23 Hill Street, 2nd Floor, London W1J 5LW",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "West Palm Beach",
+     "region": "FL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "180 Lakeview Avenue, Suite 820, West Palm Beach, FL 33401",
+     "lat": 26.706115,
+     "lng": -80.050197,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.diametercap.com/",
+    "https://www.diametercap.com/articles/diameter-capital-raises-4-5-billion-in-new-commitments-for-dislocation-strategy-surpassing-hard-cap",
+    "https://api.gleif.org/api/v1/lei-records/549300JHKZVLL3BL6263"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 25,
+   "aum_note": "USD 25bn firmwide, firm press release of 13 Nov 2025",
+   "id": "diameter-capital-partners",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
+   "name": "DigitalBridge",
+   "aliases": [
+    "DigitalBridge Group, Inc.",
+    "Colony Capital"
+   ],
+   "native_name": null,
+   "website": "https://www.digitalbridge.com",
+   "category": "private_capital",
+   "tags": [
+    "infrastructure"
+   ],
+   "founded": null,
+   "hq_city": "Boca Raton",
+   "hq_country": "United States",
+   "description": "Alternative asset manager investing in digital infrastructure such as data centers, cell towers, fiber networks and edge infrastructure.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Boca Raton",
+     "region": "FL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "750 Park of Commerce Drive, Suite 210, Boca Raton, FL 33487",
+     "lat": 26.400539,
+     "lng": -80.101469,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "590 Madison Avenue, 34th Floor, New York, NY 10022",
+     "lat": 40.76205,
+     "lng": -73.97262,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "725 S Figueroa St, 20th Floor, Los Angeles, CA 90017",
+     "lat": 34.049048,
+     "lng": -118.260252,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Denver",
+     "region": "CO",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2000 S Colorado Blvd, Suite 1280, Denver, CO 80222",
+     "lat": 39.680262,
+     "lng": -104.940578,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "9 Bressenden Place, London SW1E 5BY",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "88 Market Street, #43-01 CapitaSpring, Singapore 048948",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Luxembourg",
+     "region": null,
+     "country": "Luxembourg",
+     "country_code": "LU",
+     "address": "6B rue du Fort Niedergrünewald, L-2226 Luxembourg",
+     "lat": 49.6114,
+     "lng": 6.13,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": null,
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Avenida General Perón 29, 16th Floor, 28020 Madrid",
+     "lat": 40.4168,
+     "lng": -3.7038,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Abu Dhabi",
+     "region": null,
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Al Maqam Tower, 11th Floor, ADGM, Al Maryah Island, Abu Dhabi",
+     "lat": 24.4539,
+     "lng": 54.3773,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-16-5 Nishishinbashi, Minato-ku, Tokyo 105-0003",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.digitalbridge.com/",
+    "https://www.digitalbridge.com/contact",
+    "https://api.gleif.org/api/v1/lei-records/549300XG87L902AGBO89"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 120.6,
+   "aum_note": "USD 120.56bn at 30 Jun 2026, firm website",
+   "id": "digitalbridge",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "DNB",
    "aliases": [
     "DNB Bank ASA"
@@ -10342,6 +12638,54 @@
    ]
   },
   {
+   "name": "Dukhan Bank",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.dukhanbank.com",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Doha",
+   "hq_country": "Qatar",
+   "description": "Qatari Shari'ah-compliant bank formed by the merger of Barwa Bank and International Bank of Qatar, serving retail, private and corporate clients.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on the Qatar Stock Exchange (DUBK)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Doha",
+     "region": null,
+     "country": "Qatar",
+     "country_code": "QA",
+     "address": "Old Ghanem Building No. 47, Street No. 119, Doha",
+     "lat": 25.2867,
+     "lng": 51.5333,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.dukhanbank.com/about-us",
+    "https://api.gleif.org/api/v1/lei-records/254900QN4LRSP4RV8D17",
+    "https://companiesmarketcap.com/qatar/largest-companies-in-qatar-by-market-cap/?page=1"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "dukhan-bank",
+   "segments": [
+    "f5_finance_cov_world"
+   ]
+  },
+  {
    "name": "DWS Group",
    "aliases": [
     "Deutsche Asset Management",
@@ -10394,6 +12738,58 @@
    "id": "dws-group",
    "segments": [
     "f1_finance_cov_am"
+   ]
+  },
+  {
+   "name": "E Fund Management",
+   "aliases": [
+    "E Fund",
+    "E Fund Management Co., Ltd."
+   ],
+   "native_name": "易方达基金管理有限公司",
+   "website": "https://www.efunds.com.cn",
+   "category": "asset_manager",
+   "tags": [
+    "mutual_funds",
+    "etf",
+    "fixed_income"
+   ],
+   "founded": 2001,
+   "hq_city": "Guangzhou",
+   "hq_country": "China",
+   "description": "Chinese mutual-fund and asset manager running equity, bond, index and money-market funds and mandates for individual and institutional investors.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Privately held",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Guangzhou",
+     "region": null,
+     "country": "China",
+     "country_code": "CN",
+     "address": "47-53/F, 21 Zhujiang West Road, Tianhe District, Guangzhou 510623",
+     "lat": 23.1291,
+     "lng": 113.2644,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.efunds.com.cn/en/",
+    "https://www.efunds.com.cn/en/lm/aboutus/",
+    "https://www.efunds.com.cn/en/lm/aboutus/contactus/",
+    "https://api.gleif.org/api/v1/lei-records/254900CUR8CWXNKSKE37"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 652,
+   "aum_note": "Approximately RMB 4.4tn (USD 652bn) at 30 Sep 2026, company website",
+   "id": "e-fund-management",
+   "segments": [
+    "f5_finance_cov_world"
    ]
   },
   {
@@ -10495,6 +12891,56 @@
    "id": "east-west-bancorp",
    "segments": [
     "f1_finance_cov_banks_amer"
+   ]
+  },
+  {
+   "name": "Eastspring Investments",
+   "aliases": [
+    "Eastspring"
+   ],
+   "native_name": null,
+   "website": "https://www.eastspring.com",
+   "category": "asset_manager",
+   "tags": [
+    "mutual_funds",
+    "fixed_income",
+    "division"
+   ],
+   "founded": 1994,
+   "hq_city": "Singapore",
+   "hq_country": "Singapore",
+   "description": "Asian asset manager owned by Prudential plc, managing equity, fixed-income, multi-asset and quantitative funds for institutions and individuals.",
+   "parent": "Prudential plc",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "7 Straits View, #09-01 Marina One East Tower, Singapore 018936",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.eastspring.com/about-us/company-overview",
+    "https://www.eastspring.com/docs/librariesprovider6/eastspring-documents/2026/eastspring-investments-corporate-factsheet-(as-at-30-september-2026).pdf",
+    "https://api.gleif.org/api/v1/lei-records/549300T0KLGA41EVVR68"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 286,
+   "aum_note": "USD 286bn at 30 Sep 2026, company website",
+   "id": "eastspring-investments",
+   "segments": [
+    "f5_finance_cov_world"
    ]
   },
   {
@@ -11934,6 +14380,160 @@
      "lng": -71.54944,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Denver",
+     "region": "CO",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 39.7392,
+     "lng": -104.9903,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jacksonville",
+     "region": "FL",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 30.3322,
+     "lng": -81.6557,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Covington",
+     "region": "KY",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 39.03333,
+     "lng": -84.51667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Merrimack",
+     "region": "NH",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.86639,
+     "lng": -71.49361,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Albuquerque",
+     "region": "NM",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 35.0844,
+     "lng": -106.6517,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jersey City",
+     "region": "NJ",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7178,
+     "lng": -74.0431,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Westlake",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 32.99722,
+     "lng": -97.20833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Salt Lake City",
+     "region": "UT",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7608,
+     "lng": -111.891,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dublin",
+     "region": null,
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": null,
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Galway",
+     "region": null,
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": null,
+     "lat": 53.27194,
+     "lng": -9.04889,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bengaluru",
+     "region": null,
+     "country": "India",
+     "country_code": "IN",
+     "address": null,
+     "lat": 12.9789,
+     "lng": 77.5917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chennai",
+     "region": null,
+     "country": "India",
+     "country_code": "IN",
+     "address": null,
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kronberg im Taunus",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 50.183,
+     "lng": 8.5,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -11942,7 +14542,10 @@
     "https://api.gleif.org/api/v1/lei-records/6X064LF7Y6B4DKF2GZ26",
     "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress",
     "https://en.wikipedia.org/wiki/Fidelity_Investments",
-    "https://en.wikipedia.org/wiki/Smithfield,_Rhode_Island"
+    "https://en.wikipedia.org/wiki/Smithfield,_Rhode_Island",
+    "https://jobs.fidelity.com/en/locations/",
+    "https://en.wikipedia.org/wiki/Covington,_Kentucky",
+    "https://en.wikipedia.org/wiki/Kronberg_im_Taunus"
    ],
    "confidence": "high",
    "id": "fidelity-investments",
@@ -12399,6 +15002,146 @@
    ]
   },
   {
+   "name": "First Eagle Investments",
+   "aliases": [
+    "First Eagle Investment Management",
+    "First Eagle"
+   ],
+   "native_name": null,
+   "website": "https://www.firsteagle.com",
+   "category": "asset_manager",
+   "tags": [
+    "mutual_funds",
+    "private_credit"
+   ],
+   "founded": null,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Independent asset manager offering value-oriented equity and multi-asset funds and alternative credit, with units including Napier Park and Diamond Hill.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 684,
+   "founders": [],
+   "products": [
+    "First Eagle Global Fund",
+    "First Eagle Overseas Fund"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1345 Avenue of the Americas, New York, NY 10105",
+     "lat": 40.762666,
+     "lng": -73.978489,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "500 Boylston Street, Suite 1250, Boston, MA 02116",
+     "lat": 42.350885,
+     "lng": -71.074228,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "227 W. Monroe Street, Suite 3800, Chicago, IL 60606",
+     "lat": 41.880597,
+     "lng": -87.634226,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Columbus",
+     "region": "OH",
+     "country": "United States",
+     "country_code": "US",
+     "address": "325 John H. McConnell Blvd, Suite 200, Columbus, OH 43215",
+     "lat": 39.967747,
+     "lng": -83.007728,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Coral Gables",
+     "region": "FL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "355 Alhambra Circle, Suite 1340, Coral Gables, FL 33134",
+     "lat": 25.751957,
+     "lng": -80.261887,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "5 Hanover Square, London W1S 1HE",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Geneva",
+     "region": null,
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Place de la Synagogue 5, 1204 Geneva",
+     "lat": 46.2018,
+     "lng": 6.1466,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Munich",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Luisenstr. 14, 80333 Munich",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Zug",
+     "region": null,
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Alpenstrasse 4, 6300 Zug (Napier Park Global Capital)",
+     "lat": 47.1667,
+     "lng": 8.5167,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.firsteagle.com/about-us",
+    "https://www.firsteagle.com/contact-us"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 216,
+   "aum_note": "USD 216bn of assets under management and advisement at 30 Sep 2026, firm website",
+   "id": "first-eagle-investments",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "First Horizon",
    "aliases": [
     "First Horizon Corporation",
@@ -12558,6 +15301,200 @@
    ]
   },
   {
+   "name": "Future Standard",
+   "aliases": [
+    "FS Investments",
+    "Portfolio Advisors"
+   ],
+   "native_name": null,
+   "website": "https://www.futurestandard.com",
+   "category": "private_capital",
+   "tags": [
+    "private_credit",
+    "secondaries",
+    "real_estate"
+   ],
+   "founded": null,
+   "hq_city": "Philadelphia",
+   "hq_country": "United States",
+   "description": "Alternative asset manager focused on the US middle market, investing in private credit, private equity, secondaries and real estate for institutions and wealth clients.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Philadelphia",
+     "region": "PA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "3025 JFK Boulevard, Philadelphia, PA 19104",
+     "lat": 39.956185,
+     "lng": -75.185617,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Darien",
+     "region": "CT",
+     "country": "United States",
+     "country_code": "US",
+     "address": "9 Old Kings Highway South, Darien, CT 06820",
+     "lat": 41.075943,
+     "lng": -73.469062,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Dallas",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "100 Crescent Court, Suite 800, Dallas, TX 75201",
+     "lat": 32.794463,
+     "lng": -96.803317,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "10 East 53rd Street, New York, NY 10022",
+     "lat": 40.760114,
+     "lng": -73.975265,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Orlando",
+     "region": "FL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "111 North Orange Avenue, Suite 1050, Orlando, FL 32801",
+     "lat": 28.543699,
+     "lng": -81.37896,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Stamford",
+     "region": "CT",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1 Landmark Square, Suite 2200, Stamford, CT 06901",
+     "lat": 41.0534,
+     "lng": -73.5387,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "14 Curzon Street, London W1J 5HN",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Zurich",
+     "region": null,
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Brandschenkestrasse 47, 8002 Zurich",
+     "lat": 47.3744,
+     "lng": 8.5411,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": null,
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Index Tower, Level 4, Unit 417, DIFC, Dubai",
+     "lat": 25.2048,
+     "lng": 55.2708,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": null,
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "16/F, The HK Club Building, 3A Chater Road, Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": null,
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "S-Tower, 22nd Floor, 82 Saemunan-ro, Jongno-gu, Seoul 03185",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "1 Raffles Quay, North Tower, Level 49, Singapore 048583",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Sanno Park Tower, Level 3, 2-11-1 Nagata-cho, Chiyoda-ku, Tokyo 100-6162",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bengaluru",
+     "region": null,
+     "country": "India",
+     "country_code": "IN",
+     "address": "Zinnia 8C, 6th Floor, Embassy Tech Village, Devarabisanahalli, Bellandur, Bengaluru 560103",
+     "lat": 12.9789,
+     "lng": 77.5917,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.futurestandard.com/",
+    "https://www.futurestandard.com/contact",
+    "https://www.futurestandard.com/who-we-are"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 95,
+   "aum_note": "USD 95bn at 30 Sep 2026 (estimate), firm website",
+   "id": "future-standard",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "Garanti BBVA",
    "aliases": [
     "Türkiye Garanti Bankası A.Ş.",
@@ -12608,6 +15545,146 @@
    "id": "garanti-bbva",
    "segments": [
     "f2_finance_cov_banks2"
+   ]
+  },
+  {
+   "name": "GCM Grosvenor",
+   "aliases": [
+    "GCMG",
+    "Grosvenor Capital Management"
+   ],
+   "native_name": null,
+   "website": "https://www.gcmgrosvenor.com",
+   "category": "private_capital",
+   "tags": [
+    "secondaries",
+    "infrastructure",
+    "private_credit",
+    "public"
+   ],
+   "founded": 1971,
+   "hq_city": "Chicago",
+   "hq_country": "United States",
+   "description": "Alternative investment manager building private equity, infrastructure, credit, real estate and absolute-return portfolios, mostly as customized separate accounts for institutions.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (GCMG)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "900 North Michigan Avenue, Suite 1100, Chicago, IL 60611",
+     "lat": 41.8781,
+     "lng": -87.6298,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "767 Fifth Avenue, 11th Floor, New York, NY 10153",
+     "lat": 40.764201,
+     "lng": -73.972985,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": null,
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "161 Bay Street, 27th Floor, Toronto, ON M5J 2S1",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "25 Sackville Street, London W1S 3AX",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Neue Mainzer Strasse 6-10, 60311 Frankfurt am Main",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Roppongi First Building, 1-9-9 Roppongi, Minato-ku, Tokyo 106-0032",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": null,
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Two International Finance Centre, 8 Finance Street, Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": null,
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "Tower 1, Gran Seoul Building, 33 Jong-ro, Jongno-gu, Seoul 03159",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": null,
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 26, 1 Bligh Street, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.gcmgrosvenor.com/",
+    "https://www.gcmgrosvenor.com/contact-us/",
+    "https://www.gcmgrosvenor.com/who-we-are/"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 98,
+   "aum_note": "USD 98bn at 30 Sep 2026, firm website",
+   "id": "gcm-grosvenor",
+   "segments": [
+    "f5_finance_cov_us"
    ]
   },
   {
@@ -13114,6 +16191,176 @@
    ]
   },
   {
+   "name": "GoldenTree Asset Management",
+   "aliases": [
+    "GoldenTree"
+   ],
+   "native_name": null,
+   "website": "https://www.goldentree.com",
+   "category": "private_capital",
+   "tags": [
+    "credit",
+    "private_credit"
+   ],
+   "founded": 2000,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Employee-owned credit manager investing in public and private corporate credit, structured credit, distressed debt, emerging markets and real estate.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Private, employee-owned",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "767 Fifth Avenue, 44th Floor, New York, NY 10153",
+     "lat": 40.764201,
+     "lng": -73.972985,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "West Palm Beach",
+     "region": "FL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "180 Lakeview Ave, 19th Floor, West Palm Beach, FL 33401",
+     "lat": 26.706115,
+     "lng": -80.050197,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Charlotte",
+     "region": "NC",
+     "country": "United States",
+     "country_code": "US",
+     "address": "615 S College St, Charlotte, NC 28202",
+     "lat": 35.222311,
+     "lng": -80.847591,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Newport Beach",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "620 Newport Center Drive, Suite 1100, Newport Beach, CA 92660",
+     "lat": 33.617901,
+     "lng": -117.872715,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Dallas",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "100 Crescent Court, Suite 700, Dallas, TX 75201",
+     "lat": 32.794463,
+     "lng": -96.803317,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "33 Davies Street, 4th Floor, London W1K 4BP",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dublin",
+     "region": null,
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "7-11 Sir John Rogerson's Quay, Dublin 2",
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Munich",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Maximilianstrasse 13, 80539 Munich",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "8 Marina View, #34-02A Asia Square Tower 1, Singapore 018960",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": null,
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "The Gate Building, 15th Floor, Office 20, DIFC, Dubai",
+     "lat": 25.2048,
+     "lng": 55.2708,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": null,
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 57, 25 Martin Place, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "3-2-2 Marunouchi, Chiyoda-ku, Tokyo 100-0005",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.goldentree.com/",
+    "https://www.goldentree.com/contact-us",
+    "https://api.gleif.org/api/v1/lei-records/PUBZ8X9O2VZN0WHEH824"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 75,
+   "aum_note": "USD 75bn+ at 1 Dec 2026, firm website",
+   "id": "goldentree-asset-management",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "Goldman Sachs",
    "aliases": [
     "The Goldman Sachs Group, Inc.",
@@ -13341,6 +16588,54 @@
    ]
   },
   {
+   "name": "GQG Partners",
+   "aliases": [
+    "GQG",
+    "GQG Partners Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.gqg.com",
+   "category": "asset_manager",
+   "tags": [
+    "public"
+   ],
+   "founded": 2016,
+   "hq_city": "Fort Lauderdale",
+   "hq_country": "United States",
+   "description": "Equity manager running global, international, emerging-market and US equity portfolios for institutions, advisers and individuals.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on ASX (GQG)",
+   "employees": 247,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Fort Lauderdale",
+     "region": "FL",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 26.1224,
+     "lng": -80.1373,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.gqg.com/about/",
+    "https://www.gqg.com/"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 149,
+   "aum_note": "USD 149bn at 30 Sep 2026, firm website",
+   "id": "gqg-partners",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "Grupo Financiero Galicia",
    "aliases": [
     "Banco Galicia",
@@ -13442,6 +16737,213 @@
    "id": "grupo-financiero-inbursa",
    "segments": [
     "f1_finance_cov_banks_amer"
+   ]
+  },
+  {
+   "name": "Guggenheim Partners",
+   "aliases": [
+    "Guggenheim Investments",
+    "Guggenheim Securities",
+    "Guggenheim Capital"
+   ],
+   "native_name": null,
+   "website": "https://www.guggenheimpartners.com",
+   "category": "asset_manager",
+   "tags": [
+    "fixed_income",
+    "mutual_funds",
+    "m_and_a"
+   ],
+   "founded": null,
+   "hq_city": "Chicago",
+   "hq_country": "United States",
+   "description": "Investment and advisory firm combining asset management (Guggenheim Investments) with investment banking, sales and trading (Guggenheim Securities).",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Private",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "227 West Monroe Street, Chicago, IL 60606",
+     "lat": 41.880597,
+     "lng": -87.634226,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "330 Madison Avenue, New York, NY 10017",
+     "lat": 40.753459,
+     "lng": -73.978886,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "3060 Peachtree Rd NW, Atlanta, GA 30305",
+     "lat": 33.838817,
+     "lng": -84.380551,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "222 Berkeley Street, Boston, MA 02116",
+     "lat": 42.351023,
+     "lng": -71.073039,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Frisco",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "3000 Internet Boulevard, Frisco, TX 75034",
+     "lat": 33.100415,
+     "lng": -96.828673,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Houston",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1301 McKinney Street, Houston, TX 77010",
+     "lat": 29.755406,
+     "lng": -95.362234,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Santa Monica",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "100 Wilshire Boulevard, Santa Monica, CA 90401",
+     "lat": 34.0195,
+     "lng": -118.4912,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rockville",
+     "region": "MD",
+     "country": "United States",
+     "country_code": "US",
+     "address": "702 King Farm Boulevard, Rockville, MD 20850",
+     "lat": 39.111721,
+     "lng": -77.177027,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "601 California Street, San Francisco, CA 94108",
+     "lat": 37.7749,
+     "lng": -122.4194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Menlo Park",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2440 Sand Hill Road, Suite 400, Menlo Park, CA 94025",
+     "lat": 37.42182,
+     "lng": -122.200612,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "86 Jermyn Street, 2nd Floor, London SW1Y 6JD",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dublin",
+     "region": null,
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "South Dock House, Hanover Quay, Dublin 2",
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": null,
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Gate District Building 04, Floor 3, DIFC, Dubai",
+     "lat": 25.2048,
+     "lng": 55.2708,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": null,
+     "country": "India",
+     "country_code": "IN",
+     "address": "12th Floor, R Square, Andheri Kurla Road, Andheri East, Mumbai 400059",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Otemachi First Square West Tower 13F, 1-5-1 Otemachi, Chiyoda-ku, Tokyo 100-0004",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.guggenheimpartners.com/contact",
+    "https://www.guggenheimpartners.com/firm",
+    "https://www.guggenheiminvestments.com/",
+    "https://api.gleif.org/api/v1/lei-records/549300GOPVLTY8C8IN16"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 237.6,
+   "aum_note": "USD 237.6bn at 30 Sep 2026, including USD 16.2bn of leverage, Guggenheim Investments website",
+   "id": "guggenheim-partners",
+   "segments": [
+    "f5_finance_cov_us"
    ]
   },
   {
@@ -13766,6 +17268,58 @@
    ]
   },
   {
+   "name": "Hancock Whitney",
+   "aliases": [
+    "Hancock Whitney Corporation",
+    "Hancock Whitney Bank"
+   ],
+   "native_name": null,
+   "website": "https://www.hancockwhitney.com",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "wealth_management",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Gulfport",
+   "hq_country": "United States",
+   "description": "US Gulf South bank serving consumers, businesses and wealth clients in Mississippi, Alabama, Florida, Louisiana and Texas.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (HWC)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Gulfport",
+     "region": "MS",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2510 14th Street, Gulfport, MS 39501",
+     "lat": 30.368236,
+     "lng": -89.093089,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.hancockwhitney.com/company-careers",
+    "https://api.gleif.org/api/v1/lei-records/549300GRNBWY8HIICT41",
+    "https://companiesmarketcap.com/hancock-whitney/marketcap/"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "hancock-whitney",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "Handelsbanken",
    "aliases": [
     "Svenska Handelsbanken AB"
@@ -14043,6 +17597,274 @@
    "id": "harbourvest-partners",
    "segments": [
     "f1_finance_cov_pc"
+   ]
+  },
+  {
+   "name": "Harris Associates",
+   "aliases": [
+    "Harris | Oakmark",
+    "Harris Associates L.P.",
+    "Oakmark Funds"
+   ],
+   "native_name": null,
+   "website": "https://www.harrisassoc.com",
+   "category": "asset_manager",
+   "tags": [
+    "mutual_funds"
+   ],
+   "founded": 1976,
+   "hq_city": "Chicago",
+   "hq_country": "United States",
+   "description": "Value-oriented equity and balanced manager that runs the Oakmark Funds and separate accounts for institutions and individuals.",
+   "parent": "Natixis Investment Managers",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Oakmark Funds"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 41.8781,
+     "lng": -87.6298,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.harrisassoc.com/who-we-are/",
+    "https://www.harrisassoc.com/contact-us/"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 107,
+   "aum_note": "USD 107bn firm AUM at 30 Sep 2026 (includes model portfolios), firm website",
+   "id": "harris-associates",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
+   "name": "Harrison Street Asset Management",
+   "aliases": [
+    "Harrison Street",
+    "Harrison Street Real Estate Capital",
+    "HSAM"
+   ],
+   "native_name": null,
+   "website": "https://harrisonst.com",
+   "category": "private_capital",
+   "tags": [
+    "real_estate",
+    "infrastructure",
+    "private_credit"
+   ],
+   "founded": null,
+   "hq_city": "Chicago",
+   "hq_country": "United States",
+   "description": "Alternative real assets manager investing in student and senior housing, healthcare, data, infrastructure and credit across North America and Europe.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "217 N. Sangamon Street, Suite 700, Chicago, IL 60607",
+     "lat": 41.885808,
+     "lng": -87.650902,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "20 St. James's Street, London SW1A 1ES",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": null,
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1235 Bay Street, Suite 1002, Toronto, ON M5R 3K4",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "140 East 45th Street, 34th Floor, New York, NY 10017",
+     "lat": 40.753036,
+     "lng": -73.974018,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2 Embarcadero Center, Suite 2200, San Francisco, CA 94111",
+     "lat": 37.7749,
+     "lng": -122.4194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1999 Avenue of the Stars, Suite 3425, Los Angeles, CA 90067",
+     "lat": 34.058623,
+     "lng": -118.41607,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Denver",
+     "region": "CO",
+     "country": "United States",
+     "country_code": "US",
+     "address": "5050 S Syracuse St., Suite 1100, Denver, CO 80237",
+     "lat": 39.625762,
+     "lng": -104.899375,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": "52 Boulevard Malesherbes, 75008 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": null,
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Paseo de la Castellana 41, 4th Floor, 28046 Madrid",
+     "lat": 40.4168,
+     "lng": -3.7038,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": null,
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Corso Matteotti 10, 20121 Milan",
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Munich",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Theresienstrasse 1, 80333 Munich",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Berlin",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Kurfürstendamm 194, 10707 Berlin",
+     "lat": 52.52,
+     "lng": 13.405,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Luxembourg",
+     "region": null,
+     "country": "Luxembourg",
+     "country_code": "LU",
+     "address": "53 Boulevard Royal, L-2449 Luxembourg",
+     "lat": 49.6114,
+     "lng": 6.13,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Roppongi Hills North Tower, 6-2-31 Roppongi, Minato-ku, Tokyo 106-0032",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "12 Marina View, #17-02 Tower 2, Singapore 018961",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": null,
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "166 Apgujeong-ro, Gangnam-gu, Seoul 06030",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://harrisonst.com/",
+    "https://harrisonst.com/contact/",
+    "https://harrisonst.com/who-we-are/"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 110,
+   "aum_note": "USD 110bn at 30 Sep 2026, firm website",
+   "id": "harrison-street-asset-management",
+   "segments": [
+    "f5_finance_cov_us"
    ]
   },
   {
@@ -15438,6 +19260,57 @@
    "id": "igm-financial",
    "segments": [
     "f1_finance_cov_am"
+   ]
+  },
+  {
+   "name": "Income Research + Management",
+   "aliases": [
+    "IR+M"
+   ],
+   "native_name": null,
+   "website": "https://www.incomeresearch.com",
+   "category": "asset_manager",
+   "tags": [
+    "fixed_income"
+   ],
+   "founded": 1987,
+   "hq_city": "Boston",
+   "hq_country": "United States",
+   "description": "Privately held manager of US fixed income portfolios for institutional and private clients.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Private, employee-owned",
+   "employees": null,
+   "founders": [
+    "John Sommers",
+    "Jack Sommers"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "115 Federal Street, 22nd Floor, Boston, MA 02110",
+     "lat": 42.35482,
+     "lng": -71.056399,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.incomeresearch.com/",
+    "https://www.incomeresearch.com/who-we-are/",
+    "https://www.incomeresearch.com/contact-us/"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 139,
+   "aum_note": "USD 139bn at 30 Sep 2026, firm website",
+   "id": "income-research-management",
+   "segments": [
+    "f5_finance_cov_us"
    ]
   },
   {
@@ -17136,6 +21009,59 @@
    ]
   },
   {
+   "name": "Jupiter Asset Management",
+   "aliases": [
+    "Jupiter Fund Management",
+    "Jupiter Fund Management plc"
+   ],
+   "native_name": null,
+   "website": "https://www.jupiteram.com",
+   "category": "asset_manager",
+   "tags": [
+    "mutual_funds",
+    "active_equity",
+    "fixed_income"
+   ],
+   "founded": 1985,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "description": "British active fund manager running equity, fixed-income, multi-asset and alternative funds for individual and institutional investors.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on the London Stock Exchange (JUP)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "The Zig Zag Building, 70 Victoria Street, London SW1E 6SQ",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.jupiteram.com/global/en/corporate/",
+    "https://www.jupiteram.com/global/en/corporate/about-jupiter/",
+    "https://www.jupiteram.com/global/en/corporate/contact/",
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_uk.htm",
+    "https://companiesmarketcap.com/jupiter-fund-management/marketcap/"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 100.7,
+   "aum_note": "GBP 75.9bn at 30 Sep 2026, company about page",
+   "id": "jupiter-asset-management",
+   "segments": [
+    "f5_finance_cov_world"
+   ]
+  },
+  {
    "name": "Jyske Bank",
    "aliases": [
     "Jyske Bank A/S"
@@ -17285,6 +21211,124 @@
    "id": "kbc-group",
    "segments": [
     "f1_finance_cov_banks_emea"
+   ]
+  },
+  {
+   "name": "King Street Capital Management",
+   "aliases": [
+    "King Street"
+   ],
+   "native_name": null,
+   "website": "https://www.kingstreet.com",
+   "category": "hedge_fund",
+   "tags": [
+    "credit",
+    "event_driven",
+    "private_credit",
+    "real_estate"
+   ],
+   "founded": 1995,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Global alternative manager investing in corporate and structured credit, distressed and event-driven situations and real estate.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Private, partner-owned",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "299 Park Avenue, 40th Floor, New York, NY 10171",
+     "lat": 40.756478,
+     "lng": -73.974409,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "78 St James's Street, 5th Floor, London SW1A 1JB",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "6 Battery Road, #39-03, Singapore 049909",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Roppongi Hills Mori Tower, 34th Floor, 6-10-1 Roppongi, Minato-ku, Tokyo 106-6134",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dublin",
+     "region": null,
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "13 Merrion Square, Dublin 2",
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": null,
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Index Tower, Level 5, Unit 518, DIFC, Dubai",
+     "lat": 25.2048,
+     "lng": 55.2708,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Menlo Park",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "80 Willow Road, Menlo Park, CA 94025",
+     "lat": 37.453454,
+     "lng": -122.165277,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.kingstreet.com/",
+    "https://www.kingstreet.com/Contact",
+    "https://www.kingstreet.com/About",
+    "https://api.gleif.org/api/v1/lei-records/549300WNZDVOEJ4VSJ62"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 30,
+   "aum_note": "USD 30bn at 30 Sep 2026, firm website",
+   "id": "king-street-capital-management",
+   "segments": [
+    "f5_finance_cov_us"
    ]
   },
   {
@@ -17715,6 +21759,113 @@
    "id": "kuwait-finance-house",
    "segments": [
     "f1_finance_cov_banks_emea"
+   ]
+  },
+  {
+   "name": "L&G Asset Management",
+   "aliases": [
+    "Legal & General Investment Management",
+    "LGIM",
+    "L&G",
+    "Legal and General Investment Management"
+   ],
+   "native_name": null,
+   "website": "https://am.landg.com",
+   "category": "asset_manager",
+   "tags": [
+    "index_funds",
+    "fixed_income",
+    "real_estate",
+    "division"
+   ],
+   "founded": null,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "description": "Asset-management business of Legal & General, running index, active, multi-asset and private-market strategies for pension plans, institutions and savers.",
+   "parent": "Legal & General",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "One Coleman Street, London EC2R 5AA",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://am.landg.com/en-uk/institutional/about-us/",
+    "https://api.gleif.org/api/v1/lei-records/2138005NNERSR7ODIC73",
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_uk.htm"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": 1617.6,
+   "aum_note": "GBP 1,220bn at 30 Jun 2026, company website",
+   "id": "l-g-asset-management",
+   "segments": [
+    "f5_finance_cov_world"
+   ]
+  },
+  {
+   "name": "La Française",
+   "aliases": [
+    "Groupe La Française",
+    "La Française Group",
+    "Crédit Mutuel Asset Management"
+   ],
+   "native_name": null,
+   "website": "https://www.la-francaise.com",
+   "category": "asset_manager",
+   "tags": [
+    "mutual_funds",
+    "real_estate",
+    "private_debt"
+   ],
+   "founded": null,
+   "hq_city": "Paris",
+   "hq_country": "France",
+   "description": "Asset-management arm of Crédit Mutuel Alliance Fédérale, running listed-securities, real-estate, private-debt and alternative funds through specialised management companies.",
+   "parent": "Crédit Mutuel Alliance Fédérale",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Paris",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": "128 boulevard Raspail, 75006 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.la-francaise.com/en-gb/who-we-are.html",
+    "https://www.la-francaise.com/en-gb/index.html",
+    "https://search.gleif.org/#/record/9695009QE0Z4VM7RYX50",
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 193.6,
+   "aum_note": "EUR 169.6bn at 30 Jun 2026, company who-we-are page",
+   "id": "la-francaise",
+   "segments": [
+    "f5_finance_cov_world"
    ]
   },
   {
@@ -18838,6 +22989,66 @@
    ]
   },
   {
+   "name": "Madison Realty Capital",
+   "aliases": [
+    "MRC",
+    "Sullivan Realty Capital"
+   ],
+   "native_name": null,
+   "website": "https://www.madisonrealtycapital.com",
+   "category": "private_capital",
+   "tags": [
+    "real_estate",
+    "credit"
+   ],
+   "founded": 2004,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Real estate private credit manager lending on US commercial and residential property and financing developers across the capital stack.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "520 Madison Avenue, Suite 3501, New York, NY 10022",
+     "lat": 40.760051,
+     "lng": -73.974082,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1901 Avenue of the Stars, Suite 1010, Los Angeles, CA 90067",
+     "lat": 34.059794,
+     "lng": -118.417231,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.madisonrealtycapital.com/contact",
+    "https://www.madisonrealtycapital.com/our-firm/about"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 24,
+   "aum_note": "USD 24bn gross at 30 Jun 2026, including Churchill Real Estate, firm website",
+   "id": "madison-realty-capital",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "MarketAxess",
    "aliases": [
     "MarketAxess Holdings",
@@ -19076,6 +23287,123 @@
    "id": "mashreq",
    "segments": [
     "f1_finance_cov_banks_emea"
+   ]
+  },
+  {
+   "name": "mBank",
+   "aliases": [
+    "mBank S.A.",
+    "BRE Bank"
+   ],
+   "native_name": null,
+   "website": "https://www.mbank.pl",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "public"
+   ],
+   "founded": 1986,
+   "hq_city": "Warsaw",
+   "hq_country": "Poland",
+   "description": "Polish commercial bank serving retail, small-business and corporate clients in Poland, with retail operations in the Czech Republic and Slovakia.",
+   "parent": "Commerzbank",
+   "funding_usd_bn": null,
+   "funding_note": "Listed on the Warsaw Stock Exchange (MBK)",
+   "employees": 8857,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Warsaw",
+     "region": null,
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "ul. Prosta 18, 00-850 Warsaw",
+     "lat": 52.2297,
+     "lng": 21.0122,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.mbank.pl/en/about-us/about-mbank/",
+    "https://www.mbank.pl/pdf/msp-korporacje/relacje-inwestorskie/wyniki-finansowe/2026/consolidated-financial-report-of-mbank-sa-group-for-q3-2026.pdf",
+    "https://api.gleif.org/api/v1/lei-records/259400DZXF7UJKK2AY35",
+    "https://companiesmarketcap.com/poland/largest-companies-in-poland-by-market-cap/?page=1"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "mbank",
+   "segments": [
+    "f5_finance_cov_world"
+   ]
+  },
+  {
+   "name": "Mediobanca",
+   "aliases": [
+    "Mediobanca - Banca di Credito Finanziario S.p.A.",
+    "Mediobanca Group"
+   ],
+   "native_name": null,
+   "website": "https://www.mediobanca.com",
+   "category": "universal_bank",
+   "tags": [
+    "m_and_a",
+    "wealth_management",
+    "corporate_banking",
+    "public"
+   ],
+   "founded": 1946,
+   "hq_city": "Milan",
+   "hq_country": "Italy",
+   "description": "Italian bank providing wealth management, corporate and investment banking and consumer finance; part of the Monte dei Paschi di Siena group.",
+   "parent": "Banca Monte dei Paschi di Siena",
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Euronext Milan (MB)",
+   "employees": 5443,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Milan",
+     "region": null,
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Piazzetta Enrico Cuccia 1, 20121 Milan",
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Rome",
+     "region": null,
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Piazza di Spagna 15, 00187 Rome",
+     "lat": 41.8933,
+     "lng": 12.4828,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.mediobanca.com/en/mediobanca/contacts.html",
+    "https://www.mediobanca.com/en/mediobanca/about-us.html",
+    "https://www.mediobanca.com/en/our-group/our-structure/our-offices-and-subsidiaries.html",
+    "https://companiesmarketcap.com/italy/largest-companies-in-italy-by-market-cap/?page=1",
+    "https://api.gleif.org/api/v1/lei-records/PSNL19R2RXX5U3QWHI44"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "mediobanca",
+   "segments": [
+    "f5_finance_cov_world"
    ]
   },
   {
@@ -19851,6 +24179,79 @@
    "id": "moelis-company",
    "segments": [
     "f1_finance_cov_ib"
+   ]
+  },
+  {
+   "name": "Monarch Alternative Capital",
+   "aliases": [
+    "Monarch"
+   ],
+   "native_name": null,
+   "website": "https://www.monarchlp.com",
+   "category": "hedge_fund",
+   "tags": [
+    "credit",
+    "event_driven",
+    "real_estate"
+   ],
+   "founded": 2002,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Opportunistic credit and real estate investment firm investing in distressed corporate debt, structured credit and special situations.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 105,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "535 Madison Avenue, 26th Floor, New York, NY 10022",
+     "lat": 40.760452,
+     "lng": -73.973615,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "50-52 Welbeck Street, 1st Floor, London W1G 9HL",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "West Palm Beach",
+     "region": "FL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "222 Lakeview Avenue, Suite 1010, West Palm Beach, FL 33401",
+     "lat": 26.706137,
+     "lng": -80.050936,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.monarchlp.com/",
+    "https://www.monarchlp.com/about",
+    "https://www.monarchlp.com/contact",
+    "https://api.gleif.org/api/v1/lei-records/549300WMSJ7QZ878XI58"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 17.3,
+   "aum_note": "USD 17.3bn at 30 Jun 2026, firm website",
+   "id": "monarch-alternative-capital",
+   "segments": [
+    "f5_finance_cov_us"
    ]
   },
   {
@@ -21428,6 +25829,118 @@
    ]
   },
   {
+   "name": "New York Life Investment Management",
+   "aliases": [
+    "NYLIM",
+    "New York Life Investments"
+   ],
+   "native_name": null,
+   "website": "https://www.nylim.com",
+   "category": "asset_manager",
+   "tags": [
+    "mutual_funds",
+    "etf",
+    "fixed_income",
+    "private_credit"
+   ],
+   "founded": null,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Asset management business of insurer New York Life, offering funds, separate accounts and private-market strategies through affiliated boutiques such as MacKay Shields, Candriam and Apogem Capital.",
+   "parent": "New York Life",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Jersey City",
+     "region": "NJ",
+     "country": "United States",
+     "country_code": "US",
+     "address": "30 Hudson Street, Jersey City, NJ 07302",
+     "lat": 40.712774,
+     "lng": -74.034696,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.nylim.com/who-we-are",
+    "https://www.nylim.com/contact-us",
+    "https://www.nylim.com/who-we-are/news"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 831,
+   "aum_note": "USD 831bn at 30 Sep 2026, firm website",
+   "id": "new-york-life-investment-management",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
+   "name": "NISA Investment Advisors",
+   "aliases": [
+    "NISA"
+   ],
+   "native_name": null,
+   "website": "https://www.nisa.com",
+   "category": "asset_manager",
+   "tags": [
+    "fixed_income",
+    "derivatives"
+   ],
+   "founded": 1994,
+   "hq_city": "St. Louis",
+   "hq_country": "United States",
+   "description": "Employee-owned manager of fixed income portfolios, liability-driven investing and derivative overlays for institutional investors.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Private, 100% employee-owned",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "St. Louis",
+     "region": "MO",
+     "country": "United States",
+     "country_code": "US",
+     "address": "7676 Forsyth Blvd., Suite 1100, St. Louis, MO 63105",
+     "lat": 38.649795,
+     "lng": -90.333579,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.nisa.com/",
+    "https://www.nisa.com/contact/",
+    "https://www.nisa.com/our-firm/"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 469,
+   "aum_note": "USD 469bn at 30 Sep 2026 (USD 284bn physical assets and USD 186bn overlay strategies), firm website",
+   "id": "nisa-investment-advisors",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "Nordea",
    "aliases": [
     "Nordea Bank Abp"
@@ -22185,6 +26698,55 @@
    ]
   },
   {
+   "name": "Osaic",
+   "aliases": [
+    "Advisor Group",
+    "Osaic Wealth"
+   ],
+   "native_name": null,
+   "website": "https://osaic.com",
+   "category": "investment_bank",
+   "tags": [
+    "wealth_management"
+   ],
+   "founded": 1958,
+   "hq_city": "Scottsdale",
+   "hq_country": "United States",
+   "description": "US broker-dealer and wealth management network giving independent financial professionals and institutions technology, compliance and advisory services.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 2700,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Scottsdale",
+     "region": "AZ",
+     "country": "United States",
+     "country_code": "US",
+     "address": "18700 N. Hayden Rd., Ste. 255, Scottsdale, AZ 85255",
+     "lat": 33.652458,
+     "lng": -111.907866,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://osaic.com/about",
+    "https://osaic.com/contact",
+    "https://osaic.com/"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "osaic",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "OTP Bank",
    "aliases": [
     "OTP Bank Nyrt."
@@ -22233,6 +26795,108 @@
    "id": "otp-bank",
    "segments": [
     "f1_finance_cov_banks_emea"
+   ]
+  },
+  {
+   "name": "Oxford Properties Group",
+   "aliases": [
+    "Oxford Properties"
+   ],
+   "native_name": null,
+   "website": "https://www.oxfordproperties.com",
+   "category": "private_capital",
+   "tags": [
+    "real_estate"
+   ],
+   "founded": null,
+   "hq_city": "Toronto",
+   "hq_country": "Canada",
+   "description": "Real estate investor, developer and manager for the OMERS pension plan, covering offices, logistics, retail, housing, hotels and life-science buildings.",
+   "parent": "OMERS",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Toronto",
+     "region": null,
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "EY Tower, 100 Adelaide Street West, Suite 2100, Toronto, ON M5H 0E2",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "The Leadenhall Building, 122 Leadenhall Street, London EC3V 4AB",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "50 Hudson Yards, 73rd Floor, New York, NY 10001",
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Luxembourg",
+     "region": null,
+     "country": "Luxembourg",
+     "country_code": "LU",
+     "address": "6 rue Jean Monnet, L-2180 Luxembourg",
+     "lat": 49.6114,
+     "lng": 6.13,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "One Raffles Quay, #41-01 North Tower, Singapore 048583",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": null,
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Deutsche Bank Place, 126 Phillip Street, Suite 19.02, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.oxfordproperties.com/",
+    "https://www.oxfordproperties.com/contact-us"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 62.9,
+   "aum_note": "CAD 89.5bn at 30 Jun 2026 (about USD 62.9bn), firm website",
+   "id": "oxford-properties-group",
+   "segments": [
+    "f5_finance_cov_us"
    ]
   },
   {
@@ -22631,6 +27295,386 @@
    ]
   },
   {
+   "name": "PATRIZIA",
+   "aliases": [
+    "PATRIZIA SE",
+    "PATRIZIA Immobilien"
+   ],
+   "native_name": null,
+   "website": "https://www.patrizia.ag",
+   "category": "private_capital",
+   "tags": [
+    "real_estate",
+    "infrastructure",
+    "public"
+   ],
+   "founded": 1984,
+   "hq_city": "Augsburg",
+   "hq_country": "Germany",
+   "description": "German real-asset investment manager running real-estate and infrastructure funds and mandates for institutional and private investors.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on the Frankfurt Stock Exchange (PAT)",
+   "employees": null,
+   "founders": [
+    "Wolfgang Egger"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Augsburg",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Fuggerstraße 20, 86150 Augsburg",
+     "lat": 48.3689,
+     "lng": 10.8978,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": null,
+     "country": "United States",
+     "country_code": "US",
+     "address": "85 Broad Street, 16th Floor, New York, NY 10004",
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": null,
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Unit 2022, 20/F Lee Garden Three, 1 Sunning Road, Causeway Bay",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "6/F Bizgate Akasaka Mitsuke, 3-1-2 Akasaka, Minato-ku, Tokyo 107-0052",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": null,
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "Two IFC Level 22, 10 Gukjegeumyung-ro, Yeongdeungpo-gu, Seoul 07326",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "18 Robinson Road, Level 16-01, Singapore 048547",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Zurich",
+     "region": null,
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Bahnhofstrasse 22, 8001 Zurich",
+     "lat": 47.3744,
+     "lng": 8.5411,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Luxembourg",
+     "region": null,
+     "country": "Luxembourg",
+     "country_code": "LU",
+     "address": "41 Avenue de la Liberté, L-1931 Luxembourg",
+     "lat": 49.6114,
+     "lng": 6.13,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Berlin",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Kurfürstendamm 21, 10719 Berlin",
+     "lat": 52.52,
+     "lng": 13.405,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dublin",
+     "region": null,
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "14 Fitzwilliam Square East, Dublin 2, D02 W298",
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "24 Endell Street, London WC2H 9HQ",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Stockholm",
+     "region": null,
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Kungsgatan 9, 111 43 Stockholm",
+     "lat": 59.3293,
+     "lng": 18.0686,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": null,
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via San Tomaso 6, 20121 Milan",
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brussels",
+     "region": null,
+     "country": "Belgium",
+     "country_code": "BE",
+     "address": "Avenue des Arts 56, 1000 Brussels",
+     "lat": 50.8467,
+     "lng": 4.3525,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": null,
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Calle Orense 34, 28020 Madrid",
+     "lat": 40.4168,
+     "lng": -3.7038,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Amsterdam",
+     "region": null,
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Fred. Roeskestraat 111, 1076 EE Amsterdam",
+     "lat": 52.3676,
+     "lng": 4.9041,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.patrizia.ag/en/our-company/offices",
+    "https://www.patrizia.ag/en/our-company/history",
+    "https://www.patrizia.ag/en/news-detail/patrizia-reports-strong-earnings-growth-with-ebitda-at-eur-613m-and-equity-raised-at-eur-12bn-in-9m-2026-1",
+    "https://api.gleif.org/api/v1/lei-records/5299002NZCMF1NIHZ018",
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 62.4,
+   "aum_note": "EUR 55.0bn at 30 Sep 2026, 9M 2026 results release",
+   "id": "patrizia",
+   "segments": [
+    "f5_finance_cov_world"
+   ]
+  },
+  {
+   "name": "Payden & Rygel",
+   "aliases": [
+    "Payden"
+   ],
+   "native_name": null,
+   "website": "https://www.payden.com",
+   "category": "asset_manager",
+   "tags": [
+    "fixed_income",
+    "mutual_funds"
+   ],
+   "founded": 1983,
+   "hq_city": "Los Angeles",
+   "hq_country": "United States",
+   "description": "Independent manager of fixed income and equity portfolios for institutions, funds and individuals.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Private, 100% employee-owned",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Payden Funds"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "333 South Grand Avenue, 39th Floor, Los Angeles, CA 90071",
+     "lat": 34.052705,
+     "lng": -118.251623,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "265 Franklin Street, Suite 1604, Boston, MA 02110",
+     "lat": 42.35664,
+     "lng": -71.053606,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "1 Bartholomew Lane, London EC2N 2AX",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": null,
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Corso Matteotti 1, 20121 Milan",
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.payden.com/",
+    "https://www.payden.com/contact-us",
+    "https://www.payden.com/about-us"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 166,
+   "aum_note": "USD 166bn at 30 Sep 2026, firm website",
+   "id": "payden-rygel",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
+   "name": "Perceptive Advisors",
+   "aliases": [
+    "Perceptive Advisors LLC"
+   ],
+   "native_name": null,
+   "website": "https://www.perceptivelife.com",
+   "category": "hedge_fund",
+   "tags": [
+    "long_short_equity",
+    "credit",
+    "venture"
+   ],
+   "founded": 1999,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Life sciences investment firm running public equity, credit and venture strategies.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Perceptive Life Sciences Fund",
+    "Perceptive Credit Opportunities Fund",
+    "Perceptive Xontogeny Venture Fund"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "51 Astor Place, 10th Floor, New York, NY 10003",
+     "lat": 40.730018,
+     "lng": -73.992105,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Miami Beach",
+     "region": "FL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "929 Alton Road, Suite 500, Miami Beach, FL 33139",
+     "lat": 25.779654,
+     "lng": -80.140819,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Jacksonville",
+     "region": "FL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1301 Riverplace Boulevard, Suite 800, Jacksonville, FL 32207",
+     "lat": 30.318593,
+     "lng": -81.657161,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.perceptivelife.com/about",
+    "https://www.perceptivelife.com/contact",
+    "https://api.gleif.org/api/v1/lei-records/54930051M1DQYADROP30"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 11,
+   "aum_note": "USD 11bn at 30 Jun 2026, firm website",
+   "id": "perceptive-advisors",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "Pictet",
    "aliases": [
     "Pictet Group",
@@ -22896,6 +27940,111 @@
    "id": "ping-an-bank",
    "segments": [
     "f1_finance_cov_banks_apac"
+   ]
+  },
+  {
+   "name": "Pinnacle Investment Management",
+   "aliases": [
+    "Pinnacle Investment Management Group"
+   ],
+   "native_name": null,
+   "website": "https://pinnacleinvestment.com",
+   "category": "asset_manager",
+   "tags": [
+    "multi_affiliate",
+    "mutual_funds"
+   ],
+   "founded": 2006,
+   "hq_city": "Sydney",
+   "hq_country": "Australia",
+   "description": "Australian investment group holding equity stakes in affiliated fund managers and providing them with distribution and support services.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on the ASX (PNI)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Sydney",
+     "region": null,
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 25, Australia Square Tower, 264 George Street, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Brisbane",
+     "region": "QLD",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 19, 307 Queen Street, Brisbane QLD 4000",
+     "lat": -27.4678,
+     "lng": 153.0281,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Melbourne",
+     "region": null,
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 15, 55 Collins Street, Melbourne VIC 3000",
+     "lat": -37.8142,
+     "lng": 144.9631,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Third Floor, City Tower, 40 Basinghall Street, London EC2V 5DE",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": null,
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "130 Bloor Street West, Suite 1000, Toronto, ON M5S 1N5",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": null,
+     "country": "United States",
+     "country_code": "US",
+     "address": "1290 Avenue of the Americas, 16th Floor, Suite 1601, New York, NY 10104",
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://pinnacleinvestment.com/",
+    "https://pinnacleinvestment.com/contact-us/",
+    "https://pinnacleinvestment.com/about/",
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_al.htm"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": 158.6,
+   "aum_note": "AUD 229.4bn at 30 Jun 2026, counting 100% of affiliates in which the group holds stakes, company home page",
+   "id": "pinnacle-investment-management",
+   "segments": [
+    "f5_finance_cov_world"
    ]
   },
   {
@@ -23471,6 +28620,150 @@
    ]
   },
   {
+   "name": "Praemia REIM",
+   "aliases": [
+    "Primonial REIM"
+   ],
+   "native_name": null,
+   "website": "https://www.praemiareim.com",
+   "category": "private_capital",
+   "tags": [
+    "real_estate"
+   ],
+   "founded": null,
+   "hq_city": "Clichy",
+   "hq_country": "France",
+   "description": "French real-estate investment manager running healthcare, office, residential and diversified property funds for individual and institutional investors in Europe.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Privately held",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Clichy",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "24-26 rue Villeneuve, 92110 Clichy",
+     "lat": 48.9044,
+     "lng": 2.3064,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Frankfurt",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Große Bockenheimer Straße 50, 60313 Frankfurt am Main",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Luxembourg",
+     "region": null,
+     "country": "Luxembourg",
+     "country_code": "LU",
+     "address": "43-45 Allée Scheffer, L-2520 Luxembourg",
+     "lat": 49.6114,
+     "lng": 6.13,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": null,
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via Palestro 6, 20121 Milan",
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": null,
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Calle Velázquez 64, 28001 Madrid",
+     "lat": 40.4168,
+     "lng": -3.7038,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.praemiareim.com/en/",
+    "https://www.praemiareim.com/en/our-offices",
+    "https://api.gleif.org/api/v1/lei-records/969500VFRPFZHH9DFC56",
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": 37.0,
+   "aum_note": "EUR 32.4bn at 30 Jun 2026, company website",
+   "id": "praemia-reim",
+   "segments": [
+    "f5_finance_cov_world"
+   ]
+  },
+  {
+   "name": "Pretium",
+   "aliases": [
+    "Pretium Partners"
+   ],
+   "native_name": null,
+   "website": "https://www.pretium.com",
+   "category": "private_capital",
+   "tags": [
+    "real_estate",
+    "private_credit"
+   ],
+   "founded": null,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Alternative manager investing in US single-family housing, residential credit, real estate debt and corporate and structured credit.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [
+    "Don Mullen"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.pretium.com/",
+    "https://www.pretium.com/contact-us/",
+    "https://www.pretium.com/about-us/"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 73,
+   "aum_note": "USD 73bn at 30 Sep 2026, firm website",
+   "id": "pretium",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "Principal Asset Management",
    "aliases": [
     "Principal Global Investors",
@@ -23703,6 +28996,93 @@
    "id": "qatar-islamic-bank",
    "segments": [
     "f1_finance_cov_banks_emea"
+   ]
+  },
+  {
+   "name": "RA Capital Management",
+   "aliases": [
+    "RA Capital",
+    "RA Capital Management, L.P."
+   ],
+   "native_name": null,
+   "website": "https://www.racap.com",
+   "category": "hedge_fund",
+   "tags": [
+    "long_short_equity",
+    "venture"
+   ],
+   "founded": null,
+   "hq_city": "Boston",
+   "hq_country": "United States",
+   "description": "Investment manager backing public and private healthcare, life sciences and planetary health companies, with an in-house incubator called Raven.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Raven",
+    "Blackbird",
+    "TechAtlas"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "200 Berkeley Street, 18th Floor, Boston, MA 02116",
+     "lat": 42.350267,
+     "lng": -71.072674,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "220 Halleck Street, Suite 220, San Francisco, CA 94129",
+     "lat": 37.801051,
+     "lng": -122.454888,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "600 Fifth Avenue, 23rd Floor, New York, NY 10020",
+     "lat": 40.757362,
+     "lng": -73.978145,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": null,
+     "country": "China",
+     "country_code": "CN",
+     "address": "Unit 4611, HKRI Centre One, 288 Shimen Road (No. 1), Shanghai 200041",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.racap.com/about",
+    "https://www.racap.com/contact",
+    "https://api.gleif.org/api/v1/lei-records/549300I8JEUGT6FRA214"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 14.4,
+   "aum_note": "USD 14.4bn+ at 31 Dec 2025, firm website",
+   "id": "ra-capital-management",
+   "segments": [
+    "f5_finance_cov_us"
    ]
   },
   {
@@ -24148,6 +29528,55 @@
    "id": "rathbones",
    "segments": [
     "f2_finance_cov_more"
+   ]
+  },
+  {
+   "name": "Redwood Capital Management",
+   "aliases": [
+    "Redwood Capital Management, LLC"
+   ],
+   "native_name": null,
+   "website": "https://www.redwoodcap.com",
+   "category": "hedge_fund",
+   "tags": [
+    "credit",
+    "event_driven"
+   ],
+   "founded": 2000,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Credit investment firm running performing, stressed and opportunistic credit and special-situations strategies.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "250 West 55th Street, 26th Floor, New York, NY 10019",
+     "lat": 40.764954,
+     "lng": -73.982886,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.redwoodcap.com/",
+    "https://www.redwoodcap.com/contact",
+    "https://api.gleif.org/api/v1/lei-records/5493009UHQUUOHA8QP37"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 10.3,
+   "aum_note": "USD 10.3bn net asset value at 30 Sep 2026, firm website",
+   "id": "redwood-capital-management",
+   "segments": [
+    "f5_finance_cov_us"
    ]
   },
   {
@@ -24658,6 +30087,295 @@
    ]
   },
   {
+   "name": "Sagard",
+   "aliases": [
+    "Sagard Holdings"
+   ],
+   "native_name": null,
+   "website": "https://www.sagard.com",
+   "category": "private_capital",
+   "tags": [
+    "buyout",
+    "venture",
+    "private_credit",
+    "real_estate"
+   ],
+   "founded": 2016,
+   "hq_city": "Toronto",
+   "hq_country": "Canada",
+   "description": "Canadian-based alternative asset manager active in venture capital, private equity, private credit and real estate.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Toronto",
+     "region": null,
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "161 Bay Street, Suite 5000, Toronto, ON M5J 2S1",
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Montreal",
+     "region": null,
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1172 Sherbrooke Street West, Montreal, QC H3A 1H6",
+     "lat": 45.5089,
+     "lng": -73.5542,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": "49/51 Avenue George V, 75008 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "280 Park Avenue, 34th Floor West, New York, NY 10017",
+     "lat": 40.756006,
+     "lng": -73.974927,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Denver",
+     "region": "CO",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1099 18th Street, Suite 2900, Denver, CO 80202",
+     "lat": 39.749729,
+     "lng": -104.99313,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Greenwich",
+     "region": "CT",
+     "country": "United States",
+     "country_code": "US",
+     "address": "5 Greenwich Office Park, 3rd Floor, Greenwich, CT 06831",
+     "lat": 41.0262,
+     "lng": -73.6282,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Naples",
+     "region": "FL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "4850 Tamiami Trail North, Suite 301, Naples, FL 34103",
+     "lat": 26.142,
+     "lng": -81.7948,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "52 Jermyn Street, 4th Floor, London SW1Y 6LX",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Düsseldorf",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Poststrasse 7, 40213 Düsseldorf",
+     "lat": 51.2256,
+     "lng": 6.7767,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Geneva",
+     "region": null,
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "8c Avenue de Champel, 1211 Geneva",
+     "lat": 46.2018,
+     "lng": 6.1466,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Zurich",
+     "region": null,
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Sihlstrasse 20, 8021 Zurich",
+     "lat": 47.3744,
+     "lng": 8.5411,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": null,
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Corso Matteotti 1A, 20121 Milan",
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "152 Beach Road, #23-05 The Gateway East, Singapore 189721",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Abu Dhabi",
+     "region": null,
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Al Sila Tower, ADGM Square, 12th Floor, Al Maryah Island, Abu Dhabi",
+     "lat": 24.4539,
+     "lng": 54.3773,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.sagard.com/",
+    "https://www.sagard.com/contact",
+    "https://api.gleif.org/api/v1/lei-records/894500IAUQ9WK3GDCA89"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 48,
+   "aum_note": "USD 48bn+ at 30 Sep 2026, firm website",
+   "id": "sagard",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
+   "name": "Sallie Mae",
+   "aliases": [
+    "SLM Corporation",
+    "Sallie Mae Bank"
+   ],
+   "native_name": null,
+   "website": "https://www.salliemae.com",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "credit",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Newark",
+   "hq_country": "United States",
+   "description": "US bank group focused on private student loans, college savings accounts and education-planning services.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (SLM)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Newark",
+     "region": "DE",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7356,
+     "lng": -74.1722,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Indianapolis",
+     "region": "IN",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 39.7686,
+     "lng": -86.1581,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Salt Lake City",
+     "region": "UT",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7608,
+     "lng": -111.891,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Newton",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.33694,
+     "lng": -71.20972,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Arlington",
+     "region": "VA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 38.8803,
+     "lng": -77.1083,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.salliemae.com/careers/",
+    "https://companiesmarketcap.com/sallie-mae/marketcap/",
+    "https://en.wikipedia.org/wiki/Newton,_Massachusetts"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "sallie-mae",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "Santander",
    "aliases": [
     "Banco Santander",
@@ -24732,6 +30450,394 @@
    "id": "santander",
    "segments": [
     "f1_finance_cov_banks_emea"
+   ]
+  },
+  {
+   "name": "Santander Asset Management",
+   "aliases": [
+    "SAM Investment Holdings",
+    "Santander AM"
+   ],
+   "native_name": null,
+   "website": "https://www.santanderassetmanagement.com",
+   "category": "asset_manager",
+   "tags": [
+    "mutual_funds",
+    "multi_asset"
+   ],
+   "founded": null,
+   "hq_city": "Madrid",
+   "hq_country": "Spain",
+   "description": "Asset-management arm of Banco Santander running equity, fixed-income, multi-asset and alternative funds and mandates for clients in Europe and Latin America.",
+   "parent": "Banco Santander",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 787,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Madrid",
+     "region": null,
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Paseo de la Castellana 24, 28046 Madrid",
+     "lat": 40.4168,
+     "lng": -3.7038,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Buenos Aires",
+     "region": null,
+     "country": "Argentina",
+     "country_code": "AR",
+     "address": "Juana Manso 205, Piso 8, Dique 4, Puerto Madero, C1107CBE Buenos Aires",
+     "lat": -34.6037,
+     "lng": -58.3816,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "São Paulo",
+     "region": null,
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Avenida Presidente Juscelino Kubitschek 2041 e 2235, Bloco A, 18 andar, São Paulo 04543-011",
+     "lat": -23.5505,
+     "lng": -46.6333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santiago",
+     "region": null,
+     "country": "Chile",
+     "country_code": "CL",
+     "address": "Bandera 140, Piso 3, Santiago Centro, Santiago",
+     "lat": -33.4375,
+     "lng": -70.65,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Thurn-und-Taxis-Platz 6, 60313 Frankfurt am Main",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Luxembourg",
+     "region": null,
+     "country": "Luxembourg",
+     "country_code": "LU",
+     "address": "43 Avenue John F. Kennedy, L-1855 Luxembourg",
+     "lat": 49.6114,
+     "lng": 6.13,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": null,
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Paseo de los Tamarindos 90, Torre Arcos II, Piso 33, Bosques de las Lomas, 05120 Ciudad de México",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lisbon",
+     "region": null,
+     "country": "Portugal",
+     "country_code": "PT",
+     "address": "Rua da Mesquita 6, A7C, 1070-238 Lisboa",
+     "lat": 38.7223,
+     "lng": -9.1393,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Glasgow",
+     "region": "Scotland",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "287 St Vincent Street, Glasgow G2 5NB",
+     "lat": 55.8611,
+     "lng": -4.25,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.santanderassetmanagement.com/about-us/key-figures",
+    "https://www.santanderassetmanagement.com/our-locations",
+    "https://search.gleif.org/#/record/95980020140005148452",
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": 334.3,
+   "aum_note": "more than EUR 294.7bn at 30 Sep 2026, company key-figures page",
+   "id": "santander-asset-management",
+   "segments": [
+    "f5_finance_cov_world"
+   ]
+  },
+  {
+   "name": "Savills Investment Management",
+   "aliases": [
+    "Savills IM",
+    "DRC Savills Investment Management"
+   ],
+   "native_name": null,
+   "website": "https://savillsim.com",
+   "category": "private_capital",
+   "tags": [
+    "real_estate",
+    "real_estate_debt"
+   ],
+   "founded": null,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "description": "Real-estate investment manager running equity and debt funds and mandates for institutional investors in Europe and Asia-Pacific.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "33 Margaret Street, London W1G 0JD",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "30 Cecil Street, #20-05 Prudential Tower, Singapore 049712",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": null,
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Governor Phillip Tower, Level 24.01A, 1 Farrer Place, Sydney NSW 2000",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "3rd Floor, BPR Place Kamiyacho, 1-11-9 Azabudai, Minato-ku, Tokyo 106-0041",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Amsterdam",
+     "region": null,
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Apollolaan 151, 5th Floor, 1077 AR Amsterdam",
+     "lat": 52.3676,
+     "lng": 4.9041,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Frankfurt",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Taunusanlage 18, 60325 Frankfurt",
+     "lat": 50.1106,
+     "lng": 8.6821,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hamburg",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Neuer Wall 2-6, 20354 Hamburg",
+     "lat": 53.55,
+     "lng": 10.0,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Luxembourg",
+     "region": null,
+     "country": "Luxembourg",
+     "country_code": "LU",
+     "address": "20 rue Dicks, L-1417 Luxembourg",
+     "lat": 49.6114,
+     "lng": 6.13,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": null,
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Paseo de la Castellana 81, 28046 Madrid",
+     "lat": 40.4168,
+     "lng": -3.7038,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": null,
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via San Paolo 7, 20121 Milan",
+     "lat": 45.4642,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Munich",
+     "region": null,
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Sonnenstrasse 19, 80331 Munich",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": "59 rue de Tocqueville, 75017 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Stockholm",
+     "region": null,
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Regeringsgatan 48, 111 56 Stockholm",
+     "lat": 59.3293,
+     "lng": 18.0686,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Warsaw",
+     "region": null,
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "GBC B, ul. Inflancka 4, 00-189 Warsaw",
+     "lat": 52.2297,
+     "lng": 21.0122,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://savillsim.com/",
+    "https://savillsim.com/contact-us/",
+    "https://savillsim.com/about-us/savills-group/",
+    "https://search.gleif.org/#/record/529900ZIX15M2S6ENK76",
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": 28.6,
+   "aum_note": "EUR 25.2bn at 30 Sep 2026, company home page",
+   "id": "savills-investment-management",
+   "segments": [
+    "f5_finance_cov_world"
+   ]
+  },
+  {
+   "name": "SCB X",
+   "aliases": [
+    "SCBX",
+    "SCB X Public Company Limited",
+    "Siam Commercial Bank",
+    "SCB"
+   ],
+   "native_name": null,
+   "website": "https://www.scbx.com",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "wealth_management",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Bangkok",
+   "hq_country": "Thailand",
+   "description": "Thai financial group built around Siam Commercial Bank, offering retail and corporate banking, consumer lending and wealth management.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on the Stock Exchange of Thailand (SCB)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Bangkok",
+     "region": null,
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "9 Ratchadapisek Road, Jatujak, Bangkok 10900",
+     "lat": 13.7563,
+     "lng": 100.5018,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.scbx.com/en/contact-us/",
+    "https://www.scbx.com/en/about-scbx/company/",
+    "https://companiesmarketcap.com/thailand/largest-companies-in-thailand-by-market-cap/?page=1"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "scb-x",
+   "segments": [
+    "f5_finance_cov_world"
    ]
   },
   {
@@ -24992,11 +31098,177 @@
      "lng": -79.381064,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "Vancouver",
+     "region": "BC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "650 West Georgia Street, 18th Floor, Vancouver, BC V6B 4N9",
+     "lat": 49.2608,
+     "lng": -123.1139,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Montreal",
+     "region": "QC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Scotia Tower, 1002 Sherbrooke Street West, 8th Floor, Montreal, QC H3A 3L6",
+     "lat": 45.5089,
+     "lng": -73.5542,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Calgary",
+     "region": "AB",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Brookfield Place, 1700, 225 6th Avenue SW, Calgary, AB T2P 1N2",
+     "lat": 51.0456,
+     "lng": -114.0575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "250 Vesey Street, 23rd Floor, New York, NY 10281",
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Houston",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "711 Louisiana Street, Suite 1400, Houston, TX 77002",
+     "lat": 29.760608,
+     "lng": -95.365789,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Dallas",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2601 Victory Avenue, Dallas, TX 75219",
+     "lat": 32.7767,
+     "lng": -96.797,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": null,
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Blvd Manuel Ávila Camacho 1, Lomas de Chapultepec, Mexico City 11009",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "201 Bishopsgate, London EC2M 3NS",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dublin",
+     "region": null,
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "Three Park Place, Hatch Street Upper, Dublin 2",
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santiago",
+     "region": null,
+     "country": "Chile",
+     "country_code": "CL",
+     "address": "Morandé 226, Piso 4, Santiago",
+     "lat": -33.4375,
+     "lng": -70.65,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lima",
+     "region": null,
+     "country": "Peru",
+     "country_code": "PE",
+     "address": "Av. Dionisio Derteano 102, San Isidro, Lima",
+     "lat": -12.06,
+     "lng": -77.0375,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "São Paulo",
+     "region": null,
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Avenida Brigadeiro Faria Lima 2277, 7th floor, Jardim Paulistano, São Paulo 01452-000",
+     "lat": -23.5505,
+     "lng": -46.6333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "1 Raffles Quay, #19-01 North Tower, Singapore 048583",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": null,
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "21st Floor, Central Tower, 28 Queen's Road Central, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": null,
+     "country": "India",
+     "country_code": "IN",
+     "address": "3 North Avenue, Maker Maxity, Bandra Kurla Complex, Mumbai 400051",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/ (market cap USD 96.3bn, 2026-12-31)",
-    "https://www.scotiabank.com/ca/en/about/contact-us/investor-relations.html (Corporate Headquarters, 40 Temperance Street, Toronto)"
+    "https://www.scotiabank.com/ca/en/about/contact-us/investor-relations.html (Corporate Headquarters, 40 Temperance Street, Toronto)",
+    "https://www.gbm.scotiabank.com/en/about-overview/our-global-presence.html"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -25044,13 +31316,47 @@
      "lng": 18.0686,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Nice",
+     "region": "",
+     "country": "France",
+     "country_code": "FR",
+     "address": null,
+     "lat": 43.7034,
+     "lng": 7.2663,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": null,
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": null,
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://api.gleif.org/api/v1/lei-records/F3JS33DEI6XQ4ZBPTN86",
     "https://sebgroup.com/about-us/our-locations",
     "https://en.wikipedia.org/wiki/SEB_Group",
-    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=1"
+    "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/?page=1",
+    "https://sebgroup.com/about-us/our-locations/international-offices"
    ],
    "confidence": "medium",
    "aum_usd_bn": null,
@@ -25582,6 +31888,101 @@
    "id": "societe-generale",
    "segments": [
     "f1_finance_cov_banks_emea"
+   ]
+  },
+  {
+   "name": "Sound Point Capital Management",
+   "aliases": [
+    "Sound Point"
+   ],
+   "native_name": null,
+   "website": "https://www.soundpointcap.com",
+   "category": "private_capital",
+   "tags": [
+    "private_credit",
+    "credit",
+    "real_estate"
+   ],
+   "founded": null,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Credit-focused alternative manager running CLOs, direct lending, commercial real estate credit and opportunistic credit strategies.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "375 Park Avenue, 34th Floor, New York, NY 10152",
+     "lat": 40.758771,
+     "lng": -73.972736,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "7-11 Moorgate, 2nd Floor, London EC2R 6AF",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "West Palm Beach",
+     "region": "FL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "205 Datura Street, Suite 405, West Palm Beach, FL 33401",
+     "lat": 26.7123,
+     "lng": -80.050816,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Greenwich",
+     "region": "CT",
+     "country": "United States",
+     "country_code": "US",
+     "address": "411 West Putnam Avenue, Suite 120, Greenwich, CT 06830",
+     "lat": 41.02147,
+     "lng": -73.640686,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "580 California Street, 16th Floor, San Francisco, CA 94104",
+     "lat": 37.792746,
+     "lng": -122.404049,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.soundpointcap.com/",
+    "https://www.soundpointcap.com/about-us",
+    "https://www.soundpointcap.com/contact",
+    "https://api.gleif.org/api/v1/lei-records/549300FZ417XL0BBLZ51"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 44,
+   "aum_note": "USD 44bn+ at 30 Jun 2026, firm website",
+   "id": "sound-point-capital-management",
+   "segments": [
+    "f5_finance_cov_us"
    ]
   },
   {
@@ -26638,6 +33039,104 @@
    ]
   },
   {
+   "name": "Strategic Value Partners",
+   "aliases": [
+    "SVP",
+    "SVPGlobal",
+    "SVPGM"
+   ],
+   "native_name": null,
+   "website": "https://www.svpglobal.com",
+   "category": "private_capital",
+   "tags": [
+    "credit",
+    "event_driven",
+    "buyout"
+   ],
+   "founded": 2001,
+   "hq_city": "Greenwich",
+   "hq_country": "United States",
+   "description": "Alternative investment firm focused on special situations, distressed debt, private equity control positions and structured capital.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [
+    "Victor Khosla"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Greenwich",
+     "region": "CT",
+     "country": "United States",
+     "country_code": "US",
+     "address": "100 West Putnam Avenue, Greenwich, CT 06830",
+     "lat": 41.0262,
+     "lng": -73.6282,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "375 Park Avenue, 27th Floor, New York, NY 10152",
+     "lat": 40.758771,
+     "lng": -73.972736,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Devonshire House, 1 Mayfair Place, London W1J 8AJ",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "3-2-6 Kasumigaseki, Chiyoda-ku, Tokyo 100-0013",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": null,
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": null,
+     "lat": 25.2048,
+     "lng": 55.2708,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.svpglobal.com/",
+    "https://www.svpglobal.com/contact-us",
+    "https://www.svpglobal.com/our-history/"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 23,
+   "aum_note": "About USD 23bn at 30 Sep 2026, firm website",
+   "id": "strategic-value-partners",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "Sumitomo Mitsui Financial Group",
    "aliases": [
     "SMFG",
@@ -27092,6 +33591,170 @@
    ]
   },
   {
+   "name": "TA Realty",
+   "aliases": [
+    "TA Associates Realty"
+   ],
+   "native_name": null,
+   "website": "https://www.tarealty.com",
+   "category": "private_capital",
+   "tags": [
+    "real_estate"
+   ],
+   "founded": 1982,
+   "hq_city": "Boston",
+   "hq_country": "United States",
+   "description": "US real estate investment adviser managing core, value-add and debt strategies in industrial, multifamily, retail, office and data-related property.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1 Federal Street, 17th Floor, Boston, MA 02110",
+     "lat": 42.35679,
+     "lng": -71.056661,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Dallas",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 32.7767,
+     "lng": -96.797,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Newport Beach",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 33.6167,
+     "lng": -117.8975,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.7749,
+     "lng": -122.4194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ashburn",
+     "region": "VA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 39.0436,
+     "lng": -77.4875,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.tarealty.com/",
+    "https://www.tarealty.com/about-us/our-firm",
+    "https://www.tarealty.com/contact-us"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 22.4,
+   "aum_note": "USD 22.4bn at 30 Jun 2026, firm website",
+   "id": "ta-realty",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
+   "name": "TCV",
+   "aliases": [
+    "Technology Crossover Ventures",
+    "TCMI, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.tcv.com",
+   "category": "private_capital",
+   "tags": [
+    "growth_equity",
+    "venture"
+   ],
+   "founded": null,
+   "hq_city": "Menlo Park",
+   "hq_country": "United States",
+   "description": "Growth equity firm investing in private and public technology companies.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Menlo Park",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "250 Middlefield Road, Menlo Park, CA 94025",
+     "lat": 37.455599,
+     "lng": -122.165986,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1045 6th Avenue, 24th Floor, New York, NY 10018",
+     "lat": 40.753013,
+     "lng": -73.985518,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "11 Charles II Street, 1st Floor, London",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.tcv.com/",
+    "https://www.tcv.com/contact",
+    "https://api.gleif.org/api/v1/lei-records/5493005B0RL2QLC1IM50"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 23,
+   "aum_note": "USD 23bn at 30 Jun 2026, firm website",
+   "id": "tcv",
+   "segments": [
+    "f5_finance_cov_us"
+   ]
+  },
+  {
    "name": "TD Bank Group",
    "aliases": [
     "Toronto-Dominion Bank",
@@ -27133,11 +33796,177 @@
      "lng": -79.380884,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "Calgary",
+     "region": "AB",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "TD Canada Trust Tower, 421 7th Avenue SW, Calgary, AB T2P 4K9",
+     "lat": 51.0456,
+     "lng": -114.0575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Montreal",
+     "region": "QC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1 Place Ville Marie, Suite 1430, Montreal, QC H3B 2B2",
+     "lat": 45.5089,
+     "lng": -73.5542,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Vancouver",
+     "region": "BC",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "TD Tower, 700 West Georgia Street, Suite 1700, Vancouver, BC V7Y 1B6",
+     "lat": 49.2608,
+     "lng": -123.1139,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1 Vanderbilt Avenue, New York, NY 10017",
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Boston",
+     "region": "MA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2 International Place, Boston, MA 02110",
+     "lat": 42.3601,
+     "lng": -71.0589,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Charlotte",
+     "region": "NC",
+     "country": "United States",
+     "country_code": "US",
+     "address": "101 North Tryon Street, 7th Floor, Charlotte, NC 28202",
+     "lat": 35.227281,
+     "lng": -80.843075,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "71 S. Wacker Drive, Suite 550, Chicago, IL 60606",
+     "lat": 41.880882,
+     "lng": -87.636663,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Houston",
+     "region": "TX",
+     "country": "United States",
+     "country_code": "US",
+     "address": "909 Fannin Street, Suite 1100, Houston, TX 77010",
+     "lat": 29.757024,
+     "lng": -95.363485,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "450 Sansome Street, 4th Floor, San Francisco, CA 94111",
+     "lat": 37.794592,
+     "lng": -122.401364,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "60 Threadneedle Street, London EC2R 8AP",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dublin",
+     "region": null,
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "One Molesworth Street, Dublin D02 RF29",
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Belfast",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "16-22 Bedford Street, 1st Floor, Belfast BT2 7FD",
+     "lat": 54.5967,
+     "lng": -5.93,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": null,
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Suite 1211, Two Pacific Place, 88 Queensway, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "1 Temasek Avenue, #15-02 Millenia Tower, Singapore 039192",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": null,
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "6th Floor, Otemachi Park Building, 1-1 Otemachi 1-chome, Chiyoda-ku, Tokyo 100-0004",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://companiesmarketcap.com/banks/largest-banks-by-market-cap/ (market cap USD 175.9bn, 2026-12-31)",
-    "https://www.td.com/ca/en/about-td/corporate-profile (headquartered in Toronto; TD Bank Tower corporate office, 66 Wellington Street West)"
+    "https://www.td.com/ca/en/about-td/corporate-profile (headquartered in Toronto; TD Bank Tower corporate office, 66 Wellington Street West)",
+    "https://www.tdsecurities.com/ca/en/our-offices"
    ],
    "confidence": "high",
    "aum_usd_bn": null,
@@ -27145,6 +33974,68 @@
    "id": "td-bank-group",
    "segments": [
     "f1_finance_cov_banks_amer"
+   ]
+  },
+  {
+   "name": "Techcombank",
+   "aliases": [
+    "Vietnam Technological and Commercial Joint Stock Bank",
+    "TCB"
+   ],
+   "native_name": "Ngân hàng TMCP Kỹ Thương Việt Nam",
+   "website": "https://techcombank.com",
+   "category": "universal_bank",
+   "tags": [
+    "retail_banking",
+    "corporate_banking",
+    "public"
+   ],
+   "founded": 1993,
+   "hq_city": "Hanoi",
+   "hq_country": "Vietnam",
+   "description": "Vietnamese commercial bank serving retail, small-business and corporate customers, with brokerage and fund-management subsidiaries.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on the Ho Chi Minh City Stock Exchange (TCB)",
+   "employees": 12705,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Hanoi",
+     "region": null,
+     "country": "Vietnam",
+     "country_code": "VN",
+     "address": "Techcombank Tower, 6 Quang Trung, Cua Nam, Hanoi",
+     "lat": 21.0,
+     "lng": 105.85,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Ho Chi Minh City",
+     "region": null,
+     "country": "Vietnam",
+     "country_code": "VN",
+     "address": "Techcombank Tower, 23 Le Duan, Sai Gon Ward, Ho Chi Minh City",
+     "lat": 10.8231,
+     "lng": 106.6297,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://techcombank.com/en/about-us/about-techcombank",
+    "https://techcombank.com/en/about-us",
+    "https://techcombank.com/content/dam/techcombank/public-site/documents/techcombank-2025-annual-report-eng-vf.pdf"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": null,
+   "aum_note": null,
+   "id": "techcombank",
+   "segments": [
+    "f5_finance_cov_world"
    ]
   },
   {
@@ -27477,6 +34368,88 @@
    "id": "tikehau-capital",
    "segments": [
     "f1_finance_cov_pc"
+   ]
+  },
+  {
+   "name": "TJC",
+   "aliases": [
+    "TJC LP",
+    "The Jordan Company"
+   ],
+   "native_name": null,
+   "website": "https://tjclp.com",
+   "category": "private_capital",
+   "tags": [
+    "buyout"
+   ],
+   "founded": null,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "description": "Middle-market private equity firm investing in industrials, industrial technology, logistics and business services, digital and power infrastructure, healthcare and consumer companies.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "399 Park Avenue, 30th Floor, New York, NY 10022",
+     "lat": 40.759551,
+     "lng": -73.972164,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Chicago",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1 North Wacker Drive, Suite 4140, Chicago, IL 60606",
+     "lat": 41.881975,
+     "lng": -87.63669,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Miami",
+     "region": "FL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "3350 Virginia Street, Suite 300, Miami, FL 33133",
+     "lat": 25.728987,
+     "lng": -80.241576,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Stamford",
+     "region": "CT",
+     "country": "United States",
+     "country_code": "US",
+     "address": "680 Washington Boulevard, Suite 1150, Stamford, CT 06901",
+     "lat": 41.049209,
+     "lng": -73.543008,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://tjclp.com/wp-content/uploads/2026/11/2026-11-19_HMP-Global-Enters-Into-Definitive-Agreement-to-Be-Acquired-by-TJC.pdf",
+    "https://tjclp.com/contact/",
+    "https://api.gleif.org/api/v1/lei-records/549300ODMUP72VWG6L35"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 41.9,
+   "aum_note": "USD 41.9bn at 30 Sep 2026, firm press release of 19 Nov 2026",
+   "id": "tjc",
+   "segments": [
+    "f5_finance_cov_us"
    ]
   },
   {
@@ -28485,6 +35458,92 @@
    ]
   },
   {
+   "name": "Van Lanschot Kempen",
+   "aliases": [
+    "Van Lanschot Kempen N.V.",
+    "Van Lanschot",
+    "Kempen & Co"
+   ],
+   "native_name": null,
+   "website": "https://www.vanlanschotkempen.com",
+   "category": "asset_manager",
+   "tags": [
+    "wealth_management",
+    "m_and_a",
+    "public"
+   ],
+   "founded": 1737,
+   "hq_city": "'s-Hertogenbosch",
+   "hq_country": "Netherlands",
+   "description": "Dutch wealth manager providing private banking, investment management and investment banking in the Netherlands, Belgium and other European markets.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Euronext Amsterdam (VLK)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "'s-Hertogenbosch",
+     "region": "North Brabant",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Hooge Steenweg 29, 5211 JN 's-Hertogenbosch",
+     "lat": 51.68333,
+     "lng": 5.3,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Amsterdam",
+     "region": null,
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Amstelplein 2, 1096 BC Amsterdam",
+     "lat": 52.3676,
+     "lng": 4.9041,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": null,
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "20 Gracechurch Street, London EC3V 0BG",
+     "lat": 51.5072,
+     "lng": -0.1276,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": null,
+     "country": "France",
+     "country_code": "FR",
+     "address": "16 Cours Albert 1er, 75008 Paris",
+     "lat": 48.8566,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.vanlanschotkempen.com/en-nl/contact",
+    "https://www.vanlanschotkempen.com/en-nl/about-us",
+    "https://api.gleif.org/api/v1/lei-records/724500D8WOYCL1BUCB80",
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm"
+   ],
+   "confidence": "high",
+   "aum_usd_bn": 186.6,
+   "aum_note": "Around EUR 159bn at 31 Dec 2025, company about page",
+   "id": "van-lanschot-kempen",
+   "segments": [
+    "f5_finance_cov_world"
+   ]
+  },
+  {
    "name": "Vanguard",
    "aliases": [
     "The Vanguard Group",
@@ -28796,6 +35855,65 @@
    "id": "vpbank",
    "segments": [
     "f1_finance_cov_banks_apac"
+   ]
+  },
+  {
+   "name": "VZ Holding",
+   "aliases": [
+    "VZ VermögensZentrum",
+    "VZ Group",
+    "VZ Holding AG",
+    "VZ Holding Ltd"
+   ],
+   "native_name": null,
+   "website": "https://www.vermoegenszentrum.ch",
+   "category": "asset_manager",
+   "tags": [
+    "wealth_management",
+    "custody",
+    "public"
+   ],
+   "founded": 1993,
+   "hq_city": "Zug",
+   "hq_country": "Switzerland",
+   "description": "Swiss financial adviser and wealth manager for private clients, companies and pension funds, covering retirement, investments and custody banking.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on SIX Swiss Exchange (VZN)",
+   "employees": null,
+   "founders": [
+    "Matthias Reinhart",
+    "Max Bolanz"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Zug",
+     "region": null,
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Innere Güterstrasse 2, 6300 Zug",
+     "lat": 47.1667,
+     "lng": 8.5167,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.vermoegenszentrum.ch/investor-relations/kennzahlen",
+    "https://www.vermoegenszentrum.ch/en/investor-relations",
+    "https://api.gleif.org/api/v1/lei-records/529900JMJUZCFUVQ0Q82",
+    "https://en.wikipedia.org/wiki/VZ_Holding",
+    "https://companiesmarketcap.com/switzerland/largest-companies-in-switzerland-by-market-cap/?page=1",
+    "https://www.federalreserve.gov/releases/h10/hist/dat00_sz.htm"
+   ],
+   "confidence": "medium",
+   "aum_usd_bn": 83.8,
+   "aum_note": "CHF 67.7bn at 30 Jun 2026, VZ Group key figures",
+   "id": "vz-holding",
+   "segments": [
+    "f5_finance_cov_world"
    ]
   },
   {

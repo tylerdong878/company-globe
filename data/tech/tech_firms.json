@@ -7918,6 +7918,160 @@
      "lng": -74.0061,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Cambridge",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.3736,
+     "lng": -71.1106,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Concord",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.46028,
+     "lng": -71.34944,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Miami",
+     "region": "Florida",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 25.7617,
+     "lng": -80.1918,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dallas",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 32.7792,
+     "lng": -96.8089,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chicago",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 41.8781,
+     "lng": -87.6298,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Los Angeles",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 34.05,
+     "lng": -118.25,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Orlando",
+     "region": "Florida",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 28.5422,
+     "lng": -81.3792,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Winnipeg",
+     "region": "Manitoba",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 49.8956,
+     "lng": -97.1386,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cancún",
+     "region": "Quintana Roo",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": null,
+     "lat": 21.16056,
+     "lng": -86.8475,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Berlin",
+     "region": "Berlin",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 52.52,
+     "lng": 13.405,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kaunas",
+     "region": "Kaunas County",
+     "country": "Lithuania",
+     "country_code": "LT",
+     "address": null,
+     "lat": 54.89722,
+     "lng": 23.88611,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": null,
+     "lat": 19.076,
+     "lng": 72.8777,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -7925,7 +8079,10 @@
     "https://www.bookingholdings.com/careers/careers/",
     "https://en.wikipedia.org/wiki/Booking_Holdings",
     "https://companiesmarketcap.com/usa/largest-companies-in-the-usa-by-market-cap/",
-    "https://www.bookingholdings.com/privacy-notice/"
+    "https://www.bookingholdings.com/privacy-notice/",
+    "https://www.bookingholdings.com/careers/careers-at-our-brands/",
+    "https://careers.priceline.com/",
+    "https://www.kayak.com/careers"
    ],
    "confidence": "medium",
    "id": "booking-holdings",
@@ -13517,18 +13674,93 @@
      "region": "ON",
      "country": "Canada",
      "country_code": "CA",
-     "address": "66 Wellington Street West, Suite 5300, TD Bank Tower, Toronto, ON M5K 1E6",
-     "lat": 43.647083,
-     "lng": -79.380884,
+     "address": "70 The Esplanade, Suite 200, Toronto, ON M5E 1R2",
+     "lat": 43.647165,
+     "lng": -79.373475,
      "precision": "address",
-     "is_hq": true
+     "is_hq": true,
+     "site": "The Esplanade"
+    },
+    {
+     "city": "Toronto",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Vela Software, 360 Adelaide Street West, Suite 500, Toronto, ON M5V 1R7",
+     "lat": 43.647099,
+     "lng": -79.393874,
+     "precision": "address",
+     "is_hq": false,
+     "site": "Adelaide Street West"
+    },
+    {
+     "city": "Toronto",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Perseus Group investment office, 21 St Clair Avenue East, Suite 700, Toronto, ON M4T 1L9",
+     "lat": 43.688397,
+     "lng": -79.39264,
+     "precision": "address",
+     "is_hq": false,
+     "site": "St Clair Avenue East"
+    },
+    {
+     "city": "Mississauga",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Volaris Group, 5060 Spectrum Way, Suite 100, Mississauga, ON L4W 5N5",
+     "lat": 43.649291,
+     "lng": -79.60742,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Markham",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Jonas Software and Perseus Group, 8133 Warden Avenue, Markham, ON L6G 1B3",
+     "lat": 43.849574,
+     "lng": -79.332231,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Hunt Valley",
+     "region": "Maryland",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Perseus Group, 11350 McCormick Road, Plaza 3, Suite 200, Hunt Valley, MD 21031",
+     "lat": 39.493757,
+     "lng": -76.65899,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Brisbane",
+     "region": "Queensland",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Jonas Software, Level 13, 348 Edward Street, Brisbane QLD 4000",
+     "lat": -27.4678,
+     "lng": 153.0281,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Constellation_Software",
     "https://companiesmarketcap.com/canada/largest-companies-in-canada-by-market-cap/",
     "https://www.csisoftware.com/",
-    "https://www.csisoftware.com/docs/default-source/press-releases/2024-annual-information-form---final.pdf"
+    "https://www.csisoftware.com/docs/default-source/press-releases/2024-annual-information-form---final.pdf",
+    "https://www.csisoftware.com/contact-us/",
+    "https://www.csisoftware.com/operating-groups/",
+    "https://velasw.com/connect/",
+    "https://www.volarisgroup.com/contact/",
+    "https://jonassoftware.com/contact-us",
+    "https://csiperseus.com/contact/"
    ],
    "confidence": "medium",
    "id": "constellation-software",
@@ -24051,12 +24283,137 @@
      "lng": -74.0061,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Atlanta",
+     "region": "Georgia",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 33.7489,
+     "lng": -84.39,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jersey City",
+     "region": "New Jersey",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7178,
+     "lng": -74.0431,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Los Angeles",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 34.05,
+     "lng": -118.25,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Orlando",
+     "region": "Florida",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 28.5422,
+     "lng": -81.3792,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 43.6525,
+     "lng": -79.3817,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Edinburgh",
+     "region": "Scotland",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 55.9533,
+     "lng": -3.1892,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via Ugo Bassi 6, Milano",
+     "lat": 45.4669,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Peschiera Borromeo",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via IV Novembre 11, Peschiera Borromeo",
+     "lat": 45.433,
+     "lng": 9.317,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rome",
+     "region": "Lazio",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Viale Sacco e Vanzetti 89, Roma",
+     "lat": 41.89333,
+     "lng": 12.48278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tirana",
+     "region": "Tirana County",
+     "country": "Albania",
+     "country_code": "AL",
+     "address": null,
+     "lat": 41.32833,
+     "lng": 19.81806,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Istanbul",
+     "region": "Istanbul",
+     "country": "Turkey",
+     "country_code": "TR",
+     "address": null,
+     "lat": 41.0064,
+     "lng": 28.9759,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Flutter_Entertainment",
     "https://companiesmarketcap.com/flutter-entertainment/marketcap/",
-    "https://flutter.com/contact-us/"
+    "https://flutter.com/contact-us/",
+    "https://www.fanduel.careers/locations/",
+    "https://flutter.com/careers/",
+    "https://www.sisal.com/eng/company/contacts",
+    "https://www.sisal.com/azienda/innovazione/digital-hub"
    ],
    "confidence": "medium",
    "id": "flutter-entertainment",
@@ -30241,6 +30598,39 @@
      "lng": 77.209,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": "Dubai",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": null,
+     "lat": 25.0743,
+     "lng": 55.1886,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Abu Dhabi",
+     "region": "Abu Dhabi",
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": null,
+     "lat": 24.4539,
+     "lng": 54.3773,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Riyadh",
+     "region": "Riyadh",
+     "country": "Saudi Arabia",
+     "country_code": "SA",
+     "address": null,
+     "lat": 24.6383,
+     "lng": 46.715,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -30248,7 +30638,8 @@
     "https://www.infoedge.in/Contact/ContactUs (own contact page, read 2026-12-22: 'Corporate Office Info Edge (India) Limited B - 8, Sector - 132 Noida - 201304 India'; registered office Nehru Place, New Delhi)",
     "https://en.wikipedia.org/wiki/Info_Edge (read 2026-12-22: infobox founded 1995, founder Sanjeev Bikhchandani, headquarters Noida, NSE NAUKRI, BSE 532777, products Naukri.com, Jeevansathi.com, 99Acres.com, Shiksha.com; 'Info Edge was founded by Sanjeev Bikhchandani in 1995')",
     "https://companiesmarketcap.com/info-edge/marketcap/ (read 2026-12-22: market cap end-2024 $13.07bn, end-2025 $9.84bn, December 2026 $8.52bn; not used for the bar, which rests on headcount); Noida pin from ../known_pins.tsv",
-    "https://www.infoedge.in/Contact/RegisteredCorporateOffice"
+    "https://www.infoedge.in/Contact/RegisteredCorporateOffice",
+    "https://www.infoedge.in/About/Overview"
    ],
    "confidence": "medium",
    "id": "info-edge",
@@ -33826,6 +34217,270 @@
      "lng": 103.833,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "北京市顺义新城马坡镇复兴四街3号金蝶软件园",
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "上海市浦东张江晨晖路88号金蝶软件园1号楼",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Guangzhou",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "广州市天河区冼村路5号凯华国际中心45层",
+     "lat": 23.13,
+     "lng": 113.26,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chengdu",
+     "region": "Sichuan",
+     "country": "China",
+     "country_code": "CN",
+     "address": "成都市高新区拓新东路81号天府软件园C区10号楼21层",
+     "lat": 30.5728,
+     "lng": 104.0668,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hangzhou",
+     "region": "Zhejiang",
+     "country": "China",
+     "country_code": "CN",
+     "address": "杭州市拱墅区中国智慧信息产业园二期3号楼8层",
+     "lat": 30.267,
+     "lng": 120.153,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nanjing",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "南京秦淮区中山东路532-2号金蝶软件园A2栋四楼",
+     "lat": 32.0608,
+     "lng": 118.7789,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Wuhan",
+     "region": "Hubei",
+     "country": "China",
+     "country_code": "CN",
+     "address": "武汉市硚口区中山大道1号越秀财富中心41层02号",
+     "lat": 30.595,
+     "lng": 114.2975,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Xi'an",
+     "region": "Shaanxi",
+     "country": "China",
+     "country_code": "CN",
+     "address": "西安市雁塔区科技二路72号西安软件园零壹广场11层",
+     "lat": 34.2611,
+     "lng": 108.9422,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Changsha",
+     "region": "Hunan",
+     "country": "China",
+     "country_code": "CN",
+     "address": "长沙高新区青山路699号8栋A座金蝶信创大厦7楼",
+     "lat": 28.228,
+     "lng": 112.939,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Suzhou",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "苏州市工业园区金鸡湖大道1355号国际科技园4期A0701",
+     "lat": 31.3,
+     "lng": 120.6194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tianjin",
+     "region": "Tianjin",
+     "country": "China",
+     "country_code": "CN",
+     "address": "天津市和平区大沽北路与徐州道交口天津万通中心1201",
+     "lat": 39.1336,
+     "lng": 117.2054,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chongqing",
+     "region": "Chongqing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "重庆市渝北区西湖支路2号精信中心A塔5F",
+     "lat": 29.5637,
+     "lng": 106.5504,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Zhengzhou",
+     "region": "Henan",
+     "country": "China",
+     "country_code": "CN",
+     "address": "郑州市郑东新区龙湖国际中心北楼8层804-806",
+     "lat": 34.764,
+     "lng": 113.684,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jinan",
+     "region": "Shandong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "济南市历下区泺源大街68号玉泉森信大酒店C座10层",
+     "lat": 36.6702,
+     "lng": 117.0207,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Qingdao",
+     "region": "Shandong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "青岛市市南区宁夏路288号市南软件园2号楼8楼A区",
+     "lat": 36.0669,
+     "lng": 120.3827,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hefei",
+     "region": "Anhui",
+     "country": "China",
+     "country_code": "CN",
+     "address": "合肥市蜀山区潜山南路188号蔚蓝商务港F座1912室",
+     "lat": 31.8206,
+     "lng": 117.2273,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Xiamen",
+     "region": "Fujian",
+     "country": "China",
+     "country_code": "CN",
+     "address": "厦门市思明区湖滨北路72号中闽大厦1201室",
+     "lat": 24.4796,
+     "lng": 118.0889,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Fuzhou",
+     "region": "Fujian",
+     "country": "China",
+     "country_code": "CN",
+     "address": "福州市台江区望龙二路1号福州国际金融中心4503单元",
+     "lat": 26.0743,
+     "lng": 119.2964,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dongguan",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "东莞市松山湖园区科技四路19号2栋701-705室",
+     "lat": 23.021,
+     "lng": 113.752,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Foshan",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "佛山市南海区桂城街道深海路17号瀚天科技城A区8号楼1301室",
+     "lat": 23.0214,
+     "lng": 113.1216,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Unit 2101, 21/F, NEO, 123 Hoi Bun Road, Kwun Tong, Hong Kong",
+     "lat": 22.31418,
+     "lng": 114.21643,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Doha",
+     "region": "Doha",
+     "country": "Qatar",
+     "country_code": "QA",
+     "address": "4107 Wing 4, Business Innovation Park, Ras Bufontas Free Zone, Doha",
+     "lat": 25.2867,
+     "lng": 51.5333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ho Chi Minh City",
+     "region": "Ho Chi Minh City",
+     "country": "Vietnam",
+     "country_code": "VN",
+     "address": "Room 1601, 16th Floor, Cobi Tower II, 2-4 Street No. 8, Tan Phu Ward, District 7, Ho Chi Minh City",
+     "lat": 10.7756,
+     "lng": 106.7019,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jakarta",
+     "region": "Jakarta",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "17th Floor Unit T1, APL Tower, Central Park, Jl. S. Parman 28, West Jakarta 11470",
+     "lat": -6.18,
+     "lng": 106.83,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -33834,7 +34489,9 @@
     "https://en.wikipedia.org/wiki/Kingdee (infobox, read 2026-12-20: 'Kingdee International Software Group Limited'; 'Traded as SEHK: 268'; 'Founded August 8, 1993'; 'Founder Xu Shaochun'; 'Headquarters Shenzhen, China'; 'Products Cloud computing, enterprise software')",
     "City-centre pin: known_pins.tsv row Shenzhen/Guangdong (no street address read)",
     "https://api.gleif.org/api/v1/lei-records/3003005KUARB7C3BM865",
-    "https://www.kingdee.com/global/careers/"
+    "https://www.kingdee.com/global/careers/",
+    "https://www.kingdee.com/contact",
+    "https://www.kingdee.com.hk/"
    ],
    "confidence": "medium",
    "id": "kingdee",
@@ -41554,12 +42211,58 @@
      "lng": 139.6922,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Seoul",
+     "region": "Seoul",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": null,
+     "lat": 37.56,
+     "lng": 126.99,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Stockholm",
+     "region": "Stockholm",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": null,
+     "lat": 59.3294,
+     "lng": 18.0686,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Taipei",
+     "region": "Taipei",
+     "country": "Taiwan",
+     "country_code": "TW",
+     "address": null,
+     "lat": 25.0375,
+     "lng": 121.5625,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bangkok",
+     "region": "Bangkok",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": null,
+     "lat": 13.7525,
+     "lng": 100.4942,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Nexon",
     "https://pdf.irpocket.com/C3659/BUJq/rTps/RMch.pdf",
-    "https://companiesmarketcap.com/nexon/marketcap/"
+    "https://companiesmarketcap.com/nexon/marketcap/",
+    "https://www.nexon.co.jp/about/",
+    "https://www.nexon.co.jp/api/about/location.json"
    ],
    "confidence": "medium",
    "id": "nexon",
@@ -41701,6 +42404,138 @@
      "address": "13 Zarhin Street, NiCE 1, 2, 3, Ra’anana",
      "lat": 32.1833,
      "lng": 34.8667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Atlanta",
+     "region": "Georgia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "6 Concourse Parkway, Suite 500, Atlanta, GA 30328",
+     "lat": 33.916418,
+     "lng": -84.350912,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Santa Clara",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2445 Augustine Drive, Suites 150 & 201, Santa Clara, CA 95054",
+     "lat": 37.382252,
+     "lng": -121.971204,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Denver",
+     "region": "Colorado",
+     "country": "United States",
+     "country_code": "US",
+     "address": "4601 DTC Blvd, Suite 640, Denver, CO 80237",
+     "lat": 39.633369,
+     "lng": -104.893281,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Richardson",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2400 N Glenville Drive, Building B, Suite 400, Richardson, TX 75082",
+     "lat": 32.990628,
+     "lng": -96.707023,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Sandy",
+     "region": "Utah",
+     "country": "United States",
+     "country_code": "US",
+     "address": "75 W Towne Ridge Pkwy, Sandy, UT 84070",
+     "lat": 40.5725,
+     "lng": -111.85972,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "88 Wood Street, 11th Floor, London EC2V 7QR",
+     "lat": 51.517078,
+     "lng": -0.094367,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Southampton",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Tollbar House, Tollbar Way, Hedge End, Southampton SO30 2ZP",
+     "lat": 50.92105,
+     "lng": -1.310953,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Prague",
+     "region": "Prague",
+     "country": "Czech Republic",
+     "country_code": "CZ",
+     "address": "River Garden II/III, Rohanské nábřeží 678/25, Karlín, 186 00 Praha 8",
+     "lat": 50.0875,
+     "lng": 14.4214,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Pune",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "8th Floor, Wings A & B, Block Rhine, Rajiv Gandhi Infotech Park Phase II, Hinjewadi, Pune 411057",
+     "lat": 18.52028,
+     "lng": 73.85667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Taguig",
+     "region": "Metro Manila",
+     "country": "Philippines",
+     "country_code": "PH",
+     "address": "17th & 18th floors, 257 McKinley, 7th Avenue corner 25th Street, Bonifacio Global City, Taguig 1630",
+     "lat": 14.52,
+     "lng": 121.05,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "7th floor, Nissay Tameike-Sanno Building, 2-2-17 Akasaka, Minato-ku, Tokyo 107-0052",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "North Sydney",
+     "region": "New South Wales",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Level 14, 99 Walker Street, North Sydney NSW 2060",
+     "lat": -33.8396,
+     "lng": 151.2054,
      "precision": "city",
      "is_hq": false
     }
@@ -43961,6 +44796,171 @@
      "address": "B-1102, Sankalp Iconic Tower, Opp. Vikramnagar Colony, Iscon Cross Road, S. G. Highway, Ahmedabad 380054 (registered office)",
      "lat": 23.0225,
      "lng": 72.5714,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bhubaneswar",
+     "region": "Odisha",
+     "country": "India",
+     "country_code": "IN",
+     "address": "260/1393, Cuttack Road, Near Sunshine Hospital, Bhubaneswar, Odisha 751006",
+     "lat": 20.27,
+     "lng": 85.84,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chandigarh",
+     "region": "Chandigarh",
+     "country": "India",
+     "country_code": "IN",
+     "address": "E4D (B4D), 4th Floor, Wing B, Godrej Eternia, Industrial Area, Phase 1, Chandigarh 160002",
+     "lat": 30.7333,
+     "lng": 76.7797,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Coimbatore",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Door No. 114C, 1st Floor, Sreemathi Mariammal Towers, Race Course, Coimbatore, Tamil Nadu 641018",
+     "lat": 11.0168,
+     "lng": 76.9558,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gandhidham",
+     "region": "Gujarat",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Plot No. 281, S.F., Part-B, Sector 1/A, Gandhidham, Kachchh, Gujarat 370201",
+     "lat": 23.08,
+     "lng": 70.13,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Haridwar",
+     "region": "Uttarakhand",
+     "country": "India",
+     "country_code": "IN",
+     "address": "2nd Floor, Ashirwad Complex, Near Prem Nagar Ashram, Jwalapur, Haridwar, Uttarakhand 249407",
+     "lat": 29.945,
+     "lng": 78.163,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hyderabad",
+     "region": "Telangana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Galaxy by Auro Realty Building, B Wing, 9th Floor, Knowledge City Road, Rai Durg, Hyderabad, Telangana 500081",
+     "lat": 17.385,
+     "lng": 78.4867,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Indore",
+     "region": "Madhya Pradesh",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Office No. 812, 8th Floor, Apollo Premier, Vijay Nagar, Indore, Madhya Pradesh 452010",
+     "lat": 22.71861,
+     "lng": 75.855,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jaipur",
+     "region": "Rajasthan",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Office Nos. 207, 208 & 209, 2nd Floor, Signature Tower, Lalkothi, Tonk Road, Jaipur, Rajasthan 302015",
+     "lat": 26.9124,
+     "lng": 75.7873,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kolkata",
+     "region": "West Bengal",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Premises No. 1/1/1, Gariahat Road, South Kolkata, West Bengal 700068",
+     "lat": 22.5726,
+     "lng": 88.3639,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Lucknow",
+     "region": "Uttar Pradesh",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Office No. 509, 5th Floor, Purvanchal Capital Tower, TC-A-1, Vibhuti Khand, Gomti Nagar, Lucknow, Uttar Pradesh 226010",
+     "lat": 26.85,
+     "lng": 80.95,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ludhiana",
+     "region": "Punjab",
+     "country": "India",
+     "country_code": "IN",
+     "address": "508, 1st Floor, Jain Market, Overlock Road, Miller Ganj, Ludhiana, Punjab 141003",
+     "lat": 30.901,
+     "lng": 75.8573,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Office Nos. 1901 & 1902, G Wing, 19th Floor, Lotus Corporate Park, Western Express Highway, Goregaon East, Mumbai, Maharashtra 400063",
+     "lat": 19.076,
+     "lng": 72.8777,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagpur",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Plot No. 30, Mezzanine Floor, Humpy Yard Road, Congress Nagar Square, Dhantoli, Nagpur, Maharashtra 440012",
+     "lat": 21.1498,
+     "lng": 79.0806,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Pune",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Unit No. 404, Kohinoor B-Zone Building, Pimpri Chowk, Chinchwad, Pune, Maharashtra 411019",
+     "lat": 18.52028,
+     "lng": 73.85667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rajkot",
+     "region": "Gujarat",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Unit No. 531, 5th Floor, R.K. World Tower, 150 Feet Ring Road, Near Sheetal Park, Rajkot, Gujarat 360006",
+     "lat": 22.3,
+     "lng": 70.7833,
      "precision": "city",
      "is_hq": false
     }
@@ -48595,6 +49595,17 @@
      "lng": -79.394113,
      "precision": "address",
      "is_hq": false
+    },
+    {
+     "city": "South Jordan",
+     "region": "Utah",
+     "country": "United States",
+     "country_code": "US",
+     "address": "10377 S. Jordan Gateway, South Jordan, UT 84095",
+     "lat": 40.562907,
+     "lng": -111.902643,
+     "precision": "address",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -48605,7 +49616,8 @@
     "https://geogratis.gc.ca/services/geolocation/en/locate?q=8%20Spadina%20Avenue%2C%20Toronto",
     "https://pointclickcare.com/company/executive-team/",
     "https://pointclickcare.com/",
-    "https://pointclickcare.com/company/board-of-directors/"
+    "https://pointclickcare.com/company/board-of-directors/",
+    "https://pointclickcare.com/company/contact-us/"
    ],
    "confidence": "medium",
    "id": "pointclickcare",
@@ -60303,6 +61315,28 @@
      "lng": 114.0544,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Guangzhou",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "羊城创意产业园自编1-17, 黄埔大道中315号, 天河区, 广州 (Kugou Music)",
+     "lat": 23.13,
+     "lng": 113.26,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "泓晟国际中心7层, 朝阳门北大街9号, 东城区, 北京 (Kuwo Music)",
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -61202,12 +62236,191 @@
      "lng": 6.15,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "Utrecht",
+     "region": "Utrecht",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Winthontlaan 200, 3526 KV Utrecht",
+     "lat": 52.0908,
+     "lng": 5.1217,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Arnhem",
+     "region": "Gelderland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Oude Oeverstraat 120, 6811 JZ Arnhem",
+     "lat": 51.983,
+     "lng": 5.917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Leiden",
+     "region": "South Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "3e Binnenvestgracht 23M, 2312 NR Leiden",
+     "lat": 52.16,
+     "lng": 4.49,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Groningen",
+     "region": "Groningen",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Trompsingel 31, 9724 DA Groningen",
+     "lat": 53.218889,
+     "lng": 6.5675,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gouda",
+     "region": "South Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Kampenringweg 45B, 2803 PE Gouda",
+     "lat": 52.01111,
+     "lng": 4.71111,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Eindhoven",
+     "region": "North Brabant",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Philitelaan 57, 5617 AK Eindhoven",
+     "lat": 51.4333,
+     "lng": 5.4833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ede",
+     "region": "Gelderland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Zonneoordlaan 17, 6718 TK Ede",
+     "lat": 52.05,
+     "lng": 5.667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Andelst",
+     "region": "Gelderland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Buskesdries 1, 6673 DP Andelst",
+     "lat": 51.90694,
+     "lng": 5.72778,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bielefeld",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "TSS DACH, Am Lenkwerk 7, 33609 Bielefeld",
+     "lat": 52.02111,
+     "lng": 8.53472,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ballerup",
+     "region": "Capital Region",
+     "country": "Denmark",
+     "country_code": "DK",
+     "address": "TSS Denmark, Lautrupvang 12, 2750 Ballerup",
+     "lat": 55.73333,
+     "lng": 12.36667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Helsinki",
+     "region": "Uusimaa",
+     "country": "Finland",
+     "country_code": "FI",
+     "address": "TSS Finland, Pasilanraitio 5, 00240 Helsinki",
+     "lat": 60.1708,
+     "lng": 24.9375,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Paris",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "Groupe TSS France, 10 rue des Messageries, 75010 Paris",
+     "lat": 48.8567,
+     "lng": 2.3522,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "TSS Italy, Via Paolo da Cannobio 9, 20122 Milano",
+     "lat": 45.4669,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Warsaw",
+     "region": "Masovian",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "Sygnity, Adgar Plaza B, ul. Postępu 17B, 02-676 Warszawa",
+     "lat": 52.23,
+     "lng": 21.0111,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Madrid",
+     "region": "Madrid",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "TSS Spain, Calle de Fernando el Santo 25, 28010 Madrid",
+     "lat": 40.4168,
+     "lng": -3.7038,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Stockholm",
+     "region": "Stockholm",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "TSS Sweden, Sankt Eriksgatan 60 A, 112 34 Stockholm",
+     "lat": 59.3294,
+     "lng": 18.0686,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://topicus.com/about-us (read 2026-12-19, undated page: 'With our headquarters in Deventer, the Netherlands, and offices across Europe, we have over 10,000 employees generating consolidated revenues of EUR 1.552 million'; 'We serve more than 100,000 customers in 40 different vertical markets'; Constellation Software (CSI) named as related company)",
     "https://www.topicus.com/news/constellation-software-inc-and-topicuscom-inc-announce-results-for-topicuscom-inc-for-the-third-quarter-ended-september-30-2026 (4 Nov 2026: 'Topicus.com Inc. (TSXV:TOI) in a joint release with Constellation Software Inc. (TSX:CSU)'; footer: Headquarters Europe, Singel 25, 7411 HW, Deventer; Toronto office at TD Bank Tower)",
-    "City-centre pin: https://en.wikipedia.org/wiki/Deventer (city coordinates)"
+    "City-centre pin: https://en.wikipedia.org/wiki/Deventer (city coordinates)",
+    "https://topicus.nl/contact",
+    "https://totalspecificsolutions.com/contact",
+    "https://topicus.com/our-companies"
    ],
    "confidence": "medium",
    "id": "topicus-com",
@@ -62592,6 +63805,237 @@
      "lng": 121.4692,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chengdu",
+     "region": "Sichuan",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Chengdu High-tech Zone",
+     "lat": 30.5728,
+     "lng": 104.0668,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Guangzhou",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 23.13,
+     "lng": 113.26,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nantong",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.981,
+     "lng": 120.894,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Qingdao",
+     "region": "Shandong",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 36.0669,
+     "lng": 120.3827,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "70 St Mary Axe, London",
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Edinburgh",
+     "region": "Scotland",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 55.9533,
+     "lng": -3.1892,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": null,
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Osaka",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": null,
+     "lat": 34.6939,
+     "lng": 135.5022,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": null,
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Fukuoka",
+     "region": "Fukuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": null,
+     "lat": 33.59,
+     "lng": 130.4017,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sapporo",
+     "region": "Hokkaido",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": null,
+     "lat": 43.0619,
+     "lng": 141.3544,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Naha",
+     "region": "Okinawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": null,
+     "lat": 26.212222,
+     "lng": 127.679167,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": "Seoul",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "D-Tower, Gwanghwamun, Jongno, Seoul",
+     "lat": 37.56,
+     "lng": 126.99,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Taguig",
+     "region": "Metro Manila",
+     "country": "Philippines",
+     "country_code": "PH",
+     "address": null,
+     "lat": 14.52,
+     "lng": 121.05,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Makati",
+     "region": "Metro Manila",
+     "country": "Philippines",
+     "country_code": "PH",
+     "address": null,
+     "lat": 14.5567,
+     "lng": 121.0214,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cebu City",
+     "region": "Cebu",
+     "country": "Philippines",
+     "country_code": "PH",
+     "address": null,
+     "lat": 10.293,
+     "lng": 123.902,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kuala Lumpur",
+     "region": "Kuala Lumpur",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "The Exchange 106, Kuala Lumpur",
+     "lat": 3.1478,
+     "lng": 101.6953,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bangkok",
+     "region": "Bangkok",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "Ratchada-Rama 9, Bangkok",
+     "lat": 13.7525,
+     "lng": 100.4942,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chiang Mai",
+     "region": "Chiang Mai",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": null,
+     "lat": 18.79528,
+     "lng": 98.99861,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Phuket",
+     "region": "Phuket",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": null,
+     "lat": 7.88806,
+     "lng": 98.3975,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -62599,7 +64043,8 @@
     "https://en.wikipedia.org/wiki/Trip.com_Group",
     "https://companiesmarketcap.com/tech/largest-tech-companies-by-market-cap/?page=2",
     "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042803041.pdf",
-    "https://zh.wikipedia.org/wiki/%E6%90%BA%E7%A8%8B%E9%9B%86%E5%9B%A2"
+    "https://zh.wikipedia.org/wiki/%E6%90%BA%E7%A8%8B%E9%9B%86%E5%9B%A2",
+    "https://careers.trip.com/"
    ],
    "confidence": "medium",
    "id": "trip-com-group",
@@ -68933,6 +70378,39 @@
      "lng": 114.2975,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nanjing",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 32.0608,
+     "lng": 118.7789,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shenzhen",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 22.5431,
+     "lng": 114.0579,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -68940,7 +70418,9 @@
     "https://en.wikipedia.org/wiki/Xiaomi",
     "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2026/04/28/5-29-08/Xiaomi%202025%20AR_EN.pdf",
     "https://companiesmarketcap.com/tech/largest-tech-companies-by-market-cap/",
-    "https://www.mi.com/us/about/privacy/"
+    "https://www.mi.com/us/about/privacy/",
+    "https://hr.xiaomi.com/opportunities.html",
+    "https://www.mi.com/about/contact"
    ],
    "confidence": "high",
    "id": "xiaomi",

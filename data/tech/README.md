@@ -1,6 +1,6 @@
 # Tech and software dataset
 
-**534 companies · 4,302 offices · 775 cities · 95 countries and territories** (58 research rounds, 2026-12-14 to 2027-01-01)
+**534 companies · 4,434 offices · 803 cities · 95 countries** (59 research rounds, 2026-12-14 to 2027-01-01)
 
 Technology companies that hire software engineers at scale. `SCHEMA.md` has the inclusion rule. In short, a company
 must be in one of six categories and be notable, meaning any of these:
@@ -140,3 +140,7 @@ Wave 9 and its two follow-ups ran 19 tech agents in about 40 minutes. Merge-time
   private in 2026.
 - **Stale valuations:** Stripe shows its March 2023 round, Epic Games its April 2021 one; later figures were found only
   on barred sites.
+
+## Round 59 (2027-01-01, wave 70)
+
+One agent, no new firms. 132 offices for 13 firms we held: Kingdee +24, Trip.com +21, Topicus.com +16, OfBusiness +15, Booking Holdings +14, NICE +12, Flutter +11, Constellation Software +6.

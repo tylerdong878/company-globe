@@ -1,6 +1,6 @@
 # Automotive and mobility dataset
 
-**103 companies · 595 offices** (5 research rounds, 2026-12-31 to 2027-01-01)
+**139 companies · 899 offices** (6 research rounds, 2026-12-31 to 2027-01-01)
 
 Automakers, EV and new-energy makers, parts and systems suppliers, batteries and charging, trucks and off-highway
 machinery, and autonomy and mobility. `SCHEMA.md` has the inclusion rule. In short, a company must be in one of six
@@ -38,3 +38,7 @@ Offices only: Komatsu +9 (offices; its plants are left out because it has a defe
 ## Round 5 (2027-01-01, wave 69)
 
 Two agents. 38 more firms, mostly Japanese and German suppliers with a dated headcount: Sumitomo Wiring Systems, Mahle, Škoda Auto, Hino Motors and Kawasaki Motors, NSK, Mitsuba, Toyota Auto Body, KYB, Daihatsu, GS Yuasa, Hyundai Transys, Toyo Tire, JATCO, Eberspächer, Bajaj Mobility (KTM), Iseki, Sany Heavy Industry, Verkor and others. 301 offices and plants for 14 firms we held: Honda +47, Kubota +44, Stanley Electric, Toyoda Gosei and Yokohama Rubber +25 each, Tokai Rika and TS Tech +24 each, Koito +21, Mazda +17. Held: Toyota Boshoku (no HQ statement), NTN and Nifco (automotive share not confirmed), Piolax, Huf and Ichikoh (undated or rounded headcounts) and Slate Auto (funding total only on Wikipedia). Kion, Jungheinrich and Terex went to the industrial dataset. ZF, Tata Motors, Oshkosh and Yanmar refused us.
+
+## Round 6 (2027-01-01, wave 70)
+
+One agent, plus a shared offices agent. 36 more firms: Audi, JLR, Gestamp, Linamar, CIE Automotive, NHK Spring, MANN+HUMMEL, Mabuchi Motor, Apollo Tyres, Advics, Nippon Seiki, Grammer, CLAAS, Toyota Motor Kyushu and others. 152 offices and plants for 13 firms we held: Mahle +50, Vuteq +15, Kasai Kogyo +14, Ahresty and Aoyama Seisakusho +12 each. Logisnext and Manitou went to the industrial dataset and BRP is a consumer lead. Toyoda Iron Works refused us.

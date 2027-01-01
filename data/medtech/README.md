@@ -1,6 +1,6 @@
 # Medical devices and healthtech dataset
 
-**55 companies · 329 offices · 220 cities · 35 countries** (3 research rounds, 2027-01-01)
+**70 companies · 433 offices · 279 cities · 49 countries** (4 research rounds, 2027-01-01)
 
 Large diversified device makers, cardio, surgical and orthopaedic devices and surgical robots, imaging and diagnostic
 equipment, digital health and health IT, consumables and hospital supplies, and wearables, diabetes and neurotech.
@@ -35,3 +35,7 @@ Two agents. Nihon Kohden and United Imaging Healthcare, plus offices from the fi
 ## Round 3 (2027-01-01, wave 69)
 
 Two agents. 22 more firms: Siemens Healthineers, Philips, Carl Zeiss Meditec, Elekta, Steris, GN Store Nord, WS Audiology, Ambu, Arjo, Medacta, CMR Surgical, Meril Life Sciences, Mani, Nakanishi, Menicon, JMS, Paramount Bed, Fukuda Denshi, Waystar, Hinge Health, Sectra and Science Corporation. 57 offices for firms we held: Sonova +15, Edwards +14, Merit Medical and Teleflex +7 each, Coloplast +5. Some Teleflex sites may leave with the business sales due to close in 2026. Held: Mindray (diagnostics may be its largest line), Cook Medical, Mölnlycke, Permobil, Alcon, Arthrex, Biotronik and Shandong Weigao. Solventum's report gives Eagan, MN as its head office; we still show Maplewood.
+
+## Round 4 (2027-01-01, wave 70)
+
+One agent, plus a shared offices agent. 15 more firms, eleven of them Chinese: Intco Medical, Bluesail Medical, Yuwell, Allmed Medical, Double Medical, Haier Biomedical, Well Lead Medical, Eyebright Medical, Sanxin Medical, iRay and Xiangyu Medical, then Ottobock, Embla Medical and IBA. 66 offices for ten firms we held: Medacta and Meril +13 each, Steris +9, Menicon +8.

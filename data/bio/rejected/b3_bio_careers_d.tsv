@@ -1,0 +1,73 @@
+name	reason
+AstraZeneca	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Novartis	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Boehringer Ingelheim	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Dr. Reddy's Laboratories	existing careers line kept unchanged (no new line): SmartRecruiters (barred) behind careers.drreddys.com
+Daiichi Sankyo	existing careers line kept unchanged (no new line): global SuccessFactors site careers.daiichisankyo.com renders results by script; regional boards are partial
+Shimadzu	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Astellas Pharma	existing careers line kept unchanged (no new line): careers.astellas.com showed 51 in wave 54 (looks regional); not re-read
+Divi's Laboratories	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Sysmex	existing careers line kept unchanged (no new line): no public count found this wave
+Laurus Labs	existing careers line kept unchanged (no new line): open-positions page lists two static job descriptions; looks partial for a firm of 8,000
+Samsung Biologics	existing careers line kept unchanged (no new line): no public count found this wave
+Recipharm	careers page splits openings across its own list, Personio (German sites), Vibalogics and ReachMee: no single board to count; wave 54 also rejected it
+Ono Pharmaceutical	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Santen Pharmaceutical	existing careers line kept unchanged (no new line): SmartRecruiters (barred) widget on the careers page
+Kobayashi Pharmaceutical	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Egis Pharmaceuticals	homepage gave no answer
+Zai Lab	existing careers line kept unchanged (no new line): careers page gives an email address only
+Nippon Shinyaku	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Genmab	careers link resolves to the homepage (genmab.com/careers -> genmab.com/); no careers page or board found
+Sawai Pharmaceutical	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Hisamitsu Pharmaceutical	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Bristol Myers Squibb	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Medpace	existing careers line kept unchanged (no new line): iCIMS portals (uscareers-, coloradocareers-, international-medpace.icims.com) gave no robots.txt answer (stay away)
+Incyte	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Ascendis Pharma	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Telix Pharmaceuticals	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Torrent Pharmaceuticals	existing careers line kept unchanged (no new line): careers page offers only a resume form (talent pool, no openings)
+HUTCHMED	existing careers line kept unchanged (no new line): careers page links only LinkedIn (blocking us)
+Syneos Health	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Autobio	careers link leads to an error page (/bracket/template/error.html)
+Bausch Health	existing careers line kept unchanged (no new line): SuccessFactors search page renders its results by script (no total in the HTML)
+CSPC Pharmaceutical Group	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Mankind Pharma	existing careers line kept unchanged (no new line): no public count found this wave
+Veracyte	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Abivax	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Henlius	careers page answered with a 540-byte page (script only, no content)
+Natera	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Zhifei Biological Products	homepage gave no answer (status 0)
+10x Genomics	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Agilent Technologies	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Allist Pharmaceuticals	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Aspen Pharmacare	existing careers line kept unchanged (no new line): vacancies page lists national links only (Germany, Canada and others): no group board
+Avantor	existing careers line kept unchanged (no new line): no public count found this wave
+Belite Bio	own site on the never-contact list (../barred_hosts.txt): no request, no line
+bioMérieux	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Bruker	own site on the never-contact list (../barred_hosts.txt): no request, no line
+CordenPharma	existing careers line kept unchanged (no new line): career.cordenpharma.com /en/jobs is robots-disallowed; only per-site pages are linked (partial)
+Danaher	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Enliven Therapeutics	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Eton Pharmaceuticals	careers page points only to LinkedIn (blocking us); no board
+Haleon	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Hebei Changshan Biochemical Pharmaceutical	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+ICON plc	existing careers line kept unchanged (no new line): Radancy search-results JSON is robots-disallowed; the page text "900 results" may be a display cap
+Mettler Toledo	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Natco Pharma	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Parabilis Medicines	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Phibro Animal Health	www.pahc.com gave no robots.txt answer (stay away)
+Revvity	own site on the never-contact list (../barred_hosts.txt): no request, no line
+Viking Therapeutics	careers board on recruiting.paylocity.com (www.paylocity.com barred); no line
+Waters Corporation	own site on the never-contact list (../barred_hosts.txt): no request, no line
+MSN Laboratories	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Apollo Therapeutics	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Exact Sciences	existing careers line kept unchanged (no new line): its careers page links to Abbott's jobs site and its own Workday board (exactsciences/Exact_Sciences) shows 0 postings; possibly absorbed by Abbott
+Cellarity	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Airfield Bio	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Arsenal Biosciences	careers host jobs.arsenalbio.com gave no robots.txt answer (stay away)
+Biosplice Therapeutics	careers page points only to LinkedIn (blocking us); no board
+Crystalys Therapeutics	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Eppendorf	careers page "job-portal" link answers 404; no board found
+Ollin Biosciences	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Samsung Bioepis	existing careers line kept unchanged (no new line): no public count found this wave
+Tecnoquímicas	no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)

@@ -1,0 +1,27 @@
+name	reason
+Natera	other slice: bio_tools_dx (TASK says Natera is tools_dx)
+BeiGene	other slice: bio_china (TASK says BeiGene is China)
+argenx	other slice: bio_europe (TASK says argenx is Europe)
+Halozyme	robots.txt on www.halozyme.com denies our crawler (ROBOTS_DENY): no data written
+Cytokinetics	other slice: bio_us_mid (companiesmarketcap.com market cap $7.01B, Dec 2026; $7.71B end 2025)
+Corcept Therapeutics	other slice: bio_us_mid (companiesmarketcap.com market cap $8.67B, Dec 2026)
+Nuvalent	other slice: bio_us_mid (companiesmarketcap.com $9.80B end 2026 row, $8.08B end 2025)
+Axsome Therapeutics	other slice: bio_us_mid (companiesmarketcap.com market cap $7.36B, Dec 2026)
+Viking Therapeutics	other slice: bio_us_mid (companiesmarketcap.com market cap $3.55B, Dec 2026)
+Jazz Pharmaceuticals	other slice: bio_europe (Irish-domiciled, Dublin HQ; Nasdaq-listed, companiesmarketcap.com $15.27B Dec 2026)
+Zoetis	not a biotech: animal-health medicines and vaccines maker (companiesmarketcap.com $34.34B Dec 2026); belongs to a pharma slice, held for a human to assign
+Arrowhead Pharmaceuticals	other slice: bio_us_mid (companiesmarketcap.com $6.15B Dec 2026, $9.70B end 2025)
+Ultragenyx Pharmaceutical	other slice: bio_us_mid (companiesmarketcap.com $1.89B Dec 2026, $3.29B end 2025)
+Legend Biotech	other slice: bio_us_mid or bio_china (companiesmarketcap.com $3.09B Dec 2026)
+Praxis Precision Medicines	other slice: bio_us_mid (companiesmarketcap.com $9.22B Dec 2026)
+Scholar Rock	other slice: bio_us_mid (companiesmarketcap.com $5.43B Dec 2026)
+Vaxcyte	other slice: bio_us_mid (companiesmarketcap.com $7.02B Dec 2026)
+PTC Therapeutics	other slice: bio_us_mid (companiesmarketcap.com $5.10B Dec 2026)
+Elanco	not a biotech: animal-health maker (companiesmarketcap.com $13.23B Dec 2026); held for a human to assign a slice
+Viatris	other slice: generics, not a biotech (companiesmarketcap.com $22.24B Dec 2026)
+Royalty Pharma	out of scope: buys royalties on medicines rather than developing them (companiesmarketcap.com $38.97B Dec 2026)
+Rhythm Pharmaceuticals	other slice: bio_us_mid (companiesmarketcap.com $8.88B Dec 2026)
+Mirum Pharmaceuticals	other slice: bio_us_mid (companiesmarketcap.com $7.02B Dec 2026)
+Arcellx	other slice: bio_us_mid (companiesmarketcap.com $6.73B end-2026 row)
+Soleno Therapeutics	other slice: bio_us_mid (companiesmarketcap.com $2.76B end-2026 row)
+Disc Medicine	other slice: bio_us_mid (companiesmarketcap.com $3.73B Dec 2026)

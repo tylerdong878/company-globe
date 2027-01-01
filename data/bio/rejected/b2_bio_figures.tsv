@@ -1,0 +1,46 @@
+name	reason
+Pharmaron	employees: only floors ("over 29,000 employees", about page; "more than 25,000 employees", UK Modern Slavery Act statement 2025)
+Medpace	employees: only a floor ("over 6,600 employees", about page); Wikipedia 6,500 (2026) uncited
+Incyte	employees: only a floor ("more than 3,000 employees", who-we-are page); Wikipedia figure cites a 10-K
+Lupin	employees: only floors ("26,000+ people", about page; Wikipedia "20,000+"); Integrated Report FY2026 PDF too large for the fetcher
+Gilead Sciences	employees: only floors ("more than 17,000", company page; "17,000-plus", 2025 Impact Report); Wikipedia cites a 10-K
+Ajanta Pharma	employees: Wikipedia 9,628 (March 2025, citing Annual Report 2024-25) conflicts with the site's "13,000+ people"; held for a human
+Syneos Health	employees: only floors ("26,000+", about page); impact-report PDFs are robots-denied (pardot host)
+Curia	employees: only a floor ("3,000+ professionals")
+PCI Pharma Services	employees: only floors ("over 8000 people", site; "7,500+", ESG Report 2025)
+Bachem	employees: only a floor ("2,500+ team members"); no annual report PDF found from the site
+Porton Pharma Solutions	employees: only a floor ("over 4,400 employees" as of 30 June 2026)
+Tecan	employees: only a floor ("more than 3,000 employees"); annual report link serves an HTML viewer, not a PDF
+Wockhardt	employees: only a floor ("Over 3,000 people")
+Zydus Lifesciences	employees: ESG Report FY2025-26 table "Total Employees 22,797 25,230 26,671" has unclear year columns; site says "Over 30000 people" (floor); held
+CordenPharma	employees: only a floor ("more than 3500 employees")
+Evotec	employees: only floors ("more than 4,800 experts", "5000+ employees")
+ICON plc	employees: "almost 40,000" (not an exact figure); Wikipedia 40,100 (2025) likely from a 10-K
+Labcorp	employees: only a floor ("more than 71,000 employees")
+Quest Diagnostics	employees: "nearly 50,000" (about page) and "nearly 57,000" (2025 Corporate Responsibility Report): not exact figures
+Rhythm Pharmaceuticals	employees: only a floor ("more than 400 employees")
+Recordati	employees: site gives both "around 4,700" and "around 4,580"; annual report PDF timed out; held
+UCB	employees: only floors ("over 10,000"); integrated annual report fetch then refused (domain now refused)
+Almac Group	employees: only a floor ("7,900+ employees globally")
+LEO Pharma	employees: only a floor ("over 4,000 people"); newest annual report linked was 2023
+Chiesi Farmaceutici	employees: "7,900 people" stat and "more than 6,500" text disagree; prior notes call it a floor; held
+Menarini	employees: only a floor ("over 17,000 employees")
+Eppendorf	employees: only a floor ("more than 4,000 employees", site and annual report 2025 foreword)
+Servier	employees: only a floor ("Plus de 20 000 collaborateurs (au 30 septembre 2025)", sustainability report 2024/25)
+Siegfried	employees: 2025 annual report tables (full-time 3,964, part-time 330; permanent and temporary by gender) do not give one unambiguous total in the text extract; held
+Zentiva	employees: 2025 sustainability report tables give several totals (5,121 by contract; 4,840 total headcount; 5,411 full-time) with unclear scope; held
+Mankind Pharma	employees: only floors ("2500+" for a subsidiary page; Wikipedia "22,000+")
+Square Pharmaceuticals	employees: only a floor for the whole Square group ("more than 28,000 people")
+Torrent Pharmaceuticals	employees: Annual Report 2025-26 PDF exceeds the fetcher's 40 MB cap; Wikipedia figure is from 2020
+argenx	employees: 2025 Integrated Annual Report PDF hits the 40 MB cap; Wikipedia 1,863 is undated
+Alnylam Pharmaceuticals	employees: CR Report 2025 PDF exceeds 40 MB cap; Wikipedia cites a 10-K
+Amgen	employees: sustainability highlights PDF exceeds 40 MB cap; Wikipedia cites a 10-K
+Moderna	employees: ESG PDF host robots-denied; nothing on the site
+Repligen	employees: 2025 Corporate Sustainability Report gives "TOTAL GLOBAL EMPLOYEES" only as a graphic (no number in the text)
+Cytokinetics	employees: Wikipedia 725 cites Revelio Labs (estimate data); not used
+Apotex	employees: Wikipedia ~8,000 (2023) undated on the cited page; site gave nothing
+Aspen Pharmacare	employees: Wikipedia 9,100 cites a 2022 page; stale
+Rovi	founded: English Wikipedia "Rovi" is Rovi Corporation (another company); not used
+Mettler Toledo	founded: Wikipedia gives "Mettler-Toledo International 1992", not the group's founding; mt.com bars us; not used
+Samsung Bioepis	employees: only a 2023 figure (987, Sustainability Report 2024) found; 2025 report text gave none; not used
+Fagron	employees: careers page key figures say "Passionate colleagues 5,300+" (floor); the homepage counter "5,300 Employees" is probably the same floor; founded 1990 written

@@ -1,0 +1,71 @@
+name	reason
+Novartis	own site barred (never-contact list); not contacted
+Boehringer Ingelheim	own site barred; not contacted
+Almirall	own site barred; not contacted
+Belite Bio	own site barred; not contacted
+BioNTech	own site barred; not contacted
+Eli Lilly	own site barred; not contacted
+Erasca	own site barred; not contacted
+Haleon	own site barred; not contacted
+Mettler Toledo	own site (mt.com) barred; not contacted
+Relay Therapeutics	own site barred; not contacted
+Revvity	own site barred; not contacted
+Spyre Therapeutics	own site barred; not contacted
+Tango Therapeutics	own site barred; not contacted
+TG Therapeutics	own site barred; not contacted
+Vaxcyte	own site barred; not contacted
+Zealand Pharma	own site barred; not contacted
+Cogent Biosciences	own site barred; not contacted
+MBX Biosciences	own site barred; not contacted
+Biohaven	ir.biohaven.com answered 403 (biohaven.com now refused); home page gave no other site
+Virbac	held as in wave 55 (animal-health R&D sites may house animal studies); not contacted
+Phibro Animal Health	pahc.com robots-denied (wave 55); not contacted
+Frontage Laboratories	CRO with toxicology services (sensitive-site rule); not pursued
+Menarini	wave 55: site lists drawn by script; not retried
+ICON plc	wave 55: office locator drawn by script; not retried
+Intas Pharmaceuticals	wave 55: plant counts only; not retried
+Henlius	wave 55: both bases in Shanghai (held); not retried
+Apotex	wave 55: script-rendered site; not retried
+Exact Sciences	wave 55: contact page 404, Workday empty; not retried
+Septerna	wave 55: HQ only; not retried
+Veradermics	wave 55: HQ only; not retried
+Viking Therapeutics	wave 55: HQ only; not retried
+Scholar Rock	wave 55: HQ only; not retried
+Immunovant	wave 55: HQ only; not retried
+Axsome Therapeutics	wave 55: field sales roles only; not retried
+QuidelOrtho	Workday (orthoclinical, 18 postings): Rochester NY 12 and San Diego 2 (both held); Carlsbad and Pompano Beach 1 each
+BioCryst Pharmaceuticals	contact page and Workday (biocryst, 18 postings): Durham and Boston only (held); other facets remote or single field roles
+Janux Therapeutics	Lever board: 6 postings, all San Diego (held)
+Tyra Biosciences	Ashby board: remote US and Carlsbad (held)
+ReCode Therapeutics	Greenhouse board: 1 posting (Menlo Park); contact page Mountain View (held)
+GeneDx	contact page: Gaithersburg and Stamford (both held)
+Dispatch Bio	contact page: Philadelphia and San Francisco (both held)
+Aurinia Pharmaceuticals	contact page: Edmonton and Gaithersburg (both held)
+Xenon Pharmaceuticals	contact page: Burnaby and Needham (both held)
+Rapport Therapeutics	contact page: Boston and San Diego (both held)
+Lakefront Biotherapeutics	done in wave 55; Chicago and Brisbane CA suites still held
+Ocular Therapeutix	contact page: two Crosby Drive buildings in Bedford (held)
+Abcuro	contact page: Newton HQ only
+Agios Pharmaceuticals	contact page: Cambridge HQ only
+Arcutis Biotherapeutics	contact page: Westlake Village HQ only
+Cardurion Pharmaceuticals	contact page: Burlington only
+Crystalys Therapeutics	about page: San Diego only
+Eton Pharmaceuticals	contact page: Deer Park only
+Harmony Biosciences	contact page: Plymouth Meeting only
+Kailera Therapeutics	contact page: Waltham only
+Kolon TissueGene	contact page: Rockville only
+Monte Rosa Therapeutics	contact page: Boston only (Basel held)
+Precigen	contact page: Germantown only
+Solstice Oncology	home page: Boston only
+Voronoi	location page: Incheon and Waltham (held)
+D&D Pharmatech	home page: Seongnam address only
+Peptron	home page: Daejeon address only
+Orion	orionpharma.com 'Our locations' page names counts (six Finnish plants, one in France, one in Belgium, three R&D centres) but no towns in the HTML; not finished (deadline)
+Krka	identity card and international-presence pages name countries only (Slovenia, Poland, Croatia, Germany, Russia, leased China); annual report not reached (deadline)
+Aspen Pharmacare	manufacturing-segment page names no sites; integrated report not reached (deadline)
+Neuland Laboratories	R&D centre page gives the Hyderabad address (held); unit pages not found; not finished (deadline)
+Sino Biopharmaceutical	contact page: Hong Kong and Beijing (both held); subsidiary sites not reached (deadline)
+Innovent Biologics	home page script-rendered (no links); not reached
+Natco Pharma	home page gave no crawlable location links; not reached
+Labcorp	contact pages are patient and service-centre pages; drug-development preclinical sites are sensitive; not pursued
+Precision for Medicine	site-network pages are clinical-trial sites (not offices); not pursued

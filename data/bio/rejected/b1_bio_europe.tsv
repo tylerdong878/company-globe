@@ -1,0 +1,32 @@
+name	reason
+Grifols	robots.txt on www.grifols.com bars our agents (ROBOTS_DENY): left out per brief
+Idorsia	notability: companiesmarketcap.com shows USD 1.02bn (Dec 2026); no source found for USD 2bn+ in 2025-2026; Wikipedia headcount is a floor (>1200)
+Galapagos NV	notability: companiesmarketcap.com shows USD 1.86bn (Dec 2026); glpg.com now redirects to lakefrontbio.com (renamed); no 2bn+ source found
+Indivior	Wikipedia's Indivior page now shows Supernus (Rockville, Maryland) in its infobox: appears absorbed/US-based; not checked further
+Mesoblast	notability: companiesmarketcap.com shows USD 1.44bn (Dec 2026); no 2bn+ source found
+Pharma Mar	notability: companiesmarketcap.com shows USD 0.98bn (Dec 2026)
+Dermapharm	notability: companiesmarketcap.com shows USD 1.78bn (Dec 2026); no 2bn+ source found
+Alvotech	notability: companiesmarketcap.com shows USD 1.11bn (Dec 2026); no 2bn+ source found
+Neuren Pharmaceuticals	notability: companiesmarketcap.com shows USD 1.84bn (Dec 2026); no 2bn+ source found
+Immunocore	notability: companiesmarketcap.com shows USD 1.50bn (Dec 2026); also Nasdaq-listed (US slices)
+Financière de Tubize	holding company that owns a stake in UCB, not an operating drug maker
+Royalty Pharma	royalty investor headquartered in New York, not a drug developer; out of scope
+Roivant Sciences	other slice: bio_us_large (Nasdaq-listed, US-run)
+CRISPR Therapeutics	other slice: bio_us_mid (Nasdaq-listed; Zug-domiciled but US operations); human to confirm slice
+ICON plc	other slice: ICON plc (bio_cdmo_cro)
+Lonza	other slice: Lonza (bio_cdmo_cro)
+Bachem	other slice: Bachem (bio_cdmo_cro)
+Siegfried Holding	other slice: Siegfried (bio_cdmo_cro)
+Evotec	other slice: Evotec (bio_cdmo_cro)
+Galenica	excluded: Swiss pharmacy chain and wholesaler
+SCHOTT Pharma	excluded or other slice: pharmaceutical packaging maker (not a drug maker)
+Novo Nordisk	other slice: Novo Nordisk (bio_pharma_west)
+Roche	other slice: Roche (bio_pharma_west)
+Novartis	other slice: Novartis (bio_pharma_west)
+AstraZeneca	other slice: AstraZeneca (bio_pharma_west)
+Sanofi	other slice: Sanofi (bio_pharma_west)
+GSK	other slice: GSK (bio_pharma_west)
+Merck KGaA	other slice: Merck KGaA (bio_pharma_west)
+Bayer	other slice: Bayer (bio_pharma_west)
+Novonesis	out of scope: industrial enzymes and microbes maker, not a drug developer (could be techbio/synthetic biology if the project wants it)
+Fresenius	excluded: largest segment includes hospitals (Helios); Fresenius Kabi is a division, not checked

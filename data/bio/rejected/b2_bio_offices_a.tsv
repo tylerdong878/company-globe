@@ -1,0 +1,30 @@
+name	reason
+Novartis	novartis.wd3/Novartis_Careers gives country facets only (also when filtered by country); novartis.com refused in wave 53; no city source
+Danaher	danaher.wd1/DanaherJobs: state facets only and postings belong to operating companies (subsidiary rule); danaher.com refused
+Labcorp	labcorp.wd1/External city facets mix patient service centres with drug-development sites, some preclinical/animal (sensitive-site rule); held for a site-by-site check
+Bayer	bayer.com refused in wave 53; Workday tenant/site not found (bayer.wd3: Bayer, BayerCareers, Bayer_Careers, Bayer_External, Bayer_Careers_External all 422)
+Teva Pharmaceutical Industries	tevapharm.com worldwide page lists countries only; careers.teva search-jobs is robots-denied; teva.wd3 guesses 422
+Novo Nordisk	novonordisk.com/location.html gives HQ address and a country selector only; no city-level source reached
+STADA	stada.com worldwide page lists countries only; jobs.stada.com renders its list in JavaScript
+Fosun Pharma	fosunpharma.com/en/contact has no site list; not reached further
+Celltrion	celltrion.com directions page lists Incheon sites and Branchburg only (already held)
+Genentech	postings sit on Roche's Workday board (roche.wd3/roche-ext), which has no company facet; Genentech postings cannot be separated
+Exact Sciences	exactsciences.wd1/Exact_Sciences (linked from careers.exactsciences.com) returned 0 postings
+Almirall	almirall.com answered a bot check (domain now refused)
+Kodiak Sciences	Greenhouse "kodiak" is Kodiak Robotics (same-name trap); no board found for Kodiak Sciences
+Protagonist Therapeutics	Greenhouse "protagonist" (Washington DC) is not the biotech (same-name trap)
+Altos Labs	Greenhouse altoslabs: only Bay Area, San Diego and Cambridge UK, all already held
+Septerna	Greenhouse septerna: South San Francisco only (HQ)
+Tango Therapeutics	Greenhouse tangotherapeutics: Boston only (HQ)
+Stoke Therapeutics	Greenhouse stoketherapeutics: Bedford only (HQ)
+Cogent Biosciences	Greenhouse cogentbiosciences: Waltham 3, Boulder 1; both already held
+Mirum Pharmaceuticals	Greenhouse mirumpharmaceuticals: Foster City (HQ); Zug and Paris 1 posting each
+Roivant Sciences	Greenhouse roivantsciences: New York only (HQ)
+Travere Therapeutics	travere.wd1/TravereCareers: San Diego (HQ) and remote roles only
+Axsome Therapeutics	Greenhouse axsometherapeutics: New York (HQ) plus field sales roles (1-3 per city)
+Viking Therapeutics	board on recruiting.paylocity.com; www.paylocity.com is barred, so the domain was left alone
+Xencor	xencor.bamboohr.com/careers/list answered a redirect; not followed
+Alkermes	careers.alkermes.com not reached in time; alkermes Workday guesses 422
+Rhythm Pharmaceuticals	board on rhythmpharmaceuticals.applytojob.com not reached in time
+Arrowhead Pharmaceuticals	careers page points to careers.taylor-strategy.com (third party); not used
+Kyowa Kirin	careers page points to careers.kyowakirininternational.com; not reached in time

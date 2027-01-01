@@ -1,0 +1,32 @@
+name	reason
+Mankind Pharma	employees: Annual Report 2025-26 gives a group floor ('Total employees: 27,000+') and a standalone figure only ('20,428 employees (excluding associate plants employees) on the rolls of the Company as on March 31, 2026'); standalone is not the group, not used
+Torrent Pharmaceuticals	employees: AR-2025-26.pdf and the 2026 integrated report PDF on torrentpharma.com returned no text through pdf_text (likely over the 40 MB cap)
+Eppendorf	employees: 'around 4,100 employees in 30 countries' on eppendorf.com careers page is approximate and undated (read 2026-12-30)
+Wockhardt	employees: only a floor ('Over 3,000 people', wockhardt.com team page, read 2026-12-30); no annual report PDF linked from the pages read
+Aspen Pharmacare	employees: only a floor ('more than 9 300 employees', aspenpharma.com about page, read 2026-12-30); integrated report PDF link not found
+PharmaEssentia	employees: 2024 sustainability report tables did not give a clear group headcount in extracted text; not used
+Delpharm	employees: '6,500 Headcount' on delpharm.com key-figures page is undated (read 2026-12-30)
+Alfasigma	employees: only a floor ('More than 4,000 people', alfasigma.com our-strategy, read 2026-12-30)
+Chiesi Farmaceutici	employees: only a floor ('A team of more than 7,900 people', chiesi.com who-we-are-today, read 2026-12-30)
+Jubilant Pharmova	employees: JPM_AnnualReport_2024-25.pdf returned no text through pdf_text (likely over the 40 MB cap); no other report reached
+Haw Par	employees: investor.hawpar.com/ar.html answered HTTP 202 (refusal; t.py marked the domain refused); no report read
+Oxford Nanopore Technologies	employees: nanoporetech.com corporate-reporting lists only a gender-pay-gap PDF; Companies House has the group accounts to 31 Dec 2025 (filed 25 Jun 2026) but both its xhtml and pdf document links redirected us to a gov.uk information page, so they could not be read
+Roche	employees: Roche's Annual Report 2025 and Finance Report 2025 sit on assets.roche.com, whose robots.txt denies us; roche.com pages give no headcount
+Gilead Sciences	employees: only a floor ('more than 17,000 employees', gilead.com company page, read 2026-12-30)
+IDEXX Laboratories	employees: 'Approximately 11,000 employees' (idexx.com about page, read 2026-12-30) is approximate and undated
+Fagron	employees: homepage '5,300 Employees' undated and investors.fagron.com 'more than 5,300 colleagues' (floor), read 2026-12-30
+Fortrea	employees: 2026 CSR report and EHS statement on fortrea.com give no total headcount in extracted text
+Neuland Laboratories	founded: 'Founded in 1984' (neulandlabs.com about page) seen but not written: known_bio.tsv has no founded column to show it is missing
+Amgen	employees: 'approximately 31,500 staff members' as of 31 Dec 2025 appears only in the 2025 annual report letter bound with the 10-K (10-K wording, SEC-only) and is approximate; not used
+Thermo Fisher Scientific	employees: only a floor ("more than 125,000 colleagues", corporate.thermofisher.com leadership page, read 2026-12-30)
+Swedish Orphan Biovitrum	founded: sobi.com/en/history says 'In 2010, the formation of Sobi, Swedish Orphan Biovitrum AB (publ), through a visionary acquisition' (merger; 'formation', not 'founding'); held for a human (read 2026-12-30)
+Delpharm	founded: delpharm.com history timeline 'Tours: Delpharm was funded by the acquisition of Tours plant which belonged to Delmas', apparently dated 1988, but the extracted layout makes the year uncertain; held
+Pharvaris	founded: still conflicting on its own site (about page 'Founded in 2016'; homepage JSON-LD foundingDate 2015-09-30), read 2026-12-30
+China Resources Sanjiu	founded: 999.com.cn company profile gives a predecessor (Shenzhen Nanfang Pharmaceutical Factory) established 1985 and the joint-stock company set up in 1999; neither is called the founding; held
+Tiantan Bio	founded: tiantanbio.com says its history traces to the Shanghai Institute of Biological Products, with R&D and production going back to 1966, and that it listed in 1998; no founding year stated
+Jubilant Pharmova	founded: no year in the page text; the CIN in the page footer (L24116UP1978PLC004624) encodes a 1978 incorporation, but a decoded CIN was not used
+Alvotech	founded: the English Wikipedia 'Alvotech' title shows the Alvogen infobox (founded 2009, which is Alvogen's year); not used. alvotech.com about page gives no year
+Piramal Pharma	founded: the English Wikipedia 'Piramal Pharma' title shows the Piramal Group infobox (1984); group, not used
+Celltrion	employees: celltrion.com ESG data-room/reports page lists no report links in its HTML (loaded by script); no figure
+SK Biopharmaceuticals	employees: skbp.com English pages give no headcount; guessed sustainability-report URLs returned a short error page; no report found
+LigaChem Biosciences	employees: ligachembio.com ESG social page gives 2025 training figures only (311 people trained), not headcount

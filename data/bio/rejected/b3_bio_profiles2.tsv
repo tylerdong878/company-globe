@@ -1,0 +1,50 @@
+name	reason
+Phibro Animal Health	robots.txt at www.pahc.com denies our agents (t.py ROBOTS_DENY on the home page): no data written
+Sandoz	our-biosimilars page answered 'This page is temporarily unavailable' on 2026-12-29; sitemap.xml 404
+Hikma Pharmaceuticals	products page names no brands (800+ products described); UK product list gives generic names only (injectables)
+Gedeon Richter	product-area pages (CNS, women's healthcare, cardiovascular, OTC) name no brands in their HTML text
+Krka	product pages describe areas only (product search is scripted); guessed list URLs 404
+Lupin	product finder is scripted; no brand names in its HTML
+Zydus Lifesciences	products page is a table of several hundred India formulation brands with no ranking of main brands; not chosen by hand (left for a human)
+Viatris	/products/brands page names no brands in its HTML (list is scripted)
+Elanco	US products and livestock pages name only Rumensin, Experior and partner brand Bovaer; main companion-animal brands not in HTML; nothing written
+Dr. Reddy's Laboratories	home and business pages carry no product links; sitemap.xml is robots-disallowed
+Chugai Pharmaceutical	IR product page names no brands in its HTML; has a parent (no founders)
+Otsuka Pharmaceutical	pharmaceutical and nutraceutical product pages name no brands in their HTML text; has a parent (no founders)
+Shimadzu	LC and LC-MS category pages name only LabSolutions software; no instrument lines in text
+Bausch Health	US product list and therapy-area pages name no brands in their HTML text
+Ipca Laboratories	product page lists active pharmaceutical ingredients only
+Menarini	pipeline-and-products page lists compounds in development; no marketed brand list in text
+Hypera Pharma	home page names no brands in its HTML text
+Ajanta Pharma	branded-generics pages name no brands
+Mankind Pharma	products and 'our brand' pages name no brands in their HTML text
+Zentiva	product portfolio page names no brands
+GC Biopharma	product search lists Korean OTC items only in its HTML; no main brands chosen
+Kedrion Biopharma	home and plants pages name no product brands
+LFB	product and therapy-area pages name no brand names
+Servier	pages read name no marketed brands; founders already set
+Merz Group	home page names no product brands in its HTML
+Santen Pharmaceutical	global site has no product list in HTML; regional product pages (Taiwan, Korea OTC) not used
+Werfen	home page marks only 'Aptiva'; products URL 404
+Innovent Biologics	home page has no product links in its HTML (scripted site)
+Sino Biopharmaceutical	key-products pages give brand names in Chinese only (no English brand names); not romanised
+Acino	products page brands are mostly in-licensed (Zemiglo/Zemimet, Exblifep, Hyruan One); no own main brands chosen
+Intas Pharmaceuticals	products and featured-products pages name no brands in their HTML text
+Jamjoom Pharma	product-range page gives therapy areas only
+Kobayashi Pharmaceutical	English products page describes product types (body warmers, cooling gel sheets) without brand names
+Nippon Shinyaku	main-products page names no brands in HTML; Fintepla on its home page is licensed from UCB
+Egis Pharmaceuticals	products pages name no brands in HTML text; has a parent
+Polpharma	portfolio page lists capabilities, not brands
+Aspen Pharmacare	home page names no own brands (marks are partner names)
+Apotex	home page has no product links or brands
+Insud Pharma	home page names subsidiaries only (Abxience)
+Medac	home page names no brands; English path 404
+Hanmi Pharmaceutical	English site path /en/ answered 404
+Autobio	English site redirected to an error template
+Chiesi Farmaceutici	home page has no product links; prior wave found many partner brands; nothing written
+Ceva Santé Animale	home page names no product brands
+Eris Lifesciences	home page has no product links or brands
+Tecnoquímicas	home page names one food brand only
+Sawai Pharmaceutical	transparency/products page names no brands in HTML; has a parent
+Eppendorf	US home page names no product lines clearly (SpinPro only)
+MGI Tech	en.mgi-tech.com redirects to global-mgitech.com; its sequencer page gives DNBSEQ only (single line not written)

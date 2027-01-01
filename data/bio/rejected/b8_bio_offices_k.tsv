@@ -1,0 +1,20 @@
+name	reason
+Frontage Laboratories	own Locations page (frontagelab.com/about/locations, read 2026-12-31) gives only the Exton HQ in text (site list is script-rendered); the firm runs safety-assessment, toxicology and in vivo services, so other sites would need a type check; nothing added
+Maccura Biotechnology	own contact page (maccura.com/layout.html, read 2026-12-31) lists only Chengdu addresses (HQ held); nothing added
+Simcere Pharmaceutical Group	simcere.com robots.txt gave no answer (status 0): stayed away
+EIPICO	eipico.com.eg robots.txt answered 500: stayed away
+Chemexpress	chemexpress.com.cn robots.txt gave no answer (status 0): stayed away
+Square Pharmaceuticals	own facilities pages (squarepharma.com.bd, (c) 2026, read 2026-12-31): Dhaka Unit is described only as about 50 km north of Dhaka (town not named), Pabna formulation and API units (Pabna held); nothing added
+Laboratorios Normon	own contact page (normon.com/contacto, read 2026-12-31) lists only two Tres Cantos addresses (held); nothing added
+Vimian Group	own contact page (vimian.com/contact-us) is script-rendered (no addresses in text); nothing added
+Hebei Changshan Biochemical Pharmaceutical	own profile and subsidiaries pages (hbcsbio.com, read 2026-12-31) say four production bases but do not name their cities; nothing added
+Biotest	own global network page (biotest.com, read 2026-12-31) lists mostly distributor and Grifols-group partner addresses, not Biotest sites; nothing added
+Sansure Biotech	sansure.com.cn robots.txt gave no answer (status 0): stayed away
+Innovent Biologics	innoventbio.com homepage is script-rendered (no links or text); nothing added
+Eris Lifesciences	eris.co.in is a script-rendered single-page app (841-byte HTML); nothing added
+PharmaBlock	own homepage (pharmablock.com, read 2026-12-31) says sites in USA, China and Switzerland but names no cities in text; Our Sites page not found in HTML; nothing added
+BioCryst Pharmaceuticals	own Workday board (biocryst.wd501, linked from biocryst.com/careers, read 2026-12-31): Boston office (held) 4 postings; no other city has 2+ on-site postings; nothing added
+IDEAYA Biosciences	own Workday board (ideayabio.wd501, linked from ideayabio.com/careers): all 13 postings at South San Francisco HQ (held); nothing added
+Novavax	own Workday board (novavax.wd1, linked from novavax.com/people-culture): 4 postings, all Uppsala (held); nothing added
+Axsome Therapeutics	Greenhouse board axsometherapeutics: New York HQ (held) plus 2-3 postings in many cities that look like field-sales territories; no office added
+Xenon Pharmaceuticals	Ashby board xenon: Boston 27 and Vancouver 4 postings; existing Needham and Burnaby offices may be these; nothing added (a human could check whether Boston is a separate office)

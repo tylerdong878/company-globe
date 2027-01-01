@@ -1,0 +1,61 @@
+name	reason
+Treeline Biosciences	notable on funding (FinSMEs, Sept 2025: total $1.1bn), but its news page now redirects to an investor site (ir.treeline.bio) that suggests a listing, and treeline.bio answered 403 (domain refused); other slice if listed, human check
+Parabilis Medicines	news page redirects to an investor site (investors.parabilismed.com), suggesting a listing; parabilismed.com answered 403 (domain refused); other slice if listed, human check
+Odyssey Therapeutics	its site lists "Third Quarter 2026 Financial Results" and an investor site: listed; other slice: bio_us_mid or not notable; odysseytx.com answered 403
+Seaport Therapeutics	listed (its site announces the pricing of its IPO); other slice: bio_us_mid
+Orbital Therapeutics	absorbed: orbitaltx.com redirects to bms.com (acquired by Bristol Myers Squibb)
+Orna Therapeutics	absorbed: Eli Lilly agreed to acquire it (FinSMEs, Feb 2026)
+Metsera	absorbed: acquired by Pfizer
+Aiolos Bio	absorbed: acquired by GSK
+Tome Biosciences	defunct (wound down 2024)
+ArsenalBio	notable on funding ($325m Series C, Sept 2024) but its contact page now gives only a mailbox address (2108 N St. #18538, Sacramento); 2024 release says HQ South San Francisco; current HQ unclear, human check
+Candid Therapeutics	robots.txt at candidrx.com gave no answer (status 0): stay away
+Tessera Therapeutics	robots.txt at tesseratx.com gave no answer (status 0): stay away
+Sail Biomedicines	robots.txt at sailbiomedicines.com gave no answer (status 0): stay away
+Star Therapeutics	startherapeutics.com answered 403 (domain refused); notable on funding ($200m private financing, Oct 2026, FinSMEs) but no own-site data
+Corxel Pharmaceuticals	$287m Series D1 (Jan 2026, FinSMEs) but own website not found: corxel.com is an unrelated creative project (same-name trap)
+Mammoth Biosciences	own site says "raised over $465M" but no dated round since 2022 or stated $1bn+ valuation found; notability not confirmed (lead: Sept 2021 Series D)
+Areteia Therapeutics	only an additional $75m Series A (Feb 2024, FinSMEs) confirmed; no source stating a $200m+ total found; site is a one-page holding page
+Arena BioWorks	site (arenabio.works) gives no HQ address or funding figure; no source stating its funding found this round
+Anagram Therapeutics	$250m from Blackstone (May 2026, FinSMEs) may not be equity (Blackstone Life Sciences deal); not written, human check
+Beren Therapeutics	$300m round mixed equity and debt (FinSMEs, June 2026); equity total not stated
+Eikon Therapeutics	other slice: bio_techbio (platform drug discovery; $350.7m Series D Feb 2025)
+LifeMine Therapeutics	other slice: bio_techbio (digital genomics platform; $263m, Aug 2026)
+Colossal Biosciences	other slice: bio_techbio (de-extinction and synthetic biology; valued $10.2bn Jan 2025)
+VectorBuilder	other slice: bio_cdmo_cro or bio_tools_dx (vector manufacturing)
+Warhound	not biotech or pharma (defense technology, FinSMEs Oct 2026)
+AdvanCell	other slice: bio_europe_private (Brisbane, Australia origin; Boston and Brisbane based)
+Tenpoint Therapeutics	other slice: bio_europe_private (London and Seattle based; round mixed with a credit facility)
+Generate Biomedicines	in known_ai.tsv (stays in AI)
+Xaira Therapeutics	in known_ai.tsv (stays in AI)
+Formation Bio	in known_ai.tsv (stays in AI)
+Enveda	in known_ai.tsv (stays in AI)
+Pathos AI	AI-native drug developer; techbio/AI slice
+Soley Therapeutics	other slice: bio_techbio (drug discovery platform; $200m Series C Jan 2026)
+Scribe Therapeutics	listed (its site reports IPO proceeds and quarterly results); other slice
+Korsana Biosciences	listed via merger with Cyclerion Therapeutics (its site reports Q3 2026 results); other slice
+Avenzo Therapeutics	$150m Series A-1 (Mar 2024) and $60m Series B (Sep 2025) per FinSMEs; no source states a $200m+ total
+Engrail Therapeutics	its site states the Series B totalled $167m; no source states a $200m+ total
+Matchpoint Therapeutics	$100m launch (Oct 2022, own site) and $150m Series B (Oct 2026, FinSMEs); no source states a total
+Marrow Therapeutics	launched with $173m (Nov 2026, own site); below the bar
+Celea Therapeutics	$180m financing (Jul 2026, FinSMEs); no stated $200m+ total found
+Latigo Biotherapeutics	$150m Series B (Mar 2025, FinSMEs); no stated $200m+ total found
+Electra Therapeutics	$183m Series C (Oct 2025, FinSMEs); own site not found (electra-tx.com is an unrelated Texas electrical firm)
+Umoja Biopharma	umojabiopharma.com is a parked domain; own site not found this round
+Osanni Bio	osannibio.com returned a near-empty page (domain refused); $190m Series B below the bar
+Arthrosi Therapeutics	arthrosi.com answered 202 (domain refused); $153m Series E below the bar
+AIRNA	robots.txt at airnatx.com gave no answer: stay away
+Nuvig Therapeutics	robots.txt at nuvig.com denies us
+Antares Therapeutics	robots.txt at antarestx.com denies us
+Kailera Therapeutics	listed: its site posts "Kailera Reports Third Quarter 2026 Financial Results"; other slice (bio_us_mid or bio_us_large); data gathered: HQ 180 Third Ave, 4th Floor, Waltham MA; $400m Series A Oct 2024
+Kardigan	listed: its site posts "Kardigan Reports Third Quarter 2026 Financial Results"; other slice; data gathered: HQ 131 Oyster Point Blvd, South San Francisco, office 506 Carnegie Center Dr, Princeton NJ
+ADARx Pharmaceuticals	listed: its site posts "ADARx Reports Third Quarter 2026 Financial Results"; other slice; HQ 5871 Oberlin Drive, Suite 200, San Diego
+Verdiva Bio	other slice: bio_europe_private (FinSMEs, Jan 2025: London, UK-based; $410m+ Series A)
+CellCentric	other slice: bio_europe_private (Cambridge, UK)
+Windward Bio	other slice: bio_europe_private (Switzerland)
+Apollo Therapeutics	other slice: bio_europe_private (Cambridge, UK origin)
+AltruBio	"up to $225M" tranched Series B (May 2024, FinSMEs); amount raised not confirmed at $200m+
+Alumis	listed; other slice
+Zenas BioPharma	listed; other slice
+Cellares	other slice: bio_cdmo_cro (IDMO)
+MapLight Therapeutics	its site has Investors and Governance sections, which suggest a listing; $372.5m Series D (Jul 2025, FinSMEs); other slice if listed, human check

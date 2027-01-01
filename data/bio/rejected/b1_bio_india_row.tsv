@@ -1,0 +1,19 @@
+name	reason
+Alkem Laboratories	site robots.txt bars ClaudeBot (alkemlabs.com, all paths)
+Eurofarma	site robots.txt bars ClaudeBot (eurofarma.com.br)
+Divi's Laboratories	other slice: bio_cdmo_cro
+Abbott India	unit of Abbott (medtech parent; listed subsidiary, not a separate brand)
+Sun Pharmaceutical	other slice: bio_pharma_east
+Dr. Reddy's Laboratories	other slice: bio_pharma_east
+Cipla	other slice: bio_pharma_east
+Hikma Pharmaceuticals	other slice: bio_europe
+Syngene International	other slice: bio_cdmo_cro (Biocon subsidiary, CRDMO)
+J. B. Chemicals & Pharmaceuticals	site robots.txt bars ClaudeBot (jbpharma.com)
+Emcure Pharmaceuticals	site answered HTTP 403 (emcure.com); refusal, not retried
+Alembic Pharmaceuticals	site robots.txt bars ClaudeBot (alembicpharmaceuticals.com)
+Hetero Drugs	site robots.txt bars ClaudeBot (heteroworld.com)
+Abdi İbrahim	site robots.txt bars ClaudeBot (abdiibrahim.com.tr)
+Aché Laboratórios	site answered HTTP 403 (ache.com.br); refusal, not retried
+SPIMACO	not notable by schema: companiesmarketcap gives USD 0.85bn (end-2025) and USD 0.70bn (Dec 2026); no stated headcount found
+Natco Pharma	notability not shown: companiesmarketcap gives USD 1.81bn at end-2025 and Dec 2026 (USD 2.91bn at end-2024, outside the window); Wikipedia headcount 5,200 undated; own homepage returned almost no text
+Gland Pharma	site robots.txt bars ClaudeBot (glandpharma.com/home)

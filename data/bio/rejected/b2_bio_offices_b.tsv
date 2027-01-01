@@ -1,0 +1,68 @@
+name	reason
+Boehringer Ingelheim	boehringer-ingelheim.com is on the never-contact list; no other firm-linked board known; no offices added
+10x Genomics	10xgenomics.com barred; no Greenhouse/Ashby/Lever board under slug 10xgenomics; no offices added
+Agilent Technologies	agilent.com barred; no offices added
+Bio-Rad Laboratories	bio-rad.com barred; no offices added
+Eli Lilly	lilly.com barred; Workday tenant not tried (wave 53 got 422 for lilly.wd5/LLY; guessing Workday tenants risks a refusal on myworkdayjobs.com); no offices added
+Haleon	haleon.com barred; no offices added
+Mettler Toledo	mt.com barred; no offices added
+Revvity	revvity.com barred; no offices added
+Vertex Pharmaceuticals	vrtx.com barred; no offices added
+Waters Corporation	waters.com barred; no offices added
+Parexel	parexel.com barred; no offices added
+Bruker	bruker.com answered a bot-check page (now in refused_hosts.txt); no offices added
+bioMérieux	worldwide page loaded but its office list is rendered by JavaScript; then biomerieux.com answered 403 (refused); no offices added
+TG Therapeutics	tgtherapeutics.com answered 403 (refused); no offices added
+CG Oncology	cgoncology.com answered 403 (refused); no offices added
+ADMA Biologics	contact page lists only Ramsey and Boca Raton (already listed); the other addresses there are its transfer agent, auditor and law firm; site then answered 403
+Zhifei Biological Products	robots.txt gave no usable answer (stay away); no offices added
+Dr. Reddy's Laboratories	contact and business-and-capabilities pages render locations with JavaScript; careers site is on SmartRecruiters (barred); no offices added
+Krka	international-presence page is JavaScript; identity-card page names production countries but no cities (Russia excluded anyway); no offices added
+Innovent Biologics	home page has no crawlable links (JavaScript); no offices added
+Genmab	home page has no crawlable links; no Greenhouse/Ashby/Lever board under slug genmab; no offices added
+Avantor	home page has no crawlable links; no offices added
+Orion	home page has no crawlable links; no offices added
+Menarini	main-locations and manufacturing-sites pages render their lists with JavaScript; no offices added
+Sysmex	Global Network page renders offices with JavaScript; no offices added
+Recordati	our-offices page names only the Milan HQ; careers on SuccessFactors not read; no offices added
+Virbac	all-sites page lists country websites only, no cities; no offices added
+ICON plc	office locator is a JavaScript map (only the Dublin HQ in page text); no offices added
+Intas Pharmaceuticals	manufacturing pages describe sites without city names (only the Ahmedabad corporate office); no offices added
+Tecan	contact page lists no addresses in its HTML; careers on SuccessFactors not read; no offices added
+Chiesi Farmaceutici	contact page lists only Parma (HQ and head office); no offices added
+Samsung Bioepis	locations page shows only the Songdo (Incheon) HQ; global offices tab not in HTML; no offices added
+Lundbeck	contact page lists only the Valby HQ; no offices added
+Aspen Pharmacare	site list names countries only; careers on jobs-aspen.com not read; no offices added
+Sino Biopharmaceutical	contact page has no site list in HTML; no offices added
+Sawai Pharmaceutical	contact page lists no plants; no offices added
+OliX Pharmaceuticals	location page text has no address block in HTML; no offices added
+Laurus Labs	home page had no crawlable location links; not reached further
+SK Biopharmaceuticals	home page had no crawlable location links; not reached further
+Peptron	only a jobs page found, no office list; no offices added
+D&D Pharmatech	only an IR board page found; no offices added
+Allist Pharmaceuticals	about page has no other sites; no offices added
+Kymera Therapeutics	Greenhouse board kymeratherapeutics: all 36 postings in Watertown (HQ); nothing to add
+Relay Therapeutics	Greenhouse board relaytherapeutics: all 14 postings in Cambridge MA (HQ); nothing to add
+Denali Therapeutics	contact page shows the South San Francisco HQ only; no board found; nothing to add
+Corcept Therapeutics	Greenhouse board corcepttherapeutics: 47 of 61 in Redwood City (HQ), the rest single field/remote roles; nothing to add
+Amylyx Pharmaceuticals	Greenhouse board amylyx: Cambridge MA (HQ) plus regional field roles; nothing to add
+Erasca	Greenhouse board erasca: 3 postings, San Diego (HQ); nothing to add
+Praxis Precision Medicines	Greenhouse board: 54 of 55 postings remote; nothing to add
+Spyre Therapeutics	Greenhouse board: 3 remote postings; nothing to add
+Vera Therapeutics	Greenhouse board: 7 remote postings, 1 Brisbane; nothing to add
+Immunovant	Greenhouse board imvtcorporation: 11 remote postings; nothing to add
+Viridian Therapeutics	Greenhouse board: Waltham and Boulder (both already listed) plus remote; nothing to add
+MBX Biosciences	Greenhouse board: Burlington and Carmel (both already listed); nothing to add
+Dispatch Bio	Greenhouse board: Philadelphia and San Francisco (both already listed); nothing to add
+Beam Therapeutics	locations pages: Cambridge MA and Durham NC (both already listed); nothing to add
+IDEAYA Biosciences	Workday board: all 13 postings at South San Francisco HQ; nothing to add
+Harmony Biosciences	contact page shows the Plymouth Meeting HQ only; nothing to add
+Arcutis Biotherapeutics	contact page shows the Westlake Village HQ only; nothing to add
+Neurocrine Biosciences	contact page shows the San Diego HQ only; no board found; nothing to add
+Tarsus Pharmaceuticals	contact page shows the Irvine HQ only; Greenhouse embed slug not resolved; nothing to add
+Cellarity	contact page shows Somerville HQ only; Greenhouse board cellarity has 0 postings; nothing to add
+Crystalys Therapeutics	about page shows the San Diego HQ only; nothing to add
+Airfield Bio	home page only; no board found; nothing to add
+Tenvie Therapeutics	contact page: no other site; no board found; nothing to add
+Arsenal Biosciences	jobs.arsenalbio.com robots-denied; Lever board arsenalbio has 1 posting; nothing to add
+Abivax	contact page: Waltham (already listed); nothing to add

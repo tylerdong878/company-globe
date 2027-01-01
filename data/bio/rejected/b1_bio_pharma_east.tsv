@@ -1,0 +1,6 @@
+name	reason
+Yuhan	own site robots.txt (www.yuhan.co.kr) disallows all crawlers (User-agent: * Disallow: /); left out per brief
+Jiangsu Hengrui Pharmaceuticals	www.hengrui.com gave no robots.txt answer (status 0); brief says stay away; not written
+Sun Pharmaceutical Industries	sunpharma.com answered HTTP 403 on first request (refused); no data from its own site, not written
+Cipla	www.cipla.com served a JS bot-check page (fake_image challenge) instead of content; treated as refusal, not written
+Daewoong Pharmaceutical	notability not shown: ko.wikipedia infobox gives 1,395 employees (Dec 2018), no market-cap source found (not in companiesmarketcap top-100 Korea list); own site www.daewoong.co.kr is a JS app with no readable content

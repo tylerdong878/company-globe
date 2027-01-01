@@ -1,0 +1,6 @@
+name	reason
+Jubilant Pharmova	employees: AR 2025-26 gives "5,500+ Employees globally" / "over 5,500 employees" (floor); the listed holding company had 165 permanent employees on its rolls at 31 Mar 2026 (standalone holding entity, not the group); not used (jubilantpharmova.com AR 2025-26, read 2026-12-31)
+Torrent Pharmaceuticals	employees: AR 2025-26 and Integrated Report 2026 PDFs on torrentpharma.com came back empty (over the 40 MB fetch cap); not read
+Hypera Pharma	employees: ri.hypera.com.br download centre loads its files by JavaScript from the MZ API (needs a key); not read
+Lupin	employees: BRSR FY2025-26 (lupin.com) gives Lupin Limited (standalone) "Total employees 21,010" (permanent 20,113 + other than permanent 897) at the end of FY2025-26, but the workers rows are jumbled in extraction and excluded from that total, and the group figure is not in the BRSR; the Integrated Report FY2026 PDF was over the fetch cap. Not written; a human may accept 21,010 (employees, standalone, 31 Mar 2026)
+Roche	employees: annualreport25 page says "our more than 100,000 employees" (floor); the Annual and Finance Report 2025 PDFs sit on assets.roche.com, which is robots-denied for us; sustainability goals and ESG index pages give no headcount; not written

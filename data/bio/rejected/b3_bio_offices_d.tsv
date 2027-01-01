@@ -1,0 +1,64 @@
+name	reason
+Novartis	own site barred (never-contact list); not contacted; prior wave: its Workday board gives country facets only
+Boehringer Ingelheim	own site barred; no firm-linked board known; not contacted
+10x Genomics	own site barred; not contacted
+Agilent Technologies	own site barred; not contacted
+Belite Bio	own site barred; not contacted
+bioMérieux	own site barred; not contacted
+Bruker	own site barred; not contacted
+Corcept Therapeutics	own site barred; not contacted
+Danaher	own site barred; not contacted
+Enliven Therapeutics	own site barred; not contacted
+Exelixis	own site barred; not contacted
+Mesoblast	own site barred; not contacted
+Parabilis Medicines	own site barred; not contacted
+Qiagen	own site barred; not contacted
+Relay Therapeutics	own site barred; not contacted
+Revvity	own site barred; not contacted
+Stoke Therapeutics	own site barred; not contacted
+Tarsus Pharmaceuticals	own site barred; not contacted
+Vaxcyte	own site barred; not contacted
+Waters Corporation	own site barred; not contacted
+Alkermes	own site barred; not contacted
+ADMA Biologics	own site barred; not contacted
+CG Oncology	own site barred; not contacted
+Natera	own site barred; not contacted
+Xencor	own site barred; not contacted
+Phibro Animal Health	pahc.com robots.txt denies us
+Arrowhead Pharmaceuticals	ir.arrowheadpharma.com answered 403 (domain now refused); home page lists no other site
+Teva Pharmaceutical Industries	contact and worldwide-locations pages list countries only; careers.teva robots-denied (prior wave); Workday tenant unknown and not guessed
+Ipca Laboratories	contact page gives corporate and registered office only (Mumbai, held); investor page gave no answer; no plant list found
+Virbac	R&D-centre list found on corporate.virbac.com (Carros, Vauvert, Penrith & Milperra, Guadalajara, St. Louis, Ho Chi Minh City, Pingtung, Santiago, Montevideo, Jinan, Hyderabad, Tokyo, Kyoto) but held: animal-health R&D centres may include animal-study facilities, and Ceva and Vetoquinol were kept to HQ city at the wave 54 merge
+Hisamitsu Pharmaceutical	global network page lists websites only; no site list found
+Menarini	main-locations, manufacturing-sites and research-centers pages draw their lists by script; only the Florence HQ is in the HTML
+ICON plc	global office locator drawn by script; Asia-Pacific page names no cities
+Frontage Laboratories	locations page drawn by script; CRO with toxicology services (sensitive-site rule), not pursued
+Medicilon	contact page lists Shanghai and Lexington (both held); preclinical CRO (research models), nothing else pursued
+RemeGen	about page says R&D centres and offices in China and the US but names no city besides Yantai (held)
+PeptiDream	contact and company pages list no other site; IR PDFs sit on xj-storage.jp (barred)
+Intas Pharmaceuticals	manufacturing pages give plant counts (14; 11 in India, rest UK and Mexico) but no towns
+Henlius	manufacturing page names Xuhui and Songjiang bases, both Shanghai (held)
+Square Pharmaceuticals	contact page lists Dhaka and Pabna units (both held)
+LigaChem Biosciences	location page lists Daejeon HQ and Seoul office (both held)
+Protagonist Therapeutics	locations page lists Newark and Brisbane (both held)
+Beam Therapeutics	locations pages are Cambridge and Research Triangle Park (both held)
+Sai Life Sciences	Boston-area Discovery Biology lab named, but the current page gives no city or address (a 2020 item says Cambridge MA); held
+SK bioscience	Andong vaccine plant (L HOUSE) not added: containment level not confirmed (sensitive-site rule); location page gives the Incheon HQ (held)
+Exact Sciences	contact page 404; Workday board returned 0 postings in wave 54
+Neurocrine Biosciences	contact page lists San Diego HQ only
+Kodiak Sciences	home page links show no other site
+Septerna	contact page lists South San Francisco HQ only
+Biosplice Therapeutics	contact page lists San Diego HQ only
+Dren Bio	contact page lists San Carlos HQ only
+Cellarity	contact page lists Somerville HQ only
+Veradermics	contact page lists New Haven HQ only
+Viking Therapeutics	contact page lists San Diego HQ only
+Scholar Rock	contact page lists Cambridge HQ only (Zug held)
+Immunovant	contact page lists Durham HQ only (Basel held)
+ITM Isotope Technologies Munich	contact page lists Garching, Neufahrn and Princeton (all held)
+Eris Lifesciences	home page gave no crawlable location links (script-rendered)
+Laurus Labs	home page gave no crawlable location links (script-rendered)
+Hanmi Pharmaceutical	home page gave no crawlable location links (script-rendered)
+Apotex	home page gave no crawlable location links (script-rendered)
+Hebei Changshan Biochemical Pharmaceutical	contact page not parsed for other cities; not reached
+Axsome Therapeutics	careers postings are field sales roles; no second office

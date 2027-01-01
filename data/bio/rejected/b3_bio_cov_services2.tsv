@@ -1,0 +1,37 @@
+name	reason
+Sartorius Stedim Biotech	held: known_bio.tsv lists it as an alias of Sartorius (merged record), so no separate record
+Bachem	already held in known_bio.tsv
+Siegfried	already held in known_bio.tsv
+Pharmaron	already held in known_bio.tsv (Pharmaron Beijing)
+Medpace	already held in known_bio.tsv
+Syneos Health	already held in known_bio.tsv
+Fortrea	already held in known_bio.tsv
+Horiba	already held in known_semi.tsv (equipment); largest segment semiconductor, stays in the semiconductor dataset
+Personalis	notability not met: companiesmarketcap chart peaks at USD 1.96bn in 2025-26 (22 Aug 2026); no headcount of 2,000+ found
+Sotera Health	scope: sterilisation (Sterigenics), radioisotope supply (Nordion) and lab testing (Nelson Labs) mainly for medical-device makers; medtech services, not a CDMO/CRO or diagnostics firm (market cap passes: USD 5.59bn on 22 Aug 2026). For a human to decide
+Healius	not written: staff bar passes only on floors on its own homepage ("8000+ people", "6,100+ team members"); market cap peaks at USD 0.71bn (3 May 2025); no HQ stated on the own pages read (home, contact, locations)
+Diagnostyka	notability not confirmed: companiesmarketcap chart peaks at USD 1.88bn (31 Aug 2025); its site (diagnostyka.pl -> diag.pl) redirects to a patient page; headcount not found
+ChemoMetec	own site refused us (HTTP 202 at chemometec.com); no English Wikipedia page; market cap passes (USD 2.14bn on 15 Nov 2025, companiesmarketcap) but no source for HQ and description reached
+RadNet	scope: outpatient imaging centre operator (care provider)
+iRhythm	scope: medical-device maker
+HeartFlow	scope: medical-device and imaging-software firm
+SGS	scope: general testing, inspection and certification group, not a biotech or diagnostics firm
+Genus	scope: animal genetics and breeding company (porcine and bovine), not pharma; breeding sites are never pinned
+Diagnosticos da America (DASA)	scope: largest business is hospitals and integrated care (care provider)
+Integral Diagnostics Limited	scope: radiology clinic operator (care provider)
+Miltenyi Biotec	not re-checked (rejected_before: notability not confirmed); its own pages are script-rendered and returned no readable text again (about-us page)
+Seegene	not re-checked: rejected_before (notability not confirmed, Wikipedia 793 employees)
+SD Biosensor	not re-checked: rejected_before (chart peak USD 1.01bn); companiesmarketcap diagnostics list shows USD 0.57bn now
+Stratec	not re-checked: rejected_before (notability not met)
+Promega	not re-checked: rejected_before (1,733 employees; own site gave no answer)
+Lotte Biologics	not re-checked: lottebiologics.com is on the never-contact list; rejected_before
+SK pharmteco	not re-checked: rejected_before (no headcount, funding total or valuation found)
+Rentschler Biopharma	not re-checked: rejected_before (no headcount or funding found)
+Element Biosciences	not re-checked: rejected_before (rounds listed, no stated total or valuation)
+Ultima Genomics	not re-checked: rejected_before (total stated but no round since 2022 found)
+Cytiva	not re-checked: Danaher operating company; no firm-stated headcount found in earlier waves
+Beckman Coulter	not re-checked: Danaher operating company; no firm-stated headcount found in earlier waves
+Cepheid	not re-checked: Danaher operating company; only a Wikipedia floor (6,000+)
+Leica Microsystems	not re-checked: Danaher operating company; no firm-stated headcount found in earlier waves
+Alamar Biosciences	own site refused us (HTTP 202 at alamarbio.com); market cap passes (USD 2.43bn on 29 Dec 2026, companiesmarketcap) but no other source for HQ and description reached
+Certara	scope: biosimulation and regulatory software company, not a drug developer, CRO or lab-tools maker (not checked further)

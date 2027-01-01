@@ -1,0 +1,15 @@
+name	reason
+Intas Pharmaceuticals	own manufacturing, R&D and contact pages (intaspharma.com, read 2026-12-31) name only Ahmedabad (held); API plants 'spread across four different locations' not named; nothing added
+Egis Pharmaceuticals	own contact page (int.egis.health/contact, read 2026-12-31): Budapest sites and the Körmend plant (both held); the Fót site is a central distribution warehouse (excluded); nothing added
+Anthem Biosciences	own contact and GMP pages (anthembio.com, read 2026-12-31): Unit I Bommasandra (Bengaluru, held), Units II and III at Harohalli (held); nothing added
+LSI Medience	own 拠点一覧 page (medience.co.jp/profile/kyoten.html) lists dozens of sales branches and lab sites without types; the firm has drug-discovery-support (in vivo) work, so site types would need checking; nothing added
+Neurocrine Biosciences	own contact page (neurocrine.com/contact-us, read 2026-12-31) lists only the San Diego HQ (held); offices beyond it would come from SEC filings only; nothing added
+Granules India	granulesindia.com is a script-rendered single-page app (no text or links in the HTML); nothing added
+QuidelOrtho	own our-offices pages (quidelortho.com/global/en/our-offices?region=..., read 2026-12-31) are script-rendered (only the San Diego HQ in text); nothing added
+Samsung Bioepis	own Headquarters & Global Offices page (samsungbioepis.com/en/about/locations-korea, read 2026-12-31) describes only the Songdo HQ in text; global offices script-rendered; nothing added
+Menarini	own manufacturing-sites, research-centers and main-locations pages (menarini.com/en-us/countries/..., read 2026-12-31) load their site lists by script (only the Florence HQ in text); nothing added
+Aspen Pharmacare	own manufacturing page (aspenpharma.com/manufacturing-business-segment, read 2026-12-31) lists country-site links (France NDB, Netherlands Oss, South Africa FCC) but no plant towns; the FY2026 integrated report was not reached; nothing added
+Henlius	own 生产运营 and contact pages (henlius.com, read 2026-12-31): three production bases in Xuhui and Songjiang, Shanghai, and the Xuhui office (Shanghai held); nothing added
+Phibro Animal Health	pahc.com robots.txt denies us (ROBOTS_DENY); not contacted further
+Snibe	own about page (snibe.com/en/about, read 2026-12-31) names only the Shenzhen (Pingshan) HQ and production centre (held); nothing added
+H.U. Group	own company profile (hugp.com/company/profile.html) gives only the Tokyo HQ (held); the 2026 integrated report PDF extracts as garbled text (font encoding), so sites could not be read; nothing added

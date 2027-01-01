@@ -1,0 +1,250 @@
+name	reason
+IQVIA	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: careers site jobs.iqvia.com is disallowed to us by its robots.txt (checked again 2026-12-29)
+AstraZeneca	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Bayer	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Novartis	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Eurofins Scientific	not retried this wave (wrap-up called early); earlier finding: not retried: careers.eurofins.com runs on SmartRecruiters (never-contact list)
+Boehringer Ingelheim	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Fosun Pharma	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing line kept: careers link goes to fosunpharma.zhiye.com, a script-rendered app (no count read)
+WuXi AppTec	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: openings sit on a zhiye.com script app; no count read
+Dr. Reddy's Laboratories	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing careers line kept unchanged (no new line): SmartRecruiters (barred) behind careers.drreddys.com
+Pharmaron	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: job-openings page links only a US board (pharmaron.isolvedhire.com): partial, not counted
+Sandoz	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Sino Biopharmaceutical	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: openings sit on several zhiye.com script apps (one per subsidiary); no count read
+Daiichi Sankyo	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: global SuccessFactors site careers.daiichisankyo.com renders by script; www.daiichisankyo.co.th answered a near-empty page and t.py marked it refused
+CSPC Pharmaceutical Group	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Ipca Laboratories	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Lonza	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+The United Laboratories International	www.tul.com.cn: robots.txt check gave ROBOTS_DENY(0) (no answer), so the site was not contacted: no line
+Glenmark Pharmaceuticals	not retried this wave (wrap-up called early); earlier finding: not retried: its job list loads through a keyed AJAX call (not used)
+Shimadzu	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Biocon	not retried this wave (wrap-up called early); earlier finding: not retried: its SuccessFactors board (career10.successfactors.com) is robots-disallowed
+Astellas Pharma	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing careers line kept unchanged (no new line): careers.astellas.com showed 51 in wave 54 (looks regional); not re-read
+Zoetis	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: the careers page links Workday zoetis/zoetis as 'U.S. Careers' (153 postings, all US) and an international page that is only a country picker with no board: count held (partial board)
+Divi's Laboratories	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Krka	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing line kept: join-us page lists no openings in its HTML (Nuxt app); no board found
+STADA	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing line kept: SuccessFactors search loads by script and its /services/ jobs API is disallowed by robots.txt
+Sysmex	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Eisai	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage and no /careers path answered
+Tigermed	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: homepage gave no answer (status 0): stayed away
+Asymchem	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Hansoh Pharma	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: openings sit on hspharm.zhiye.com (script app); no count read
+Livzon Pharmaceutical Group	homepage en.livzon.com.cn showed no careers link; path /careers answered HTTP 403 (domain marked refused): no line
+Chugai Pharmaceutical	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Dian Diagnostics	path /careers loads a page linking /home/recruit/index.html (not read before wrap-up): no line
+Laurus Labs	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing careers line kept unchanged (no new line): open-positions page lists two static job descriptions; looks partial for a firm of 8,000
+Werfen	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+QuidelOrtho	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: linked Workday board orthoclinical/Search has 18 postings, all US (12 in Rochester, NY): looks partial for a firm of about 7,100, so the count stays held
+FDC Limited	no careers link on the homepage and no careers page at /careers, /career, /en/careers, /join-us, /recruit, /en/career: no line
+Simcere Pharmaceutical Group	no careers link on the homepage and no careers page at the usual paths: no line
+Shionogi	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: careers page links only national career pages (Taiwan, US, Netherlands, Germany...): no group board
+Syngene International	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: careers.syngeneintl.com answered a 269-byte page (script shell): no count
+Sumitomo Pharma	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage and no /careers path answered
+GenScript Biotech	own site genscript.com on the never-contact list: no request, no line
+Vetter Pharma	not retried this wave (wrap-up called early); earlier finding: not retried: its SuccessFactors board (career5.successfactors.eu) is robots-disallowed
+Zhifei Biological Products	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: homepage gave no answer (status 0)
+Sunshine Lake Pharmaceutical	www.hecpharm.com: robots.txt check gave ROBOTS_DENY(0) (no answer): no line
+Granules India	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Autobio	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: careers link leads to an error page (/bracket/template/error.html)
+BML	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: no careers link on the homepage and no /careers path answered
+Otsuka Pharmaceutical	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: homepage careers link goes to a sustainability page, not a careers page
+Lundbeck	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Samsung Biologics	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Innovent Biologics	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Tiantan Bio	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage
+Recipharm	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: careers page splits openings across its own list, Personio (German sites), Vibalogics and ReachMee: no single board to count; wave 54 also rejected it
+Kyowa Kirin	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: careers page links only regional sites (Japan, North America, International): no group board
+H.U. Group	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: no careers link on the homepage and no /careers path answered
+Tsumura	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage and no /careers path answered
+Luye Pharma Group	no careers link on the homepage and no careers page at the usual paths: no line
+JEOL	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage and no /careers path answered
+Ono Pharmaceutical	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+EIPICO	no careers link on the homepage and no careers page at the usual paths: no line
+Kedrion Biopharma	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: SuccessFactors career site's jobs API (/services/recruiting/v1/jobs) is robots-disallowed and the search page HTML has no count
+DiaSorin	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Porton Pharma Solutions	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: careers link answered 404
+Santen Pharmaceutical	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing careers line kept unchanged (no new line): SmartRecruiters (barred) widget on the careers page
+Towa Pharmaceutical	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage and no /careers path answered
+Kobayashi Pharmaceutical	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Egis Pharmaceuticals	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: homepage gave no answer
+Henlius	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: careers page answered with a 540-byte page (script only, no content)
+Aragen Life Sciences	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Sai Life Sciences	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: main board is on darwinbox.in (never-contact list); the UK and US openings pages are partial
+Guardant Health	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+RemeGen	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+MGI Tech	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Olon	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: careers page lists five role profiles, one a 'Chemical Academy' programme: not counted as openings
+WuXi XDC	www.wuxixdc.com: robots.txt check gave ROBOTS_DENY(0) (no answer): no line
+Consun Pharmaceutical Group	no careers link on the homepage and no careers page at the usual paths: no line
+Serum Institute of India	not retried this wave (wrap-up called early); earlier finding: HQ-only firm (sensitive-site rule): not worked
+Nippon Shinyaku	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Ultragenyx Pharmaceutical	not retried: wave 57 guessed Greenhouse board was dropped at merge as possibly partial; current-opportunities page renders by script
+China Shineway Pharmaceutical Group	www.shineway.com answered HTTP 403 (domain marked refused): no line
+Swedish Orphan Biovitrum	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing line kept: open positions load from SmartRecruiters (barred)
+Zai Lab	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing careers line kept unchanged (no new line): careers page gives an email address only
+Neuland Laboratories	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Sawai Pharmaceutical	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Rovi	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage and no /careers path answered
+Joinn Laboratories	not retried this wave (wrap-up called early); earlier finding: HQ-only firm (sensitive-site rule): not worked
+Medicilon	not retried this wave (wrap-up called early); earlier finding: HQ-only firm (sensitive-site rule): not worked
+Precision for Medicine	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: group careers site careers.precisiongroupcompanies.com shows no board; Greenhouse board "Precision Medicine Group" (127) is group-wide and not seen linked: held
+Vetoquinol	not retried this wave (wrap-up called early); earlier finding: HQ-only firm (sensitive-site rule): not worked
+Cambrex	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: careers host careers.cambrex.com gave no robots.txt answer (stay away)
+HUTCHMED	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing careers line kept unchanged (no new line): careers page links only LinkedIn (blocking us)
+Genmab	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Frontage Laboratories	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: board is ADP Workforce Now (adp.com on the never-contact list): not read
+Zambon	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: no careers link on the homepage and no /careers path answered
+Viva Biotech	HQ-only firm; no careers link on the homepage and no careers page at the usual paths: no line
+Allist Pharmaceuticals	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Hisamitsu Pharmaceutical	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Almirall	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+GC Biopharma	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: recruit.gccorp.com list renders by script; the SAP SuccessFactors link needs a login flow
+LSI Medience	path /careers lands on its 404 page; that page links recruit-medience.com (not read before wrap-up): no line
+Bristol Myers Squibb	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+CSL	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+ICON plc	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing careers line kept unchanged (no new line): Radancy search-results JSON is robots-disallowed; the page text "900 results" may be a display cap
+Johnson & Johnson	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Medpace	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing careers line kept unchanged (no new line): iCIMS portals (uscareers-, coloradocareers-, international-medpace.icims.com) gave no robots.txt answer (stay away)
+Pfizer	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Regeneron Pharmaceuticals	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Vimian Group	not reached before wrap-up
+Hebei Changshan Biochemical Pharmaceutical	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Laboratoires Théa	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: Cornerstone career site renders by script: no count
+Incyte	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Lantheus	not retried this wave (wrap-up called early); earlier finding: not retried: its board is on recruiting.ultipro.com (never-contact list)
+PeptiDream	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: careers page links three recruit.jobcan.jp lists; no postings could be parsed from them
+Ascendis Pharma	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Jamjoom Pharma	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: board jamjoom-pharma.talentlyft.com renders its postings by script: no count
+Telix Pharmaceuticals	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Jubilant Pharmova	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: current-openings page shows no listing in its HTML (SuccessFactors behind it)
+Legend Biotech	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing line kept: linked Greenhouse board is "Legend Biotech US" (94 postings, all US), a partial board; count held
+Torrent Pharmaceuticals	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing careers line kept unchanged (no new line): careers page offers only a resume form (talent pool, no openings)
+United Therapeutics	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: homepage redirect chain (unither.com -> /index -> ...) did not resolve to a page within 6 hops; not reached
+Camurus	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: the careers page loads its list from app.workspacerecruit.com, which robots.txt denies us
+DualityBio	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Ajanta Pharma	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+China Resources Sanjiu	not retried this wave (wrap-up called early); earlier finding: probed 2026-12-30: homepage links no careers page (only the CR group search page)
+Fagron	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Jazz Pharmaceuticals	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Natco Pharma	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Nuvation Bio	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: positions page shows no board or listing in its HTML
+Syneos Health	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Zydus Lifesciences	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: board is on zydusgroup.darwinbox.in (never-contact list): not read
+Aurobindo Pharma	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: careers page links aurobindo.talentrecruit.com/Search/, which answered 404
+Bausch Health	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: SuccessFactors career site's jobs API (/services/recruiting/v1/jobs) is robots-disallowed and the search page HTML has no count
+Delpharm	not retried this wave (wrap-up called early); earlier finding: probed 2026-12-30: homepage links career pages (working at Delpharm, Delpharm Academy) with no job board or listing in their HTML
+Eppendorf	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: careers page "job-portal" link answers 404; no board found
+PharmaEssentia	not retried this wave (wrap-up called early); earlier finding: not retried: only a US JazzHR board is linked (partial)
+Celldex Therapeutics	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Mankind Pharma	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Sichuan Biokin Pharmaceutical	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage and no /careers path answered
+Veracyte	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Wockhardt	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Abivax	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Alkermes	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Celltrion	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: board is celltrion.recruiter.co.kr, a script app: no count
+Cohance Lifesciences	careers page https://www.cohance.com/careers-at-cohance/ links a darwinbox.in board (never-contact host): no line written (link-only line possible at merge)
+Hanmi Pharmaceutical	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage and no /careers path answered
+Haw Par	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: careers page refers job seekers to LinkedIn (blocking us) and an email address
+Hypera Pharma	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage and no /careers path answered
+SK Biopharmaceuticals	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage and no /careers path answered
+SK bioscience	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Zymeworks	not retried this wave (wrap-up called early); earlier finding: not retried: its board is on ats.rippling.com (never-contact list)
+ADMA Biologics	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Arcus Biosciences	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: current-opportunities page embeds a Jobvite iframe whose company id is not in the HTML; guessed Jobvite slugs were invalid
+Aurinia Pharmaceuticals	not retried this wave (wrap-up called early); earlier finding: not retried: its board host ttcportals.com refused us (403) in wave 56
+CG Oncology	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Dr Lal PathLabs	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: job-opening-list page has no listing in its HTML
+LigaChem Biosciences	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Monte Rosa Therapeutics	not retried this wave (wrap-up called early); earlier finding: not retried: its iCIMS host gave no robots.txt answer in wave 56 (stay away)
+Natera	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Olema Oncology	own site on the never-contact list: no request, no line
+OliX Pharmaceuticals	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: careers board on a greetinghr.com host on the never-contact list
+Protagonist Therapeutics	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: no board on the careers page; Greenhouse board 'protagonist' belongs to another firm (social-science analytics roles in Washington, DC)
+Square Pharmaceuticals	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: no listing in the careers page HTML; career.squarepharma.com.bd not read
+UroGen Pharma	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: HiBob board urogenpharmainc.careers.hibob.com/jobs is a 1.3 kB script shell: no count
+Voronoi	not retried this wave (wrap-up called early); earlier finding: not retried: its board is on a greetinghr.com host (never-contact list)
+Xencor	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+10x Genomics	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+ABL Bio	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: careers board on a greetinghr.com host on the never-contact list
+Agilent Technologies	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Apotex	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Arcutis Biotherapeutics	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: board is ADP Workforce Now (adp.com on the never-contact list): not read
+Aspen Pharmacare	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing careers line kept unchanged (no new line): vacancies page lists national links only (Germany, Canada and others): no group board
+Avantor	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Azenta	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Belite Bio	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Bio-Rad Laboratories	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Biohaven	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+bioMérieux	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+BioNTech	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Bruker	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Caliway Biopharmaceuticals	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: no careers link on the homepage; /careers answers 404
+Charles River Laboratories	not retried this wave (wrap-up called early); earlier finding: HQ-only firm (sensitive-site rule): not worked
+CordenPharma	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing careers line kept unchanged (no new line): career.cordenpharma.com /en/jobs is robots-disallowed; only per-site pages are linked (partial)
+D&D Pharmatech	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Danaher	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Denali Therapeutics	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Dyne Therapeutics	own site on the never-contact list: no request, no line
+Eli Lilly	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Enliven Therapeutics	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Eris Lifesciences	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Eton Pharmaceuticals	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: careers page points only to LinkedIn (blocking us); no board
+Exelixis	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Geron	own site on the never-contact list: no request, no line
+Haleon	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Harrow	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Ionis Pharmaceuticals	own site on the never-contact list: no request, no line
+Kodiak Sciences	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Kolon TissueGene	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage and no /careers path answered
+Mesoblast	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Mettler Toledo	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Nektar Therapeutics	own site on the never-contact list: no request, no line
+Nurix Therapeutics	own site on the never-contact list: no request, no line
+Parabilis Medicines	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Peptron	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: careers link redirects to a hosting 404 page (errdoc.gabia.io)
+PharmaMar	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: homepage answers 307 with no Location header: not reached
+Phibro Animal Health	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: www.pahc.com gave no robots.txt answer (stay away)
+Precigen	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: board is ADP Workforce Now (adp.com on the never-contact list): not read
+Prestige Consumer Healthcare	own site on the never-contact list: no request, no line
+Qiagen	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Revolution Medicines	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Revvity	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Sionna Therapeutics	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Snibe	not retried this wave (wrap-up called early); earlier finding: probed 2026-12-30: /en/career/ page has no job board or listing in its HTML
+Sonic Healthcare	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Structure Therapeutics	own site on the never-contact list: no request, no line
+Supernus	careers page https://www.supernus.com/careers-with-supernus links UKG board gusea1p01.rec.pro.ukg.net, whose robots.txt denies us: no count; no line written this wave
+Syndax Pharmaceuticals	own site on the never-contact list: no request, no line
+TG Therapeutics	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Twist Bioscience	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Veradermics	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Vertex Pharmaceuticals	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Viking Therapeutics	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: careers board on recruiting.paylocity.com (www.paylocity.com barred); no line
+Waters Corporation	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Zealand Pharma	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Tecnoquímicas	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+MSN Laboratories	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: no careers link on the homepage (page may be script-rendered) and no /careers path answered (careers status None)
+Almac Group	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Apollo Therapeutics	not retried this wave (wrap-up called early); earlier finding: no careers link found; Ashby board 'apollo' is Apollo.io's: not used
+Aspen Neuroscience	own site on the never-contact list: no request, no line
+Merz Group	not retried this wave (wrap-up called early); earlier finding: not retried: the linked softgarden board lists Germany only (national board, count held)
+Encoded Therapeutics	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Exact Sciences	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: existing careers line kept unchanged (no new line): its careers page links to Abbott's jobs site and its own Workday board (exactsciences/Exact_Sciences) shows 0 postings; possibly absorbed by Abbott
+Verdiva Bio	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Cellarity	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Abcuro	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Airfield Bio	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+AirNexis Therapeutics	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Arsenal Biosciences	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: careers host jobs.arsenalbio.com gave no robots.txt answer (stay away)
+Aviceda Therapeutics	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Biosplice Therapeutics	not retried this wave (wrap-up called early); earlier finding: not retried this wave; earlier finding: wave 55: careers page points only to LinkedIn (blocking us); no board
+Ceva Santé Animale	not retried this wave (wrap-up called early); earlier finding: HQ-only firm (sensitive-site rule): not worked
+Crystalys Therapeutics	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Dren Bio	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30: careers page shows one live posting, linking to app.trinethire.com (robots-denied); its other job pages are commented out of the HTML
+Insud Pharma	not retried this wave (wrap-up called early); earlier finding: HQ-only firm (sensitive-site rule): not worked
+Ollin Biosciences	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board
+Parexel	not retried this wave (wrap-up called early); earlier finding: own site on the never-contact list (../barred_hosts.txt): no request, no line
+Samsung Bioepis	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML
+Solstice Oncology	not retried this wave (wrap-up called early); earlier finding: no careers link found; Ashby board 'solstice' belongs to another firm (ad-tech roles): not used
+TORL BioTherapeutics	not retried this wave (wrap-up called early); earlier finding: re-read 2026-12-30 (careers page HTTP 200): no job-board link or API found in its HTML; Greenhouse, Lever and Ashby slug guesses found no board

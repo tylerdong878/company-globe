@@ -1,0 +1,20 @@
+name	reason
+Pharvaris	founded: about page says 'Founded in 2016' but the homepage JSON-LD gives foundingDate 2015-09-30 (pharvaris.com, read 2026-12-29); conflicting, held
+PolyPeptide Group	employees: '1,469 employees' on polypeptide.com homepage is undated (read 2026-12-29); no annual report reached; held
+Medac	employees: only a floor ('Über 2.000 Mitarbeitende', medac.de, read 2026-12-29)
+Chiesi Farmaceutici	employees: only a floor ('more than 7,900 people', chiesi.com who-we-are-today, read 2026-12-29)
+Insud Pharma	employees: only a floor ('+10.000 empleados', insudpharma.com; JSON-LD 10000 mirrors it); not used
+Wockhardt	employees: only a floor ('Over 3,000 people', wockhardt.com team page, read 2026-12-29)
+Menarini	employees: only a floor ('over 17,000 employees', menarini.com, read 2026-12-29)
+Ceva Santé Animale	employees: homepage floor ('more than 7,000 employees'); 2025 extra-financial report PDF could not be read (pdf_text returned nothing)
+LEO Pharma	employees: only a floor ('employs over 4,000 people', leo-pharma.com, read 2026-12-29)
+Servier	employees: only a floor ('Over 20,000 employees', servier.com, read 2026-12-29); sustainability report 2024/25 PDF not read before the deadline
+Worldwide Clinical Trials	employees: only a floor ('more than 3,000 employees', worldwide.com, read 2026-12-29)
+Merz Group	employees: only an old floor ('over 2,000 employees' in the 2008 timeline entry, merz.com)
+ICON plc	employees: 'almost 40,000 employees' (iconplc.com company history, read 2026-12-29) is approximate, not a stated figure
+Fagron	employees: homepage '5,300 Employees' is undated and the ESG page says 'more than 5,300 colleagues' (floor); not used
+argenx	employees: 2025 Integrated Annual Report PDF on argenx.com could not be read (pdf_text returned nothing, likely over the size cap)
+Perrigo	employees: only a 2024 Sustainability Report PDF found; its URL failed in pdf_text; not reached
+Roche	employees: roche.com /about pages give no headcount; annual report URL not found
+Siegfried	employees: siegfried.ch lists per-site headcounts only (e.g. Zofingen 768, Evionnaz 395); no group total or report PDF found
+Alvotech	employees: alvotech.com links only quarterly releases and presentations; no headcount

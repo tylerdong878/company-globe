@@ -1,0 +1,68 @@
+name	reason
+IQVIA	careers site jobs.iqvia.com is disallowed to us by its robots.txt (checked again 2026-12-29)
+Bayer	own site on the never-contact list (barred_hosts.txt): not contacted
+Fosun Pharma	existing line kept: careers link goes to fosunpharma.zhiye.com, a script-rendered app (no count read)
+Lonza	own site on the never-contact list (barred_hosts.txt): not contacted
+Krka	existing line kept: join-us page lists no openings in its HTML (Nuxt app); no board found
+Eisai	no careers link on the homepage and no /careers path answered
+STADA	existing line kept: SuccessFactors search loads by script and its /services/ jobs API is disallowed by robots.txt
+Chugai Pharmaceutical	existing line kept: no public count found this wave (careers page not reached)
+Sumitomo Pharma	no careers link on the homepage and no /careers path answered
+Otsuka Pharmaceutical	homepage careers link goes to a sustainability page, not a careers page
+Lundbeck	existing line kept: job-opportunities page lists no openings in its HTML; no board found
+Tsumura	no careers link on the homepage and no /careers path answered
+Towa Pharmaceutical	no careers link on the homepage and no /careers path answered
+JEOL	no careers link on the homepage and no /careers path answered
+Swedish Orphan Biovitrum	existing line kept: open positions load from SmartRecruiters (barred)
+Precision for Medicine	group careers site careers.precisiongroupcompanies.com shows no board; Greenhouse board "Precision Medicine Group" (127) is group-wide and not seen linked: held
+Cambrex	careers host careers.cambrex.com gave no robots.txt answer (stay away)
+Almirall	own site on the never-contact list (barred_hosts.txt): not contacted
+CSL	own site on the never-contact list (barred_hosts.txt): not contacted
+Johnson & Johnson	own site on the never-contact list (barred_hosts.txt): not contacted
+Pfizer	own site on the never-contact list (barred_hosts.txt): not contacted
+Regeneron Pharmaceuticals	own site on the never-contact list (barred_hosts.txt): not contacted
+Jamjoom Pharma	existing line kept: no public count found this wave (careers page loads; no board detected)
+Legend Biotech	existing line kept: linked Greenhouse board is "Legend Biotech US" (94 postings, all US), a partial board; count held
+United Therapeutics	homepage redirect chain (unither.com -> /index -> ...) did not resolve to a page within 6 hops; not reached
+Ajanta Pharma	existing line kept: no public count found this wave (careers page loads; no board detected)
+Jazz Pharmaceuticals	own site on the never-contact list (barred_hosts.txt): not contacted
+Rovi	no careers link on the homepage and no /careers path answered
+Tiantan Bio	no careers link on the homepage
+Porton Pharma Solutions	existing line kept: no public count found this wave (careers page loads; no board detected)
+Celldex Therapeutics	own site on the never-contact list (barred_hosts.txt): not contacted
+Sichuan Biokin Pharmaceutical	no careers link on the homepage and no /careers path answered
+Alkermes	own site on the never-contact list (barred_hosts.txt): not contacted
+SK Biopharmaceuticals	no careers link on the homepage and no /careers path answered
+ADMA Biologics	own site on the never-contact list (barred_hosts.txt): not contacted
+CG Oncology	own site on the never-contact list (barred_hosts.txt): not contacted
+OliX Pharmaceuticals	careers board on a greetinghr.com host on the never-contact list
+Sino Biopharmaceutical	existing line kept: no public count found this wave (careers page loads; no board detected)
+Xencor	own site on the never-contact list (barred_hosts.txt): not contacted
+ABL Bio	careers board on a greetinghr.com host on the never-contact list
+Arcutis Biotherapeutics	existing line kept: no public count found this wave (careers page loads; no board detected)
+Azenta	own site on the never-contact list (barred_hosts.txt): not contacted
+Bio-Rad Laboratories	own site on the never-contact list (barred_hosts.txt): not contacted
+BioNTech	own site on the never-contact list (barred_hosts.txt): not contacted
+Charles River Laboratories	own site on the never-contact list (barred_hosts.txt): not contacted
+D&D Pharmatech	existing line kept: no public count found this wave (careers page not reached)
+Denali Therapeutics	existing line kept: no public count found this wave (careers page loads; no board detected)
+Eli Lilly	own site on the never-contact list (barred_hosts.txt): not contacted
+Exelixis	own site on the never-contact list (barred_hosts.txt): not contacted
+Hanmi Pharmaceutical	no careers link on the homepage and no /careers path answered
+Hypera Pharma	no careers link on the homepage and no /careers path answered
+Kolon TissueGene	no careers link on the homepage and no /careers path answered
+Mesoblast	own site on the never-contact list (barred_hosts.txt): not contacted
+Orion	existing line kept: no public count found this wave (careers page loads; no board detected)
+Peptron	careers link redirects to a hosting 404 page (errdoc.gabia.io)
+Qiagen	own site on the never-contact list (barred_hosts.txt): not contacted
+Revolution Medicines	own site on the never-contact list (barred_hosts.txt): not contacted
+TG Therapeutics	own site on the never-contact list (barred_hosts.txt): not contacted
+Vertex Pharmaceuticals	own site on the never-contact list (barred_hosts.txt): not contacted
+Zealand Pharma	own site on the never-contact list (barred_hosts.txt): not contacted
+Almac Group	existing line kept: no public count found this wave (careers page loads; no board detected)
+Encoded Therapeutics	existing line kept: no public count found this wave (careers page loads; no board detected)
+Verdiva Bio	no careers link on the homepage and no /careers path answered
+Aviceda Therapeutics	no careers link on the homepage and no /careers path answered
+Insud Pharma	no careers link on the homepage and no /careers path answered
+Parexel	own site on the never-contact list (barred_hosts.txt): not contacted
+Solstice Oncology	no careers link on the homepage and no /careers path answered

@@ -1,0 +1,33 @@
+name	reason
+BeOne Medicines	its own site (beonemedicines.com) answered HTTP 403; domain refused, left out
+Akeso	its own site (akesobio.com) robots.txt bars our agents; left out
+Kelun-Biotech	its own site (kelun-biotech.com) gave no robots.txt answer (stay away); left out
+Junshi Biosciences	its own site (junshipharma.com) gave no robots.txt answer (stay away); left out
+Shanghai Henlius Biotech	notability not established from an allowed source: not on companiesmarketcap.com biotech or pharma rankings down to USD 2.2bn, no headcount on henlius.com; HKEX annual-report PDFs not read (fetcher is text-only)
+DualityBio	notability not established: listed HKEX 9606 (own site) but no market-cap or headcount source found; not on companiesmarketcap.com rankings
+Hualan Biological Engineering	its own site (hualanbio.com) gave no robots.txt answer (stay away); left out
+Shanghai RAAS Blood Products	its own site (raas-corp.com) gave no answer; left out
+CARsgen Therapeutics	its own site (carsgen.com) robots.txt bars our agents; left out
+Ascentage Pharma	its own site (ascentage.com) gave no robots.txt answer (stay away); left out
+InnoCare Pharma	its own site (innocarepharma.com) gave no robots.txt answer (stay away); left out
+3SBio	its own site (3sbio.com) gave no answer; left out
+Everest Medicines	its own site (everestmedicines.com) returned a near-empty page; left out
+Imeik Technology Development	excluded: medical aesthetics and cosmetics maker
+Giant Biogene	excluded: recombinant collagen skincare and cosmetics maker
+Sinopharm	excluded: drug wholesaler and distributor
+WuXi AppTec	other slice: bio_cdmo_cro
+Pharmaron Beijing	other slice: bio_cdmo_cro
+Genscript Biotech	other slice: bio_cdmo_cro or bio_tools_dx
+Jiangsu Hengrui Medicine	other slice: bio_pharma_east (named there by TASK)
+CSPC Pharmaceutical Group Limited	other slice: bio_pharma_east (large China pharma)
+Sino Biopharmaceutical	other slice: bio_pharma_east (large China pharma)
+Fosun Pharma	other slice: bio_pharma_east (large China pharma)
+Haisco Pharmaceutical Group	other slice: bio_pharma_east (large China pharma)
+Huadong Medicine	other slice: bio_pharma_east (large China pharma)
+China Resources Sanjiu Medical & Pharmaceutical	other slice: bio_pharma_east (large China pharma)
+China Resources Pharmaceutical Group	other slice: bio_pharma_east (large China pharma)
+Tong Ren Tang	other slice: bio_pharma_east (large China pharma)
+Guangzhou Baiyunshan Pharmaceutical Holdings	other slice: bio_pharma_east (large China pharma)
+Shenzhen Salubris Pharmaceuticals	other slice: bio_pharma_east (large China pharma)
+Changchun High-Tech Industry	other slice: bio_pharma_east (large China pharma holding)
+CSPC Innovation Pharmaceutical	other slice: bio_pharma_east (CSPC subsidiary)

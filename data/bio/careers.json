@@ -1,0 +1,3147 @@
+{
+ "checked": "2026-12-31",
+ "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday).",
+ "firms": {
+  "abbvie": {
+   "careers": "https://careers.abbvie.com",
+   "students": null,
+   "jobs": 1759,
+   "early": null,
+   "via": "attrax",
+   "checked": "2026-12-29"
+  },
+  "abcellera": {
+   "careers": "https://www.abcellera.com/careers",
+   "students": null,
+   "jobs": 40,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Vancouver": 27,
+    "Montreal": 3,
+    "Remote": 2
+   },
+   "checked": "2026-12-29"
+  },
+  "abcuro": {
+   "careers": "https://abcuro.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "acadia-pharmaceuticals": {
+   "careers": "https://acadia.com/en-us/careers",
+   "students": null,
+   "jobs": 40,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 36,
+    "Princeton": 18,
+    "San Diego": 12,
+    "South San Francisco": 6
+   },
+   "checked": "2026-12-29"
+  },
+  "acino": {
+   "careers": "https://acino.swiss/careers/",
+   "students": null,
+   "jobs": 55,
+   "early": null,
+   "via": "bamboohr",
+   "cities": {
+    "Cairo": 26,
+    "Dubai": 6,
+    "Liesberg": 6,
+    "Abu Dhabi": 2
+   },
+   "checked": "2026-12-29"
+  },
+  "adaptive-biotechnologies": {
+   "careers": "https://www.adaptivebiotech.com/career-listings/",
+   "students": null,
+   "jobs": 27,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 20,
+    "Seattle": 7
+   },
+   "checked": "2026-12-30"
+  },
+  "adicon": {
+   "careers": "https://adicon.zhiye.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "adma-biologics": {
+   "careers": "https://www.admabiologics.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "agc-biologics": {
+   "careers": "https://www.agcbio.com/careers",
+   "students": null,
+   "jobs": 43,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Copenhagen": 24,
+    "Heidelberg": 9,
+    "Bothell": 7,
+    "Bresso": 3
+   },
+   "checked": "2026-12-29"
+  },
+  "agios-pharmaceuticals": {
+   "careers": "https://www.agios.com/careers/",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": "taleo",
+   "checked": "2026-12-30"
+  },
+  "airnexis-therapeutics": {
+   "careers": "https://www.airnexis.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "ajanta-pharma": {
+   "careers": "https://www.ajantapharma.com/ajanta/Career/work_with_us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "akums-drugs-pharmaceuticals": {
+   "careers": "https://www.akums.in/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "alfasigma": {
+   "careers": "https://www.alfasigma.com/careers/",
+   "students": null,
+   "jobs": 84,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-29"
+  },
+  "alivus-life-sciences": {
+   "careers": "https://www.alivus.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "alk-abello": {
+   "careers": "https://careers.alk.net/",
+   "students": null,
+   "jobs": 43,
+   "early": null,
+   "via": "teamtailor",
+   "checked": "2026-12-29"
+  },
+  "alloy-therapeutics": {
+   "careers": "https://alloytx.com/about/careers/",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "jazzhr",
+   "cities": {
+    "Waltham": 7
+   },
+   "checked": "2026-12-30"
+  },
+  "almac-group": {
+   "careers": "https://www.almacgroup.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "alnylam-pharmaceuticals": {
+   "careers": "https://www.alnylam.com/careers/working-at-alnylam",
+   "students": null,
+   "jobs": 96,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Cambridge": 48,
+    "Maidenhead": 6,
+    "Norton": 3,
+    "Chicago": 2,
+    "Philadelphia": 2,
+    "Burlington": 1,
+    "Fort Lauderdale": 1,
+    "Kansas City": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "altos-labs": {
+   "careers": "https://www.altoslabs.com/careers",
+   "students": null,
+   "jobs": 12,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Francisco Bay Area": 9,
+    "San Diego": 6,
+    "Cambridge": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "alumis": {
+   "careers": "https://www.alumis.com/careers/job-opportunities/",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "bamboohr",
+   "checked": "2026-12-30"
+  },
+  "alvotech": {
+   "careers": "https://www.alvotech.com/careers",
+   "students": null,
+   "jobs": 19,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Reykjavík": 13,
+    "Stockholm": 4,
+    "Bengaluru": 3
+   },
+   "checked": "2026-12-29"
+  },
+  "amgen": {
+   "careers": "https://careers.amgen.com/en",
+   "students": null,
+   "jobs": 1589,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Hyderabad": 662,
+    "Thousand Oaks": 132,
+    "Remote": 116,
+    "Lisbon": 37,
+    "Tokyo": 36,
+    "Holly Springs": 35,
+    "Cambridge": 34,
+    "South San Francisco": 33
+   },
+   "checked": "2026-12-29"
+  },
+  "amneal-pharmaceuticals": {
+   "careers": "https://amneal.com/careers/",
+   "students": null,
+   "jobs": 131,
+   "early": null,
+   "via": "oracle",
+   "cities": {
+    "Piscataway": 41,
+    "Brookhaven": 36,
+    "Bridgewater": 15,
+    "Branchburg Township": 9
+   },
+   "checked": "2026-12-29"
+  },
+  "amylyx-pharmaceuticals": {
+   "careers": "https://www.amylyx.com/careers",
+   "students": null,
+   "jobs": 37,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Cambridge": 25,
+    "Remote": 2,
+    "Chicago": 1,
+    "New York": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "ani-pharmaceuticals": {
+   "careers": "https://www.anipharmaceuticals.com/careers/",
+   "students": null,
+   "jobs": 39,
+   "early": null,
+   "via": "oracle",
+   "cities": {
+    "Remote": 11,
+    "Princeton": 8,
+    "East Windsor": 7,
+    "Verona": 5,
+    "Baudette": 3,
+    "Middleton": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "anthem-biosciences": {
+   "careers": "https://anthembio.com/careers/",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "other",
+   "checked": "2026-12-30"
+  },
+  "apotex": {
+   "careers": "https://www.apotex.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "aragen-life-sciences": {
+   "careers": "https://www.aragen.com/careers/career-opportunities/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "arcus-biosciences": {
+   "careers": "https://arcusbio.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "arcutis-biotherapeutics": {
+   "careers": "https://www.arcutis.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "argenx": {
+   "careers": "https://argenx.com/join-us",
+   "students": null,
+   "jobs": 173,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Remote": 30,
+    "Gent": 27,
+    "Boston": 9,
+    "Atlanta": 5,
+    "Phoenix": 4,
+    "Austin": 3,
+    "Bronx": 3,
+    "Cincinnati": 3
+   },
+   "checked": "2026-12-29"
+  },
+  "arrowhead-pharmaceuticals": {
+   "careers": "https://arrowheadpharma.com/en-us/careers",
+   "students": null,
+   "jobs": 54,
+   "early": null,
+   "via": "own",
+   "checked": "2026-12-29"
+  },
+  "ascendis-pharma": {
+   "careers": "https://ascendispharma.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "aspen-pharmacare": {
+   "careers": "https://www.aspenpharma.com/careers-at-aspen/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "astellas-pharma": {
+   "careers": "https://www.astellas.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "asymchem": {
+   "careers": "https://www.asymchem.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "aurinia-pharmaceuticals": {
+   "careers": "https://www.auriniapharma.com/company/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "aurobindo-pharma": {
+   "careers": "https://www.aurobindo.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "avantor": {
+   "careers": "https://www.vwr.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "axsome-therapeutics": {
+   "careers": "https://www.axsome.com/careers",
+   "students": null,
+   "jobs": 117,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "New York": 26,
+    "Seattle": 3,
+    "Des Moines": 3,
+    "San Francisco": 2,
+    "Austin": 2,
+    "Cleveland": 2,
+    "Pensacola": 2,
+    "Los Angeles": 2
+   },
+   "checked": "2026-12-29"
+  },
+  "bachem": {
+   "careers": "https://www.bachem.com/careers/",
+   "students": null,
+   "jobs": 91,
+   "early": null,
+   "via": "successfactors",
+   "cities": {
+    "Bubendorf": 51,
+    "Vista": 18,
+    "Stein": 12,
+    "Torrance": 9,
+    "Vionnaz": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "bausch-health": {
+   "careers": "https://www.bauschhealth.com/careers/working-at-bausch-health/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "bavarian-nordic": {
+   "careers": "https://www.bavarian-nordic.com/careers/careers.aspx",
+   "students": null,
+   "jobs": 44,
+   "early": null,
+   "via": "workday",
+   "checked": "2026-12-29"
+  },
+  "beam-therapeutics": {
+   "careers": "https://beamtx.com/careers/",
+   "students": null,
+   "jobs": 34,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Cambridge": 17,
+    "Durham": 14
+   },
+   "checked": "2026-12-29"
+  },
+  "beeline-medicines": {
+   "careers": "https://job-boards.greenhouse.io/beelinemedicines",
+   "students": null,
+   "jobs": 26,
+   "early": null,
+   "via": "greenhouse",
+   "checked": "2026-12-29"
+  },
+  "billiontoone": {
+   "careers": "https://job-boards.greenhouse.io/billiontoone",
+   "students": null,
+   "jobs": 76,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Menlo Park": 18,
+    "Union City": 6,
+    "Remote": 6
+   }
+  },
+  "bioarctic": {
+   "careers": "https://careers.bioarctic.com/",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "teamtailor",
+   "cities": {
+    "Stockholm": 5
+   },
+   "checked": "2026-12-29"
+  },
+  "biocon": {
+   "careers": "https://www.biocon.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "biocryst-pharmaceuticals": {
+   "careers": "https://www.biocryst.com/careers/",
+   "students": null,
+   "jobs": 18,
+   "early": null,
+   "via": "workday",
+   "checked": "2026-12-29"
+  },
+  "biogen": {
+   "careers": "https://www.biogen.com/careers.html",
+   "students": null,
+   "jobs": 227,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Cambridge": 80,
+    "Research Triangle Park": 52,
+    "Baar": 20,
+    "Remote": 15,
+    "San Francisco": 7,
+    "Tokyo": 7,
+    "Warsaw": 5,
+    "Athlone": 4
+   },
+   "checked": "2026-12-29"
+  },
+  "biohaven": {
+   "careers": "https://www.biohaven.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "biomarin-pharmaceutical": {
+   "careers": "https://www.biomarin.com/careers/",
+   "students": null,
+   "jobs": 106,
+   "early": null,
+   "via": "own",
+   "checked": "2026-12-29"
+  },
+  "biotest": {
+   "careers": "https://karriere.biotest.com/career/de",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "bora-pharmaceuticals": {
+   "careers": "https://bora-corp.com/careers/",
+   "students": null,
+   "jobs": 62,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Mississauga": 13,
+    "Rockville": 13,
+    "Baltimore": 12,
+    "Taipei": 10,
+    "Taoyuan": 4,
+    "Zhunan": 4,
+    "Maple Grove": 3,
+    "Zhongli": 3
+   },
+   "checked": "2026-12-29"
+  },
+  "bridgebio-pharma": {
+   "careers": "https://bridgebio.com/careers",
+   "students": null,
+   "jobs": 71,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 33,
+    "San Francisco": 24,
+    "Palo Alto": 9,
+    "Zug": 3
+   },
+   "checked": "2026-12-29"
+  },
+  "cadila-pharmaceuticals": {
+   "careers": "https://careers.cadilapharma.com/in/en",
+   "students": null,
+   "jobs": 1147,
+   "early": null,
+   "via": "phenom",
+   "cities": {
+    "Dholka": 227,
+    "Ankleshwar": 146,
+    "Bhat": 78,
+    "Jammu": 71,
+    "Udaipur": 48,
+    "Mumbai": 24,
+    "Bangalore": 21,
+    "Dahej": 19
+   },
+   "checked": "2026-12-29"
+  },
+  "camurus": {
+   "careers": "https://www.camurus.com/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "capricor-therapeutics": {
+   "careers": "https://jobs.lever.co/capricor",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "cardurion-pharmaceuticals": {
+   "careers": "https://cardurion.com/careers-and-culture/",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "paylocity",
+   "checked": "2026-12-29"
+  },
+  "caris-life-sciences": {
+   "careers": "https://www.carislifesciences.com/about/careers/",
+   "students": null,
+   "jobs": 166,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Irving": 48,
+    "Phoenix": 47,
+    "Tempe": 15
+   },
+   "checked": "2026-12-29"
+  },
+  "celcuity": {
+   "careers": "https://www.celcuity.com/job-openings/",
+   "students": null,
+   "jobs": 18,
+   "early": null,
+   "via": "bamboohr",
+   "cities": {
+    "Minneapolis": 2
+   },
+   "checked": "2026-12-29"
+  },
+  "celldex-therapeutics": {
+   "careers": "https://celldex.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "celltrion": {
+   "careers": "https://celltrion.recruiter.co.kr/career/home",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "ceva-sante-animale": {
+   "careers": "https://www.ceva.com/one-ceva/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "cg-oncology": {
+   "careers": "https://cgoncology.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "chiesi-farmaceutici": {
+   "careers": "https://careers.chiesi.com/",
+   "students": null,
+   "jobs": 126,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-29"
+  },
+  "chugai-pharmaceutical": {
+   "careers": "https://www.chugai-pharm.co.jp/english/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "cmic-group": {
+   "careers": "https://www.cmicgroup.com/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "cogent-biosciences": {
+   "careers": "https://www.cogentbio.com/careers/",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Waltham": 3,
+    "Boulder": 1,
+    "Remote": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "compass-pathways": {
+   "careers": "https://www.compasspathways.com/who-we-are/join-us",
+   "students": null,
+   "jobs": 28,
+   "early": null,
+   "via": "greenhouse",
+   "checked": "2026-12-29"
+  },
+  "corcept-therapeutics": {
+   "careers": "https://www.corcept.com/careers/",
+   "students": null,
+   "jobs": 61,
+   "early": 17,
+   "via": "greenhouse",
+   "cities": {
+    "Redwood City": 47,
+    "Munich": 1,
+    "Old Bridge": 1,
+    "Pittsburgh": 1,
+    "Queens": 1,
+    "Scottsdale": 1,
+    "Brooklyn": 1,
+    "Denver": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "cordenpharma": {
+   "careers": "https://cordenpharma.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "curia": {
+   "careers": "https://careers.curiaglobal.com/",
+   "students": null,
+   "jobs": 101,
+   "early": null,
+   "via": "oracle hcm",
+   "cities": {
+    "Albuquerque": 44,
+    "Rensselaer": 21,
+    "Springfield": 8,
+    "Albany": 7,
+    "Hopkinton": 6
+   },
+   "checked": "2026-12-29"
+  },
+  "cytokinetics": {
+   "careers": "https://cytokinetics.com/careers/",
+   "students": null,
+   "jobs": 53,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "South San Francisco": 33,
+    "Radnor": 10,
+    "Zug": 3,
+    "Fresno": 1,
+    "Los Angeles": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "d-d-pharmatech": {
+   "careers": "https://www.ddpharmatech.com/m61.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "daiichi-sankyo": {
+   "careers": "https://www.daiichisankyo.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "denali-therapeutics": {
+   "careers": "https://www.denalitherapeutics.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "dian-diagnostics": {
+   "careers": "https://www.dazd.cn/home/recruit/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "diasorin": {
+   "careers": "https://int.diasorin.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "dispatch-bio": {
+   "careers": "https://dispatchbio.com/join-us/",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Francisco": 3,
+    "Philadelphia": 3
+   },
+   "checked": "2026-12-29"
+  },
+  "dr-lal-pathlabs": {
+   "careers": "https://www.lalpathlabs.com/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "dr-reddy-s-laboratories": {
+   "careers": "https://careers.drreddys.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "dren-bio": {
+   "careers": "https://www.drenbio.com/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "dualitybio": {
+   "careers": "https://www.dualitybiologics.com/career/join.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "elanco": {
+   "careers": "https://www.elanco.com/us/careers",
+   "students": null,
+   "jobs": 353,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Indianapolis": 50,
+    "Elwood": 41,
+    "Bangalore": 25,
+    "Huningue": 20,
+    "Warszawa": 19,
+    "Speke": 19,
+    "Clinton": 17,
+    "Kiel": 14
+   },
+   "checked": "2026-12-29"
+  },
+  "elevatebio": {
+   "careers": "https://elevate.bio/about/careers/",
+   "students": null,
+   "jobs": 10,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Waltham": 10
+   },
+   "checked": "2026-12-30"
+  },
+  "encoded-therapeutics": {
+   "careers": "https://encoded.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "eps-holdings": {
+   "careers": "https://www.eps-holdings.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "erasca": {
+   "careers": "https://www.erasca.com/careers/",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Diego": 2,
+    "Remote": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "eris-lifesciences": {
+   "careers": "https://www.eris.co.in/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "euroapi": {
+   "careers": "https://www.euroapi.com/en/careers",
+   "students": null,
+   "jobs": 47,
+   "early": 5,
+   "via": "workday",
+   "cities": {
+    "Budapest": 16,
+    "Paris": 12,
+    "Saint-Aubin-lès-Elbeuf": 9,
+    "Vertolaye": 6,
+    "Frankfurt": 3,
+    "Bridgewater": 1
+   }
+  },
+  "eurofins-scientific": {
+   "careers": "https://careers.eurofins.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "evotec": {
+   "careers": "https://careers.evotec.com/en",
+   "students": null,
+   "jobs": 51,
+   "early": null,
+   "via": "workday",
+   "checked": "2026-12-29"
+  },
+  "exact-sciences": {
+   "careers": "https://careers.exactsciences.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "fagron": {
+   "careers": "https://fagron.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "fortrea": {
+   "careers": "https://careers.fortrea.com/us/en",
+   "students": null,
+   "jobs": 317,
+   "early": null,
+   "via": "phenom",
+   "cities": {
+    "Durham": 34,
+    "Dallas": 27,
+    "Maidenhead": 24,
+    "Daytona Beach": 23,
+    "Warsaw": 22,
+    "Leeds": 21,
+    "Madison": 18,
+    "Sofia": 18
+   },
+   "checked": "2026-12-29"
+  },
+  "fosun-pharma": {
+   "careers": "https://www.fosunpharma.com/en/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "frontage-laboratories": {
+   "careers": "https://www.frontagelab.com/about/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "galderma": {
+   "careers": "https://www.galderma.com/careers",
+   "students": null,
+   "jobs": 408,
+   "early": null,
+   "via": "workday",
+   "checked": "2026-12-29"
+  },
+  "gc-biopharma": {
+   "careers": "https://recruit.gccorp.com/eng/main",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "gedeon-richter": {
+   "careers": "https://www.gedeonrichter.com/en/career",
+   "students": null,
+   "jobs": 89,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-29"
+  },
+  "genedx": {
+   "careers": "https://www.genedx.com/careers",
+   "students": null,
+   "jobs": 16,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 13,
+    "Gaithersburg": 2,
+    "New York": 1,
+    "Stamford": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "genentech": {
+   "careers": "https://careers.gene.com/us/en",
+   "students": null,
+   "jobs": 273,
+   "early": null,
+   "via": "phenom",
+   "cities": {
+    "South San Francisco": 209,
+    "Holly Springs": 27,
+    "Hillsboro": 15,
+    "Basel": 5,
+    "Washington": 3,
+    "Oceanside": 2,
+    "San Diego": 2,
+    "Boston": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "gilead-sciences": {
+   "careers": "https://www.gilead.com/careers",
+   "students": null,
+   "jobs": 354,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Foster City": 209,
+    "Parsippany": 48,
+    "El Segundo": 22,
+    "Tokyo": 15,
+    "Uxbridge": 13,
+    "Thousand Oaks": 13,
+    "Remote": 12,
+    "La Verne": 10
+   },
+   "checked": "2026-12-29"
+  },
+  "glenmark-pharmaceuticals": {
+   "careers": "https://career.glenmarkpharma.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "grail": {
+   "careers": "https://jobs.lever.co/grailbio",
+   "students": null,
+   "jobs": 30,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Sunnyvale": 18,
+    "Durham": 13,
+    "Remote": 3,
+    "Washington": 1,
+    "London": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "grand-pharmaceutical-group": {
+   "careers": "https://www.grandpharm.com/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "granules-india": {
+   "careers": "https://www.granulesindia.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "grunenthal": {
+   "careers": "https://careers.grunenthal.com/",
+   "students": null,
+   "jobs": 45,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-29"
+  },
+  "gsk": {
+   "careers": "https://www.gsk.com/en-gb/careers/",
+   "students": null,
+   "jobs": 841,
+   "early": null,
+   "via": "phenom",
+   "cities": {
+    "London": 87,
+    "Durham": 79,
+    "Collegeville": 58,
+    "Philadelphia": 58,
+    "Jurong": 37,
+    "Akasaka": 35,
+    "Wavre": 35,
+    "Stevenage": 32
+   },
+   "checked": "2026-12-29"
+  },
+  "guardant-health": {
+   "careers": "https://guardanthealth.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "hansoh-pharma": {
+   "careers": "https://www.hspharm.com/job/career-development.htm",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "harmony-biosciences": {
+   "careers": "https://www.harmonybiosciences.com/careers/",
+   "students": null,
+   "jobs": 31,
+   "early": 14,
+   "via": "adp workforce now",
+   "checked": "2026-12-29"
+  },
+  "haw-par": {
+   "careers": "https://www.hawpar.com/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "hepalink": {
+   "careers": "https://www.hepalink.com/CareerDevelopment/index.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "hikal": {
+   "careers": "https://www.hikal.com/page/career-opportunities-at-hikal",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "hikma-pharmaceuticals": {
+   "careers": "https://www.hikma.com/careers/",
+   "students": null,
+   "jobs": 128,
+   "early": null,
+   "via": "phenom",
+   "cities": {
+    "Sintra": 46,
+    "Cherry Hill": 19,
+    "Columbus": 16,
+    "Bedford": 12,
+    "Amman": 7,
+    "Casablanca": 7,
+    "Berkeley Heights": 6,
+    "Giza": 5
+   },
+   "checked": "2026-12-29"
+  },
+  "hovione": {
+   "careers": "https://careers.hovione.com/en",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "hutchmed": {
+   "careers": "https://www.hutch-med.com/career-opportunities/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "icon-plc": {
+   "careers": "https://careers.iconplc.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "ideaya-biosciences": {
+   "careers": "https://www.ideayabio.com/careers",
+   "students": null,
+   "jobs": 13,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "South San Francisco": 13
+   },
+   "checked": "2026-12-29"
+  },
+  "idexx-laboratories": {
+   "careers": "https://careers.idexx.com/us/en",
+   "students": null,
+   "jobs": 207,
+   "early": null,
+   "via": "phenom",
+   "checked": "2026-12-29"
+  },
+  "idorsia": {
+   "careers": "https://www.idorsia.com/careers.html",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "successfactors",
+   "cities": {
+    "Allschwil": 3,
+    "Basel": 2,
+    "Munich": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "illumina": {
+   "careers": "https://illumina.wd1.myworkdayjobs.com/illumina-careers",
+   "students": null,
+   "jobs": 198,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "San Diego": 63,
+    "Singapore": 54,
+    "Bengaluru": 34,
+    "Hayward": 8,
+    "Cambridge": 4,
+    "Tokyo": 3,
+    "Foster City": 3,
+    "Victoria": 2
+   },
+   "checked": "2026-12-29"
+  },
+  "immunitybio": {
+   "careers": "https://immunitybio.com/careers/",
+   "students": null,
+   "jobs": 42,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "El Segundo": 9,
+    "Louisville": 5,
+    "Dunkirk": 3,
+    "Summit": 3,
+    "Torrey Pines": 2,
+    "Dublin": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "immunome": {
+   "careers": "https://job-boards.greenhouse.io/immunomeinc",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Bothell": 4,
+    "Remote": 3
+   }
+  },
+  "immunovant": {
+   "careers": "https://www.immunovant.com/join-us/values-culture",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 11
+   },
+   "checked": "2026-12-29"
+  },
+  "incyte": {
+   "careers": "https://incyte.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "indoco-remedies": {
+   "careers": "https://www.indoco.com/hr-careers.asp",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "innova-captab": {
+   "careers": "https://www.innovacaptab.com/careers.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "innovent-biologics": {
+   "careers": "https://www.innoventbio.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "insmed": {
+   "careers": "https://careers.insmed.com/?utm_source=corporate_site&utm_medium=referral&utm_campaign=internal_navigation",
+   "students": null,
+   "jobs": 62,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Los Angeles N": 3,
+    "Charleston": 2,
+    "Los Angeles S": 2,
+    "Pasadena": 2,
+    "Santa Barbara": 2,
+    "Atlanta": 1,
+    "Baton Rouge": 1,
+    "Birmingham": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "intas-pharmaceuticals": {
+   "careers": "https://www.intaspharma.com/careers/",
+   "students": null,
+   "jobs": 37,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-29"
+  },
+  "intellia-therapeutics": {
+   "careers": "https://www.intelliatx.com/careers/",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "other",
+   "checked": "2026-12-30"
+  },
+  "iovance-biotherapeutics": {
+   "careers": "https://www.iovance.com/current-opportunities/",
+   "students": null,
+   "jobs": 29,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 18,
+    "Philadelphia": 5,
+    "Tampa": 3
+   },
+   "checked": "2026-12-29"
+  },
+  "ipca-laboratories": {
+   "careers": "https://ipca.com/careers-culture/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "ipsen": {
+   "careers": "https://www.ipsen.com/careers/",
+   "students": null,
+   "jobs": 235,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Paris": 83,
+    "London": 59,
+    "Cambridge": 54,
+    "Shanghai": 11,
+    "Beijing": 6,
+    "Berkeley Heights": 6,
+    "Munich": 5,
+    "Signes": 5
+   },
+   "checked": "2026-12-29"
+  },
+  "itm-isotope-technologies-munich": {
+   "careers": "https://www.itm-radiopharma.com/career/",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "onlyfy",
+   "checked": "2026-12-29"
+  },
+  "jamjoom-pharma": {
+   "careers": "https://www.jamjoompharma.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "janux-therapeutics": {
+   "careers": "https://www.januxrx.com/job-openings/",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "San Diego": 6
+   },
+   "checked": "2026-12-29"
+  },
+  "jubilant-pharmova": {
+   "careers": "https://www.jubilantpharmova.com/careers/global-opportunities",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "kailera-therapeutics": {
+   "careers": "https://www.kailera.com/open-positions/",
+   "students": null,
+   "jobs": 27,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 20,
+    "Waltham": 7
+   },
+   "checked": "2026-12-29"
+  },
+  "kardigan": {
+   "careers": "https://www.kardigan.bio/kardigan-culture/",
+   "students": null,
+   "jobs": 20,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Princeton": 17,
+    "South San Francisco": 6,
+    "Chicago": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "kedrion-biopharma": {
+   "careers": "https://careers.kedrion.com/?utm_source=careersite",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "kiniksa-pharmaceuticals": {
+   "careers": "https://www.kiniksa.com/join-us",
+   "students": null,
+   "jobs": 49,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Lexington": 28,
+    "Zug": 2
+   },
+   "checked": "2026-12-30"
+  },
+  "kodiak-sciences": {
+   "careers": "https://kodiak.com/join-us/join-the-team/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "kriya-therapeutics": {
+   "careers": "https://kriyatx.pinpointhq.com/en",
+   "students": null,
+   "jobs": 13,
+   "early": null,
+   "via": "pinpoint",
+   "cities": {
+    "Research Triangle Park": 9,
+    "Remote": 4
+   },
+   "checked": "2026-12-29"
+  },
+  "krka": {
+   "careers": "https://www.krka.biz/employment/join-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "krystal-biotech": {
+   "careers": "https://krystalbiotech.applytojob.com/apply",
+   "students": null,
+   "jobs": 9,
+   "early": null,
+   "via": "jazzhr",
+   "cities": {
+    "Pittsburgh": 5,
+    "Moon Township": 2,
+    "Remote": 2
+   },
+   "checked": "2026-12-29"
+  },
+  "kymera-therapeutics": {
+   "careers": "https://www.kymeratx.com/careers-culture/working-at-kymera/",
+   "students": null,
+   "jobs": 36,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Watertown": 36
+   },
+   "checked": "2026-12-29"
+  },
+  "kyowa-kirin": {
+   "careers": "https://www.kyowakirin.com/careers/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "labcorp": {
+   "careers": "https://careers.labcorp.com/",
+   "students": null,
+   "jobs": 1597,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Burlington": 65,
+    "Durham": 39,
+    "Raritan": 29,
+    "Dublin": 27,
+    "Phoenix": 25,
+    "Indianapolis": 24,
+    "Birmingham": 23,
+    "Portland": 22
+   },
+   "checked": "2026-12-29"
+  },
+  "laboratoires-thea": {
+   "careers": "https://theapharma.csod.com/ux/ats/careersite/4/home?c=theapharma",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "laboratorios-normon": {
+   "careers": "https://trabajaconnosotros.normon.com/",
+   "students": null,
+   "jobs": 29,
+   "early": 1,
+   "via": "successfactors",
+   "cities": {
+    "Madrid": 28,
+    "Málaga": 1
+   }
+  },
+  "lakefront-biotherapeutics": {
+   "careers": "https://lakefrontbio.com/join-us/",
+   "students": null,
+   "jobs": 4,
+   "early": 2,
+   "via": "own page",
+   "cities": {
+    "San Francisco": 2,
+    "Chicago": 2
+   },
+   "checked": "2026-12-29"
+  },
+  "lantheus": {
+   "careers": "https://www.lantheus.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "laurus-labs": {
+   "careers": "https://www.lauruslabs.com/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "legend-biotech": {
+   "careers": "https://legendbiotech.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "leo-pharma": {
+   "careers": "https://jobs.leo-pharma.com/",
+   "students": null,
+   "jobs": 66,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-29"
+  },
+  "lfb": {
+   "careers": "https://lfb.wd3.myworkdayjobs.com/fr-FR/LFB_External_Careers?source=LFBCorporateWebsite",
+   "students": null,
+   "jobs": 125,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Les Ulis": 48,
+    "Arras": 37,
+    "Lille": 24,
+    "Alès": 5,
+    "Fort Pierce": 3,
+    "Greenacres": 2,
+    "Anniston": 1,
+    "Carvin": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "ligachem-biosciences": {
+   "careers": "https://www.ligachembio.com/career/culture.php?lang=k",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "lsi-medience": {
+   "careers": "https://recruit-medience.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "lundbeck": {
+   "careers": "https://www.lundbeck.com/global/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "lupin": {
+   "careers": "https://careers.lupin.com/",
+   "students": null,
+   "jobs": 62,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-29"
+  },
+  "lycia-therapeutics": {
+   "careers": "https://lyciatx.com/careers/",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Remote": 4,
+    "South San Francisco": 3
+   },
+   "checked": "2026-12-29"
+  },
+  "maccura-biotechnology": {
+   "careers": "https://maccura.zhiye.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "madrigal-pharmaceuticals": {
+   "careers": "https://www.madrigalpharma.com/careers-culture/",
+   "students": null,
+   "jobs": 70,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Conshohocken": 31,
+    "Waltham": 27,
+    "Milan": 2,
+    "Zug": 2,
+    "Charlotte": 1,
+    "Detroit": 1,
+    "Miami": 1,
+    "Milwaukee": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "mankind-pharma": {
+   "careers": "https://www.mankindpharma.com/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "maravai-lifesciences": {
+   "careers": "https://www.maravai.com/careers/",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Diego": 4,
+    "Leland": 3,
+    "Jupiter": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "maze-therapeutics": {
+   "careers": "https://job-boards.greenhouse.io/mazetherapeutics",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "South San Francisco": 4
+   }
+  },
+  "mbx-biosciences": {
+   "careers": "https://mbxbio.com/careers/",
+   "students": null,
+   "jobs": 12,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Burlington": 11
+   },
+   "checked": "2026-12-29"
+  },
+  "medac": {
+   "careers": "https://www.medac.de/karriere",
+   "students": null,
+   "jobs": 48,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Wedel": 28,
+    "Tornesch": 9
+   },
+   "checked": "2026-12-29"
+  },
+  "medicilon": {
+   "careers": "https://medicilon.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "medpace": {
+   "careers": "https://www.medpace.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "menarini": {
+   "careers": "https://www.menarini.com/en-us/careers.html",
+   "students": null,
+   "jobs": 116,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Mexico City": 19,
+    "New York": 16,
+    "Remote": 16,
+    "Firenze Settesanti": 14,
+    "Pisa": 14,
+    "Badalona": 10,
+    "Machelen": 5,
+    "Manila": 3
+   },
+   "checked": "2026-12-29"
+  },
+  "merck-co": {
+   "careers": "https://jobs.merck.com/us/en",
+   "students": null,
+   "jobs": 810,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Rahway": 115,
+    "North Wales": 51,
+    "Hyderabad": 47,
+    "West Point": 41,
+    "Shanghai": 38,
+    "Boxmeer": 38,
+    "Beijing": 33,
+    "Prague": 24
+   },
+   "checked": "2026-12-29"
+  },
+  "merz-group": {
+   "careers": "https://merz-pharma.career.softgarden.de/en/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "mgi-tech": {
+   "careers": "https://global-mgitech.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "mineralys-therapeutics": {
+   "careers": "https://mineralystx.com/culture/",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 7
+   },
+   "checked": "2026-12-29"
+  },
+  "mirador-therapeutics": {
+   "careers": "https://www.miradortx.com/careers",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Diego": 4
+   },
+   "checked": "2026-12-29"
+  },
+  "mirum-pharmaceuticals": {
+   "careers": "https://mirumpharma.com/careers/",
+   "students": null,
+   "jobs": 24,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Foster City": 16,
+    "Remote": 4,
+    "Paris": 1,
+    "Zug": 1,
+    "Los Angeles": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "moderna": {
+   "careers": "https://modernatx.wd1.myworkdayjobs.com/M_tx",
+   "students": null,
+   "jobs": 257,
+   "early": 14,
+   "via": "workday",
+   "cities": {
+    "Norwood": 69,
+    "Cambridge": 66,
+    "Warsaw": 28,
+    "Oxford": 19,
+    "London": 7,
+    "Laval": 6,
+    "Madrid": 6,
+    "Toronto": 6
+   },
+   "checked": "2026-12-29"
+  },
+  "monte-rosa-therapeutics": {
+   "careers": "https://www.monterosatx.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "myriad-genetics": {
+   "careers": "https://myriad.com/careers/",
+   "students": null,
+   "jobs": 43,
+   "early": null,
+   "via": "oracle",
+   "cities": {
+    "South San Francisco": 9,
+    "Salt Lake City": 6,
+    "San Diego": 4
+   },
+   "checked": "2026-12-29"
+  },
+  "neogenomics": {
+   "careers": "https://jobs.jobvite.com/neogenomics",
+   "students": null,
+   "jobs": 53,
+   "early": null,
+   "via": "jobvite",
+   "checked": "2026-12-29"
+  },
+  "neuland-laboratories": {
+   "careers": "https://www.neulandlabs.com/en/careers/people",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "neurocrine-biosciences": {
+   "careers": "https://www.neurocrine.com/work-with-us/",
+   "students": null,
+   "jobs": 174,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "San Diego": 124,
+    "Remote": 44,
+    "Allschwil": 3,
+    "Boston": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "newlimit": {
+   "careers": "https://www.newlimit.com/careers",
+   "students": null,
+   "jobs": 13,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "South San Francisco": 13
+   },
+   "checked": "2026-12-29"
+  },
+  "novavax": {
+   "careers": "https://www.novavax.com/people-culture/jobs",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Uppsala": 4
+   },
+   "checked": "2026-12-29"
+  },
+  "novo-nordisk": {
+   "careers": "https://www.novonordisk.com/careers.html",
+   "students": null,
+   "jobs": 644,
+   "early": null,
+   "via": "own",
+   "checked": "2026-12-29"
+  },
+  "novotech": {
+   "careers": "https://novotech-cro.com/careers",
+   "students": null,
+   "jobs": 144,
+   "early": null,
+   "via": "oracle hcm",
+   "checked": "2026-12-29"
+  },
+  "nuvation-bio": {
+   "careers": "https://nuvationbio.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "ocular-therapeutix": {
+   "careers": "https://www.ocutx.com/careers/",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Bedford": 4,
+    "Remote": 1,
+    "Los Angeles": 1,
+    "Oklahoma City": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "olon": {
+   "careers": "https://olonspa.com/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "opella": {
+   "careers": "https://www.opella.com/en/careers",
+   "students": null,
+   "jobs": 260,
+   "early": 22,
+   "via": "workday",
+   "cities": {
+    "Hyderabad": 30,
+    "Neuilly sur Seine": 30,
+    "Budapest": 27,
+    "Barcelona": 18,
+    "Chattanooga": 18,
+    "Mumbai": 14,
+    "Tokyo": 11,
+    "Shanghai": 10
+   },
+   "checked": "2026-12-30"
+  },
+  "organon": {
+   "careers": "https://www.organon.com/careers/",
+   "students": null,
+   "jobs": 103,
+   "early": null,
+   "via": "phenom",
+   "cities": {
+    "Heist op den Berg": 8,
+    "Cramlington": 7,
+    "Plymouth Meeting": 6,
+    "Florham Park": 4,
+    "Riyadh": 3,
+    "Seoul": 3,
+    "Shanghai": 3,
+    "Chicago": 2
+   },
+   "checked": "2026-12-29"
+  },
+  "orifarm": {
+   "careers": "https://www.orifarm.com/careers/",
+   "students": null,
+   "jobs": 36,
+   "early": 1,
+   "via": "successfactors",
+   "cities": {
+    "Odense": 11,
+    "Leverkusen": 9,
+    "Warsaw": 5,
+    "Zaventem": 3,
+    "Søborg": 2,
+    "Łyszkowice": 2,
+    "Hostivice": 1,
+    "Oslo": 1
+   }
+  },
+  "orion": {
+   "careers": "https://www.orionpharma.com/careers",
+   "students": null,
+   "jobs": 41,
+   "early": 4,
+   "via": "oracle",
+   "cities": {
+    "Espoo": 10,
+    "Hanko": 4,
+    "Turku": 3,
+    "Hamburg": 3,
+    "Cambridge": 2,
+    "Mumbai": 2,
+    "Budapest": 1,
+    "Hyderabad": 1
+   },
+   "checked": "2026-12-30"
+  },
+  "oxford-nanopore-technologies": {
+   "careers": "https://nanoporetech.com/about/careers",
+   "students": null,
+   "jobs": 45,
+   "early": null,
+   "via": "oracle hcm",
+   "cities": {
+    "Oxford": 26,
+    "Didcot": 6
+   },
+   "checked": "2026-12-29"
+  },
+  "palvella-therapeutics": {
+   "careers": "https://www.palvellatx.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "pci-pharma-services": {
+   "careers": "https://pciservices.wd1.myworkdayjobs.com/External",
+   "students": null,
+   "jobs": 311,
+   "early": 6,
+   "via": "workday",
+   "cities": {
+    "Bedford": 86,
+    "San Diego": 61,
+    "Rockford": 56,
+    "Philadelphia": 52,
+    "Stamullen": 19,
+    "Leon": 15,
+    "Madison": 14,
+    "Dundalk": 7
+   },
+   "checked": "2026-12-29"
+  },
+  "peptidream": {
+   "careers": "https://www.peptidream.com/en/careers/policy/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "perrigo": {
+   "careers": "https://careers.perrigo.com/",
+   "students": null,
+   "jobs": 81,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-29"
+  },
+  "pharmaessentia": {
+   "careers": "https://www.pharmaessentia.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "pharmaron": {
+   "careers": "https://www.pharmaron.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "pharvaris": {
+   "careers": "https://pharvaris.com/careers/",
+   "students": null,
+   "jobs": 1,
+   "early": null,
+   "via": "bamboohr",
+   "checked": "2026-12-29"
+  },
+  "piramal-pharma": {
+   "careers": "https://www.piramalpharma.com/careers",
+   "students": null,
+   "jobs": 279,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Mumbai": 62,
+    "Lexington": 30,
+    "Digwal": 18,
+    "Dhar": 17,
+    "Sellersville": 13,
+    "Grangemouth": 10,
+    "Pithampur": 10,
+    "Turbhe": 9
+   },
+   "checked": "2026-12-29"
+  },
+  "polpharma": {
+   "careers": "https://www.polpharma.com/people/careers",
+   "students": null,
+   "jobs": 69,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Warszawa": 32,
+    "Starogard Gdański": 19,
+    "Remote": 8,
+    "Gdańsk": 6,
+    "Nowa Dęba": 3,
+    "Sieradz": 2,
+    "Thane": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "polypeptide-group": {
+   "careers": "https://careers.polypeptide.com/",
+   "students": null,
+   "jobs": 41,
+   "early": null,
+   "via": "teamtailor",
+   "checked": "2026-12-29"
+  },
+  "porton-pharma-solutions": {
+   "careers": "https://www.portonpharma.com/en/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "praxis-precision-medicines": {
+   "careers": "https://praxismedicines.com/about/careers/",
+   "students": null,
+   "jobs": 55,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 55
+   },
+   "checked": "2026-12-29"
+  },
+  "precigen": {
+   "careers": "https://precigen.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "protagonist-therapeutics": {
+   "careers": "https://www.protagonist-inc.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "ptc-therapeutics": {
+   "careers": "https://ptcbio.wd5.myworkdayjobs.com/en-US/PTC_Careers",
+   "students": null,
+   "jobs": 38,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Warren": 21,
+    "Bridgewater": 3,
+    "Dublin": 2,
+    "North Sydney": 1,
+    "Sao Paulo": 1,
+    "Paris": 1,
+    "Pennington": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "quest-diagnostics": {
+   "careers": "https://careers.questdiagnostics.com/",
+   "students": null,
+   "jobs": 1977,
+   "early": null,
+   "via": "oracle hcm",
+   "checked": "2026-12-29"
+  },
+  "quidelortho": {
+   "careers": "https://www.quidelortho.com/global/en/careers/careers-home",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "rapport-therapeutics": {
+   "careers": "https://www.rapportrx.com/join-us/",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Boston": 9,
+    "Remote": 2
+   },
+   "checked": "2026-12-29"
+  },
+  "recode-therapeutics": {
+   "careers": "https://recodetx.com/careers-culture/",
+   "students": null,
+   "jobs": 1,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Menlo Park": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "recordati": {
+   "careers": "https://recordati.com/careers-life-at-recordati/",
+   "students": null,
+   "jobs": 112,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-29"
+  },
+  "relay-therapeutics": {
+   "careers": "https://relaytx.com/careers/",
+   "students": null,
+   "jobs": 14,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Cambridge": 14
+   },
+   "checked": "2026-12-29"
+  },
+  "remegen": {
+   "careers": "https://www.remegen.com/?v=listing&cid=118",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "repligen": {
+   "careers": "https://repligen.wd108.myworkdayjobs.com/Repligen_Careers",
+   "students": null,
+   "jobs": 87,
+   "early": 1,
+   "via": "workday",
+   "cities": {
+    "Marlborough": 18,
+    "Waltham": 18,
+    "Rancho Dominguez": 7,
+    "Shanghai": 6,
+    "Breda": 5,
+    "Singapore": 4,
+    "Tallinn": 4,
+    "Bengaluru": 3
+   },
+   "checked": "2026-12-29"
+  },
+  "replimune": {
+   "careers": "https://www.replimune.com/careers",
+   "students": null,
+   "jobs": 61,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Framingham": 34,
+    "Milton Park": 24,
+    "Woburn": 3
+   },
+   "checked": "2026-12-29"
+  },
+  "rhythm-pharmaceuticals": {
+   "careers": "https://rhythmtx.com/careers/",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "jazzhr",
+   "checked": "2026-12-29"
+  },
+  "roche": {
+   "careers": "https://careers.roche.com/global/en",
+   "students": null,
+   "jobs": 1227,
+   "early": null,
+   "via": "phenom",
+   "cities": {
+    "Shanghai": 142,
+    "Basel": 114,
+    "Madrid": 78,
+    "Petaling Jaya": 70,
+    "Warsaw": 60,
+    "Sant Cugat del Vallès": 48,
+    "Indianapolis": 45,
+    "Penzberg": 42
+   },
+   "checked": "2026-12-29"
+  },
+  "roivant-sciences": {
+   "careers": "https://www.roivant.com/careers",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": "greenhouse",
+   "checked": "2026-12-29"
+  },
+  "sai-life-sciences": {
+   "careers": "https://sailife.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "samsung-bioepis": {
+   "careers": "https://www.samsungbioepis.com/en/careers/job-guide-new",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "samsung-biologics": {
+   "careers": "https://samsungbiologics.com/careers/value",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "sandoz": {
+   "careers": "https://www.sandoz.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "sanofi": {
+   "careers": "https://jobs.sanofi.com/en",
+   "students": null,
+   "jobs": 971,
+   "early": null,
+   "via": "radancy",
+   "cities": {
+    "Beijing": 92,
+    "Cambridge": 75,
+    "Morristown": 65,
+    "Chengdu": 60,
+    "Guangzhou": 54,
+    "Hyderabad": 51,
+    "Hangzhou": 48,
+    "Frankfurt am Main": 43
+   },
+   "checked": "2026-12-29"
+  },
+  "sansure-biotech": {
+   "careers": "https://sansurehr.zhiye.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "santen-pharmaceutical": {
+   "careers": "https://www.santen.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "sarepta-therapeutics": {
+   "careers": "https://sarepta.wd5.myworkdayjobs.com/sarepta_external",
+   "students": null,
+   "jobs": 23,
+   "early": 1,
+   "via": "workday",
+   "cities": {
+    "Cambridge": 14,
+    "Bedford": 3,
+    "New York": 3,
+    "Chicago": 2,
+    "Denver": 2,
+    "Hartford": 2,
+    "Philadelphia": 2,
+    "Phoenix": 2
+   },
+   "checked": "2026-12-29"
+  },
+  "sartorius": {
+   "careers": "https://www.sartorius.com/en/company/careers",
+   "students": null,
+   "jobs": 217,
+   "early": 8,
+   "via": "workday",
+   "cities": {
+    "Göttingen": 43,
+    "Songdo": 14,
+    "Guxhagen": 12,
+    "Bengaluru": 11,
+    "Mohamdia": 9,
+    "Aubagne": 8,
+    "Tokyo": 7,
+    "Ann Arbor": 5
+   },
+   "checked": "2026-12-29"
+  },
+  "scholar-rock": {
+   "careers": "https://scholarrock.com/our-company/careers/",
+   "students": null,
+   "jobs": 27,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Cambridge": 16,
+    "Zug": 9,
+    "Dublin": 1,
+    "Munich": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "schrodinger": {
+   "careers": "https://www.schrodinger.com/company/careers/",
+   "students": null,
+   "jobs": 34,
+   "early": null,
+   "via": "own",
+   "cities": {
+    "New York": 17,
+    "Portland": 10,
+    "Tokyo": 6,
+    "Cambridge": 6,
+    "San Diego": 6,
+    "Hyderabad": 5,
+    "Mannheim": 3,
+    "Munich": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "septerna": {
+   "careers": "https://www.septerna.com/careers/",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "South San Francisco": 11
+   },
+   "checked": "2026-12-29"
+  },
+  "serum-institute-of-india": {
+   "careers": "https://www.seruminstitute.com/careers.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "servier": {
+   "careers": "https://servier.com/en/careers/",
+   "students": null,
+   "jobs": 259,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-29"
+  },
+  "shionogi": {
+   "careers": "https://www.shionogi.com/global/en/career-link.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "siegfried": {
+   "careers": "https://www.siegfried.ch/careers/",
+   "students": null,
+   "jobs": 53,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Evionnaz": 11,
+    "El Masnou": 7,
+    "Irvine": 6,
+    "Wilmington": 5,
+    "Zofingen": 5,
+    "Barberà del Vallès": 4,
+    "Hameln": 3,
+    "Pennsville": 3
+   },
+   "checked": "2026-12-29"
+  },
+  "sino-biopharmaceutical": {
+   "careers": "https://www.sbpgroup.com/career-development/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "sk-bioscience": {
+   "careers": "https://www.skbioscience.com/kr/careers/value",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "spyre-therapeutics": {
+   "careers": "https://www.spyre.com/careers",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 3
+   },
+   "checked": "2026-12-29"
+  },
+  "square-pharmaceuticals": {
+   "careers": "https://squarepharma.com.bd/career_4.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "stada": {
+   "careers": "https://jobs.stada.com/?locale=en_US",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "stoke-therapeutics": {
+   "careers": "https://www.stoketherapeutics.com/careers/job-opportunities/",
+   "students": null,
+   "jobs": 25,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Bedford": 25,
+    "Remote": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "summit-therapeutics": {
+   "careers": "https://smmttx.com/careers/careers-overview/default.aspx",
+   "students": null,
+   "jobs": 57,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 22,
+    "Palo Alto": 14,
+    "Princeton": 12,
+    "Dublin": 3,
+    "Oxford": 2,
+    "Chicago": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "swedish-orphan-biovitrum": {
+   "careers": "https://www.sobi.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "syngene-international": {
+   "careers": "https://www.syngeneintl.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "synlab": {
+   "careers": "https://www.synlab.com/career/join-our-team",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "sysmex": {
+   "careers": "https://www.sysmex.co.jp/en/jobs/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "taisho-pharmaceutical": {
+   "careers": "https://hrmos.co/pages/taisho/jobs",
+   "students": null,
+   "jobs": 12,
+   "early": null,
+   "via": "hrmos",
+   "checked": "2026-12-29"
+  },
+  "takeda": {
+   "careers": "https://www.takeda.com/careers/",
+   "students": null,
+   "jobs": 910,
+   "early": null,
+   "via": "radancy",
+   "checked": "2026-12-29"
+  },
+  "tango-therapeutics": {
+   "careers": "https://www.tangotx.com/join-us/",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Boston": 11
+   },
+   "checked": "2026-12-29"
+  },
+  "tarsus-pharmaceuticals": {
+   "careers": "https://tarsusrx.com/careers/",
+   "students": null,
+   "jobs": 23,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Irvine": 16,
+    "Remote": 1,
+    "Portland": 1,
+    "San Francisco": 1,
+    "Seattle": 1,
+    "Washington": 1,
+    "Cambridge": 1,
+    "Philadelphia": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "tecan": {
+   "careers": "https://www.tecan.com/hr/stay-unique-and-make-it-count",
+   "students": null,
+   "jobs": 27,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-29"
+  },
+  "tenvie-therapeutics": {
+   "careers": "https://tenvie.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "terremoto-biosciences": {
+   "careers": "https://terremotobio.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "teva-pharmaceutical-industries": {
+   "careers": "https://www.careers.teva/careers",
+   "students": null,
+   "jobs": 528,
+   "early": 16,
+   "via": "eightfold",
+   "cities": {
+    "Parsippany": 59,
+    "Ulm": 45,
+    "Zagreb": 40,
+    "Sofia": 29,
+    "Haarlem": 23,
+    "Davie": 22,
+    "Bangalore": 19,
+    "West Chester": 17
+   },
+   "checked": "2026-12-29"
+  },
+  "tg-therapeutics": {
+   "careers": "https://www.tgtherapeutics.com/about-us/join-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "thermo-fisher-scientific": {
+   "careers": "https://jobs.thermofisher.com/global/en",
+   "students": null,
+   "jobs": 3074,
+   "early": null,
+   "via": "phenom",
+   "cities": {
+    "Remote": 705,
+    "Brno": 99,
+    "Greenville": 81,
+    "Singapore": 77,
+    "Shanghai": 76,
+    "Budapest": 58,
+    "Richmond": 55,
+    "Monza": 47
+   },
+   "checked": "2026-12-29"
+  },
+  "torrent-pharmaceuticals": {
+   "careers": "https://www.torrentpharma.com/careers/join-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "travere-therapeutics": {
+   "careers": "https://travere.com/careers/",
+   "students": null,
+   "jobs": 31,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "San Diego": 20
+   },
+   "checked": "2026-12-29"
+  },
+  "tyra-biosciences": {
+   "careers": "https://tyra.bio",
+   "students": null,
+   "jobs": 10,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Remote": 9,
+    "Carlsbad": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "ucb": {
+   "careers": "https://careers.ucb.com/global/en",
+   "students": null,
+   "jobs": 349,
+   "early": null,
+   "via": "phenom",
+   "cities": {
+    "Anderlecht": 54,
+    "Braine L'alleud": 53,
+    "Atlanta": 52,
+    "Slough": 33,
+    "Monheim": 21,
+    "Tokyo": 14,
+    "Raleigh": 13,
+    "Bulle": 11
+   },
+   "checked": "2026-12-29"
+  },
+  "ultragenyx-pharmaceutical": {
+   "careers": "https://www.ultragenyx.com/join-our-team/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "uniqure": {
+   "careers": "https://www.uniqure.com/culture-careers",
+   "students": null,
+   "jobs": 24,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Lexington": 10,
+    "Amsterdam": 5,
+    "Basel": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "urogen-pharma": {
+   "careers": "https://www.urogen.com/who-we-are/work-with-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "vaxcyte": {
+   "careers": "https://vaxcyte.com/careers/",
+   "students": null,
+   "jobs": 37,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Carlos": 30,
+    "Visp": 6,
+    "Remote": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "vera-therapeutics": {
+   "careers": "https://veratx.com/careers/",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 8,
+    "Brisbane": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "veradermics": {
+   "careers": "https://www.veradermics.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "vetoquinol": {
+   "careers": "https://careers.vetoquinol.com/fr/offres-emploi",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "vetter-pharma": {
+   "careers": "https://www.vetter-pharma.com/de/cat/karriere/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "viatris": {
+   "careers": "https://www.viatris.com/en/careers",
+   "students": null,
+   "jobs": 278,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Remote": 86,
+    "Dublin": 33,
+    "St. Albans": 25,
+    "Inverin": 23,
+    "Lisbon": 17,
+    "Budapest": 9,
+    "Komárom": 8,
+    "Chatillon-sur-Chalaronne": 7
+   },
+   "checked": "2026-12-29"
+  },
+  "vimian-group": {
+   "careers": "https://careers.vimian.com/jobs",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-30"
+  },
+  "vir-biotechnology": {
+   "careers": "https://www.vir.bio/careers/",
+   "students": null,
+   "jobs": 20,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Francisco": 19,
+    "Remote": 1
+   },
+   "checked": "2026-12-29"
+  },
+  "virbac": {
+   "careers": "https://corporate.virbac.com/home/careers.html",
+   "students": null,
+   "jobs": 122,
+   "early": 15,
+   "via": "workday",
+   "cities": {
+    "Carros": 52,
+    "Guadalajara": 11,
+    "Bridgeton": 8,
+    "Nice": 8,
+    "Sao Paulo": 6,
+    "Trang Bom": 5,
+    "Bogota": 4,
+    "Vauvert": 4
+   },
+   "checked": "2026-12-29"
+  },
+  "viridian-therapeutics": {
+   "careers": "https://www.viridiantherapeutics.com/careers/",
+   "students": null,
+   "jobs": 33,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Remote": 22,
+    "Waltham": 10,
+    "Boulder": 2
+   },
+   "checked": "2026-12-29"
+  },
+  "voronoi": {
+   "careers": "https://voronoi.io/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "werfen": {
+   "careers": "https://www.werfen.com/en/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "wockhardt": {
+   "careers": "https://www.wockhardt.com/careers/careerwockhardt/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "worldwide-clinical-trials": {
+   "careers": "https://www.worldwide.com/careers/",
+   "students": null,
+   "jobs": 229,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Remote": 157,
+    "Trivandrum": 26,
+    "Durham": 25,
+    "Buenos Aires": 19,
+    "Kochi": 18,
+    "Research Triangle Park": 14,
+    "Brasilia": 13,
+    "Mexico City": 7
+   },
+   "checked": "2026-12-29"
+  },
+  "wuxi-apptec": {
+   "careers": "https://www.wuxiapptec.com/careers/talent",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "xenon-pharmaceuticals": {
+   "careers": "https://xenon-pharma.com/join-us",
+   "students": null,
+   "jobs": 47,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Boston": 27,
+    "Vancouver": 4
+   },
+   "checked": "2026-12-30"
+  },
+  "zai-lab": {
+   "careers": "https://www.zailaboratory.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "zenas-biopharma": {
+   "careers": "https://zenasbio.com/zenas-experience/job-openings/",
+   "students": null,
+   "jobs": 59,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Waltham": 12,
+    "Remote": 2
+   },
+   "checked": "2026-12-30"
+  },
+  "zentiva": {
+   "careers": "https://www.zentiva.com/careers",
+   "students": null,
+   "jobs": 100,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Praha": 24,
+    "Bucharest": 24,
+    "Ankleshwar": 22,
+    "Warsaw": 16,
+    "Berlin": 5,
+    "Sofia": 4,
+    "Guildford": 4,
+    "Paris": 4
+   },
+   "checked": "2026-12-29"
+  },
+  "zoetis": {
+   "careers": "https://www.zoetis.com/join-us/careers-at-zoetis",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "zydus-lifesciences": {
+   "careers": "https://www.zyduslife.com/career.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  },
+  "zymeworks": {
+   "careers": "https://www.zymeworks.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-29"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+name	reason
+IQVIA: Ahmedabad, Noida, Aarhus, Kuopio, Turku, Netanya, Halifax, Kanata, Charleroi	listed on iqvia.com country location pages; left out to stay within the 50-office cap (93,000 staff)
+IQVIA: Eysins, Mölndal	listed on iqvia.com; no known_pins row, and the cap was already reached
+IQVIA: Auckland	address is B:HIVE, Smales Farm (a shared-office building); not used
+Eurofins Scientific: directory entries tagged BioPharma Services or Agroscience Services (Planegg, Lentilly, Niefern-Öschelbronn, Girraween, Kewdale, Celle-Lévescault and others)	left out to keep clear of preclinical, toxicology and animal-study sites
+Eurofins Scientific: Galten (NSC Denmark), Algés (GSC IT Portugal)	English Wikipedia page gave no coordinates in this run; not added
+Eurofins Scientific: Jyväskylä (NSC Finland)	address 'Kauppakatu 18 C 24' may be an apartment-style unit; not added
+Eurofins Scientific: ANECO 'Lyon'	postcode 69740 is Genas, not Lyon; not added
+Eurofins Scientific: Nantes second site	IGN Géoplateforme matched Rue Pierre Adolphe Bobierre only at street level, so no street pin; one Nantes office kept
+AbbVie: Durham, North Carolina	abbvie.com says the campus 'will support' production (still being built); not open yet
+AbbVie: Horsh Tabet (Lebanon)	no matching city pin; not added
+AbbVie: North Chicago second site (1401 Sheridan Road)	the HQ address 1 N. Waukegan Road got no Census match on any benchmark, so the existing office could not get a street pin; no second site
+Novo Nordisk: Måløv	Novo's research centres page says it includes 'preclinical testing of medicine candidates'; not pinned
+Novo Nordisk: production sites in Belgium, Algeria, Russia, Iran, Japan	careers page names countries only, no cities
+Takeda: Singen	press release says Singen makes the drug substance for Takeda's dengue vaccine; vaccine production sites are not pinned
+Takeda: Fukuchiyama farm, Kyoto medicinal plant garden	a farm and a botanical garden, not offices
+Sanofi: Anagni, Scoppito	jobs.sanofi.com Italy page says one of the two Italian plants makes vaccines without saying which; neither added
+Sanofi: Goa manufacturing site	page names the state only (no town); not added
+Sanofi: Brussels	named with Diegem, Geel and Ghent but no address to tell it from Diegem; not added
+Sanofi: Błonie	a distribution centre; warehouses are excluded
+GSK: Lima (Peru), Guatemala City	directory addresses are a WeWork and a Regus office; not used
+GSK: Auckland	directory gives a private bag only
+GSK: Algeria (Boudouaou), Egypt, Israel, Morocco, Costa Rica, Philippines and other smaller markets	left out to stay within the 50-office cap (66,800 staff); larger markets chosen first
+Fosun Pharma	fosunpharma.com/en member-company page names subsidiaries (Henlius, Kairos, Wanbang, Guilin, Erye, Avanc, Gland) without cities; the company list itself loads by script; nothing added
+Boehringer Ingelheim	boehringer-ingelheim.com is barred, and this task allows no Wikipedia-only offices for a firm whose site bars us; not researched
+Bayer, Novartis, AstraZeneca	skipped as the task says (their sites bar us)

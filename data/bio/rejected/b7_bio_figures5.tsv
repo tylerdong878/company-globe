@@ -1,0 +1,24 @@
+name	reason
+Menarini	employees: company-profile PDF chart "Number of employees 17,800 16,750 188 3,600 8,000 12,900" over years "2020 2025 1964 1990 2000 2010" (source: internal data); labels and values jumbled in extraction and figures rounded, so 2025 = 17,800 is likely but not certain; not written (menarini.com ENG_Company_Profile.pdf, read 2026-12-31)
+Quest Diagnostics	employees: 2025 Corporate Responsibility Report says "nearly 57,000 employees" (approximate); not used
+Genentech	employees: April 2026 fact sheet gives "EMPLOYEES: ~12,100 (U.S.)" (approximate, US only); not used
+ICON plc	employees: "almost 40,000 employees" on iconplc.com company-history page (approximate); not used
+Ceva Santé Animale	employees: 2024 extra-financial statement says "More than 6,896 employees" (floor wording); the 2025 report PDF returned no text (likely over the size cap); not used
+CordenPharma	employees: "~ 3500 Employees" / "more than 3500 employees" (cordenpharma.com about-us); approximate/floor
+Synlab	employees: ESG Report 2025 gives "Total employees (FTE) 20804" for 2025 (FTE, not headcount) and ">23,000 Employees" (floor); not written, a human may accept the FTE figure
+Almac Group	employees: "employing over 7,900 highly skilled employees" (almacgroup.com/about, floor); 2025 sustainability report and Dec 2025 brochure gave no exact total
+Cadila Pharmaceuticals	employees: "over 8,000 people" (cadilapharma.com heritage page, floor)
+Apotex	employees: "more than 6,000 team members" (apotex.com, floor); Q2 FY27 MD&A PDF returned no text
+Labcorp	employees: "more than 71,000 employees" (labcorp.com/about, floor)
+Oxford Nanopore Technologies	employees: "more than 1000 employees" (nanoporetech.com/about, floor); investors.nanoporetech.com is robots-denied for us
+Eppendorf	employees: "around 4,100 employees in 30 countries" (careers page, approximate, undated)
+Hypera Pharma	employees: "more than 10 thousand employees" (ri.hypera.com.br corporate profile, floor)
+MSN Laboratories	employees: 2025 Sustainability Report table "Number of employees ... FY 22-23 FY 23-24 FY 24-25 ... 8160 11015 1535 9482 1596" is jumbled in extraction; year/total unclear; not used
+Insud Pharma	employees: homepage JSON-LD numberOfEmployees 10000 is undated and round; the dated 2024 report figure (8,833) was written instead
+AGC Biologics	founded: agcbio.com says it "was founded in January 2018 ... as a convergence of" AGC Bioscience, Biomeva and CMC Biologics (a merger date, not a founding); not written
+Square Pharmaceuticals	employees: Annual Report 2025-26 PDF on squarepharma.com.bd returned no text (likely over the 40 MB cap); the 2024-25 figure was written instead
+Cohance Lifesciences	employees: ESG Report 2024-25 PDF (cohance.com) returned no text (likely over the size cap or not a plain PDF)
+Supernus	employees: supernus.com about page had no headcount; ir.supernus.com answered 403 (t.py marked supernus.com refused)
+SK bioscience	employees: skbioscience.com answered 403 (refused); not contacted again
+Sichuan Biokin Pharmaceutical	employees: baili-pharm.com pages had no headcount; HKEXnews search (stock 02615) listed no annual or interim report in 2025-2026
+Snibe	employees: ESG report PDFs sit on snibe-gw.oss-cn-hongkong.aliyuncs.com, which answered 403 (aliyuncs.com marked refused); the ESG web page figure was used instead

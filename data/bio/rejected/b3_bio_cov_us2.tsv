@@ -1,0 +1,70 @@
+name	reason
+CVS Health	pharmacy chain and health insurer: excluded by SCHEMA (companiesmarketcap pharma ranking, read 2026-12-29)
+Glaukos	medical-device maker (glaucoma surgical devices): medtech, excluded
+Baxter	medtech by largest segment per SCHEMA: excluded
+DexCom	medical-device maker (glucose monitors): medtech, excluded
+SI-BONE	medical-device maker (orthopaedic implants): medtech, excluded
+Integra LifeSciences	medical-device and regenerative tissue maker: medtech by largest segment, excluded
+Artivion	medical-device maker (cardiac and vascular surgery devices): medtech, excluded
+HeartFlow	AI cardiac imaging analysis (medical software/device): medtech/digital health, excluded
+West Pharmaceutical Services	scope: makes containment and delivery-system components for injectable drugs (packaging and devices), not a drug maker, CDMO or lab-tools firm; USD 26.5bn; a human may decide
+Axogen	scope: nerve-repair products for surgeons (grafts and conduits), medtech-like; USD 4.05bn; a human may decide
+Tempus AI	tempus.com is on the never-contact list (refused us in wave 39): no data written
+Xeris Pharmaceuticals	xerispharma.com refused us in wave 53 (never-contact list): no data written
+Liquidia Corporation	liquidia.com refused us in wave 53 (never-contact list): no data written
+Certara	scope: biosimulation software and regulatory-science consulting for drug developers (passes bar: weekly market cap USD 2.29bn on 2025-02-01, companiesmarketcap.com/certara/marketcap/); software-led, a human may decide bio (cdmo_cro) or tech
+Maze Therapeutics	own site refused us (mazetx.com HTTP 403, 2026-12-29); passes bar (weekly USD 2.42bn on 2026-03-14, companiesmarketcap.com/maze-therapeutics/marketcap/); no data written
+Immunome	own site refused us (immunome.com HTTP 202, 2026-12-29); passes bar (weekly USD 3.24bn on 2026-08-22, companiesmarketcap.com/immunome/marketcap/); not written
+Alamar Biosciences	own site refused us (alamarbio.com HTTP 202, 2026-12-29); passes bar (USD 2.43bn on 2026-12-29, companiesmarketcap.com/alamar-biosciences/marketcap/); not written
+Nurix Therapeutics	own site refused us (nurixtx.com HTTP 403 on its second page, 2026-12-29); passes bar (weekly USD 2.93bn on 2026-10-31, companiesmarketcap.com/nurix-therapeutics/marketcap/); not written
+Avalyn Pharma	below bar on chart data: highest weekly market cap 2025-2026 USD 1.74bn (2026-08-15, companiesmarketcap.com/avalyn-pharma/marketcap/)
+Alto Neuroscience	below bar on chart data: highest weekly USD 1.40bn (2026-09-05, companiesmarketcap.com/alto-neuroscience/marketcap/)
+Taysha Gene Therapies	below bar on chart data: highest weekly USD 1.98bn (2026-08-22, companiesmarketcap.com/taysha-gene-therapies/marketcap/), just under
+MannKind	below bar on chart data: highest weekly USD 1.82bn (2025-12-13, companiesmarketcap.com/mannkind-corp/marketcap/)
+Innoviva	below bar on chart data: highest weekly USD 1.81bn (2026-04-18, companiesmarketcap.com/innoviva/marketcap/)
+Amphastar Pharmaceuticals	below bar on chart data: highest weekly USD 1.76bn (2025-01-25, companiesmarketcap.com/amphastar-pharmaceuticals/marketcap/)
+City Therapeutics	below bar on chart data: highest weekly USD 1.60bn (2026-12-05, companiesmarketcap.com/city-therapeutics/marketcap/)
+Vor Biopharma	below bar on chart data: highest weekly USD 1.48bn (2026-09-05, companiesmarketcap.com/vor-biopharma/marketcap/)
+Omeros	below bar on chart data: highest weekly USD 1.45bn (2026-09-26, companiesmarketcap.com/omeros-corp/marketcap/)
+Crescent Biopharma	below bar on chart data: highest weekly USD 1.25bn (2026-12-19, companiesmarketcap.com/crescent-biopharma/marketcap/)
+Jade Biosciences	below bar on chart data: highest weekly USD 1.36bn (2026-08-31, companiesmarketcap.com/jade-biosciences/marketcap/)
+Inhibrx Biosciences	below bar on chart data: highest weekly USD 1.96bn (2026-05-09, companiesmarketcap.com/inhibrx/marketcap/), just under
+Personalis	below bar on chart data: highest weekly USD 1.96bn (2026-08-22, companiesmarketcap.com/personalis/marketcap/), just under
+Castle Biosciences	below bar on chart data: highest weekly USD 1.17bn (2026-01-31, companiesmarketcap.com/castle-biosciences/marketcap/)
+Ironwood Pharmaceuticals	below bar on chart data: highest weekly USD 1.05bn (2026-12-26, companiesmarketcap.com/ironwood-pharma/marketcap/)
+Verastem Oncology	below bar on chart data: highest weekly USD 1.19bn (2026-10-31, companiesmarketcap.com/verastem-oncology/marketcap/)
+Structure Therapeutics	passes bar (weekly market cap USD 6.38bn on 2026-01-24, companiesmarketcap.com/structure-therapeutics/marketcap/) but its own site (structuretx.com: home, publications, legal pages only) states no HQ or address and it has no English Wikipedia page; not written
+AnaptysBio	passes bar narrowly (weekly USD 2.018bn on 2026-05-09, companiesmarketcap.com/anaptysbio/marketcap/) but anaptysbio.com now presents "Anaptys Royalty Co" (10770 Wateridge Circle, Suite 210, San Diego); restructuring not understood, not written: a human should check
+Nektar Therapeutics	passes bar (weekly market cap USD 3.05bn on 2026-04-25, companiesmarketcap.com/nektar-therapeutics/marketcap/) but its own site refused us (nektar.com HTTP 403, 2026-12-29); not written
+Olema Oncology	passes bar (weekly USD 2.65bn on 2025-12-13, companiesmarketcap.com/olema-pharmaceuticals/marketcap/) but its own site refused us (olema.com HTTP 403 after the home page, 2026-12-29); not written
+Geron	passes bar (weekly USD 2.16bn on 2025-01-04, companiesmarketcap.com/geron/marketcap/) but its own site refused us (geron.com, 2026-12-29); not written
+Syndax Pharmaceuticals	passes bar (weekly USD 2.22bn on 2026-04-04, companiesmarketcap.com/syndax-pharmaceuticals/marketcap/) but its home and contact pages (syndax.com) gave no address or HQ in their HTML; not written
+Savara	below bar on chart data: highest weekly market cap 2025-2026 USD 1.41bn (2025-12-13), companiesmarketcap.com/savara-pharma/marketcap/
+Obsidian Therapeutics	below bar on chart data: highest weekly market cap 2025-2026 USD 1.10bn (2026-09-12), companiesmarketcap.com/obsidian-therapeutics/marketcap/
+SpyGlass Pharma	below bar on chart data: highest weekly market cap 2025-2026 USD 1.24bn (2026-11-07), companiesmarketcap.com/spyglass-pharma/marketcap/
+Prime Medicine	below bar on chart data: highest weekly market cap 2025-2026 USD 1.13bn (2025-10-04), companiesmarketcap.com/prime-medicine/marketcap/
+Corvus Pharmaceuticals	below bar on chart data: highest weekly market cap 2025-2026 USD 1.88bn (2026-01-24), companiesmarketcap.com/corvus-pharmaceuticals/marketcap/
+Attovia Therapeutics	below bar on chart data: highest weekly market cap 2025-2026 USD 1.17bn (2026-09-05), companiesmarketcap.com/attovia-therapeutics/marketcap/
+Collegium Pharmaceutical	below bar on chart data: highest weekly market cap 2025-2026 USD 1.58bn (2025-12-27), companiesmarketcap.com/collegium-pharma/marketcap/
+Ardelyx	below bar on chart data: highest weekly market cap 2025-2026 USD 1.89bn (2026-01-24), companiesmarketcap.com/ardelyx/marketcap/
+Lexicon Pharmaceuticals	below bar on chart data: highest weekly market cap 2025-2026 USD 1.13bn (2026-06-27), companiesmarketcap.com/lexicon-pharmaceuticals/marketcap/
+Helus Pharma	below bar on chart data: highest weekly market cap 2025-2026 USD 0.95bn (2026-09-12), companiesmarketcap.com/helus-pharma/marketcap/
+Sana Biotechnology	below bar on chart data: highest weekly market cap 2025-2026 USD 1.44bn (2025-10-25), companiesmarketcap.com/sana-biotechnology/marketcap/
+MeiraGTx	below bar on chart data: highest weekly market cap 2025-2026 USD 1.38bn (2026-08-22), companiesmarketcap.com/meiragtx/marketcap/
+Solid Biosciences	below bar on chart data: highest weekly market cap 2025-2026 USD 1.10bn (2026-09-05), companiesmarketcap.com/solid-biosciences/marketcap/
+Rigel Pharmaceuticals	below bar on chart data: highest weekly market cap 2025-2026 USD 0.95bn (2026-10-31), companiesmarketcap.com/rigel-pharma/marketcap/
+Sagimet Biosciences	below bar on chart data: highest weekly market cap 2025-2026 USD 0.75bn (2026-12-05), companiesmarketcap.com/sagimet-biosciences/marketcap/
+Fulgent Genetics	below bar on chart data: highest weekly market cap 2025-2026 USD 0.93bn (2025-11-22), companiesmarketcap.com/fulgent-genetics/marketcap/
+Aura Biosciences	below bar on chart data: highest weekly market cap 2025-2026 USD 0.93bn (2026-05-09), companiesmarketcap.com/aura-biosciences/marketcap/
+OmniAb	below bar on chart data: highest weekly market cap 2025-2026 USD 0.76bn (2026-11-28), companiesmarketcap.com/omniab/marketcap/
+TRex Bio	below bar on chart data: highest weekly market cap 2025-2026 USD 0.68bn (2026-12-19), companiesmarketcap.com/trex-bio/marketcap/
+Fennec Pharmaceuticals	below bar on chart data: highest weekly market cap 2025-2026 USD 0.64bn (2026-12-26), companiesmarketcap.com/fennec-pharmaceuticals/marketcap/
+Climb Bio	below bar on chart data: highest weekly market cap 2025-2026 USD 0.82bn (2026-09-12), companiesmarketcap.com/climb-bio/marketcap/
+Kura Oncology	below bar on chart data: highest weekly market cap 2025-2026 USD 1.18bn (2026-09-05), companiesmarketcap.com/kura-oncology/marketcap/
+Nuvectis Pharma	below bar on chart data: highest weekly market cap 2025-2026 USD 0.82bn (2026-12-05), companiesmarketcap.com/nuvectis-pharma/marketcap/
+Bicara Therapeutics	below bar on chart data: highest weekly market cap 2025-2026 USD 1.91bn (2026-07-04), companiesmarketcap.com/bicara-therapeutics/marketcap/
+Sight Sciences	medical-device maker (ophthalmic surgical devices): medtech, excluded
+Delcath Systems	scope: drug/device combination for liver-directed chemotherapy, medtech-like; chart not checked
+Orchestra BioMed	medical-device developer: medtech, excluded
+AVITA Medical	medical-device maker (skin regeneration devices): medtech, excluded
+DRI Healthcare Trust	royalty trust that buys pharmaceutical royalties, not a drug maker: out of scope

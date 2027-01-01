@@ -1,0 +1,36 @@
+name	reason
+Sopharma	below bar: companiesmarketcap.com/sopharma/marketcap/ weekly chart peaks at USD 1.97bn (2026-11-07) in 2025-2026
+Faes Farma	below bar: companiesmarketcap.com/faes-farma/marketcap/ chart peaks at USD 1.97bn (2026-02-14) in 2025-2026
+H.U. Group Holdings	below bar: companiesmarketcap.com/hu-group-holdings/marketcap/ chart peaks at USD 1.42bn (2026-12-26) in 2025-2026
+Marksans Pharma	below bar: companiesmarketcap.com/marksans-pharma/marketcap/ chart peaks at USD 1.59bn (2026-09-26) in 2025-2026
+Oxford Biomedica	below bar: companiesmarketcap.com/oxford-biomedica/marketcap/ chart peaks at USD 1.45bn (2026-01-17) in 2025-2026
+Strides Pharma	below bar: companiesmarketcap.com/strides-pharma/marketcap/ chart peaks at USD 1.17bn (2026-09-19) in 2025-2026
+ChemoMetec	chart passes (companiesmarketcap.com USD 2.13bn, 2025-11-15) but chemometec.com answered HTTP 202 (refusal); not contacted again, no Wikipedia page used
+NewAmsterdam Pharma	chart passes (companiesmarketcap.com USD 4.68bn, 2025-11-29) but its own contact and about pages list Weston FL, Naarden and Lower Gwynedd PA without naming a headquarters; no English Wikipedia page; not written
+Beijing Wantai Biological Pharmacy Enterprise	chart passes (companiesmarketcap.com USD 12.17bn, 2025-05-31) but no page read states its headquarters (ystwt.cn English pages give founding 1991 and parent Yangshengtang Group, no address); GLEIF gave no answer; not written
+Vimian Group	chart passes (companiesmarketcap.com USD 2.52bn, 2025-05-31; 1,300 employees per vimian.com) but its own pages state neither HQ nor a revenue split between Specialty Pharma and MedTech (largest-segment rule); not written
+Kiniksa Pharmaceuticals	companiesmarketcap lists it as Bermuda (USD 8.56bn, 2026-12-05) but it is Nasdaq-listed and US-operated (Lexington, MA); left to the US slice, not checked further
+Samsung Epis Holdings	holding company of Samsung Bioepis, which we hold (parent field already names it); not a separate recruiting brand
+BB Biotech	out of scope: listed investment company holding biotech shares, not a drug developer
+HBM Healthcare Investments	out of scope: listed investment company, not a drug developer
+Clicks Group	out of scope: pharmacy retail chain
+Bonesupport Holding AB	out of scope: bone-graft substitute medical devices (medtech)
+Nipro Corporation	out of scope: medical devices are its largest line (medtech)
+Novocure	out of scope: Tumor Treating Fields device maker (medtech)
+Vitrolife AB	out of scope: IVF devices and genetic testing (medtech largest)
+Genus	out of scope: animal genetics and breeding (pig and cattle genetics), not medicines
+Rohto Pharmaceutical	out of scope per wave 53 decision (mostly skin care)
+Stevanato Group	out of scope: drug containment and delivery packaging maker, like SCHOTT Pharma
+Siemens Healthineers	out of scope: imaging medtech is its largest segment
+Zydus Wellness	out of scope: consumer food and nutrition brands, not medicines
+Medicover AB	out of scope: healthcare provider (clinics and hospitals) plus lab services
+Sonic Healthcare	held for a human: pathology and radiology service provider (USD 7.53bn, companiesmarketcap country list); Labcorp is held as tools_dx, but care-provider exclusion may apply; not written
+Dr Lal PathLabs	held for a human: Indian diagnostic laboratory chain (USD 3.47bn, companiesmarketcap country list); same scope question as Sonic Healthcare; not written
+AddLife AB	out of scope: distributor of lab and medtech products
+Asker Healthcare Group AB	out of scope: medical supplies distributor
+Huadong Medicine	skipped: rejected_before row (other slice), not a market-cap rejection; still not in known_bio.tsv (USD 6.29bn on companiesmarketcap)
+China Resources Sanjiu Medical & Pharmaceutical	skipped: rejected_before row (other slice), not a market-cap rejection; still not in known_bio.tsv (USD 6.80bn on companiesmarketcap)
+Shenzhen New Industries Biomedical Engineering (Snibe)	skipped: rejected_before row (no market-cap page then); companiesmarketcap.com/snibe-diagnostic now lists USD 7.22bn; a human may lift the skip
+COSMOS Pharmaceutical	out of scope: Japanese drugstore chain (pharmacy retail)
+Sundrug	out of scope: Japanese drugstore chain (pharmacy retail)
+APT Medical	out of scope: interventional medical devices (medtech)

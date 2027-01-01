@@ -1,0 +1,10 @@
+name	reason
+WuXi Biologics	robots.txt on wuxibiologics.com bars our agents (ROBOTS_DENY): left out per TASK
+Catalent	robots.txt on catalent.com bars our agents (ROBOTS_DENY): left out per TASK
+Hangzhou Tigermed Consulting	tigermedgrp.com gave no robots.txt answer (stay away per BRIEF); no data written
+WuXi XDC	wuxixdc.com gave no answer (curl status 0); not reached
+Labcorp	largest segment is diagnostics laboratory testing, so not cdmo_cro (TASK: largest segment decides); other slice: bio_tools_dx, or excluded as a care/lab-services provider - human call
+Fujifilm Diosynth Biotechnologies	unit of Fujifilm (Wikipedia: parent Fujifilm); TASK says skip unless it recruits under its own brand; not checked this round
+Asymchem	asymchem.com pages fetched (home, /about) carry no facts in their HTML (JavaScript-rendered); no HQ or headcount source reached
+PSI CRO	psi-cro.com answered HTTP 202 (refusal); domain marked refused, no data written
+Aenova	aenova-group.com robots.txt answered 503 (stay away per BRIEF); no data written

@@ -1,0 +1,76 @@
+name	reason
+Novartis	site novartis.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Boehringer Ingelheim	site boehringer-ingelheim.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Allist Pharmaceuticals	site allist.com.cn is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+10x Genomics	site 10xgenomics.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Agilent Technologies	site agilent.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Arrowhead Pharmaceuticals	site arrowheadpharma.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Azenta	site azenta.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Bio-Rad Laboratories	site bio-rad.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+bioMérieux	site biomerieux.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Bruker	site bruker.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Celcuity	site celcuity.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Enliven Therapeutics	site enliventherapeutics.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Exelixis	site exelixis.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Harrow	site harrow.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Kodiak Sciences	site kodiak.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Lycia Therapeutics	site lyciatx.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Mettler Toledo	site mt.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Ocular Therapeutix	site ocutx.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Relay Therapeutics	site relaytx.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Revvity	site revvity.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Spyre Therapeutics	site spyre.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Tango Therapeutics	site tangotx.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+TG Therapeutics	site tgtherapeutics.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Vaxcyte	site vaxcyte.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Zealand Pharma	site zealandpharma.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+ADMA Biologics	site admabiologics.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+CG Oncology	site cgoncology.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Kardigan	site kardigan.bio is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+MBX Biosciences	site mbxbio.com is on the never-contact list (barred_hosts.txt); not contacted, no offices added
+Genmab	own site is script-rendered (Salesforce) with no office list in the HTML; genmab.com then answered 403 (ir.genmab.com), so the domain is refused; no offices added
+PeptiDream	own profile page names group companies without addresses; peptidream.com then answered 403 (company/group page), domain refused; no offices added
+Granules India	own site is a script-rendered app (no text, empty sitemap); no annual report link reached; no offices added
+Eris Lifesciences	own manufacturing and annual-report pages are script-rendered (no text); no offices added
+Avantor	avantorsciences.com redirects to vwr.com (script-rendered); a Workday board was not found; no offices added
+Menarini	main-locations, manufacturing-sites and country pages show only the Florence HQ in their HTML (site list loads by script); no offices added
+Intas Pharmaceuticals	own manufacturing pages name Ahmedabad (held) and say other plants are in India, the UK and Mexico without towns; no offices added
+Vimian Group	contact page has no addresses; Annual Report 2025 names a production facility only as 'in Italy' and lists subsidiaries without towns (animal-health sites need their type checked); no offices added
+Snibe	own about page gives only the Shenzhen (Pingshan) headquarters; no offices added
+Dr Lal PathLabs	own pages name the Delhi National Reference Lab and the Kolkata Regional Reference Lab (both held); annual report page has no PDF links in its HTML; no offices added
+Henlius	own manufacturing page: three plants in Xuhui and Songjiang, Shanghai (held); contact page gives the Shanghai address only; no offices added
+Zhifei Biological Products	www.zhifeishengwu.com gave no answer (wave 56: robots-denied); not retried; no offices added
+Phibro Animal Health	www.pahc.com robots.txt denies us; not contacted further; no offices added
+Xenon Pharmaceuticals	contact page lists Burnaby and Needham (held); its Ashby board (slug xenon, 47 postings) shows Boston 27 and Vancouver 4, read as the held Needham and Burnaby offices; no offices added
+Compass Pathways	Greenhouse board (compasspathways): US postings name no city except 2 multi-location ones listing Jersey City; no offices added
+ReCode Therapeutics	Greenhouse board: one Menlo Park posting (needs 2); contact page gives Mountain View (held); no offices added
+Beeline Medicines	Greenhouse board: Cambridge and Stamford (held); India, Japan and Brazil postings name no city; no offices added
+Amylyx Pharmaceuticals	Greenhouse board: Cambridge, MA (held); other postings are field roles; no offices added
+Kymera Therapeutics	Greenhouse board: all 36 postings in Watertown (held); no offices added
+Septerna	Greenhouse board: all postings in South San Francisco (held); no offices added
+Janux Therapeutics	Lever board: San Diego only (held); no offices added
+Beam Therapeutics	Greenhouse board and site: Cambridge and Durham (both held); no offices added
+Rapport Therapeutics	Greenhouse board and contact page: Boston and San Diego (both held); no offices added
+Scholar Rock	Lever board: Cambridge and Zug (held); one posting each in Dublin and Munich (needs 2); no offices added
+NewLimit	Greenhouse board: South San Francisco (held); no offices added
+Tyra Biosciences	Ashby board: remote US roles and one Carlsbad posting; Carlsbad held; no offices added
+IDEAYA Biosciences	contact page: South San Francisco and San Diego (held); Workday board (ideayabio, 13 postings) gave no location facet values; no offices added
+Denali Therapeutics	contact and about pages give South San Francisco only (held); no Greenhouse/Lever/Ashby board found; no offices added
+Viking Therapeutics	contact page: San Diego (held); no board found; no offices added
+Vir Biotechnology	contact page: San Francisco (held); no board found; no offices added
+Monte Rosa Therapeutics	contact page: Boston (held); no board found; no offices added
+Encoded Therapeutics	contact page: South San Francisco and Morrisville (held); no offices added
+Precigen	contact page: Germantown (held); no board found; no offices added
+Voronoi	own pages: Songdo (Incheon) research centres and Waltham office (both held); no offices added
+LigaChem Biosciences	own location page: Daejeon HQ and Seoul pharma division (both held); no offices added
+OliX Pharmaceuticals	own location page gave no new site in its text; no offices added
+Peptron	own pages give the Daejeon address only (held); no offices added
+D&D Pharmatech	own page gives the Seongnam address only (held); no offices added
+Abcuro	contact page: Newton (held); no board found; no offices added
+Veradermics	contact page: New Haven (held); no board found; no offices added
+Solstice Oncology	contact page: Boston (held); no board found; no offices added
+Crystalys Therapeutics	site gives San Diego only (held); no board found; no offices added
+Tenvie Therapeutics	no address or board found on its pages; no offices added
+Ollin Biosciences	homepage only, no address or board found; no offices added
+AirNexis Therapeutics	no address or board found on its pages; no offices added
+Aviceda Therapeutics	homepage only, no address or board found; no offices added

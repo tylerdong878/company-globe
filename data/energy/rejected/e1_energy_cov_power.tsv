@@ -1,0 +1,45 @@
+name	reason
+Iberdrola	own site www.iberdrola.com answered HTTP 403 (refusal); stays out
+National Grid	own site www.nationalgrid.com answered HTTP 403 (refusal); stays out
+E.ON	own site www.eon.com answered HTTP 403 (refusal); stays out
+Tokyo Electric Power (TEPCO)	own site www.tepco.co.jp answered HTTP 403 (refusal); stays out
+CLP Holdings	own site www.clpgroup.com answered HTTP 403 (refusal); stays out
+AGL Energy	own site www.agl.com.au answered HTTP 403 (refusal); stays out
+Kansai Electric Power	own site www.kepco.co.jp answered HTTP 403 (refusal); stays out
+Power Grid Corporation of India	own site www.powergrid.in answered HTTP 403 (refusal); stays out
+Sempra	robots.txt of www.sempra.com disallows our agents for /about-sempra and /contact-us; stays out
+Korea Electric Power (KEPCO)	home.kepco.co.kr gave no robots.txt answer (stay away); stays out
+Fortum	www.fortum.com gave no robots.txt answer (stay away); stays out
+China Yangtze Power	www.cypc.com.cn gave no robots.txt answer (stay away); stays out
+NRG Energy	own site www.nrg.com answered a bot-check/block page (refusal); stays out
+Alliant Energy	own site www.alliantenergy.com answered HTTP 403 (refusal); stays out
+PPL	robots.txt of www.pplweb.com disallows our agents for /who-we-are/; stays out
+Eversource Energy	held: GLEIF HQ is Springfield MA while the firm is known as Boston/Hartford-based; no own page naming the HQ read
+DTE Energy	held: GLEIF HQ is a Lansing suite, not the Detroit head office; no own page naming the HQ read
+WEC Energy Group	held: the ISSUED GLEIF record gives Madison WI, the other is a DUPLICATE (Milwaukee); HQ unclear
+FirstEnergy	held: GLEIF HQ is a Columbus suite while other records name Akron; no own page naming the HQ read
+Elia Group	own site www.eliagroup.eu answered HTTP 403 (refusal); stays out
+Uniper	own site www.uniper.energy answered HTTP 403 (refusal); stays out
+Adani Power	own site www.adanipower.com answered HTTP 403 (refusal); stays out
+Osaka Gas	own site www.osakagas.co.jp answered HTTP 403 (refusal); stays out
+AES Corporation	held: its own site carries an "AES Take Private" transaction section, so current listing status is unclear (HQ Arlington VA per GLEIF 2NUNNB7D43COUIRE5295; cap 10.01B end-2025)
+OGE Energy	robots.txt of www.oge.com denies our agents; stays out
+Hera	robots.txt of www.gruppohera.it denies our agents; stays out
+Tohoku Electric Power	no bar shown: market cap USD 3.67bn (end-2025) / 4.01bn (2026) on companiesmarketcap, no dated staff figure read
+J-Power (Electric Power Development)	no bar shown: market cap USD 3.57bn (end-2025) / 4.75bn (2026), no dated staff figure read
+Enagás	no bar shown: market cap USD 4.02bn (end-2025) / 4.96bn (2026), no dated staff figure read
+Iren	no bar shown: market cap USD 3.83bn (end-2025) / 3.20bn (2026), no dated staff figure read
+Public Power Corporation (PPC)	own site www.ppcgroup.com answered a bot-check/block page (refusal); stays out
+China Resources Power	robots.txt of www.cr-power.com denies our agents; stays out
+Vattenfall	state-owned, not listed: needs a dated exact staff figure (bar 2); its own page gives "approximately 21,000"; held
+Statkraft	state-owned, not listed: needs a dated exact staff figure (bar 2); its own page gives "around 6000"; held
+EDF	state-owned (delisted): its page gives 197,363 employees but the footnote date was not read; held for a dated source
+Huaneng Power International	held: market cap USD 18.12bn (end-2025) but its GLEIF record is LAPSED and no own page naming the HQ was read
+CGN Power	held: GLEIF record LAPSED; no own page naming the HQ read; no market cap page found
+Torrent Power	own site www.torrentpower.com answered HTTP 403 (refusal); stays out
+Sembcorp Industries	own site www.sembcorp.com answered HTTP 403 (refusal); stays out
+Equatorial Energia	own site www.equatorialenergia.com.br answered HTTP 403 (refusal); stays out
+Southwest Gas Holdings	own site www.swgasholdings.com answered HTTP 403 (refusal); stays out
+Canadian Utilities	merged into the ATCO record as an alias: an ATCO company that recruits under the ATCO brand (Canadian Utilities is ATCO's largest business)
+Mercury NZ	held: market cap USD 5.35bn (end-2025) but its GLEIF record is LAPSED and no own page naming the HQ was read
+CPFL Energia	held: market cap USD 11.06bn (end-2025) but its GLEIF record is LAPSED and no own page naming the HQ was read

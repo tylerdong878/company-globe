@@ -1,0 +1,21 @@
+name	reason
+ExxonMobil	own site corporate.exxonmobil.com answered HTTP 403 (domain refused): stays out
+Chevron	own site chevron.com answered HTTP 403 (domain refused): stays out
+BP	own site bp.com answered HTTP 403 (domain refused): stays out
+TotalEnergies	own site totalenergies.com answered HTTP 403 (domain refused): stays out
+Suncor Energy	own site suncor.com answered HTTP 403 (domain refused): stays out
+Marathon Petroleum	own site marathonpetroleum.com answered HTTP 403 (domain refused): stays out
+Imperial Oil	own site imperialoil.ca answered HTTP 403 (domain refused): stays out
+Saudi Aramco	robots.txt on www.aramco.com denies us: stays out
+Sinopec	robots.txt on www.sinopec.com denies us: stays out
+CNOOC	held: only HQ source found is GLEIF's Hong Kong address (Bank of China Tower) for a mainland-run firm (wave 57 rule); no own-site head-office page read
+Indian Oil	own site iocl.com answered a bot-check/block page (domain refused): stays out
+Diamondback Energy	own site diamondbackenergy.com answered HTTP 403 (domain refused): stays out
+Targa Resources	own site targaresources.com answered HTTP 403 (domain refused): stays out
+Weatherford International	own site weatherford.com answered HTTP 403 (domain refused): stays out
+Coterra Energy	absorbed into Devon Energy (coterra.com redirects to devonenergy.com, whose homepage mentions "legacy Coterra"): out as a separate firm
+ORLEN	own site www.orlen.pl gave no answer (status 0): stayed away
+MPLX	own site mplx.com answered HTTP 403 (domain refused): stays out
+Subsea7	own site subsea7.com answered HTTP 403 (domain refused): stays out
+Hindustan Petroleum	robots.txt on www.hindustanpetroleum.com denies us: stays out
+Harbour Energy	notability: companiesmarketcap end-2025 $3.70B and end-2026 $4.85B (under USD 5bn); own "c.3,200 employees and direct contract staff (2025)" is approximate and includes contractors

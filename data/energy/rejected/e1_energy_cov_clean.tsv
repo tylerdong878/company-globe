@@ -1,0 +1,35 @@
+name	reason
+Westinghouse	own site westinghousenuclear.com: robots.txt bars us (wave 67); stays out
+Commonwealth Fusion Systems	own site cfs.energy: robots.txt bars us (wave 67); stays out
+Framatome	own site framatome.com answered HTTP 403 (wave 67); stays out
+Eaton	own site eaton.com answered HTTP 403 (wave 67); stays out
+JA Solar	own site jasolar.com answered HTTP 406 (wave 67); stays out
+Ørsted	own site orsted.com answered HTTP 403 (wave 67); stays out
+Form Energy	own site formenergy.com answered HTTP 202 (wave 67); stays out
+Goldwind	own site goldwind.com gave no answer (wave 67); stayed away
+Nextracker	own site nextracker.com answered HTTP 429 (wave 67); stays out (GLEIF now lists Nextpower LLC, Fremont)
+Rolls-Royce SMR	own site rolls-royce-smr.com answered HTTP 403 (wave 67); stays out
+Fervo Energy	own site fervoenergy.com: robots.txt denies /about/ to us (wave 67); stays out
+Enphase Energy	market cap below USD 5bn at both year-ends on companiesmarketcap (end-2025 4.31bn, end-2026 2.87bn); no other dated 2025-26 figure or dated headcount found
+Plug Power	market cap below bar (companiesmarketcap end-2025 2.88bn, end-2026 1.55bn)
+Nel	market cap below bar (companiesmarketcap end-2025 0.41bn); no dated headcount of 2,000+
+Fluence Energy	market cap below bar (companiesmarketcap end-2025 3.69bn, end-2026 1.25bn)
+NuScale Power	market cap below bar at year-ends (companiesmarketcap end-2025 4.20bn); no dated intra-year figure found
+Centrus Energy	market cap below bar at year-ends (companiesmarketcap end-2025 4.63bn); GLEIF record LAPSED
+Jinko Solar	NYSE parent JinkoSolar Holding below bar (companiesmarketcap end-2025 1.41bn); its GLEIF record LAPSED (Cayman). The Shanghai-listed Jiangxi Jinko unit was not checked
+Urenco	held: not listed; own about page gives only a floor ("2,700+ employees"), so no dated staff figure for bar 2
+NexGen Energy	held for a human: listed with end-2025 cap 6.05bn (companiesmarketcap), but it is a pre-production uranium developer and the schema excludes firms with no product unless bar 3 (private)
+Doosan Enerbility	held: end-2025 cap 32.66bn and GLEIF HQ Changwon, but consolidated revenue may be led by Doosan Bobcat (construction machinery); needs a segment-table check before it counts as energy
+TAE Technologies	held: own site datelines a November 2026 release "HOUSTON and FOOTHILL RANCH"; after its announced merger its corporate status and HQ need checking; no funding total found
+Suzlon Energy	own site suzlon.com gave no answer (wave 67); stayed away although GLEIF (ISSUED, Pune) and companiesmarketcap (end-2025 8.12bn) answered
+China Three Gorges Renewables	own site ctgne.com gave no answer and its GLEIF record is LAPSED
+NARI Technology	naritech.cn gave no robots.txt answer; GLEIF LAPSED
+China XD Electric	xd.com.cn gave no robots.txt answer; GLEIF LAPSED
+China Longyuan Power	clypg.com.cn gave no robots.txt answer
+Chint Electric	chint.com answered HTTP 403 (wave 67); stays out
+WEG	weg.net answered HTTP 403 (wave 67); stays out
+LONGi	held: end-2025 cap 20.57bn (companiesmarketcap longi-green-energy-tech), but its GLEIF record is LAPSED and its own contact page gives an address (8369 Shangyuan Road, Xi'an) without calling it the headquarters; its about page gives founded 2000
+Oklo	not written: end-2025 cap 12.01bn (companiesmarketcap), but no own page calling an address its headquarters was found and it has no GLEIF record
+Hitachi Energy	not written: no own page stating its headquarters was found (about/company/contact pages) and GLEIF shows only subsidiaries c/o Hitachi Energy Ltd, Zurich
+TerraPower	not written: HQ stated (15800 Northup Way, Bellevue, own contact page) but no funding total or valuation found on its news page
+Premier Energies	not written: no market-cap source found; GLEIF HQ is at its E-City plant site

@@ -1,0 +1,19 @@
+name	reason
+Medtronic	its own site (www.medtronic.com) answered with a browser block page ("Incorrect Browser ... Reference ID"): refused, stays out
+BD	its own site (www.bd.com) answered HTTP 403: refused, stays out
+Intuitive Surgical	its own site (www.intuitive.com) answered with a bot-check page: refused, stays out
+Baxter	www.baxter.com robots.txt disallows us: stays out
+Dentsply Sirona	dentsplysirona.com answered HTTP 403 (investor site): refused, stays out; market cap also under USD 5bn at end-2025 ($2.28bn, companiesmarketcap)
+Terumo	terumo.com answered HTTP 403: refused, stays out
+Straumann	straumann.com answered HTTP 403: refused, stays out
+Integra LifeSciences	notability not shown: market cap about USD 1bn at end-2025 and end-2026 (companiesmarketcap); no dated exact headcount found on its own site
+Enovis	notability not shown: market cap USD 1.56bn (end-2025) and 1.67bn (end-2026) (companiesmarketcap); own site gives only a floor ("8,000+ team members")
+Envista	notability not shown: market cap USD 3.65bn (end-2025) and 3.77bn (end-2026) (companiesmarketcap); own site gives only a floor ("12,000+ employees")
+Alcon	held for a human: its own contact page gives only a "Corporate Address" (Alcon Management S.A., Vernier-Geneva), never "headquarters"; the GLEIF record for Alcon AG gives Fribourg (registered seat) and the Vernier record is a related entity
+Steris	held: its own site gives Mentor, Ohio in the footer and Dublin only as the "registered office"; no page calling an address the headquarters, and the only ISSUED GLEIF record found is a finance subsidiary
+Drägerwerk	draeger.com answered HTTP 403: refused, stays out
+B. Braun	held: robots.txt on www.bbraun.com disallows its about-us pages, so no headcount (private firm; the staff bar is its only route) could be read from its own site; GLEIF ISSUED HQ is Carl-Braun-Straße 1, Melsungen
+Ambu	notability not shown: market cap USD 3.68bn (end-2025) and 3.44bn (end-2026) (companiesmarketcap); no dated headcount read
+PROCEPT BioRobotics	notability not shown: market cap USD 1.81bn (end-2025) and 1.78bn (end-2026) (companiesmarketcap)
+Carl Zeiss Meditec	notability not shown: market cap USD 4.13bn (end-2025) and 3.09bn (end-2026) (companiesmarketcap); its about page gives no headcount (head office Jena stated there)
+Hologic	held: likely belongs in biotech (tools_dx) if Diagnostics is still its largest segment (not checked against its latest segment table); own page gives HQ 250 Campus Drive, Marlborough and "more than 7,000 employees" (floor)

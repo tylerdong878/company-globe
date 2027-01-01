@@ -1,0 +1,16 @@
+name	reason
+Fisher & Paykel Healthcare	www.fphcare.com robots.txt answered 503 (stay away); own site unreachable, left out
+Masimo	masimo.com answered HTTP 403 (refused): own site refused us, left out
+Paul Hartmann	hartmann.info answered HTTP 403 (refused): own site refused us, left out
+Teladoc Health	companiesmarketcap end-2025 $1.26B, end-2026 $1.55B (under USD 5bn); no dated exact headcount found on its own site (SEC filings not usable); HQ page found (155 East 44th Street, New York)
+Omada Health	listed (Nasdaq: OMDA), so the private-valuation bar does not apply; companiesmarketcap end-2025 $0.92B, end-2026 $0.69B; no dated headcount found
+Tandem Diabetes Care	companiesmarketcap end-2025 $1.51B, end-2026 $1.19B; GLEIF HQ is an agent address; no dated headcount from an allowed source
+Inspire Medical Systems	companiesmarketcap end-2025 $2.82B, end-2026 $1.57B; GLEIF record LAPSED; no dated headcount from an allowed source
+Sword Health	already in known_tech.tsv: stays there
+Hims & Hers Health	held: GLEIF ISSUED HQ is 2269 Chestnut Street #523, San Francisco (a mailbox-suite address, never an office); own HQ page not found (hims.com/about gave a near-empty reply); end-2025 cap $7.81B
+Mindray	held: own contact page gives "Office Address: Mindray Building, Keji 12th Road South, Nanshan, Shenzhen" but no page read calls it the headquarters; end-2025 cap $34.61B
+Siemens Healthineers	held: GLEIF ISSUED HQ is Siemensstr. 3, 91301 Forchheim, own pages read (home, about, IR contact, press contact, careers) gave no HQ address; end-2025 cap $58.76B
+Philips	held: GLEIF ISSUED HQ is High Tech Campus 34, Eindhoven; own company-contacts and about pages gave no HQ address; scope also needs its largest segment checked
+WS Audiology	held: own page names the global HQ in Lynge, Denmark, but no notability bar found (private; only floor headcounts such as "+1000" at Lynge)
+Hinge Health	held: end-2026 cap $10.66B qualifies, but its about page only says "offices in San Francisco, Montreal, and Bangalore", with no HQ statement; no GLEIF record for the US parent
+LivaNova	held: end-2026 cap $5.29B qualifies, but GLEIF record is LAPSED and its site shows only the registered office (Gloucester); no HQ page found

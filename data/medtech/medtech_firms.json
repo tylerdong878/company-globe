@@ -1,0 +1,3432 @@
+{
+ "firms": [
+  {
+   "name": "Abbott",
+   "aliases": [
+    "Abbott Laboratories"
+   ],
+   "native_name": null,
+   "website": "https://www.abbott.com",
+   "category": "device_major",
+   "tags": [
+    "cardiovascular",
+    "diabetes",
+    "cgm",
+    "electrophysiology",
+    "public"
+   ],
+   "founded": 1888,
+   "hq_city": "Abbott Park",
+   "hq_country": "United States",
+   "description": "Abbott makes medical devices, including FreeStyle Libre glucose monitors and heart devices, along with diagnostics, nutrition products and branded generic medicines.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (ABT)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "FreeStyle Libre"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Abbott Park",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "100 Abbott Park Road, Abbott Park, IL 60064",
+     "lat": 42.31111,
+     "lng": -87.87111,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Dublin",
+     "region": "Leinster",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "Block G, Cherrywood Business Park, Loughlinstown, Dublin 18, D18 T3Y1",
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Galway",
+     "region": "Connacht",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "Abbott Rapid Dx International Limited, Parkmore East Business Park, Ballybrit, Co. Galway, H91 VK7E",
+     "lat": 53.27194,
+     "lng": -9.04889,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Wiesbaden",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Abbott GmbH (Diagnostics), Max-Planck-Ring 2, 65205 Wiesbaden",
+     "lat": 50.0825,
+     "lng": 8.24,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Abbott Japan Co., Ltd., 3-5-27 Mita, Minato-ku, Tokyo 108-6303",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "3 Fraser Street #23-28, DUO Tower, Singapore 189352",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hoofddorp",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Abbott B.V., Wegalaan 9, 2132 JD Hoofddorp",
+     "lat": 52.3061,
+     "lng": 4.6907,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": "Mexico City",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Calzada de Tlalpan 3092, Colonia Ex Hacienda Coapa, 04980 Mexico City",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Baar",
+     "region": "Zug",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Abbott A.G., Neuhofstrasse 23, 6341 Baar",
+     "lat": 47.2,
+     "lng": 8.516667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "New South Wales",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "299 Lane Cove Rd, Macquarie Park, NSW 2113",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Maidenhead",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Abbott House, Vanwall Business Park, Vanwall Road, Maidenhead SL6 4XE",
+     "lat": 51.523,
+     "lng": -0.722,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Godrej BKC, Plot C 68, G Block, 16th Floor, Bandra Kurla Complex, Bandra (E), Mumbai 400051",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "São Paulo",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Abbott Laboratórios do Brasil Ltda., Rua Michigan 735, São Paulo",
+     "lat": -23.55,
+     "lng": -46.6333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mississauga",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Abbott Laboratories Co., 6925 Century Ave, Suite 100, Mississauga, Ontario L5N 7K2",
+     "lat": 43.6,
+     "lng": -79.65,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Montreal",
+     "region": "Quebec",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Abbott Laboratories Co., 8625 Trans-Canada Highway, Saint-Laurent, Quebec H4S 1Z6",
+     "lat": 45.5019,
+     "lng": -73.5674,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.abbott.com/en-us/about-abbott",
+    "https://api.gleif.org/api/v1/lei-records/HQD377W2YR662HK5JX27",
+    "https://companiesmarketcap.com/abbott-laboratories/marketcap/",
+    "https://www.abbott.com/en-us/global-locations-contacts/ireland",
+    "https://www.abbott.com/en-us/global-locations-contacts/germany",
+    "https://www.abbott.com/en-us/global-locations-contacts/japan",
+    "https://www.abbott.com/en-us/global-locations-contacts/singapore",
+    "https://www.abbott.com/en-us/global-locations-contacts/netherlands",
+    "https://www.abbott.com/en-us/global-locations-contacts/mexico",
+    "https://www.abbott.com/en-us/global-locations-contacts/switzerland",
+    "https://www.abbott.com/en-us/global-locations-contacts/australia",
+    "https://www.abbott.com/en-us/global-locations-contacts/united-kingdom",
+    "https://www.abbott.com/en-us/global-locations-contacts/india",
+    "https://www.abbott.com/en-us/global-locations-contacts/brazil",
+    "https://www.abbott.com/en-us/global-locations-contacts/canada"
+   ],
+   "confidence": "high",
+   "id": "abbott",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Align Technology",
+   "aliases": [
+    "Align Technology, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.aligntech.com",
+   "category": "cardio_surgical",
+   "tags": [
+    "dental",
+    "public"
+   ],
+   "founded": 1997,
+   "hq_city": "Tempe",
+   "hq_country": "United States",
+   "description": "Align Technology makes the Invisalign clear-aligner system and iTero intraoral scanners and services for dentists and orthodontists.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (ALGN)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Invisalign System",
+    "iTero"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tempe",
+     "region": "Arizona",
+     "country": "United States",
+     "country_code": "US",
+     "address": "410 North Scottsdale Road, Suite 1300, Tempe, AZ 85288",
+     "lat": 33.433807,
+     "lng": -111.926327,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "San Jose",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2820 Orchard Parkway, San Jose, CA 95134",
+     "lat": 37.389691,
+     "lng": -121.935699,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Morrisville",
+     "region": "North Carolina",
+     "country": "United States",
+     "country_code": "US",
+     "address": "3030 Slater Rd, Morrisville, NC 27560",
+     "lat": 35.867427,
+     "lng": -78.827684,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Rotkreuz",
+     "region": "Zug",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Suurstoffi 22, 6343 Rotkreuz",
+     "lat": 47.133,
+     "lng": 8.467,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "128 Beach Road #22-01, Guoco Midtown, Singapore 189773",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "São Paulo",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Avenida Brigadeiro Faria Lima 4509, 7th floor, Itaim Bibi, São Paulo 04538-133",
+     "lat": -23.55,
+     "lng": -46.633,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.aligntech.com/contact_us",
+    "https://www.aligntech.com/about",
+    "https://companiesmarketcap.com/align-technology/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "align-technology",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Asahi Intecc",
+   "aliases": [
+    "ASAHI INTECC CO., LTD."
+   ],
+   "native_name": null,
+   "website": "https://www.asahi-intecc.co.jp",
+   "category": "cardio_surgical",
+   "tags": [
+    "cardiovascular",
+    "public"
+   ],
+   "founded": 1976,
+   "hq_city": "Seto",
+   "hq_country": "Japan",
+   "description": "Asahi Intecc makes guide wires, catheters and other devices for cardiovascular and peripheral interventions, and precision wire components for medical and industrial uses.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (7747)",
+   "employees": 10177,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Seto",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "3-100 Akatsuki-cho, Seto, Aichi 489-0071",
+     "lat": 35.223583,
+     "lng": 137.084194,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.asahi-intecc.co.jp/about/overview.html",
+    "https://api.gleif.org/api/v1/lei-records/335800UL8W1AH1PBVX60",
+    "https://www.asahi-intecc.co.jp/",
+    "https://companiesmarketcap.com/asahi-intecc/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "asahi-intecc",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Bausch + Lomb",
+   "aliases": [
+    "Bausch + Lomb Corporation",
+    "Bausch & Lomb"
+   ],
+   "native_name": null,
+   "website": "https://www.bausch.com",
+   "category": "cardio_surgical",
+   "tags": [
+    "ophthalmology",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Vaughan",
+   "hq_country": "Canada",
+   "description": "Bausch + Lomb makes contact lenses and lens care products, eye-health consumer products, ophthalmic surgical equipment and eye medicines.",
+   "parent": "Bausch Health",
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (BLCO)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Vaughan",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "520 Applewood Crescent, Vaughan, Ontario L4K 4B4",
+     "lat": 43.85278,
+     "lng": -79.53528,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Bridgewater",
+     "region": "New Jersey",
+     "country": "United States",
+     "country_code": "US",
+     "address": "400 Somerset Corporate Blvd., Bridgewater, NJ 08807",
+     "lat": 40.587706,
+     "lng": -74.630643,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Rochester",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1400 North Goodman Street, Rochester, NY 14609",
+     "lat": 43.181423,
+     "lng": -77.575858,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Lancaster",
+     "region": "New York",
+     "country": "United States",
+     "country_code": "US",
+     "address": "6 Lancaster Parkway, Lancaster, NY 14086",
+     "lat": 42.90611,
+     "lng": -78.63389,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "St. Louis",
+     "region": "Missouri",
+     "country": "United States",
+     "country_code": "US",
+     "address": "3365 Tree Court Blvd., St. Louis, MO 63122",
+     "lat": 38.62722,
+     "lng": -90.19778,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Manchester",
+     "region": "Missouri",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Storz Center of Excellence, 499 Sovereign Court, Manchester, MO 63011",
+     "lat": 38.601022,
+     "lng": -90.490849,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Clearwater",
+     "region": "Florida",
+     "country": "United States",
+     "country_code": "US",
+     "address": "21 North Park Place, Clearwater, FL 33615",
+     "lat": 27.96556,
+     "lng": -82.8,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "O'Fallon",
+     "region": "Missouri",
+     "country": "United States",
+     "country_code": "US",
+     "address": "3845 Corporate Centre Drive, O'Fallon, MO 63368",
+     "lat": 38.78444,
+     "lng": -90.72,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Wilmington",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "100 Research Drive, Wilmington, MA 01887",
+     "lat": 42.602829,
+     "lng": -71.159536,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Lynchburg",
+     "region": "Virginia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1501 Graves Mill Road, Lynchburg, VA 24502",
+     "lat": 37.376938,
+     "lng": -79.235729,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": null,
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Av. Insurgentes Sur 1647, Piso 12, Col. San José Insurgentes, Benito Juárez, CDMX 03900",
+     "lat": 19.433,
+     "lng": -99.133,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.bausch.com/about-bausch-lomb/contact-us/",
+    "https://www.bausch.com/about-bausch-lomb/locations/",
+    "https://api.gleif.org/api/v1/lei-records/549300NY6OZM39SO6475",
+    "https://companiesmarketcap.com/bausch-lomb/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "bausch-lomb",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Boston Scientific",
+   "aliases": [
+    "Boston Scientific Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.bostonscientific.com",
+   "category": "device_major",
+   "tags": [
+    "cardiovascular",
+    "electrophysiology",
+    "endoscopy",
+    "neurostimulation",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Marlborough",
+   "hq_country": "United States",
+   "description": "Boston Scientific makes medical devices for cardiology, electrophysiology, peripheral interventions, endoscopy, urology and neuromodulation, sold to hospitals and physicians worldwide.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (BSX)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Marlborough",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "300 Boston Scientific Way, Marlborough, MA 01752",
+     "lat": 42.362681,
+     "lng": -71.560859,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Voisins-le-Bretonneux",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "Parc Val Saint Quentin, Bâtiment H, 2 Rue René Caudron, 78960 Voisins-le-Bretonneux",
+     "lat": 48.7592,
+     "lng": 2.0517,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "9 North Buona Vista Drive, #20-01 The Metropolis Tower One, Singapore 138588",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Weston",
+     "region": "Florida",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2700 South Commerce Parkway, Weston, FL 33331",
+     "lat": 26.085043,
+     "lng": -80.36909,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Maple Grove",
+     "region": "Minnesota",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1 Boston Scientific Way, Maple Grove, MN 55369",
+     "lat": 45.0725,
+     "lng": -93.45556,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Arden Hills",
+     "region": "Minnesota",
+     "country": "United States",
+     "country_code": "US",
+     "address": "4100 Hamline Avenue North, St. Paul, MN 55112",
+     "lat": 45.066293,
+     "lng": -93.157344,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Clonmel",
+     "region": "County Tipperary",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "Cashel Road, Clonmel, Co. Tipperary",
+     "lat": 52.3539,
+     "lng": -7.7116,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Heredia",
+     "region": "Heredia",
+     "country": "Costa Rica",
+     "country_code": "CR",
+     "address": "302 Parkway, Global Park La Aurora, Heredia",
+     "lat": 9.99846,
+     "lng": -84.11686,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Pune",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Cummins India Office Campus, Laxman Nagar, Baner, Pune 411045",
+     "lat": 18.52028,
+     "lng": 73.85667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "35F, New Rich Port Center, No. 763 Mengzi Road, Huangpu District, Shanghai 200023",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Galway",
+     "region": "County Galway",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "Ballybrit Business Park, Ballybrit, Galway",
+     "lat": 53.27194,
+     "lng": -9.04889,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cork",
+     "region": "County Cork",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "Business and Technology Park, Model Farm Road, Cork",
+     "lat": 51.8972,
+     "lng": -8.47,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cartago",
+     "region": "Cartago",
+     "country": "Costa Rica",
+     "country_code": "CR",
+     "address": "Zona Franca La Lima Expansion, Cartago",
+     "lat": 9.867,
+     "lng": -83.917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Carlsbad",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2210 Faraday Avenue, Carlsbad, CA 92008",
+     "lat": 33.134018,
+     "lng": -117.279656,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Washington",
+     "region": "District of Columbia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1455 Pennsylvania Avenue NW, Suite 925, Washington, DC 20004",
+     "lat": 38.896397,
+     "lng": -77.032846,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Düsseldorf",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Airport City Business Park, Klaus-Bungert-Str. 8, 40468 Düsseldorf",
+     "lat": 51.2256,
+     "lng": 6.7767,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.bostonscientific.com/en-US/about-us/locations.html",
+    "https://companiesmarketcap.com/boston-scientific/marketcap/",
+    "https://api.gleif.org/api/v1/lei-records/Y6ZDD9FP4P8JSSJMW954"
+   ],
+   "confidence": "high",
+   "id": "boston-scientific",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Cochlear",
+   "aliases": [
+    "Cochlear Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.cochlear.com",
+   "category": "wearables_neuro",
+   "tags": [
+    "hearing",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Sydney",
+   "hq_country": "Australia",
+   "description": "Australian maker of implantable hearing devices, including cochlear implants, bone conduction implants and sound processors.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Australian Securities Exchange (COH)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Sydney",
+     "region": "New South Wales",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "1 University Avenue, Macquarie University NSW 2109",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/5493001OLLWY8KV5UC08",
+    "https://companiesmarketcap.com/cochlear/marketcap/",
+    "https://www.cochlear.com/us/en/home"
+   ],
+   "confidence": "medium",
+   "id": "cochlear",
+   "segments": [
+    "h1_medtech_cov_more"
+   ]
+  },
+  {
+   "name": "Coloplast",
+   "aliases": [
+    "Coloplast A/S",
+    "Coloplast Group"
+   ],
+   "native_name": null,
+   "website": "https://www.coloplast.com",
+   "category": "hospital_supplies",
+   "tags": [
+    "wound_care",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Humlebæk",
+   "hq_country": "Denmark",
+   "description": "Coloplast makes ostomy, continence, wound and skin care, interventional urology and voice and respiratory care products for people with intimate health conditions.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq Copenhagen (COLO B)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Humlebæk",
+     "region": "Capital Region",
+     "country": "Denmark",
+     "country_code": "DK",
+     "address": "Holtedam 1-3, DK-3050 Humlebæk",
+     "lat": 55.96111,
+     "lng": 12.525,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.coloplast.com/contact-information/",
+    "https://www.coloplast.com/about-us/",
+    "https://companiesmarketcap.com/coloplast/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "coloplast",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Convatec",
+   "aliases": [
+    "Convatec Group PLC",
+    "ConvaTec"
+   ],
+   "native_name": null,
+   "website": "https://www.convatecgroup.com",
+   "category": "hospital_supplies",
+   "tags": [
+    "wound_care",
+    "infusion",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "description": "Maker of medical products for chronic conditions: advanced wound care, ostomy care, continence care and infusion sets for insulin pumps.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on London Stock Exchange (CTEC)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "7th Floor, 20 Eastbourne Terrace, London W2 6LG",
+     "lat": 51.516785,
+     "lng": -0.178352,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Deeside",
+     "region": "Wales",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Unit 20 - First Avenue, Deeside Industrial Park, Deeside, Flintshire CH5 2NU (manufacturing site and R&D technology centre)",
+     "lat": 53.229349,
+     "lng": -3.002517,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Lexington",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "20 Maguire Rd, Lexington, MA 02421 (Technology Centre Boston)",
+     "lat": 42.471542,
+     "lng": -71.260047,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Rhymney",
+     "region": "Wales",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Units 1 & 2, Heads of the Valleys Industrial Estate, Rhymney, Tredegar NP22 5RL (manufacturing site)",
+     "lat": 51.76272,
+     "lng": -3.295418,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Memphis",
+     "region": "Tennessee",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1770 Moriah Woods Blvd, Suite 18, Memphis, TN 38117 (Convatec Triad Life Sciences manufacturing site)",
+     "lat": 35.084112,
+     "lng": -89.897283,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Greensboro",
+     "region": "North Carolina",
+     "country": "United States",
+     "country_code": "US",
+     "address": "7815 National Service Road, Suite 600, Greensboro, NC 27409",
+     "lat": 36.077859,
+     "lng": -79.959729,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Berkeley Heights",
+     "region": "New Jersey",
+     "country": "United States",
+     "country_code": "US",
+     "address": "200 Connell Drive, Suite 1000, Berkeley Heights, NJ 07922",
+     "lat": 40.666194,
+     "lng": -74.409047,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Munich",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Mühldorfstraße 8, 81671 München",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Utrecht",
+     "region": "Utrecht",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Papendorpseweg 95 & 97, 3528 BJ Utrecht",
+     "lat": 52.0908,
+     "lng": 5.1217,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Søborg",
+     "region": "Capital Region of Denmark",
+     "country": "Denmark",
+     "country_code": "DK",
+     "address": "Transformervej 14, 2860 Søborg",
+     "lat": 55.737,
+     "lng": 12.5087,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-1-7 Kouraku, Bunkyo-ku, Tokyo 112-0004",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Units 1105-1106, Crystal Plaza Office Tower 1, 1359 Yaolong Road, Pudong, Shanghai 200124",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kuala Lumpur",
+     "region": "Federal Territory of Kuala Lumpur",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Suite 28-1, Level 28, Vertical Corporate Tower B, Bangsar South City, 59200 Kuala Lumpur",
+     "lat": 3.139,
+     "lng": 101.6869,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "80 Pasir Panjang Road, Mapletree Business City, Singapore 117372",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Prague",
+     "region": "Prague",
+     "country": "Czech Republic",
+     "country_code": "CZ",
+     "address": "Olivova 2096/4, 110 00 Prague 1",
+     "lat": 50.0755,
+     "lng": 14.4378,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Oslo",
+     "region": "Oslo",
+     "country": "Norway",
+     "country_code": "NO",
+     "address": "Nils Hansens vei 2, 0667 Oslo",
+     "lat": 59.9133,
+     "lng": 10.7389,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.convatecgroup.com/about-us/locations/",
+    "https://www.convatecgroup.com/about-us/company-overview/",
+    "https://api.gleif.org/api/v1/lei-records/213800LS272L4FIDOH92",
+    "https://companiesmarketcap.com/convatec-group/marketcap/",
+    "https://api.postcodes.io/postcodes/W26LG",
+    "https://geocoding.geo.census.gov/geocoder/"
+   ],
+   "confidence": "high",
+   "id": "convatec",
+   "segments": [
+    "h1_medtech_cov_more"
+   ]
+  },
+  {
+   "name": "CooperCompanies",
+   "aliases": [
+    "The Cooper Companies, Inc.",
+    "Cooper Companies"
+   ],
+   "native_name": null,
+   "website": "https://www.coopercos.com",
+   "category": "cardio_surgical",
+   "tags": [
+    "ophthalmology",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "San Ramon",
+   "hq_country": "United States",
+   "description": "CooperCompanies makes contact lenses through CooperVision and fertility, contraception and women's health devices through CooperSurgical.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (COO)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "San Ramon",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "6101 Bollinger Canyon Road, Suite 500, San Ramon, CA 94583",
+     "lat": 37.762509,
+     "lng": -121.957163,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/QJKMVPIGLH7530PCUE20",
+    "https://www.coopercos.com/",
+    "https://companiesmarketcap.com/cooper-companies/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "coopercompanies",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Demant",
+   "aliases": [
+    "Demant A/S",
+    "William Demant"
+   ],
+   "native_name": null,
+   "website": "https://www.demant.com",
+   "category": "wearables_neuro",
+   "tags": [
+    "hearing",
+    "public"
+   ],
+   "founded": 1904,
+   "hq_city": "Smørum",
+   "hq_country": "Denmark",
+   "description": "Danish hearing healthcare group that develops, makes and sells hearing aids, diagnostic equipment and hearing care services, with brands such as Oticon.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq Copenhagen (DEMANT)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Smørum",
+     "region": "Capital Region",
+     "country": "Denmark",
+     "country_code": "DK",
+     "address": "Kongebakken 9, 2765 Smørum",
+     "lat": 55.733,
+     "lng": 12.3,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.demant.com/contact",
+    "https://www.demant.com/about/our-business",
+    "https://www.demant.com/about/our-history",
+    "https://api.gleif.org/api/v1/lei-records/213800RM6L9LN78BVA56",
+    "https://companiesmarketcap.com/demant/marketcap/",
+    "https://en.wikipedia.org/wiki/Sm%C3%B8rumnedre"
+   ],
+   "confidence": "high",
+   "id": "demant",
+   "segments": [
+    "h1_medtech_cov_more"
+   ]
+  },
+  {
+   "name": "Dexcom",
+   "aliases": [
+    "DexCom, Inc.",
+    "DexCom"
+   ],
+   "native_name": null,
+   "website": "https://www.dexcom.com",
+   "category": "wearables_neuro",
+   "tags": [
+    "diabetes",
+    "cgm",
+    "wearables",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "San Diego",
+   "hq_country": "United States",
+   "description": "Maker of continuous glucose monitoring systems for people with diabetes, including wearable sensors read on phones and receivers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (DXCM)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Dexcom G7",
+    "Stelo"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "San Diego",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "6340 Sequence Dr, San Diego, CA 92121",
+     "lat": 32.907287,
+     "lng": -117.185338,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300YSK3QDSFR5EU59",
+    "https://www.dexcom.com/",
+    "https://companiesmarketcap.com/dexcom/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "dexcom",
+   "segments": [
+    "h1_medtech_cov_more"
+   ]
+  },
+  {
+   "name": "Edwards Lifesciences",
+   "aliases": [
+    "Edwards Lifesciences Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.edwards.com",
+   "category": "cardio_surgical",
+   "tags": [
+    "cardiovascular",
+    "structural_heart",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Irvine",
+   "hq_country": "United States",
+   "description": "Edwards Lifesciences makes transcatheter and surgical heart valves and other structural-heart devices for people with cardiovascular disease.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (EW)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Irvine",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 33.6694,
+     "lng": -117.8231,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Draper",
+     "region": "Utah",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.50639,
+     "lng": -111.87583,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.edwards.com/careers/locations",
+    "https://companiesmarketcap.com/edwards-lifesciences/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "edwards-lifesciences",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Fresenius Medical Care",
+   "aliases": [
+    "Fresenius Medical Care AG",
+    "FMC"
+   ],
+   "native_name": null,
+   "website": "https://freseniusmedicalcare.com",
+   "category": "hospital_supplies",
+   "tags": [
+    "dialysis",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Bad Homburg",
+   "hq_country": "Germany",
+   "description": "German maker of dialysis machines, dialysers and related products that also runs dialysis care services for people with kidney failure.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (FMS)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Bad Homburg",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Else-Kröner-Str. 1, 61352 Bad Homburg vor der Höhe",
+     "lat": 50.217,
+     "lng": 8.6,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300CP8NY40UP89Q40",
+    "https://freseniusmedicalcare.com/en/",
+    "https://companiesmarketcap.com/fresenius-medical-care/marketcap/",
+    "https://en.wikipedia.org/wiki/Bad_Homburg"
+   ],
+   "confidence": "medium",
+   "id": "fresenius-medical-care",
+   "segments": [
+    "h1_medtech_cov_more"
+   ]
+  },
+  {
+   "name": "GE HealthCare",
+   "aliases": [
+    "GE HealthCare Technologies Inc.",
+    "GE HealthCare Technologies"
+   ],
+   "native_name": null,
+   "website": "https://www.gehealthcare.com",
+   "category": "device_major",
+   "tags": [
+    "imaging",
+    "ultrasound",
+    "patient_monitoring",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Chicago",
+   "hq_country": "United States",
+   "description": "Maker of medical imaging, ultrasound and patient care equipment, with pharmaceutical diagnostics, sold to hospitals and clinics in about 160 countries.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (GEHC)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Vscan Air",
+    "Voluson"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Chicago",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "500 W Monroe St, Chicago, IL 60661",
+     "lat": 41.880647,
+     "lng": -87.639725,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Florence",
+     "region": "South Carolina",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Florence, South Carolina (MRI magnet manufacturing site)",
+     "lat": 34.14944,
+     "lng": -79.78889,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Salt Lake City",
+     "region": "Utah",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Salt Lake City, Utah (mobile fluoroscopy and cone-beam CT production facility)",
+     "lat": 40.7608,
+     "lng": -111.891,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300OI9J7XOWZMUN85",
+    "https://companiesmarketcap.com/ge-healthcare-technologies/marketcap/",
+    "https://www.gehealthcare.com/en-us/about",
+    "https://www.gehealthcare.com/content/dam/gehc/global/about-ge-healthcare-systems/documents/ge-healthcare-fact-sheet-october-2024-cs-jb27714xx.pdf",
+    "https://www.gehealthcare.com/en-us/about/our-economic-impact",
+    "https://en.wikipedia.org/wiki/Florence,_South_Carolina"
+   ],
+   "confidence": "high",
+   "id": "ge-healthcare",
+   "segments": [
+    "h1_medtech_cov_more"
+   ]
+  },
+  {
+   "name": "Getinge",
+   "aliases": [
+    "Getinge AB"
+   ],
+   "native_name": null,
+   "website": "https://www.getinge.com",
+   "category": "hospital_supplies",
+   "tags": [
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Gothenburg",
+   "hq_country": "Sweden",
+   "description": "Getinge makes intensive-care and cardiovascular equipment such as ventilators and heart-lung machines, operating-room products and sterile reprocessing equipment for hospitals and life-science labs.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq Stockholm (GETI B)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Gothenburg",
+     "region": "Västra Götaland",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Lindholmspiren 7A, SE-417 56 Göteborg",
+     "lat": 57.7075,
+     "lng": 11.9675,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Mahwah",
+     "region": "New Jersey",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1300 MacArthur Blvd, Mahwah, NJ 07430",
+     "lat": 41.079542,
+     "lng": -74.159434,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Englewood",
+     "region": "Colorado",
+     "country": "United States",
+     "country_code": "US",
+     "address": "74 Inverness Drive East, Englewood, CO 80112",
+     "lat": 39.58044,
+     "lng": -104.856892,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Smithfield",
+     "region": "Rhode Island",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2 Thurber Blvd, Smithfield, RI 02917 (High Purity New England)",
+     "lat": 41.912521,
+     "lng": -71.516186,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Streetsboro",
+     "region": "Ohio",
+     "country": "United States",
+     "country_code": "US",
+     "address": "650 Mondial Parkway, Streetsboro, OH 44241 (Getinge Talis Clinical)",
+     "lat": 41.249781,
+     "lng": -81.375933,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Waltham",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "950 Winter Street, 2nd Floor, Waltham, MA 02451 (Paragonix Technologies)",
+     "lat": 42.3764,
+     "lng": -71.2361,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Fraser",
+     "region": "Michigan",
+     "country": "United States",
+     "country_code": "US",
+     "address": "18600 Malyn Blvd., Fraser, MI 48026 (Getinge Healthmark)",
+     "lat": 42.550167,
+     "lng": -82.931173,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.getinge.com/us/contact/",
+    "https://companiesmarketcap.com/getinge/marketcap/",
+    "https://www.getinge.com/int/contact/find-manufacturing/"
+   ],
+   "confidence": "high",
+   "id": "getinge",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Glaukos",
+   "aliases": [
+    "Glaukos Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.glaukos.com",
+   "category": "cardio_surgical",
+   "tags": [
+    "ophthalmology",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Aliso Viejo",
+   "hq_country": "United States",
+   "description": "Glaukos makes micro-invasive glaucoma surgery devices and therapies for corneal disorders and other chronic eye diseases, used by ophthalmologists.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (GKOS)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Aliso Viejo",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "One Glaukos Way, Aliso Viejo, CA 92656",
+     "lat": 33.575,
+     "lng": -117.72556,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "San Clemente",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "229 Avenida Fabricante, San Clemente, CA 92672",
+     "lat": 33.442973,
+     "lng": -117.584764,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.glaukos.com/contact-us/",
+    "https://companiesmarketcap.com/glaukos/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "glaukos",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Globus Medical",
+   "aliases": [
+    "Globus Medical, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.globusmedical.com",
+   "category": "cardio_surgical",
+   "tags": [
+    "spine",
+    "orthopaedics",
+    "surgical_robotics",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Audubon",
+   "hq_country": "United States",
+   "description": "Globus Medical makes spine and orthopaedic implants and enabling technology, including surgical navigation and robotics, for spine and orthopaedic surgeons.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (GMED)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Audubon",
+     "region": "Pennsylvania",
+     "country": "United States",
+     "country_code": "US",
+     "address": "2560 General Armistead Avenue, Audubon, PA 19403",
+     "lat": 40.121612,
+     "lng": -75.398537,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "San Diego",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "West Coast Experience Center, 7475 Lusk Boulevard, San Diego, CA 92121",
+     "lat": 32.898904,
+     "lng": -117.217155,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Bremen",
+     "region": "Bremen",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Flughafenallee 11, 28199 Bremen",
+     "lat": 53.07583,
+     "lng": 8.80722,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via Ettore Bugatti 12, 20142 Milan",
+     "lat": 45.46694,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Nittochi Ginza Bldg. 5F, Ginza 7-14-13, Chuo-ku, Tokyo 104-0061",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "151 Lorong Chuan #04-03, New Tech Park, Singapore 556741",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Johannesburg",
+     "region": "Gauteng",
+     "country": "South Africa",
+     "country_code": "ZA",
+     "address": "Woodmead Office Park, Unit 2, 4 Bridle Close, Woodmead, Johannesburg 2191",
+     "lat": -26.20444,
+     "lng": 28.04556,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Barueri",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Alameda Mamoré 687, salas 902/903, Alphaville, Barueri, SP 06454-040",
+     "lat": -23.51111,
+     "lng": -46.87639,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.globusmedical.com/about/contact/",
+    "https://companiesmarketcap.com/globus-medical/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "globus-medical",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Haemonetics",
+   "aliases": [
+    "Haemonetics Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.haemonetics.com",
+   "category": "hospital_supplies",
+   "tags": [
+    "public"
+   ],
+   "founded": 1971,
+   "hq_city": "Boston",
+   "hq_country": "United States",
+   "description": "Haemonetics makes plasma collection systems, hospital blood management products and interventional devices such as vascular closure systems for blood centres and hospitals.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (HAE)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Boston",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "125 Summer Street, Boston, MA 02110",
+     "lat": 42.353173,
+     "lng": -71.057092,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Brno",
+     "region": null,
+     "country": "Czech Republic",
+     "country_code": "CZ",
+     "address": "Ptasinskeho 311/8, 602 00 Brno",
+     "lat": 49.1925,
+     "lng": 16.60833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Coventry",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "3MB Middlemarch Office Park, Siskin Drive, Coventry CV3 4FJ",
+     "lat": 52.37288,
+     "lng": -1.465843,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Galway",
+     "region": "County Galway",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "Parkmore West Business Park, Galway H91 V3KP",
+     "lat": 53.27194,
+     "lng": -9.04889,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Limonest",
+     "region": "Auvergne-Rhône-Alpes",
+     "country": "France",
+     "country_code": "FR",
+     "address": "Immeuble K-Ouest, 53 rue de l'Etang, 69760 Limonest",
+     "lat": 45.837,
+     "lng": 4.772,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sesto San Giovanni",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via Alberto Falck 16, 20099 Sesto San Giovanni (MI)",
+     "lat": 45.533,
+     "lng": 9.233,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Munich",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Kistlerhofstraße 75, 81379 München",
+     "lat": 48.1375,
+     "lng": 11.575,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Quebec City",
+     "region": "Quebec",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "750 Bd du Parc Technologique, Québec, QC G1P 4S3",
+     "lat": 46.81389,
+     "lng": -71.20806,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Batu Kawan",
+     "region": "Penang",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "PMT 727, Persiaran Cassia Selatan 1, Taman Perindustrian Batu Kawan, 14100 Simpang Ampat, Penang",
+     "lat": 5.2312,
+     "lng": 100.4441583,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Santa Clara",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1615 Wyatt Drive, Santa Clara, CA 95054",
+     "lat": 37.390063,
+     "lng": -121.956978,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Salt Lake City",
+     "region": "Utah",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1555 South Gramercy Road, Suite 500, Salt Lake City, UT 84104",
+     "lat": 40.737986,
+     "lng": -111.99381,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": null,
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "City Air Tower, Samseong-dong, Gangnam-gu, Seoul",
+     "lat": 37.56,
+     "lng": 126.99,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Signy",
+     "region": "Vaud",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Rue des Fléchères 7A, 1274 Signy",
+     "lat": 46.383,
+     "lng": 6.2,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "The Center, Room 2501-03 & 2510-11, 989 Chang Le Road, Xuhui District, Shanghai 200031",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tijuana",
+     "region": "Baja California",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Calle Colinas No. 11731, Parque Industrial el Florido, 22244 Tijuana, B.C.",
+     "lat": 32.525,
+     "lng": -117.03333,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tokyo Club Building, 3-2-6 Kasumigaseki, Chiyoda-ku, Tokyo 100-0013",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.haemonetics.com/contact-support",
+    "https://www.haemonetics.com/about-us",
+    "https://companiesmarketcap.com/haemonetics/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "haemonetics",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Insulet",
+   "aliases": [
+    "Insulet Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.insulet.com",
+   "category": "wearables_neuro",
+   "tags": [
+    "diabetes",
+    "insulin_pump",
+    "wearables",
+    "public"
+   ],
+   "founded": 2000,
+   "hq_city": "Acton",
+   "hq_country": "United States",
+   "description": "Maker of the Omnipod tubeless, wearable insulin delivery systems for people with insulin-dependent diabetes.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (PODD)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Omnipod 5"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Acton",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Acton, Massachusetts",
+     "lat": 42.485,
+     "lng": -71.43333,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Johor Bahru",
+     "region": "Johor",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Johor Bahru, Malaysia (400,000-square-foot manufacturing facility)",
+     "lat": 1.4556,
+     "lng": 103.7611,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.insulet.com/about-insulet/locations",
+    "https://www.insulet.com/",
+    "https://companiesmarketcap.com/insulet/marketcap/",
+    "https://en.wikipedia.org/wiki/Acton,_Massachusetts"
+   ],
+   "confidence": "high",
+   "id": "insulet",
+   "segments": [
+    "h1_medtech_cov_more"
+   ]
+  },
+  {
+   "name": "iRhythm Technologies",
+   "aliases": [
+    "iRhythm",
+    "iRhythm Technologies, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.irhythmtech.com",
+   "category": "wearables_neuro",
+   "tags": [
+    "wearables",
+    "cardiovascular",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "description": "Maker of the Zio wearable ambulatory ECG monitors and the related heart-rhythm reporting service used by doctors to detect arrhythmias.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (IRTC)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Zio XT",
+    "Zio AT",
+    "Zio monitor"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "San Francisco",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "699 8th Street, Suite 600, San Francisco, CA 94103",
+     "lat": 37.770144,
+     "lng": -122.403878,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Deerfield",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "3 Parkway North, Suite 400, Deerfield, IL 60015",
+     "lat": 42.163205,
+     "lng": -87.881496,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Houston",
+     "region": "Texas",
+     "country": "United States",
+     "country_code": "US",
+     "address": "5775 North Sam Houston Parkway West, Suite 200, Houston, TX 77086",
+     "lat": 29.936453,
+     "lng": -95.51118,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Cypress",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "6550 Katella Avenue, Suite 200, Cypress, CA 90630",
+     "lat": 33.802788,
+     "lng": -118.018685,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Solana Beach",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "329 S. Highway 101, Suite 240, Solana Beach, CA 92075",
+     "lat": 32.99102,
+     "lng": -117.271554,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Bagshot",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Seal House, 56 London Road, Bagshot, Surrey GU19 5HL",
+     "lat": 51.362555,
+     "lng": -0.69233,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.irhythmtech.com/us/en/who-we-are",
+    "https://www.irhythmtech.com/us/en",
+    "https://companiesmarketcap.com/irhythm/marketcap/",
+    "https://geocoding.geo.census.gov/geocoder/",
+    "https://api.postcodes.io/postcodes/GU195HL"
+   ],
+   "confidence": "high",
+   "id": "irhythm-technologies",
+   "segments": [
+    "h1_medtech_cov_more"
+   ]
+  },
+  {
+   "name": "Merit Medical",
+   "aliases": [
+    "Merit Medical Systems, Inc.",
+    "Merit Medical Systems"
+   ],
+   "native_name": null,
+   "website": "https://www.merit.com",
+   "category": "cardio_surgical",
+   "tags": [
+    "cardiovascular",
+    "public"
+   ],
+   "founded": 1987,
+   "hq_city": "South Jordan",
+   "hq_country": "United States",
+   "description": "Merit Medical Systems makes single-use devices for interventional, diagnostic and therapeutic procedures in cardiology, radiology, oncology, critical care and endoscopy.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (MMSI)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "South Jordan",
+     "region": "Utah",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1600 West Merit Parkway, South Jordan, UT 84095",
+     "lat": 40.571729,
+     "lng": -111.936193,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.merit.com/contact/",
+    "https://www.merit.com/about/",
+    "https://companiesmarketcap.com/merit-medical/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "merit-medical",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Nihon Kohden",
+   "aliases": [
+    "Nihon Kohden Corporation"
+   ],
+   "native_name": "日本光電工業株式会社",
+   "website": "https://www.nihonkohden.com",
+   "category": "diagnostics_imaging",
+   "tags": [
+    "patient_monitoring",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Japanese maker of patient monitors, electroencephalographs, electrocardiographs, defibrillators and other medical electronic equipment for hospitals.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange Prime Market (6849)",
+   "employees": 6116,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-31-4 Nishiochiai, Shinjuku-ku, Tokyo 161-8560 (Nishiochiai Office, Head Office)",
+     "lat": 35.719349,
+     "lng": 139.679123,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Tokorozawa",
+     "region": "Saitama",
+     "country": "Japan",
+     "country_code": "JP",
+     "site": "Advanced Technology Center",
+     "address": "1-1-6 Kusunokidai, Tokorozawa, Saitama 359-0037 (Advanced Technology Center; the Tokorozawa Office for international operations is at 1-11-2 Kusunokidai)",
+     "lat": 35.787334,
+     "lng": 139.474792,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Irvine",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "15615 Alton Parkway, Suite 150, Irvine, CA 92618 (Nihon Kohden North America, Inc.)",
+     "lat": 33.655379,
+     "lng": -117.753016,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Cambridge",
+     "region": "Massachusetts",
+     "country": "United States",
+     "country_code": "US",
+     "address": "222 3rd St, Suite 2242, Cambridge, MA 02142 (Nihon Kohden Innovation Center, LLC)",
+     "lat": 42.367349,
+     "lng": -71.081333,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "406 Guilin Road, Xuhui District, Shanghai (R&D Center, Shanghai Kohden Medical Electronic Instrument Corp.; its plant is in Fengxian District)",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Guilford",
+     "region": "Connecticut",
+     "country": "United States",
+     "country_code": "US",
+     "address": "741 Boston Post Road, Suite 201, Guilford, CT 06437 (Defibtech, LLC)",
+     "lat": 41.288897,
+     "lng": -72.672422,
+     "precision": "address",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.nihonkohden.com/en/information/company/company.html",
+    "https://www.nihonkohden.com/en/information/company/office.html",
+    "https://companiesmarketcap.com/nihon-kohden-corporation/marketcap/",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E8%90%BD%E5%90%881-31-4",
+    "https://geocoding.geo.census.gov/geocoder/locations/address"
+   ],
+   "confidence": "high",
+   "id": "nihon-kohden",
+   "segments": [
+    "h2_medtech_cov_2"
+   ]
+  },
+  {
+   "name": "Nipro",
+   "aliases": [
+    "Nipro Corporation",
+    "NIPRO CORPORATION"
+   ],
+   "native_name": null,
+   "website": "https://www.nipro.co.jp/en/",
+   "category": "hospital_supplies",
+   "tags": [
+    "dialysis",
+    "infusion",
+    "public"
+   ],
+   "founded": 1954,
+   "hq_city": "Settsu",
+   "hq_country": "Japan",
+   "description": "Japanese maker of medical devices such as dialysers, dialysis machines, syringes, infusion sets and catheters, which also makes generic drugs and pharmaceutical glass containers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange Prime Market",
+   "employees": 38593,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Settsu",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "3-26 Senriokashinmachi, Settsu, Osaka 566-8510",
+     "lat": 34.782406,
+     "lng": 135.542664,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.nipro.co.jp/en/corporate/profile/",
+    "https://www.nipro.co.jp/en/ir/stock/overview.html",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E6%91%82%E6%B4%A5%E5%B8%82%E5%8D%83%E9%87%8C%E4%B8%98%E6%96%B0%E7%94%BA3-26"
+   ],
+   "confidence": "medium",
+   "id": "nipro",
+   "segments": [
+    "h1_medtech_cov_more"
+   ]
+  },
+  {
+   "name": "Olympus",
+   "aliases": [
+    "Olympus Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.olympus-global.com",
+   "category": "hospital_supplies",
+   "tags": [
+    "endoscopy",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Hachioji",
+   "hq_country": "Japan",
+   "description": "Olympus makes medical endoscopes and endoscopy systems, surgical devices and related services for hospitals and physicians.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (7733)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Hachioji",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "2951 Ishikawa-machi, Hachioji-shi, Tokyo 192-8507",
+     "lat": 35.667458,
+     "lng": 139.36055,
+     "precision": "address",
+     "is_hq": true,
+     "site": "Ishikawa-machi"
+    },
+    {
+     "city": "Hachioji",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Technology Development Center Utsuki, 2-3 Kuboyama-cho, Hachioji-shi, Tokyo 192-8512",
+     "lat": 35.689285,
+     "lng": 139.35997,
+     "precision": "address",
+     "is_hq": false,
+     "site": "Technology Development Center Utsuki"
+    },
+    {
+     "city": "Tatsuno",
+     "region": "Nagano",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "6789 Inatomi, Tatsuno-machi, Kamiina-gun, Nagano 399-0428",
+     "lat": 35.982417,
+     "lng": 137.987556,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ina",
+     "region": "Nagano",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "5128 Nishi-machi, Ina-shi, Nagano 396-0026",
+     "lat": 35.827528,
+     "lng": 137.953972,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nishigo",
+     "region": "Fukushima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "3-1 Oaza-Odakura-Aza-Okamiyama, Nishigo-mura, Nishishirakawa-gun, Fukushima 961-8061",
+     "lat": 37.141694,
+     "lng": 140.155361,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shinjuku Satellite Office, Shinjuku Monolith, 2-3-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hamburg",
+     "region": "Hamburg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Olympus Europa SE & Co. KG, Wendenstraße 20, 20097 Hamburg",
+     "lat": 53.55,
+     "lng": 10.0,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": null,
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "L26, Tower 1, Kowloon Commerce Centre, 51 Kwai Cheong Road, Kwai Chung, New Territories",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.olympus-global.com/company/base/office.html?page=company",
+    "https://www.olympus-global.com/company/base/grouplist/europe.html?page=company",
+    "https://www.olympus-global.com/company/base/grouplist/asia.html?page=company",
+    "https://companiesmarketcap.com/olympus/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "olympus",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Penumbra",
+   "aliases": [
+    "Penumbra, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.penumbrainc.com",
+   "category": "cardio_surgical",
+   "tags": [
+    "cardiovascular",
+    "public"
+   ],
+   "founded": 2004,
+   "hq_city": "Alameda",
+   "hq_country": "United States",
+   "description": "Penumbra designs, develops, makes and sells thrombectomy and embolisation devices and other products for vascular and neurovascular conditions.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (PEN)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Alameda",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1310 Harbor Bay Parkway, Alameda, CA 94502",
+     "lat": 37.725582,
+     "lng": -122.234808,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Berlin",
+     "region": "Berlin",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Am Borsigturm 44, 13507 Berlin",
+     "lat": 52.52,
+     "lng": 13.405,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "São Paulo",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Av. Brigadeiro Faria Lima 1336, cj 82, São Paulo 01451-001",
+     "lat": -23.55,
+     "lng": -46.633,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.penumbrainc.com/contact-us/",
+    "https://www.penumbrainc.com/about-us/",
+    "https://companiesmarketcap.com/penumbra/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "penumbra",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "ResMed",
+   "aliases": [
+    "ResMed Inc.",
+    "Resmed",
+    "ResCare"
+   ],
+   "native_name": null,
+   "website": "https://www.resmed.com",
+   "category": "wearables_neuro",
+   "tags": [
+    "sleep_apnea",
+    "respiratory",
+    "public"
+   ],
+   "founded": 1989,
+   "hq_city": "San Diego",
+   "hq_country": "United States",
+   "description": "Maker of positive airway pressure devices, masks and ventilators for sleep apnoea and respiratory care, with connected-care software.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (RMD)",
+   "employees": null,
+   "founders": [
+    "Peter Farrell"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "San Diego",
+     "region": "California",
+     "country": "United States",
+     "country_code": "US",
+     "address": "9001 Spectrum Center Blvd, San Diego, CA 92123",
+     "lat": 32.715,
+     "lng": -117.1625,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Sydney",
+     "region": "New South Wales",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Bella Vista, Sydney (innovation and manufacturing centre)",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "Singapore (manufacturing facilities)",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Johor Bahru",
+     "region": "Johor",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Senai, Johor (manufacturing facilities)",
+     "lat": 1.4556,
+     "lng": 103.7611,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Atlanta",
+     "region": "Georgia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Atlanta, Georgia (product development, customer service and leadership site)",
+     "lat": 33.7489,
+     "lng": -84.39,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Halifax",
+     "region": "Nova Scotia",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Halifax, Nova Scotia (product development office)",
+     "lat": 44.6475,
+     "lng": -63.5906,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dublin",
+     "region": "Leinster",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "Dublin",
+     "lat": 53.3498,
+     "lng": -6.2603,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bengaluru",
+     "region": "Karnataka",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Bengaluru",
+     "lat": 12.9789,
+     "lng": 77.5917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kuala Lumpur",
+     "region": "Federal Territory of Kuala Lumpur",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Kuala Lumpur (information technology and data analytics hub)",
+     "lat": 3.139,
+     "lng": 101.6869,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Beijing (China headquarters)",
+     "lat": 39.9057,
+     "lng": 116.3913,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tokyo (Japan head office)",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/529900T3QE5253CCXF22",
+    "https://www.resmed.com/en-us/about-us/history/",
+    "https://companiesmarketcap.com/resmed/marketcap/",
+    "https://careers.resmed.com/what-we-do/locations/"
+   ],
+   "confidence": "high",
+   "id": "resmed",
+   "segments": [
+    "h1_medtech_cov_more"
+   ]
+  },
+  {
+   "name": "Smith & Nephew",
+   "aliases": [
+    "Smith & Nephew plc",
+    "Smith+Nephew"
+   ],
+   "native_name": null,
+   "website": "https://www.smith-nephew.com",
+   "category": "cardio_surgical",
+   "tags": [
+    "orthopaedics",
+    "wound_care",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Watford",
+   "hq_country": "United Kingdom",
+   "description": "Smith & Nephew makes orthopaedic implants and robotics, sports medicine and ear, nose and throat devices, and advanced wound management products for surgeons and hospitals.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on London Stock Exchange (SN.) and New York Stock Exchange (SNN)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Watford",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Building 5, Croxley Park, Hatters Lane, Watford WD18 8YE",
+     "lat": 51.643542,
+     "lng": -0.431035,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Smith & Nephew Medical (Shanghai) Limited, 15F, One Museum Place, No.669 Xinzha Road, Jingan District, Shanghai 200041",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Smith+Nephew Ltd, Unit 813-816, 8th Floor, Delta House, 3 On Yiu Street, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hamburg",
+     "region": "Hamburg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Smith & Nephew GmbH, Van-der-Smissen Str. 9, 22767 Hamburg",
+     "lat": 53.55,
+     "lng": 10.0,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mumbai",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Smith+Nephew Healthcare Pvt. Ltd., B-501, Dynasty Business Park, J. B. Nagar, Andheri Kurla Road, Andheri East, Mumbai",
+     "lat": 19.0761,
+     "lng": 72.8775,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mississauga",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "Smith & Nephew Inc., 2280 Argentia Road, Mississauga, ON",
+     "lat": 43.6,
+     "lng": -79.65,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Neuilly-sur-Seine",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "Smith & Nephew S.A.S., 40-52 boulevard du Parc, 92200 Neuilly-sur-Seine",
+     "lat": 48.8881,
+     "lng": 2.2686,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Zug",
+     "region": "Zug",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Smith & Nephew Schweiz AG, Theilerstrasse 1A, 6300 Zug",
+     "lat": 47.1667,
+     "lng": 8.5167,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "14F, Hamamatsucho World Trade Center Bldg., 2-4-1 Hamamatsucho, Minato-ku, Tokyo 105-5114",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "Smith+Nephew Pte Ltd, ALICE @ Mediapolis, 29 Media Circle, #06-05, Singapore 138565",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "New South Wales",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Smith & Nephew Pty Ltd, Pinnacle Office Park, Suite 1.01, Level 1, Building B, 4 Drake Ave, Macquarie Park NSW 2113",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/213800ZTMDN8S67S1H61",
+    "https://www.smith-nephew.com/en-us/who-we-are/170-years-of-healthcare-innovation",
+    "https://companiesmarketcap.com/smith-and-nephew/marketcap/",
+    "https://www.smith-nephew.com/en/contact-us/countries/china",
+    "https://www.smith-nephew.com/en/contact-us/countries/germany",
+    "https://www.smith-nephew.com/en/contact-us/countries/india",
+    "https://www.smith-nephew.com/en/contact-us/countries/canada",
+    "https://www.smith-nephew.com/en/contact-us/countries/france",
+    "https://www.smith-nephew.com/en/contact-us/countries/switzerland",
+    "https://www.smith-nephew.com/en/contact-us/countries/japan",
+    "https://www.smith-nephew.com/en/contact-us/countries/singapore",
+    "https://www.smith-nephew.com/en/contact-us/countries/australia"
+   ],
+   "confidence": "medium",
+   "id": "smith-nephew",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Solventum",
+   "aliases": [
+    "Solventum Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.solventum.com",
+   "category": "hospital_supplies",
+   "tags": [
+    "wound_care",
+    "dental",
+    "health_it",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Maplewood",
+   "hq_country": "United States",
+   "description": "Solventum makes medical and surgical supplies such as infection-prevention and advanced wound care products, dental and orthodontic products, and health information software.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (SOLV)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Maplewood",
+     "region": "Minnesota",
+     "country": "United States",
+     "country_code": "US",
+     "address": "3M Center Building 275, 2510 Conway Ave E, Maplewood, MN 55119",
+     "lat": 45.00833,
+     "lng": -93.025,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/254900I70403OSGY4M28",
+    "https://www.solventum.com/en-us/home/our-company/contact-us/",
+    "https://companiesmarketcap.com/solventum/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "solventum",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Sonova",
+   "aliases": [
+    "Sonova Holding AG",
+    "Sonova Group"
+   ],
+   "native_name": null,
+   "website": "https://www.sonova.com",
+   "category": "wearables_neuro",
+   "tags": [
+    "hearing",
+    "public"
+   ],
+   "founded": 1947,
+   "hq_city": "Stäfa",
+   "hq_country": "Switzerland",
+   "description": "Swiss hearing care group that makes hearing aids, cochlear implants and consumer audio under brands including Phonak, Unitron, Advanced Bionics and Sennheiser.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on SIX Swiss Exchange (SOON)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Stäfa",
+     "region": "Zurich",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Laubisrütistrasse 28, 8712 Stäfa",
+     "lat": 47.23893,
+     "lng": 8.74403,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.sonova.com/contact/",
+    "https://www.sonova.com/",
+    "https://api.gleif.org/api/v1/lei-records/5299004A0QNX7FBNHS61",
+    "https://companiesmarketcap.com/sonova/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "sonova",
+   "segments": [
+    "h1_medtech_cov_more"
+   ]
+  },
+  {
+   "name": "Stryker",
+   "aliases": [
+    "Stryker Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.stryker.com",
+   "category": "device_major",
+   "tags": [
+    "orthopaedics",
+    "surgical_robotics",
+    "spine",
+    "endoscopy",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Portage",
+   "hq_country": "United States",
+   "description": "Stryker makes orthopaedic implants, surgical equipment, neurotechnology, endoscopy and hospital beds and emergency-care products for hospitals and surgeons; it reported $25.1bn in global sales in 2025.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (SYK)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Mako"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Portage",
+     "region": "Michigan",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1941 Stryker Way, Portage, MI 49002",
+     "lat": 42.20972,
+     "lng": -85.58861,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Carrigtwohill",
+     "region": "County Cork",
+     "country": "Ireland",
+     "country_code": "IE",
+     "address": "Stryker Anngrove, North IDA Business & Technology Park, Carrigtwohill, Co. Cork T45 HX08",
+     "lat": 51.90944,
+     "lng": -8.25722,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gurugram",
+     "region": "Haryana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Stryker Global Technology Center, Block 1, International Tech Park, Sector 59, Gurgaon 122101",
+     "lat": 28.4595,
+     "lng": 77.0266,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Amsterdam",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": "Herikerbergweg 110, 1101 CM Amsterdam",
+     "lat": 52.3731,
+     "lng": 4.8925,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": null,
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "9th Floor, 12 Taikoo Wan Road, Taikoo Shing, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "1 George Street #20-01/02/03, Singapore 049145",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Suzhou",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "No. 18 Wuxiang, EPZ Zone A, 200 Suhong Rd, SIP, Suzhou 215021",
+     "lat": 31.3,
+     "lng": 120.6194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Changzhou",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Trauson, No. 9 Longmen Road, Wujin Hi-tech Industrial Zone, Changzhou 213164",
+     "lat": 31.811,
+     "lng": 119.974,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "36F, Hong Kong New World Tower, 300 Middle Huai Hai Road, Shanghai 200021",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shinjuku First Tower 8F/9F, 5-1-1 Nishishinjuku, Shinjuku-ku, Tokyo 160-0023",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": null,
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "6th Fl., ASEM Tower, 517 Yeongdong-daero, Gangnam-gu, Seoul 06164",
+     "lat": 37.56,
+     "lng": 126.99,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dubai",
+     "region": null,
+     "country": "United Arab Emirates",
+     "country_code": "AE",
+     "address": "Central Park Towers, Office Tower, Level 25, DIFC, Dubai",
+     "lat": 25.20472,
+     "lng": 55.27083,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "1020 Adelaide St S, London, Ontario N6E 1R6",
+     "lat": 42.985,
+     "lng": -81.24528,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Istanbul",
+     "region": null,
+     "country": "Turkey",
+     "country_code": "TR",
+     "address": "Akpınar Mahallesi, Firuze Sokak No: 2-6, Sancaktepe, Istanbul",
+     "lat": 41.01361,
+     "lng": 28.955,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Johannesburg",
+     "region": "Gauteng",
+     "country": "South Africa",
+     "country_code": "ZA",
+     "address": "Stryker Building, Waterfall Industrial Park, Midrand, Johannesburg",
+     "lat": -26.20444,
+     "lng": 28.04556,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bucharest",
+     "region": null,
+     "country": "Romania",
+     "country_code": "RO",
+     "address": "7 Iuliu Maniu Boulevard, Building A, 2nd Floor, Bucharest 061072",
+     "lat": 44.4325,
+     "lng": 26.10389,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.stryker.com/us/en/about/contact.html",
+    "https://www.stryker.com/us/en/about.html",
+    "https://companiesmarketcap.com/stryker-corporation/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "stryker",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "Teleflex",
+   "aliases": [
+    "Teleflex Incorporated"
+   ],
+   "native_name": null,
+   "website": "https://www.teleflex.com",
+   "category": "hospital_supplies",
+   "tags": [
+    "cardiovascular",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Wayne",
+   "hq_country": "United States",
+   "description": "Teleflex makes single-use medical devices, including vascular access, interventional, anaesthesia, surgical and urology products, for hospitals and clinicians.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (TFX)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Wayne",
+     "region": "Pennsylvania",
+     "country": "United States",
+     "country_code": "US",
+     "address": "550 East Swedesford Road, Suite 400, Wayne, PA 19087",
+     "lat": 40.075889,
+     "lng": -75.42318,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/UUL85LWXB4NGSWWXIQ25",
+    "https://www.teleflex.com/usa/en/",
+    "https://companiesmarketcap.com/teleflex/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "teleflex",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  },
+  {
+   "name": "United Imaging Healthcare",
+   "aliases": [
+    "Shanghai United Imaging Healthcare Co., Ltd.",
+    "UIH"
+   ],
+   "native_name": "上海联影医疗科技股份有限公司",
+   "website": "https://www.united-imaging.com",
+   "category": "diagnostics_imaging",
+   "tags": [
+    "imaging",
+    "mri",
+    "ct",
+    "ultrasound",
+    "radiotherapy",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Shanghai",
+   "hq_country": "China",
+   "description": "Chinese maker of medical imaging and radiotherapy equipment, including molecular imaging, MRI, CT, digital radiography, angiography and ultrasound systems, plus imaging software, for hospitals.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shanghai Stock Exchange STAR Market (688271)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "2258 Chengbei Rd., Jiading District, Shanghai 201807",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.united-imaging.com/en/contact-us",
+    "https://www.united-imaging.com/en/about-united-imaging",
+    "https://companiesmarketcap.com/shanghai-united-imaging-healthcare/marketcap/"
+   ],
+   "confidence": "medium",
+   "id": "united-imaging-healthcare",
+   "segments": [
+    "h2_medtech_cov_2"
+   ]
+  },
+  {
+   "name": "Zimmer Biomet",
+   "aliases": [
+    "Zimmer Biomet Holdings, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.zimmerbiomet.com",
+   "category": "cardio_surgical",
+   "tags": [
+    "orthopaedics",
+    "surgical_robotics",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Warsaw",
+   "hq_country": "United States",
+   "description": "Zimmer Biomet makes knee, hip and other orthopaedic implants, surgical robotics and related products for orthopaedic surgeons and hospitals.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (ZBH)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Warsaw",
+     "region": "Indiana",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1800 W Center St, Warsaw, IN 46580",
+     "lat": 41.25722,
+     "lng": -85.84694,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Dover",
+     "region": "Ohio",
+     "country": "United States",
+     "country_code": "US",
+     "address": "200 West Ohio Avenue, Dover, OH 44622 (Zimmer Surgical)",
+     "lat": 40.54939,
+     "lng": -81.497135,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Miami",
+     "region": "Florida",
+     "country": "United States",
+     "country_code": "US",
+     "address": "6303 Blue Lagoon Dr., Miami, FL 33126 (Latin America)",
+     "lat": 25.783183,
+     "lng": -80.297492,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Mississauga",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "2323 Argentia Road, Mississauga, Ontario L5N 5N3",
+     "lat": 43.6,
+     "lng": -79.65,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Montreal",
+     "region": "Quebec",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "75 Queen Street Suite 3300, Montreal (Quebec) H3C 2N6 (Zimmer CAS)",
+     "lat": 45.5019,
+     "lng": -73.5674,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "401 Commonwealth Drive, #06-03 Haw Par Technocentre, Singapore 149598",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Units 01-10, 19/F, Metro Plaza, 555 Lou Shan Guan Road, Changning District, Shanghai 200051",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Building #1, No. 21, BoXing 6th Road, Beijing Economic-Technological Development Area, Beijing 100176 (Beijing Montagne Medical Device Co., Ltd.)",
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Changzhou",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "No. 235 Chuangxin Road, Xinbei, Jiangsu 213000 (Changzhou Biomet Medical Devices Co., Ltd)",
+     "lat": 31.811,
+     "lng": 119.974,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hong Kong",
+     "region": "Hong Kong",
+     "country": "Hong Kong",
+     "country_code": "HK",
+     "address": "Unit 808, 777 Lai Chi Kok Road, Tins Enterprise Centre, Kowloon, Hong Kong",
+     "lat": 22.28,
+     "lng": 114.1588,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gurugram",
+     "region": "Haryana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "7th Floor, Vatika City Point, Mehrauli-Gurgaon Road, Heritage City, Sector 25, Gurugram, Haryana 122002",
+     "lat": 28.4595,
+     "lng": 77.0266,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "15F, Sumitomo Fudosan Shibakoen Tower, 11-1 Shibakoen 2-chome, Minato-ku, Tokyo 105-0011",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Seoul",
+     "region": "Seoul",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "5F & 6F, Ilshin Bldg, 98 Hannamdae-ro, Yongsan-gu, Seoul 04418",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Petaling Jaya",
+     "region": "Selangor",
+     "country": "Malaysia",
+     "country_code": "MY",
+     "address": "Menara Symphony, Units 01-18, 18th Floor, No. 5 Jalan Professor Khoo Kay Kim, Seksyen 13, 46200 Petaling Jaya, Selangor",
+     "lat": 3.0972,
+     "lng": 101.6444,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Taipei",
+     "region": "Taipei",
+     "country": "Taiwan",
+     "country_code": "TW",
+     "address": "7F, No.35, Lane 11, Guangfu North Road, Songshan District, Taipei City 10560",
+     "lat": 25.033,
+     "lng": 121.5654,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Auckland",
+     "region": "Auckland",
+     "country": "New Zealand",
+     "country_code": "NZ",
+     "address": "540 Rosebank Road, Avondale, Auckland 1026",
+     "lat": -36.8485,
+     "lng": 174.7633,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.zimmerbiomet.com/en/about-us/contact-us.html",
+    "https://www.zimmerbiomet.com/en/about-us/company-overview.html",
+    "https://companiesmarketcap.com/zimmer-biomet/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "zimmer-biomet",
+   "segments": [
+    "h1_medtech_cov_devices"
+   ]
+  }
+ ]
+}

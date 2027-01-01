@@ -1,0 +1,4484 @@
+{
+ "firms": [
+  {
+   "name": "AGCO",
+   "aliases": [
+    "AGCO Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.agcocorp.com",
+   "category": "truck_offhighway",
+   "tags": [
+    "agriculture",
+    "public"
+   ],
+   "founded": 1990,
+   "hq_city": "Duluth",
+   "hq_country": "United States",
+   "description": "US maker of agricultural machinery, including tractors, combines, sprayers and precision-farming technology, sold under brands such as Fendt, Massey Ferguson and Valtra.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NYSE (AGCO)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Fendt",
+    "Massey Ferguson",
+    "Valtra"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Duluth",
+     "region": "Georgia",
+     "country": "United States",
+     "country_code": "US",
+     "address": "4205 River Green Parkway, Duluth, GA 30096",
+     "lat": 34.016225,
+     "lng": -84.16404,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Neuhausen am Rheinfall",
+     "region": "Schaffhausen",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Victor-von-Bruns-Strasse 17, 8212 Neuhausen am Rheinfall",
+     "lat": 47.6792,
+     "lng": 8.62573,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Suite 810, Pacific Century Place, 2A Workers Stadium North Road, Chaoyang District, Beijing 100027",
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Jundiaí",
+     "region": "São Paulo",
+     "country": "Brazil",
+     "country_code": "BR",
+     "address": "Avenida José Alves de Oliveira 3000, Distrito Industrial, Jundiaí, SP 13213-105",
+     "lat": -23.18583,
+     "lng": -46.88389,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sunshine West",
+     "region": "Victoria",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "615 Somerville Road, Sunshine West VIC 3020",
+     "lat": -37.795,
+     "lng": 144.816,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Marktoberdorf",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Johann-Georg-Fendt-Strasse 4, 87616 Marktoberdorf",
+     "lat": 47.767,
+     "lng": 10.617,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beauvais",
+     "region": "Hauts-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": "2 Rue Charles Tellier, 60000 Beauvais",
+     "lat": 49.4303,
+     "lng": 2.0952,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Suolahti",
+     "region": "Central Finland",
+     "country": "Finland",
+     "country_code": "FI",
+     "address": "Valmetinkatu 2, 44201 Suolahti",
+     "lat": 62.56389,
+     "lng": 25.85278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Breganze",
+     "region": "Veneto",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Via F. Laverda 15/17, 36042 Breganze",
+     "lat": 45.7,
+     "lng": 11.567,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Randers",
+     "region": "Central Denmark",
+     "country": "Denmark",
+     "country_code": "DK",
+     "address": "Dronningborg Alle 2, 8930 Randers NØ",
+     "lat": 56.457,
+     "lng": 10.039,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Changzhou",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "No. 508 Changwu South Road, Wujin Hi-Tech Industrial Zone, Changzhou",
+     "lat": 31.811,
+     "lng": 119.974,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kenilworth",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Abbey Park, Stoneleigh, Kenilworth, Warwickshire CV8 2TQ",
+     "lat": 52.341,
+     "lng": -1.566,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Fargo",
+     "region": "North Dakota",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1810 NDSU Research Circle North, Fargo, ND 58102",
+     "lat": 46.8647,
+     "lng": -96.8291,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gurugram",
+     "region": "Haryana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "IRIS Tech Park, Office No. 205(A), Block A, Sohna Road, Sector 48, Gurgaon, Haryana 122018",
+     "lat": 28.4595,
+     "lng": 77.0266,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.agcocorp.com/us/en/home/contact.html",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=4205%20River%20Green%20Parkway%2C%20Duluth%2C%20GA%2030096&benchmark=Public_AR_Current&format=json",
+    "https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&searchText=Victor-von-Bruns-Strasse%2017%208212%20Neuhausen",
+    "https://companiesmarketcap.com/agco/marketcap/",
+    "https://en.wikipedia.org/wiki/AGCO",
+    "https://en.wikipedia.org/wiki/Sunshine_West,_Victoria",
+    "https://www.agcocorp.com/us/en/home/contact/facilities-list.html",
+    "https://en.wikipedia.org/wiki/Marktoberdorf",
+    "https://en.wikipedia.org/wiki/Beauvais",
+    "https://en.wikipedia.org/wiki/Suolahti",
+    "https://en.wikipedia.org/wiki/Breganze",
+    "https://en.wikipedia.org/wiki/Randers",
+    "https://en.wikipedia.org/wiki/Kenilworth",
+    "https://en.wikipedia.org/wiki/Fargo,_North_Dakota"
+   ],
+   "confidence": "high",
+   "id": "agco",
+   "segments": [
+    "m3_auto_cov_3"
+   ]
+  },
+  {
+   "name": "Aisin",
+   "aliases": [
+    "AISIN CORPORATION",
+    "Aisin Seiki"
+   ],
+   "native_name": null,
+   "website": "https://www.aisin.com",
+   "category": "supplier",
+   "tags": [
+    "powertrain",
+    "public"
+   ],
+   "founded": 1949,
+   "hq_city": "Kariya",
+   "hq_country": "Japan",
+   "description": "Japanese supplier of automotive components to carmakers worldwide, including systems for electrified vehicles.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (7259)",
+   "employees": 113292,
+   "founders": [
+    "Kiichiro Toyoda"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Kariya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "2-1 Asahi-machi, Kariya, Aichi 448-8650",
+     "lat": 34.9893,
+     "lng": 137.0021,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Anjo",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Anjo 1st and 2nd Plants, 10 Takane, Fujii-cho, Anjo, Aichi 444-1192",
+     "lat": 34.9587,
+     "lng": 137.0803,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nishio",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Nishio Engine Component Plant and Nishio Die-Casting Plant, 80 Kowari, Minaminakane-cho, Nishio, Aichi 445-0801",
+     "lat": 34.83,
+     "lng": 137.0697,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toyota",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shintoyo Plant, 1 Tennoh, Takaokashin-machi, Toyota, Aichi 473-0921",
+     "lat": 35.0824,
+     "lng": 137.1563,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hekinan",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shinkawa Kinuura Plant, 4-75 Rokuken-cho, Hekinan, Aichi 447-0861",
+     "lat": 34.8847,
+     "lng": 136.9934,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Handa",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Handa Plant and Handa Electronics Plant, 4-29 Nitto-cho, Handa, Aichi 475-0033",
+     "lat": 34.8919,
+     "lng": 136.9381,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Okazaki",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Okazaki Plant and Okazaki Electronics Plant, 6-18 Harayama, Oka-cho, Okazaki, Aichi 444-8564",
+     "lat": 34.9543,
+     "lng": 137.1744,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Gamagori",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Gamagori Plant, 24-3 Hama-cho, Gamagori, Aichi 443-8555",
+     "lat": 34.8431,
+     "lng": 137.2196,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tahara",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tahara Plant, 2-2 Midorigahama, Tahara, Aichi 441-3401",
+     "lat": 34.6687,
+     "lng": 137.2809,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.aisin.com/en/profile/outline/",
+    "https://www.aisin.com/en/profile/factory/",
+    "https://companiesmarketcap.com/aisin-seiki/marketcap/",
+    "https://en.wikipedia.org/wiki/Aisin",
+    "https://en.wikipedia.org/wiki/Kariya,_Aichi",
+    "https://en.wikipedia.org/wiki/Anjō",
+    "https://en.wikipedia.org/wiki/Nishio,_Aichi",
+    "https://en.wikipedia.org/wiki/Hekinan",
+    "https://en.wikipedia.org/wiki/Okazaki,_Aichi",
+    "https://en.wikipedia.org/wiki/Gamagōri",
+    "https://en.wikipedia.org/wiki/Tahara,_Aichi"
+   ],
+   "confidence": "high",
+   "id": "aisin",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Allison Transmission",
+   "aliases": [
+    "Allison Transmission Holdings",
+    "Allison"
+   ],
+   "native_name": null,
+   "website": "https://www.allisontransmission.com",
+   "category": "supplier",
+   "tags": [
+    "powertrain",
+    "public"
+   ],
+   "founded": 1915,
+   "hq_city": "Indianapolis",
+   "hq_country": "United States",
+   "description": "American maker of automatic transmissions and hybrid propulsion systems for commercial vehicles.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (ALSN)",
+   "employees": null,
+   "founders": [
+    "James A. Allison"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Indianapolis",
+     "region": "IN",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 39.7686,
+     "lng": -86.1581,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.allisontransmission.com/company/history---heritage",
+    "https://www.allisontransmission.com/",
+    "https://companiesmarketcap.com/allison-transmission/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "allison-transmission",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Ashok Leyland",
+   "aliases": [
+    "Ashok Leyland Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.ashokleyland.com",
+   "category": "truck_offhighway",
+   "tags": [
+    "trucks",
+    "buses",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Chennai",
+   "hq_country": "India",
+   "description": "Indian maker of trucks and buses, one of the largest bus makers in the world, with nine manufacturing plants.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on National Stock Exchange of India (ASHOKLEY)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": null,
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.ashokleyland.com/in/aboutus",
+    "https://companiesmarketcap.com/ashok-leyland/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "ashok-leyland",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Ather Energy",
+   "aliases": [
+    "Ather Energy Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.atherenergy.com",
+   "category": "ev_maker",
+   "tags": [
+    "two_wheelers",
+    "bev",
+    "public"
+   ],
+   "founded": 2013,
+   "hq_city": "Bengaluru",
+   "hq_country": "India",
+   "description": "Indian maker of electric scooters, including the Ather 450 series and the Rizta.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on National Stock Exchange of India (ATHERENERG) and BSE (544397)",
+   "employees": null,
+   "founders": [
+    "Tarun Mehta",
+    "Swapnil Jain"
+   ],
+   "products": [
+    "Ather 450X",
+    "Ather Rizta"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Bengaluru",
+     "region": "Karnataka",
+     "country": "India",
+     "country_code": "IN",
+     "address": "3rd Floor, Tower D, IBC Knowledge Park, 4/1 Bannerghatta Main Road, Bengaluru 560029",
+     "lat": 12.9716,
+     "lng": 77.5946,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/335800SZ7EUDQVUICH52",
+    "https://companiesmarketcap.com/india/largest-companies-in-india-by-market-cap/?page=2",
+    "https://en.wikipedia.org/wiki/Ather_Energy",
+    "https://www.atherenergy.com/"
+   ],
+   "confidence": "high",
+   "id": "ather-energy",
+   "segments": [
+    "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Autoliv",
+   "aliases": [
+    "Autoliv Inc",
+    "Autoliv, Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.autoliv.com",
+   "category": "supplier",
+   "tags": [
+    "electronics",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Stockholm",
+   "hq_country": "Sweden",
+   "description": "Swedish-American maker of automotive safety systems, including seatbelts, airbags and steering wheels, for carmakers worldwide.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on NYSE (ALV) and Nasdaq Stockholm (ALIV SDB)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Seatbelts",
+    "Airbags",
+    "Steering Wheels"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Stockholm",
+     "region": "Stockholm County",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Klarabergsviadukten 70, Section D, 111 64 Stockholm",
+     "lat": 59.3293,
+     "lng": 18.0686,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.autoliv.com/contact-us",
+    "https://www.autoliv.com/company",
+    "https://companiesmarketcap.com/autoliv/marketcap/",
+    "https://en.wikipedia.org/wiki/Autoliv"
+   ],
+   "confidence": "high",
+   "id": "autoliv",
+   "segments": [
+    "m3_auto_cov_3"
+   ]
+  },
+  {
+   "name": "Avis Budget Group",
+   "aliases": [
+    "Avis Budget Group, Inc.",
+    "Avis",
+    "Budget"
+   ],
+   "native_name": null,
+   "website": "https://www.avisbudgetgroup.com",
+   "category": "autonomy_mobility",
+   "tags": [
+    "car_rental",
+    "car_sharing",
+    "public"
+   ],
+   "founded": 2006,
+   "hq_city": "Parsippany",
+   "hq_country": "United States",
+   "description": "US car and truck rental group operating the Avis, Budget, Payless and Zipcar brands worldwide.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (CAR)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Avis",
+    "Budget",
+    "Zipcar",
+    "Payless",
+    "Budget Truck Rental"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Parsippany",
+     "region": "New Jersey",
+     "country": "United States",
+     "country_code": "US",
+     "address": "379 Interpace Parkway, Parsippany, NJ 07054",
+     "lat": 40.859636,
+     "lng": -74.423348,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/529900E95812SYWMCE44",
+    "https://companiesmarketcap.com/avis-budget-group/marketcap/",
+    "https://en.wikipedia.org/wiki/Avis_Budget_Group"
+   ],
+   "confidence": "medium",
+   "id": "avis-budget-group",
+   "segments": [
+    "m3_auto_cov_3"
+   ]
+  },
+  {
+   "name": "Bajaj Auto",
+   "aliases": [
+    "Bajaj Auto Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.bajajauto.com",
+   "category": "automaker",
+   "tags": [
+    "motorcycles",
+    "two_wheelers",
+    "public"
+   ],
+   "founded": 1945,
+   "hq_city": "Pune",
+   "hq_country": "India",
+   "description": "Indian maker of motorcycles and three-wheeler vehicles.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on National Stock Exchange of India (BAJAJ-AUTO) and BSE (532977)",
+   "employees": null,
+   "founders": [
+    "Jamnalal Bajaj"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Pune",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Bajaj Auto Limited Complex, Mumbai-Pune Road, Akurdi, Pune 411035",
+     "lat": 18.5211,
+     "lng": 73.8553,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/335800DLAO5NCNN8G863",
+    "https://companiesmarketcap.com/india/largest-companies-in-india-by-market-cap/",
+    "https://en.wikipedia.org/wiki/Bajaj_Auto",
+    "https://www.bajajauto.com/"
+   ],
+   "confidence": "high",
+   "id": "bajaj-auto",
+   "segments": [
+    "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Bharat Forge",
+   "aliases": [
+    "Bharat Forge Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.bharatforge.com",
+   "category": "supplier",
+   "tags": [
+    "chassis",
+    "powertrain",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Pune",
+   "hq_country": "India",
+   "description": "Indian maker of forged and machined components for the automotive and industrial sectors, including defence.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on National Stock Exchange of India (BHARATFORG)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Pune",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Mundhwa, Pune Cantonment, Pune 411036",
+     "lat": 18.5211,
+     "lng": 73.8553,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/3358009U5Z2BU2X3L230",
+    "https://www.bharatforge.com/company/office-overview",
+    "https://companiesmarketcap.com/bharat-forge/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "bharat-forge",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "BorgWarner",
+   "aliases": [
+    "BorgWarner Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.borgwarner.com",
+   "category": "supplier",
+   "tags": [
+    "powertrain",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Auburn Hills",
+   "hq_country": "United States",
+   "description": "American supplier of vehicle propulsion components and systems, with technical centres and plants worldwide.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (BWA)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Auburn Hills",
+     "region": "MI",
+     "country": "United States",
+     "country_code": "US",
+     "address": "World Headquarters, 3850 Hamlin Rd, Auburn Hills, MI 48326",
+     "lat": 42.6875,
+     "lng": -83.2342,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Kokomo",
+     "region": "IN",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Kokomo Technical Center, 2151 East Lincoln Rd. / 2915 Goyer Rd., Kokomo, IN 46902",
+     "lat": 40.4822,
+     "lng": -86.1317,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ithaca",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Production Plant and Technical Center, 800 Warren Road, Ithaca, NY 14850",
+     "lat": 42.4433,
+     "lng": -76.5,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Arden",
+     "region": "NC",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Production Plant and Technical Center, 1849 Brevard Road, Arden, NC 28704",
+     "lat": 35.4661,
+     "lng": -82.5164,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nuremberg",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Technical Center, Hugo-Junkers-Str. 13, 90411 Nuremberg",
+     "lat": 49.4539,
+     "lng": 11.0775,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Markdorf",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Production Plant and Technical Center, Planckstrasse 4+6, 88677 Markdorf",
+     "lat": 47.7208,
+     "lng": 9.3917,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Brügg",
+     "region": "Bern",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Technical Center, Industriestrasse 37, 2555 Brügg",
+     "lat": 47.1167,
+     "lng": 7.2833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bascharage",
+     "region": "Capellen",
+     "country": "Luxembourg",
+     "country_code": "LU",
+     "address": "Technical Center, 274 Avenue de Luxembourg, L-4940 Hautcharage",
+     "lat": 49.5667,
+     "lng": 5.9167,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Krakow",
+     "region": "Lesser Poland",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "Technical Center, Kraków Ocean Business Park, Pana Tadeusza 4, 30-727 Krakow",
+     "lat": 50.0614,
+     "lng": 19.9372,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Daegu",
+     "region": "Daegu",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "Technical Center, 1266-20 Engam-ri Guji-myeon, Daegu",
+     "lat": 35.8717,
+     "lng": 128.6017,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Technical Center, No. 1188 Zi Xing Road, Minhang District, Shanghai",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ningbo",
+     "region": "Zhejiang",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Production Plant and Technical Center, No. 188 Jingu Zhong Rd. (West), Yinzhou District, Ningbo 315104",
+     "lat": 29.869,
+     "lng": 121.554,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ciudad Juárez",
+     "region": "Chihuahua",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Technical Center, Av. Hermanos Escobar #5756-1, Col. Fovissste Chamizal, Juarez, Chihuahua 32310",
+     "lat": 31.745,
+     "lng": -106.485,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.borgwarner.com/company/locations",
+    "https://api.gleif.org/api/v1/lei-records/549300DSFX2IE88NSX47",
+    "https://companiesmarketcap.com/borgwarner/marketcap/",
+    "https://en.wikipedia.org/wiki/Auburn_Hills,_Michigan",
+    "https://en.wikipedia.org/wiki/Kokomo,_Indiana",
+    "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+    "https://en.wikipedia.org/wiki/Arden,_North_Carolina",
+    "https://en.wikipedia.org/wiki/Markdorf",
+    "https://en.wikipedia.org/wiki/Brügg",
+    "https://en.wikipedia.org/wiki/Bascharage"
+   ],
+   "confidence": "high",
+   "id": "borgwarner",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Bosch",
+   "aliases": [
+    "Robert Bosch GmbH",
+    "Bosch Group",
+    "Robert Bosch"
+   ],
+   "native_name": null,
+   "website": "https://www.bosch.com",
+   "category": "supplier",
+   "tags": [
+    "powertrain",
+    "electronics"
+   ],
+   "founded": 1886,
+   "hq_city": "Gerlingen",
+   "hq_country": "Germany",
+   "description": "German engineering and technology group whose largest business sector is mobility, supplying vehicle parts, systems and software to carmakers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 412800,
+   "founders": [
+    "Robert Bosch"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Gerlingen",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Robert-Bosch-Platz 1, 70839 Gerlingen",
+     "lat": 48.8,
+     "lng": 9.06528,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "Bishan: regional headquarters for Southeast Asia and regional research and technology center for Asia Pacific",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Istanbul",
+     "region": "Istanbul",
+     "country": "Türkiye",
+     "country_code": "TR",
+     "address": "Küçükyalı: corporate headquarters for Türkiye and the Middle East",
+     "lat": 41.0064,
+     "lng": 28.9759,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ho Chi Minh City",
+     "region": "Ho Chi Minh City",
+     "country": "Vietnam",
+     "country_code": "VN",
+     "address": "Bosch Global Software Technologies Vietnam (software development center)",
+     "lat": 10.8231,
+     "lng": 106.6297,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/529900F0LT5OP4SV6122",
+    "https://www.bosch.com/company/facts-and-figures/",
+    "https://www.bosch.com/company/",
+    "https://www.bosch.com/contact/"
+   ],
+   "confidence": "high",
+   "id": "bosch",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Bridgestone",
+   "aliases": [
+    "Bridgestone Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.bridgestone.com",
+   "category": "supplier",
+   "tags": [
+    "tyres",
+    "public"
+   ],
+   "founded": 1931,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Japanese tyre maker producing passenger car, truck and bus, and off-the-road mining and construction tyres.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (5108)",
+   "employees": 115716,
+   "founders": [
+    "Shojiro Ishibashi"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-1, Kyobashi 3-chome, Chuo-ku, Tokyo 104-8340",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Zaventem",
+     "region": "Flemish Brabant",
+     "country": "Belgium",
+     "country_code": "BE",
+     "address": "Bridgestone Europe NV/SA, Zaventem (regional head office, Europe, Middle East and Africa)",
+     "lat": 50.86667,
+     "lng": 4.46667,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "Bridgestone Asia Pacific Pte. Ltd., Singapore (regional head office)",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Yokohama",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Chemical & Industrial Products Technology Center, Yokohama",
+     "lat": 35.4442,
+     "lng": 139.6381,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Rome",
+     "region": "Lazio",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Technology center, Rome",
+     "lat": 41.8933,
+     "lng": 12.4828,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Wuxi",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Technology center, Wuxi",
+     "lat": 31.5492,
+     "lng": 120.0572,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Pathum Thani",
+     "region": "Pathum Thani",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "Technology center, Pathum Thani",
+     "lat": 14.05,
+     "lng": 100.4833,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bilbao",
+     "region": "Basque Country",
+     "country": "Spain",
+     "country_code": "ES",
+     "address": "Tire plant, Bilbao",
+     "lat": 43.2569,
+     "lng": -2.9236,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Poznań",
+     "region": "Greater Poland",
+     "country": "Poland",
+     "country_code": "PL",
+     "address": "Tire plant, Poznań",
+     "lat": 52.40833,
+     "lng": 16.93361,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bari",
+     "region": "Apulia",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Tire plant, Bari",
+     "lat": 41.12528,
+     "lng": 16.86667,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.bridgestone.com/corporate/profile/",
+    "https://companiesmarketcap.com/bridgestone/marketcap/",
+    "https://www.bridgestone.com/corporate/locations/hq/",
+    "https://www.bridgestone.com/corporate/locations/rd/",
+    "https://www.bridgestone.com/corporate/locations/tire/europe.html"
+   ],
+   "confidence": "high",
+   "id": "bridgestone",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "BYD",
+   "aliases": [
+    "BYD Company",
+    "BYD Company Limited"
+   ],
+   "native_name": "比亚迪股份有限公司",
+   "website": "https://www.bydglobal.com",
+   "category": "automaker",
+   "tags": [
+    "passenger_cars",
+    "suvs",
+    "bev",
+    "phev",
+    "public"
+   ],
+   "founded": 1995,
+   "hq_city": "Shenzhen",
+   "hq_country": "China",
+   "description": "Chinese maker of battery-electric and plug-in hybrid passenger cars, which also makes buses, batteries and electronics.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Hong Kong Stock Exchange (1211) and Shenzhen Stock Exchange (002594)",
+   "employees": null,
+   "founders": [
+    "Wang Chuanfu",
+    "Lu Xiangyang"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Shenzhen",
+     "region": "Guangdong",
+     "country": "China",
+     "country_code": "CN",
+     "address": "1 Yan'an Road, Kuichong Subdistrict, Dapeng New District, Shenzhen, Guangdong 518119",
+     "lat": 22.5431,
+     "lng": 114.0579,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/5299005557VL7ULJ7A69",
+    "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
+    "https://en.wikipedia.org/wiki/BYD_Company",
+    "https://www.bydglobal.com/en/"
+   ],
+   "confidence": "high",
+   "id": "byd",
+   "segments": [
+    "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "CATL",
+   "aliases": [
+    "Contemporary Amperex Technology"
+   ],
+   "native_name": null,
+   "website": "https://www.catl.com",
+   "category": "battery",
+   "tags": [
+    "energy_storage",
+    "public"
+   ],
+   "founded": 2011,
+   "hq_city": "Ningde",
+   "hq_country": "China",
+   "description": "Chinese maker of lithium-ion battery cells, modules and packs for electric vehicles and energy storage systems.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shenzhen Stock Exchange (300750) and Hong Kong Stock Exchange (3750)",
+   "employees": null,
+   "founders": [
+    "Robin Zeng"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Ningde",
+     "region": "Fujian",
+     "country": "China",
+     "country_code": "CN",
+     "address": "No. 2, Xingang Road, Zhangwan Town, Jiaocheng District, Ningde, Fujian, China",
+     "lat": 26.6662,
+     "lng": 119.5477,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.catl.com/en/contactus/",
+    "https://en.wikipedia.org/wiki/CATL",
+    "https://en.wikipedia.org/wiki/Ningde",
+    "https://companiesmarketcap.com/catl/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "catl",
+   "segments": [
+    "m1_auto_cov_1"
+   ]
+  },
+  {
+   "name": "CNH",
+   "aliases": [
+    "CNH Industrial",
+    "CNH Industrial N.V."
+   ],
+   "native_name": null,
+   "website": "https://www.cnh.com",
+   "category": "truck_offhighway",
+   "tags": [
+    "agriculture",
+    "construction",
+    "public"
+   ],
+   "founded": 2013,
+   "hq_city": "Basildon",
+   "hq_country": "United Kingdom",
+   "description": "Maker of agricultural machinery and construction equipment, with related financial services.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (CNH)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Basildon",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Cranes Farm Road, Basildon SS14 3AD",
+     "lat": 51.58,
+     "lng": 0.49,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300WGC2HZ5J67V817",
+    "https://www.cnh.com/Our-Company",
+    "https://companiesmarketcap.com/cnh-industrial/marketcap/",
+    "https://en.wikipedia.org/wiki/CNH_Industrial"
+   ],
+   "confidence": "high",
+   "id": "cnh",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Continental",
+   "aliases": [
+    "Continental AG"
+   ],
+   "native_name": null,
+   "website": "https://www.continental.com",
+   "category": "supplier",
+   "tags": [
+    "tyres",
+    "public"
+   ],
+   "founded": 1871,
+   "hq_city": "Hanover",
+   "hq_country": "Germany",
+   "description": "German maker of tyres and, through its industrial unit, of rubber and plastics products for vehicle makers, industry and end customers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Frankfurt Stock Exchange (CON)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Hanover",
+     "region": "Lower Saxony",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 52.367,
+     "lng": 9.717,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.continental.com/en/press/studies-publications/figures-data-facts/",
+    "https://en.wikipedia.org/wiki/Continental_AG",
+    "https://companiesmarketcap.com/continental/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "continental",
+   "segments": [
+    "m1_auto_cov_1"
+   ]
+  },
+  {
+   "name": "Daimler Truck",
+   "aliases": [
+    "Daimler Truck Holding AG",
+    "Daimler Truck AG"
+   ],
+   "native_name": null,
+   "website": "https://www.daimlertruck.com",
+   "category": "truck_offhighway",
+   "tags": [
+    "trucks",
+    "buses",
+    "public"
+   ],
+   "founded": 2019,
+   "hq_city": "Leinfelden-Echterdingen",
+   "hq_country": "Germany",
+   "description": "German maker of light, medium and heavy-duty trucks, city and intercity buses, coaches and bus chassis, with financial services for its customers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Frankfurt Stock Exchange (DTG)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Leinfelden-Echterdingen",
+     "region": "Baden-Württemberg",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Fasanenweg 10, 70771 Leinfelden-Echterdingen",
+     "lat": 48.6928,
+     "lng": 9.1428,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/529900PW78JIYOUBSR24",
+    "https://www.daimlertruck.com/en/company/locations",
+    "https://companiesmarketcap.com/daimler-truck/marketcap/",
+    "https://en.wikipedia.org/wiki/Daimler_Truck",
+    "https://en.wikipedia.org/wiki/Leinfelden-Echterdingen"
+   ],
+   "confidence": "high",
+   "id": "daimler-truck",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Deere & Company",
+   "aliases": [
+    "John Deere",
+    "Deere"
+   ],
+   "native_name": null,
+   "website": "https://www.deere.com",
+   "category": "truck_offhighway",
+   "tags": [
+    "agriculture",
+    "construction",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Moline",
+   "hq_country": "United States",
+   "description": "American maker of agricultural and construction machinery sold under the John Deere brand.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (DE)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Moline",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": "1 John Deere Place, Moline, IL 61265",
+     "lat": 41.4823,
+     "lng": -90.4934,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/PWFTNG3EI0Y73OXWDH08",
+    "https://companiesmarketcap.com/deere-company/marketcap/",
+    "https://en.wikipedia.org/wiki/Moline,_Illinois"
+   ],
+   "confidence": "high",
+   "id": "deere-company",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Dongfeng Motor Corporation",
+   "aliases": [
+    "Dongfeng Motor Group",
+    "Dongfeng",
+    "DFM"
+   ],
+   "native_name": "东风汽车集团有限公司",
+   "website": "https://www.dfmc.com.cn",
+   "category": "automaker",
+   "tags": [
+    "passenger_cars",
+    "trucks",
+    "bev",
+    "military_vehicles",
+    "state_owned"
+   ],
+   "founded": 1969,
+   "hq_city": "Wuhan",
+   "hq_country": "China",
+   "description": "Chinese state-owned vehicle maker that builds, sells and services passenger cars, commercial vehicles and new-energy vehicles, including the Voyah and Mengshi brands.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Wuhan",
+     "region": "Hubei",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 30.595,
+     "lng": 114.2975,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.dfmc.com.cn/dfmc/gywm/qygk/qyjs/index.html",
+    "https://en.wikipedia.org/wiki/Dongfeng_Motor_Corporation"
+   ],
+   "confidence": "medium",
+   "id": "dongfeng-motor-corporation",
+   "segments": [
+    "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Exedy",
+   "aliases": [
+    "EXEDY Corporation"
+   ],
+   "native_name": "株式会社エクセディ",
+   "website": "https://www.exedy.com/en/",
+   "category": "supplier",
+   "tags": [
+    "powertrain"
+   ],
+   "founded": 1950,
+   "hq_city": "Neyagawa",
+   "hq_country": "Japan",
+   "description": "Japanese maker of manual clutches, torque converters, motorcycle clutches and parts for construction and agricultural machinery.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 14137,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Neyagawa",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-1-1 Kidamotomiya, Neyagawa, Osaka 572-8570",
+     "lat": 34.7667,
+     "lng": 135.6333,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Van Buren Township",
+     "region": "Michigan",
+     "country": "United States",
+     "country_code": "US",
+     "address": "8601 Haggerty Road, Van Buren Township, MI 48111",
+     "lat": 42.240251,
+     "lng": -83.445311,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Runcorn",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Unit 2, Rokeby Court, Manor Park, Runcorn, Cheshire WA7 1RW",
+     "lat": 53.3417,
+     "lng": -2.7313,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chonburi",
+     "region": "Chonburi",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "700/316 Moo 6, Bangna-Trad Road, Don Hua Roh, Muang, Chonburi 20000",
+     "lat": 13.3611,
+     "lng": 100.985,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Karawang",
+     "region": "West Java",
+     "country": "Indonesia",
+     "country_code": "ID",
+     "address": "Jl. Permata V Lot EE 3, Kawasan Industri KIIC, Karawang 41361",
+     "lat": -6.302,
+     "lng": 107.3046,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Aurangabad",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Plot No. L-4, MIDC Industrial Area, Chikalthana, Aurangabad 431 210",
+     "lat": 19.88,
+     "lng": 75.32,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Greater Noida",
+     "region": "Uttar Pradesh",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Plot No. 9, Udyog Kendra Industrial Area, Greater Noida 201 304",
+     "lat": 28.47,
+     "lng": 77.51,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chongqing",
+     "region": "Chongqing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "No. 4 Longjing Road, North New Economic Development Zone, Chongqing 401122",
+     "lat": 29.5637,
+     "lng": 106.5504,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "1399 Chenqiao Road, Fengxian District, Shanghai 201401",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": "Singapore",
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "45 Ubi Road 1 #02-01, Singapore 408696",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Melbourne",
+     "region": "Victoria",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "21 Fiveways Boulevard, Keysborough, Victoria 3173",
+     "lat": -37.8136,
+     "lng": 144.9631,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Auckland",
+     "region": "Auckland",
+     "country": "New Zealand",
+     "country_code": "NZ",
+     "address": "151 Wairau Road, Glenfield, Auckland",
+     "lat": -36.8485,
+     "lng": 174.7633,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bangkok",
+     "region": "Bangkok",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": "127,129,129/1 Chaloem Phrakiat Ratchakan Thi 9 Rd, Dok Mai, Prawet, Bangkok 10250",
+     "lat": 13.7563,
+     "lng": 100.5018,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/35380047PHY08BBD5M18",
+    "https://www.exedy.com/en/company/outline.html",
+    "https://en.wikipedia.org/wiki/Neyagawa,_Osaka",
+    "https://www.exedy.com/en/company/global.html",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=8601%20Haggerty%20Road%2C%20Van%20Buren%20Township%2C%20MI%2048111&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "high",
+   "id": "exedy",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "General Motors",
+   "aliases": [
+    "GM",
+    "General Motors Company"
+   ],
+   "native_name": null,
+   "website": "https://www.gm.com",
+   "category": "automaker",
+   "tags": [
+    "passenger_cars",
+    "suvs",
+    "pickups",
+    "bev",
+    "adas",
+    "military_vehicles",
+    "public"
+   ],
+   "founded": 1908,
+   "hq_city": "Detroit",
+   "hq_country": "United States",
+   "description": "American automaker that designs, builds and sells cars, pickups, SUVs and commercial vehicles, including electric models, with driver-assistance systems.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (GM)",
+   "employees": null,
+   "founders": [
+    "William C. Durant"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Detroit",
+     "region": "MI",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.3317,
+     "lng": -83.0458,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.gm.com/",
+    "https://en.wikipedia.org/wiki/General_Motors",
+    "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/"
+   ],
+   "confidence": "high",
+   "id": "general-motors",
+   "segments": [
+    "m1_auto_cov_1"
+   ]
+  },
+  {
+   "name": "Gentex",
+   "aliases": [
+    "Gentex Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.gentex.com",
+   "category": "supplier",
+   "tags": [
+    "electronics",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Zeeland",
+   "hq_country": "United States",
+   "description": "US automotive electronics maker best known for automatic-dimming rearview mirrors and the HomeLink system.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (GNTX)",
+   "employees": null,
+   "founders": [],
+   "products": [
+    "HomeLink"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Zeeland",
+     "region": "Michigan",
+     "country": "United States",
+     "country_code": "US",
+     "address": "600 N. Centennial St., Zeeland, MI 49464",
+     "lat": 42.822579,
+     "lng": -86.012126,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300S3UD8XV1MN0287",
+    "https://companiesmarketcap.com/gentex/marketcap/",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=600%20N%20Centennial%20St%2C%20Zeeland%2C%20MI%2049464&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "medium",
+   "id": "gentex",
+   "segments": [
+    "m3_auto_cov_3"
+   ]
+  },
+  {
+   "name": "Hankook Tire & Technology",
+   "aliases": [
+    "Hankook Tire",
+    "Hankook"
+   ],
+   "native_name": "한국타이어앤테크놀로지",
+   "website": "https://www.hankooktire.com",
+   "category": "supplier",
+   "tags": [
+    "tyres",
+    "public"
+   ],
+   "founded": 1941,
+   "hq_city": "Seongnam",
+   "hq_country": "South Korea",
+   "description": "South Korean tyre maker selling tyres under the Hankook and Laufenn brands.",
+   "parent": "Hankook & Company",
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Korea Exchange (161390)",
+   "employees": null,
+   "founders": [
+    "Cho Hong-jai"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Seongnam",
+     "region": "Gyeonggi",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "286 Pangyo-ro, Bundang-gu, Seongnam-si, Gyeonggi-do 13494",
+     "lat": 37.433,
+     "lng": 127.15,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/9884001BIEVM09M7AH02",
+    "https://companiesmarketcap.com/hankook-tire/marketcap/",
+    "https://en.wikipedia.org/wiki/Hankook_Tire"
+   ],
+   "confidence": "high",
+   "id": "hankook-tire-technology",
+   "segments": [
+    "m3_auto_cov_3"
+   ]
+  },
+  {
+   "name": "Hero MotoCorp",
+   "aliases": [
+    "Hero MotoCorp Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.heromotocorp.com",
+   "category": "automaker",
+   "tags": [
+    "motorcycles",
+    "two_wheelers",
+    "public"
+   ],
+   "founded": 1984,
+   "hq_city": "New Delhi",
+   "hq_country": "India",
+   "description": "Indian maker of motorcycles and scooters, with zonal and regional sales offices across India.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on National Stock Exchange of India (HEROMOTOCO) and BSE (500182)",
+   "employees": null,
+   "founders": [
+    "Brijmohan Lall Munjal"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New Delhi",
+     "region": "Delhi",
+     "country": "India",
+     "country_code": "IN",
+     "address": "The Grand Plaza, Plot No. 2, Nelson Mandela Road, Vasant Kunj, Phase II, New Delhi 110070",
+     "lat": 28.6139,
+     "lng": 77.209,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Gurugram",
+     "region": "Haryana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "18th Floor, Two Horizon Center, DLF City Phase 5, Gurugram 122002",
+     "lat": 28.4595,
+     "lng": 77.0266,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bengaluru",
+     "region": "Karnataka",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Skav 909 Lavelle Building, Richmond Road, Shanthala Nagar, Ashok Nagar, Bengaluru 560025",
+     "lat": 12.9716,
+     "lng": 77.5946,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kolkata",
+     "region": "West Bengal",
+     "country": "India",
+     "country_code": "IN",
+     "address": "10th Floor, Martin Burn Business Park, BP3, Salt Lake, Sector V, Kolkata 700091",
+     "lat": 22.5726,
+     "lng": 88.3639,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.heromotocorp.com/en-in/company/contact-us.html",
+    "https://api.gleif.org/api/v1/lei-records/335800Q49FBMZJTRLK49",
+    "https://companiesmarketcap.com/india/largest-companies-in-india-by-market-cap/?page=2",
+    "https://en.wikipedia.org/wiki/Hero_MotoCorp"
+   ],
+   "confidence": "high",
+   "id": "hero-motocorp",
+   "segments": [
+    "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Honda",
+   "aliases": [
+    "Honda Motor Co., Ltd.",
+    "Honda Motor"
+   ],
+   "native_name": "本田技研工業株式会社",
+   "website": "https://global.honda/en/",
+   "category": "automaker",
+   "tags": [
+    "passenger_cars",
+    "suvs",
+    "motorcycles",
+    "two_wheelers",
+    "public"
+   ],
+   "founded": 1948,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Japanese maker of motorcycles, passenger cars and SUVs, and power products.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (7267) and New York Stock Exchange (HMC)",
+   "employees": null,
+   "founders": [
+    "Soichiro Honda"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "2-2-3 Toranomon, Minato-ku, Tokyo 105-8404",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300P7ZYCQJ36CCS16",
+    "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
+    "https://en.wikipedia.org/wiki/Honda",
+    "https://global.honda/en/"
+   ],
+   "confidence": "high",
+   "id": "honda",
+   "segments": [
+    "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Hyundai Motor Company",
+   "aliases": [
+    "Hyundai Motor",
+    "Hyundai"
+   ],
+   "native_name": "현대자동차",
+   "website": "https://www.hyundai.com/worldwide/en",
+   "category": "automaker",
+   "tags": [
+    "passenger_cars",
+    "suvs",
+    "bev",
+    "fuel_cell",
+    "public"
+   ],
+   "founded": 1967,
+   "hq_city": "Seoul",
+   "hq_country": "South Korea",
+   "description": "South Korean carmaker that builds and sells passenger cars, SUVs and commercial vehicles, including electric and fuel-cell models, under the Hyundai and Genesis brands.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Korea Exchange (005380)",
+   "employees": null,
+   "founders": [
+    "Chung Ju-yung"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Seoul",
+     "region": "Seoul",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "12 Heolleung-ro, Seocho-gu, Seoul 06797",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/9884004RQX8PRBXQ8S60",
+    "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
+    "https://en.wikipedia.org/wiki/Hyundai_Motor_Company",
+    "https://www.hyundai.com/worldwide/en"
+   ],
+   "confidence": "high",
+   "id": "hyundai-motor-company",
+   "segments": [
+    "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Isuzu",
+   "aliases": [
+    "Isuzu Motors Limited",
+    "Isuzu Motors"
+   ],
+   "native_name": "いすゞ自動車株式会社",
+   "website": "https://www.isuzu-global.com",
+   "category": "truck_offhighway",
+   "tags": [
+    "trucks",
+    "buses",
+    "powertrain",
+    "public",
+    "pickups"
+   ],
+   "founded": 1934,
+   "hq_city": "Yokohama",
+   "hq_country": "Japan",
+   "description": "Japanese maker of light-, medium- and heavy-duty trucks, buses and automotive diesel engines.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (7202)",
+   "employees": 43005,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Yokohama",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-2-5 Takashima, Nishi-ku, Yokohama, Kanagawa 220-8720",
+     "lat": 35.4442,
+     "lng": 139.6381,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Fujisawa",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Fujisawa Plant, 8 Tsuchidana, Fujisawa, Kanagawa 252-0881",
+     "lat": 35.35,
+     "lng": 139.467,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tochigi",
+     "region": "Tochigi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Tochigi Plant, 2691 Hakuchu, Ohira-cho, Tochigi, Tochigi 329-4424",
+     "lat": 36.381333,
+     "lng": 139.73028,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/529900C0QSXVCC7AR494",
+    "https://www.isuzu-global.com/en/company/profile.html",
+    "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
+    "https://en.wikipedia.org/wiki/Isuzu_Motors",
+    "https://companiesmarketcap.com/isuzu/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "isuzu",
+   "segments": [
+    "m2_auto_cov_makers",
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "JTEKT",
+   "aliases": [
+    "JTEKT Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.jtekt.co.jp/e/",
+   "category": "supplier",
+   "tags": [
+    "chassis"
+   ],
+   "founded": null,
+   "hq_city": "Kariya",
+   "hq_country": "Japan",
+   "description": "Japanese maker of automotive steering and driveline systems, bearings, and machine tools.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 43233,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Kariya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-1 Asahi-machi, Kariya, Aichi Prefecture 448-8652",
+     "lat": 34.9893,
+     "lng": 137.0021,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Kashihara",
+     "region": "Nara",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Automotive Business Unit operations headquarters, 333 Toichicho, Kashihara, Nara 634-8555",
+     "lat": 34.5094,
+     "lng": 135.8092,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.jtekt.co.jp/e/company/profile.html",
+    "https://www.jtekt.co.jp/e/company/japan.html",
+    "https://en.wikipedia.org/wiki/Kariya,_Aichi",
+    "https://en.wikipedia.org/wiki/Kashihara,_Nara"
+   ],
+   "confidence": "high",
+   "id": "jtekt",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Kia",
+   "aliases": [
+    "Kia Corporation",
+    "Kia Motors"
+   ],
+   "native_name": "기아 주식회사",
+   "website": "https://worldwide.kia.com/en",
+   "category": "automaker",
+   "tags": [
+    "passenger_cars",
+    "suvs",
+    "bev",
+    "public"
+   ],
+   "founded": 1944,
+   "hq_city": "Seoul",
+   "hq_country": "South Korea",
+   "description": "South Korean carmaker in the Hyundai Motor Group that builds and sells passenger cars, SUVs and electric vehicles worldwide.",
+   "parent": "Hyundai Motor Company",
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Korea Exchange (000270)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Seoul",
+     "region": "Seoul",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "Hyundai Kia Automotive Building, 12 Heolleung-ro, Seocho-gu, Seoul 06797",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/988400V8MJK9N7OI5X76",
+    "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
+    "https://en.wikipedia.org/wiki/Kia",
+    "https://worldwide.kia.com/en"
+   ],
+   "confidence": "high",
+   "id": "kia",
+   "segments": [
+    "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Koito",
+   "aliases": [
+    "Koito Manufacturing",
+    "KOITO MANUFACTURING CO., LTD."
+   ],
+   "native_name": null,
+   "website": "https://www.koito.co.jp/english/",
+   "category": "supplier",
+   "tags": [
+    "lighting",
+    "public"
+   ],
+   "founded": 1915,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Japanese maker of automotive lighting equipment for carmakers worldwide.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (7276)",
+   "employees": 21507,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Sumitomo Fudosan Osaki Twin Bldg. East, 5-1-18, Kitashinagawa, Shinagawa-ku, Tokyo 141-0001",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.koito.co.jp/english/corp/profile/",
+    "https://companiesmarketcap.com/koito-manufacturing/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "koito",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Komatsu",
+   "aliases": [
+    "Komatsu Ltd."
+   ],
+   "native_name": null,
+   "website": "https://www.komatsu.jp/en",
+   "category": "truck_offhighway",
+   "tags": [
+    "construction",
+    "mining",
+    "public"
+   ],
+   "founded": 1921,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Japanese maker of construction and mining equipment, with related services and solutions.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (6301)",
+   "employees": 67279,
+   "founders": [
+    "Meitaro Takeuchi"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shiodome Building, 1-2-20, Kaigan, Minato-ku, Tokyo 105-8316",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Chicago",
+     "region": "Illinois",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Komatsu America Corp., 8770 W. Bryn Mawr Ave., Suite 100, Chicago, IL 60631",
+     "lat": 41.981024,
+     "lng": -87.844996,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Santiago",
+     "region": "Santiago Metropolitan",
+     "country": "Chile",
+     "country_code": "CL",
+     "address": "Komatsu Holding South America Ltda., Avenida Américo Vespucio 0631, Quilicura, Santiago",
+     "lat": -33.4375,
+     "lng": -70.65,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Düsseldorf",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Komatsu Germany GmbH, Mining Division, Forststrasse 29, 40597 Düsseldorf",
+     "lat": 51.2256,
+     "lng": 6.7767,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hanover",
+     "region": "Lower Saxony",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Komatsu Germany GmbH, Construction Division, Hanomagstraße 15, 30449 Hanover",
+     "lat": 52.367,
+     "lng": 9.717,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Sydney",
+     "region": "New South Wales",
+     "country": "Australia",
+     "country_code": "AU",
+     "address": "Komatsu Australia Pty. Ltd., 50-60 Fairfield Street, Fairfield East NSW 2165",
+     "lat": -33.8678,
+     "lng": 151.21,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tucson",
+     "region": "Arizona",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Mining Technology Solutions, 3289 E. Hemisphere Loop, Tucson, AZ 85706",
+     "lat": 32.2219,
+     "lng": -110.9714,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Germiston",
+     "region": "Gauteng",
+     "country": "South Africa",
+     "country_code": "ZA",
+     "address": "Komatsu South Africa (Pty) Ltd., 17 Brickfield Road, Sunnyrock, Germiston 1401",
+     "lat": -26.2309,
+     "lng": 28.1772,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Mexico City",
+     "region": "Mexico City",
+     "country": "Mexico",
+     "country_code": "MX",
+     "address": "Komatsu Maquinarias México, Juan Salvador Agraz No. 50, piso 4, Santa Fe, Cuajimalpa, 05348 Mexico City",
+     "lat": 19.4326,
+     "lng": -99.1332,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Auckland",
+     "region": "Auckland",
+     "country": "New Zealand",
+     "country_code": "NZ",
+     "address": "Komatsu New Zealand Ltd., 19 Offenhauser Drive, East Tamaki, Auckland 2013",
+     "lat": -36.8485,
+     "lng": 174.7633,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.komatsu.jp/en/aboutus/profile",
+    "https://www.komatsu.jp/en/aboutus",
+    "https://companiesmarketcap.com/komatsu/marketcap/",
+    "https://www.komatsu.jp/en/aboutus/locations"
+   ],
+   "confidence": "high",
+   "id": "komatsu",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Kubota",
+   "aliases": [
+    "Kubota Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.kubota.com",
+   "category": "truck_offhighway",
+   "tags": [
+    "agriculture",
+    "construction",
+    "public"
+   ],
+   "founded": 1890,
+   "hq_city": "Osaka",
+   "hq_country": "Japan",
+   "description": "Japanese maker of farm machinery, construction equipment and engines, also active in water and environmental infrastructure.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (6326)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Osaka",
+     "region": "Osaka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Grand Green Osaka South Building Park Tower, 5-54 Ofukacho, Kita-ku, Osaka 530-0011",
+     "lat": 34.6939,
+     "lng": 135.5022,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.kubota.com/corporate/overview/index.html",
+    "https://companiesmarketcap.com/kubota/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "kubota",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Lear",
+   "aliases": [
+    "Lear Corporation"
+   ],
+   "native_name": null,
+   "website": "https://www.lear.com",
+   "category": "supplier",
+   "tags": [
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Southfield",
+   "hq_country": "United States",
+   "description": "American automotive supplier of in-vehicle technology for carmakers worldwide.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on New York Stock Exchange (LEA)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Southfield",
+     "region": "MI",
+     "country": "United States",
+     "country_code": "US",
+     "address": "21557 Telegraph Road, Southfield, MI",
+     "lat": 42.4797,
+     "lng": -83.245,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300UPNBTXA1SYTQ33",
+    "https://www.lear.com/",
+    "https://companiesmarketcap.com/lear-corporation/marketcap/",
+    "https://en.wikipedia.org/wiki/Southfield,_Michigan"
+   ],
+   "confidence": "high",
+   "id": "lear",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "LG Energy Solution",
+   "aliases": [
+    "LG Energy Solution, Ltd.",
+    "LGES"
+   ],
+   "native_name": null,
+   "website": "https://www.lgensol.com",
+   "category": "battery",
+   "tags": [
+    "energy_storage",
+    "public"
+   ],
+   "founded": 2020,
+   "hq_city": "Seoul",
+   "hq_country": "South Korea",
+   "description": "South Korean maker of lithium-ion battery cells, modules, packs and battery management systems for electric vehicles and energy storage systems.",
+   "parent": "LG Chem",
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Korea Exchange (373220)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Seoul",
+     "region": "Seoul",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "Parc1 Tower 1, 108 Yeoui-daero, Yeongdeungpo-gu, Seoul 07335",
+     "lat": 37.5665,
+     "lng": 126.978,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/988400QX6P286XA6ZS85",
+    "https://www.lgensol.com/en/company/info-outline",
+    "https://companiesmarketcap.com/lg-energy-solution/marketcap/",
+    "https://en.wikipedia.org/wiki/LG_Energy_Solution"
+   ],
+   "confidence": "high",
+   "id": "lg-energy-solution",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Liebherr",
+   "aliases": [
+    "Liebherr Group",
+    "Liebherr-International AG"
+   ],
+   "native_name": null,
+   "website": "https://www.liebherr.com",
+   "category": "truck_offhighway",
+   "tags": [
+    "construction",
+    "mining"
+   ],
+   "founded": 1949,
+   "hq_city": "Bulle",
+   "hq_country": "Switzerland",
+   "description": "Family-owned Swiss-German group making mobile and crawler cranes, earthmoving and mining machinery, tower cranes and maritime cranes, plus aerospace systems, components and refrigerators.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 55963,
+   "founders": [
+    "Hans Liebherr"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Bulle",
+     "region": "Fribourg",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Rue Hans-Liebherr 7, 1630 Bulle",
+     "lat": 46.617,
+     "lng": 7.05,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.liebherr.com/en-us/group/about-liebherr/annual-reports/annual-report/facts-and-figures/facts-and-figures-9008973",
+    "https://www.liebherr.com/en-us/group/about-liebherr/company-profile/organizational-structure/organizational-structure-3781638",
+    "https://api.gleif.org/api/v1/lei-records/52990074N8ID7UPV7A95",
+    "https://en.wikipedia.org/wiki/Liebherr_Group"
+   ],
+   "confidence": "high",
+   "id": "liebherr",
+   "segments": [
+    "m3_auto_cov_3"
+   ]
+  },
+  {
+   "name": "Magna",
+   "aliases": [
+    "Magna International",
+    "Magna International Inc."
+   ],
+   "native_name": null,
+   "website": "https://www.magna.com",
+   "category": "supplier",
+   "tags": [
+    "powertrain",
+    "public"
+   ],
+   "founded": 1957,
+   "hq_city": "Aurora",
+   "hq_country": "Canada",
+   "description": "Canadian automotive supplier, one of the largest in the world, making vehicle systems such as powertrain components and camera systems for carmakers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Toronto Stock Exchange (MG) and New York Stock Exchange (MGA)",
+   "employees": null,
+   "founders": [
+    "Frank Stronach"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Aurora",
+     "region": "Ontario",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": "337 Magna Drive, Aurora, Ontario L4G 7K1",
+     "lat": 43.9975,
+     "lng": -79.47,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/95RWVLFZX6VGDZNNTN43",
+    "https://www.magna.com/company/company-information/facts-history",
+    "https://companiesmarketcap.com/magna-international/marketcap/",
+    "https://en.wikipedia.org/wiki/Magna_International",
+    "https://en.wikipedia.org/wiki/Aurora,_Ontario"
+   ],
+   "confidence": "high",
+   "id": "magna",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Mahindra & Mahindra",
+   "aliases": [
+    "Mahindra & Mahindra Limited",
+    "M&M"
+   ],
+   "native_name": null,
+   "website": "https://www.mahindra.com",
+   "category": "automaker",
+   "tags": [
+    "suvs",
+    "trucks",
+    "agriculture",
+    "military_vehicles",
+    "public"
+   ],
+   "founded": 1945,
+   "hq_city": "Mumbai",
+   "hq_country": "India",
+   "description": "Indian maker of SUVs, light commercial vehicles, tractors and farm equipment, and flagship company of the Mahindra Group.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on National Stock Exchange of India (M&M) and BSE (500520)",
+   "employees": null,
+   "founders": [
+    "J. C. Mahindra",
+    "K. C. Mahindra",
+    "Malik Ghulam Muhammad"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Mumbai",
+     "region": "Maharashtra",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Mahindra Towers, Dr. G.M. Bhosale Marg, P.K. Kurne Chowk, Worli, Mumbai 400018",
+     "lat": 19.076,
+     "lng": 72.8777,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.mahindra.com/contact-us",
+    "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
+    "https://en.wikipedia.org/wiki/Mahindra_%26_Mahindra"
+   ],
+   "confidence": "high",
+   "id": "mahindra-mahindra",
+   "segments": [
+    "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Maruti Suzuki",
+   "aliases": [
+    "Maruti Suzuki India Limited",
+    "Maruti Suzuki India"
+   ],
+   "native_name": null,
+   "website": "https://www.marutisuzuki.com",
+   "category": "automaker",
+   "tags": [
+    "passenger_cars",
+    "suvs",
+    "public"
+   ],
+   "founded": 1981,
+   "hq_city": "New Delhi",
+   "hq_country": "India",
+   "description": "Indian carmaker and Suzuki Motor Corporation subsidiary that builds and sells passenger cars and SUVs.",
+   "parent": "Suzuki Motor Corporation",
+   "funding_usd_bn": null,
+   "funding_note": "Listed on National Stock Exchange of India (MARUTI) and BSE (532500)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "New Delhi",
+     "region": "Delhi",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Plot No. 1, Nelson Mandela Road, Vasant Kunj, New Delhi 110070",
+     "lat": 28.6139,
+     "lng": 77.209,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/335800D27PBEESKKD357",
+    "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
+    "https://en.wikipedia.org/wiki/Maruti_Suzuki",
+    "https://www.marutisuzuki.com/"
+   ],
+   "confidence": "high",
+   "id": "maruti-suzuki",
+   "segments": [
+    "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Mazda",
+   "aliases": [
+    "Mazda Motor Corporation"
+   ],
+   "native_name": "マツダ株式会社",
+   "website": "https://www.mazda.com/en/",
+   "category": "automaker",
+   "tags": [
+    "passenger_cars",
+    "suvs",
+    "public"
+   ],
+   "founded": 1920,
+   "hq_city": "Fuchū",
+   "hq_country": "Japan",
+   "description": "Japanese carmaker that makes and sells passenger cars and commercial vehicles, with plants in Hiroshima and Yamaguchi prefectures.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (7261)",
+   "employees": 47144,
+   "founders": [
+    "Jujiro Matsuda"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Fuchū",
+     "region": "Hiroshima",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "3-1 Shinchi, Fuchu-cho, Aki-gun, Hiroshima 730-8670",
+     "lat": 34.565,
+     "lng": 133.24194,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "49th Floor, Azabudai Hills Mori JP Tower, 1-3-1 Azabudai, Minato-ku, Tokyo 106-0041",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Yokohama",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Mazda R&D Center Yokohama, 2-5 Moriya-cho, Kanagawa-ku, Yokohama, Kanagawa 221-0022",
+     "lat": 35.4442,
+     "lng": 139.6381,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Oberursel",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 50.20333,
+     "lng": 8.57694,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Leverkusen",
+     "region": "North Rhine-Westphalia",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 51.033,
+     "lng": 6.983,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Irvine",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 33.6846,
+     "lng": -117.8265,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Bangkok",
+     "region": "Bangkok",
+     "country": "Thailand",
+     "country_code": "TH",
+     "address": null,
+     "lat": 13.7563,
+     "lng": 100.5018,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Pudong New District, Shanghai",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hōfu",
+     "region": "Yamaguchi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hofu Plant, 888-1 Oaza-Nishinoura, Hofu, Yamaguchi",
+     "lat": 34.05139,
+     "lng": 131.5625,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.mazda.com/en/about/outline/",
+    "https://www.mazda.com/en/about/facilities/",
+    "https://en.wikipedia.org/wiki/Mazda"
+   ],
+   "confidence": "high",
+   "id": "mazda",
+   "segments": [
+    "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Michelin",
+   "aliases": [
+    "Compagnie Générale des Établissements Michelin",
+    "Michelin Group"
+   ],
+   "native_name": null,
+   "website": "https://www.michelin.com",
+   "category": "supplier",
+   "tags": [
+    "tyres",
+    "public"
+   ],
+   "founded": 1889,
+   "hq_city": "Clermont-Ferrand",
+   "hq_country": "France",
+   "description": "French tyre maker whose group is also active in composite materials.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Euronext Paris (ML)",
+   "employees": null,
+   "founders": [
+    "Édouard Michelin",
+    "André Michelin"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Clermont-Ferrand",
+     "region": "Auvergne-Rhône-Alpes",
+     "country": "France",
+     "country_code": "FR",
+     "address": "23 Place des Carmes-Déchaux, 63000 Clermont-Ferrand",
+     "lat": 45.7831,
+     "lng": 3.0824,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300SOSI58J6VIW052",
+    "https://www.michelin.com/en/",
+    "https://companiesmarketcap.com/michelin/marketcap/",
+    "https://en.wikipedia.org/wiki/Michelin",
+    "https://en.wikipedia.org/wiki/Clermont-Ferrand"
+   ],
+   "confidence": "high",
+   "id": "michelin",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Minth Group",
+   "aliases": [
+    "Minth",
+    "Minth Group Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.minthgroup.com",
+   "category": "supplier",
+   "tags": [],
+   "founded": null,
+   "hq_city": "Jiaxing",
+   "hq_country": "China",
+   "description": "Chinese maker of exterior and structural automotive parts, with plants and offices in 15 countries.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 27367,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Jiaxing",
+     "region": "Zhejiang",
+     "country": "China",
+     "country_code": "CN",
+     "address": "No. 1 Yazhong Road, Nanhu District, Jiaxing, Zhejiang 314006",
+     "lat": 30.747,
+     "lng": 120.756,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/254900B2AH0G13K9G204",
+    "https://www.minthgroup.com/eng/channels/about.html"
+   ],
+   "confidence": "high",
+   "id": "minth-group",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Mitsubishi Motors",
+   "aliases": [
+    "Mitsubishi Motors Corporation",
+    "MMC"
+   ],
+   "native_name": "三菱自動車工業株式会社",
+   "website": "https://www.mitsubishi-motors.com/en/",
+   "category": "automaker",
+   "tags": [
+    "passenger_cars",
+    "suvs",
+    "phev",
+    "bev",
+    "public"
+   ],
+   "founded": 1970,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Japanese carmaker that develops, builds and sells SUVs, kei cars and plug-in hybrids such as the Outlander PHEV, and vehicle parts.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (7211)",
+   "employees": 27695,
+   "founders": [],
+   "products": [
+    "Outlander",
+    "Outlander PHEV",
+    "Eclipse Cross",
+    "Delica D:5",
+    "Delica Mini"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-21 Shibaura 3-chome, Minato-ku, Tokyo 108-8410",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Okazaki",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Design Center and Okazaki Plant, 1 Nakashinkiri, Hashime-cho, Okazaki, Aichi",
+     "lat": 34.954333,
+     "lng": 137.174361,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Trebur",
+     "region": "Hesse",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Mitsubishi Motor R&D Europe, Diamantstrasse 1, 65468 Trebur",
+     "lat": 49.925,
+     "lng": 8.40556,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ann Arbor",
+     "region": "MI",
+     "country": "United States",
+     "country_code": "US",
+     "address": "Mitsubishi Motors R&D of America, 3735 Varsity Drive, Ann Arbor, MI 48108",
+     "lat": 42.2814,
+     "lng": -83.7483,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kurashiki",
+     "region": "Okayama",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Mizushima Plant, 1 Kaigan-dori 1-chome, Mizushima, Kurashiki, Okayama",
+     "lat": 34.585,
+     "lng": 133.77222,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kyoto",
+     "region": "Kyoto",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kyoto Plant, 1 Uzumasatatsumi-cho, Ukyo-ku, Kyoto",
+     "lat": 35.0116,
+     "lng": 135.7681,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.mitsubishi-motors.com/en/company/information/index.html",
+    "https://www.mitsubishi-motors.com/en/company/information/facilites/index.html",
+    "https://en.wikipedia.org/wiki/Mitsubishi_Motors"
+   ],
+   "confidence": "high",
+   "id": "mitsubishi-motors",
+   "segments": [
+    "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "MRF",
+   "aliases": [
+    "MRF Limited",
+    "MRF Tyres",
+    "Madras Rubber Factory"
+   ],
+   "native_name": null,
+   "website": "https://www.mrftyres.com",
+   "category": "supplier",
+   "tags": [
+    "tyres",
+    "public"
+   ],
+   "founded": 1946,
+   "hq_city": "Chennai",
+   "hq_country": "India",
+   "description": "Indian multinational tyre maker headquartered in Chennai; India's largest tyre maker by its own account.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on National Stock Exchange of India (MRF) and BSE (500290)",
+   "employees": null,
+   "founders": [
+    "K. M. Mammen Mappillai"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": null,
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.mrftyres.com/contact-us",
+    "https://companiesmarketcap.com/mrf/marketcap/",
+    "https://en.wikipedia.org/wiki/MRF_(company)"
+   ],
+   "confidence": "high",
+   "id": "mrf",
+   "segments": [
+    "m3_auto_cov_3"
+   ]
+  },
+  {
+   "name": "Niterra",
+   "aliases": [
+    "Niterra Co., Ltd.",
+    "NGK Spark Plug"
+   ],
+   "native_name": "日本特殊陶業株式会社",
+   "website": "https://www.niterragroup.com",
+   "category": "supplier",
+   "tags": [
+    "electronics",
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Nagoya",
+   "hq_country": "Japan",
+   "description": "Japanese maker of spark plugs, automotive sensors and ceramic products.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (5334)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-1-1 Higashisakura, Higashi-ku, Nagoya, Aichi 461-0005",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/549300RG3XQGTFM4HH31",
+    "https://www.niterragroup.com/",
+    "https://companiesmarketcap.com/niterra/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "niterra",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Pirelli",
+   "aliases": [
+    "Pirelli & C. S.p.A."
+   ],
+   "native_name": null,
+   "website": "https://www.pirelli.com",
+   "category": "supplier",
+   "tags": [
+    "tyres",
+    "public"
+   ],
+   "founded": 1872,
+   "hq_city": "Milan",
+   "hq_country": "Italy",
+   "description": "Italian maker of car, motorcycle and bicycle tyres, including racing tyres.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Euronext Milan (PIRC)",
+   "employees": null,
+   "founders": [
+    "Giovanni Battista Pirelli"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Milan",
+     "region": "Lombardy",
+     "country": "Italy",
+     "country_code": "IT",
+     "address": "Viale Piero e Alberto Pirelli 25, 20126 Milano",
+     "lat": 45.4669,
+     "lng": 9.19,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/815600A0C9AFC1F2A709",
+    "https://www.pirelli.com/global/en-ww/homepage/",
+    "https://companiesmarketcap.com/pirelli/marketcap/",
+    "https://en.wikipedia.org/wiki/Pirelli"
+   ],
+   "confidence": "high",
+   "id": "pirelli",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Rivian",
+   "aliases": [
+    "Rivian Automotive",
+    "Rivian Automotive, Inc."
+   ],
+   "native_name": null,
+   "website": "https://rivian.com",
+   "category": "ev_maker",
+   "tags": [
+    "bev",
+    "public"
+   ],
+   "founded": 2009,
+   "hq_city": "Irvine",
+   "hq_country": "United States",
+   "description": "American maker of consumer and commercial electric vehicles, built at its plant in Normal, Illinois, with software and engineering teams in the US, Canada and Europe.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq (RIVN)",
+   "employees": null,
+   "founders": [
+    "RJ Scaringe"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Irvine",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": "14600 Myford Road, Irvine, CA 92606",
+     "lat": 33.6846,
+     "lng": -117.8265,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Palo Alto",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.4419,
+     "lng": -122.143,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 34.0522,
+     "lng": -118.2437,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Plymouth",
+     "region": "MI",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 42.37139,
+     "lng": -83.47056,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Vancouver",
+     "region": "British Columbia",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 49.2608,
+     "lng": -123.1139,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Belgrade",
+     "region": "Belgrade",
+     "country": "Serbia",
+     "country_code": "RS",
+     "address": null,
+     "lat": 44.8178,
+     "lng": 20.4569,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 33.7489,
+     "lng": -84.39,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Amsterdam",
+     "region": "North Holland",
+     "country": "Netherlands",
+     "country_code": "NL",
+     "address": null,
+     "lat": 52.3676,
+     "lng": 4.9041,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Normal",
+     "region": "IL",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.51222,
+     "lng": -88.98861,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://rivian.com/newsroom",
+    "https://rivian.com/our-company",
+    "https://api.gleif.org/api/v1/lei-records/25490004LNKJ84MFYY24",
+    "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
+    "https://en.wikipedia.org/wiki/Rivian"
+   ],
+   "confidence": "high",
+   "id": "rivian",
+   "segments": [
+    "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Samsung SDI",
+   "aliases": [
+    "Samsung SDI Co., Ltd."
+   ],
+   "native_name": null,
+   "website": "https://www.samsungsdi.com",
+   "category": "battery",
+   "tags": [
+    "energy_storage",
+    "public"
+   ],
+   "founded": 1970,
+   "hq_city": "Yongin",
+   "hq_country": "South Korea",
+   "description": "South Korean maker of lithium-ion batteries for electric vehicles, energy storage and small devices, and of electronic materials.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Korea Exchange (006400)",
+   "employees": 26090,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Yongin",
+     "region": "Gyeonggi",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "150-20, Gongse-ro, Giheung-gu, Yongin-si, Gyeonggi-do",
+     "lat": 37.233,
+     "lng": 127.2,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Suwon",
+     "region": "Gyeonggi",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "SDI R&D Center, 130, Samsung-ro, Yeongtong-gu, Suwon-si, Gyeonggi-do",
+     "lat": 37.267,
+     "lng": 127.017,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Cheonan",
+     "region": "South Chungcheong",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "Cheonan Plant, 467, Beonyeong-ro, Seobuk-gu, Cheonan-si, Chungcheongnam-do",
+     "lat": 36.81,
+     "lng": 127.1475,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Ulsan",
+     "region": "Ulsan",
+     "country": "South Korea",
+     "country_code": "KR",
+     "address": "Ulsan Plant, 163, Bangudae-ro, Samnam-myeon, Ulju-gun, Ulsan",
+     "lat": 35.55,
+     "lng": 129.317,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.samsungsdi.com/about-sdi/index.html",
+    "https://www.samsungsdi.com/about-sdi/global-network.html",
+    "https://companiesmarketcap.com/samsung-sdi/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "samsung-sdi",
+   "segments": [
+    "m1_auto_cov_1"
+   ]
+  },
+  {
+   "name": "Scania",
+   "aliases": [
+    "Scania CV AB",
+    "Scania AB"
+   ],
+   "native_name": null,
+   "website": "https://www.scania.com",
+   "category": "truck_offhighway",
+   "tags": [
+    "trucks",
+    "buses",
+    "military_vehicles",
+    "division"
+   ],
+   "founded": null,
+   "hq_city": "Södertälje",
+   "hq_country": "Sweden",
+   "description": "Swedish maker of heavy trucks, buses and coaches, with production in Europe and South America and service and financial services in most markets.",
+   "parent": "Traton",
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 52883,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Södertälje",
+     "region": "Stockholm County",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Vagnmakarvägen 1, SE-151 87 Södertälje",
+     "lat": 59.1958,
+     "lng": 17.6281,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.scania.com/group/en/home/about-scania/contact-us/scania-head-office.html",
+    "https://www.scania.com/group/en/home/about-scania/contact-us.html",
+    "https://api.gleif.org/api/v1/lei-records/254900M0EVSUA9NW9840",
+    "https://www.scania.com/content/dam/group/investor-relations/annual-reports/2025/sustainability-statement-2025.pdf"
+   ],
+   "confidence": "high",
+   "id": "scania",
+   "segments": [
+    "m3_auto_cov_3"
+   ]
+  },
+  {
+   "name": "Stanley Electric",
+   "aliases": [
+    "STANLEY ELECTRIC CO., LTD."
+   ],
+   "native_name": null,
+   "website": "https://www.stanley-electric.com/en/",
+   "category": "supplier",
+   "tags": [
+    "lighting",
+    "public"
+   ],
+   "founded": 1920,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Japanese maker of automotive lamps and other automotive equipment, and of electronic components.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (6923)",
+   "employees": 18230,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "2-9-13 Nakameguro, Meguro-ku, Tokyo 153-8636",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.stanley-electric.com/en/about/outline/",
+    "https://companiesmarketcap.com/stanley-electric/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "stanley-electric",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Sumitomo Riko",
+   "aliases": [
+    "Sumitomo Riko Company Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.sumitomoriko.co.jp/english/",
+   "category": "supplier",
+   "tags": [
+    "chassis"
+   ],
+   "founded": 1929,
+   "hq_city": "Nagoya",
+   "hq_country": "Japan",
+   "description": "Japanese maker of automotive anti-vibration rubber, hoses and sound-insulation products, and of industrial rubber and resin products.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 25978,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "JP Tower Nagoya, 1-1-1 Meieki, Nakamura-ku, Nagoya, Aichi 450-6316",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Komaki",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Komaki Head Office, 1 Higashi 3-chome, Komaki, Aichi 485-8550",
+     "lat": 35.291,
+     "lng": 136.9121,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.sumitomoriko.co.jp/english/company/profile/",
+    "https://en.wikipedia.org/wiki/Komaki,_Aichi"
+   ],
+   "confidence": "high",
+   "id": "sumitomo-riko",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Sumitomo Rubber Industries",
+   "aliases": [
+    "Sumitomo Rubber",
+    "Sumitomo Rubber Industries, Ltd."
+   ],
+   "native_name": "住友ゴム工業株式会社",
+   "website": "https://www.srigroup.co.jp/english/",
+   "category": "supplier",
+   "tags": [
+    "tyres",
+    "public"
+   ],
+   "founded": 1917,
+   "hq_city": "Kobe",
+   "hq_country": "Japan",
+   "description": "Japanese maker of tyres for passenger cars, trucks and buses and other vehicles, and of sports and industrial rubber products.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (5110)",
+   "employees": 37671,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Kobe",
+     "region": "Hyogo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "3-6-9 Wakinohama-cho, Chuo-ku, Kobe, Hyogo 651-0072",
+     "lat": 34.69,
+     "lng": 135.19556,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/353800JD4V72SJ3EOX37",
+    "https://www.srigroup.co.jp/english/corporate/outline.html",
+    "https://companiesmarketcap.com/sumitomo-rubber-industries/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "sumitomo-rubber-industries",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Suzuki",
+   "aliases": [
+    "Suzuki Motor Corporation",
+    "Suzuki Motor"
+   ],
+   "native_name": "スズキ株式会社",
+   "website": "https://www.globalsuzuki.com",
+   "category": "automaker",
+   "tags": [
+    "passenger_cars",
+    "motorcycles",
+    "two_wheelers",
+    "public"
+   ],
+   "founded": 1909,
+   "hq_city": "Hamamatsu",
+   "hq_country": "Japan",
+   "description": "Japanese maker of small cars, motorcycles and outboard motors, which also builds motorized wheelchairs.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (7269)",
+   "employees": 17871,
+   "founders": [
+    "Michio Suzuki"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Hamamatsu",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "300 Takatsuka-cho, Chuo-ku, Hamamatsu, Shizuoka",
+     "lat": 34.7108,
+     "lng": 137.7275,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Yokohama",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Yokohama Labo., 2-1 Sakuranamiki, Tsuzuki-ku, Yokohama, Kanagawa",
+     "lat": 35.4442,
+     "lng": 139.6381,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Shimbashi 2-chome, Minato-ku, Tokyo",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kosai",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Kosai Plant, 4520 Shirasuka, Kosai, Shizuoka",
+     "lat": 34.718444,
+     "lng": 137.531611,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Iwata",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Iwata Plant, 2500 Iwai, Iwata, Shizuoka",
+     "lat": 34.7179,
+     "lng": 137.8515,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Makinohara",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Sagara Plant, 1111 Shirai, Makinohara, Shizuoka",
+     "lat": 34.733,
+     "lng": 138.217,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Kakegawa",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Osuka Plant, 6333 Nishiobuchi, Kakegawa, Shizuoka",
+     "lat": 34.768694,
+     "lng": 137.998417,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.globalsuzuki.com/corporate/outline/index.html",
+    "https://api.gleif.org/api/v1/lei-records/353800D83H0V3ZV1SV24",
+    "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/",
+    "https://en.wikipedia.org/wiki/Suzuki"
+   ],
+   "confidence": "high",
+   "id": "suzuki",
+   "segments": [
+    "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Tokai Rika",
+   "aliases": [
+    "Tokai Rika Co., Ltd.",
+    "TOKAI RIKA"
+   ],
+   "native_name": "東海理化",
+   "website": "https://www.tokai-rika.co.jp/en/",
+   "category": "supplier",
+   "tags": [
+    "electronics"
+   ],
+   "founded": 1948,
+   "hq_city": "Oguchi",
+   "hq_country": "Japan",
+   "description": "Japanese maker of automotive switches, locks and keys, seatbelts, shift levers, electronic parts and steering wheels for carmakers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 19381,
+   "founders": [],
+   "products": [
+    "Automotive Switches",
+    "Locks and Keys",
+    "Seatbelts",
+    "Shift Levers",
+    "Steering Wheels"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Oguchi",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "3-260 Toyota, Oguchi-cho, Niwa-gun, Aichi 480-0134",
+     "lat": 35.3325,
+     "lng": 136.907806,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.tokai-rika.co.jp/en/company/profile/",
+    "https://www.tokai-rika.co.jp/en/company/kokunai/",
+    "https://www.tokai-rika.co.jp/en/",
+    "https://en.wikipedia.org/wiki/%C5%8Cguchi,_Aichi"
+   ],
+   "confidence": "high",
+   "id": "tokai-rika",
+   "segments": [
+    "m3_auto_cov_3"
+   ]
+  },
+  {
+   "name": "Toyoda Gosei",
+   "aliases": [
+    "Toyoda Gosei Co., Ltd."
+   ],
+   "native_name": null,
+   "website": "https://www.toyoda-gosei.com",
+   "category": "supplier",
+   "tags": [
+    "interiors"
+   ],
+   "founded": 1949,
+   "hq_city": "Kiyosu",
+   "hq_country": "Japan",
+   "description": "Japanese maker of automotive interior and exterior parts, weatherstrips and functional components.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 41304,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Kiyosu",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1 Haruhinagahata, Kiyosu, Aichi 452-8564",
+     "lat": 35.1998,
+     "lng": 136.8529,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.toyoda-gosei.com/kigyou/gaiyou/company/",
+    "https://companiesmarketcap.com/toyoda-gosei/marketcap/",
+    "https://en.wikipedia.org/wiki/Kiyosu,_Aichi"
+   ],
+   "confidence": "high",
+   "id": "toyoda-gosei",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Toyota",
+   "aliases": [
+    "Toyota Motor Corporation",
+    "Toyota Motor"
+   ],
+   "native_name": "トヨタ自動車株式会社",
+   "website": "https://global.toyota",
+   "category": "automaker",
+   "tags": [
+    "passenger_cars",
+    "suvs",
+    "pickups",
+    "trucks",
+    "phev",
+    "bev",
+    "fuel_cell",
+    "public"
+   ],
+   "founded": 1937,
+   "hq_city": "Toyota",
+   "hq_country": "Japan",
+   "description": "Japanese carmaker that builds and sells passenger cars, SUVs, pickups and commercial vehicles worldwide under the Toyota and Lexus brands.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (7203)",
+   "employees": 390927,
+   "founders": [
+    "Kiichiro Toyoda"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Toyota",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1 Toyota-Cho, Toyota City, Aichi Prefecture 471-8571, Japan",
+     "lat": 35.0824,
+     "lng": 137.1563,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "1-4-18 Koraku, Bunkyo-ku, Tokyo 112-8701, Japan",
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Nagoya",
+     "region": "Aichi",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "4-7-1 Meieki, Nakamura-ku, Nagoya City, Aichi Prefecture 450-8711, Japan",
+     "lat": 35.183,
+     "lng": 136.9,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://global.toyota/en/company/profile/overview/",
+    "https://en.wikipedia.org/wiki/Toyota",
+    "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/"
+   ],
+   "confidence": "high",
+   "id": "toyota",
+   "segments": [
+    "m1_auto_cov_1"
+   ]
+  },
+  {
+   "name": "Traton",
+   "aliases": [
+    "TRATON SE",
+    "TRATON GROUP"
+   ],
+   "native_name": null,
+   "website": "https://traton.com",
+   "category": "truck_offhighway",
+   "tags": [
+    "trucks",
+    "buses",
+    "public"
+   ],
+   "founded": 2013,
+   "hq_city": "Munich",
+   "hq_country": "Germany",
+   "description": "Commercial vehicle group within the Volkswagen Group that makes trucks and buses under the Scania, MAN, International and Volkswagen Truck & Bus brands.",
+   "parent": "Volkswagen",
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Frankfurt Stock Exchange (8TRA)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Munich",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 48.1371,
+     "lng": 11.5754,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Södertälje",
+     "region": "Stockholm County",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": null,
+     "lat": 59.1958,
+     "lng": 17.6281,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://traton.com/en/company/about-us.html",
+    "https://traton.com/en/company/how-to-find-us.html",
+    "https://companiesmarketcap.com/traton/marketcap/",
+    "https://en.wikipedia.org/wiki/Traton",
+    "https://en.wikipedia.org/wiki/Södertälje"
+   ],
+   "confidence": "high",
+   "id": "traton",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "TS Tech",
+   "aliases": [
+    "TS TECH Co.,Ltd."
+   ],
+   "native_name": null,
+   "website": "https://www.tstech.co.jp/english/",
+   "category": "supplier",
+   "tags": [
+    "seating",
+    "interiors"
+   ],
+   "founded": 1960,
+   "hq_city": "Asaka",
+   "hq_country": "Japan",
+   "description": "Japanese maker of automobile seats, interior trim and components, and motorcycle seats and parts.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 13558,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Asaka",
+     "region": "Saitama",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "3-7-27 Sakae-cho, Asaka-shi, Saitama 351-0012",
+     "lat": 35.7972,
+     "lng": 139.5939,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.tstech.co.jp/english/company/profile/",
+    "https://en.wikipedia.org/wiki/Asaka,_Saitama"
+   ],
+   "confidence": "high",
+   "id": "ts-tech",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "TVS Motor Company",
+   "aliases": [
+    "TVS Motor",
+    "TVS Motor Company Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.tvsmotor.com",
+   "category": "automaker",
+   "tags": [
+    "motorcycles",
+    "two_wheelers",
+    "public"
+   ],
+   "founded": 1911,
+   "hq_city": "Chennai",
+   "hq_country": "India",
+   "description": "Indian maker of motorcycles, scooters and other personal transport products, sold mainly in Asian markets.",
+   "parent": "TVS Group",
+   "funding_usd_bn": null,
+   "funding_note": "Listed on National Stock Exchange of India (TVSMOTOR) and BSE (532343)",
+   "employees": null,
+   "founders": [
+    "T. V. Sundram Iyengar"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Chennai",
+     "region": "Tamil Nadu",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Chaitanya, No. 12, Khader Nawaz Khan Road, Nungambakkam, Chennai 600006",
+     "lat": 13.0825,
+     "lng": 80.275,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/335800URVL13UQEWM152",
+    "https://companiesmarketcap.com/india/largest-companies-in-india-by-market-cap/",
+    "https://en.wikipedia.org/wiki/TVS_Motor_Company",
+    "https://www.tvsmotor.com/"
+   ],
+   "confidence": "high",
+   "id": "tvs-motor-company",
+   "segments": [
+    "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Uno Minda",
+   "aliases": [
+    "UNO Minda",
+    "Uno Minda Limited"
+   ],
+   "native_name": null,
+   "website": "https://www.unominda.com",
+   "category": "supplier",
+   "tags": [
+    "public"
+   ],
+   "founded": null,
+   "hq_city": "Delhi",
+   "hq_country": "India",
+   "description": "Indian maker of automotive components for vehicle makers.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on National Stock Exchange of India (UNOMINDA)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Delhi",
+     "region": "Delhi",
+     "country": "India",
+     "country_code": "IN",
+     "address": "B-64/1 Wazirpur Industrial Area, Delhi 110052",
+     "lat": 28.61,
+     "lng": 77.23,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/335800Y2G59FEIQRLG14",
+    "https://www.unominda.com/",
+    "https://companiesmarketcap.com/uno-minda/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "uno-minda",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Volkswagen",
+   "aliases": [
+    "Volkswagen Group",
+    "Volkswagen AG",
+    "Volkswagen Aktiengesellschaft"
+   ],
+   "native_name": null,
+   "website": "https://www.volkswagen-group.com",
+   "category": "automaker",
+   "tags": [
+    "passenger_cars",
+    "suvs",
+    "luxury",
+    "trucks",
+    "bev",
+    "public"
+   ],
+   "founded": 1937,
+   "hq_city": "Wolfsburg",
+   "hq_country": "Germany",
+   "description": "German group that makes automobiles and commercial vehicles; it is the largest carmaker in Europe.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Frankfurt Stock Exchange (VOW, VOW3)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Wolfsburg",
+     "region": "Lower Saxony",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": null,
+     "lat": 52.4231,
+     "lng": 10.7872,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.volkswagen-group.com/en/investors-15766",
+    "https://en.wikipedia.org/wiki/Volkswagen_Group",
+    "https://en.wikipedia.org/wiki/Wolfsburg",
+    "https://companiesmarketcap.com/automakers/largest-automakers-by-market-cap/"
+   ],
+   "confidence": "high",
+   "id": "volkswagen",
+   "segments": [
+    "m1_auto_cov_1"
+   ]
+  },
+  {
+   "name": "Volvo Cars",
+   "aliases": [
+    "Volvo Car AB",
+    "Volvo Car Group",
+    "Volvo Personvagnar"
+   ],
+   "native_name": "Volvo Personvagnar AB",
+   "website": "https://www.volvocars.com",
+   "category": "automaker",
+   "tags": [
+    "passenger_cars",
+    "suvs",
+    "luxury",
+    "bev",
+    "phev",
+    "public"
+   ],
+   "founded": 1927,
+   "hq_city": "Gothenburg",
+   "hq_country": "Sweden",
+   "description": "Swedish maker of premium passenger cars and SUVs, including battery-electric and plug-in hybrid models, sold worldwide.",
+   "parent": "Geely Holding",
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq Stockholm (VOLCAR B)",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Gothenburg",
+     "region": "Västra Götaland",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": "Avd 50090, HB3S, 405 31 Göteborg",
+     "lat": 57.7075,
+     "lng": 11.9675,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/5299000EAMGGBEYP7J33",
+    "https://investors.volvocars.com/en",
+    "https://companiesmarketcap.com/volvo-car/marketcap/",
+    "https://en.wikipedia.org/wiki/Volvo_Cars"
+   ],
+   "confidence": "high",
+   "id": "volvo-cars",
+   "segments": [
+    "m3_auto_cov_3"
+   ]
+  },
+  {
+   "name": "Volvo Group",
+   "aliases": [
+    "AB Volvo",
+    "Aktiebolaget Volvo"
+   ],
+   "native_name": null,
+   "website": "https://www.volvogroup.com",
+   "category": "truck_offhighway",
+   "tags": [
+    "trucks",
+    "buses",
+    "construction",
+    "public"
+   ],
+   "founded": 1927,
+   "hq_city": "Gothenburg",
+   "hq_country": "Sweden",
+   "description": "Swedish maker of trucks, buses, construction equipment, and marine and industrial engines, sold in almost 180 markets.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Nasdaq Stockholm (VOLV A, VOLV B)",
+   "employees": null,
+   "founders": [
+    "Assar Gabrielsson",
+    "Gustav Larson"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Gothenburg",
+     "region": "Västra Götaland",
+     "country": "Sweden",
+     "country_code": "SE",
+     "address": null,
+     "lat": 57.7075,
+     "lng": 11.9675,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.volvogroup.com/en/",
+    "https://www.volvogroup.com/en/about-us.html",
+    "https://en.wikipedia.org/wiki/Volvo_Group",
+    "https://companiesmarketcap.com/volvo/marketcap/"
+   ],
+   "confidence": "high",
+   "id": "volvo-group",
+   "segments": [
+    "m1_auto_cov_1"
+   ]
+  },
+  {
+   "name": "Yamaha Motor",
+   "aliases": [
+    "Yamaha Motor Co., Ltd.",
+    "Yamaha Motor Company"
+   ],
+   "native_name": "ヤマハ発動機株式会社",
+   "website": "https://global.yamaha-motor.com",
+   "category": "automaker",
+   "tags": [
+    "motorcycles",
+    "two_wheelers",
+    "public"
+   ],
+   "founded": 1955,
+   "hq_city": "Iwata",
+   "hq_country": "Japan",
+   "description": "Japanese maker of motorcycles and scooters, outboard motors, WaveRunner personal watercraft, golf cars and e-bike systems.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Tokyo Stock Exchange (7272)",
+   "employees": 55176,
+   "founders": [
+    "Genichi Kawakami"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Iwata",
+     "region": "Shizuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "2500 Shingai, Iwata, Shizuoka 438-8501",
+     "lat": 34.7179,
+     "lng": 137.8515,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://global.yamaha-motor.com/about/overview/",
+    "https://api.gleif.org/api/v1/lei-records/3538004LR5NXILJDHY88",
+    "https://companiesmarketcap.com/japan/largest-companies-in-japan-by-market-cap/?page=2",
+    "https://en.wikipedia.org/wiki/Yamaha_Motor_Company",
+    "https://global.yamaha-motor.com/"
+   ],
+   "confidence": "high",
+   "id": "yamaha-motor",
+   "segments": [
+    "m2_auto_cov_makers"
+   ]
+  },
+  {
+   "name": "Yokohama Rubber",
+   "aliases": [
+    "The Yokohama Rubber Co., Ltd.",
+    "Yokohama"
+   ],
+   "native_name": null,
+   "website": "https://www.y-yokohama.com/global/",
+   "category": "supplier",
+   "tags": [
+    "tyres"
+   ],
+   "founded": 1917,
+   "hq_city": "Hiratsuka",
+   "hq_country": "Japan",
+   "description": "Japanese maker of tyres for passenger cars, trucks and buses and other vehicles, and of hoses, industrial rubber products and golf equipment.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 34471,
+   "founders": [],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Hiratsuka",
+     "region": "Kanagawa",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "2-1 Oiwake, Hiratsuka City, Kanagawa Prefecture 254-8601",
+     "lat": 35.3167,
+     "lng": 139.35,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.y-yokohama.com/global/profile/company/",
+    "https://en.wikipedia.org/wiki/Hiratsuka,_Kanagawa"
+   ],
+   "confidence": "high",
+   "id": "yokohama-rubber",
+   "segments": [
+    "m2_auto_cov_suppliers"
+   ]
+  },
+  {
+   "name": "Zoomlion",
+   "aliases": [
+    "Zoomlion Heavy Industry Science and Technology",
+    "Zoomlion Heavy Industry Science and Technology Co., Ltd."
+   ],
+   "native_name": "中联重科",
+   "website": "https://en.zoomlion.com",
+   "category": "truck_offhighway",
+   "tags": [
+    "construction",
+    "mining",
+    "agriculture",
+    "public"
+   ],
+   "founded": 1992,
+   "hq_city": "Changsha",
+   "hq_country": "China",
+   "description": "Chinese maker of construction machinery, mining machinery and agricultural machinery, listed in Shenzhen and Hong Kong.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Listed on Shenzhen Stock Exchange (000157) and Hong Kong Stock Exchange (1157)",
+   "employees": null,
+   "founders": [
+    "Zhan Chunxin"
+   ],
+   "products": [],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Changsha",
+     "region": "Hunan",
+     "country": "China",
+     "country_code": "CN",
+     "address": "No. 361 Yinpen South Road, Yuelu District, Changsha 410013",
+     "lat": 28.228,
+     "lng": 112.939,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://api.gleif.org/api/v1/lei-records/529900QZ3EMAU0QKFK85",
+    "https://en.zoomlion.com/about/company_profile.htm",
+    "https://en.zoomlion.com/contact/contact_us.htm",
+    "https://companiesmarketcap.com/zoomlion/marketcap/",
+    "https://en.wikipedia.org/wiki/Zoomlion"
+   ],
+   "confidence": "high",
+   "id": "zoomlion",
+   "segments": [
+    "m3_auto_cov_3"
+   ]
+  }
+ ]
+}

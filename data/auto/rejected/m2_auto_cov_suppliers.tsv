@@ -1,0 +1,56 @@
+name	reason
+Cummins	own site (cummins.com) refused us with HTTP 403 (domain now in refused_hosts.txt); category also unchecked (engine vs distribution segment)
+Panasonic Energy	own site (panasonic.com) refused us with HTTP 403
+SK On	skon.com gave no robots.txt answer (status 0): stay away
+EVE Energy	evebattery.com gave no answer (status 0): stay away
+Sunwoda	sunwoda.com gave no robots.txt answer (status 0): stay away
+Hyundai Mobis	mobis.com homepage answered a near-empty HTML page (11 visible characters; /en/ gave 404): treated as a refusal by hand and added to refused_hosts.txt
+Iveco	ivecogroup.com homepage answered a near-empty HTML page (72 visible characters): treated as a refusal; market cap $5.87bn at end of 2025 (companiesmarketcap) would meet the bar
+Epiroc	epirocgroup.com refused us with HTTP 403
+Hitachi Construction Machinery	hitachicm.com refused us with HTTP 403
+Goodyear	below the bar: market cap $2.50bn (end 2025) and $0.89bn (end 2026), companiesmarketcap; no dated exact headcount read
+Valeo	below the bar: market cap $3.25bn (end 2025) and $3.09bn (end 2026), companiesmarketcap; no dated exact headcount read
+Dana	below the bar: market cap $3.13bn (end 2025), $2.18bn (end 2026), companiesmarketcap; HQ Maumee stated on dana.com/contact/locations/ but no dated exact headcount read
+Brembo	below the bar: market cap $3.47bn (end 2025), $3.55bn (end 2026), companiesmarketcap; no dated exact headcount read
+Knorr-Bremse	rail vehicle systems is its larger division (commercial vehicle systems second); rail suppliers are out of scope; held for a human if the segment table says otherwise
+Yazaki	private; own page states 209,161 group employees with no date, so no bar is met (HQ Tokyo stated: W Building 7F, 1-8-15 Konan, Minato-ku)
+ZF	private; own homepage gives "approximately 153,000 employees" (not exact); active GLEIF HQ Friedrichshafen found; needs an exact dated headcount (annual report)
+Tenneco	private (no market cap); no dated exact headcount read
+Sumitomo Electric	segment not checked (automotive share not on the pages read); own profile page gives Head Office Osaka, founded 1897, 302,972 consolidated employees (end of March 2026): ready once the segment is confirmed
+Fuyao Glass	own contact page gives an address (Fuqing, Fujian) without calling it the headquarters; GLEIF record LAPSED; market cap $24.09bn (companiesmarketcap, January 2027)
+Gotion	gotion.com is the US arm (Gotion Inc., HQ Fremont); the listed parent Gotion High-tech's HQ was not read; market cap $5.93bn (January 2027)
+CALB	own page says HQ Changzhou (总部 中国常州), but no market cap or dated headcount found
+Aptiv	HQ not stated on own pages read; GLEIF for Aptiv PLC (Dublin) and Aptiv Technologies AG (Schaffhausen) both LAPSED; market cap $16.74bn (end 2025)
+Autoliv	HQ not stated on own pages read; GLEIF for Autoliv, Inc. gives a registered agent; market cap $9.24bn (end 2025)
+Volvo Cars	automaker (left to the makers agent); market cap $9.60bn at end of 2025 (companiesmarketcap volvo-car page)
+Toyota Industries	category borderline (largest line is materials handling equipment: forklifts), and a 2025-26 take-private by the Toyota group; held for a human; own pages give Head office Kariya, established 1926, 81,808 employees (2026-03-31)
+Sany Heavy Industry	market cap $27.78bn (end 2025) but no HQ statement on the pages read (sanyglobal.com about_us, company_overview)
+Gotion High-tech	market cap $10.14bn (end 2025) meets the bar, but GLEIF record (Hefei) is LAPSED and gotion.com is the US arm (Gotion Inc., Fremont HQ); no parent HQ page read
+Sany Heavy Industry	GLEIF record LAPSED (Beijing address); no HQ statement on sanyglobal.com pages read; market cap $27.78bn (end 2025)
+AGCO	GLEIF record LAPSED (Duluth, GA); own about page gives only "24,000+ employees" (floor); market cap $7.86bn (end 2025)
+Weichai Power	GLEIF record LAPSED; en.weichai.com is the parent Weichai Holding Group's site ("Headquarters address: No. 197A, Fushou East Street, Weifang"), headcount "110,000+" floor; entity and category (engines vs KION forklifts) held for a human
+QuantumScape	GLEIF gives a registered agent; HQ not stated on its company page; market cap $6.33bn (end 2025)
+Tokai Rika	19,381 consolidated employees (2026-03-31) on own profile page, but no head-office line read and no GLEIF parent record found
+Toyota Boshoku	company profile page not reached (crawler landed on IR shareholder page)
+Nexteer	own page: "GLOBAL HEADQUARTERS Auburn Hills, Michigan"; no market cap (companiesmarketcap slug not found) or dated headcount read
+Benteler	own page: Global Headquarters Holding Salzburg; headcount "More than 20,000" is a floor
+Mahle	own page: "64,000 employees", founded 1920, undated; no HQ line read
+Brose	own page: "Employees 33000" undated; no HQ line read
+Dräxlmaier	own page: "~60,000 Employees" (approximate); no HQ line read
+Forvia Hella	own page: 34,000 employees (as of 31 December 2025); HQ not read; parent Forvia refused us (left for a human whether the subsidiary's own site is usable)
+Hanon Systems	"20,000+" employees (floor); market cap $1.56bn (end 2025), $2.95bn (end 2026)
+Nokian Tyres	market cap $1.48bn (end 2025), $2.09bn (end 2026); no dated headcount read
+Apollo Tyres	market cap $3.56bn (end 2025); no dated headcount read
+Exide Industries	market cap $3.45bn (end 2025), $3.74bn (end 2026); no dated headcount read
+Doosan Bobcat	market cap $3.74bn (end 2025); no dated headcount read
+Astemo	own outline page gives head office Tokyo (TOFROM YAESU TOWER 28F) but no headcount; private JV: no bar met from pages read
+Sona Comstar	own page: "Headquartered in Gurugram"; companiesmarketcap slug not found, no dated headcount read
+Motherson	motherson.com refused us with HTTP 403
+Endurance Technologies	endurancegroup.com robots.txt denies us
+NHK Spring	market cap $3.29bn (end 2025), $3.66bn (end 2026); /eng/ page 404; no headcount read
+Toyo Tire	market cap $4.35bn (end 2025); site path 404; no headcount read
+Nifco	market cap $2.92bn (end 2025); site path 404
+NOK	own page's "Employees 42,843" sits beside placeholder "as of March 2026" figures; date unclear, no HQ read
+Scania	Traton subsidiary; group site redirected twice and was not read in time
+Redwood Materials	private; valuation not read from an allowed source (own about page: founded 2017)
+Sinotruk	sinotruk.com gave no answer (status 599); GLEIF (Sinotruk (Hong Kong) Limited) LAPSED

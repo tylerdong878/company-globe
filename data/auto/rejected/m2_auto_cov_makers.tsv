@@ -1,0 +1,14 @@
+name	reason
+Tesla	own site tesla.com refused us with HTTP 403 (2027-01-01); stays out (also check known_tech at merge)
+Porsche	own site porsche.com refused us with HTTP 403
+Leapmotor	own site leapmotor.com refused us with HTTP 403 (market cap $4.32bn in Dec 2026 is also below the bar)
+Polestar	own sites polestar.com and investors.polestar.com refused us with HTTP 403
+Lucid Group	own site lucidmotors.com refused us with HTTP 403
+Mercedes-Benz Group	group.mercedes-benz.com answered a near-empty page (refusal; whole mercedes-benz.com domain)
+SAIC Motor	saicmotor.com answered near-empty pages (refusal)
+Ferrari	corporate.ferrari.com gave no robots.txt answer (status 0): stay away
+Zeekr	zeekrgroup.com gave no robots.txt answer (status 0): stay away
+Great Wall Motor	gwm-global.com gave no robots.txt answer (status 0): stay away
+Chery	chery.cn gave no robots.txt answer (status 0): stay away; cheryinternational.com served only a script shell
+Subaru	subaru.co.jp is on barred_hosts.txt
+Renault	only a registered address found on renaultgroup.com (legal-information page); assets.renaultgroup.com then refused us with HTTP 403 (whole domain refused)

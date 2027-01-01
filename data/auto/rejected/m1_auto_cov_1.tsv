@@ -1,0 +1,12 @@
+name	reason
+Ford Motor Company	own site (corporate.ford.com) refused us with HTTP 403; no stated-HQ source from the firm
+Stellantis	own site (stellantis.com) refused us with HTTP 403; no stated-HQ source from the firm
+PACCAR	own site (paccar.com) refused us with HTTP 403
+Denso	own site (denso.com) refused us with HTTP 403
+BMW	bmwgroup.com gave no robots.txt answer (status 0): stay away
+Nissan	global.nissan gave no robots.txt answer (status 0): stay away
+XPeng	ir.xiaopeng.com refused us with HTTP 403 (whole xiaopeng.com domain)
+NIO	ir.nio.com refused us with HTTP 403 (whole nio.com domain)
+Li Auto	ir.lixiang.com refused us with HTTP 403 (whole lixiang.com domain)
+Forvia	forvia.com refused us with HTTP 403
+Schaeffler	schaeffler.com refused us with HTTP 403

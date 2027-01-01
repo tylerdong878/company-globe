@@ -1,0 +1,291 @@
+name	reason
+Moonvalley	careers page links Ashby 'moonvalley-ai' but api.ashbyhq.com answers 404 (posting API not published); a missing board is not 0 openings; no count written
+EvenUp	careers page links Ashby 'evenup' but api.ashbyhq.com answers 404; no count written
+Huma	careers.huma.com robots.txt denies us; no count
+Moonshot AI	careers.kimi.ai is a Next.js app with no job data in the HTML; Greenhouse 'moonshot' (27 postings, Lewisville/Denton TX, none name the firm) and Ashby 'moonshot' are other companies
+Quibim	only board is Personio (quibim.jobs.personio.com), barred in t.py
+Noxtua	only board is Personio (noxtua.jobs.personio.de), barred in t.py
+RBC Borealis	linked Phenom page on jobs.rbc.com mixes RBC Commercial Banking roles with Borealis roles (parent board); not counted
+AIQ	careers page links careers.g42.ai (barred host)
+Core42	careers.core42.ai robots.txt denies us
+Primer	HiBob board (primertechnology.careers.hibob.com) is script-only; Ashby 'primer' is a school network (same-name trap)
+Spot AI	Teamtailor host robots.txt denies us
+Resemble AI	Dover board; app.dover.com is barred
+Slang AI	only careers link is ats.rippling.com (barred)
+Essential AI	linked Ashby 'essentialai' answers 404; Greenhouse 'essential' is another company (Texas field roles)
+VAST	Greenhouse 'vast' is Vast Space (Long Beach), a same-name trap
+SpaceX Super Intelligence	only board is the parent's (Greenhouse 'spacex'); parent boards not counted
+Sony AI	links Sony's group Workday (SonyGlobalCareers); parent board not counted
+Samsung Research	links Samsung's group Workday; parent board not counted
+Sola Security	Ashby 'sola' postings never name Sola Security (another firm); not used
+Abacus.AI	Greenhouse 'abacus' is another company (service-desk roles); not used
+Fourier	Ashby 'fourier' (2 postings) may be a same-name firm (posting text does not tie it to fftai.com); not used
+Horizon Robotics	Lever/Ashby 'horizon' are other companies; own board is wecruit.hotjob.cn (script-rendered)
+ByteDance Seed	Greenhouse 'seed' is another company
+NEURA Robotics	jobs.neura-robotics.com (job-shop) embeds 230 offer links in its page data but its visible label reads '42 / 42 jobs'; counts conflict and need the site's embedded search key, so not written (for a human)
+G42	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+iFlytek	site scan 2026-12-30 (https://iflytek.zhiye.com/ 200): job system seen (portal-oss.zhiye.com) but no public count readable without a token, barred host or parent board
+Google DeepMind	site scan 2026-12-30 (https://deepmind.google/careers/ 200): job system seen (careers.google.com/privacy-policy/) but no public count readable without a token, barred host or parent board
+Meta Superintelligence Labs	site scan 2026-12-30 (https://ai.meta.com/join-us/ 200, https://www.facebook.com/careers/jobs?sub_teams[0]=Artificia ROBOTS_DENY(200), https://ai.meta.com/join-us/residency-program/ 200): no readable job board (listing loads by script); slug guesses: 17 tried, none usable
+SenseTime	site scan 2026-12-30 (https://www.sensetime.com/en/careers 200, https://oss.sensetime.com/strapi/uploads/careers_hk_workplac 200, https://oss.sensetime.com/strapi/uploads/careers_hk_workplac 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Prometheus	no website in our data, so no careers page could be tied to the firm
+UBTech Robotics	site scan 2026-12-30: homepage https://www.ubtrobot.com 200 gives no careers link; slug guesses: 19 tried, none usable
+Amazon AGI	site scan 2026-12-30 (https://www.amazon.science/careers 200, https://www.amazon.science/amazon-and-georgia-tech-launch-jo 200, https://www.amazon.science/careers?q=&amp;f0=internship&amp; 200): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+Z.ai	site scan 2026-12-30 (https://www.zhipuai.cn/careers 200): no readable job board (listing loads by script); slug guesses: 9 tried, none usable
+MiniMax	site scan 2026-12-30 (https://www.minimax.io/careers 200): job system seen (vrfi1sk8a0.jobs.feishu.cn) but no public count readable without a token, barred host or parent board
+Huawei Noah's Ark Lab	site scan 2026-12-30: homepage https://www.noahlab.com.hk 200 gives no careers link; slug guesses: 19 tried, none usable
+Microsoft AI	site scan 2026-12-30 (https://microsoft.ai/careers/ 200): job system seen (careers.microsoft.com/) but no public count readable without a token, barred host or parent board
+Preferred Networks	site scan 2026-12-30 (https://www.preferred.jp/ja/careers 200, https://www.preferred.jp/ja/careers/culture 200, https://www.preferred.jp/ja/careers/faq 200): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+Upstage	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Google Research	site scan 2026-12-30 (https://research.google/careers/ 200, https://www.google.com/about/careers/applications/jobs/resul BARRED, https://www.google.com/about/careers/applications/locations/ BARRED): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+humans&	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Skywork AI	site scan 2026-12-30 (https://skywork.ai/careers 200): no readable job board (listing loads by script); slug guesses: 13 tried, none usable
+01.AI	site scan 2026-12-30 (https://www.01.ai/careers 200): job system seen (01ai.jobs.feishu.cn) but no public count readable without a token, barred host or parent board
+Apple Machine Learning Research	site scan 2026-12-30 (https://machinelearning.apple.com/work-with-us 200, https://mlr.cdn-apple.com/media/jobs_c474fb15f7.jpg 200, https://www.apple.com/jobs/us/teams/machine-learning-and-ai. 200): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+Baichuan AI	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Baidu ERNIE	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+China Mobile Jiutian	no website in our data, so no careers page could be tied to the firm
+DeepSeek	site scan 2026-12-30 (https://talent.deepseek.com/ 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Flapping Airplanes	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Hark	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Inception (G42)	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Inception Labs	site scan 2026-12-30: homepage https://www.inceptionlabs.ai 200 gives no careers link; slug guesses: 14 tried, none usable
+inclusionAI	site scan 2026-12-30: homepage https://www.inclusion-ai.org 200 gives no careers link; slug guesses: 10 tried, none usable
+Krutrim	site scan 2026-12-30: homepage https://www.olakrutrim.com 200 gives no careers link; slug guesses: 16 tried, none usable
+Langboat	site scan 2026-12-30 (https://www.langboat.com/en/about?module=join 200, https://www.langboat.com/about?module=join 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Meituan LongCat	site scan 2026-12-30 (https://longcat.ai/careers 200): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+ModelBest	site scan 2026-12-30: homepage https://www.modelbest.cn 200 gives no careers link; slug guesses: 3 tried, none usable
+Motif Technologies	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Nanbeige LLM Lab	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+NAVER Cloud	site scan 2026-12-30 (https://recruit.navercloudcorp.com 200, https://recruit.navercloudcorp.com/share/tmplat/navercloud/c 200, https://recruit.navercorp.com/ 200): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+NC AI	no website in our data, so no careers page could be tied to the firm
+Qwen (Tongyi Lab)	site scan 2026-12-30: homepage https://qwen.ai 200 gives no careers link; slug guesses: 19 tried, none usable
+Rednote hi lab	no website in our data, so no careers page could be tied to the firm
+RockAI	no website in our data, so no careers page could be tied to the firm
+SB Intuitions	site scan 2026-12-30 (https://www.sbintuitions.co.jp/recruit/ 200, https://www.sbintuitions.co.jp/assets/css/recruit/shared/sty 200): no readable job board (listing loads by script); slug guesses: 14 tried, none usable
+StepFun	site scan 2026-12-30: homepage https://www.stepfun.com 200 gives no careers link; slug guesses: 11 tried, none usable
+TeleAI	no website in our data, so no careers page could be tied to the firm
+Tencent Hunyuan	site scan 2026-12-30: homepage https://hunyuan.tencent.com 200 gives no careers link; slug guesses: 19 tried, none usable
+vivo AI lab	no website in our data, so no careers page could be tied to the firm
+Xiaomi MiMo	site scan 2026-12-30 (https://mimo.xiaomi.com/#joinUs 200): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+XVERSE Technology	site scan 2026-12-30: homepage https://www.xverse.cn 200 gives no careers link; slug guesses: 9 tried, none usable
+YTL AI Labs	site scan 2026-12-30 (https://ytlailabs.com 200, https://www.linkedin.com/jobs/search/?currentJobId=435095440 BARRED): no readable job board (listing loads by script); slug guesses: 14 tried, none usable
+Moore Threads	site scan 2026-12-30 (https://www.mthreads.com/jobs 200): job system seen (mthreads.zhiye.com) but no public count readable without a token, barred host or parent board
+MetaX	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+XtalPi	site scan 2026-12-30 (https://www.xtalpi.com/career/ 200): job system seen (app.mokahr.com/apply/jingtai/2144, app.mokahr.com/campus-recruitment/jingta) but no public count readable without a token, barred host or parent board
+Black Sesame Technologies	site scan 2026-12-30 (https://bsthr.zhiye.com/ 200): job system seen (portal-oss.zhiye.com) but no public count readable without a token, barred host or parent board
+Unisound	site scan 2026-12-30 (https://www.unisound.com/careers ROBOTS_DENY(0)): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Minieye	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+SoundHound AI	site scan 2026-12-30 (https://www.soundhound.com/careers 200): no readable job board (listing loads by script); slug guesses: 14 tried, none usable
+Deepexi	site scan 2026-12-30 (https://www.deepexi.com/join-us 200, https://www.deepexi.com/join-us/social 200, https://www.deepexi.com/join-us/campus 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Cambricon Technologies	site scan 2026-12-30 (https://app.mokahr.com/m/apply/cambricon/1113 BARRED): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+Lightricks	site scan 2026-12-30 (https://careers.lightricks.com/ 200): job system seen (careers.lightricks.com/images/Open_graph) but no public count readable without a token, barred host or parent board
+UISEE Technologies	site scan 2026-12-30 (https://www.uisee.com/joinus.html 200): job system seen (app.mokahr.com/apply/yushi/3774, app.mokahr.com/campus_apply/yushi/3773) but no public count readable without a token, barred host or parent board
+ExaWizards	site scan 2026-12-30 (https://recruit.exawizards.com/ 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Iluvatar CoreX	site scan 2026-12-30 (https://app.mokahr.com/social-recruitment/iluvatar/98705 BARRED): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+Personetics	site scan 2026-12-30 (https://personetics.com/careers/ 200, https://personetics.com/wp-json/oembed/1.0/embed?url=https%3 404, https://personetics.com/us/careers/co/tel-aviv-israel/A0.379 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+CiDi	site scan 2026-12-30: homepage https://www.cidi.ai 200 gives no careers link; slug guesses: 11 tried, none usable
+Biren Technology	site scan 2026-12-30 (https://www.birentech.com/join/ 200): job system seen (app.mokahr.com/campus-recruitment/biren/, app.mokahr.com/social-recruitment/biren/) but no public count readable without a token, barred host or parent board
+4Paradigm	site scan 2026-12-30 (https://www.4paradigm.com/about/hr.html 200): job system seen (app.mokahr.com/campus-recruitment/4parad, app.mokahr.com/social-recruitment/4parad) but no public count readable without a token, barred host or parent board
+Freetech	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Enflame	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+SmartMore	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Xiao-i	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Synyi	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Wenge AI	site scan 2026-12-30 (https://www.wenge.com/site/6afebc32e4b0914955182da6 200): job system seen (wengegroup1.zhiye.com) but no public count readable without a token, barred host or parent board
+Axera	site scan 2026-12-30 (https://www.axera-tech.com/zh-hans/join 200, https://www.axera-tech.com/themes/custom/axtheme/css/join.cs 200, https://www.axera-tech.com/join/1 200): no readable job board (listing loads by script); slug guesses: 16 tried, none usable
+Insilico Medicine	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+InstaDeep	site scan 2026-12-30 (https://instadeep.com/about-us/careers/ 200, https://instadeep.com/wp-content/themes/instadeep/library/im 200): no readable job board (listing loads by script); slug guesses: 12 tried, none usable
+Microsoft Research	site scan 2026-12-30 (https://www.microsoft.com/en-us/research/careers/ 200): job system seen (careers.microsoft.com/, careers.microsoft.com/careers/job/197039) but no public count readable without a token, barred host or parent board
+Trax	site scan 2026-12-30 (https://traxretail.com/careers/ 200, https://traxretail.com/company/careers/ 200, https://traxretail.jp/careers/ 200): no readable job board (listing loads by script); slug guesses: 16 tried, none usable
+Denglin Technology	site scan 2026-12-30: homepage https://www.denglinai.com 200 gives no careers link; slug guesses: 17 tried, none usable
+Airia	site scan 2026-12-30: homepage https://airia.com 200 gives no careers link; slug guesses: 11 tried, none usable
+Xiaoduo AI	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Model ML	site scan 2026-12-30 (https://modelml.com/careers 200): no readable job board (listing loads by script); slug guesses: 14 tried, none usable
+iMotion	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Instabase	site scan 2026-12-30 (https://www.instabase.com/careers 200, https://www.instabase.com/careers/jobs 200): job system seen (boards-api.greenhouse.io/v1/boards/insta, job-boards.greenhouse.io/instabase) but no public count readable without a token, barred host or parent board
+DentalMonitoring	site scan 2026-12-30 (https://dentalmonitoring.com/careers/ 200, https://dentalmonitoring.com/en-au/careers/ 200, https://dentalmonitoring.com/en-ca/careers/ 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Unique	site scan 2026-12-30 (https://www.unique.ai/careers 200, https://www.unique.ai/hubfs/hub_generated/module_assets/1/18 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Saltlux	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Yellow.ai	site scan 2026-12-30 (https://yellow.ai/career/ 200, https://yellow.ai/id/career/ 200, https://yellow.ai/ar/career/ 200): no readable job board (listing loads by script); slug guesses: 16 tried, none usable
+DataCanvas	site scan 2026-12-30: homepage https://www.datacanvas.com 200 gives no careers link; slug guesses: 11 tried, none usable
+PaXini	site scan 2026-12-30 (https://www.paxini.com/careers 200): job system seen (paxini.zhiye.com) but no public count readable without a token, barred host or parent board
+Tecorigin	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Decart	site scan 2026-12-30: homepage https://decart.ai 200 gives no careers link; slug guesses: 11 tried, none usable
+Joinsilicon	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Airdoc	site scan 2026-12-30 (https://www.airdoc.com/career 200, https://img3.airdoc.com/staticResources/website/image/recrui 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Gatik	site scan 2026-12-30 (https://archive.gatik.ai/careers/ 200, https://archive.gatik.ai/wp-json/oembed/1.0/embed?url=https% 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Mobvoi	site scan 2026-12-30 (https://www.mobvoi.com/jobs 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Qodo	site scan 2026-12-30 (https://www.qodo.ai/careers/ 200, https://www.qodo.ai/wp-json/oembed/1.0/embed?url=https%3A%2F 200, https://www.qodo.ai/wp-content/themes/qodo-theme/assets/buil 200): no readable job board (listing loads by script); slug guesses: 15 tried, none usable
+CloudWalk Technology	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+BioMap	site scan 2026-12-30: homepage https://www.biomap.com 200 gives no careers link; slug guesses: 11 tried, none usable
+DEEPX	site scan 2026-12-30 (https://deepx.career.greetinghr.com/ko/career BARRED): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Deploy	site scan 2026-12-30 (https://deploy.com/careers 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Hailo	site scan 2026-12-30 (https://hailo.ai/company-overview/careers/ 200, https://hailo.ai/zh-hans/company-overview/careers/ 200, https://hailo.ai/de/company-overview/careers/ 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+IBM Research	site scan 2026-12-30 (https://www.ibm.com/careers/research 200): job system seen (careers.ibm.com/en_US/careers/JobAlerts, careers.ibm.com/en_US/globalform) but no public count readable without a token, barred host or parent board
+Jitera	site scan 2026-12-30: homepage https://jitera.com 200 gives no careers link; slug guesses: 11 tried, none usable
+JLK	site scan 2026-12-30 (https://www.jlkgroup.com/careers/ 200, https://www.jlkgroup.com/static/css/careers.css 200, https://www.jlkgroup.com/careers 200): no readable job board (listing loads by script); slug guesses: 16 tried, none usable
+Modular	site scan 2026-12-30 (https://www.modular.com/company/careers 200): job system seen (careers.qualcomm.com/careers/job/4467212) but no public count readable without a token, barred host or parent board
+Neysa	site scan 2026-12-30 (https://neysa.ai/careers/ 200, https://neysa.ai/wp-json/oembed/1.0/embed?url=https%3A%2F%2F 200, https://neysa.ai/careers/job-openings/ 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+PaleBlueDot AI	site scan 2026-12-30: homepage https://www.palebluedot.ai 200 gives no careers link; slug guesses: 13 tried, none usable
+Pibit.ai	site scan 2026-12-30 (https://pibit.ai/career 200, https://pibit.ai/jobs/chief-of-staff 200, https://pibit.ai/jobs/director-of-sales-bengaluru 200): no readable job board (listing loads by script); slug guesses: 13 tried, none usable
+QCraft	site scan 2026-12-30 (https://www.qcraft.ai/en/careers 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Zhuiyi Technology	site scan 2026-12-30 (https://www.zhuiyi.ai/careers 200): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+Superb AI	site scan 2026-12-30: homepage https://superb-ai.com 200 gives no careers link; slug guesses: 10 tried, none usable
+Tage iDriver	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+WhiteLab Genomics	site scan 2026-12-30 (https://whitelabgx.com/careers 200, https://whitelabgx.com/fr/careers 200): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+Hub Labs	site scan 2026-12-30 (https://hub.xyz/careers 200): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+Gleamer	site scan 2026-12-30 (https://www.gleamer.ai/jobs 200, https://www.gleamer.ai/us/jobs 200): no readable job board (listing loads by script); slug guesses: 12 tried, none usable
+Resistant AI	site scan 2026-12-30 (https://resistant.ai/career/ 200, https://resistant.ai/fr/career 200, https://www.linkedin.com/company/resistant-ai/jobs/ BARRED): no readable job board (listing loads by script); slug guesses: 13 tried, none usable
+OpenEvidence	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Acrab	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Biorce	site scan 2026-12-30 (https://www.biorce.com/about-us#career 200, https://revolutpeople.com/biorce/public/careers BARRED): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Kunlunxin	site scan 2026-12-30 (https://kunlunxin1.zhiye.com/ 200): job system seen (portal-oss.zhiye.com) but no public count readable without a token, barred host or parent board
+Neurotechnology	site scan 2026-12-30 (https://www.neurotechnology.com/career/index.html 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Odyssey	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Spirit AI	site scan 2026-12-30 (https://www.spirit-ai.com/careers 200): job system seen (nwd4iy9rd2s.jobs.feishu.cn) but no public count readable without a token, barred host or parent board
+Volta Infrastructure	no website in our data, so no careers page could be tied to the firm
+Konan Technology	site scan 2026-12-30 (https://www.konantech.com/company/careers 200, https://konantec.career.greetinghr.com/ko/home BARRED): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+Harrison.ai	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Anakin	site scan 2026-12-30: homepage https://anakin.io 200 gives no careers link; slug guesses: 11 tried, none usable
+Flux Auto	site scan 2026-12-30 (https://fluxauto.ai/careers.html 200): no readable job board (listing loads by script); slug guesses: 14 tried, none usable
+XCENA	site scan 2026-12-30 (https://xcena.com/#careers 200, https://xcena.career.greetinghr.com/ko/home BARRED, https://xcena.com/careers 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Standard AI	barred by name in the BRIEF; nothing written
+Nym	site scan 2026-12-30 (https://nym.health/careers/ 200, https://nym.health/wp-json/oembed/1.0/embed?url=https%3A%2F% ROBOTS_DENY(200)): no readable job board (listing loads by script); slug guesses: 13 tried, none usable
+Robovision	site scan 2026-12-30 (https://robovision.ai/about-us/careers 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Avicena	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+BioGeometry	site scan 2026-12-30: homepage https://www.biogeom.com 200 gives no careers link; slug guesses: 16 tried, none usable
+Corma	site scan 2026-12-30 (https://www.corma.ai/join 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+CytoReason	site scan 2026-12-30: homepage https://www.cytoreason.com 200 gives no careers link; slug guesses: 11 tried, none usable
+D-Robotics	site scan 2026-12-30: homepage https://en.d-robotics.cc 200 gives no careers link; slug guesses: 19 tried, none usable
+DP Technology	site scan 2026-12-30 (https://dptechnology.jobs.feishu.cn/index 200): job system seen (dptechnology.jobs.feishu.cn) but no public count readable without a token, barred host or parent board
+Infinigence AI	site scan 2026-12-30 (https://www.infinigence-ai.com/join-usnow.html BARRED): no readable job board (listing loads by script); slug guesses: 13 tried, none usable
+Kensho	site scan 2026-12-30 (https://kensho.com/careers 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+NAVER LABS	site scan 2026-12-30 (https://recruit.naverlabs.com/ 200, https://recruit.naverlabs.com/share/tmplat/labs/img/og/naver 200, https://recruit.naverlabs.com/share/tmplat/labs/css/labs_car 200): no readable job board (listing loads by script); slug guesses: 14 tried, none usable
+Onyx Security	site scan 2026-12-30 (https://www.onyx.security/careers 200): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+PixVerse	site scan 2026-12-30 (https://pixverse.ai/en/careers 200, https://pixverse.ai/de/careers 200, https://pixverse.ai/es/careers 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+ServiceNow AI Research	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+SiliconFlow	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Tacta Systems	site scan 2026-12-30: homepage https://www.tactasystems.com 200 gives no careers link; slug guesses: 14 tried, none usable
+Veritone	site scan 2026-12-30: homepage https://www.veritone.com 200 gives no careers link; slug guesses: 11 tried, none usable
+Silicon Intelligence	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Pudu Robotics	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Adalat AI	site scan 2026-12-30 (https://www.adalat.ai/careers 200): no readable job board (listing loads by script); slug guesses: 13 tried, none usable
+Arda Industries	site scan 2026-12-30: homepage https://arda.ai 200 gives no careers link; slug guesses: 19 tried, none usable
+Numerion Labs	site scan 2026-12-30: homepage https://numerionlabs.ai 200 gives no careers link; slug guesses: 14 tried, none usable
+Datasaur	site scan 2026-12-30: homepage https://datasaur.ai 200 gives no careers link; slug guesses: 11 tried, none usable
+Mindee	site scan 2026-12-30 (https://www.welcometothejungle.com/fr/companies/mindee BARRED): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Telexistence	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Arintra	site scan 2026-12-30 (https://www.arintra.com/careers 404): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+OpenScale	site scan 2026-12-30: homepage https://openscale.so 200 gives no careers link; slug guesses: 11 tried, none usable
+Verge Genomics	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+LightOn	site scan 2026-12-30: homepage https://lighton.ai 200 gives no careers link; slug guesses: 11 tried, none usable
+Mathpresso	site scan 2026-12-30 (https://mathpresso.com/ko/careers 200, https://mathpresso.com/ko/careers/marketing-manager 200, https://mathpresso.com/ko/careers/talent-pool 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Lightblue	site scan 2026-12-30 (https://recruit.lightblue-tech.com/careers.html 200): no readable job board (listing loads by script); slug guesses: 16 tried, none usable
+Fish Audio	site scan 2026-12-30: homepage https://fish.audio 200 gives no careers link; slug guesses: 19 tried, none usable
+Lexroom	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+CLARA Analytics	site scan 2026-12-30 (https://claraanalytics.com/recruiting/ 200, https://claraanalytics.com/wp-json/oembed/1.0/embed?url=http 200): no readable job board (listing loads by script); slug guesses: 14 tried, none usable
+Fragment	no website in our data, so no careers page could be tied to the firm
+Tabnine	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+FASHN AI	site scan 2026-12-30 (https://fashn.ai/careers 200, https://app.fashn.ai/?button_page=%2Fcareers&amp;button=top- ROBOTS_DENY(200)): no readable job board (listing loads by script); slug guesses: 13 tried, none usable
+/dev/agents	site scan 2026-12-30: homepage https://sdsa.ai 200 gives no careers link; slug guesses: 19 tried, none usable
+42AI	site scan 2026-12-30: homepage https://42ai.com 200 gives no careers link; slug guesses: 7 tried, none usable
+Accrual	site scan 2026-12-30 (https://accrual.com/about#careers 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+AgiBot	site scan 2026-12-30: homepage https://www.agibot.com 200 gives no careers link; slug guesses: 11 tried, none usable
+AIM	no website in our data, so no careers page could be tied to the firm
+Albert Invent	site scan 2026-12-30 (https://www.albertinvent.com/careers/ 200, https://www.albertinvent.com/careers 200, https://webflow.albertinvent.com/careers 200): no readable job board (listing loads by script); slug guesses: 14 tried, none usable
+Alibaba DAMO Academy	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+AMD Silo AI	site scan 2026-12-30 (https://www.amd.com/en/solutions/ai/silo-ai.html 200, https://www.amd.com/en/corporate/careers.html 200): job system seen (careers.amd.com/careers-home/jobs, careers.amd.com/talent-network/talentcom) but no public count readable without a token, barred host or parent board
+Anew Labs	no website in our data, so no careers page could be tied to the firm
+Apollo Go	site scan 2026-12-30: homepage https://www.apollogo.com 200 gives no careers link; slug guesses: 14 tried, none usable
+ASI	no website in our data, so no careers page could be tied to the firm
+Astribot	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Aurascape	site scan 2026-12-30 (https://aurascape.ai/join-our-team/ 200, https://aurascape.ai/wp-json/oembed/1.0/embed?url=https%3A%2 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Aureka Biotechnologies	site scan 2026-12-30 (https://www.aurekabio.com/careers 200): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+Ayar Labs	barred by name in the BRIEF; nothing written
+Boltz	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Brahma AI	no website in our data, so no careers page could be tied to the firm
+Casap	no website in our data, so no careers page could be tied to the firm
+CassetteAI	site scan 2026-12-30: homepage https://cassetteai.com 200 gives no careers link; slug guesses: 7 tried, none usable
+Chai AI	site scan 2026-12-30 (https://www.chai-research.com/careers/ 200): no readable job board (listing loads by script); slug guesses: 15 tried, none usable
+Contextual AI	site scan 2026-12-30 (https://contextual.ai/careers 200): no readable job board (listing loads by script); slug guesses: 13 tried, none usable
+Deemos	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Deep Cogito	site scan 2026-12-30 (https://www.deepcogito.com/careers 200): no readable job board (listing loads by script); slug guesses: 14 tried, none usable
+Deep Robotics	site scan 2026-12-30 (https://www.deeprobotics.cn/join_us.html 200, https://www.deeprobotics.cn/recruit/society.html 200, https://www.deeprobotics.cn/recruit/campus.html 200): no readable job board (listing loads by script); slug guesses: 6 tried, none usable
+DeepRoute.ai	site scan 2026-12-30: homepage https://www.deeproute.ai 200 gives no careers link; slug guesses: 13 tried, none usable
+depthfirst	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+DevRev	barred by name in the BRIEF; nothing written
+Dreamfold	site scan 2026-12-30: homepage https://www.dreamfold.ai 200 gives no careers link; slug guesses: 11 tried, none usable
+Dulo	site scan 2026-12-30: homepage https://dulo.com 200 gives no careers link; slug guesses: 11 tried, none usable
+EFFYIC	site scan 2026-12-30 (https://www.effyic.com/careers.html 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+EngineAI	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Enigma	site scan 2026-12-30: homepage https://www.enigma.inc 200 gives no careers link; slug guesses: 11 tried, none usable
+Euclyd	site scan 2026-12-30 (https://careers.euclyd.ai/ 200, https://careers.euclyd.ai/wp-content/uploads/2026/11/favicon 200, https://careers.euclyd.ai/wp-content/uploads/2026/11/favicon 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Forterra	site scan 2026-12-30 (https://www.forterra.com/careers 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Fundamental	no website in our data, so no careers page could be tied to the firm
+Galaxea AI	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Galbot	site scan 2026-12-30 (https://app.mokahr.com/social-recruitment/yinhetongyong/1659 BARRED): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+General Intuition	no website in our data, so no careers page could be tied to the firm
+GenRobot AI	site scan 2026-12-30: homepage https://www.genrobot.ai 200 gives no careers link; slug guesses: 13 tried, none usable
+Gensmo	site scan 2026-12-30 (https://gensmo.com 200, https://www.linkedin.com/company/gensmoai/jobs BARRED): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Healthee	site scan 2026-12-30 (https://healthee.com/who-we-are/healthee-career/ 200, https://healthee.com/wp-json/oembed/1.0/embed?url=https%3A%2 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Hello Robotaxi	no website in our data, so no careers page could be tied to the firm
+HiDream.ai	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+HPC-AI Tech	site scan 2026-12-30 (https://hpc-ai.com 200, https://join.slack.com/t/hpc-ai-com/shared_invite/zt-2tdy34q ROBOTS_DENY(200)): no readable job board (listing loads by script); slug guesses: 17 tried, none usable
+Humain	site scan 2026-12-30: homepage https://www.humain.com 200 gives no careers link; slug guesses: 11 tried, none usable
+Humble Robotics	no website in our data, so no careers page could be tied to the firm
+Imvision Innovation	no website in our data, so no careers page could be tied to the firm
+Instinct	site scan 2026-12-30 (https://instinct.com/careers 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Ivo	no website in our data, so no careers page could be tied to the firm
+KARAKURI	site scan 2026-12-30: homepage https://karakuri.ai 200 gives no careers link; slug guesses: 11 tried, none usable
+Kling AI	site scan 2026-12-30 (https://kling.ai/careers 200): no readable job board (listing loads by script); slug guesses: 13 tried, none usable
+Laurel	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Leju Robotics	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Leonardo.Ai	barred by name in the BRIEF; nothing written
+LiblibAI	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+LimX Dynamics	site scan 2026-12-30 (https://career.limxdynamics.com/index ROBOTS_DENY(0)): no readable job board (listing loads by script); slug guesses: 14 tried, none usable
+Lingxin AI	site scan 2026-12-30: homepage https://lingxinai.com 200 gives no careers link; slug guesses: 10 tried, none usable
+Manus	barred by name in the BRIEF; nothing written
+Marlowe	site scan 2026-12-30: homepage https://marlowe.ai 200 gives no careers link; slug guesses: 11 tried, none usable
+Megvii	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Moffett AI	no website in our data, so no careers page could be tied to the firm
+Motion	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Nano-core Chip	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Neolix	site scan 2026-12-30 (https://www.neolix.ai/en/join-us/ 200, https://www.neolix.ai/image/join-us/join_us_hero.webp 200, https://www.neolix.ai/en/join-us 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Nevis	no website in our data, so no careers page could be tied to the firm
+Nixtla	site scan 2026-12-30: homepage https://www.nixtla.io 200 gives no careers link; slug guesses: 11 tried, none usable
+Noetix Robotics	site scan 2026-12-30 (http://www.noetixrobotics.com/recruitment/jobs/ 200, https://www.noetixrobotics.com/recruitment/jobs 200, https://www.noetixrobotics.com/en/recruitment/jobs 200): no readable job board (listing loads by script); slug guesses: 14 tried, none usable
+OnCorps AI	site scan 2026-12-30: homepage https://oncorps.ai 200 gives no careers link; slug guesses: 13 tried, none usable
+OrionStar	site scan 2026-12-30: homepage https://en.orionstar.com 200 gives no careers link; slug guesses: 16 tried, none usable
+PharMolix	site scan 2026-12-30: homepage https://www.pharmolix.com 200 gives no careers link; slug guesses: 11 tried, none usable
+Pragmatik Labs	no website in our data, so no careers page could be tied to the firm
+Prescient Design	site scan 2026-12-30 (https://www.gene.com/stories/making-big-moves-and-large-mole 200, https://www.gene.com/careers 200, https://www.gene.com/careers/find-a-job 200): job system seen (careers.gene.com/, careers.gene.com/us/en) but no public count readable without a token, barred host or parent board
+Q.ANT	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Radical AI	site scan 2026-12-30 (https://app.nodi.global/company/radical%20ai 200): no readable job board (listing loads by script); slug guesses: 10 tried, none usable
+Reactor	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Reve	site scan 2026-12-30: homepage https://reve.com 200 gives no careers link; slug guesses: 11 tried, none usable
+Rillet	no website in our data, so no careers page could be tied to the firm
+rinna	barred by name in the BRIEF; nothing written
+Robotera	site scan 2026-12-30: homepage https://www.robotera.com 200 gives no careers link; slug guesses: 11 tried, none usable
+Scintil Photonics	site scan 2026-12-30 (https://www.scintil-photonics.com/hiring 200, https://www.scintil-photonics.com/copie-de-hiring 200, https://www.linkedin.com/company/scintil-photonics/jobs/?vie BARRED): no readable job board (listing loads by script); slug guesses: 16 tried, none usable
+ShengShu Technology	site scan 2026-12-30 (https://shengshu.jobs.feishu.cn/index/ 200): job system seen (shengshu.jobs.feishu.cn) but no public count readable without a token, barred host or parent board
+Simplexity Robotics	no website in our data, so no careers page could be tied to the firm
+SkillCorner	site scan 2026-12-30 (https://skillcorner.com/careers 200, https://skillcorner.com/us/careers 200, https://skillcorner.com/fr/careers 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Snowflake AI Research	site scan 2026-12-30 (https://careers.snowflake.com/us/en 200): job system seen (careers.snowflake.com/, careers.snowflake.com/us/en) but no public count readable without a token, barred host or parent board
+SoundAI	site scan 2026-12-30 (https://www.soundai.com/joinus 200): no readable job board (listing loads by script); slug guesses: 7 tried, none usable
+Standard Intelligence	site scan 2026-12-30: homepage https://si.inc 200 gives no careers link; slug guesses: 19 tried, none usable
+Stockmark	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Sublime Security	site scan 2026-12-30 (https://sublime.security/about/ 200, https://join.slack.com/t/sublimecommunity/shared_invite/zt-4 ROBOTS_DENY(200)): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+SUNMMIO	site scan 2026-12-30: homepage https://www.sunmmio.com 200 gives no careers link; slug guesses: 11 tried, none usable
+Tala Health	site scan 2026-12-30 (https://www.talahealth.com/careers 200): no readable job board (listing loads by script); slug guesses: 14 tried, none usable
+Typhoon (SCB 10X)	site scan 2026-12-30: homepage https://opentyphoon.ai 200 gives no careers link; slug guesses: 19 tried, none usable
+Ultromics	site scan 2026-12-30 (https://www.ultromics.com/about/careers 200): no readable job board (listing loads by script); slug guesses: 11 tried, none usable
+Wabi	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Weights & Biases	site scan 2026-12-30 (https://wandb.ai/site/careers/ 200, https://wandb.ai/site/ko/careers/ 200, https://wandb.ai/site/ja/careers/ 200): job system seen (jobs.lever.co/wandb) but no public count readable without a token, barred host or parent board
+West Lake Xinchen	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+White Circle	no website in our data, so no careers page could be tied to the firm
+World Labs	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Wrtn Technologies	site scan 2026-12-30 (https://wrtn.io/careers/ 200, https://wrtn.io/en/careers-en/ 200, https://wrtn.io/ja/careers-ja/ 200): no readable job board (listing loads by script); slug guesses: 19 tried, none usable
+X Square Robot	own site barred or refusing us (BRIEF list / refused_hosts); site not contacted
+Yalo	site scan 2026-12-30: homepage https://www.yalo.ai 200 gives no careers link; slug guesses: 11 tried, none usable
+Zhuoyu Technology	site scan 2026-12-30: homepage https://www.zyt.com 200 gives no careers link; slug guesses: 19 tried, none usable

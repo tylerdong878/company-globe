@@ -1,0 +1,35 @@
+name	reason
+Wenge AI (中科闻歌, Wenge Technology, YAYI)	already in ../known_ai.tsv as "Wenge AI" (aliases Zhongke Wenge; Yayi), checked 2026-12-31: no new record
+Datanomik	out of scope: a16z.com/portfolio (read 2026-12-31) describes it as a multi-bank cash management and financial-data product for Latin America, not AI-native; seed stage
+Morta Security	acquired: a16z.com/portfolio (read 2026-12-31) lists acquirer Palo Alto Networks; cyber-defence firm, not a distinct AI brand
+Talaria	acquired and out of scope: a16z.com/portfolio (read 2026-12-31) describes a PHP compiler, stage M&A, acquirer Google
+Conway	conway.tech's robots.txt bars our agents (2026-12-31): no data used; a16z.com/portfolio calls it an on-device AI research lab
+Variadic	below bar: variadic.sh home (read 2026-12-31) says "Announcing Variadic and our $4M seed"; open-source developer tooling
+Probook	below bar: Fortune (2026-06-23, fortune.com/2026/06/23/exclusive-this-startup-wants-to-be-the-ai-brain-for-home-services-...) says the New York firm raised $40 million in all ($34M Series A led by a16z, $6M seed led by Sequoia); no total of USD 50m+ or firm-stated headcount of 50+ (probook.ai/company, read 2026-12-31)
+Cotool	bar not shown: cotool.ai and cotool.ai/about (read 2026-12-31) state no funding total or headcount; AI SIEM/SOC start-up "Built in San Francisco, CA"
+Emotibot (竹间智能, Zhujian Intelligence)	held: neither www.myemotibot.com nor myemotibot.com answered robots.txt (2026-12-31), and www.emotibot.com / emotibot.com gave no robots answer in wave 58, so no own-site page could be read; a web search (2026-12-31) points to an HQ in Shanghai Xuhui (founded 2015-08), but only from third-party pages. Epoch credits Zhuhai-13B (2023-12)
+Inductive Bio	bar not met as shown: inductive.bio/about (read 2026-12-31) lists "Inductive Bio Raises $25M Series A" (2025-05-08) and an up-to-$21M award (a grant, 2025-12-08); no stated total of USD 50m+ or headcount of 50+
+Kaizen (Kaizen Labs)	bar not shown: kaizenlabs.com/press (read 2026-12-31) notes "Kaizen raises its Series A" (2025-10-30) with no amount, and its other figures are contract values; no funding total or headcount stated. Government software builder (offices in NYC and DC per kaizenlabs.com/careers)
+Command Zero	bar not shown: commandzero.ai/company and /blog (read 2026-12-31) state no funding total or headcount; HQ Austin, TX, office Calgary; a16z lists it at seed stage
+Doxel	bar not fully shown: doxel.ai/company (read 2026-12-31) states "$57 million Funding raised" (founded 2015 by Saurabh Ladha) but no page read shows a round since 2023 (press list, doxel.ai/category/press, has none), and no page calls an address its headquarters (doxel.ai/contact lists 101 Jefferson Dr, Ste 240, Menlo Park, CA). A human could check for a 2023+ round
+Specter	bar not shown: specter.co (read 2026-12-31) states no funding or headcount; its Ashby board (api.ashbyhq.com/posting-api/job-board/specter) has 38 San Francisco postings and no funding statement; sensor network plus AI for site security, scope borderline
+Jiangsu Huizhi Intelligent Digital Technology (汇智智能, CarrotAI)	own site not readable: a web search (2026-12-31) found its site www.huizhihuyuai.com, but neither it, huizhihuyuai.com nor www.gnomic.cn (a product site 36kr lists) answered robots.txt (2026-12-31); stayed away. Epoch credits CarrotAI (2024-07); xinhuanet/jiqizhixin report it is a Nanjing firm whose model passed the 2024-07 CAC filing
+Zhejiang Lianxin Digital (连信数字, 浙江连信科技有限公司)	held for a human (HQ not stated as a headquarters): own site www.lx-tech.com (read 2026-12-31, aboutUs page) describes 连信数字 as a human-centred AI and psychology big-data firm and gives one address labelled only 地址, 浙江省杭州市滨江区西兴街道丹枫路399号3号楼901室; no page calls it a headquarters (wave 57 rule). Epoch credits 洞见人和 (2024-04); footer names 浙江连信科技有限公司, 浙ICP备18038449号-3
+Astelia	out of scope: indexventures.com/companies/ page (read 2026-12-31) describes a vulnerability-reachability security platform, not AI-native
+Ando	out of scope: indexventures.com/companies/ page (read 2026-12-31) describes a team messaging platform, not AI-native
+Sofía	out of scope: indexventures.com/companies/ page (read 2026-12-31) describes a Mexican healthtech/insurer, not AI-native
+Tema	out of scope: indexventures.com/companies/ page (read 2026-12-31) describes a thematic ETF platform, not AI-native
+Eisen	out of scope: indexventures.com/companies/ page (read 2026-12-31) describes a escheatment operations software, not AI-native
+Solvo	out of scope: indexventures.com/companies/ page (read 2026-12-31) describes a crypto investment platform, not AI-native
+Novus	out of scope: indexventures.com/companies/ page (read 2026-12-31) describes a portfolio analytics firm, not AI-native
+Quill	out of scope: indexventures.com/companies/ page (read 2026-12-31) describes a team messaging app, not AI-native
+Greg	out of scope: indexventures.com/companies/ page (read 2026-12-31) describes a plant-care consumer app, not AI-native
+Marker	out of scope: indexventures.com/companies/ page (read 2026-12-31) describes a word processor with AI writing tools (established-software pattern), not AI-native
+Workbounce	out of scope: indexventures.com/companies/ page (read 2026-12-31) describes a sales software, not AI-native
+Ascend	out of scope: indexventures.com/companies/ page (read 2026-12-31) describes a insurance payments platform, not AI-native
+Cord	out of scope: indexventures.com/companies/ page (read 2026-12-31) describes a multiplayer product SDK, not AI-native
+Hoop	bar not shown: hoop.app home (read 2026-12-31) states no funding or headcount; AI to-do list app (Index portfolio)
+Beside	bar not shown: www.beside.com home (read 2026-12-31) states no funding total or headcount; "AI operating system" for local businesses (Index portfolio)
+Tactic	bar not shown: tactic.fyi home (read 2026-12-31) states no funding or headcount; AI account-research tool (Index portfolio)
+Avartha	below bar: avartha.ai home (read 2026-12-31) says "Avartha raises $7M, led by Air Street Capital"; voice-agent platform on open models
+Alta Ares	not written (wrap-up call; likely aerospace and defence scope, not AI): www.altaares.com (read 2026-12-31) says it builds air-defence systems, "PARIS HQ", "€50M SERIES A", presence Paris, Toulouse, Kyiv, Abu Dhabi, Riyadh, New York, Athens, Munich, London. A human should decide whether it is an aero lead and whether the wave 51 interceptor rule applies

@@ -2183,6 +2183,17 @@
      "lng": 112.939,
      "precision": "city",
      "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -2190,7 +2201,8 @@
     "https://www.airdoc.com",
     "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0429/2026042904252.pdf",
     "https://zh.wikipedia.org/wiki/鹰瞳科技",
-    "https://www.airdoc.com/about"
+    "https://www.airdoc.com/about",
+    "https://www.airdoc.com/contact"
    ],
    "confidence": "medium",
    "id": "airdoc",
@@ -4435,6 +4447,127 @@
      "lng": -122.20223,
      "precision": "address",
      "is_hq": false
+    },
+    {
+     "city": "Exeter",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": "Rockeagle House, Pynes Hill, Exeter EX2 5AZ",
+     "lat": 50.72556,
+     "lng": -3.52694,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Unit 01, 7th Floor, No. 6, Lane 2889, Jinke Road, China (Shanghai) Pilot Free Trade Zone",
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Room 08B-18, Block D, 8th Floor, No. 28 Xinxi Road, Haidian District",
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Wuxi",
+     "region": "Jiangsu",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Liye Building, University Science Park, No. 20 Qingyuan Road, Xinwu District",
+     "lat": 31.5492,
+     "lng": 120.0572,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Dalian",
+     "region": "Liaoning",
+     "country": "China",
+     "country_code": "CN",
+     "address": "9th Floor, No. 555 Huangpu Road, Dalian High-tech Industrial Park",
+     "lat": 38.9,
+     "lng": 121.6,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Chongqing",
+     "region": "Chongqing",
+     "country": "China",
+     "country_code": "CN",
+     "address": "Building B09, No. 107 Data Valley Middle Road, Yubei District",
+     "lat": 29.5637,
+     "lng": 106.5504,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Huainan",
+     "region": "Anhui",
+     "country": "China",
+     "country_code": "CN",
+     "address": "4th Floor, Building 2, South Technology Incubator, Taifeng Street, Shannan New District",
+     "lat": 32.6314,
+     "lng": 117.0194,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": null,
+     "lat": 35.6762,
+     "lng": 139.6503,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Imus",
+     "region": "Cavite",
+     "country": "Philippines",
+     "country_code": "PH",
+     "address": "BPO Building 1, Suntech iPark, Lancaster New City, Barangay Alapan II, Imus, Cavite",
+     "lat": 14.4297,
+     "lng": 120.9367,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hyderabad",
+     "region": "Telangana",
+     "country": "India",
+     "country_code": "IN",
+     "address": "Office 2, Eighth Floor, Tower 1, Sattva Knowledge Park, Raidurg, Hyderabad 500081",
+     "lat": 17.385,
+     "lng": 78.4867,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Hanoi",
+     "region": "Hanoi",
+     "country": "Vietnam",
+     "country_code": "VN",
+     "address": "5F, Viet A Tower, No. 9 Duy Tan Street, Cau Giay District",
+     "lat": 21.0,
+     "lng": 105.85,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -4442,7 +4575,10 @@
     "https://www.appen.com/about-us",
     "https://en.wikipedia.org/wiki/Appen_(company)",
     "https://en.wikipedia.org/wiki/Sydney",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress",
+    "https://en.wikipedia.org/wiki/Exeter",
+    "https://en.wikipedia.org/wiki/Huainan",
+    "https://en.wikipedia.org/wiki/Imus"
    ],
    "confidence": "high",
    "id": "appen",
@@ -5187,6 +5323,60 @@
    "id": "aqemia",
    "segments": [
     "a32_cov22"
+   ]
+  },
+  {
+   "name": "Araya",
+   "aliases": [
+    "Araya Inc.",
+    "ARAYA"
+   ],
+   "native_name": "株式会社アラヤ",
+   "website": "https://www.araya.org/en/",
+   "category": "applied_ai",
+   "tags": [
+    "enterprise",
+    "robotics",
+    "neuroscience"
+   ],
+   "founded": 2013,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Tokyo-based AI company that develops AI algorithms and products in deep learning, edge AI and autonomous AI, including AI-based rust and corrosion inspection, fluid analysis and model optimisation tools, alongside brain research.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 92,
+   "founders": [
+    "Ryota Kanai"
+   ],
+   "products": [
+    "NeumaticAI",
+    "SubnetX"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Sanpo Sakuma Bldg. 6F, 1-11 Kanda Sakumacho, Chiyoda-ku, Tokyo 101-0025",
+     "lat": 35.697285,
+     "lng": 139.774338,
+     "precision": "address",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.araya.org/en/about/company/?gnav=nav_company",
+    "https://www.araya.org/en/",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E4%BD%90%E4%B9%85%E9%96%93%E7%94%BA1-11"
+   ],
+   "confidence": "medium",
+   "id": "araya",
+   "segments": [
+    "a57_ai_cov82"
    ]
   },
   {
@@ -17080,6 +17270,59 @@
    ]
   },
   {
+   "name": "DeepLang AI",
+   "aliases": [
+    "DeepLang",
+    "Beijing DeepLang Technology"
+   ],
+   "native_name": "北京深言科技有限责任公司",
+   "website": "https://www.deeplang.ai",
+   "category": "applied_ai",
+   "tags": [
+    "llm",
+    "search",
+    "consumer"
+   ],
+   "founded": 2022,
+   "hq_city": "Beijing",
+   "hq_country": "China",
+   "description": "Beijing developer of large language models and text-processing products, incubated from Tsinghua University's NLP lab (THUNLP) and the Beijing Academy of Artificial Intelligence in March 2022; it released the LingoWhale-8B model and the LingoWhale information assistant.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [
+    "LingoWhale"
+   ],
+   "notable_models": [
+    "LingoWhale-8B"
+   ],
+   "offices": [
+    {
+     "city": "Beijing",
+     "region": "Beijing",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 39.9042,
+     "lng": 116.4074,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.deeplang.ai/",
+    "https://lingowhale.com",
+    "https://epoch.ai/data/all_ai_models.csv"
+   ],
+   "confidence": "medium",
+   "id": "deeplang-ai",
+   "segments": [
+    "a59_ai_cov84"
+   ]
+  },
+  {
    "name": "DeepRoute.ai",
    "aliases": [
     "DeepRoute"
@@ -22373,8 +22616,8 @@
    "hq_country": "United States",
    "description": "Runs a cloud platform for inference, fine-tuning and training of open AI models, which companies use to serve and customise models in production.",
    "parent": null,
-   "funding_usd_bn": null,
-   "funding_note": "About $327m raised in total after its $250m Series C at a $4bn valuation (Fireworks, 2025-10); it then raised $1.5bn at a $17.5bn valuation (SiliconANGLE, 2026-07-16).",
+   "funding_usd_bn": 1.832,
+   "funding_note": "USD 1.832bn: a sum of the USD 327m total Fireworks stated after its USD 250m Series C at a USD 4bn valuation (2025-10-28) and its USD 1.505bn Series D at a USD 17.5bn valuation (2026-07-15), both per fireworks.ai.",
    "employees": 115,
    "notable_models": [],
    "offices": [
@@ -22458,7 +22701,9 @@
     "https://fireworks.ai/product",
     "https://fireworks.ai/careers",
     "https://fireworks.ai/blog/fireworks-ai-series-c-funding",
-    "https://fireworks.ai/blog/dedicated-deployments-postpaid-billing-update"
+    "https://fireworks.ai/blog/dedicated-deployments-postpaid-billing-update",
+    "https://fireworks.ai/blog/fireworks-series-d-funding",
+    "https://fireworks.ai/news/fireworks-raises-1-5-billion-series-d"
    ],
    "confidence": "medium",
    "founders": [
@@ -23556,6 +23801,57 @@
    "id": "furiosaai",
    "segments": [
     "apac_americas"
+   ]
+  },
+  {
+   "name": "FutureHouse",
+   "aliases": [],
+   "native_name": null,
+   "website": "https://www.futurehouse.org",
+   "category": "model_builder",
+   "tags": [
+    "biology",
+    "agents",
+    "nonprofit"
+   ],
+   "founded": 2023,
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "description": "San Francisco nonprofit research lab, founded in 2023, that builds and validates AI systems for scientific discovery, mainly in biology; it released the ether0 model in 2025, and its for-profit spin-out Edison Scientific commercialises the tools.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [
+    "Sam Rodriques",
+    "Andrew White"
+   ],
+   "products": [],
+   "notable_models": [
+    "ether0"
+   ],
+   "offices": [
+    {
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.7749,
+     "lng": -122.4194,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.futurehouse.org/about",
+    "https://www.futurehouse.org/",
+    "https://epoch.ai/data/all_ai_models.csv"
+   ],
+   "confidence": "medium",
+   "id": "futurehouse",
+   "segments": [
+    "a59_ai_cov84"
    ]
   },
   {
@@ -30059,6 +30355,66 @@
    ]
   },
   {
+   "name": "ILLUIN Technology",
+   "aliases": [
+    "ILLUIN",
+    "Illuin Technology"
+   ],
+   "native_name": null,
+   "website": "https://www.illuin.tech",
+   "category": "applied_ai",
+   "tags": [
+    "agents",
+    "enterprise",
+    "customer_support",
+    "speech",
+    "multimodal"
+   ],
+   "founded": 2017,
+   "hq_city": "Puteaux",
+   "hq_country": "France",
+   "description": "French enterprise AI company, founded at Paris-Saclay, whose platform (Dialogue, Analyze, Automate, nAIxt) runs voice, chat and document AI agents for insurers, banks, telecoms, utilities and the public sector; its researchers released the ColPali document-retrieval model in 2024.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": null,
+   "founders": [],
+   "products": [
+    "Dialogue",
+    "Analyze",
+    "Automate",
+    "nAIxt"
+   ],
+   "notable_models": [
+    "ColPali"
+   ],
+   "offices": [
+    {
+     "city": "Puteaux",
+     "region": "Île-de-France",
+     "country": "France",
+     "country_code": "FR",
+     "address": null,
+     "lat": 48.885,
+     "lng": 2.2389,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.illuin.tech/",
+    "https://www.illuin.tech/about-us",
+    "https://www.illuin.tech/contact",
+    "https://epoch.ai/data/all_ai_models.csv",
+    "https://data.geopf.fr/geocodage/search?index=address&limit=2&q=20%20Place%20de%20la%20D%C3%A9fense%2092800%20Puteaux"
+   ],
+   "confidence": "medium",
+   "id": "illuin-technology",
+   "segments": [
+    "a59_ai_cov84"
+   ]
+  },
+  {
    "name": "Iluvatar CoreX",
    "aliases": [
     "Shanghai Tianshu Zhixin Semiconductor Co. Ltd."
@@ -32121,6 +32477,82 @@
    ]
   },
   {
+   "name": "Jitera",
+   "aliases": [
+    "Jitera Inc.",
+    "株式会社Jitera"
+   ],
+   "native_name": "株式会社Jitera",
+   "website": "https://jitera.com",
+   "category": "applied_ai",
+   "tags": [
+    "code",
+    "agents",
+    "devtools",
+    "enterprise"
+   ],
+   "founded": 2017,
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "description": "Tokyo-based developer of an AI context platform, AI security infrastructure and an AI controller, including the Jitera AI agent for software development released in September 2024.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": null,
+   "employees": 100,
+   "founders": [],
+   "products": [
+    "Jitera"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Tokyo",
+     "region": "Tokyo",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Hibiya Central Building 14F, 1-2-9 Nishi-Shinbashi, Minato-ku, Tokyo 105-0003",
+     "lat": 35.669662,
+     "lng": 139.754578,
+     "precision": "address",
+     "is_hq": true
+    },
+    {
+     "city": "Fukuoka",
+     "region": "Fukuoka",
+     "country": "Japan",
+     "country_code": "JP",
+     "address": "Fukuoka Tenjin Fukoku Seimei Building 15F, 1-9-17 Tenjin, Chuo-ku, Fukuoka 810-0001",
+     "lat": 33.591743,
+     "lng": 130.401169,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "Singapore",
+     "region": null,
+     "country": "Singapore",
+     "country_code": "SG",
+     "address": "80 Robinson Road #10-01A, Singapore 068898",
+     "lat": 1.2903,
+     "lng": 103.852,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://jitera.com/ja/corporate/company/",
+    "https://jitera.com/ja/corporate/about/",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E8%A5%BF%E6%96%B0%E6%A9%8B%E4%B8%80%E4%B8%81%E7%9B%AE2-9",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A9%E7%A5%9E%E4%B8%80%E4%B8%81%E7%9B%AE9-17",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=214%20Homer%20Ave%2C%20Palo%20Alto%2C%20CA%2094301&benchmark=Public_AR_Current&format=json"
+   ],
+   "confidence": "medium",
+   "id": "jitera",
+   "segments": [
+    "a58_ai_cov83"
+   ]
+  },
+  {
    "name": "JLK",
    "aliases": [
     "JLK, Inc.",
@@ -33624,7 +34056,7 @@
    "description": "Rents Nvidia GPU compute for training and serving AI, from on-demand cloud instances to reserved clusters and dedicated AI data-centre campuses; founded by machine-learning engineers in San Francisco in 2012.",
    "parent": null,
    "funding_usd_bn": null,
-   "funding_note": "Series E over USD 1.5bn led by TWG Global (2025-11) per Business Wire",
+   "funding_note": "More than USD 2.3bn in equity across Lambda's USD 320m Series C (2024-02), USD 480m Series D (2025-02) and over USD 1.5bn Series E led by TWG Global (2025-11); its 2026 credit facilities and term loans are debt.",
    "employees": 500,
    "notable_models": [],
    "offices": [
@@ -33683,7 +34115,11 @@
     "https://lambda.com",
     "https://lambda.com/about",
     "https://lambda.com/leadership",
-    "https://jobs.ashbyhq.com/Lambda/3fede5ab-bd58-4539-b846-f613c8bc81ff"
+    "https://jobs.ashbyhq.com/Lambda/3fede5ab-bd58-4539-b846-f613c8bc81ff",
+    "https://lambda.com/blog/lambda-raises-320m-to-build-a-gpu-cloud-for-ai",
+    "https://lambda.com/blog/lambda-raises-480m-to-expand-ai-cloud-platform",
+    "https://lambda.com/blog/lambda-raises-over-1.5b-from-twg-global-usit-to-build-superintelligence-cloud-infrastructure",
+    "https://lambda.com/blog/lambda-closes-1-billion-senior-secured-fixed-rate-financing"
    ],
    "confidence": "high",
    "products": [
@@ -34603,8 +35039,8 @@
    "hq_country": "Sweden",
    "description": "Builds Legora, a collaborative AI platform that law firms and in-house legal teams use to research, review and draft, with agents, workflows, tabular review and Word and Outlook add-ins.",
    "parent": null,
-   "funding_usd_bn": null,
-   "funding_note": "Raised a $550m Series E at an $8.8bn post-money valuation (SiliconANGLE, 2026-10-21), after a $600m Series D including a $50m extension (FinSMEs, 2026-04-30) and $226m raised by October 2025 (SiliconANGLE, 2025-10-30).",
+   "funding_usd_bn": 1.405,
+   "funding_note": "USD 1.405bn: a sum of the rounds Legora announced: USD 25m Series A (2024-07), USD 80m Series B (2025-05), USD 150m Series C (2025-10), USD 600m Series D including a USD 50m extension (2026-03 and 2026-04), and USD 550m Series E at an USD 8.8bn post-money valuation (2026-10).",
    "employees": 900,
    "notable_models": [],
    "offices": [
@@ -34833,7 +35269,13 @@
     "https://legora.com/",
     "https://legora.com/about",
     "https://legora.com/legal/eu-pre-approved-sub-processors",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=375%20Alabama%20St%2C%20San%20Francisco%2C%20CA%2094110%2C%20CA"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=375%20Alabama%20St%2C%20San%20Francisco%2C%20CA%2094110%2C%20CA",
+    "https://legora.com/blog/announcing-25m-in-series-a",
+    "https://legora.com/blog/series-b",
+    "https://legora.com/blog/series-c",
+    "https://legora.com/newsroom/legora-raises-550-million-series-d-to-fuel-us-growth",
+    "https://legora.com/newsroom/legora-extends-series-d-with-additional-50-million-welcomes-atlassian-and-nventures-as-investors",
+    "https://legora.com/newsroom/legora-raises-550-million-series-e-at-8.8-billion-valuation-to-accelerate-growth"
    ],
    "confidence": "high",
    "founders": [
@@ -34986,12 +35428,25 @@
      "lng": -87.6298,
      "precision": "city",
      "is_hq": true
+    },
+    {
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.7749,
+     "lng": -122.4194,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
     "https://www.ycombinator.com/companies/letter-ai",
     "https://www.letter.ai/blog/announcing-our-series-b-and-letter-compass-launch",
-    "https://www.letter.ai/blog"
+    "https://www.letter.ai/blog",
+    "https://api.ashbyhq.com/posting-api/job-board/letterai",
+    "https://www.letter.ai/"
    ],
    "confidence": "medium",
    "id": "letter-ai",
@@ -37604,8 +38059,8 @@
    "hq_country": "United States",
    "description": "Connects domain experts from hundreds of professional fields with AI labs to train and evaluate models, publishes APEX benchmarks of real-world AI performance, and builds custom AI agents for enterprises.",
    "parent": null,
-   "funding_usd_bn": null,
-   "funding_note": "$350M Series C at a $10B valuation, 2025-10 (Wikipedia, read 2026-12-02); total not stated",
+   "funding_usd_bn": 1.2,
+   "funding_note": "USD 1.2bn: a sum of the rounds Mercor announced on its blog: USD 100m Series B (2025-02), USD 350m Series C at a USD 10bn valuation (2025-10) and USD 750m Series D at a USD 20bn valuation (2026-11). Earlier seed and Series A rounds are not included.",
    "employees": 400,
    "notable_models": [],
    "offices": [
@@ -37660,7 +38115,10 @@
     "https://www.cbs.com/shows/video/ALVE01M37ETZNDEKP8VZTJBVJ965DG/",
     "https://www.mercor.com/mission/",
     "https://www.mercor.com",
-    "https://www.mercor.com/careers/"
+    "https://www.mercor.com/careers/",
+    "https://www.mercor.com/blog/series-b/",
+    "https://www.mercor.com/blog/series-c/",
+    "https://www.mercor.com/blog/series-d/"
    ],
    "confidence": "high",
    "founders": [
@@ -38159,6 +38617,118 @@
    "id": "method-security",
    "segments": [
     "a41_ai_cov50"
+   ]
+  },
+  {
+   "name": "microagi",
+   "aliases": [
+    "MicroAGI GmbH",
+    "MicroAGI"
+   ],
+   "native_name": null,
+   "website": "https://www.microagi.ai",
+   "category": "embodied_ai",
+   "tags": [
+    "robotics",
+    "data_labelling",
+    "enterprise"
+   ],
+   "founded": 2025,
+   "hq_city": "Munich",
+   "hq_country": "Germany",
+   "description": "Munich-based robotics deployment company and data research lab working on physical AI; its Atlas platform fine-tunes robotics models on a customer's own operations using microagi's proprietary data corpus.",
+   "parent": null,
+   "funding_usd_bn": null,
+   "funding_note": "Raised USD 55 million in seed funding in July 2026, led by Hummingbird.",
+   "employees": null,
+   "founders": [
+    "Bercan Kilic",
+    "Nico Nussbaum",
+    "Yoan Iliev"
+   ],
+   "products": [
+    "Atlas"
+   ],
+   "notable_models": [],
+   "offices": [
+    {
+     "city": "Munich",
+     "region": "Bavaria",
+     "country": "Germany",
+     "country_code": "DE",
+     "address": "Westermühlstraße 3, 80469 München",
+     "lat": 48.1371,
+     "lng": 11.5754,
+     "precision": "city",
+     "is_hq": true
+    },
+    {
+     "city": "Zurich",
+     "region": "Zurich",
+     "country": "Switzerland",
+     "country_code": "CH",
+     "address": "Bahnhofstrasse 63, 8001 Zürich",
+     "lat": 47.373329,
+     "lng": 8.538112,
+     "precision": "address",
+     "is_hq": false
+    },
+    {
+     "city": "London",
+     "region": "England",
+     "country": "United Kingdom",
+     "country_code": "GB",
+     "address": null,
+     "lat": 51.5074,
+     "lng": -0.1278,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "New York",
+     "region": "NY",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 40.7128,
+     "lng": -74.006,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Palo Alto",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.4419,
+     "lng": -122.143,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Istanbul",
+     "region": "Istanbul",
+     "country": "Turkey",
+     "country_code": "TR",
+     "address": null,
+     "lat": 41.0064,
+     "lng": 28.9759,
+     "precision": "city",
+     "is_hq": false
+    }
+   ],
+   "sources": [
+    "https://www.microagi.ai/",
+    "https://www.microagi.ai/articles/seed",
+    "https://www.microagi.ai/assets/index-1AHPTKJL.js",
+    "https://www.finsmes.com/wp-json/wp/v2/posts?search=funding&after=2026-06-01T00:00:00&before=2026-10-22T00:00:00&per_page=100&page=16&_fields=title,date,excerpt",
+    "https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=Bahnhofstrasse%2063%208001%20Z%C3%BCrich&type=locations&sr=4326&limit=3"
+   ],
+   "confidence": "high",
+   "id": "microagi",
+   "segments": [
+    "a57_ai_cov82"
    ]
   },
   {
@@ -39012,8 +39582,8 @@
    "hq_country": "United States",
    "description": "Lab training frontier models specialised for AI research and development (Fern, pretrained from scratch with a 10M-token context) and building Lor, an agent system that runs AI experiments.",
    "parent": null,
-   "funding_usd_bn": null,
-   "funding_note": "Raised a $1B Series A led by Kleiner Perkins and Clearlake Capital (mirendil.com, fetched 2026-12-03; date not captured; self-reported).",
+   "funding_usd_bn": 1.0,
+   "funding_note": "USD 1bn Series A led by Kleiner Perkins and Clearlake Capital (2026-11-12), the only round Mirendil has announced.",
    "employees": null,
    "notable_models": [
     "Fern",
@@ -39037,7 +39607,8 @@
     "https://mirendil.com",
     "https://api.ashbyhq.com/posting-api/job-board/mirendil",
     "https://epoch.ai/data/ai-models",
-    "https://www.finsmes.com/2026/06/mirendil-raises-200m-in-seed-funding-at-1-billion-valuation.html"
+    "https://www.finsmes.com/2026/06/mirendil-raises-200m-in-seed-funding-at-1-billion-valuation.html",
+    "https://mirendil.com/news/series-a/"
    ],
    "confidence": "medium",
    "founders": [
@@ -42282,7 +42853,7 @@
    "description": "Neural Concept, a 2019 EPFL spin-off, sells an AI engineering platform that applies 3D deep learning to CAD geometry to predict product performance and guide design, used by engineering teams at OEMs.",
    "parent": null,
    "funding_usd_bn": null,
-   "funding_note": "$100M Series C led by Growth Equity at Goldman Sachs Alternatives (tech.eu, 2025-12-18)",
+   "funding_note": "At least USD 136.1m across the rounds Neural Concept announced with amounts: USD 9.1m Series A (2022-03), USD 27m Series B led by Forestay Capital (2024-06) and USD 100m Series C led by Growth Equity at Goldman Sachs Alternatives (2025-12); an earlier 2021 round was announced without an amount.",
    "employees": 160,
    "notable_models": [],
    "founders": [
@@ -42424,7 +42995,11 @@
     "https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&origins=address&sr=4326&limit=3&searchText=Elias-Canetti-Strasse%202%2C%208050%20Z%C3%BCrich",
     "https://data.geopf.fr/geocodage/search?limit=3&q=54%20Rue%20Greneta%2C%2075002%20Paris",
     "https://geocoding.geo.census.gov/geocoder/locations/addressbatch (benchmark=Public_AR_Census2020)",
-    "https://jobs.ashbyhq.com/neuralconcept/4ca65c7f-c119-4dfd-918c-6ed5177640f5"
+    "https://jobs.ashbyhq.com/neuralconcept/4ca65c7f-c119-4dfd-918c-6ed5177640f5",
+    "https://www.neuralconcept.com/press-release/neural-concept-raises-series-a",
+    "https://www.neuralconcept.com/press-release/neural-concept-raises-27m-series-b",
+    "https://www.neuralconcept.com/press-release/neural-concept-closes-100m-funding-round",
+    "https://www.neuralconcept.com/press-release/neural-concept-funding-advisory-board-2021"
    ],
    "confidence": "high",
    "id": "neural-concept",
@@ -48939,6 +49514,17 @@
      "lng": -122.4009,
      "precision": "address",
      "is_hq": true
+    },
+    {
+     "city": "Bengaluru",
+     "region": "Karnataka",
+     "country": "India",
+     "country_code": "IN",
+     "address": null,
+     "lat": 12.9716,
+     "lng": 77.5946,
+     "precision": "city",
+     "is_hq": false
     }
    ],
    "sources": [
@@ -48946,7 +49532,11 @@
     "https://pibit.ai/privacy-policy",
     "https://pibit.ai",
     "https://pibit.ai/about-us",
-    "https://www.finsmes.com/2025/11/pibit-ai-raises-7m-in-series-a-funding.html"
+    "https://www.finsmes.com/2025/11/pibit-ai-raises-7m-in-series-a-funding.html",
+    "https://pibit.ai/jobs",
+    "https://pibit.ai/jobs/product-manager-platform",
+    "https://pibit.ai/jobs/senior-project-manager",
+    "https://pibit.ai/jobs/sdet-lead"
    ],
    "confidence": "high",
    "products": [
@@ -49103,9 +49693,9 @@
      "region": "NY",
      "country": "United States",
      "country_code": "US",
-     "address": "1375 Broadway, 11th Fl, New York, NY 10018",
-     "lat": 40.752226,
-     "lng": -73.987551,
+     "address": "127 W 26th St. 6th Fl., New York, NY 10001",
+     "lat": 40.745184,
+     "lng": -73.992167,
      "precision": "address",
      "is_hq": true
     },
@@ -49139,7 +49729,9 @@
     "https://www.pinecone.io/legal/data-processing-addendum/",
     "https://www.pinecone.io/company/",
     "https://siliconangle.com/2023/04/27/pinecone-raises-100m-generative-ai-drives-demand-vector-database-technology/",
-    "https://en.wikipedia.org/wiki/Tel_Aviv"
+    "https://en.wikipedia.org/wiki/Tel_Aviv",
+    "https://www.pinecone.io/",
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=127%20W%2026th%20St%2C%20New%20York%2C%20NY%2010001&benchmark=Public_AR_Current&format=json"
    ],
    "confidence": "medium",
    "products": [
@@ -49435,6 +50027,39 @@
      "address": null,
      "lat": 40.7128,
      "lng": -74.0061,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "San Mateo",
+     "region": "CA",
+     "country": "United States",
+     "country_code": "US",
+     "address": null,
+     "lat": 37.5542,
+     "lng": -122.3131,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Belgrade",
+     "region": "Belgrade",
+     "country": "Serbia",
+     "country_code": "RS",
+     "address": "PC Ušće, Bulevar Mihajla Pupina 6/19",
+     "lat": 44.8178,
+     "lng": 20.4569,
+     "precision": "city",
+     "is_hq": false
+    },
+    {
+     "city": "Toronto",
+     "region": "ON",
+     "country": "Canada",
+     "country_code": "CA",
+     "address": null,
+     "lat": 43.6532,
+     "lng": -79.3832,
      "precision": "city",
      "is_hq": false
     }
@@ -53179,8 +53804,8 @@
    "hq_country": "United States",
    "description": "Builds natively multimodal models (Spark, Edge, Flash, Core) for video, image, audio and text.",
    "parent": null,
-   "funding_usd_bn": null,
-   "funding_note": null,
+   "funding_usd_bn": 0.17,
+   "funding_note": "USD 170m: a sum of the two rounds Reka announced: USD 60m on emerging from stealth, led by DST Global Partners and Radical Ventures (2023-06), and a USD 110m investment from investors including NVIDIA and Snowflake (2025-07).",
    "employees": null,
    "notable_models": [
     "Reka Core",
@@ -53218,7 +53843,9 @@
     "https://reka.ai",
     "https://reka.ai/reka-edge",
     "https://reka.ai/vision",
-    "https://reka.ai/news/reka-speech-high-throughput-speech-transcription-and-translation-model-with-timestamps"
+    "https://reka.ai/news/reka-speech-high-throughput-speech-transcription-and-translation-model-with-timestamps",
+    "https://reka.ai/news/announcing-our-60m-funding-to-build-generative-models-and-advance-ai-research",
+    "https://reka.ai/news/reka-secures-110-million-to-accelerate-adoption-of-its-multimodal-ai-platforms"
    ],
    "confidence": "medium",
    "founders": [
@@ -54012,6 +54639,60 @@
    ]
   },
   {
+   "name": "Robbyant",
+   "aliases": [
+    "Shanghai Ant Robby Technology Co., Ltd."
+   ],
+   "native_name": "蚂蚁灵波科技",
+   "website": "https://www.robbyant.com",
+   "category": "embodied_ai",
+   "tags": [
+    "robotics",
+    "open_weights",
+    "multimodal"
+   ],
+   "founded": 2024,
+   "hq_city": "Shanghai",
+   "hq_country": "China",
+   "description": "Embodied AI company backed by Ant Group that develops general-purpose foundation models for robots, including vision, depth, tactile, vision-language-action and world models released as open weights under the LingBot name.",
+   "parent": "Ant Group",
+   "funding_usd_bn": null,
+   "funding_note": "Raised RMB 6 billion (about USD 896 million) in a Series A round in December 2026.",
+   "employees": null,
+   "founders": [],
+   "products": [],
+   "notable_models": [
+    "LingBot-VLA",
+    "LingBot-World",
+    "LingBot-VA",
+    "LingBot-Depth",
+    "LingBot-Touch"
+   ],
+   "offices": [
+    {
+     "city": "Shanghai",
+     "region": "Shanghai",
+     "country": "China",
+     "country_code": "CN",
+     "address": null,
+     "lat": 31.2304,
+     "lng": 121.4737,
+     "precision": "city",
+     "is_hq": true
+    }
+   ],
+   "sources": [
+    "https://www.robbyant.com/",
+    "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/",
+    "https://technode.com/2026/11/10/ant-groups-robbyant-open-sources-tactile-ai-model-for-robot-hands/"
+   ],
+   "confidence": "medium",
+   "id": "robbyant",
+   "segments": [
+    "a57_ai_cov82"
+   ]
+  },
+  {
    "name": "RobCo",
    "aliases": [
     "RobCo GmbH",
@@ -54416,7 +55097,7 @@
    "description": "Builds AI for investment banks and other financial institutions, automating research and analysis.",
    "parent": null,
    "funding_usd_bn": null,
-   "funding_note": "USD 75m Series C brought total funding to more than USD 165m (rogo.com blog, 2026-01-28); then a USD 160m Series D (SiliconANGLE, 2026-04-29). Current total not stated.",
+   "funding_note": "More than USD 725m: Rogo put total funding at more than USD 165m after its USD 75m Series C (2026-01), then raised a USD 160m Series D (2026-04) and a USD 400m Series E at a USD 3.75bn valuation (2026-12).",
    "employees": null,
    "notable_models": [],
    "offices": [
@@ -54518,7 +55199,9 @@
     "https://rogo.com/blog/scaling-rogo-to-build-the-future-of-investment-banking-our-75m-series-c-and-european-expansion",
     "https://rogo.com/platform",
     "https://rogo.com/careers",
-    "https://api.ashbyhq.com/posting-api/job-board/Rogo"
+    "https://api.ashbyhq.com/posting-api/job-board/Rogo",
+    "https://rogo.com/blog/series-d",
+    "https://rogo.com/blog/rogo-series-e-100m-arr-ai-for-finance"
    ],
    "confidence": "medium",
    "products": [
@@ -54911,7 +55594,7 @@
    "description": "Builds generative video and world models and sells them through Runway Creative, a suite for generating and editing video, images and audio, plus Runway Dev for developers and Runway Robotics.",
    "parent": null,
    "funding_usd_bn": null,
-   "funding_note": null,
+   "funding_note": "More than USD 849.5m across the rounds Runway announced: USD 8.5m Series A (2020-12), USD 35m Series B (2021-12), USD 50m Series C (2022-12), a USD 141m Series C extension (2023-06), over USD 300m Series D (2025-04) and USD 315m Series E (2026-02).",
    "employees": null,
    "notable_models": [
     "Gen-2",
@@ -55005,7 +55688,13 @@
     "https://en.wikipedia.org/wiki/Tel_Aviv",
     "https://en.wikipedia.org/wiki/Tokyo",
     "https://data.sec.gov/submissions/CIK0002009381.json",
-    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=79%20WALKER%20STREET%2C%20NEW%20YORK%2C%20NY%2010013"
+    "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=79%20WALKER%20STREET%2C%20NEW%20YORK%2C%20NY%2010013",
+    "https://runway.com/news/runway-raises-8-5m-series-a",
+    "https://runway.com/news/runway-raises-35-series-b",
+    "https://runway.com/news/runway-raises-50-series-c",
+    "https://runway.com/news/runway-raises-141-million-to-continue-building-the-future-of-creativity",
+    "https://runway.com/news/runway-series-d-funding",
+    "https://runway.com/news/runway-series-e-funding"
    ],
    "confidence": "high",
    "products": [
@@ -55358,8 +56047,8 @@
    "hq_country": "Japan",
    "description": "Tokyo lab building foundation models based on nature-inspired intelligence, such as evolutionary model merging.",
    "parent": null,
-   "funding_usd_bn": null,
-   "funding_note": "¥20bn (~$135m) Series B at a $2.635bn valuation (SiliconANGLE, 2025-11-17), which put the total at $479m per Tracxn data; no company-stated total found",
+   "funding_usd_bn": 0.412,
+   "funding_note": "About JPY 66bn (USD 412m) raised in total as of its JPY 32bn (USD 200m) Series B at a post-money valuation of about JPY 432bn (USD 2.7bn), per Sakana AI (2025-11-17).",
    "employees": null,
    "notable_models": [],
    "offices": [
@@ -55381,7 +56070,10 @@
     "https://en.wikipedia.org/wiki/Sakana_AI",
     "https://siliconangle.com/2025/11/17/sakana-ai-lands-135m-2-635b-valuation-accelerate-frontier-research-applied-ai-japan/",
     "https://sakana.ai/company-info/",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E9%BA%BB%E5%B8%83%E5%8F%B01%E4%B8%81%E7%9B%AE3-1"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E9%BA%BB%E5%B8%83%E5%8F%B01%E4%B8%81%E7%9B%AE3-1",
+    "https://sakana.ai/series-b/",
+    "https://sakana.ai/series-a/",
+    "https://sakana.ai/series-a-jp/"
    ],
    "confidence": "high",
    "founders": [
@@ -57682,7 +58374,7 @@
    "description": "Shift Technology builds AI agents and decision software for insurers, used for claims handling, fraud detection and underwriting by P&C, health, travel and life insurers in more than 30 countries.",
    "parent": null,
    "funding_usd_bn": null,
-   "funding_note": "£250M funding raised as of May 2021, per Shift Technology.",
+   "funding_note": "More than USD 320m: Shift Technology's USD 220m Series D led by Advent International brought total investment to USD 320m (2021-05), and Guidewire later extended the Series D with an investment of undisclosed size (2021-11).",
    "employees": null,
    "founders": [
     "Jérémy Jawish",
@@ -57810,7 +58502,9 @@
     "https://fr.wikipedia.org/wiki/Shift_Technology",
     "https://www.shift-technology.com/about",
     "https://data.geopf.fr/geocodage/search?q=14%20Rue%20Gerty%20Archim%C3%A8de%2075012%20Paris&limit=2",
-    "https://www.shift-technology.com/resources/news/shift-technology-teams-with-accenture-to-enable-seamless-fraud-detection-in-guidewires-claims-management-solution"
+    "https://www.shift-technology.com/resources/news/shift-technology-teams-with-accenture-to-enable-seamless-fraud-detection-in-guidewires-claims-management-solution",
+    "https://www.shift-technology.com/resources/news/shift-technology-secures-series-d",
+    "https://www.shift-technology.com/resources/news/shift-technology-guidewire-investment"
    ],
    "confidence": "medium",
    "id": "shift-technology",

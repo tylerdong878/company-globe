@@ -1,0 +1,36 @@
+name	reason
+Wayve	refresh not written: firm barred or refusing us (BRIEF list; wayve.ai); only the ATS API host was contacted
+ANYbotics	refresh not written: firm barred or refusing us (BRIEF list; www.anybotics.com); only the ATS API host was contacted
+Tenstorrent	refresh not written: firm barred or refusing us (BRIEF list; tenstorrent.com); only the ATS API host was contacted
+Helsing	refresh not written: firm barred or refusing us (BRIEF list; helsing.ai); only the ATS API host was contacted
+Lovable	refresh not written: firm barred or refusing us (BRIEF list; lovable.dev); only the ATS API host was contacted
+Turing.com	refresh not written: firm barred or refusing us (BRIEF list; www.turing.com); only the ATS API host was contacted
+HappyRobot	refresh not written: firm barred or refusing us (BRIEF list; www.happyrobot.ai); only the ATS API host was contacted
+Unconventional AI	refresh not written: firm barred or refusing us (BRIEF list; unconv.ai); only the ATS API host was contacted
+Cosine	refresh not written: firm barred or refusing us (BRIEF list; cosine.sh); only the ATS API host was contacted
+Reflection AI	refresh not written: firm barred or refusing us (BRIEF list; reflection.ai); only the ATS API host was contacted
+Perplexity	refresh not written: firm barred or refusing us (BRIEF list; www.perplexity.ai); only the ATS API host was contacted
+Modal	refresh not written: firm barred or refusing us (BRIEF list; modal.com); only the ATS API host was contacted
+Dust	refresh not written: firm barred or refusing us (BRIEF list; dust.tt); only the ATS API host was contacted
+Factory	refresh not written: firm barred or refusing us (BRIEF list; factory.com); only the ATS API host was contacted
+Physical Intelligence	refresh not written: firm barred or refusing us (BRIEF list; www.physicalintelligence.company); only the ATS API host was contacted
+Gamma	refresh not written: firm barred or refusing us (BRIEF list; gamma.app); only the ATS API host was contacted
+Ideogram	refresh not written: firm barred or refusing us (BRIEF list; ideogram.ai); only the ATS API host was contacted
+Midjourney	refresh not written: firm barred or refusing us (BRIEF list; www.midjourney.com); only the ATS API host was contacted
+Fluidstack	refresh not written: firm barred or refusing us (BRIEF list; www.fluidstack.io); only the ATS API host was contacted
+Town	refresh not written: firm barred or refusing us (BRIEF list; www.town.com); only the ATS API host was contacted
+Agon	refresh not written: firm barred or refusing us (BRIEF list; www.agon.com); only the ATS API host was contacted
+Delos Data	refresh not written: firm barred or refusing us (BRIEF list; www.delosdata.com); only the ATS API host was contacted
+Parallel Web Systems	refresh not written: firm barred or refusing us (BRIEF list; parallel.ai); only the ATS API host was contacted
+Reliable Robotics	refresh not written: firm barred or refusing us (BRIEF list; reliable.co); only the ATS API host was contacted
+Essential AI	guessed Greenhouse 'essential' is another firm (Texas/Oklahoma field roles, 0 name the firm); site links jobs.ashbyhq.com/essentialai but api.ashbyhq.com answers 404 for that slug
+Moonshot AI	guessed Greenhouse 'moonshot' is a Lewisville/Denton TX manufacturer (0 of 27 name the firm); same-name trap
+VAST	guessed Greenhouse 'vast' is Vast (space stations, Long Beach); same-name trap
+Horizon Robotics	guessed Lever/Ashby 'horizon' boards (1 and 0 postings) not linked from the firm and not checked as the firm's
+ByteDance Seed	guessed Greenhouse 'seed' (1 posting) not the firm's board
+Lightricks	guessed Greenhouse 'lightricks' answers with 0 postings and is not linked from the firm's site (careers.lightricks.com is its own page); not written as 0
+Unique	guessed Greenhouse 'unique' (0 postings) not linked from the firm's site; not written
+Instabase	site links Greenhouse 'instabase' but boards-api answers 404 for it; no count
+SpaceX Super Intelligence	site links SpaceX's whole Greenhouse board (parent's board, partial for the division); not counted
+Samsung Research	careers page links Samsung's group Workday board (parent's board); not counted
+Sony AI	careers page links Sony's group Workday boards (parent's board); not counted

@@ -1,0 +1,43 @@
+name	reason
+OpenProtein.ai	robots.txt on www.openprotein.ai denies us (ROBOTS_DENY), 2026-12-30
+Neural Group (formerly Neural Pocket)	scope, held for a human: www.neural-group.com (2026-12-30) now describes it as a company that applies AI to entertainment and marketing and grows by M&A; its 360 group members (メンバー数 360名) include marketing subsidiaries with sales branches (Neural Marketing, Pomato Pro, Cactus, Mahou). HQ Tokyo Midtown Hibiya, founded 2018-01-22. (The bare host neural-group.com gave no robots answer; www.neural-group.com answered)
+Tigerobo (虎博科技)	scope: its own site (tigerobo.com/aboutus/, 2026-12-30) now calls it an AI technology service provider focused on GEO (generative-engine optimisation) services; Epoch credits TigerBot-70B (2023-09). Held for a human
+Shisa.AI	not notable on its own site: not in Epoch, no staff count or funding total on shisa.ai/ja/about/ (2026-12-30); founders Leonard Lin and Jia Shen
+Spiral.AI	own website not found (spiral-ai.com gives no answer; spiral.ai is an unrelated US agent-tools firm)
+EvolutionaryScale	no longer a separate company: evolutionaryscale.ai (2026-12-30) says it is part of Biohub (nonprofit); ESM models now served at biohub.ai
+Selvas AI (셀바스AI)	no staff count on a page we can read (selvasai.com introduce/contact give none; its greetinghr board is barred; KRX/DART barred); not in Epoch; listed so no funding test. HQ 19 Gasan digital 1-ro, Geumcheon-gu, Seoul
+Guangzhou Lingju (灵聚智能)	lingju.ai serves non-browser clients only a script shell (its host's anti-crawler "acceleration" mode); not worked around. Epoch credits Lingju Lingnao (2025-03)
+TW3 Partners	IT services: tw3partners.fr (2026-12-30) sells engineers who integrate and deploy AI agents for clients ("Services"); Epoch credit TW3-JRGL-v2 (2024-04)
+Cylingo Group (心言集团)	scope: a consumer psychology-test app firm (测测 App, 2013; founded 2011 in Beijing) that added AI from 2019, per cylingo.com/about (2026-12-30); Epoch credits its Xinyuan model (2024-05)
+Ghelia (ギリア)	not notable on its own site: ghelia.com/company/overview/ (2026-12-30) gives no staff count (founded 2017-06-30, capital JPY 90m); not in Epoch
+HEROZ	still no staff count on a page we can read (heroz.co.jp/company/info/ and bloomworks-heroz.ai/recruit/about/, 2026-12-30)
+AutoArk (无界方舟, Zhuhai Wujiefangzhou)	robots.txt on autoarkai.com, www.autoarkai.com and landing.autoarkai.com gave no answer: stayed away (Epoch credits Ark LLM, 2024-05)
+Beijing Yuanshi Technology (元石科技)	no company website found: its product site wenxiaobai.com names no company or address (2026-12-30); yuanshi.ai answered a near-empty page. Epoch credits Yuanshi LLM (2024-05)
+SpeakLeash (Spichlerz)	open volunteer project (speakleash.org "Otwarty projekt", 2026-12-30), no office; same call as EleutherAI. Epoch credits Bielik 7B (2024-10) with Cyfronet AGH
+Sapeet	sapeet.com serves only a script shell (no readable company facts; /company is 404), 2026-12-30
+Deci AI	acquired by Nvidia (2024); Epoch credit DeciCoder-6B (2024-01); not a distinct operating brand
+Neural Magic	acquired by Red Hat (2025); listed under acquirer only
+Argilla	acquired by Hugging Face (2024); listed under acquirer only
+Discover Dollar	only a co-author credit on BigCode StarCoder (Epoch, 2023-05), too weak for criterion 1 (same call as Datasaur, wave 49)
+UnfoldML	only a co-author credit on BigCode StarCoder (Epoch, 2023-05), too weak for criterion 1
+Cortex AI	only a co-author credit on Ai2 MolmoAct 2 (Epoch, 2026-04) alongside universities and Amazon; no website identified
+Oristruct Biotech	only a co-author credit on SCUBA-D with USTC and iFLYTEK (Epoch, 2024-10); no website identified
+Valence Labs	now only a pointer to Recursion (valencelabs.com, 2026-12-30: "Recursion's AI Research Engine ... find us at recursion.com"); Recursion is already listed
+Transwarp Technology (星环科技)	project decision: a big-data platform firm that added AI (Epoch credits Infinity/无涯, 2023-11); not fetched
+SK Telecom	telecom operator; Epoch credits its A.X models (to 2026-07) but no distinct named AI lab identified; not fetched
+KT	telecom operator; Epoch credits Mi:dm (2023-11) but no distinct named AI lab identified; not fetched
+NEC Corporation	diversified IT group; Epoch credits NEC cotomi (2024-04) but no distinct named AI lab identified; not fetched
+KE Holdings (Beike)	real-estate platform (Epoch credits Belle models); established company that added AI; not fetched
+Qilin Hesheng / APUS	mobile-app company that added AI (Epoch credits APUS-xDAN-4.0, 2024-04); not fetched
+Thunder Software Technology	established OS/IoT software firm (Epoch credits Rubik, 2024-01); not fetched
+Dahan Software / Hanweb	established government-software firm (Epoch credits Galaxy, 2024-09); not fetched
+Beijing Beida Software Engineering	IT services firm (Epoch credits Beiruan, 2024-07); not fetched
+CausalLM	open-source model community, not a company with an office; not fetched
+FlagAlpha	open-source community (Llama-2-Chinese); not a company; not fetched
+Caldera AI	community model merge (30B-Lazarus); no company identified; not fetched
+hexgrad	individual developer (Kokoro); not a company; not fetched
+Shanghai Kuanyu Digital Technology	Bilibili subsidiary (Index-1.9B); Bilibili is already listed and no distinct named AI lab was identified; not fetched
+Infinite Athlete	project decision: a sports video-and-data platform (capture hardware, facilities, performance analytics) with AI as a layer (infiniteathlete.ai, 2026-12-30)
+Irreverent Labs	scope: an entertainment studio (games, music, iGaming) that uses AI (irreverentlabs.com, 2026-12-30)
+Julep	site now redirects its brand to memory.store (julep.ai title, 2026-12-30); seed-stage, no notability evidence
+WeChat AI	robots.txt on ai.weixin.qq.com gave no answer; Tencent division (Epoch credits WeLM, 2023-05); Tencent Hunyuan is already listed

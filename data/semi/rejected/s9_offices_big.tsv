@@ -1,0 +1,18 @@
+name	reason
+Lam Research	careers.lamresearch.com robots.txt bars us; www.lamresearch.com 403
+Diodes Incorporated	diodes.com robots.txt bars us
+STMicroelectronics	www.st.com robots.txt gave no answer (stay away); Wikipedia fab sites already held
+Vishay Intertechnology	jobs.vishay.com robots bars us; locations URL 404; only Wikipedia fab (Newport) already held
+UMC	umc.com 403
+Toshiba Electronic Devices & Storage	toshiba.semicon-storage.com 403
+Hitachi High-Tech	hitachi-hightech.com 403
+Melrose Industries	gknaerospace.com 403
+Elbit Systems	global-presence page names countries only; Israeli defence groups left out by precedent
+onsemi	careers on Oracle HCM (not probed); Wikipedia fab-list hits were other firms (Lite-On, Micron) by substring; all real ones held
+NXP Semiconductors	locations/manufacturing URLs 404; Jilin JV row ambiguous (province vs city)
+Skyworks Solutions	locations URL 404; Wikipedia fab sites already held
+Wolfspeed	locations/contact URLs 404
+Rolls-Royce	where-we-operate page is a script map; no city text
+Textron	locations page is a script map; Taleo board not probed
+Babcock International	where-we-do-it pages not reviewed (wrap-up)
+Synopsys	office-locations page has region links only; country pages not reviewed (wrap-up)

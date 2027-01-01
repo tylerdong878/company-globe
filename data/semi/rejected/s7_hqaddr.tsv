@@ -1,0 +1,97 @@
+name	reason
+Infineon Technologies	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Qualcomm	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+STMicroelectronics	site robots.txt bars our agents
+Applied Materials	site refused or returned errors (403/404) on homepage and contact paths
+NXP Semiconductors	site refused or returned errors (403/404) on homepage and contact paths
+Broadcom	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Analog Devices	site robots.txt bars our agents
+Lam Research	site refused or returned errors (403/404) on homepage and contact paths
+ams OSRAM	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Microchip Technology	site refused or returned errors (403/404) on homepage and contact paths
+GlobalFoundries	firm contact page lists Austin, TX addresses, not the Malta HQ; not moved (see NOTES.md)
+KLA	IR site address found is its transfer agent in Canton, MA, not the Milpitas HQ
+Nexperia	site refused or returned errors (403/404) on homepage and contact paths
+Cadence Design Systems	site robots.txt bars our agents
+Sandisk	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+ASMPT	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Qnity Electronics	visit-us page text "708 984 Centre Road" is ambiguous (phone fragment vs house number); left for a human
+Sony Semiconductor Solutions	site robots.txt bars our agents
+Diodes Incorporated	site robots.txt bars our agents
+Carl Zeiss SMT	site refused or returned errors (403/404) on homepage and contact paths
+Unisem	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Tower Semiconductor	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Disco Corporation	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Mobileye	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Monolithic Power Systems	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+MACOM	site robots.txt bars our agents
+KESM Industries	only a registered office (Kelana Square, Petaling Jaya) shown; not clearly the operating HQ
+RS Technologies	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Nordic Semiconductor	site refused or returned errors (403/404) on homepage and contact paths
+Amlogic	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Silicon Labs	site refused or returned errors (403/404) on homepage and contact paths
+Japan Electronic Materials	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Tera Probe	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Ampleon	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+ABLIC	page shows the Sales Division address (Higashi-shimbashi), text truncated; head-office address not confirmed
+Lapis Semiconductor	site robots.txt bars our agents
+Inficon	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Tata Electronics	site JSON-LD gives a Bangalore address, not the Mumbai HQ; not moved (see NOTES.md)
+Tenstorrent	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Asahi Kasei Microdevices	company profile gives Hibiya Mitsui Tower, 1-1-2 Yurakucho, Chiyoda-ku, Tokyo 100-0006 (shared parent building); extract truncated, not written
+EM Microelectronic	site robots.txt bars our agents
+Bosch Semiconductors	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Pragmatic Semiconductor	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Advanced Micro Foundry	site robots.txt bars our agents
+Kaynes Semicon	corporate office given without a street number (Industrial Area II, Sanand, Gujarat 382170)
+Silicon Box	JSON-LD address incomplete (Tampines Ind Ave 3, no number or full postcode)
+SilTerra	site robots.txt bars our agents
+TDK-Micronas	site refused or returned errors (403/404) on homepage and contact paths
+Samco	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Camtek	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Weebit Nano	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+BrainChip	only address shown is the registered office c/o its share registry (BoardRoom Pty Ltd), not an operating HQ
+Micro-Mechanics	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Kalray	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Oppstar	JSON-LD address has no street number (Lebuh Bukit Jambul, Bayan Lepas 11900)
+Mimasu Semiconductor Industry	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+SiFive	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Aehr Test Systems	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Atomera	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Impinj	site robots.txt bars our agents
+Melexis	site refused or returned errors (403/404) on homepage and contact paths
+Pixelworks	site robots.txt bars our agents
+Tekscend Photomask	site robots.txt bars our agents
+Groq	privacy policy gives only a P.O. Box
+u-blox	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Altera	site refused or returned errors (403/404) on homepage and contact paths
+Olix	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Mythic	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Prophesee	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Wiliot	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Salience Labs	contact page gives Milton Park, Oxfordshire (by Abingdon), not Oxford; not moved (see NOTES.md)
+Acrab	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+EdgeCortix	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Tensordyne	privacy policy gives San Francisco and Sunnyvale addresses, not San Jose; not moved (see NOTES.md)
+Edwards Vacuum	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Eliyan	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Unconventional AI	site robots.txt bars our agents
+Celero Communications	site robots.txt bars our agents
+Speedata	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+NeuReality	site robots.txt bars our agents
+Ayar Labs	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Ceres	site robots.txt bars our agents
+Chain Reaction	site robots.txt bars our agents
+D-Robotics	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Euclyd	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Halo Industries	site robots.txt bars our agents
+MatX	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Morse Micro	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Nuvacore	site robots.txt bars our agents
+Polaris Electro-Optics	site robots.txt bars our agents
+Q.ANT	site robots.txt bars our agents
+Siemens EDA	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Stathera	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Taalas	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Volantis	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes
+Xsight Labs	no street address for the HQ found on homepage, contact, legal, imprint or privacy pages in two passes

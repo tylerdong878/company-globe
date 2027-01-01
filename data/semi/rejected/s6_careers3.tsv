@@ -1,0 +1,18 @@
+name	reason
+Infineon Technologies	careers page links jobs.infineon.com (Eightfold); its robots.txt bars the jobs API (/api/apply/v2/jobs) for our agent, so no count (2026-12-16)
+Qualcomm	careers.qualcomm.com (Eightfold) robots.txt bars /api/apply/v2/jobs; qualcomm.com/company/careers has no board link in its HTML (2026-12-16)
+Ultra Clean Holdings	careers page links UKG UltiPro board recruiting2.ultipro.com/ULT1005UCH; robots.txt bars the board's search endpoint (2026-12-16)
+Silvaco	SmartRecruiters board Silvaco1: api.smartrecruiters.com robots.txt bars the postings API (2026-12-16)
+Sandisk	avature.sandisk.com/Careers/SearchJobs renders results by script; no total in HTML (2026-12-16)
+SkyWater Technology	Dayforce board jobs.dayforcehcm.com/skywater loads postings by script; __NEXT_DATA__ holds no postings (2026-12-16)
+UTAC	Dayforce board jobs.dayforcehcm.com/utac loads postings by script (2026-12-16)
+SiMa.ai	jobs.jobvite.com/simaai/jobs redirects to sima.ai's iframe page; no list read (2026-12-16)
+Siltronic	two boards: Siltronic AG softgarden page states 28 openings, but the US board (UltiPro SIL1005SILT) is barred by robots.txt, so a group total can't be read; left null (2026-12-16)
+Rohm	careers page links a Personio board (rohm-semiconductor.jobs.personio.de), likely the European subsidiary's only; not used as a group count (2026-12-16)
+TSMC	careers page links esmc.jobs.personio.com, the Dresden joint venture ESMC's board only; no group count (2026-12-16)
+Advantest	career-na page links ADP Recruiting (myjobs.adp.com/advantestcareers), script-rendered; not read in time (2026-12-16)
+Nova	careers page uses a Comeet widget (needs a page token); not read (2026-12-16)
+Sensirion	own job site jobs.sensirion.com; /job-vacancies list answers 404, no total read (2026-12-16)
+Micron Technology	Eightfold and careers.micron.com barred by robots.txt (round 5 note); not retried
+Skyworks Solutions	SuccessFactors /services/recruiting/v1/jobs barred by robots.txt (round 5 note); not retried
+Synaptics	careers page links careers.synaptics.com/search/jobs; that host answers 403 (Cloudflare challenge) to our client (2026-12-16)

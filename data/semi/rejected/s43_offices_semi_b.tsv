@@ -1,0 +1,17 @@
+name	reason
+Advanced Wireless Semiconductor Company	only other address on its site (Taipei) is its stock-transfer agent (Fubon Securities), not an office; nothing added
+Taiwan Mask	own directions page gives two sites, both in Hsinchu Science Park (already held city); nothing new
+Forehope Electronic	own site gives two plants, both in Yuyao (already held city); nothing new
+Aehr Test Systems	offices list on contact page is a script-rendered map (no addresses in the HTML extract); nothing added
+Eswin Material	saved extract has only the Xi'an head office; nothing added
+SICC	saved extract has only the Jinan head office; nothing added
+Global Communication Semiconductors	saved extract lists sales representatives only; nothing added
+nepes ark	saved extract mentions a new plant at Cheongan (Goesan) only; nothing new
+Semidynamics	saved extract gives only the main office; nothing added
+Signetics	saved extract has no site list; nothing added
+Ajinextek	near-empty HTTP 200 on homepage (treated as refusal); nothing fetched
+Haesung DS	near-empty HTTP 200 on homepage (treated as refusal); nothing fetched
+HiDeep	near-empty HTTP 200 on homepage (treated as refusal); nothing fetched
+Huate Gas	no robots.txt answer for www.huategas.com; stayed away
+SiCarrier	no robots.txt answer for www.sicarrier.com; stayed away
+Yangtze Memory Technologies	careers pages barred (wave 43); left out of the scan to be safe

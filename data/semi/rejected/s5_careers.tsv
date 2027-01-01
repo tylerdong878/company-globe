@@ -1,0 +1,115 @@
+name	reason
+NXP Semiconductors	nxp.com careers pages answered 404 to us; Workday tenant nxp (wd1/wd3) answered 422 for every site name tried (careers, Careers, NXP, External, NXP_Careers, nxp), 2026-12-15
+Lam Research	lamresearch.com/careers and /careers/job-search/ are script-rendered with no board link in the HTML; Workday tenant lamresearch (wd1/wd5) answered 422 for 8 site names tried, 2026-12-15
+Skyworks Solutions	careers.skyworksinc.com (SuccessFactors) renders results by script; its /services/recruiting/v1/jobs API is disallowed by robots.txt, 2026-12-15
+STMicroelectronics	no careers link; homepage https://www.st.com -> ROBOTS_DENY(0)
+SK hynix	no careers link; homepage https://www.skhynix.com -> 200
+Huatian Technology	no careers link; homepage https://www.ht-tech.com -> 403
+Vishay Intertechnology	careers page answered ROBOTS_DENY(200); homepage https://www.vishay.com -> 200
+MediaTek	careers page answered 307; homepage https://www.mediatek.com -> 200
+ams OSRAM	careers page answered 202; homepage https://ams-osram.com -> 200
+UMC	no careers link; homepage https://www.umc.com -> 403
+ChangXin Memory Technologies	careers page answered ROBOTS_DENY(0); homepage https://www.cxmt.com -> 200
+Toshiba Electronic Devices & Storage	no careers link; homepage https://toshiba.semicon-storage.com -> 403
+Sanan Optoelectronics	no careers link; homepage https://www.sanan-e.com -> ROBOTS_DENY(200)
+Hitachi High-Tech	no careers link; homepage https://www.hitachi-hightech.com -> 403
+China Resources Microelectronics	path /careers redirected to the site's 404 page (crmicro.com/404/index.html), 2026-12-15
+Sony Semiconductor Solutions	no careers link; homepage https://www.sony-semicon.com -> ROBOTS_DENY(200)
+Diodes Incorporated	no careers link; homepage https://www.diodes.com -> ROBOTS_DENY(200)
+Hua Hong Semiconductor	no careers link; homepage https://www.huahonggrace.com -> 403
+Shindengen Electric Manufacturing	no careers link; homepage https://www.shindengen.com -> 200
+Ulvac	careers page answered ROBOTS_DENY(500); homepage https://www.ulvac.co.jp -> 200
+Kinsus Interconnect Technology	no careers link; homepage https://www.kinsus.com.tw -> 200
+Winbond	no careers link; homepage https://www.winbond.com -> 200
+Macronix	no careers link; homepage https://www.macronix.com -> 200
+Wingtech Technology	no careers link; homepage https://www.wingtech.com -> ROBOTS_DENY_REDIRECT(www.wingtech.com:80)
+StarPower Semiconductor	no careers link; homepage https://www.powersemi.com -> 200
+OmniVision Group	no careers link; homepage https://www.omnivision-group.com -> 200
+Konfoong Materials International	no careers link; homepage https://www.kfmic.com -> 403
+Monolithic Power Systems	no careers link; homepage https://www.monolithicpower.com -> 200
+Chipmore Technology	no careers link; homepage https://www.chipmore.com.cn -> ROBOTS_DENY(0)
+MACOM	no careers link; homepage https://www.macom.com -> ROBOTS_DENY(200)
+Socionext	no careers link; homepage https://www.socionext.com -> 200
+Lion Electronics	no careers link; homepage https://www.li-on.com -> 200
+Ardentec	no careers link; homepage https://www.ardentec.com -> 200
+Union Semiconductor	no careers link; homepage https://www.unionsemicon.com.cn -> ROBOTS_DENY(0)
+China Wafer Level CSP	no careers link; homepage https://www.wlcsp.com -> 200
+Shanghai Belling	no careers link; homepage https://www.belling.com.cn -> ROBOTS_DENY(0)
+Amlogic	no careers link; homepage https://www.amlogic.com -> 500
+Hana Micron	no careers link; homepage https://www.hanamicron.com -> ROBOTS_DENY(0)
+Doosan Tesna	no website
+SK Siltron	no careers link; homepage https://www.sksiltron.com -> 200
+GalaxyCore	no careers link; homepage https://www.gcoreinc.com -> 200
+Wafer Works	only link found is a training page (career-development/learning-development) with no link text, not a jobs page, 2026-12-15
+ALT	only link found is a recruiting FAQ page (recruit/faq.php), not a jobs page, 2026-12-15
+MOSPEC Semiconductor	no careers link; homepage https://www.mospec.com.tw -> 200
+Vanguard International Semiconductor	no careers link; homepage https://www.vis.com.tw -> 403
+ABLIC	no careers link; homepage https://www.ablic.com/en/semicon/ -> 200
+APACT	no website
+ChipMOS Technologies	no careers link; homepage https://www.chipmos.com -> 200
+Episil Holding	no careers link; homepage https://www.episil.com -> 500
+Formosa Advanced Technologies	no website
+Greatek Electronics	no website
+ITEK	no website
+KEC Corporation	no website
+LB Semicon	no careers link; homepage https://www.lbsemicon.com -> 200
+nepes ark	no careers link; homepage https://www.nepesark.co.kr -> 200
+PANJIT International	careers page answered 403; homepage https://www.panjit.com.tw -> 200
+SFA Semicon	no careers link; homepage https://www.sfasemicon.com -> 200
+Signetics	careers page answered 404; homepage http://www.signetics.com -> 200
+Taiwan Semiconductor	no careers link; homepage https://www.taiwansemi.com -> 200
+Teledyne DALSA	no careers link; homepage https://www.teledynedalsa.com -> 522
+WIN Semiconductors	no careers link; homepage https://www.winfoundry.com -> ROBOTS_DENY(200)
+WINPAC	no website
+XinTec	no careers link; homepage https://www.xintec.com.tw -> 200
+YoungTek Electronics	no careers link; homepage https://www.ytec.com.tw -> 200
+JoulWatt Technology	'加入我们' link points to the about page (index1.html?re=about), not a jobs page, 2026-12-15
+Hygon Information Technology	no careers link; homepage https://www.hygon.cn -> 200
+Lapis Semiconductor	no website
+Inficon	no careers link; homepage https://www.inficon.com -> 200
+AMEC	homepage link https://app.mokahr.com/campus-recruitment/amec/146254 answered 302 (redirect to the mokahr mobile page, no content), 2026-12-15
+MIRISE Technologies	no careers link; homepage https://www.mirise-techs.com/en/ -> 200
+Formosa SUMCO Technology	no careers link; homepage https://www.fstech.com.tw -> ROBOTS_DENY(0)
+Goodix	no careers link; homepage https://www.goodix.com -> 200
+Nordic Semiconductor	no careers link; homepage https://www.nordicsemi.com -> 403
+ASR Microelectronics	no careers link; homepage https://www.asrmicro.com -> 200
+Hwatsing Technology	no careers link; homepage https://www.hwatsing.com -> ROBOTS_DENY(200)
+Huate Gas	no careers link; homepage https://www.huategas.com -> 200
+Cambricon Technologies	homepage link https://app.mokahr.com/campus-recruitment/cambricon/44201 answered 302 (redirect to the mokahr mobile page, no content), 2026-12-15
+Asahi Kasei Microdevices	no careers link; homepage https://www.akm.com/global/en/ -> 200
+Bosch Semiconductors	no careers link; homepage https://www.bosch-semiconductors.com -> 200
+Pragmatic Semiconductor	no careers link; homepage https://www.pragmaticsemi.com -> 202
+Iluvatar CoreX	homepage link https://app.mokahr.com/campus-recruitment/iluvatar/44785 answered 302 (redirect to the mokahr mobile page, no content), 2026-12-15
+Torex Semiconductor	no careers link; homepage https://www.torexsemi.com -> 403
+Advanced Micro Foundry	no website
+CanSemi	no website
+EM Microelectronic	no careers link; homepage https://www.emmicroelectronic.com -> ROBOTS_DENY(0)
+Fujian Jinhua Integrated Circuit	no careers link; homepage https://www.jhicc.com -> ROBOTS_DENY(0)
+GTA Semiconductor	no website
+Siliconware Precision Industries	no careers link; homepage https://www.spil.com.tw -> ROBOTS_DENY(500)
+SilTerra	no careers link; homepage https://www.silterra.com -> ROBOTS_DENY(200)
+SJ Semiconductor	no website
+TDK-Micronas	no careers link; homepage https://www.micronas.tdk.com -> 403
+Chengdu Sino-Microelectronics	no website
+Huafeng Test & Control Technology	no careers link; homepage https://www.hftc.com.cn -> ROBOTS_DENY(0)
+GRINM Semiconductor Materials	no careers link; homepage https://www.gritek.com -> ROBOTS_DENY(0)
+IQE	no careers link; homepage https://www.iqep.com -> 200
+Skyverse Technology	no careers link; homepage https://www.skyverse.cn -> 418
+Enflame	skipped dead-end host (rounds 6/8)
+Semitronix	no careers link; homepage https://www.semitronix.com -> ROBOTS_DENY(0)
+Allwinner Technology	no careers link; homepage https://www.allwinnertech.com -> 200
+Anji Microelectronics	only link found is a news post announcing its 2027 campus recruiting (shehuizixun/133.html), not a careers page, 2026-12-15
+Bright Power Semiconductor	internship link goes to a 51job apply page that redirects to a yingjiesheng.com login page, 2026-12-15
+Denglin Technology	no careers link; homepage https://www.denglinai.com -> 200
+Hansol IONES	no careers link; homepage https://www.hansoliones.com -> 200
+Puya Semiconductor	no careers link; homepage https://www.puyasemi.com -> ROBOTS_DENY(0)
+Anlogic	homepage link https://app.mokahr.com/campus-recruitment/anlogic/46366 answered 0 (redirect to the mokahr mobile page, no content), 2026-12-15
+Ampere Computing	no careers link; homepage https://amperecomputing.com -> 200
+Stella Chemifa	careers page answered ROBOTS_DENY(0); homepage https://www.stella-chemifa.co.jp -> 200
+Weltrend Semiconductor	no careers link; homepage https://www.weltrend.com.tw -> ROBOTS_DENY(500)
+Giantec Semiconductor	only link found is a news notice warning about fake recruiting in the firm's name (news/594), not a careers page, 2026-12-15
+Dosilicon	no careers link; homepage https://www.dosilicon.com -> ROBOTS_DENY(0)
+Oriental Semiconductor	no careers link; homepage https://www.orientalsemi.com -> ROBOTS_DENY(0)
+uPI Semiconductor	careers page answered 403; homepage https://www.upi-semi.com -> 200
+GigaVis	careers page answered 404; homepage http://www.gigavis.com -> 200
+NCE Power	explorer did not finish this firm (its site hung); the run was stopped by PID at 07:21 UTC, 2026-12-15

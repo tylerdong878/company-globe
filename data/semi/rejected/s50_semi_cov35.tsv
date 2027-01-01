@@ -1,0 +1,14 @@
+name	reason
+General Flash	Scope: generalflash.com home page (read 2026-12-29 10:16 UTC) describes producing critical metals from oxides by Solid-State Flash Electrolysis (USD 128m raised, Nov 2026); not a semiconductor firm.
+Hanwha Semitech	Domain hanwhasemitech.com (named by an EtherCAT member listing found by web search, 2026-12-29); its robots.txt gave no answer (status 0) for both hanwhasemitech.com and www.hanwhasemitech.com at 10:11-10:18 UTC, so not contacted further.
+SK enpulse	Domain unknown: one web search (2026-12-29) found nothing; guesses www.skenpulse.com, skenpulse.com and www.skenpulse.co.kr gave no robots.txt answer (status 0).
+Semi Sysco	Domain unknown: one web search (2026-12-29) found nothing; guesses www.semisysco.com and www.semisysco.co.kr gave no robots.txt answer (status 0).
+Kosem	Domain unknown: one web search (2026-12-29) found nothing; guesses www.kosem.co.kr and www.kosem.com gave no robots.txt answer (status 0).
+Mojo Vision	Not written: no HQ stated on the pages we may read. mojo.vision about, news and contact pages (read 2026-12-29 10:19-10:21 UTC) describe a micro-LED platform (300mm GaN-on-silicon) and list a USD 75m Series B Prime (Sep 2025), but the contact page gives only an email, and the full releases sit on businesswire.com (barred). Scope also borderline (micro-LED displays vs chips).
+VisIC Technologies	Notability not shown: visic-tech.com about, contact and investors pages (read 2026-12-29 10:22 UTC) give founded 2010, GaN power devices, offices at Golda Meir 7, Ness Ziona (Israel) and Harry-Glück-Platz 2/8A, Vienna, but no headcount and no funding total (FinSMEs title: USD 26m Series B, Dec 2025).
+nLIGHT	Scope: stockanalysis semiconductors list (read 2026-12-29 10:24 UTC) shows nLIGHT (Nasdaq LASR); its main business is high-power semiconductor and fiber lasers and laser systems, not chips. Not fetched further.
+SemiLEDs	Scope: LED chip maker (stockanalysis semiconductors list, 2026-12-29); LED makers are excluded by the schema. Not fetched further.
+Nano Labs	Not assessed beyond the stockanalysis semiconductors list (2026-12-29): Hangzhou crypto-mining ASIC designer, market cap about USD 20m; main business and status not checked.
+IPG Photonics	Scope: fiber lasers (stockanalysis semiconductor equipment and materials list, 2026-12-29), not chip equipment.
+Daqo New Energy	Scope: polysilicon for solar (stockanalysis semiconductor equipment and materials list, 2026-12-29); solar is excluded.
+Spark Microsystems	sparkmicro.com answered HTTP 202 on the first request (2026-12-29 10:18 UTC); refusal, not contacted again.

@@ -1,0 +1,25 @@
+name	reason
+KLA	Products not set: www.kla.com answered (2026-12-26) with a JavaScript challenge page (empty title, obfuscated script, no page text) on both / and /products; treated as a bot check, not contacted again
+Awinic	Products not set: own Chinese product-selection pages (read 2026-12-26) list part numbers only (AW87xxx, AW8xxx amplifier ICs), no named product lines
+Fitipower	Products not set: own product pages (read 2026-12-26) list categories (power management IC, display driver IC, T-CON) and part numbers only (FP6312, FR9212A)
+ASIX Electronics	Products not set: own product pages (read 2026-12-26) list categories (Industrial/USB/Embedded Ethernet ICs, UART transceivers, microcontrollers) and part numbers only (AX88179B, AX58400)
+ALi Corporation	robots.txt for www.alitech.com gave no answer (status 0) on 2026-12-26: stayed away
+Huate Gas	Products not set: own gas-product pages (read 2026-12-26) list gas names only (Xe, CO2, O2, N2, Ar), no named products
+HiDeep	Products not set: own homepage (2026-12-26) is an 828-byte shell with no text
+Imagis Technology	Products not set: own Korean homepage (2026-12-26) has no product names in static text
+JI Tech	Products not set: own product page (2026-12-26) has no product names in static text
+Neosem	Products not set: own homepage (2026-12-26) has no product names in static text
+nEye	Products not set: own homepage (2026-12-26) has no named product in static text
+Nata Opto-electronic Material	robots.txt for www.natachem.com gave no answer (status 0) on 2026-12-26: stayed away
+Advanced Wireless Semiconductor Company	Products not set: own product summary page (read 2026-12-26) lists foundry process technologies (InGaP HBT226/228/229, ED pHEMT P50ED/P25ED/P15ED, IPD, VCSEL), not named products
+Tokyo Seimitsu	Products not set: own English equipment-category pages (read 2026-12-26) give only categories (dicing, probing, polish grinders, CMP); model lists load from a JSON API (/en/api/prod/semicon_class_json.json) that was not read before wrap-up (one image file is named mv-AP3000.webp)
+ISC	Products not set: own homepage and test-socket page (read 2026-12-26) still gave no product names in static text
+Niko Semiconductor	Products not set: own homepage (2026-12-26) gave no named product lines in static text (only "DrMOS", a generic part type)
+Mythic	Founded not set: own company page (2026-12-26) names Laura Fick as co-founder but gives no founding year
+QuantumDiamonds	Founded not set: own About us timeline (2026-12-26) puts "Fleming and Kevin founded QD" before the 2022 entries with no year shown in static text
+Nexthop AI	Founded not set: own about-us page (2026-12-26) gave no founding year
+nEye	Founded not set: own about-us page (2026-12-26) names co-founders but gives no founding year
+Navitas Semiconductor	Founded not set: own homepage (2026-12-26) is a 1.1 KB shell with no text
+Primemas	Founded not set: own homepage (2026-12-26) gave no founding year in static text
+Sagence AI	Founded not set: own homepage and about-us page (2026-12-26) gave no founding year
+Inari Amertron	Founded not set: own homepage and about-us page (2026-12-26) gave no founding year (the employee counter is script-filled and reads 0 in static text)

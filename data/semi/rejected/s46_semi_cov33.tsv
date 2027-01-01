@@ -1,0 +1,13 @@
+name	reason
+Phytium	www.phytium.com.cn: home page answered once (Vue-rendered portal, no facts in HTML); /homepage/about_us and a second home request then timed out (status 0, 2026-12-27 ~12:20 UTC). No facts read.
+Fullhan Microelectronics	www.fullhan.com robots.txt gave no answer (status 0, 2026-12-27); stayed away.
+Macmic Science & Technology	www.macmicst.com robots.txt gave no answer (status 0, 2026-12-27); stayed away.
+X-Epic	www.x-epic.com home page is a JS single-page app (title only, no text in HTML, 2026-12-27); no facts read.
+Nuclei System Technology	www.nucleisys.com/about.php (read 2026-12-27): RISC-V CPU IP firm incorporated 2018 by Bob Hu, ~1 billion units shipped; no headcount or funding total on the page; Chinese about and contact pages then timed out (status 0). Notability not shown.
+TanKeBlue (Beijing TanKeBlue Semiconductor)	www.tankeblue.com introduce page (read 2026-12-27): SiC substrate maker founded 2006, HQ Beijing Daxing, bases in Shenyang, Beijing Daxing, Xuzhou and Shenzhen (subsidiary); no headcount, listing or funding total stated. Notability not shown on pages read; a register or dated headcount would qualify it.
+Jinhong Gas	www.jinhonggroup.com robots.txt gave no answer (status 0, 2026-12-27); stayed away.
+Jiangsu Yoke Technology	www.yokechem.com robots.txt gave no answer (status 0, 2026-12-27); stayed away.
+BYD Semiconductor	www.bydmicro.com robots.txt gave no answer (status 0, 2026-12-27); stayed away (domain was a guess).
+SICC (Shandong Tianyue)	Already held in known_semi.tsv (SICC, materials, Jinan); its about page was read before I saw that. Not repeated.
+Hubei Dinglong	www.dl-ink.com (domain guess) robots.txt gave no answer (status 0, 2026-12-27); stayed away.
+Wanye / Kingstone	www.wanye.com.cn (domain guess) robots.txt gave no answer (status 0, 2026-12-27); stayed away.

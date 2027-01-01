@@ -1,0 +1,3 @@
+name	reason
+Qualcomm	Eightfold board careers.qualcomm.com: robots.txt allows /api/pcsx under the RFC 9309 reading, but the first request (https://careers.qualcomm.com/api/pcsx/search?domain=qualcomm.com) answered HTTP 429 'Please try again later' (2026-12-22); not retried this wave
+Micron Technology	Eightfold board careers.micron.com: robots.txt allows /api/pcsx under the RFC 9309 reading, but the first request (https://careers.micron.com/api/pcsx/search?domain=micron.com) answered HTTP 429 'Please try again later' (2026-12-22); not retried this wave

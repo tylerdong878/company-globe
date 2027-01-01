@@ -1,0 +1,64 @@
+name	reason
+VAT Group	Products not set: own solutions pages (read 2026-12-25) are titled by application (semiconductor production, display, solar, research); no named valve series in static text
+Elmos Semiconductor	Products not set: own homepage and Our Solutions page (read 2026-12-25) name no product lines in static text
+KLA	Products not set: kla.com homepage and /products (read 2026-12-25) gave no readable static text or links; sitemap.xml gave no loc entries
+Tower Semiconductor	Products not set: own site lists process technology platforms (SiGe BiCMOS, RF-SOI, SiPho, power management), not named products
+Rorze	Products not set: English product listing pages hold no static product text; Japanese life-science category names (CellKeeper, CellFarm, CellShot) are not its main semiconductor lines
+Tokyo Seimitsu	Products not set: accretech.com English and Japanese semiconductor product pages (read 2026-12-25) gave no model names in static text
+Ichor	Products not set: ichorsystems.com product listing is script-rendered; semiconductor solutions page names categories (fluid delivery, weldments)
+Ulvac	Products not set: own product index (read 2026-12-25) lists categories (equipment, materials, components) only
+VisEra Technologies	Products not set: own homepage names technology types (color filter, micro lens) only
+Chipbond Technology	Products not set: own site describes bumping/packaging services, no named products
+Taiwan Semiconductor	Products not set: own site lists device categories and part numbers only
+SMIC	Products not set: foundry process platform pages (Chinese), no named products
+X-FAB	Products not set: specialty foundry technology portfolio, no named products
+AMEC	amec-inc.com answered HTTP 522 (2026-12-25); no further requests
+Naura Technology Group	www.naura.com gave no answer (2026-12-25); no further requests
+Maxscend Microelectronics	maxscend.com robots.txt denies our agents
+Hwatsing Technology	hwatsing.com robots.txt denies our agents
+Puya Semiconductor	puyasemi.com robots.txt denies our agents
+Nano-core Chip	nanocorechip.com robots.txt denies our agents
+FADU	fadu.io robots.txt denies our agents
+Torex Semiconductor	torexsemi.com answered HTTP 403 (2026-12-25); treated as refusal
+ASE Technology Holding	ase.aseglobal.com answered HTTP 403 (2026-12-25); treated as refusal
+eMemory Technology	ememory.com.tw answered HTTP 403 (2026-12-25); treated as refusal
+Zeus	globalzeus.com served a bot-check page (2026-12-25); treated as refusal
+Silan Microelectronics	Products not set: product pages list part numbers only (e.g. SC32F5632 MCUs), no product lines
+Forehope Electronic	Products not set: homepage has no static product content
+Inari Amertron	Products not set: services and solutions pages list OSAT service types only
+Ultra Clean Holdings	Products not set: named items (IoTH800 Smart Valve, H-6800 Series valves) appear only in the Ham-Let fluid-solutions catalogue; main subsystem lines are generic categories
+Shinko Electric Industries	Products not set: product pages are categories (package substrates, lead frames, glass terminals)
+Changchuan Technology	Products not set: product centre is script-rendered
+Wafer Works	Products not set: product pages list wafer services only
+SICC	Products not set: product pages list substrate types (4H N-type, semi-insulating, P-type) only
+Japan Electronic Materials	Products not set: product pages are categories (probe cards, test parts)
+LX Semicon	Products not set: homepage is a 2.5 KB shell with no content
+Rapidus	Products not set: 2nm foundry with no named products on its homepage
+Taiwan Mask	Products not set: mask manufacturing services; equipment names on its site are tools it uses, not its products
+Anji Microelectronics	Products not set: homepage has no static product content
+Hana Micron	Not fetched: my helper's barred-host substring list wrongly matched 'micron' in hanamicron.com; a later agent may try it
+All Ring Tech	Products not set: product pages are titled by process descriptions, no product names
+Openchip	Products not set: solutions page is generic (RISC-V SoC, software)
+Oppstar	Products not set: design services only
+Avicena	Products not set: only one named product (LightBundle eKit) on its homepage
+HyperLight	Products not set: only the TFLN Chiplet platform and reference modulators named on its homepage
+Nearfield Instruments	Products not set: only one named product (QUADRA) on its homepage
+Alpha and Omega Semiconductor	Products and founded not set: homepage and about page (read 2026-12-25) name no product brand and no founding year (only NASDAQ listing since 2010)
+Black Semiconductor	Products not set: FabONE is its fab, not a product
+Chunghwa Precision Test Tech	Products not set: product pages list probe card and test board categories; model tokens not checked in context
+Excelliance MOS	Products not set: product pages list part numbers only
+LK Chem	Products not set: product pages list precursor chemical formulas only
+Eridu	Products not set: homepage names no product
+Kepler Computing	Products not set: homepage names no product
+EO Technics	Products not set: homepage is a redirect stub (758 bytes)
+ELAN Microelectronics	Products not set: homepage is a 212-byte stub
+Gaonchips	Products not set: homepage is a 207-byte stub
+Dongwoon Anatech	Products not set: Korean homepage gave news only
+Fine Semitech	Products not set: homepage gave no product names
+Gallant Precision Machining	Products not set: homepage gave no product names
+Genesys Logic	Products not set: homepage gave no product names in static text
+DNF	Products not set: homepage gave no product names in static text
+Resonac	Founded not set: own pages scanned (2026-12-25) give no founding year (Showa Denko history); prior waves found no infobox year either
+Aehr Test Systems	Founded not set: own about page (read 2026-12-25) gives only 'certified to ISO 9001 since 1997', not a founding year
+Chain Reaction	Founded not set: own homepage and linked pages (read 2026-12-25) state no founding year
+Multibeam	Founded not set: own homepage and linked pages (read 2026-12-25) state no founding year

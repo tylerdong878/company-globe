@@ -1,0 +1,13 @@
+name	reason
+MetaX	www.metax-tech.com is on the BRIEF's wave-37 refusing list; the wave-44 scan script reached its join2.html page before the host was added to the refusal memory; no data used (2026-12-25)
+Airoha Technology	careers page www.airoha.com/recruit/jobs is a script shell; its job host careers.airoha.com bars us in robots.txt (2026-12-25)
+Nata Opto-electronic Material	careers page links Beisen portal natachem.zhiye.com, an older CMS portal with no PortalId in its pages, so the job API could not be read; no count (2026-12-25)
+Jingjia Micro	careers page links jingjiamicro1.zhiye.com (its /social page answers 404) and Moka boards (jjw; Moka's API is encrypted); no count (2026-12-25)
+EV Group	insider-jobs list is rendered by script (job-offer-list app behind a Cloudflare Turnstile); no count in static HTML (2026-12-25)
+Torex Semiconductor	www.torexsemi.com answered HTTP 403 to the homepage request (2026-12-25); no line
+Synaptics	careers page links careers.synaptics.com, which answered HTTP 403 (2026-12-25); no count
+Aehr Test Systems	homepage's only careers-word links are news posts; no careers page found in static HTML (2026-12-25)
+Hermes Testing Solutions	homepage's only careers-word link is an occupational-safety ESG page, not careers (2026-12-25)
+3PEAK	careers page links Moka boards (app.mokahr.com, encrypted job API); no count (2026-12-25)
+Phoenix Silicon International	careers page links 104.com.tw (refuses us); no count (2026-12-25)
+Scientech	JobSearch page has no job rows in static HTML; no count (2026-12-25)

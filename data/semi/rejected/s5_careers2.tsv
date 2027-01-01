@@ -1,0 +1,97 @@
+name	reason
+Richtek Technology	careers page answered ROBOTS_DENY_REDIRECT(aem.richtek.com); homepage https://www.richtek.com -> 200
+Oriental Semiconductor	no careers link; homepage https://www.orientalsemi.com -> ROBOTS_DENY(0)
+uPI Semiconductor	careers page answered 403; homepage https://www.upi-semi.com -> 200
+GigaVis	careers page answered 404; homepage http://www.gigavis.com -> 200
+Jeju Semiconductor	no website
+GSI Technology	no careers link; homepage https://gsitechnology.com -> 200
+LeRain Technology	no careers link; homepage https://www.leraintech.com -> 200
+AblePrint Technology	no website
+ABOV Semiconductor	no careers link; homepage https://www.abov.co.kr -> 200
+ADTechnology	careers page answered ROBOTS_DENY(0); homepage https://www.adtek.co.kr -> 200
+Aehr Test Systems	no careers link; homepage https://www.aehr.com -> 200; guessed Greenhouse/Lever/Ashby slugs gave no board naming the firm (probe10)
+Ajinextek	no careers link; homepage http://www.ajinextek.com -> 200
+Alcor Micro	no careers link; homepage https://www.alcormicro.com -> 200
+ALi Corporation	no careers link; homepage https://www.alitech.com -> ROBOTS_DENY(0)
+ASIX Electronics	no careers link; homepage https://www.asix.com.tw -> 200
+Auros Technology	no website
+BCnC	no website
+CYMECHS	no website
+Dongjin Semichem	no careers link; homepage https://www.dongjin.com -> 200
+ELAN Microelectronics	no careers link; homepage https://www.emc.com.tw -> 200
+eMemory Technology	no careers link; homepage https://www.ememory.com.tw -> 403
+ENF Technology	no website
+EO Technics	no careers link; homepage https://www.eotechnics.com -> 200
+Eugene Technology	no careers link; homepage https://www.eugenetech.co.kr -> 200
+Excelliance MOS	no careers link; homepage https://www.excelliancemos.com -> 200
+FADU	no careers link; homepage https://www.fadu.io -> ROBOTS_DENY(200); the firm's robots.txt bars us, so it stays out (a slug probe on Greenhouse/Lever/Ashby found nothing and nothing was used)
+Faraday Technology	no careers link; homepage https://www.faraday-tech.com -> 200
+Fidelix	no website
+FocalTech Systems	no website
+Foxsemicon Integrated Technology	no website
+Gallant Micro Machining	no careers link; homepage https://www.gmmcorp.com.tw -> 200
+Gaonchips	no careers link; homepage https://www.gaonchips.com -> 200
+Genesys Logic	no careers link; homepage https://www.genesyslogic.com.tw -> 200
+Gudeng Precision	the explorer's /careers path landed on the site's FileNotFound error page (served with 200), 2026-12-15
+Haesung DS	no careers link; homepage https://www.haesungds.com -> 200
+Hana Materials	no website
+HiDeep	no careers link; homepage https://www.hideep.com -> 200
+Holtek Semiconductor	no careers link; homepage https://www.holtek.com -> 200
+HPSP	no website
+Ibiden	no careers link; homepage https://www.ibiden.com -> 200
+ICTK	no careers link; homepage https://ictk.com -> 200
+Impinj	no careers link; homepage https://www.impinj.com -> ROBOTS_DENY(200); the firm's robots.txt bars us, so it stays out (a slug probe on Greenhouse/Lever/Ashby found nothing and nothing was used)
+Iron Device	no careers link; homepage https://www.irondevice.com -> 200
+ISTE	no website
+KOSES	no website
+Melexis	no careers link; homepage https://www.melexis.com -> 403; guessed Greenhouse/Lever/Ashby slugs gave no board naming the firm (probe10)
+Navitas Semiconductor	no careers link; homepage https://navitassemi.com -> 200; guessed Greenhouse/Lever/Ashby slugs gave no board naming the firm (probe10)
+Nextin	no website
+Niko Semiconductor	no careers link; homepage https://www.niko-sem.com -> 200
+Okins Electronics	no website
+Pixelworks	no careers link; homepage https://www.pixelworks.com -> ROBOTS_DENY(200); the firm's robots.txt bars us, so it stays out (a slug probe on Greenhouse/Lever/Ashby found nothing and nothing was used)
+Pro2000	no website
+Protec Mems Technology	no website
+RichWave Technology	no website
+S&S Tech	skipped dead-end host (rounds 6/8); homepage https://www.snstech.co.kr -> 200
+Samyang NC Chem	no careers link; homepage https://www.samyangncchem.com -> 200
+Sapien Semiconductors	skipped dead-end host (rounds 6/8); homepage https://www.sapien-semicon.com -> 200
+Sonix Technology	no website
+Techwing	no careers link; homepage https://www.techwing.co.kr -> 200
+Tekscend Photomask	no website
+Telechips	no careers link; homepage https://www.telechips.com -> 200
+TES	no website
+Tokai Carbon Korea	no careers link; homepage https://www.tck.co.kr -> ROBOTS_DENY(0)
+Unimicron	no careers link; homepage https://www.unimicron.com -> ROBOTS_DENY(200)
+UNISEM Co., Ltd.	no website
+UniTest	no website
+Wonik IPS	the explorer's /careers path redirected to a 404 error page (errdoc.gabia.io/404.html, served with 200), 2026-12-15
+Wonik Materials	no website
+Wonik QnC	no careers link; homepage https://www.wonikqnc.com -> ROBOTS_DENY(200)
+YC	no website
+YC Chem	no careers link; homepage http://www.ycchem.co.kr -> 200
+Zaram Technology	no careers link; homepage https://zaram.com -> 200
+Zinitix	no careers link; homepage https://www.zinitix.com -> 200
+Joinsilicon	no careers link; homepage https://www.joinsilicon.com -> ROBOTS_DENY(0)
+Mythic	no careers link; homepage https://mythic.ai -> 200; guessed Greenhouse/Lever/Ashby slugs gave no board naming the firm (probe10)
+DEEPX	skipped dead-end host (rounds 6/8); homepage https://deepx.ai -> 200
+Celero Communications	no website
+NeuReality	no careers link; homepage https://www.neureality.ai -> 202; guessed Greenhouse/Lever/Ashby slugs gave no board naming the firm (probe10)
+Ayar Labs	skipped dead-end host (rounds 6/8)
+Bitmain	no careers link; homepage https://www.bitmain.com -> 200
+Ceres	no website
+Chain Reaction	no website
+D-Robotics	no careers link; homepage https://en.d-robotics.cc -> 200
+Halo Industries	no website
+HiSilicon	no careers link; homepage https://www.hisilicon.com -> 200
+HyperLight	no careers link; homepage https://hyperlightcorp.com -> 200; guessed Greenhouse/Lever/Ashby slugs gave no board naming the firm (probe10)
+Imvision Innovation	no website
+Moffett AI	no website
+Nuvacore	no website
+Polaris Electro-Optics	no website
+Reed Semiconductor	no careers link; homepage https://www.reedsemi.com -> 200; guessed Greenhouse/Lever/Ashby slugs gave no board naming the firm (probe10)
+SiCarrier	no careers link; homepage https://www.sicarrier.com -> ROBOTS_DENY(502)
+SK Specialty	no website
+Taalas	no careers link; homepage https://taalas.com -> 200; guessed Greenhouse/Lever/Ashby slugs gave no board naming the firm (probe10)
+Xsight Labs	no careers link; homepage https://www.xsightlabs.com -> 429; guessed Greenhouse/Lever/Ashby slugs gave no board naming the firm (probe10)
+Q.ANT	qant.com's robots.txt bars us (ROBOTS_DENY on the homepage), so the firm stays out; its Ashby board 'qant' (17 postings, Stuttgart, read 2026-12-15) was found by slug and not used

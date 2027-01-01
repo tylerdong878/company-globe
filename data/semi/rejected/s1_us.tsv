@@ -1,0 +1,29 @@
+name	reason
+Qorvo	Combined with Skyworks Solutions in October 2026 (Wikipedia Qorvo page); folded into Skyworks Solutions, whose record lists the Greensboro, Richardson and Hillsboro fabs
+Xilinx	Acquired by AMD in 2022, brand phased out in 2023 (Wikipedia); folded into AMD
+Ansys	Part of Synopsys since 2025 (per TASK); folded into Synopsys, not re-checked
+CMC Materials (Cabot Microelectronics)	Acquired by Entegris in 2022 (per TASK); folded into Entegris
+Photon Control	Canadian firm acquired by MKS in 2021; folded into MKS; no Wikipedia page found
+Kulicke & Soffa	HQ check failed: kns.com pages fetched gave no HQ text and Wikipedia title not found; widely described as Singapore-headquartered, so left for the china_asia agent (human check)
+Western Digital	Hard disk drives and storage systems after the 2025 Sandisk spin-off (Wikipedia); not semis-first
+Coherent	Wikipedia: "manufacturer of optical materials and semiconductors"; semis not shown to be its largest line; borderline, human call
+Lumentum	Optical and photonic products maker (Wikipedia); modules/components, not semis-first; borderline, human call
+Advanced Energy	Precision power conversion for semis, displays, telecom, medical etc. (Wikipedia); not semis-first; borderline
+Air Products	Industrial gases; not semis-first (per TASK)
+Linde	Industrial gases; not semis-first (per TASK)
+Annapurna Labs	Amazon chip division (criterion 4) but no HQ city in Wikipedia lead (founded in Israel 2011); annapurnalabs.com robots.txt gave no answer, so not fetched; human call on HQ (Israel vs Austin)
+Achronix	No 50+ employee figure, funding total or listing in fetched sources (Wikipedia page has none)
+Brewer Science	Private; site gives HQ (Rolla, MO) and "since 1981" but no headcount or funding figure
+Aeluma	Site gives Goleta HQ and 2019 founding; exchange listing and headcount not confirmed in fetched sources
+Credo Technology Group	Main and investor sites are script-rendered (no facts extracted); no Wikipedia page under tried titles; not reached
+NVE Corporation	nve.com/about.html 404; no Wikipedia page; not reached
+Efinix	Site script-rendered; no Wikipedia page; not reached
+Eliyan	Site script-rendered; no Wikipedia page; SiliconANGLE API 403; not reached
+Ideal Power	Site gave no facts; not reached
+HyperLight	Site confirms Cambridge, MA HQ, but the only funding article found (technews180) returned 403; notability not verified
+Celestial AI	Not checked (Wikipedia 429 then 404); reportedly being acquired by Marvell; fold candidate
+Rivos	Not checked (no Wikipedia page); reportedly acquired by Meta; fold candidate
+Enfabrica	Not checked (no Wikipedia page); reportedly hired into Nvidia in 2025
+Apple silicon group	Not a named unit with its own public presence (per TASK); skipped
+Google TPU team	Not a named unit; skipped
+Meta MTIA team	Not a named unit; skipped

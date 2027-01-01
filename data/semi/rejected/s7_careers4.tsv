@@ -1,0 +1,20 @@
+name	reason
+Micron Technology	Workday tenant micron.wd1.myworkdayjobs.com/External answers (3,069 postings; postings name Micron entities) but the firm's careers search careers.micron.com is closed to us by robots.txt, so left for a human (figures in NOTES.md) (2026-12-17)
+Qualcomm	guessed Workday tenant qualcomm.wd12/External answered 200 with total 0; wd5/External 422; careers.qualcomm.com API robots-banned (wave 10); no count
+STMicroelectronics	guessed Workday sites st.wd3 STCareers / ST_Careers and stmicroelectronics.wd3 External all 422
+NXP Semiconductors	guessed Workday nxp.wd3/careers 422 twice
+Lam Research	guessed Workday lamresearch.wd1/LAM and wd5/LAM 422
+Skyworks Solutions	guessed Workday skyworks.wd1/SkyworksCareers and wd5/External 422
+Vishay Intertechnology	guessed Workday vishay.wd1 External / Vishay 422
+Diodes Incorporated	guessed Workday diodes.wd1 DiodesCareers / External and wd5 External 422
+Monolithic Power Systems	guessed Workday monolithicpower.wd1 and mps.wd1 External 422
+MACOM	guessed Workday macom.wd1 MACOM / External and wd5 External 422
+Amkor Technology	guessed Workday amkor.wd1 Amkor_External / External 422
+Kioxia	guessed Workday kioxia.wd1 KIOXIA and wd5 External 422
+Sandisk	guessed Workday sandisk.wd1 External and wd5 Sandisk 422; its own board is script-built Avature (wave 10)
+Cirrus Logic	guessed Workday cirrus.wd1/External answered 429 twice (3 s apart); not retried further
+Synaptics	guessed Workday synaptics.wd5 422, synaptics.wd1 429 then 401; careers site Cloudflare 403 (wave 10)
+Tokyo Electron	guessed Workday tel.wd1/External 429 then 422
+ams OSRAM	guessed Workday amsosram.wd3/External 422
+Credo Technology Group	careers page https://credosemi.com/about-credo/careers/ has no job-board link in its static HTML (only image files matched)
+Beneq	careers page http://beneq.com/careers/ loads only a Teamtailor widget script (key-based widget API); no public board URL in the static HTML, so no count (2026-12-17)

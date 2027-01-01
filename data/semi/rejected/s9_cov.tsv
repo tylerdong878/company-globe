@@ -1,0 +1,35 @@
+name	reason
+Eles	eles.com homepage read again (200) but no about/contact links parsed; HQ, listing and headcount not confirmed.
+4DS Memory	4dsmemory.com returned HTTP 429 again; not read.
+Syntiant	syntiant.com returned HTTP 202 with no content again.
+Neuchips	neuchips.ai returned HTTP 403 again.
+Openchip	Offices read (Barcelona HQ Jordi Girona 29; Gran Via L'Hospitalet; Madrid; Rome; Poland; Limerick) and founded 2021 (openchip.com/about-us), but no headcount or funding total found before wrap-up. Good lead.
+Cornami	cornami.com homepage only; no about/contact links parsed.
+Rain AI	rain.ai/about: Series A company, co-founder Jack Kendall; no headcount or USD 50m total stated.
+Vaire Computing	vaire.co about/contact: co-founders Rodolfo Rosini and Hannah Earley; no headcount or funding total stated.
+Extropic	extropic.ai/about: founded 2022; no headcount or funding total stated.
+Bolt Graphics	bolt.graphics/about-us: founded 2020 by Darwesh Singh; funding rounds 2021 and 2022, no total or headcount stated.
+Zero ASIC	zeroasic.com company/contact pages read; no founding, headcount or funding statement found.
+Esperanto	esperanto.ai homepage only; nothing parsed on headcount, funding or status.
+Femtosense	Now femtoAI (femto.ai/company): founded 2018, co-founders Sam Fok, Alex Neckar, Scott Reid; no headcount or funding total stated.
+Ambient Scientific	ambientscientific.ai: founder GP Singh, HQ Santa Clara with Bangalore and Singapore labs; no headcount or funding total stated.
+Lemurian Labs	lemurianlabs.com/about: co-founders Jay Dawani and Vassil Dimitrov, Santa Clara and Toronto; no headcount or funding total stated.
+Blumind	blumind.ai: Ottawa, co-founders Niraj Mathur, John Gosson, Roger Levinson; no headcount or funding total stated.
+Aspinity	aspinity.com homepage only; nothing parsed.
+Polyn	polyn.ai returned HTTP 202 with no content.
+Skymizer	skymizer.ai: founded 2013, Taipei (Neihu) HQ, Hsinchu office, AI IP; no headcount stated on pages read.
+Ceremorphic	ceremorphic.com: founded April 2020 by Venkat Mattela, San Jose and Hyderabad; no headcount or funding total stated.
+Ignitarium	Product-engineering and design services firm (ignitarium.com; JSON-LD points to neurealm.com); services, not a chip maker.
+Irresistible Materials	irresistiblematerials.com: founded 2010, EUV photoresists; no headcount or funding total stated.
+Finwave	finwavesemi.com/about-us: founded 2012 as Cambridge Electronics; no headcount or funding total stated.
+InCore	incoresemi.com robots.txt bars our crawler.
+Agnit	agnitsemi.com: IISc spin-off 2021, USD 1.3m angel round; no 50+ headcount or USD 50m stated.
+Chipletz	chipletz.com: Austin address only; no headcount or funding stated.
+Skorpios	skorpiosinc.com: co-founders Stephen Krasulick and Lisa Albrecht, Taiwan and Suzhou addresses; no headcount or funding stated on pages read.
+Soctera	soctera.com: USD 4m seed (2026); below the bar.
+LQDX	lqdx.com redirects to a domain-sale page; no site.
+Ephos	ephos.io returned HTTP 202 with no content.
+SmartKem	smartkem.com returned HTTP 202 with no content; no en Wikipedia page.
+Mipox	TSE Standard 5381 (mipox.co.jp/en/company/outline): polishing films and slurries for hard disks, optical fibres, semiconductors and general industry; semiconductors not shown as the main business.
+Osaka Organic Chemical	ooc.co.jp robots.txt gave no answer; no en Wikipedia page.
+Lite-On Technology	Only firm on companiesmarketcap's semiconductor list we lack; not checked. Its main business is not shown as chips on any page read.

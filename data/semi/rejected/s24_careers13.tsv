@@ -1,0 +1,66 @@
+name	reason
+Amkor Technology	amkor.com/careers/ links 12 country pages (read 2026-12-20); US page links career8.successfactors.com/career?company=amkor, whose robots.txt bars us; Korea page links amkor.recruiter.co.kr (no public list API found); Japan links Mynavi; other country pages link no job board. No total countable.
+ASML	asml.com/en/careers/find-your-job (read 2026-12-20) loads jobs client-side; __NEXT_DATA__ holds only Sitecore layout and facet labels, no job rows or count; no external ATS link on the page.
+JCET	jcetglobal.com/en/site/careers (read 2026-12-20) links only LinkedIn China (barred); no job board or count.
+Shin-Etsu Chemical	careers page https://www.shinetsu.co.jp/jp/recruit (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Rohm	careers page https://www.rohm.com/careers (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; only link: https://rohm-semiconductor.jobs.personio.de/?language=en; no count
+SMIC	careers page https://smics.zhiye.com/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Tongfu Microelectronics	careers page https://www.tfme.com/news/4/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Powertech Technology	careers page https://www.pti.com.tw/en/hr/job (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Ferrotec	careers page https://www.ferrotec.co.jp/recruit/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Naura Technology Group	careers page https://career.naura.com/4 (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+ASMPT	careers page https://www.asmpt.com/en/career/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Silan Microelectronics	careers page https://www.silan.com.cn/index.php/about/join.html (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Sanken Electric	careers page https://www.sanken-ele.co.jp/recruit/index.html (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+SUMCO	careers page https://www.sumcosi.com/recruit/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Powerchip Semiconductor Manufacturing	careers page https://www.powerchip.com/en-global/join (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Yangjie Technology	careers page https://www.21yangjie.com/abouts/jobs.html (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+King Yuan Electronics	careers page https://www.kyec.com.tw/zh-tw/Hr/News (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Yangtze Memory Technologies	careers page https://www.ymtc.com/cn/joinus.html: robots.txt gave no answer or barred us (ROBOTS_DENY(0)), 2026-12-20
+Carl Zeiss SMT	careers page https://www.zeiss.com/career (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Forehope Electronic	careers page https://www.forehope-elec.com/lists/26.html (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Inari Amertron	careers page https://www.inari-amertron.com/career/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Unisem	careers page https://www.unisemgroup.com/company-info/career-opportunities/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+United Nova Technology	careers page https://www.unt-c.com/html/job/plan/: robots.txt gave no answer or barred us (ROBOTS_DENY(0)), 2026-12-20
+Chipbond Technology	careers page https://www.chipbond.com.tw/en/html/job-vacancies (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; only link: https://jobs.chipbond.com.tw/login, https://jobs.chipbond.com.tw/ow/vacanciesList; no count
+Screen Holdings	careers page https://www.screen.co.jp/recruit_info (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Edwards Vacuum	careers page https://www.edwardsvacuum.com/en-uk/join-us (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+GlobalWafers	careers page https://www.sas-globalwafers.com/careers-tw/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Realtek	careers page https://www.realtek.com/Article/Index?menu_id=349 (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Nexchip	careers page https://www.nexchip.com.cn/zh-cn/About/JoinUs (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Nanya Technology	careers page https://www.nanya.com/en/Jobs (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+JSR	careers page https://www.jsr.co.jp/rc/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Yandong Microelectronic	careers page http://ydme.com/join/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Nuvoton	careers page https://www.nuvoton.com/about-nuvoton/careers/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Disco Corporation	careers page https://www.disco.co.jp/recruit/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Jiejie Microelectronics	careers page https://www.jjwdz.com/join/care1/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Phison	careers page https://www.phison.com/careers/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Rorze	careers page https://www.rorze.com/recruit/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Shinko Electric Industries	careers page https://www.shinko.co.jp/recruit/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Changchuan Technology	careers page https://career.hzcctech.com/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+DB HiTek	careers page https://dbgroup.recruiter.co.kr/appsite/company/index (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Nisshinbo Micro Devices	careers page https://www.nisshinbo-microdevices.co.jp/ja/recruit/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+KESM Industries	careers page https://kesmi.com/careers/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Innoscience	careers page https://www.innoscience.com/careers (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+VisEra Technologies	careers page https://www.viseratech.com/employment/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Tokyo Ohka Kogyo	careers page https://www.job.tok.co.jp/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+VeriSilicon	careers page https://www.verisilicon.com/cn/Careers (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Tokyo Seimitsu	careers page https://www.accretech.com/recruit/new-career/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Himax Technologies	careers page https://www.himax.com.tw/contact/jobs/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+GigaDevice	careers page https://www.gigadevice.com/about/career (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Photronics	careers page https://www.photronics.com/career-center/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Novatek Microelectronics	careers page https://www.novatek.com.tw/Recruit (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Horizon Robotics	careers page https://wecruit.hotjob.cn/SU6409ef49bef57c635fd390a6/pb/school.html (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Advanced Wireless Semiconductor Company	careers page https://www.awsc.com.tw/career.aspx?Lang=Chinese (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Synaptics	careers page https://www.synaptics.com/careers (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Kokusai Electric	careers page https://www.kokusai-electric.com/recruit (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Micronics Japan	careers page https://www.mjc.co.jp/recruit/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+SK keyfoundry	careers page https://www.skkeyfoundry.com/recruitment/recruitment_sub01.html (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Yuanjie Semiconductor Technology	careers page https://www.yj-semitech.com/html/recruit/index.html (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Nepes	careers page https://www.nepes.co.kr/kr/recruit/talent.php (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Unigroup Guoxin Microelectronics	careers page https://www.gosinoic.com/index.php?f=lists&catid=76: robots.txt gave no answer or barred us (ROBOTS_DENY(0)), 2026-12-20
+Ichor	careers page https://www.ichorsystems.com/career (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Everbright Photonics	careers page https://www.everbrightphotonics.com/recruitment.html (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+Samsung Electronics Device Solutions	careers page https://semiconductor.samsung.com/about-us/careers/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count
+National Silicon Industry Group	careers page https://www.nsig.com/job: robots.txt gave no answer or barred us (ROBOTS_DENY(0)), 2026-12-20
+BE Semiconductor Industries	careers page https://www.besi.com/careers/jobs/ (HTTP 200, read 2026-12-20) has no Workday/Greenhouse/Lever/Ashby/SmartRecruiters link in its static HTML; no count

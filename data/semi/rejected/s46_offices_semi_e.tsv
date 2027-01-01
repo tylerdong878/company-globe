@@ -1,0 +1,21 @@
+name	reason
+Yangtze Memory Technologies	www.ymtc.com robots.txt gave no answer (status 0): stayed away per BRIEF; its careers pages are barred too; nothing added
+Forehope Electronic	own Contact Us page (forehope-elec.com/lists/6.html) lists only its two Yuyao plants (Binhai Ave 60 and Xingshun Rd 22), both in the held city; nothing added
+Global Communication Semiconductors	own business contact page lists only the Torrance HQ plus independent sales representatives (Gateway Tech in Shenzhen, LIYAM in Israel); reps are not offices; nothing added
+NVE Corporation	own contact page lists only Eden Prairie HQ (11409 Valley View Rd, with clean room production); nothing added
+Signetics	own map page lists only the Paju site (711 Pyeonghwa-ro, Tanhyeon-myeon); nothing added
+Eswin Material	own contact pages give only Xi'an phone numbers and emails, no other sites; nothing added
+Taiwan Mask	own directions page lists FAB1/2 (Chuangxin 1st Rd 11) and FAB3/5 (Zhanye 1st Rd 20), both in Hsinchu Science Park (held city); nothing added
+Davicom Semiconductor	own head-office page lists only the Hsinchu Science Park HQ; its Asia/Europe/other contact pages list distributors (not offices); nothing added
+Ideal Power	contact, sales and investor contact pages carry no addresses in their HTML (script-built); nothing added
+Semidynamics	own contact page lists only its Barcelona main office (Av. de Josep Tarradellas 20); nothing added
+Advanced Wireless Semiconductor Company	own profile page (awsc.com.tw/profile.aspx) and milestones page place the firm only in Tainan Science Park (held city); investor contact page gives no other site; nothing added
+Dongwoon Anatech	retried /footprint and /contact (2026-12-27): footprint text names regional offices in the US, Europe, China, Taiwan and Japan but the office list is not in the HTML; nothing added
+Kepler Computing	Lever board 'kepler' (26 postings, Toronto) belongs to a different Kepler (not linked from keplercompute.com; same-name trap); nothing added
+NVE Corporation	Greenhouse board 'nve' (Los Angeles/New York/London postings) is another firm's (same-name trap); not used
+Multibeam	retried contact and careers pages (2026-12-27): contact page says 'Additional Offices in Texas, Japan, & Taiwan' without cities or addresses; careers page lists 3 jobs with no city named in the HTML; nothing added
+Biren Technology	retried /about/ and /join/ (2026-12-27): no office list or cities in the HTML (only e-mail contacts); nothing added
+Telechips	retried /view/about/global (2026-12-27): Nuxt page, its embedded __NUXT_DATA__ block is empty of addresses; nothing added
+Scintil Photonics	retried via its sitemap (2026-12-27): contact page lists only the Grenoble headquarters (4 place Nelson Mandela, held city) and says 'operations across North America' without cities; nothing added
+Ferroelectric Memory Company	retried via its sitemap (2026-12-27): About page says 'centers in Dresden (Germany), Italy and France, and specialists in US, Japan and Taiwan' with no cities or addresses; contact page has no addresses in the HTML; nothing added
+SEMIFIVE	retried via its sitemap (2026-12-27): contact, about and open-roles pages give no office cities or addresses in the HTML; nothing added

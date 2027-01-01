@@ -1,0 +1,52 @@
+name	reason
+ASML	robots.txt answered 5xx: stayed away; no sites added.
+NXP Semiconductors	homepage and worldwide-locations page answered 404 to our client; Wikipedia fab list names Austin, Chandler and SSMC Singapore, but the firm's own pages could not confirm them this round.
+Qualcomm	locations page is script-rendered (no sites in the HTML); careers board (Eightfold) not read.
+AMD	no locations page found in the HTML of amd.com corporate pages.
+Lam Research	site answered an Incapsula block page; not retried.
+KLA	locations not in the HTML; Workday board kla/wd1/Search has only a Country facet (no cities), so nothing added.
+Vishay Intertechnology	company pages answered 403.
+Huatian Technology	homepage 403.
+Toshiba Electronic Devices & Storage	homepage 403.
+Hitachi High-Tech	homepage 403.
+Naura Technology Group	about page gave no answer (status 0); "nine R&D and production bases" not named in what was read.
+Shin-Etsu Chemical	office page read gives the head office only; plant list not reached.
+Ferrotec	overseas-bases page lists company names without cities in the HTML read.
+ASMPT	contacts page is script-rendered.
+Carl Zeiss SMT	no site list in the pages read.
+Nexchip	robots.txt gave no answer: stayed away.
+MACOM	robots.txt disallows us.
+Formosa SUMCO Technology	robots.txt gave no answer: stayed away.
+Hwatsing Technology	robots.txt disallows us.
+Hana Micron	robots.txt gave no answer; Wikipedia fab list's HT Micron (Sao Leopoldo) not confirmed on the firm's site.
+Unimicron	robots.txt disallows us.
+Wonik QnC	robots.txt disallows us.
+Siliconware Precision Industries	robots.txt answered 5xx.
+SilTerra	robots.txt disallows us.
+Fujian Jinhua Integrated Circuit	robots.txt gave no answer.
+EM Microelectronic	robots.txt gave no answer.
+Q.ANT	robots.txt disallows us.
+Richtek Technology	contact and profile pages redirect to aem.richtek.com, which robots.txt disallows.
+Wingtech Technology	redirect target disallowed by robots.txt.
+Nisshinbo Micro Devices	sites (Kawagoe, Ikeda, Yashiro, Saga) given only by site name and postcode; the Kawagoe site's postcode (356-8510) is outside Kawagoe, so site names were not used as cities.
+Fujimi Incorporated	Inazawa plant named without an address; not pinned.
+Shinko Electric Industries (part)	Wakaho, Chikuma, Arai and Kyogase plants named without cities; Burlington office ambiguous (Vermont or Massachusetts).
+TOWA	overseas-bases page script-rendered; Kyushu site without a city.
+Tera Probe	Kyushu site named without a city.
+ChipMOS Technologies	Tainan and Kaohsiung plants appear only in old milestone lines; not used.
+Neurophos	board cities (Austin, Sunnyvale) already held; Sunnyvale postings carry a San Mateo address; Leuven has 1 posting.
+MatX	Tel Aviv postings (3) are flagged remote on the Ashby board.
+Morse Micro	only Sydney (held) and 1 remote Irvine posting.
+Black Semiconductor	all postings in Aachen (held).
+AttoTude (Bethlehem)	listed as a Greenhouse office but has only 1 posting (shared with Menlo Park).
+Nearfield Instruments	board cities Nagasaki, Portland and Hsinchu sit at customers' fabs (field service); Korean subsidiary city not stated.
+ASM International (part)	board cities near customers' fabs left out: Hillsboro, Chandler, Boise, Austin, Icheon, Taichung, Kiryat Gat, Crolles, Dresden; Hsinchu and Kawasaki also left out as possible customer-site service.
+Tokyo Electron (part)	Tokyo Electron America field offices at Albuquerque, Boise, Lehi and Malta left out as customer-fab service sites; Kikuchi-gun site not pinned (town not named).
+Advantest (part)	Gunma and Saitama R&D centers named without cities; Chitose office (opened beside Rapidus) left out as customer-site service.
+Lasertec (part)	US field locations named only by state.
+Edwards Vacuum (part)	"Genesee" dry pump facility: town not named.
+Comet	production countries named, no cities.
+Camtek	eight subsidiaries named by country only.
+Teradyne (part)	Fridley, Omaha (Regus), Beavercreek, Essex Junction and Chengdu offices dropped by the 15-site cap.
+Rambus (part)	Johns Creek and Vught dropped by the 15-site cap.
+MediaTek (part)	Chengdu, Wuhan, Dusseldorf, Linkoping, Warsaw, Navi Mumbai, Beaverton, Richardson, Irvine, Warren, Dubai, Kent and Taiwan branch offices dropped by the 15-site cap.

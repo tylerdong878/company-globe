@@ -1,0 +1,11 @@
+name	reason
+Screen Holdings	career page https://www.screen.co.jp/recruit_info/recruit_career links its job list on HITO-Link (ats-entry.hito-link.jp/sites/screen-career-recruitment/matter/matters), whose robots.txt disallows us (2026-12-27); no count
+MegaChips	career page https://www.megachips.co.jp/recruit/recruit/career.html says 現在、本サイトでのキャリア採用の募集は行っておりません and points to external job sites; no firm-linked list to count (2026-12-27)
+Mimasu Semiconductor Industry	https://www.mimasu.co.jp/recruit/youkou.html lists 1 mid-career role (製造職, Takasaki) and says other postings are elsewhere (その他の求人については、こちら): partial, not counted (2026-12-27)
+Shin-Etsu Chemical	recruit site https://www.shinetsu.co.jp/jp/recruit/ is new-graduate only (募集要項, インターンシップ); no experienced-hire job list found (2026-12-27)
+Tokyo Ohka Kogyo	recruit site https://www.job.tok.co.jp/recruit/index.html is new-graduate only (snar.jp entry); no experienced-hire job list found (2026-12-27)
+Micronics Japan	https://www.mjc.co.jp/recruit/entry/ gives new-graduate 募集要項 and a 第二新卒 page only; no experienced-hire job list (2026-12-27)
+THine Electronics	https://www.thine.co.jp/corporate/jobs/recruit/ shows the キャリア採用・募集要項 heading but no job list in its static HTML; the career entry is a form (/corporate/jobs/career/entry/); not counted (2026-12-27)
+Sanken Electric	https://www.sanken-ele.co.jp/recruit/career/ describes job areas in general (研究・設計開発, 生産技術, 営業, 管理) and gives an e-mail address; no list of open roles to count (2026-12-27)
+Nisshinbo Micro Devices	https://www.nisshinbo-microdevices.co.jp/ja/recruit/career/ links a 募集職種 page that was not reached before the deadline; not counted (2026-12-27)
+Takatori	https://www.takatori-g.co.jp/recruit/index.html links only Mynavi (new graduates); no experienced-hire list (2026-12-27)

@@ -1,0 +1,41 @@
+name	reason
+Signetics	Same-name trap: en.wikipedia Signetics (founded 1961; founders Allison, James, Kattner, Weissenstern) is the US firm, not our Korean OSAT at signetics.com; left out
+Cirrus Logic	Infobox founder Suhas Patil, but founders already set; products not reached
+SG Micro	Infobox founder Zhang Shilong and 2007 already in our data; products not reached
+Episil Holding	zh.wikipedia infobox founder 徐建華 (2014), founders already set; products not reached
+Nexchip	Infobox founder Tsai Kuo-Chih already set; products not reached
+ASMPT	Own homepage (2026-12-20) names only one product brand (SIPLACE: SIPLACE V, SIPLACE SX); under the 2-name minimum
+Wolfspeed	Own /products/ page (2026-12-20) lists generic categories only (Power Modules, Discrete MOSFETs...)
+Allegro MicroSystems	Own /en/products page lists generic categories only (Sensors, Regulators, Drivers); no en.wikipedia page at that title (404)
+VAT Group	Own products menu lists valve types (generic); Wikipedia infobox gives founded 1965 (already set), no founders
+Himax Technologies	en.wikipedia infobox: founded 2001 (already set), no founder named
+Nordic Semiconductor	en.wikipedia infobox: founded 1983 (already set), no founder named
+Semtech	en.wikipedia infobox: founded 1960 (already set), no founder named
+Silicon Motion	en.wikipedia infobox: no founder; infobox products are generic types and not from the firm's own pages
+Amlogic	en.wikipedia infobox: no founder; amlogic.com returned HTTP 500
+VeriSilicon	zh.wikipedia infobox not parsed; verisilicon.com/en/ returned 404; not reached
+Advantest	en.wikipedia infobox: no founder
+Shindengen Electric Manufacturing	en.wikipedia infobox: no founder; products generic
+Screen Holdings	en.wikipedia infobox: no founder; products generic
+GlobalWafers	en.wikipedia infobox: no founder (Sino-American Silicon spin-off)
+National Silicon Industry Group	en.wikipedia infobox: no founder
+Socionext	Fujitsu/Panasonic merger (2015); no founders
+Onto Innovation	2019 merger of Nanometrics and Rudolph; no founders; products not reached
+Ampleon	NXP RF Power spin-off (2015); no founders; products not reached
+KESM Industries	Own corporate overview (2026-12-20) gives only its Bursa listing date (since 1994), not a founding year
+Konfoong Materials International	kfmic.com returned HTTP 403; not retried
+Lasertec	en.wikipedia infobox: founded 1960 (already set), no founder; products generic; own site not reached
+Piotech	en.wikipedia: 'founded by a group of returning international technology veterans' (no names); left out
+Silicon Box	Infobox founders (Han Byung Joon, Sehat Sutardja, Weili Dai) already set; products not reached
+Empyrean Technology	Infobox founder Liu Weiping already set; products not reached
+Skyverse Technology	Infobox founder Chen Lu already set; products not reached
+Inficon	en.wikipedia infobox: no founder; founded 1969 lineage vs our 2000 (left as is)
+Aixtron	en.wikipedia infobox: founded 1983 (already set), no founder
+Global Unichip	en.wikipedia infobox: no founder; products generic (ASIC)
+SilTerra	en.wikipedia infobox: no founder; products generic process types
+YC Chem	Homepage (2026-12-20) says 'Since 2001' / '2001년 부터' for its chemical-materials business, not an explicit founding year; left for a human
+PSK	pskinc.com overview page (2026-12-20) has no founding year in static HTML
+JSR	jsr.co.jp/company/ has no founding year in static HTML; ja.wikipedia infobox not parsed by the script
+Camtek	Own about-us page has no founding year in static HTML
+Dynex Semiconductor	Own About-Dynex page has no founding year
+Comet	en.wikipedia Comet_Holding infobox not parsed; own site gave no founding year

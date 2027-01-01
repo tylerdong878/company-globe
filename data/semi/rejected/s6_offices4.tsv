@@ -1,0 +1,44 @@
+name	reason
+MACOM	robots.txt on www.macom.com denies our crawler; Wikipedia article names no current sites
+SilTerra	robots.txt on www.silterra.com denies our crawler; Wikipedia gives Kulim only (held)
+Pixelworks	robots.txt on www.pixelworks.com denies our crawler; Wikipedia gives no sites
+EM Microelectronic	robots.txt on www.emmicroelectronic.com unreachable/deny; sites taken from Wikipedia instead (Colorado Springs, Prague)
+Teledyne DALSA	robots.txt on www.teledynedalsa.com unreachable/deny; sites taken from Wikipedia instead
+Nordic Semiconductor	www.nordicsemi.com 403; sites taken from Wikipedia Locations section; Portland (US, no state) and Hertfordshire (county only) left out
+Hitachi High-Tech	www.hitachi-hightech.com 403; en Wikipedia 404
+Torex Semiconductor	www.torexsemi.com 403
+TDK-Micronas	www.micronas.tdk.com 403; en Wikipedia Micronas 404
+Qualcomm	homepage script-rendered (no location links); Wikipedia article lists no sites by city
+Monolithic Power Systems	homepage script-rendered (no location links); Wikipedia lists no sites
+Inficon	homepage script-rendered; Wikipedia names manufacturing only by region and subsidiaries only by country
+Navitas Semiconductor	homepage script-rendered; en Wikipedia 404
+Ferrotec	location page body script-rendered (only footer extracted); en Wikipedia 404
+Comet	location pages script-rendered (only footer extracted); en Wikipedia "Comet Group" is a UK retailer (same-name trap)
+MaxLinear	homepage links were product pages; Wikipedia names offices by country only
+Semikron Danfoss	contact page had no addresses in extracted text; en Wikipedia 404
+Tera Probe	contact pages had no addresses in extracted text
+Shibaura Mechatronics	company pages give HQ address only
+Mimasu Semiconductor Industry	company outline gives HQ address only
+THine Electronics	contact page had no addresses in extracted text
+Valens Semiconductor	company page had no addresses in extracted text
+Global Communication Semiconductors	contact page gives Torrance HQ only
+Credo Technology Group	contact page gives San Jose HQ only
+GSI Technology	contact page gives Sunnyvale HQ only
+Ampere Computing	contact page gives Santa Clara HQ only
+QuickLogic	sales-locations page lists distributors and reps, not QuickLogic sites
+Dynex Semiconductor	local point-of-contact page lists distributors, not Dynex sites
+u-blox	offices page script-rendered (region filter only)
+SUSS MicroTec (Thanjavur)	contact page entry "SUSS MicroTec, A10, 11th Street, Municipal Colony, Thanjavur" has no company form; left out
+Synaptics (Hyderabad)	design-center entry "Krishe Sapphire, Survey No-88" cut off before the city; left out
+Black Semiconductor	contact page gives Aachen HQ only
+Axiado	contact page gives San Jose HQ only
+HyperLight	contact page gives Cambridge HQ only
+Silicon Box	homepage script-rendered (no location links)
+Euclyd	homepage script-rendered (no location links)
+Ayar Labs	homepage returned 202 with no links
+Smart Photonics	contact and company pages had no addresses in extracted text
+Ferroelectric Memory Company	contact page had no addresses in extracted text
+Tri Chemical Laboratories	company outline gives HQ address only
+Kaynes Semicon	contact page had no addresses in extracted text
+TOWA (overseas)	overseas page names TOWA Shanghai, TOWA Korea, TOWAM (Malaysia), TOWA Europe (Netherlands), TOWA USA by country only, no cities
+Elmos Semiconductor (Dortmund)	held Dortmund office should become non-HQ (Sales & Solutions GmbH); checker forbids remove-and-re-add in one record

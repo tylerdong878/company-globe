@@ -1,0 +1,33 @@
+name	reason
+VIGO Photonics	Consolidated annual report 2025 (ENG PDF on own site) gives only average employment in FTEs (225.41), not headcount; 2024 sustainability PDF has no text
+ASE Technology Holding	ase.aseglobal.com home returned 403
+WIN Semiconductors	winfoundry.com robots.txt disallows us
+Vanguard International Semiconductor	vis.com.tw returned 403
+Melexis	melexis.com returned 403
+Silicon Craft Technology	One Report 2025 on sict.listedcompany.com returned an empty body; not retried
+Micro-Mechanics	IR site micro-mechanics.listedcompany.com returned 202 with empty body
+BrainChip	investors page redirects to a staging host that robots.txt disallows
+Oppstar	home page says 'over 280 employees' (over N not recorded); two PDFs on its investor page have no headcount
+Acconeer	company page 'over 50 people' (over N not recorded); investor page has no report links in HTML
+Codasip	company timeline 'Codasip reaches 100 employees!' is a historical milestone, not a current figure
+Asahi Kasei Microdevices	about-us and company-profile pages state no headcount
+Semikron Danfoss	home and about pages: no headcount found in HTML
+EM Microelectronic	home and about pages: no headcount found in HTML
+TDK-Micronas	home and about pages: no headcount found in HTML
+IMS Nanofabrication	home and about pages: no headcount found in HTML
+Silicon Box	home and about pages: no headcount found in HTML
+SilTerra	home and about pages: no headcount found; English Wikipedia infobox '1500' has no citation
+Nearfield Instruments	home and about pages: no headcount found in HTML
+EFFECT Photonics	home and about pages: no headcount found in HTML
+SiPearl	home and about pages: no headcount found in HTML
+Morse Micro	home and about pages: no headcount found in HTML
+Hailo	home and about pages: no headcount found in HTML
+Silanna	home and about pages: no headcount found in HTML
+Black Semiconductor	home and about pages: no headcount found in HTML
+iPronics	home and about pages: no headcount found in HTML
+Yangtze Memory Technologies	English Wikipedia infobox '~8,000 (2023)' approximate and without a usable citation
+Veeco	English Wikipedia infobox '1,091 (December 2021)': old, and Veeco's figures come from SEC filings
+Axcelis Technologies	English Wikipedia infobox '1,004 (2020)': old, SEC-sourced
+Etron Technology	English Wikipedia infobox '450' undated, no citation
+VIA Technologies	English Wikipedia infobox '2,000' undated, no citation
+ASIX Electronics	English Wikipedia infobox '75 people (2025)' without a citation parsed; left for a human

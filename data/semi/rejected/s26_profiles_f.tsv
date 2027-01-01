@@ -1,0 +1,23 @@
+name	reason
+Oriental Semiconductor	orientalsemi.com robots.txt denies our agents (t.py ROBOTS_DENY); not read
+Mimasu Semiconductor Industry	Own site names no founders; semiconductor division page names only reclaimed wafers and wafer processing (no product names). History page says Mimasu Industrial Sales Co. was founded December 1963 (ours: 1969) - left for a human
+TESEC	Own company profile (tesec.co.jp/en/about) names no founders
+ASICLAND	Own history page (asicland.com/history) confirms 2016 founding (matches ours) but names no founders; it sells design services, not named products
+Ajinextek	ajinextek.com homepage returns an empty body (http and https); nothing to read
+AblePrint Technology	No website in known_semi.tsv; not reached
+Holtek Semiconductor	holtek.com served an Incapsula bot challenge; not read further
+ICTK	Own homepage menu lists generic product groups (Security IP, Security Chips, Security Modules) plus qTrustNet; fewer than two named products, no founders or founding year
+Egis Technology	Own homepage names product types only (Under Display Fingerprint Sensor, Side-Mount Fingerprint Sensor); egistec.com/en/ 404
+ASMedia Technology	Homepage confirms founding 24 March 2004 (matches ours) and names only ASM4242; asmedia.com.tw/product returned 403
+Iron Device; Haechitech; Fine Semitech	Homepages are script-rendered or name no founders, founding year or model names
+Electro Static Technology	estek.co.kr menus are JavaScript (menu1() etc.); ESC (electrostatic chuck) is a product type, not a name; not read further
+Dongjin Semichem	dongjin.com homepage returned an empty body
+Eugene Technology	eugenetech.co.kr homepage returned an empty body; en.wikipedia Eugene_Technology 404
+Grand Process Technology	Own history page (gptc.com.tw/about/history/) gives 1993 founding (matches ours) but names no founders
+Faraday Technology	en.wikipedia infobox gives founded 1993 (matches ours) and no founders
+Pixelworks	pixelworks.com robots.txt denies our agents; en.wikipedia lists only generic product types
+Valens Semiconductor; Telechips	en.wikipedia infoboxes name no founders (founded years match ours)
+QuickLogic	en.wikipedia QuickLogic 404; own homepage names EOS S3 and eFPGA but no founding year
+Micro2Nano	Own company overview says 2000년 창립 (founded 2000, matches ours); probe-card page names no product models; no founders named
+Techwing; Tokai Carbon Korea; NEMStek	techwing.co.kr returned an 8-character body, tck.co.kr gave no answer, nemstek.com.tw links are script-rendered; not read further
+Samyang NC Chem; Telechips	samyangncchem.com homepage names no products or founders; telechips.com returned an 11-character body

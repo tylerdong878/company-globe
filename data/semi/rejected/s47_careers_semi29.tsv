@@ -1,0 +1,7 @@
+name	reason
+Sumitomo Bakelite	recruit site https://www.sumibe.co.jp/recruit/ and its 募集要項 https://www.sumibe.co.jp/recruit/information/outline.html cover new-graduate (2027) hiring only; no career-hire list found (2026-12-27)
+Nissin Ion Equipment	https://www.nissin-ion.co.jp/recruit/job-description/ is a new-graduate 募集要項 (entry via Mynavi/Rikunabi, Koka site); no career-hire list (2026-12-27)
+Fuso Chemical	career page https://fusokk.co.jp/recruit/mid_career_recruitment (HTTP 200, no redirect) has a 募集職種 heading with no roles in the served page; https://fusokk.co.jp/recruit_mid_career/ says roles are searched 'こちらから' through a link not in the static page; not counted (2026-12-27)
+Shindengen Electric Manufacturing	Japanese site https://www.shindengen.co.jp/saiyo/ links its career site https://www.shindengen.co.jp/recruit/recruit/career/, which gives only 募集要項（代表職種） (representative job types) and an entry form, not a list of openings; not counted (2026-12-27)
+Socionext	Japanese career page https://www.socionext.com/jp/recruit/career/ (linked from https://www.socionext.com/jp/recruit/) has a single standing posting covering 7 job areas (SoC, IP, LSI package, platform, test, device evaluation, QA), 採用予定 若干名, work in Yokohama, Kyoto or other sites; not separate openings, so not counted (2026-12-27)
+Toyo Tanso	Japanese recruit page https://www.toyotanso.co.jp/Recruit/ (linked from https://www.toyotanso.co.jp/) was reached but its job list was not read before the deadline (2026-12-27)

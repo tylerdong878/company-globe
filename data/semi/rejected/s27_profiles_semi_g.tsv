@@ -1,0 +1,41 @@
+name	reason
+Etched	homepage and /progress page name no product or founder (read 2026-12-20)
+CScale	company page names founders (already set) but no named products (read 2026-12-20)
+EdgeQ	technology page describes a 5G base-station-on-a-chip without a product name (read 2026-12-20)
+Olix	homepage has no product names (read 2026-12-20)
+Acrab	product and about pages gave no product names or founders in fetched text (read 2026-12-20)
+Xsight Labs	xsightlabs.com answered 429 with a Vercel security checkpoint; not retried
+Ayar Labs	ayarlabs.com/about-us/ returned 202 with an empty body
+OpenLight	openlightphotonics.com/about/ is 404
+Unconventional AI	unconv.ai robots.txt denies our agents
+Upscale AI	upscale.com/about names no founder in fetched text (read 2026-12-20)
+Euclyd	homepage text names no products or founders (read 2026-12-20)
+Joinsilicon	joinsilicon.com robots.txt denies our agents
+Lumilens	photonic-interconnects page describes pluggable, near-packaged and co-packaged optics with no product names (read 2026-12-20)
+Retym (products)	products page text is near-empty (read 2026-12-20); founders written
+Wonik QnC	wonikqnc.com robots.txt denies our agents
+YC Chem	ycchem.co.kr pages load through JavaScript navigation; no static text read
+Sonix Technology	sonix.com.tw homepage body near-empty (7 chars)
+Foxsemicon Integrated Technology	foxsemicon.com homepage body near-empty (6 chars)
+NEMStek	nemstek.com.tw homepage text has no founding year or founder (read 2026-12-20)
+KOSES	koses.co.kr robots.txt unreachable or denying; stayed away
+UNISEM Co., Ltd.	unisem.co.kr robots.txt unreachable or denying; stayed away
+BCnC	bcnc.co.kr robots.txt unreachable or denying; stayed away
+Hana Materials	hanamts.com homepage names the current CEO only, no founder (read 2026-12-20)
+proteanTecs	technology page names capability areas, not product names (read 2026-12-20)
+Etched	second look: homepage says a team of 400+ engineers (not a headcount) and names no product (read 2026-12-20)
+Taalas	homepage names a platform (Hardcore Models, Taalas Foundry) but no chip or product model (read 2026-12-20)
+Semidynamics	ai-systems page names no product models (read 2026-12-20)
+Fractile	fractile.ai robots.txt denies our agents
+Moffett AI	moffett.ai answered 403
+SK Specialty	sk-specialty.com robots.txt unreachable or denying; stayed away
+OpenLight	homepage describes PASIC design and production services, no product model names (read 2026-12-20)
+Neurophos	team page re-read; founders and products already in ours, no founding year stated
+Global Communication Semiconductors	gcsincorp.com/about-us/ is 404
+WIN Semiconductors	winfoundry.com robots.txt denies our agents
+ChipMOS Technologies	guessed profile URL 404; not reached
+indie Semiconductor (founders)	about page names no founder (read 2026-12-20); products written
+Airoha Technology	GNSS and short-range wireless product-list pages gave no model names in static text (read 2026-12-20)
+PANJIT International	homepage confirms Founded in 1986 (matches ours); no founder named; product menu is generic categories
+Tong Hsing Electronic	homepage confirms 1974 founding (matches ours); product lines are generic service categories; no founder named
+Sigurd Microelectronics	homepage lists testing service lines only, no named products or founder (read 2026-12-20)

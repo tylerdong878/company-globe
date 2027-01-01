@@ -1,0 +1,5076 @@
+{
+ "checked": "2026-12-28",
+ "about": "Careers pages found from each firm's site. Open roles are a snapshot from the firm's job board (Greenhouse, Lever, Ashby or Workday).",
+ "firms": {
+  "3alogics": {
+   "careers": "https://www.3alogics.com/page/recruit",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "3peak": {
+   "careers": "https://www.3peak.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "ablic": {
+   "careers": "https://www.ablic.com/jp/semicon/recruit/",
+   "students": null,
+   "jobs": 26,
+   "early": null,
+   "via": "HRMOS (hrmos.co)",
+   "cities": {
+    "Matsudo": 11,
+    "Tokyo": 5,
+    "Chiba": 5,
+    "Tachikawa": 4,
+    "Akita": 2,
+    "Osaka": 1
+   }
+  },
+  "acconeer": {
+   "careers": "https://acconeer.com/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-27"
+  },
+  "acm-research": {
+   "careers": "https://www.acmr.com/careers/",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Hillsboro": 3,
+    "Phoenix": 2
+   },
+   "checked": "2026-12-22"
+  },
+  "acrab-2": {
+   "careers": "https://www.acrab.ai/company/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "actions-technology": {
+   "careers": "https://www.actionstech.com/index.php?id=join",
+   "students": "https://actionstech.zhiye.com/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "actron-technology": {
+   "careers": "https://www.actron.com.tw/en/hr",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-26"
+  },
+  "advanced-echem-materials": {
+   "careers": "https://www.aemc.com.tw/recruitment/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "advanced-energy": {
+   "careers": "https://www.advancedenergy.com/en-us/about/working-at-advanced-energy/",
+   "students": null,
+   "jobs": 321,
+   "early": 12,
+   "via": "successfactors",
+   "cities": {
+    "Quezon City": 40,
+    "Fort Collins": 33,
+    "Penang": 33,
+    "Mexicali": 30,
+    "Rosario": 22,
+    "Taipei": 21,
+    "Singapore": 18,
+    "Denver": 16
+   },
+   "checked": "2026-12-22"
+  },
+  "advanced-wireless-semiconductor-company": {
+   "careers": "https://www.awsc.com.tw/career.aspx?Lang=Chinese",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "advantest": {
+   "careers": "https://www.advantest.com/en/about/career-na/",
+   "students": "https://www.advantest.com/en/about/career-na/internships/",
+   "jobs": 763,
+   "early": 87,
+   "via": "ADP Recruiting Management (myjobs.adp.com)",
+   "cities": {
+    "Boeblingen": 114,
+    "Shanghai": 79,
+    "Taoyuan City": 75,
+    "San Jose": 68,
+    "Karachi": 68,
+    "Zhubei City": 56,
+    "Lake Forest": 36,
+    "Islamabad": 35
+   },
+   "checked": "2026-12-19"
+  },
+  "airoha-technology": {
+   "careers": "https://www.airoha.com/recruit/jobs",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "aixtron": {
+   "careers": "https://www.aixtron.com/de/karriere/stellenangebote",
+   "students": "https://www.aixtron.com/en/careers/students",
+   "jobs": 110,
+   "early": 8,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "alchip": {
+   "careers": "https://www.alchip.com/en/Careers/job",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "all-ring-tech": {
+   "careers": "https://www.allring-tech.com.tw/careers.htm",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "allegro-microsystems": {
+   "careers": "https://www.allegromicro.com/en/about-allegro/careers",
+   "students": null,
+   "jobs": 69,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Paranaque City": 24,
+    "Alabang": 12,
+    "Manchester": 8,
+    "Buenos Aires": 6,
+    "Prague": 4,
+    "Richardson": 4,
+    "Milan": 3,
+    "Tokyo": 3
+   },
+   "checked": "2026-12-13"
+  },
+  "alpha-and-omega-semiconductor": {
+   "careers": "https://www.aosmd.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "alt": {
+   "careers": "https://alt-s.kr/recruit/personnel_system.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "altera": {
+   "careers": "https://altera.wd1.myworkdayjobs.com/Altera",
+   "students": null,
+   "jobs": 204,
+   "early": 10,
+   "via": "workday",
+   "cities": {
+    "San Jose": 69,
+    "Penang": 39,
+    "Bengaluru": 38,
+    "Jerusalem": 11,
+    "Toronto": 8,
+    "Marlow": 7,
+    "Shanghai": 7,
+    "Haifa": 5
+   },
+   "checked": "2026-12-14"
+  },
+  "amazing-microelectronic": {
+   "careers": "https://www.amazingIC.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "ambarella": {
+   "careers": "https://ambarella.wd108.myworkdayjobs.com/Ambarella",
+   "students": null,
+   "jobs": 48,
+   "early": 2,
+   "via": "workday",
+   "cities": {
+    "China Shanghai": 9,
+    "Taiwan Hsinchu": 7,
+    "Italy Parma": 2,
+    "US Ohio": 2
+   },
+   "checked": "2026-12-13"
+  },
+  "ambiq-micro": {
+   "careers": "https://ambiq.com/careers/",
+   "students": null,
+   "jobs": 42,
+   "early": 3,
+   "via": "greenhouse",
+   "cities": {
+    "Austin": 27,
+    "Singapore": 10,
+    "Hsinchu": 5,
+    "Shenzhen": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "amd": {
+   "careers": "https://www.amd.com/en/corporate/careers.html",
+   "students": "https://www.amd.com/en/corporate/careers/student-programs.html",
+   "jobs": 1214,
+   "early": 9,
+   "via": "icims",
+   "cities": {
+    "Austin": 274,
+    "Bengaluru": 147,
+    "San Jose": 139,
+    "Santa Clara": 121,
+    "Hyderabad": 90,
+    "Markham": 64,
+    "Penang": 57,
+    "Hsinchu": 34
+   },
+   "checked": "2026-12-15"
+  },
+  "amkor-technology": {
+   "careers": "https://amkor.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "ampleon": {
+   "careers": "https://www.ampleon.com/careers.html",
+   "students": null,
+   "jobs": 13,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Cabuyao": 8,
+    "Nijmegen": 2,
+    "Dallas": 1,
+    "Yongin": 1,
+    "Toulouse": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "amtech-systems": {
+   "careers": "https://www.amtechsystems.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "analog-devices": {
+   "careers": "https://analogdevices.wd1.myworkdayjobs.com/External",
+   "students": null,
+   "jobs": 759,
+   "early": 87,
+   "via": "workday",
+   "cities": {
+    "Wilmington": 130,
+    "Cavite": 102,
+    "Limerick": 71,
+    "San Jose": 63,
+    "Chelmsford": 52,
+    "Bengaluru": 42,
+    "Beaverton": 35,
+    "Durham": 32
+   },
+   "checked": "2026-12-13"
+  },
+  "anapass": {
+   "careers": "https://www.anapass.com/?act=board&bbs_code=sub4_3",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "andes-technology": {
+   "careers": "https://www.andestech.com/en/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "anlogic": {
+   "careers": "https://app.mokahr.com/social-recruitment/anlogic/46365",
+   "students": "https://app.mokahr.com/campus-recruitment/anlogic/46366",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "anpec-electronics": {
+   "careers": "https://www.anpec.com.tw/recruitment/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "ap-memory": {
+   "careers": "https://www.apmemory.com/tw/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "applied-materials": {
+   "careers": "https://amat.wd1.myworkdayjobs.com/External",
+   "students": null,
+   "jobs": 2230,
+   "early": 63,
+   "via": "workday",
+   "cities": {
+    "Santa Clara": 508,
+    "Austin": 339,
+    "Bengaluru": 164,
+    "Tainan": 106,
+    "Gloucester": 95,
+    "Hsinchu": 81,
+    "Rehovot": 77,
+    "Hiroshima": 55
+   },
+   "checked": "2026-12-13"
+  },
+  "arbe-robotics": {
+   "careers": "https://arberobotics.com/career/",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "comeet",
+   "cities": {
+    "Tel Aviv": 7
+   },
+   "checked": "2026-12-17"
+  },
+  "arm": {
+   "careers": "https://careers.arm.com/",
+   "students": "https://careers.arm.com/internships",
+   "jobs": 513,
+   "early": null,
+   "via": "radancy",
+   "cities": {
+    "Bengaluru": 99,
+    "Cambridge": 83,
+    "Austin": 55,
+    "San Jose": 29,
+    "Sophia Antipolis": 26,
+    "San Diego": 18,
+    "Budapest": 17,
+    "Shanghai": 17
+   },
+   "checked": "2026-12-13"
+  },
+  "arteris": {
+   "careers": "https://www.arteris.com/careers/open-positions/",
+   "students": null,
+   "jobs": 50,
+   "early": 9,
+   "via": "jobvite",
+   "cities": {
+    "Biot": 28,
+    "Montigny-le-Bretonneux": 17,
+    "Kraków": 7,
+    "Paris": 5,
+    "Campbell": 4,
+    "Austin": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "ase-technology-holding": {
+   "careers": "https://ase.aseglobal.com/about-ase/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "asicland": {
+   "careers": "https://www.asicland.com/talents",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "asm-international": {
+   "careers": "https://www.asm.com/careers",
+   "students": null,
+   "jobs": 553,
+   "early": 19,
+   "via": "greenhouse",
+   "cities": {
+    "Phoenix": 160,
+    "Hwaseong": 49,
+    "Hsinchu": 24,
+    "Hillsboro": 24,
+    "Tokyo": 23,
+    "Chandler": 15,
+    "Shanghai": 14,
+    "Kawasaki": 14
+   },
+   "checked": "2026-12-13"
+  },
+  "asmedia-technology": {
+   "careers": "https://www.asmedia.com.tw/careers.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "asml": {
+   "careers": "https://www.asml.com/en/careers",
+   "students": "https://www.asml.com/en/careers/students-new-graduates",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "asmpt": {
+   "careers": "https://www.asmpt.com/en/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "aspeed-technology": {
+   "careers": "https://www.aspeedtech.com/career_welfare/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "astera-labs": {
+   "careers": "https://www.asteralabs.com/careers",
+   "students": "https://www.asteralabs.com/early-career-programs/",
+   "jobs": 180,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "San Jose": 90,
+    "Tel Aviv-Yafo": 22,
+    "Taipei": 15,
+    "Haifa District": 14,
+    "Bengaluru": 14,
+    "Toronto": 6,
+    "Shanghai": 3,
+    "Suzhou Qu": 3
+   },
+   "checked": "2026-12-13"
+  },
+  "at-s": {
+   "careers": "https://ats.net/en/careers/",
+   "students": null,
+   "jobs": 106,
+   "early": 13,
+   "via": "successfactors",
+   "cities": {
+    "Leoben": 56,
+    "Kulim": 35,
+    "Fehring": 9,
+    "Pune": 3,
+    "Shanghai": 3
+   },
+   "checked": "2026-12-21"
+  },
+  "atomera": {
+   "careers": "https://www.atomera.com/company/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-26"
+  },
+  "attotude-2": {
+   "careers": "https://www.attotude.com/join-us",
+   "students": null,
+   "jobs": 17,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Menlo Park": 13,
+    "Nuremberg": 2,
+    "Ottawa": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "avicena-2": {
+   "careers": "https://avicena.tech/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "awinic": {
+   "careers": "https://awinic1.zhiye.com/",
+   "students": null,
+   "jobs": 60,
+   "early": null,
+   "via": "zhiye (Beisen)",
+   "cities": {
+    "Shanghai": 49,
+    "Beijing": 12,
+    "Suzhou": 9,
+    "Shenzhen": 8,
+    "Chengdu": 7,
+    "Xi'an": 5,
+    "Wuxi": 5,
+    "Harbin": 4
+   },
+   "checked": "2026-12-22"
+  },
+  "axcelis-technologies": {
+   "careers": "https://www.axcelis.com/careers/careers/",
+   "students": null,
+   "jobs": 150,
+   "early": 2,
+   "via": "workday",
+   "cities": {
+    "Beverly": 55,
+    "Axcelis Asia Operations Center": 50,
+    "Dongtan": 11,
+    "Shanghai": 6,
+    "Tokyo": 4,
+    "Remote": 4,
+    "Hsinchu": 2,
+    "Kulim": 2
+   },
+   "checked": "2026-12-13"
+  },
+  "axelera-ai-2": {
+   "careers": "https://axelera.ai/careers",
+   "students": null,
+   "jobs": 18,
+   "early": 2,
+   "via": "ashby",
+   "cities": {
+    "Remote": 7,
+    "Florence": 2,
+    "Eindhoven": 2,
+    "California": 1,
+    "Bristol": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "axell": {
+   "careers": "https://www.axell.co.jp/company/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-27"
+  },
+  "axera-2": {
+   "careers": "https://www.axera-tech.com/join/1",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "axiado": {
+   "careers": "https://axiado.com/joinus/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "axiro-semiconductor": {
+   "careers": "https://www.axiro.com/careers",
+   "students": null,
+   "jobs": 13,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "be-semiconductor-industries": {
+   "careers": "https://www.besi.com/careers/jobs/",
+   "students": null,
+   "jobs": 26,
+   "early": 1,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "beijing-e-town-semiconductor-technology": {
+   "careers": "https://www.bestsemi.com/?page_id=283",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "beneq": {
+   "careers": "http://beneq.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "bestechnic": {
+   "careers": "https://bestechnic.zhiye.com/",
+   "students": null,
+   "jobs": 84,
+   "early": 54,
+   "via": "zhiye (Beisen)",
+   "cities": {
+    "Shanghai": 46,
+    "Chengdu": 14,
+    "Beijing": 11,
+    "Shenzhen": 7,
+    "Hangzhou": 4,
+    "Wuhan": 2,
+    "Xi'an": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "biren-technology-2": {
+   "careers": "https://www.birentech.com/join/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "black-semiconductor": {
+   "careers": "https://www.blacksemi.com/career",
+   "students": null,
+   "jobs": 31,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Aachen": 31
+   },
+   "checked": "2026-12-13"
+  },
+  "black-sesame-technologies-2": {
+   "careers": "https://bsthr.zhiye.com/",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "zhiye (Beisen)",
+   "cities": {
+    "Shanghai": 3,
+    "Wuhan": 3,
+    "Shenzhen": 3
+   },
+   "checked": "2026-12-23"
+  },
+  "blaize": {
+   "careers": "https://www.blaize.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "bluetrum": {
+   "careers": "https://www.bluetrum.com/job/",
+   "students": "https://www.bluetrum.com/job/job.php?class2=77",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "bluglass": {
+   "careers": "https://bluglass.com/careers/",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Fremont": 1,
+    "Nashua": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "brainchip": {
+   "careers": "https://careers.brainchip.com/ax.do?refresh=true&portalGK=36155",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-27"
+  },
+  "bright-power-semiconductor": {
+   "careers": "https://bpsemi.zhiye.com/social/jobs",
+   "students": "https://bpsemi.zhiye.com/campus/jobs",
+   "jobs": 143,
+   "early": 84,
+   "via": "zhiye (Beisen)",
+   "cities": {
+    "Shanghai": 68,
+    "Chengdu": 24,
+    "Shenzhen": 18,
+    "Hangzhou": 17,
+    "Nanjing": 13,
+    "Suzhou": 5,
+    "Zhongshan": 1,
+    "Xiamen": 1
+   },
+   "checked": "2026-12-22"
+  },
+  "brite-semiconductor": {
+   "careers": "https://www.britesemi.com/Join_Us/Campus_Recruitment.jsp",
+   "students": "https://www.britesemi.com/Join_Us/Campus_Recruitment.jsp",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "broadcom": {
+   "careers": "https://www.broadcom.com/company/careers",
+   "students": null,
+   "jobs": 538,
+   "early": null,
+   "via": "workday",
+   "checked": "2026-12-13"
+  },
+  "c-core-technology": {
+   "careers": "https://www.china-core.com/hr.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "cadence-design-systems": {
+   "careers": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
+   "students": null,
+   "jobs": 714,
+   "early": 44,
+   "via": "workday",
+   "cities": {
+    "San Jose": 123,
+    "Bengaluru": 117,
+    "Shanghai": 109,
+    "Noida": 78,
+    "Gyeonggi": 43,
+    "Austin": 30,
+    "Beijing": 30,
+    "Belo Horizonte": 24
+   },
+   "checked": "2026-12-13"
+  },
+  "cambricon-technologies-2": {
+   "careers": "https://app.mokahr.com/campus-recruitment/cambricon/44201",
+   "students": "https://app.mokahr.com/campus-recruitment/cambricon/44201",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "camtek": {
+   "careers": "https://www.camtek.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "canatu": {
+   "careers": "https://canatu.com/company/careers-in-nanotechnology/",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "teamtailor",
+   "cities": {
+    "Vantaa": 3
+   },
+   "checked": "2026-12-26"
+  },
+  "canon-anelva": {
+   "careers": "https://anelva.canon/corporate/recruit/index.html",
+   "students": "https://anelva.canon/corporate/recruit/new_graduate/index.html",
+   "jobs": 21,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Kawasaki": 18,
+    "Narusawa": 6
+   },
+   "checked": "2026-12-26"
+  },
+  "carl-zeiss-smt": {
+   "careers": "https://www.zeiss.com/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "cerebras-systems-2": {
+   "careers": "https://www.cerebras.ai/join-us",
+   "students": "https://jobs.ashbyhq.com/cerebras/40e0d3ee-8f0a-4b19-9bf9-79410b1c7735",
+   "jobs": 113,
+   "early": 7,
+   "via": "ashby",
+   "cities": {
+    "Sunnyvale": 95,
+    "Toronto": 5,
+    "Remote": 4,
+    "Bengaluru": 4,
+    "Abu Dhabi": 1,
+    "Vancouver": 1,
+    "United States and Canada": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "ceva": {
+   "careers": "https://www.ceva-ip.com/career/",
+   "students": null,
+   "jobs": 23,
+   "early": 2,
+   "via": "own site",
+   "cities": {
+    "Ra'anana": 14,
+    "Belgrade": 6,
+    "Biot": 2
+   },
+   "checked": "2026-12-27"
+  },
+  "cg-semi": {
+   "careers": "https://www.cgsemi.com/open-position",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Ahmedabad": 5,
+    "Sanand": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "chain-reaction": {
+   "careers": "https://chain-reaction.io/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "changchuan-technology": {
+   "careers": "https://career.hzcctech.com/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "changxin-memory-technologies": {
+   "careers": "https://cxmt.zhiye.com/social/jobs",
+   "students": "https://cxmt.zhiye.com/campus/jobs",
+   "jobs": 2226,
+   "early": 221,
+   "via": "zhiye (Beisen)",
+   "checked": "2026-12-22"
+  },
+  "china-resources-microelectronics": {
+   "careers": "https://www.crmicro.com/talent/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "chipagents-2": {
+   "careers": "https://chipagents.ai/careers",
+   "students": null,
+   "jobs": 21,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "San Jose": 18,
+    "Santa Barbara": 2,
+    "Tokyo": 2,
+    "Seoul": 2,
+    "Taiwan": 1,
+    "Tel Aviv": 1,
+    "Hsinchu": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "chipbond-technology": {
+   "careers": "https://www.chipbond.com.tw/en/html/job-vacancies",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "chipmore-technology": {
+   "careers": "https://www.chipmore.com.cn/join.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "chipmos-technologies": {
+   "careers": "https://www.chipmos.com/chinese/hr/overview.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "chipown": {
+   "careers": "https://www.chipown.com.cn/cn/job.html",
+   "students": "https://www.chipown.com.cn/cn/jobxylist/213.html",
+   "jobs": 26,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Suzhou": 20,
+    "Wuxi": 13,
+    "Shanghai": 11,
+    "Shenzhen": 8,
+    "Xiamen": 1,
+    "Qingdao": 1
+   }
+  },
+  "chips-media": {
+   "careers": "https://chipsnmedia.com/en/career/index",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "chunghwa-precision-test-tech": {
+   "careers": "https://www.chpt.com/Page/careers-process",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "cirrus-logic": {
+   "careers": "https://www.cirrus.com/careers",
+   "students": "https://www.cirrus.com/careers/early-career-internships",
+   "jobs": 124,
+   "early": 15,
+   "via": "own site",
+   "cities": {
+    "Austin": 77,
+    "Edinburgh": 25,
+    "Newbury": 6,
+    "Pavia": 6,
+    "Taipei": 3,
+    "Hsinchu": 2,
+    "Porto": 2,
+    "London": 1
+   },
+   "checked": "2026-12-19"
+  },
+  "cml-microsystems": {
+   "careers": "https://cmlmicro.com/about-us/careers/",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Langford": 2
+   }
+  },
+  "codasip": {
+   "careers": "https://codasip.com/company/careers/",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "bamboohr",
+   "cities": {
+    "Bristol": 3,
+    "Cambridge": 1,
+    "Villeneuve Loubet": 1,
+    "Munich": 1,
+    "Brno": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "cognichip": {
+   "careers": "https://www.cognichip.ai/careers",
+   "students": null,
+   "jobs": 40,
+   "early": null,
+   "via": "octopyd",
+   "cities": {
+    "Redwood City": 30,
+    "Toronto": 10
+   },
+   "checked": "2026-12-27"
+  },
+  "cohu": {
+   "careers": "https://www.cohu.com/careers",
+   "students": null,
+   "jobs": 227,
+   "early": null,
+   "via": "oracle_hcm",
+   "cities": {
+    "San Diego": 19,
+    "Norwood": 6
+   },
+   "checked": "2026-12-13"
+  },
+  "comet": {
+   "careers": "https://comet.tech/careers",
+   "students": null,
+   "jobs": 57,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-13"
+  },
+  "corintis": {
+   "careers": "https://careers.corintis.com/",
+   "students": null,
+   "jobs": 15,
+   "early": null,
+   "via": "teamtailor",
+   "cities": {
+    "Lausanne": 14
+   },
+   "checked": "2026-12-23"
+  },
+  "cornelis-networks": {
+   "careers": "https://www.cornelis.com/company/careers",
+   "students": null,
+   "jobs": 16,
+   "early": null,
+   "via": "bamboohr",
+   "cities": {
+    "Wayne": 2
+   },
+   "checked": "2026-12-26"
+  },
+  "credo-technology-group": {
+   "careers": "https://credosemi.com/about-credo/careers/",
+   "students": null,
+   "jobs": 25,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "San Jose": 14,
+    "Modiin": 10,
+    "Pittsburgh": 1
+   },
+   "checked": "2026-12-19"
+  },
+  "cscale-2": {
+   "careers": "https://www.cscale.ai/careers",
+   "students": null,
+   "jobs": 17,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Palo Alto": 8,
+    "Bengaluru": 6,
+    "Shanghai": 2
+   },
+   "checked": "2026-12-13"
+  },
+  "cvd-equipment": {
+   "careers": "https://cvdequipment.com/employment/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-22"
+  },
+  "d-matrix-2": {
+   "careers": "https://www.d-matrix.ai/careers/",
+   "students": null,
+   "jobs": 40,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Santa Clara": 37,
+    "San Francisco": 1,
+    "Bengaluru": 1,
+    "Remote": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "db-hitek": {
+   "careers": "https://dbgroup.recruiter.co.kr/appsite/company/index",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "disco-corporation": {
+   "careers": "https://www.disco.co.jp/recruit/",
+   "students": null,
+   "jobs": 139,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Tokyo": 90,
+    "Singapore": 2
+   },
+   "checked": "2026-12-25"
+  },
+  "dnf": {
+   "careers": "http://www.dnfsolution.com/sub0603",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "dolphin-semiconductor": {
+   "careers": "https://careers.dolphin-semiconductor.com/",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "teamtailor",
+   "cities": {
+    "Meylan": 3
+   },
+   "checked": "2026-12-24"
+  },
+  "dongwoon-anatech": {
+   "careers": "https://www.dwanatech.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "dynex-semiconductor": {
+   "careers": "https://careers.dynexsemi.com/vacancies",
+   "students": "https://careers.dynexsemi.com/graduates-and-students",
+   "jobs": 1,
+   "early": null,
+   "via": "hireful",
+   "cities": {
+    "Lincoln": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "edgecortix-2": {
+   "careers": "https://www.edgecortix.com/en/careers",
+   "students": null,
+   "jobs": 24,
+   "early": 1,
+   "via": "bamboohr",
+   "cities": {
+    "Kawasaki": 11,
+    "Hyderabad Knowledge City": 9,
+    "Arlington": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "edgeq": {
+   "careers": "https://edgeq.io/career/",
+   "students": null,
+   "jobs": 16,
+   "early": 2,
+   "via": "own site",
+   "cities": {
+    "Santa Clara": 8,
+    "Bengaluru": 8
+   },
+   "checked": "2026-12-26"
+  },
+  "edwards-vacuum": {
+   "careers": "https://www.edwardsvacuum.com/en-uk/join-us",
+   "students": "https://www.edwardsvacuum.com/en-uk/join-us/early-careers",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "effect-photonics": {
+   "careers": "https://effectphotonics.com/careers/",
+   "students": "https://www.google.com/maps/search/High%20Tech%20Campus%2037.%205656%20AE%20Eindhoven.%20The%20Netherlands",
+   "jobs": 4,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "efficient-computer": {
+   "careers": "https://job-boards.greenhouse.io/efficientcomputer",
+   "students": null,
+   "jobs": 16,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Francisco": 16
+   },
+   "checked": "2026-12-15"
+  },
+  "egis-technology": {
+   "careers": "https://www.egistec.com/join-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "electro-static-technology": {
+   "careers": "https://www.estek.co.kr/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "eliyan": {
+   "careers": "https://eliyan.com/careers",
+   "students": null,
+   "jobs": 22,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Mountain View": 15,
+    "Bay Area": 4,
+    "Toronto": 4,
+    "Vancouver": 3
+   },
+   "checked": "2026-12-15"
+  },
+  "elmos-semiconductor": {
+   "careers": "https://www.elmos.com/karriere.html",
+   "students": null,
+   "jobs": 11,
+   "early": 6,
+   "via": "softgarden",
+   "checked": "2026-12-17"
+  },
+  "empyrean-technology": {
+   "careers": "https://www.empyrean.com.cn/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "encharge-ai-2": {
+   "careers": "https://www.enchargeai.com/careers",
+   "students": null,
+   "jobs": 23,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Bengaluru": 4
+   },
+   "checked": "2026-12-17"
+  },
+  "enplas": {
+   "careers": "https://recruit.enplas.co.jp/career/",
+   "students": "https://recruit.enplas.co.jp/recruit/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-27"
+  },
+  "entegris": {
+   "careers": "https://www.entegris.com/careers",
+   "students": "https://www.entegris.com/en/home/about-us/careers/campus-programs.html",
+   "jobs": 618,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Remote": 91,
+    "Yonezawa": 60,
+    "Billerica": 55,
+    "Kaohsiung City": 50,
+    "Chaska": 49,
+    "Bedford": 43,
+    "Aurora": 38,
+    "Hsinchu": 37
+   },
+   "checked": "2026-12-13"
+  },
+  "eridu-2": {
+   "careers": "https://eridu.ai/careers/",
+   "students": null,
+   "jobs": 28,
+   "early": null,
+   "via": "rippling",
+   "checked": "2026-12-13"
+  },
+  "esmt": {
+   "careers": "https://www.esmt.com.tw/tw/career",
+   "students": "https://www.esmt.com.tw/tw/career/campus",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "espressif-systems": {
+   "careers": "https://www.espressif.com/en/join-us/careers",
+   "students": "https://www.espressif.com/en/join-us/job-search?field_job_classification_tid%5B0%5D=2561",
+   "jobs": 75,
+   "early": null,
+   "via": "unknown",
+   "checked": "2026-12-26"
+  },
+  "eswin-material": {
+   "careers": "https://eswin-si.zhiye.com/custom/social",
+   "students": null,
+   "jobs": 78,
+   "early": 54,
+   "via": "zhiye (Beisen)",
+   "cities": {
+    "Xi'an": 31,
+    "Wuhan": 19,
+    "Hefei": 15,
+    "Beijing": 13
+   },
+   "checked": "2026-12-24"
+  },
+  "etched-2": {
+   "careers": "https://www.etched.com/join",
+   "students": null,
+   "jobs": 122,
+   "early": 17,
+   "via": "ashby",
+   "cities": {
+    "San Jose": 107,
+    "Taipei": 7,
+    "Austin": 6,
+    "Taoyuan": 2
+   },
+   "checked": "2026-12-13"
+  },
+  "ethernovia": {
+   "careers": "https://www.ethernovia.com/careers/",
+   "students": null,
+   "jobs": 31,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "San Jose": 10,
+    "Pune": 9,
+    "Remote": 6,
+    "India": 4,
+    "China": 1,
+    "Toronto": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "etron-technology": {
+   "careers": "https://etron.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "euclyd-2": {
+   "careers": "https://careers.euclyd.ai/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "ev-group": {
+   "careers": "https://www.evgroup.com/careers",
+   "students": "https://www.evgroup.com/careers/jobs/htl-absolventen-mit-spass-an-der-technologie-von-morgen-184-1-1",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "everbright-photonics": {
+   "careers": "https://www.everbrightphotonics.com/recruitment.html",
+   "students": null,
+   "jobs": 12,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-26"
+  },
+  "everspin-technologies": {
+   "careers": "https://www.everspin.com/careers",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "adp",
+   "cities": {
+    "Chandler": 4
+   },
+   "checked": "2026-12-16"
+  },
+  "exicon": {
+   "careers": "https://www.exicon.co.kr/kr/recruit/recruit.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-26"
+  },
+  "eyeo": {
+   "careers": "https://eyeo-imaging.com/vacancies/",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-26"
+  },
+  "ferroelectric-memory-company": {
+   "careers": "https://www.ferroelectric-memory.com/career/",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "personio",
+   "cities": {
+    "Dresden": 2,
+    "Milan": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "ferrotec": {
+   "careers": "https://www.ferrotec.co.jp/recruit/",
+   "students": "https://www.ferrotec.co.jp/recruit/new/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "fine-semitech": {
+   "careers": "https://fstcareers.ninehire.site/jobs",
+   "students": null,
+   "jobs": 24,
+   "early": null,
+   "via": "ninehire",
+   "checked": "2026-12-26"
+  },
+  "fitipower": {
+   "careers": "https://www.fitipower.com/career/join",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "forehope-electronic": {
+   "careers": "https://www.forehope-elec.com/lists/26.html",
+   "students": "https://www.forehope-elec.com/lists/28.html",
+   "jobs": 6,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-25"
+  },
+  "formfactor": {
+   "careers": "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers",
+   "students": null,
+   "jobs": 217,
+   "early": 9,
+   "via": "workday",
+   "cities": {
+    "Livermore": 84,
+    "Farmers Branch": 43,
+    "Jhubei City": 23,
+    "Beaverton": 22,
+    "Remote": 19,
+    "Gyeonggi-Do": 12,
+    "Thiendorf": 11,
+    "Boulder": 6
+   },
+   "checked": "2026-12-13"
+  },
+  "fortior-technology": {
+   "careers": "https://www.fortiortech.com/en/join/list",
+   "students": "https://www.fortiortech.com/en/join/student",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "fractile-2": {
+   "careers": "https://jobs.ashbyhq.com/fractile",
+   "students": null,
+   "jobs": 20,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "London": 14,
+    "Bristol": 4,
+    "Kaohsiung": 1,
+    "Taipei": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "fujimi-incorporated": {
+   "careers": "https://recruit.fujimiinc.co.jp/",
+   "students": null,
+   "jobs": 17,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Kakamigahara": 13,
+    "Kiyosu": 4
+   },
+   "checked": "2026-12-27"
+  },
+  "furiosaai-2": {
+   "careers": "https://furiosa.ai/careers",
+   "students": null,
+   "jobs": 46,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Seoul": 36,
+    "Hsinchu": 5,
+    "Lisbon": 1,
+    "Santa Clara": 1,
+    "Dongtan": 1,
+    "Hwaseong": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "fuso-chemical": {
+   "careers": "https://fusokk.co.jp/recruit",
+   "students": "https://fusokk.co.jp/recruit_newgrads/",
+   "jobs": 27,
+   "early": null,
+   "via": "HRMOS (hrmos.co)",
+   "cities": {
+    "Tokyo": 12,
+    "Fukuchiyama": 7,
+    "Osaka": 4,
+    "Kamisu": 3,
+    "Sakai": 1
+   }
+  },
+  "gallant-micro-machining": {
+   "careers": "https://www.gmmcorp.com.tw/vocation/%E5%8A%A0%E5%85%A5GMM",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "gallant-precision-machining": {
+   "careers": "https://www.gpmcorp.com.tw/workplace_join.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-23"
+  },
+  "generalplus-technology": {
+   "careers": "https://www.generalplus.com/1LVlangLNu3SVu3SNhr_j",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "genesem": {
+   "careers": "http://www.genesem.com/s5/s5_3_1.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "giantec-semiconductor": {
+   "careers": "https://www.giantec-semi.com/join",
+   "students": null,
+   "jobs": 22,
+   "early": 10,
+   "via": "own site",
+   "cities": {
+    "Suzhou": 22,
+    "Shanghai": 20,
+    "Nanjing": 20
+   },
+   "checked": "2026-12-26"
+  },
+  "gigadevice": {
+   "careers": "https://www.gigadevice.com/about/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "gigaphoton": {
+   "careers": "https://www.gigaphoton.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "gigavis": {
+   "careers": "http://www.gigavis.com/kr/careers/talent-and-benefits/contents",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "global-communication-semiconductors": {
+   "careers": "https://gcsincorp.com/Careers.php",
+   "students": null,
+   "jobs": 4,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "global-mixed-mode-technology": {
+   "careers": "https://www.gmt.com.tw/career/join_gmt/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "global-standard-technology": {
+   "careers": "https://www.gst-in.com/en/m61.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-22"
+  },
+  "global-unichip": {
+   "careers": "https://www.guc-asic.com/en/recruit",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "globalfoundries": {
+   "careers": "https://gf.com/careers/",
+   "students": "https://gf.com/careers/early-career/",
+   "jobs": 897,
+   "early": 101,
+   "via": "workday",
+   "cities": {
+    "Malta": 225,
+    "Essex Junction": 145,
+    "Austin": 94,
+    "Bengaluru": 74,
+    "Woodlands": 63,
+    "Santa Clara": 58,
+    "Richardson": 53,
+    "Penang": 40
+   },
+   "checked": "2026-12-13"
+  },
+  "globalwafers": {
+   "careers": "https://www.sas-globalwafers.com/careers-tw/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "goodix": {
+   "careers": "https://www.goodix.com/en/about_goodix/careers/social",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "grand-process-technology": {
+   "careers": "https://www.gptc.com.tw/people/Careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "grandit": {
+   "careers": "https://www.grandit.com.cn/ln_zh/id/4.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "graphcore-2": {
+   "careers": "https://www.graphcore.ai/jobs",
+   "students": "https://www.graphcore.ai/early-careers",
+   "jobs": 131,
+   "early": 3,
+   "via": "greenhouse",
+   "cities": {
+    "Bristol": 62,
+    "Austin": 18,
+    "Cambridge": 10,
+    "London": 9,
+    "Bengaluru": 9,
+    "Milpitas": 9,
+    "Gdańsk": 8,
+    "Hsinchu": 6
+   },
+   "checked": "2026-12-13"
+  },
+  "groq-2": {
+   "careers": "https://jobs.gem.com/groq",
+   "students": null,
+   "jobs": 31,
+   "early": null,
+   "via": "gem",
+   "cities": {
+    "Dallas": 15,
+    "San Francisco": 7,
+    "New York": 3,
+    "Liberty Lake": 2,
+    "Slough": 1,
+    "Calgary": 1,
+    "Helsinki": 1,
+    "Buffalo": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "guanggang-gases": {
+   "careers": "https://www.ggas.com/recruit/3.html",
+   "students": "https://www.ggas.com/recruit/2.html",
+   "jobs": null,
+   "early": null,
+   "via": null
+  },
+  "gudeng-precision": {
+   "careers": "https://www.gudeng.com/Page?itemid=134&mid=343",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-26"
+  },
+  "haechitech": {
+   "careers": "http://www.haechitech.com/careers/careers_sub01.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "hailo-2": {
+   "careers": "https://hailo.ai/company-overview/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "halo-microelectronics": {
+   "careers": "https://www.halomicro.com/Career.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-23"
+  },
+  "hanmi-semiconductor": {
+   "careers": "https://www.hanmisemi.com/?module=Html&action=SiteComp&sSubNo=16",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "himax-technologies": {
+   "careers": "https://www.himax.com.tw/contact/jobs/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "horiba": {
+   "careers": "https://www.horiba.com/int/company/career/",
+   "students": null,
+   "jobs": 38,
+   "early": 2,
+   "via": "own site",
+   "cities": {
+    "Reno": 6,
+    "Oberursel": 5,
+    "Darmstadt": 3,
+    "Montpellier": 3,
+    "Palaiseau": 3,
+    "Austin": 2,
+    "Leichlingen": 2,
+    "Piscataway": 2
+   },
+   "checked": "2026-12-21"
+  },
+  "horizon-robotics-2": {
+   "careers": "https://wecruit.hotjob.cn/SU6409ef49bef57c635fd390a6/pb/school.html",
+   "students": "https://wecruit.hotjob.cn/SU6409ef49bef57c635fd390a6/pb/interns.html",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "huate-gas": {
+   "careers": "https://www.huategas.com/TalentConcept/index.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "hyperlight": {
+   "careers": "https://apply.workable.com/hyperlight/",
+   "students": null,
+   "jobs": 15,
+   "early": 1,
+   "via": "workable",
+   "cities": {
+    "Cambridge": 11,
+    "Singapore": 4
+   },
+   "checked": "2026-12-17"
+  },
+  "icatch-technology": {
+   "careers": "https://www.icatchtek.com/Career?view=career_data",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "ichor": {
+   "careers": "https://www.ichorsystems.com/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "iluvatar-corex-2": {
+   "careers": "https://app.mokahr.com/social-recruitment/iluvatar/98705",
+   "students": "https://app.mokahr.com/campus-recruitment/iluvatar/44785",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "imagination-technologies": {
+   "careers": "https://www.imaginationtech.com/careers/",
+   "students": "https://www.imaginationtech.com/careers/early-careers/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "imagis-technology": {
+   "careers": "https://imagis.co.kr/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "ims-nanofabrication": {
+   "careers": "https://www.ims.co.at/karriere/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "inari-amertron": {
+   "careers": "https://www.inari-amertron.com/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "indie-semiconductor": {
+   "careers": "https://www.indie.inc/careers/",
+   "students": "https://www.indie.inc/careers/internships/",
+   "jobs": 23,
+   "early": 1,
+   "via": "greenhouse",
+   "cities": {
+    "Aliso Viejo": 7,
+    "San Jose": 3,
+    "Toronto": 3,
+    "Cordoba": 3,
+    "Nuremberg": 2,
+    "Shanghai": 1,
+    "Remote": 1,
+    "Chennai /Bengaluru": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "infineon-technologies": {
+   "careers": "https://www.infineon.com/careers",
+   "students": "https://www.infineon.com/content/ifx/en/careers/students-graduates.html",
+   "jobs": 1315,
+   "early": null,
+   "via": "eightfold",
+   "cities": {
+    "Melaka": 166,
+    "Bengaluru": 129,
+    "Kulim": 105,
+    "Singapore": 90,
+    "Shanghai": 57,
+    "Munich": 54,
+    "Villach": 51,
+    "Samut Prakan": 37
+   },
+   "checked": "2026-12-22"
+  },
+  "ingenic-semiconductor": {
+   "careers": "https://www.ingenic.com.cn/join",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "innoscience": {
+   "careers": "https://www.innoscience.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "intekplus": {
+   "careers": "https://www.intekplus.com/kr/sub/careers/announcement/list.asp",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-26"
+  },
+  "intel": {
+   "careers": "https://intel.wd1.myworkdayjobs.com/External",
+   "students": null,
+   "jobs": 914,
+   "early": 55,
+   "via": "workday",
+   "cities": {
+    "Hillsboro": 265,
+    "Phoenix": 185,
+    "Santa Clara": 129,
+    "Bengaluru": 107,
+    "Penang": 106,
+    "Folsom": 77,
+    "Albuquerque": 67,
+    "Austin": 66
+   },
+   "checked": "2026-12-13"
+  },
+  "intelliepi": {
+   "careers": "https://www.intelliepi.com.tw/jobs.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "ipronics-2": {
+   "careers": "https://ipronics.com/careers/",
+   "students": null,
+   "jobs": 25,
+   "early": null,
+   "via": "sesame",
+   "cities": {
+    "Valencia": 15,
+    "Santa Clara": 2
+   },
+   "checked": "2026-12-21"
+  },
+  "iqe": {
+   "careers": "https://www.iqep.com/people/current-vacancies/",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": "tribepad",
+   "cities": {
+    "Taunton": 4,
+    "Newport": 3,
+    "Greensboro": 2,
+    "Cardiff": 1
+   },
+   "checked": "2026-12-17"
+  },
+  "isc": {
+   "careers": "https://www.isc21.kr/careers/i-gle-life",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "ite-tech": {
+   "careers": "https://www.ite.com.tw/tw/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "japan-electronic-materials": {
+   "careers": "https://www.jem-net.co.jp/recruit/recruitmsg",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-27"
+  },
+  "japan-semiconductor": {
+   "careers": "https://www.jsemicon.co.jp/recruit/index_j.htm",
+   "students": "https://www.jsemicon.co.jp/recruit/info/guideline.htm#shinsotsu",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-27"
+  },
+  "jcet": {
+   "careers": "https://www.jcetglobal.com/en/site/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "jedat": {
+   "careers": "https://www.jedat.co.jp/rerecruit/",
+   "students": "https://www.jedat.co.jp/rerecruit/youkou/",
+   "jobs": 5,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Tokyo": 3,
+    "Osaka": 2,
+    "Kumamoto": 1
+   }
+  },
+  "jf-technology": {
+   "careers": "https://www.jf-technology.com/careers",
+   "students": "https://www.jf-technology.com/blank-49",
+   "jobs": 8,
+   "early": 1,
+   "via": "own site",
+   "checked": "2026-12-27"
+  },
+  "ji-tech": {
+   "careers": "https://www.ji-tech.co.kr/bbs/board.php?bo_table=job",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "jiejie-microelectronics": {
+   "careers": "https://www.jjwdz.com/join/care1/",
+   "students": "https://www.jjwdz.com/join/care2/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "jih-lin-technology": {
+   "careers": "https://www.jihlin.com.tw/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "jingjia-micro": {
+   "careers": "https://www.jingjiamicro.com/znxs.html",
+   "students": "https://www.jingjiamicro.com/JobPosting_list.html",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "jsr": {
+   "careers": "https://www.jsr.co.jp/rc/",
+   "students": null,
+   "jobs": 28,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Yokkaichi": 21,
+    "Tokyo": 8
+   },
+   "checked": "2026-12-27"
+  },
+  "jt-corp": {
+   "careers": "https://www.jtcorp.co.kr/ko/recruit/talent.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "jusung-engineering": {
+   "careers": "https://www.jusung.com/board/jobs?skeyword=&page=1&findex=deadline",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "kalray": {
+   "careers": "https://www.kalrayinc.com/careers",
+   "students": "https://www.kalrayinc.com/jobs/functional-verification-intern-ip-networking/",
+   "jobs": 12,
+   "early": 8,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "kandou-ai": {
+   "careers": "https://kandou.ai/careers",
+   "students": null,
+   "jobs": 45,
+   "early": 5,
+   "via": "ashby",
+   "cities": {
+    "Hyderabad": 17,
+    "Saint-Sulpice": 16,
+    "Taipei": 6,
+    "Pune": 3,
+    "Reading": 2,
+    "Bangalore or Hyderabad": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "kaynes-semicon": {
+   "careers": "https://www.kaynessemicon.com/careers/",
+   "students": null,
+   "jobs": 10,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "kctech": {
+   "careers": "https://www.kctech.co.kr/page/career1.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "kepler-computing": {
+   "careers": "https://keplercompute.com/jobs",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-26"
+  },
+  "kesm-industries": {
+   "careers": "https://kesmi.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "king-yuan-electronics": {
+   "careers": "https://www.kyec.com.tw/zh-tw/Hr/News",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "kingsemi": {
+   "careers": "https://jobs.51job.com/all/co2468654.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "kinsus-interconnect-technology": {
+   "careers": "https://www.kinsus.com.tw/en/html/join_kinsus/index",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "kioxia": {
+   "careers": "https://www.kioxia.com/en-jp/job.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "kla": {
+   "careers": "https://kla.wd1.myworkdayjobs.com/Search",
+   "students": null,
+   "jobs": 1210,
+   "early": 72,
+   "via": "workday",
+   "checked": "2026-12-13"
+  },
+  "kneron": {
+   "careers": "https://www.kneron.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "kokusai-electric": {
+   "careers": "https://www.kokusai-electric.com/recruit/information/requirements/",
+   "students": "https://www.kokusai-electric.com/recruit/mypage",
+   "jobs": 5,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Toyama": 5,
+    "Tonami": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "kulicke-soffa": {
+   "careers": "https://www.kns.com/careers",
+   "students": null,
+   "jobs": 94,
+   "early": 1,
+   "via": "oracle_hcm",
+   "cities": {
+    "Singapore": 61,
+    "Fort Washington": 16,
+    "Suzhou": 6,
+    "Kaohsiung": 4,
+    "New Taipei": 2,
+    "Hsinchu": 2,
+    "Hanoi": 1,
+    "Santa Ana": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "kunlunxin-2": {
+   "careers": "https://kunlunxin1.zhiye.com/",
+   "students": null,
+   "jobs": 66,
+   "early": 30,
+   "via": "zhiye (Beisen)",
+   "cities": {
+    "Shanghai": 58,
+    "Beijing": 55,
+    "Shenzhen": 36,
+    "Hangzhou": 29
+   },
+   "checked": "2026-12-22"
+  },
+  "landmark-optoelectronics": {
+   "careers": "https://www.lmoc.com.tw/index.php?temp=hr&lang=cht",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-23"
+  },
+  "lasertec": {
+   "careers": "https://lasertec-saiyo.jp",
+   "students": null,
+   "jobs": 14,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-27"
+  },
+  "lattice-semiconductor": {
+   "careers": "https://www.latticesemi.com/About/Jobs",
+   "students": null,
+   "jobs": 165,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Pune": 42,
+    "Manila": 36,
+    "Penang": 31,
+    "San Jose": 27,
+    "Hillsboro": 9,
+    "Remote": 9,
+    "Taipei": 6,
+    "Duluth": 5
+   },
+   "checked": "2026-12-13"
+  },
+  "leadtrend-technology": {
+   "careers": "https://www.leadtrend.com.tw/en/human-resource/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-26"
+  },
+  "leeno-industrial": {
+   "careers": "https://leeno.com/careers/career-five/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "lightelligence": {
+   "careers": "https://www.lightelligence.ai/about-us/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "lightmatter-2": {
+   "careers": "https://lightmatter.com/people/careers/",
+   "students": null,
+   "jobs": 86,
+   "early": 22,
+   "via": "greenhouse",
+   "cities": {
+    "Mountain View": 46,
+    "Boston": 27,
+    "Toronto": 12,
+    "新竹市": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "lk-chem": {
+   "careers": "https://lkchem.co.kr/wp/people-job/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "longtu-photomask": {
+   "careers": "https://www.starmask.cn/concept/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "loongson": {
+   "careers": "http://campus.51job.com/loongson2024/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "lot-vacuum": {
+   "careers": "https://www.lotvacuum.com/talent/management.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "lumilens-2": {
+   "careers": "https://lumilens.com/join-lumilens",
+   "students": null,
+   "jobs": 160,
+   "early": 2,
+   "via": "ashby",
+   "cities": {
+    "San Jose": 33,
+    "Bengaluru": 14,
+    "Chon Buri": 11,
+    "Bulim Square": 10,
+    "Cracow": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "lumotive": {
+   "careers": "https://lumotive.com/culture",
+   "students": null,
+   "jobs": 14,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Muscat": 4,
+    "Burnaby": 3,
+    "Milpitas": 3,
+    "Redmond": 3,
+    "Taipei": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "lx-semicon": {
+   "careers": "https://www.lxsemicon.com/en/error;jsessionid=530F5882FB51BA7D24C5FD4517A90C69",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "lynred": {
+   "careers": "https://lynred-career.talent-soft.com/accueil.aspx?LCID=1036",
+   "students": null,
+   "jobs": 48,
+   "early": null,
+   "via": "talentsoft",
+   "checked": "2026-12-16"
+  },
+  "m31-technology": {
+   "careers": "https://www.m31tech.com/careers/join-us/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "macronix": {
+   "careers": "https://www.macronix.com/en-us/about/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "magnachip-semiconductor": {
+   "careers": "https://www.magnachip.com/kr/about-us/career/jobs/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "marvell-technology": {
+   "careers": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
+   "students": null,
+   "jobs": 431,
+   "early": 82,
+   "via": "workday",
+   "cities": {
+    "Santa Clara": 175,
+    "Bengaluru": 45,
+    "Irvine": 44,
+    "Hsinchu": 22,
+    "Burlington": 21,
+    "Westlake Village": 21,
+    "Austin": 17,
+    "Westborough": 16
+   },
+   "checked": "2026-12-13"
+  },
+  "mattson-technology": {
+   "careers": "https://mattson.com/careers/",
+   "students": null,
+   "jobs": 48,
+   "early": null,
+   "via": "oracle_hcm",
+   "cities": {
+    "Fremont": 25,
+    "Singapore": 9,
+    "Hsinchu": 4,
+    "Taylor": 3,
+    "Tainan": 2,
+    "Phoenix": 1,
+    "Portland": 1,
+    "Dornstadt": 1
+   },
+   "checked": "2026-12-21"
+  },
+  "matx-2": {
+   "careers": "https://jobs.ashbyhq.com/matx",
+   "students": null,
+   "jobs": 52,
+   "early": 1,
+   "via": "ashby",
+   "cities": {
+    "Mountain View": 28,
+    "Remote": 21,
+    "Tel Aviv": 3
+   },
+   "checked": "2026-12-13"
+  },
+  "maxio-technology": {
+   "careers": "https://www.maxio-tech.com/job/11647/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "maxlinear": {
+   "careers": "https://www.maxlinear.com/company/careers",
+   "students": null,
+   "jobs": 77,
+   "early": null,
+   "via": "icims",
+   "checked": "2026-12-14"
+  },
+  "maxscend-microelectronics": {
+   "careers": "https://www.maxscend.com/job.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "mecaro": {
+   "careers": "https://www.mecaro.com/recruitment/talent.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "megachips": {
+   "careers": "https://www.megachips.co.jp/recruit/",
+   "students": "https://www.megachips.co.jp/recruit/recruit/index.html",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "memscap": {
+   "careers": "https://memscap.com/en/job/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "memsensing": {
+   "careers": "https://www.memsensing.com/Join.html",
+   "students": "https://app.mokahr.com/campus-recruitment/memsensing/45045",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-24"
+  },
+  "metax-2": {
+   "careers": "https://www.metax-tech.com/join2.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "micro-mechanics": {
+   "careers": "https://micro-mechanics.careers-page.com/",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "manatal",
+   "cities": {
+    "Singapore": 2,
+    "Suzhou": 1,
+    "Calamba": 1,
+    "Taichung": 1
+   },
+   "checked": "2026-12-17"
+  },
+  "micro2nano": {
+   "careers": "https://www.micro2nano.com/%EC%B1%84%EC%9A%A9%EC%A0%95%EB%B3%B4",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "microchip-technology": {
+   "careers": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External",
+   "students": null,
+   "jobs": 537,
+   "early": 9,
+   "via": "workday",
+   "cities": {
+    "Chandler": 67,
+    "Bengaluru": 40,
+    "Chennai": 37,
+    "Hyderabad": 30,
+    "Lawrence": 24,
+    "Lowell": 18,
+    "Burnaby": 17,
+    "Gresham": 17
+   },
+   "checked": "2026-12-14"
+  },
+  "micron-technology": {
+   "careers": "https://www.micron.com/about/careers",
+   "students": "https://www.micron.com/about/careers/university-recruiting",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "micronics-japan": {
+   "careers": "https://www.mjc.co.jp/recruit/",
+   "students": "https://www.mjc.co.jp/recruit/internship/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "mimasu-semiconductor-industry": {
+   "careers": "https://www.mimasu.co.jp/recruit.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "minebea-power-semiconductor-device": {
+   "careers": "https://www.minebea-psd.com/recruit/",
+   "students": "https://www.minebea-psd.com/recruit/new_graduate/",
+   "jobs": 8,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Hitachi": 5,
+    "Tokyo": 4,
+    "Chuo": 4,
+    "Minamisoma": 3
+   }
+  },
+  "mirae-corporation": {
+   "careers": "https://www.mirae.com/en/page/personnel",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-22"
+  },
+  "mirise-technologies": {
+   "careers": "https://www.mirise-techs.com/recruit/",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "Sonar ATS (DENSO's denso-recruitment.snar.jp, MIRISE list)",
+   "cities": {
+    "Tokyo": 5,
+    "Nisshin": 3
+   }
+  },
+  "mk-electron": {
+   "careers": "https://www.mke.co.kr/bbs/board.php?bo_table=recruit",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-26"
+  },
+  "mks": {
+   "careers": "https://www.mks.com/careers",
+   "students": null,
+   "jobs": 195,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Andover": 35,
+    "Rochester": 29,
+    "Wilmington": 22,
+    "Irvine": 17,
+    "Beaverton": 15,
+    "Methuen": 15,
+    "Mexico Nogales": 14,
+    "Milpitas": 14
+   },
+   "checked": "2026-12-13"
+  },
+  "mobileye-2": {
+   "careers": "https://careers.mobileye.com/",
+   "students": null,
+   "jobs": 166,
+   "early": 1,
+   "via": "lever",
+   "cities": {
+    "Jerusalem": 57,
+    "Ramat Gan": 39,
+    "Haifa": 21,
+    "Petah Tikva": 19,
+    "Shanghai": 10,
+    "Munich": 6,
+    "Tel Aviv": 4,
+    "Koblenz": 3
+   },
+   "checked": "2026-12-14"
+  },
+  "mobilint": {
+   "careers": "https://www.mobilint.com/company/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "monolithic-power-systems": {
+   "careers": "https://www.monolithicpower.com/en/about-mps/careers",
+   "students": "https://www.monolithicpower.com/en/about-mps/careers/early-careers",
+   "jobs": 254,
+   "early": 14,
+   "via": "workday",
+   "cities": {
+    "Chengdu": 61,
+    "San Jose": 47,
+    "Hangzhou": 34,
+    "Shanghai": 22,
+    "Taipei": 21,
+    "Kirkland": 19,
+    "Hsinchu": 17,
+    "Hong Kong": 13
+   },
+   "checked": "2026-12-17"
+  },
+  "montage-technology": {
+   "careers": "https://www.montage-tech.com/Open_Positions",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Johns Creek": 4,
+    "Shanghai": 3,
+    "Kunshan": 3,
+    "Xi'an": 1,
+    "Seattle": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "moore-threads-2": {
+   "careers": "https://www.mthreads.com/jobs",
+   "students": null,
+   "jobs": 322,
+   "early": 93,
+   "via": "zhiye (Beisen)",
+   "cities": {
+    "Beijing": 221,
+    "Shanghai": 152,
+    "Chengdu": 68,
+    "Shenzhen": 57,
+    "Xi'an": 50,
+    "Hangzhou": 46,
+    "Wuxi": 30,
+    "Wuhan": 24
+   },
+   "checked": "2026-12-25"
+  },
+  "morse-micro": {
+   "careers": "https://www.morsemicro.com/careers",
+   "students": null,
+   "jobs": 5,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Sydney": 4,
+    "Irvine": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "mpi-corporation": {
+   "careers": "https://www.mpi.com.tw/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "multibeam": {
+   "careers": "https://multibeamcorp.com/careers/",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Sunnyvale": 3
+   },
+   "checked": "2026-12-26"
+  },
+  "mythic-2": {
+   "careers": "https://jobs.lever.co/mythic-ai.com",
+   "students": null,
+   "jobs": 26,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Austin": 9,
+    "Palo Alto": 7,
+    "Remote": 4,
+    "Bengaluru": 4,
+    "Hannover": 1
+   },
+   "checked": "2026-12-17"
+  },
+  "namics": {
+   "careers": "https://www.namics.co.jp/recruit/career/",
+   "students": "https://www.namics.co.jp/recruit/fresh/",
+   "jobs": 14,
+   "early": null,
+   "via": "Persona ATS (job.persona-ats.com)",
+   "checked": "2026-12-27"
+  },
+  "nan-ya-printed-circuit-board": {
+   "careers": "https://www.nanyapcb.com.tw/nypcb/english/Employment/HotJobs",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "nano-core-chip-2": {
+   "careers": "https://www.nanocorechip.com/index/aboutus/joinus.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "nanya-technology": {
+   "careers": "https://www.nanya.com/en/Jobs",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "nata-opto-electronic-material": {
+   "careers": "https://www.natachem.com/shehuizhaopin/",
+   "students": "https://www.natachem.com/xiaoyuanzhaopin/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "national-silicon-industry-group": {
+   "careers": "https://www.nsig.com/job",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "naura-technology-group": {
+   "careers": "https://career.naura.com/4",
+   "students": "https://career.naura.com/campus",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "nearfield-instruments": {
+   "careers": "https://www.nearfieldinstruments.com/careers",
+   "students": "https://careers.nearfieldinstruments.com/o/internship-health-and-safety",
+   "jobs": 56,
+   "early": 1,
+   "via": "recruitee",
+   "cities": {
+    "Rotterdam": 39,
+    "Nagasaki": 4,
+    "Portland": 3,
+    "Hsinchu": 3,
+    "Pyeongtaek": 2,
+    "Hwaseong": 2,
+    "Minato-ku": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "nemstek": {
+   "careers": "https://www.nemstek.com.tw/company/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "neosem": {
+   "careers": "https://www.neosem.com/s5/s5_1.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "nepes": {
+   "careers": "https://www.nepes.co.kr/kr/recruit/talent.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "neurophos-2": {
+   "careers": "https://neurophos.com/careers.html",
+   "students": null,
+   "jobs": 33,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Austin": 26,
+    "Sunnyvale": 6,
+    "Leuven": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "nexchip": {
+   "careers": "https://www.nexchip.com.cn/zh-cn/About/JoinUs",
+   "students": null,
+   "jobs": 182,
+   "early": 23,
+   "via": "zhiye (Beisen)",
+   "cities": {
+    "Hefei": 182
+   },
+   "checked": "2026-12-25"
+  },
+  "nexperia": {
+   "careers": "https://nexperia.wd3.myworkdayjobs.com/Careers",
+   "students": null,
+   "jobs": 260,
+   "early": 1,
+   "via": "workday",
+   "cities": {
+    "Seremban": 80,
+    "Hamburg": 65,
+    "Manchester": 30,
+    "Cabuyao": 17,
+    "Nijmegen": 15,
+    "Munich": 14,
+    "Bengaluru": 11,
+    "Kuala Lumpur": 11
+   },
+   "checked": "2026-12-14"
+  },
+  "next-biometrics": {
+   "careers": "https://nextbiometrics.com/company/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "nextchip": {
+   "careers": "https://www.saramin.co.kr/zf_user/company-info/view?csn=dHJQQWtBMkZqT3UxOUNkOXd6Zko3UT09",
+   "students": null,
+   "jobs": 3,
+   "early": 1,
+   "via": "ninehire",
+   "checked": "2026-12-27"
+  },
+  "nexthop-ai-2": {
+   "careers": "https://nexthop.ai/join-us/",
+   "students": null,
+   "jobs": 42,
+   "early": null,
+   "via": "bamboohr",
+   "cities": {
+    "Santa Clara": 20,
+    "Bengaluru": 8,
+    "SF Bay": 3,
+    "Bac Ninh": 3,
+    "Dublin": 2,
+    "Burnaby": 1,
+    "Bellevue": 1,
+    "Sydney": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "nextsilicon": {
+   "careers": "https://www.nextsilicon.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-22"
+  },
+  "neye": {
+   "careers": "https://www.neye.ai/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "nisshinbo-micro-devices": {
+   "careers": "https://www.nisshinbo-microdevices.co.jp/ja/recruit/",
+   "students": "https://www.nisshinbo-microdevices.co.jp/ja/recruit/freshers/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-27"
+  },
+  "nissin-ion-equipment": {
+   "careers": "https://www.nissin-ion.co.jp/recruit/",
+   "students": "https://www.nissin-ion.co.jp/recruit/job-description/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-26"
+  },
+  "nova": {
+   "careers": "https://www.novami.com/careers/working-at-nova/",
+   "students": null,
+   "jobs": 115,
+   "early": null,
+   "via": "comeet",
+   "cities": {
+    "Rehovot": 46,
+    "Fremont": 21,
+    "Bad Urach": 9,
+    "Hsinchu": 8,
+    "Mannheim": 6,
+    "Hwaseong": 5,
+    "Austin": 4,
+    "Singapore": 2
+   },
+   "checked": "2026-12-16"
+  },
+  "novatek-microelectronics": {
+   "careers": "https://www.novatek.com.tw/Recruit",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "novosense": {
+   "careers": "https://www.novosns.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "nuflare-technology": {
+   "careers": "https://www.nuflare.co.jp/recruit/",
+   "students": "https://www.nuflare.co.jp/recruit/entry/",
+   "jobs": 19,
+   "early": null,
+   "via": "snar (Sonar ATS)",
+   "cities": {
+    "Yokohama": 19
+   },
+   "checked": "2026-12-26"
+  },
+  "nuvacore": {
+   "careers": "https://nuvacore.ai/careers",
+   "students": null,
+   "jobs": 24,
+   "early": 1,
+   "via": "lever",
+   "cities": {
+    "Austin": 12,
+    "Santa Clara": 6,
+    "United States": 4,
+    "Bangalore": 2
+   },
+   "checked": "2026-12-19"
+  },
+  "nuvoton": {
+   "careers": "https://www.nuvoton.com/about-nuvoton/careers/",
+   "students": "https://www.nuvoton.com/about-nuvoton/careers/job-opportunities/campus-recruitment/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "nve-corporation": {
+   "careers": "https://www.nve.com/careers",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Eden Prairie": 2
+   }
+  },
+  "nvidia-2": {
+   "careers": "https://www.nvidia.com/en-us/about-nvidia/careers/",
+   "students": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
+   "jobs": 2646,
+   "early": 234,
+   "via": "workday",
+   "cities": {
+    "Santa Clara": 1312,
+    "Remote": 934,
+    "Yokneam": 270,
+    "Tel Aviv": 188,
+    "Shanghai": 184,
+    "Bengaluru": 178,
+    "Austin": 167,
+    "Taipei": 87
+   },
+   "checked": "2026-12-13"
+  },
+  "obducat": {
+   "careers": "https://www.obducat.com/company/career/",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Radolfzell": 2
+   },
+   "checked": "2026-12-17"
+  },
+  "olix-2": {
+   "careers": "https://olix.com/careers",
+   "students": null,
+   "jobs": 31,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "London": 18,
+    "Austin": 12,
+    "Bristol": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "onsemi": {
+   "careers": "https://www.onsemi.com/careers",
+   "students": "https://www.onsemi.com/careers/students",
+   "jobs": 663,
+   "early": null,
+   "via": "oracle_hcm",
+   "cities": {
+    "Hopewell Junction": 93,
+    "Carmona": 93
+   },
+   "checked": "2026-12-13"
+  },
+  "onto-innovation": {
+   "careers": "https://ontoinnovation.com/careers/",
+   "students": null,
+   "jobs": 231,
+   "early": 1,
+   "via": "workday",
+   "cities": {
+    "Wilmington": 65,
+    "Milpitas": 42,
+    "Hsinchu": 34,
+    "Hillsboro": 16,
+    "Remote": 13,
+    "Budd Lake": 10,
+    "Taichung": 8,
+    "Tampa": 6
+   },
+   "checked": "2026-12-13"
+  },
+  "openchip": {
+   "careers": "https://openchip.com/work-with-us/",
+   "students": null,
+   "jobs": 24,
+   "early": null,
+   "via": "factorial",
+   "cities": {
+    "Barcelona": 14,
+    "Karlsruhe": 3,
+    "Rome": 3,
+    "Limerick": 3,
+    "Gdańsk": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "openedges-technology": {
+   "careers": "https://www.openedges.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "openlight": {
+   "careers": "https://openlightphotonics.com/careers",
+   "students": null,
+   "jobs": 12,
+   "early": null,
+   "via": "kula",
+   "cities": {
+    "Goleta": 10,
+    "Santa Clara": 10
+   },
+   "checked": "2026-12-26"
+  },
+  "oppstar": {
+   "careers": "https://www.oppstar.com.my/careers",
+   "students": "https://www.oppstar.com.my/internships",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "orient-semiconductor-electronics": {
+   "careers": "https://www.ose.com.tw/about/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-24"
+  },
+  "oriental-semiconductor": {
+   "careers": "https://www.orientalsemi.com/join/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-25"
+  },
+  "parade-technologies": {
+   "careers": "https://www.paradetech.com/jobs/",
+   "students": null,
+   "jobs": 21,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Shanghai": 9,
+    "Nanjing": 5,
+    "Beaverton": 4,
+    "Taipei & Hsinchu": 2,
+    "San Jose": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "paragraf": {
+   "careers": "https://www.paragraf.com/pages/careers",
+   "students": null,
+   "jobs": 3,
+   "early": 1,
+   "via": "workable",
+   "cities": {
+    "Somersham": 2,
+    "Huntingdon": 1
+   },
+   "checked": "2026-12-16"
+  },
+  "park-systems": {
+   "careers": "https://www.parksystems.com/en/company/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "pdf-solutions": {
+   "careers": "https://www.pdf.com/company/careers/",
+   "students": null,
+   "jobs": 19,
+   "early": null,
+   "via": "icims",
+   "cities": {
+    "Santa Clara": 4,
+    "Phoenix": 2,
+    "Boise": 2,
+    "Vancouver": 2,
+    "Tokyo": 2,
+    "Dublin": 1,
+    "Seongnam": 1,
+    "Shanghai": 1
+   },
+   "checked": "2026-12-16"
+  },
+  "peraso": {
+   "careers": "https://www.perasoinc.com/careers",
+   "students": null,
+   "jobs": 1,
+   "early": null,
+   "via": "own site"
+  },
+  "phison": {
+   "careers": "https://www.phison.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "phoenix-silicon-international": {
+   "careers": "https://www.psi.com.tw/careers.asp",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "photronics": {
+   "careers": "https://www.photronics.com/career-center/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "piotech": {
+   "careers": "https://www.piotech.cn/index.php/Join/join",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "pixart-imaging": {
+   "careers": "https://www.pixart.com/career-benefits/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "poet-technologies": {
+   "careers": "https://www.poet-technologies.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "point2-technology": {
+   "careers": "https://point2tech.com/company/careers/",
+   "students": null,
+   "jobs": 9,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Irvine": 4,
+    "San Jose": 3
+   },
+   "checked": "2026-12-27"
+  },
+  "polight": {
+   "careers": "https://www.polight.com/about-us/career/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "positron-2": {
+   "careers": "https://www.positron.ai/careers",
+   "students": null,
+   "jobs": 32,
+   "early": null,
+   "via": "rippling",
+   "checked": "2026-12-14"
+  },
+  "power-integrations": {
+   "careers": "https://www.power.com/company/careers",
+   "students": null,
+   "jobs": 40,
+   "early": null,
+   "via": "jobvite",
+   "cities": {
+    "Penang": 13,
+    "San Jose": 13,
+    "Pasig City": 6,
+    "Ipoh": 2,
+    "Ense": 1,
+    "Cambridge": 1,
+    "Ithaca": 1,
+    "Munich": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "powerchip-semiconductor-manufacturing": {
+   "careers": "https://www.powerchip.com/en-global/join",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "powertech-technology": {
+   "careers": "https://www.pti.com.tw/en/hr/job",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "primarius-technologies": {
+   "careers": "https://www.primarius-tech.com/training/job.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "primemas": {
+   "careers": "https://www.primemas.com/company/job.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "prophesee": {
+   "careers": "https://careers.prophesee.ai/",
+   "students": null,
+   "jobs": 8,
+   "early": null,
+   "via": "teamtailor",
+   "cities": {
+    "Paris": 8
+   },
+   "checked": "2026-12-24"
+  },
+  "proteantecs": {
+   "careers": "https://www.proteantecs.com/careers",
+   "students": null,
+   "jobs": 19,
+   "early": null,
+   "via": "comeet",
+   "cities": {
+    "Tel Aviv": 7,
+    "Santa Clara": 4,
+    "Haifa": 3,
+    "Bengaluru": 2,
+    "Remote": 2
+   },
+   "checked": "2026-12-17"
+  },
+  "psk": {
+   "careers": "https://www.pskinc.com/career/career.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "psk-holdings": {
+   "careers": "https://www.pskholding.com/career/career.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-22"
+  },
+  "pva-tepla": {
+   "careers": "https://www.pvatepla.com/corporate/career/",
+   "students": null,
+   "jobs": 52,
+   "early": 6,
+   "via": "rexx",
+   "cities": {
+    "Wettenberg": 21,
+    "Westhausen": 17,
+    "Jena": 5,
+    "Radebeul": 3,
+    "Hüttlingen": 3,
+    "Manassas": 1,
+    "Tokyo": 1,
+    "Loeben": 1
+   },
+   "checked": "2026-12-27"
+  },
+  "qnity-electronics": {
+   "careers": "https://careers.qnityelectronics.com/us/en",
+   "students": null,
+   "jobs": 443,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Newark": 60,
+    "Hsinchu": 59,
+    "Wilmington": 45,
+    "Jhunan": 33,
+    "Shenzhen Baoan": 32,
+    "Marlborough": 23,
+    "Circleville": 22,
+    "Taoyuan": 17
+   },
+   "checked": "2026-12-13"
+  },
+  "qualcomm": {
+   "careers": "https://www.qualcomm.com/company/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "qualitas-semiconductor": {
+   "careers": "https://www.q-semi.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "quantumdiamonds": {
+   "careers": "https://www.qd-st.com/careers",
+   "students": null,
+   "jobs": 21,
+   "early": 6,
+   "via": "ashby",
+   "cities": {
+    "Munich": 20,
+    "San Francisco Bay Area": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "quicklogic": {
+   "careers": "https://www.quicklogic.com/company/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-27"
+  },
+  "racyics": {
+   "careers": "https://racyics.de/career/",
+   "students": null,
+   "jobs": 24,
+   "early": 6,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "raith": {
+   "careers": "https://raith.com/company/career/",
+   "students": "https://raith.com/company/career/ausbildung/",
+   "jobs": 16,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "ram-technology": {
+   "careers": "http://www.ramtech.co.kr/m51.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "rambus": {
+   "careers": "https://www.rambus.com/careers/",
+   "students": "https://www.rambus.com/careers/internships-and-new-grads/",
+   "jobs": 70,
+   "early": null,
+   "via": "icims",
+   "checked": "2026-12-13"
+  },
+  "rapidus": {
+   "careers": "https://www.rapidus.inc/recruit/",
+   "students": "https://www.rapidus.inc/recruit/new_graduates_entry/",
+   "jobs": 268,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-25"
+  },
+  "raydium-semiconductor": {
+   "careers": "https://www.rad-ic.com/zh-TW/career/join-raydium",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "realtek": {
+   "careers": "https://www.realtek.com/Article/Index?menu_id=349",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "rebellions-2": {
+   "careers": "https://rebellions.ai/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "renesas-electronics": {
+   "careers": "https://jobs.renesas.com/",
+   "students": "https://jobs.renesas.com/interns-and-graduates",
+   "jobs": 578,
+   "early": 23,
+   "via": "attrax",
+   "cities": {
+    "Bengaluru": 64,
+    "Bayan Lepas": 60,
+    "Kodaira": 48,
+    "Shanghai": 34,
+    "Austin": 25,
+    "Hitachinaka": 21,
+    "Toyosu": 20,
+    "Kulim": 19
+   },
+   "checked": "2026-12-14"
+  },
+  "resonac": {
+   "careers": "https://www.resonac.com/surprise-yourself/en/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "retym": {
+   "careers": "https://retym.com/careers-2/",
+   "students": "https://retym.com/careers-2/co/armenia/70.369/analog-layout-designer-graduate/all",
+   "jobs": 31,
+   "early": 2,
+   "via": "comeet",
+   "cities": {
+    "Austin": 14,
+    "Ramat Gan": 12,
+    "Yerevan": 4,
+    "Remote": 1
+   },
+   "checked": "2026-12-17"
+  },
+  "rockchip": {
+   "careers": "https://www.rock-chips.com/a/cn/jobs/xiaoyuanzhaopin/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-14"
+  },
+  "rohm": {
+   "careers": "https://www.rohm.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "rorze": {
+   "careers": "https://www.rorze.com/recruit/",
+   "students": "https://www.rorze.com/recruit/new/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "salience-labs-2": {
+   "careers": "https://www.saliencelabs.ai/careers/",
+   "students": null,
+   "jobs": 21,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "Oxford": 19
+   },
+   "checked": "2026-12-14"
+  },
+  "sambanova-2": {
+   "careers": "https://sambanova.ai/company/careers",
+   "students": null,
+   "jobs": 96,
+   "early": 21,
+   "via": "greenhouse",
+   "cities": {
+    "San Jose": 73,
+    "Austin": 39,
+    "Bengaluru": 8,
+    "Tokyo": 5,
+    "Remote": 3,
+    "London": 2,
+    "Santa Clara": 1,
+    "Stockholm": 1
+   },
+   "checked": "2026-12-14"
+  },
+  "samco": {
+   "careers": "https://www.samcointl.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "samsung-electronics-device-solutions": {
+   "careers": "https://semiconductor.samsung.com/about-us/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "sandisk": {
+   "careers": "https://www.sandisk.com/careers/jobs-at-sandisk",
+   "students": "https://www.sandisk.com/careers/students-grads",
+   "jobs": 559,
+   "early": 48,
+   "via": "avature",
+   "cities": {
+    "Batu Kawan": 160,
+    "Milpitas": 158,
+    "Bengaluru": 115,
+    "Yokkaichi": 23,
+    "Fujisawa": 18,
+    "Irvine": 14,
+    "Shanghai": 12,
+    "Seoul": 8
+   },
+   "checked": "2026-12-25"
+  },
+  "sanken-electric": {
+   "careers": "https://www.sanken-ele.co.jp/recruit/index.html",
+   "students": "https://www.sanken-ele.co.jp/recruit/new-grad/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "scientech": {
+   "careers": "https://www.scientech.com.tw/zh-hant/HumanResource/JoinUs/Welfare",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "scintil-photonics-2": {
+   "careers": "https://www.scintil-photonics.com/about/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "screen-holdings": {
+   "careers": "https://www.screen.co.jp/recruit_info",
+   "students": "https://www.screen.co.jp/recruit/fresh/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "sealsq": {
+   "careers": "https://www.sealsq.com/about/careers/job-offers",
+   "students": null,
+   "jobs": 12,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Meyreuil": 10,
+    "Austin": 1,
+    "Paris": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "seiko-npc": {
+   "careers": "https://www.npc.co.jp/recruit/",
+   "students": null,
+   "jobs": 12,
+   "early": null,
+   "via": "own site"
+  },
+  "semes": {
+   "careers": "https://semes.careerlink.kr",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "semidynamics": {
+   "careers": "https://semidynamics.com/careers",
+   "students": null,
+   "jobs": 45,
+   "early": 3,
+   "via": "teamtailor",
+   "cities": {
+    "Barcelona": 45
+   },
+   "checked": "2026-12-27"
+  },
+  "semifive": {
+   "careers": "https://careers.semifive.com/",
+   "students": null,
+   "jobs": 12,
+   "early": null,
+   "via": "ninehire",
+   "cities": {
+    "Seongnam": 12
+   },
+   "checked": "2026-12-26"
+  },
+  "semikron-danfoss": {
+   "careers": "https://app.livestorm.co/semikron-danfoss",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "semtech": {
+   "careers": "https://www.semtech.com/careers",
+   "students": null,
+   "jobs": 115,
+   "early": 10,
+   "via": "workday",
+   "cities": {
+    "Burlington": 15,
+    "Alhambra": 14,
+    "Hyderabad": 13,
+    "Bristol": 12,
+    "Remote": 10,
+    "Ottawa": 9,
+    "Stansted": 9,
+    "San Jose": 9
+   },
+   "checked": "2026-12-13"
+  },
+  "sensirion": {
+   "careers": "https://sensirion.com/career/work-at-sensirion",
+   "students": "https://sensirion.com/career/your-way-to-sensirion/graduates",
+   "jobs": 24,
+   "early": 7,
+   "via": "own site",
+   "cities": {
+    "Stäfa": 15,
+    "Gerlingen": 3,
+    "Debrecen": 3,
+    "Chicago": 2,
+    "Detroit": 1
+   },
+   "checked": "2026-12-27"
+  },
+  "sensortek-technology": {
+   "careers": "https://www.sensortek.com.tw/index.php/human-resource/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "sequans-communications": {
+   "careers": "https://sequans.com/careers/",
+   "students": null,
+   "jobs": 11,
+   "early": 2,
+   "via": "own site",
+   "cities": {
+    "Paris": 3,
+    "Zurich": 3,
+    "Reading": 2,
+    "Tel Aviv": 1
+   },
+   "checked": "2026-12-17"
+  },
+  "sg-micro": {
+   "careers": "https://www.sg-micro.com/recruitment",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "shanghai-belling": {
+   "careers": "https://www.belling.com.cn/recruitment.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-20"
+  },
+  "shanghai-fudan-microelectronics-group": {
+   "careers": "https://www.fmsh.com/school/",
+   "students": "https://www.fmsh.com/school/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "shibaura-mechatronics": {
+   "careers": "https://www.shibaura.co.jp/recruit/",
+   "students": "https://www.shibaura.co.jp/recruit/newgraduate/",
+   "jobs": 2,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-27"
+  },
+  "shin-etsu-chemical": {
+   "careers": "https://www.shinetsu.co.jp/jp/recruit",
+   "students": "https://www.shinetsu.co.jp/jp/recruit/internship",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "shinko-electric-industries": {
+   "careers": "https://www.shinko.co.jp/recruit/",
+   "students": "https://www.shinko.co.jp/recruit/guideline/",
+   "jobs": 30,
+   "early": null,
+   "via": "axol",
+   "checked": "2026-12-27"
+  },
+  "sicc": {
+   "careers": "https://www.sicc.cc/shjob.html",
+   "students": "https://www.sicc.cc/yjjob.html",
+   "jobs": 1,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Jining": 1
+   }
+  },
+  "siemens-eda": {
+   "careers": "https://www.siemens.com/en-us/company/jobs/",
+   "students": "https://www.siemens.com/en-us/company/jobs/growth-careers/siemens-graduate-program/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "siengine-technology": {
+   "careers": "https://www.siengine.com/rczp/index.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "sifive": {
+   "careers": "https://www.sifive.com/careers",
+   "students": null,
+   "jobs": 127,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Santa Clara": 53,
+    "Austin": 42,
+    "Bengaluru": 40,
+    "Hsinchu": 26,
+    "Boston": 18,
+    "Hyderabad": 18,
+    "Berkeley": 11,
+    "Cambridge": 8
+   },
+   "checked": "2026-12-13"
+  },
+  "sigurd-microelectronics": {
+   "careers": "https://www.sigurd.com.tw/sigurd-care",
+   "students": "https://www.sigurd.com.tw/investors/corporate-governance/internal-policies",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "silan-microelectronics": {
+   "careers": "https://www.silan.com.cn/index.php/about/join.html",
+   "students": "https://www.silan.com.cn/index.php/about/campus.html",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "silanna": {
+   "careers": "https://silanna.com/careers/",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "silergy": {
+   "careers": "https://www.silergy.com/recruitment",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "silicon-box": {
+   "careers": "https://www.mycareersfuture.gov.sg/companies/silicon-box-202117750K",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "silicon-craft-technology": {
+   "careers": "https://www.sic.co.th/careers/",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "silicon-integrated-systems": {
+   "careers": "https://www.sis.com/zh-tw/Career/Jobs",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "silicon-labs": {
+   "careers": "https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers",
+   "students": null,
+   "jobs": 82,
+   "early": 4,
+   "via": "workday",
+   "cities": {
+    "Hyderabad": 27,
+    "Austin": 16,
+    "Budapest": 5,
+    "Boston": 4,
+    "Hsinchu": 4,
+    "Espoo": 2,
+    "Oslo": 2,
+    "Rennes": 1
+   },
+   "checked": "2026-12-13"
+  },
+  "silicon-mitus": {
+   "careers": "https://www.siliconmitus.com/main/community/careers.asp",
+   "students": null,
+   "jobs": 3,
+   "early": 1,
+   "via": "own site",
+   "cities": {
+    "Seongnam": 3
+   }
+  },
+  "silicon-motion": {
+   "careers": "https://www.siliconmotion.com/company/careers",
+   "students": null,
+   "jobs": 13,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Milpitas": 8,
+    "Taipei/Hsinchu": 2,
+    "Hsinchu": 1,
+    "Shenzhen": 1,
+    "Pangyo/Hwaseong": 1
+   },
+   "checked": "2026-12-25"
+  },
+  "siltronic": {
+   "careers": "https://www.siltronic.com/en/career.html",
+   "students": "https://www.siltronic.com/en/career/students-and-graduates.html",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "silvaco": {
+   "careers": "https://careers.smartrecruiters.com/Silvaco1",
+   "students": "https://careers.smartrecruiters.com/Silvaco1/early-career",
+   "jobs": 12,
+   "early": 4,
+   "via": "smartrecruiters",
+   "cities": {
+    "Cairo": 6,
+    "Hai Chau": 2,
+    "Montbonnot-Saint-Martin": 1,
+    "United Kingdom": 1,
+    "France": 1,
+    "India": 1
+   },
+   "checked": "2026-12-19"
+  },
+  "sima-ai-2": {
+   "careers": "https://sima.ai/careers/",
+   "students": null,
+   "jobs": 28,
+   "early": 1,
+   "via": "jobvite",
+   "cities": {
+    "San Jose": 15,
+    "Bengaluru": 13
+   },
+   "checked": "2026-12-25"
+  },
+  "sino-wealth-electronic": {
+   "careers": "https://www.sinowealth.com/jobs",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "sinopower-semiconductor": {
+   "careers": "https://www.sinopowersemi.com/recruit/1/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "sipearl": {
+   "careers": "https://careers.sipearl.com/en",
+   "students": null,
+   "jobs": 9,
+   "early": 4,
+   "via": "teamtailor",
+   "cities": {
+    "Maisons-Laffitte": 5,
+    "Grenoble": 4,
+    "Massy": 3,
+    "Bologna": 3,
+    "Castelldefels": 2,
+    "Valbonne": 1
+   },
+   "checked": "2026-12-24"
+  },
+  "sitime": {
+   "careers": "https://www.sitime.com/company/careers",
+   "students": null,
+   "jobs": 217,
+   "early": 3,
+   "via": "greenhouse",
+   "cities": {
+    "Santa Clara": 61,
+    "Tempe": 21,
+    "Rijswijk": 17,
+    "Ottawa": 15,
+    "Taipei": 11,
+    "Munich": 11,
+    "Tokyo": 10,
+    "Ukraine": 8
+   },
+   "checked": "2026-12-13"
+  },
+  "sitronix-technology": {
+   "careers": "https://www.sitronix.com.tw/en/careers-3/join_us/",
+   "students": "https://www.sitronix.com.tw/en/investors/corporate-governance/internal-policies/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "sivers-semiconductors": {
+   "careers": "https://www.sivers-semiconductors.com/careers-passion-for-technology/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "sk-keyfoundry": {
+   "careers": "https://www.skkeyfoundry.com/recruitment/recruitment_sub01.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "skywater-technology": {
+   "careers": "https://www.skywatertechnology.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "skyworks-solutions": {
+   "careers": "https://careers.skyworksinc.com/",
+   "students": "https://www.skyworksinc.com/Careers/University-Relations",
+   "jobs": 424,
+   "early": 184,
+   "via": "successfactors,jobs2web",
+   "cities": {
+    "Richardson": 75,
+    "Singapore": 47,
+    "Irvine": 36,
+    "Osaka": 34,
+    "Greensboro": 28,
+    "Austin": 26,
+    "Bengaluru": 24,
+    "Newbury Park": 23
+   },
+   "checked": "2026-12-21"
+  },
+  "smart-photonics": {
+   "careers": "https://smartphotonics.nl/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-16"
+  },
+  "smartsens-technology": {
+   "careers": "https://www.smartsenstech.com/joinus",
+   "students": "https://campus.smartsenstech.com/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "smee": {
+   "careers": "https://www.smee.com.cn/eis.pub?service=homepageService&method=indexinfo&onclicknodeno=1_7_1",
+   "students": null,
+   "jobs": 47,
+   "early": 25,
+   "via": "beisen zhiye",
+   "cities": {
+    "Shanghai": 47
+   },
+   "checked": "2026-12-27"
+  },
+  "smic": {
+   "careers": "https://smics.zhiye.com/",
+   "students": "https://smics.zhiye.com/campus",
+   "jobs": 543,
+   "early": 219,
+   "via": "zhiye (Beisen)",
+   "cities": {
+    "Shanghai": 372,
+    "Shenzhen": 76,
+    "Beijing": 75,
+    "Tianjin": 19
+   },
+   "checked": "2026-12-23"
+  },
+  "soitec": {
+   "careers": "https://www.soitec.com/home/people/culture/jobs",
+   "students": "https://careers-soitec.icims.com/home/people/students-graduates",
+   "jobs": 84,
+   "early": null,
+   "via": "icims",
+   "checked": "2026-12-13"
+  },
+  "soulbrain": {
+   "careers": "https://www.soulbrain.co.kr/m61.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "southchip": {
+   "careers": "https://www.southchip.com/recruitment",
+   "students": null,
+   "jobs": 198,
+   "early": 116,
+   "via": "zhiye (Beisen)",
+   "cities": {
+    "Shanghai": 177,
+    "Chengdu": 54,
+    "Shenzhen": 45,
+    "Beijing": 27,
+    "Nanjing": 20,
+    "Zhuhai": 18,
+    "Xi'an": 18,
+    "Hangzhou": 14
+   },
+   "checked": "2026-12-24"
+  },
+  "speedata": {
+   "careers": "https://www.speedata.io/careers-1",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "starpower-semiconductor": {
+   "careers": "https://www.powersemi.com/join.html",
+   "students": "https://www.powersemi.com/join_59.html",
+   "jobs": 21,
+   "early": 2,
+   "via": "own site",
+   "cities": {
+    "Jiaxing": 21
+   },
+   "checked": "2026-12-25"
+  },
+  "stathera": {
+   "careers": "https://stathera.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "stella-chemifa": {
+   "careers": "https://recruit.stella-chemifa.co.jp/",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Osaka": 3
+   },
+   "checked": "2026-12-27"
+  },
+  "substrate": {
+   "careers": "https://substrate.com/careers",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "ashby",
+   "cities": {
+    "San Francisco": 7
+   },
+   "checked": "2026-12-21"
+  },
+  "sumco": {
+   "careers": "https://www.sumcosi.com/recruit/",
+   "students": "https://www.sumcosi.com/recruit/information/",
+   "jobs": 9,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-27"
+  },
+  "sumitomo-bakelite": {
+   "careers": "https://www.sumibe.co.jp/recruit/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "sunplus-technology": {
+   "careers": "https://www.sunplus.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "suss-microtec": {
+   "careers": "https://career.suss.com/en/jobs",
+   "students": "https://www.suss.com/en/your-career/career-pathways/students",
+   "jobs": 111,
+   "early": 8,
+   "via": "dvinci",
+   "checked": "2026-12-21"
+  },
+  "synaptics": {
+   "careers": "https://www.synaptics.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "synic-solution": {
+   "careers": "https://www.synic.co.kr/page/recruit.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "synopsys": {
+   "careers": "https://careers.synopsys.com/",
+   "students": "https://careers.synopsys.com/early-careers",
+   "jobs": 822,
+   "early": null,
+   "via": "radancy",
+   "cities": {
+    "Bengaluru": 157,
+    "Sunnyvale": 95,
+    "Hyderabad": 64,
+    "Noida": 40,
+    "Austin": 34,
+    "Ho Chi Minh City": 29,
+    "Seongnam": 25,
+    "Yerevan": 25
+   },
+   "checked": "2026-12-13"
+  },
+  "t-head-semiconductor": {
+   "careers": "https://recruitment.t-head.cn/?lang=zh",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "tachyum": {
+   "careers": "https://www.tachyum.com/jobs/",
+   "students": null,
+   "jobs": 16,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Las Vegas": 10,
+    "Sunnyvale": 6
+   },
+   "checked": "2026-12-26"
+  },
+  "taiwan-mask": {
+   "careers": "https://www.tmcnet.com.tw/Recruiting/HowToGo",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "takatori": {
+   "careers": "https://www.takatori-g.co.jp/recruit/index.html",
+   "students": "https://job.mynavi.jp/27/pc/search/corp273812/outline.html",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-24"
+  },
+  "tata-electronics": {
+   "careers": "https://www.tataelectronics.com/careers",
+   "students": "https://www.tataelectronics.com/early-careers",
+   "jobs": 102,
+   "early": null,
+   "via": "jobs2web",
+   "cities": {
+    "Jagiroad": 35,
+    "Dholera": 27,
+    "Vemagal": 19,
+    "Kolar": 9,
+    "Ahmedabad": 4,
+    "Narasapura": 3,
+    "Bengaluru": 3,
+    "Kelamangalam": 2
+   },
+   "checked": "2026-12-16"
+  },
+  "tazmo": {
+   "careers": "https://tazmo.co.jp/recruit/",
+   "students": "https://tazmo.co.jp/recruit/new-graduate",
+   "jobs": 22,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Okayama": 15,
+    "Ibara": 8,
+    "Kasaoka": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "technoprobe": {
+   "careers": "https://www.technoprobe.com/people/join-us",
+   "students": null,
+   "jobs": 38,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-13"
+  },
+  "tecorigin-2": {
+   "careers": "https://www.tecorigin.com/cn/JoinUs.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "teledyne-dalsa": {
+   "careers": "https://www.teledynedalsa.com/en/company/careers/",
+   "students": null,
+   "jobs": 11,
+   "early": null,
+   "via": "workday",
+   "cities": {
+    "Waterloo": 8,
+    "Enschede": 1
+   },
+   "checked": "2026-12-17"
+  },
+  "temc": {
+   "careers": "https://temc.co.kr/sub/sub05_01.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "tensordyne-2": {
+   "careers": "https://www.tensordyne.ai/careers",
+   "students": null,
+   "jobs": 27,
+   "early": 2,
+   "via": "greenhouse",
+   "cities": {
+    "Sunnyvale": 16,
+    "Munich": 11
+   },
+   "checked": "2026-12-13"
+  },
+  "tenstorrent-2": {
+   "careers": "https://job-boards.greenhouse.io/tenstorrent",
+   "students": null,
+   "jobs": 140,
+   "early": null,
+   "via": "greenhouse",
+   "cities": {
+    "Austin": 49,
+    "Santa Clara": 30,
+    "Toronto": 22,
+    "Tokyo": 7,
+    "Belgrade": 6,
+    "Bengaluru": 5,
+    "Munich": 4,
+    "Boston": 3
+   },
+   "checked": "2026-12-13"
+  },
+  "tera-probe": {
+   "careers": "https://www.teraprobe.com/recruit/career/",
+   "students": "https://www.teraprobe.com/recruit/fresh/",
+   "jobs": 8,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Ashikita": 7,
+    "Yokohama": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "teradyne": {
+   "careers": "https://jobs.teradyne.com/",
+   "students": "https://jobs.teradyne.com/go/Internships-&-Co-Ops/8459800/",
+   "jobs": 555,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-13"
+  },
+  "tesec": {
+   "careers": "https://www.tesec.co.jp/recruit/career/",
+   "students": "https://www.tesec.co.jp/recruit/newgraduate",
+   "jobs": 12,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Higashiyamato": 10,
+    "Minowa": 4
+   },
+   "checked": "2026-12-26"
+  },
+  "texas-instruments": {
+   "careers": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX",
+   "students": null,
+   "jobs": 850,
+   "early": null,
+   "via": "oracle_hcm",
+   "cities": {
+    "Dallas": 287,
+    "Bengaluru": 109,
+    "Lehi": 49
+   },
+   "checked": "2026-12-13"
+  },
+  "thine-electronics": {
+   "careers": "https://www.thine.co.jp/contact/jobs/",
+   "students": "https://www.thine.co.jp/corporate/jobs/recruit/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "thinkon-semiconductor": {
+   "careers": "https://www.thinkon-cn.com/intro/9.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-24"
+  },
+  "tokyo-electron": {
+   "careers": "https://www.tel.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "tokyo-ohka-kogyo": {
+   "careers": "https://www.job.tok.co.jp/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "tokyo-seimitsu": {
+   "careers": "https://www.accretech.com/recruit/new-career/",
+   "students": "https://www.accretech.com/jp/recruit/internship.html",
+   "jobs": 65,
+   "early": null,
+   "via": "JPosting (jposting.net)",
+   "cities": {
+    "Hachioji": 39,
+    "Tsuchiura": 11,
+    "Hanno": 5,
+    "Suita": 3,
+    "Togo": 2,
+    "Kitakami": 1,
+    "Higashihiroshima": 1,
+    "Kumamoto": 1
+   },
+   "checked": "2026-12-27"
+  },
+  "tong-hsing-electronic": {
+   "careers": "https://www.theil.com/zh-tw/careers.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "tongfu-microelectronics": {
+   "careers": "https://www.tfme.com/news/4/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "towa": {
+   "careers": "https://towajapan-recruit.jp",
+   "students": "https://towajapan-recruit.jp/recruitment",
+   "jobs": 31,
+   "early": null,
+   "via": "hrmos",
+   "checked": "2026-12-13"
+  },
+  "tower-semiconductor": {
+   "careers": "https://careers.towerjazz.com",
+   "students": "https://careers.towersemi.com/career-opportunities/students-internship/",
+   "jobs": 67,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-14"
+  },
+  "toyo-gosei": {
+   "careers": "https://www.toyogosei.co.jp/recruit/",
+   "students": null,
+   "jobs": 24,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Tonosho": 9,
+    "Ichikawa": 5,
+    "Tokyo": 4,
+    "Awaji": 4,
+    "Inzai": 2
+   },
+   "checked": "2026-12-26"
+  },
+  "tri-chemical-laboratories": {
+   "careers": "https://www.trichemical.com/recruit/",
+   "students": "https://www.trichemical.com/recruit/people/people01.html",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "tsmc": {
+   "careers": "https://www.tsmc.com/english/careers/index.htm",
+   "students": null,
+   "jobs": 804,
+   "early": 35,
+   "via": "Avature (careers.tsmc.com)",
+   "checked": "2026-12-19"
+  },
+  "u-blox": {
+   "careers": "https://www.u-blox.com/en/working-u-blox",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "ultra-clean-holdings": {
+   "careers": "https://www.uct.com/careers/default.aspx",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "unconventional-ai-2": {
+   "careers": "https://unconv.ai/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "unigroup-guoxin-microelectronics": {
+   "careers": "https://www.gosinoic.com/index.php?f=lists&catid=76",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "unisem": {
+   "careers": "https://www.unisemgroup.com/company-info/career-opportunities/",
+   "students": null,
+   "jobs": 20,
+   "early": 1,
+   "via": "own site",
+   "cities": {
+    "Ipoh": 20
+   },
+   "checked": "2026-12-25"
+  },
+  "unisoc": {
+   "careers": "https://www.unisoc.com/about/join-us",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "united-nova-technology": {
+   "careers": "https://www.unt-c.com/html/job/plan/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "united-semiconductor-japan": {
+   "careers": "https://recruit.usjpc.com/recruit_info/career_recruitment/",
+   "students": null,
+   "jobs": 25,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Kuwana": 21,
+    "Yokohama": 3
+   }
+  },
+  "upscale-ai": {
+   "careers": "https://upscale.com/careers",
+   "students": null,
+   "jobs": 42,
+   "early": 1,
+   "via": "lever",
+   "cities": {
+    "Santa Clara": 32,
+    "Bengaluru": 8,
+    "Ahmedabad": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "utac": {
+   "careers": "https://utacgroup.com/careers/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "valens-semiconductor": {
+   "careers": "https://valens.com/positions/",
+   "students": null,
+   "jobs": 2,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "vanchip": {
+   "careers": "https://www.vanchip.com/recruitment/index",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "vat-group": {
+   "careers": "https://www.vatgroup.com/careers",
+   "students": null,
+   "jobs": 178,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-13"
+  },
+  "veeco": {
+   "careers": "https://careers.veeco.com/",
+   "students": "https://careers.veeco.com/content/Intern/?locale=en_US",
+   "jobs": 144,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-13"
+  },
+  "velaura-ai": {
+   "careers": "https://velaura.ai/careers",
+   "students": null,
+   "jobs": 47,
+   "early": null,
+   "via": "lever",
+   "cities": {
+    "Santa Clara": 29,
+    "Bengaluru": 20,
+    "Austin": 4,
+    "Boston": 3,
+    "Durham": 1
+   },
+   "checked": "2026-12-15"
+  },
+  "verisilicon": {
+   "careers": "https://www.verisilicon.com/cn/Careers",
+   "students": "https://www.verisilicon.com/recruit/RecruitCampus.html",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "via-labs": {
+   "careers": "https://www.via-labs.com/careers.php",
+   "students": "https://www.via-labs.com/investor_rules.php",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "via-technologies": {
+   "careers": "https://www.viatech.com/en/careers/",
+   "students": "https://www.viatech.com/careers/via-internship-program",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "vigo-photonics": {
+   "careers": "https://vigophotonics.com/about-us/career/",
+   "students": "https://vigophotonics.com/about-us/career/internship/",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "visera-technologies": {
+   "careers": "https://www.viseratech.com/employment/",
+   "students": "https://www.viseratech.com/governance-detail/InternalAudit",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "vitrox": {
+   "careers": "https://www.vitrox.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "volantis-2": {
+   "careers": "https://volantissemi.ai/careers",
+   "students": null,
+   "jobs": 18,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Raleigh": 2,
+    "San Francisco": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "wavice": {
+   "careers": "https://www.wavice.com/career/job.php",
+   "students": "https://www.wavice.com/bbs/pop-jobs.php?idx=10",
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "weebit-nano": {
+   "careers": "https://www.weebit-nano.com/company/careers/",
+   "students": null,
+   "jobs": 6,
+   "early": null,
+   "via": "own site",
+   "checked": "2026-12-21"
+  },
+  "weltrend-semiconductor": {
+   "careers": "https://www.weltrend.com.tw/tw/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-21"
+  },
+  "wiliot": {
+   "careers": "https://www.wiliot.com/careers",
+   "students": null,
+   "jobs": 16,
+   "early": null,
+   "via": "comeet",
+   "cities": {
+    "Caesarea": 5,
+    "Tel Aviv": 3,
+    "Lisbon": 2,
+    "New York": 2,
+    "Plano": 2,
+    "Kyiv": 1,
+    "Bentonville": 1
+   },
+   "checked": "2026-12-17"
+  },
+  "wolfspeed": {
+   "careers": "https://www.wolfspeed.com/careers/",
+   "students": null,
+   "jobs": 202,
+   "early": 9,
+   "via": "workday",
+   "cities": {
+    "Durham": 93,
+    "Marcy": 70,
+    "Ipoh": 15,
+    "Fayetteville": 11,
+    "Shanghai": 4,
+    "NI Belfast": 3,
+    "Shenzhen": 3,
+    "Unterschleißheim": 3
+   },
+   "checked": "2026-12-13"
+  },
+  "x-fab": {
+   "careers": "https://www.xfabulous.com",
+   "students": "https://www.xfabulous.com/who-we-are/interns/",
+   "jobs": 40,
+   "early": null,
+   "via": "successfactors",
+   "checked": "2026-12-14"
+  },
+  "xcena-2": {
+   "careers": "https://xcena.com/careers",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "xmc": {
+   "careers": "https://www.xmcwh.com/site/career",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "xmems-labs": {
+   "careers": "https://xmems.com/careers/",
+   "students": null,
+   "jobs": 3,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Shenzhen": 2,
+    "Santa Clara": 1
+   },
+   "checked": "2026-12-26"
+  },
+  "yamaichi-electronics": {
+   "careers": "https://www.yamaichi.co.jp/employ/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-23"
+  },
+  "yandong-microelectronic": {
+   "careers": "http://ydme.com/join/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "yangjie-technology": {
+   "careers": "https://www.21yangjie.com/abouts/jobs.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "yangtze-memory-technologies": {
+   "careers": "https://www.ymtc.com/cn/joinus.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "yest": {
+   "careers": "http://www.yest.co.kr/ko/recruit.asp",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "yuanjie-semiconductor-technology": {
+   "careers": "https://www.yj-semitech.com/html/recruit/index.html",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-15"
+  },
+  "zbit-semi": {
+   "careers": "https://www.zbitsemi.com/info.php?class_id=106102",
+   "students": null,
+   "jobs": 7,
+   "early": null,
+   "via": "own site",
+   "cities": {
+    "Shanghai": 7,
+    "Hefei": 5
+   },
+   "checked": "2026-12-24"
+  },
+  "zeus": {
+   "careers": "http://www.globalzeus.com/recruit/index.asp",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "zhaoxin": {
+   "careers": "https://campus.51job.com/zhaoxin2026/",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-13"
+  },
+  "zinitix": {
+   "careers": "https://www.zinitix.com/sub/sub04_01.php",
+   "students": null,
+   "jobs": null,
+   "early": null,
+   "via": null,
+   "checked": "2026-12-26"
+  }
+ }
+}

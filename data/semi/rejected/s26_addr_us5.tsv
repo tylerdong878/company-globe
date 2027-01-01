@@ -1,0 +1,34 @@
+name	reason
+AMD / Secaucus	amd.com/en/corporate/locations.html lists three Secaucus sites (10 Enterprise Ave, 40-50 Seaview Dr, 333 Meadowlands Pkwy); cannot tell which one the pin shows
+Google Research / Sunnyvale	about.google locations lists four Sunnyvale offices; ambiguous
+Google Research / San Francisco	about.google locations lists three San Francisco offices; ambiguous
+Google Research / New York	about.google locations lists four NYC offices; ambiguous
+Google DeepMind / Mountain View	about.google locations lists two Mountain View offices (Googleplex, Bay View); no DeepMind-specific page
+Google DeepMind / New York	about.google locations lists four NYC offices; ambiguous
+Microsoft / New York	only Microsoft Research NYC (300 Lafayette Street) found on microsoft.com research lab page; not sure it is the office the pin shows
+Microsoft / Atlanta	no Microsoft page with an Atlanta street address found
+Microsoft AI / Redmond	microsoft.com research lab page gives Microsoft Research Redmond (14820 NE 36th Street), which is not the Microsoft AI division
+Microsoft AI / Mountain View	no source found
+Microsoft AI / New York	only the Microsoft Research NYC address found; not the Microsoft AI division
+Intel / Hillsboro, Chandler, Rio Rancho, Folsom, Austin	intel.com intel-in-<state> pages answered HTTP 403
+Qualcomm / San Diego	qualcomm.com company pages render by JavaScript (no address text); investor.qualcomm.com/contact-ir 404
+Meta / Menlo Park	about.meta.com/company-info has no street line with Menlo Park; investor.atmeta.com contact URL 404
+Meta Superintelligence Labs / Menlo Park, New York, Seattle, Pittsburgh	no source found
+Apple / Austin, Los Angeles, San Diego, Seattle	apple.com/careers/us/austin.html 404; no other page tried
+Oracle / all 9 cities	oracle.com/corporate/contact/ has no street lines for the target cities
+Coupang / all 5 cities	coupang.jobs/en/ has no addresses
+Salesforce / all 8 cities	not retried (wave 29: office-locations list is JavaScript-rendered)
+Cadence Design Systems / all	robots.txt denies the contact-us page
+Marvell Technology / all	marvell.com/company/locations.html answered 403
+Microchip Technology / all	microchip.com global-locations answered 403
+Arm / San Diego	arm.com/company/offices loaded but has no San Diego street line
+KLA / Milpitas, Ann Arbor	kla.com/company/locations loaded but has no street line for these cities
+Skyworks Solutions / Richardson	skyworksinc.com Company/Locations has no Richardson street line
+Woodward / Rockford	woodward.com locations gives One Woodward Way, Loves Park, IL 61111 (a different town); no Rockford street line
+Woodward / Spartanburg, Denver	not on woodward.com locations page with a street line
+Viasat / all	viasat.com/about/locations/ text has no street lines (JavaScript)
+Moog, Teledyne Technologies, Broadridge Financial Solutions, Snowflake, Logitech, NICE, EchoStar, Curtiss-Wright, Trimble, PTC	guessed locations/contact URLs answered 404
+Jack Henry & Associates / all	jackhenry.com/contact-us has no street lines
+Databricks / Washington, Philadelphia	databricks.com/company/contact has no street line for these cities
+Squarepoint Capital / Boston, Chicago, Santa Monica	squarepoint-capital.com/contact has no street line for these cities
+DV Trading, Galaxy, ARB Trading Group, Quadeye, FalconX, Graviton Research Capital	/contact, /contact-us, /offices pages have no street line for the target cities

@@ -1,0 +1,54 @@
+name	reason
+Tokai Carbon Korea	tck.co.kr robots.txt denies our agents (2026-12-21); ko.wikipedia 티씨케이 infobox gave no founder or product rows
+Resonac	en.wikipedia Resonac infobox (2026-12-21) has no Founded/Founder row (only key people, 15,778 employees in 2008); not used
+indie Semiconductor	en.wikipedia Indie_Semiconductor 404 (2026-12-21)
+Ayar Labs	ayarlabs.com homepage answered 202 with a 194-byte body again (2026-12-21); en.wikipedia Ayar_Labs 404
+Shanghai Belling	Own homepage product menu (belling.com.cn, 2026-12-21) lists product types only (AC-DC, DC-DC, LDO, EEPROM, IGBT); zh.wikipedia 上海贝岭 lead names no founder
+Jih Lin Technology	Own homepage (jihlin.com.tw, 2026-12-21) lists lead-frame package types only (TO-220, SOT-23); no founder text
+Semidynamics	semidynamics.com homepage static HTML (2026-12-21) names no product (no Atrevido/Avispado/Cervell text)
+Etched	etched.com homepage static HTML (2026-12-21) has no Sohu or other product name
+Ram Technology	Own company overview and CEO greeting (ramtech.co.kr m11/m12, 2026-12-21): founded 2001-10-25, CEO 길준봉 appointed 2018; no founder named
+LeRain Technology	Own about page (leraintech.com/about_lerain/, 2026-12-21): founded 2020 in New Taipei; no founder named
+Samyang NC Chem	Own about page is a 1.3 KB shell; semiconductor business page headings are generic (photo/wet process materials) (2026-12-21)
+Fine Semitech (founders, products)	Own pages name the CEO (장경빈) but not as founder; product divisions are generic types (pellicle, TCU chiller)
+Haechitech (founders)	Own about page names no founder
+Kalray	fr.wikipedia Kalray (2026-12-21): founded 2008 as a CEA-Leti spin-off, no founders named
+Dynex Semiconductor	en.wikipedia (2026-12-21): established in Lincoln over 50 years ago as AEI Semiconductors; no founding year or founder
+Comet	de.wikipedia Comet_Holding (2026-12-21): founding sentence is in body text only; infobox not matched
+Etched	Own progress and media-kit pages found by a site-restricted search (etched.com, 2026-12-21) are script-rendered shells (0.7-1.7 KB static text); no founding year or product name read
+Ethernovia	Own /about/ is 404; Series B press release (2026-12-21) has no founding-year boilerplate; team page names co-founders (already set) without a year
+Eliyan, Tensordyne, Efficient Computer, EdgeQ, Prophesee, Blaize, SEALSQ, Acconeer, Retym, Neurophos, Lumilens, Upscale AI	Founded year: homepage JSON-LD and up to 3 linked press releases each (2026-12-21) state no founding year
+ProteanTecs	Own homepage (2026-12-21) names one product (proteanTecs AVS Pro); solution pages are use-case areas: fewer than 2 named products
+Amlogic	amlogic.com answered HTTP 500 again (2026-12-21); zh.wikipedia 晶晨半导体 infobox names no founder
+Paragraf	Own homepage (2026-12-21) names product types only (Graphene Hall Sensors, Graphene Molecular Sensors)
+Wingtech Technology, Himax Technologies, Allwinner Technology, King Yuan Electronics	zh.wikipedia infoboxes (2026-12-21) give founding dates only, no founder
+Advantest, Screen Holdings, Shindengen Electric Manufacturing, Toyo Tanso, Fujimi Incorporated	ja.wikipedia infoboxes (2026-12-21) give 設立 dates only, no founder
+Yangjie Technology, Konfoong Materials International, StarPower Semiconductor, JoulWatt Technology, Novosense	zh.wikipedia titles tried (扬杰科技, 江丰电子, 斯达半导, 杰华特, 纳芯微) are 404 (2026-12-21)
+Mimasu Semiconductor Industry, Global Unichip	ja/zh.wikipedia infoboxes (2026-12-21) give founding dates only, no founder
+Piotech, 3PEAK, Maxio Technology, Bestechnic, NCE Power, Everbright Photonics, Fortior Technology, Oriental Semiconductor, ESMT, Weltrend Semiconductor, Holtek Semiconductor, Sonix Technology, Egis Technology, Anpec Electronics	zh.wikipedia short-name titles tried are 404 (2026-12-21); other titles not tried
+Techwing, MK Electron	ko.wikipedia infoboxes (2026-12-21) give 창립 dates only (2002-07-18; 1982-12-16), no founder
+Tera Probe, TESEC, Stella Chemifa	ja.wikipedia infoboxes (2026-12-21) give 設立 dates only, no founder
+Dongjin Semichem	ko.wikipedia infobox gives 창립자 이부섭, but founders are already in ours; products still generic (homepage empty body in wave 30)
+Teledyne DALSA (products)	Own homepage static HTML (2026-12-21) names one camera line (Linea HS2); other lines not in static text
+Ardentec, Kinsus Interconnect Technology	zh.wikipedia infoboxes (2026-12-21) give founding dates and headcounts only, no founder
+WIN Semiconductors, PANJIT International, Sigurd Microelectronics, ChipMOS Technologies, Airoha Technology, Grand Process Technology, Alcor Micro, Tong Hsing Electronic	zh.wikipedia short-name titles tried are 404 (2026-12-21)
+RS Technologies	ja.wikipedia RS_Technologies 404 (2026-12-21)
+Teledyne DALSA (founders)	en.wikipedia Teledyne_DALSA infobox (2026-12-21) names key people and 1,000 employees only, no founder
+StarPower Semiconductor, Novosense	zh.wikipedia titles 斯达半导体, 纳芯微电子 also 404 (2026-12-21)
+Camtek	en.wikipedia Camtek 404 (2026-12-21)
+SkyWater Technology	en.wikipedia infobox (2026-12-21): founded 2017, key people only, no founder
+Micronics Japan, Toyo Gosei	ja.wikipedia infoboxes (2026-12-21) give 設立 dates and headcounts only, no founder
+Hana Materials	ko.wikipedia infobox (2026-12-21): 창립 2007-01-23, no founder
+Paragraf (founders)	en.wikipedia Paragraf (2026-12-21): page answered 200 but no infobox founder row or lead text matched
+Wonik QnC	ko.wikipedia 원익QnC infobox gives 창립자 이용복, but ours lists a parent (Wonik group): checker treats it as a division, so founders left out
+Ram Technology (founders, Wikipedia)	ko.wikipedia 램테크놀러지 infobox (2026-12-21) gives 창립자 길준잉, but the own site names CEO 길준봉 appointed 2018; likely a typo or a different person, so left out
+UNISEM Co., Ltd.	ko.wikipedia 유니셈 infobox (2026-12-21) gives 창립자 김경균 with 창립 1996-01-01, but key people 김형균 and a 1998 founding category: inconsistent, left out
+SK Specialty	ko.wikipedia SK스페셜티 infobox founder is a company (대백물산주식회사), not a person
+ENF Technology, Nepes, Dongjin Semichem	ko.wikipedia infoboxes give founders (이강국, 이병구, 이부섭) but founders are already set in ours; products not found
+Zinitix, ICTK, Actions Technology	ko/zh.wikipedia infoboxes (2026-12-21) give founding dates only, no founder
+Egis Technology, Oriental Semiconductor, DI Corporation, Fine Semitech (Wikipedia)	zh/ko.wikipedia pages answered 200 but no founder row matched
+Yangjie Technology, StarPower Semiconductor, JoulWatt Technology, Novosense, Konfoong Materials International, 3PEAK, NCE Power, WIN Semiconductors, PANJIT International, ChipMOS Technologies, Airoha Technology, Sigurd Microelectronics, Holtek Semiconductor, ESMT, Everbright Photonics, Sino Wealth Electronic, Scientech, Raydium Semiconductor, XinTec, Bright Power Semiconductor, Vanchip, C*Core Technology, GRINM Semiconductor Materials, Chipmore Technology, China Wafer Level CSP, Beijing E-Town Semiconductor Technology, ABLIC	zh/ja.wikipedia full-name titles tried in a third pass are also 404 (2026-12-21)
+ITEK	ko.wikipedia 아이텍 infobox (2026-12-21): founder row holds a stock code, not a name; key person is CEO 이장혁
+ISTE, Pro2000	ko.wikipedia infoboxes (2026-12-21) name current CEOs only, no founder
+Electro Static Technology	ko.wikipedia 이에스티 answered 200 with no matching infobox rows (may be another firm)
+Amazing Microelectronic, uPI Semiconductor, Jih Lin Technology, LeRain Technology	zh.wikipedia titles (晶焱科技, 力智電子, 日林科技, 嘉雨思科技) 404 (2026-12-21)

@@ -1,0 +1,8 @@
+name	reason
+Analog Devices	www.analog.com robots.txt gave no answer (t.py ROBOTS_DENY(0), 2026-12-19); stayed away; nothing added
+Microchip Technology	www.microchip.com/en-us/about/global-sites returned 403 (2026-12-19); not retried; nothing added
+Applied Materials	www.appliedmaterials.com/us/en/about/locations.html returned 403 (2026-12-19); not retried; nothing added
+KLA	www.kla.com/company/locations returned 200 but its static HTML has no text (built by script, 2026-12-19); nothing added
+Texas Instruments	assembly-test page (ti.com/en-us/about-ti/worldwide-manufacturing/assembly-test, 2026-12-19) names only Chengdu, Melaka and Kuala Lumpur; no new sites; nothing added
+Renesas Electronics	guessed URL renesas.com/en/about/company/global-network returned 404 (2026-12-19); nothing added
+SMIC	guessed URL smics.com/en/site/company_fab returned 404 (2026-12-19); nothing added

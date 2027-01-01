@@ -1,0 +1,11 @@
+name	reason
+Skorpios Technologies	www.skorpios.com's robots.txt bars us (ROBOTS_DENY); left out per the TASK rule on firms whose own site bars ClaudeBot.
+Lumai	lumai.ai home and about pages (read 2026-12-24) state no headcount or funding total; notability bar (50+ staff or USD 50m+ raised) not shown.
+Xiangdixian	www.xiangdixian.com gave no robots.txt answer (status 0): stayed away; no other source read.
+Houmo AI	www.houmo.ai gave no robots.txt answer (status 0): stayed away; no other source read.
+Glenfly	www.glenfly.com home answered but /site/about-us gave no answer (status 0); not retried, no headcount or funding source read.
+Sophgo	sophgo.com about page (read 2026-12-24) names R&D centres in Beijing, Shanghai, Shenzhen, Qingdao and Singapore and an A+ round but states no headcount or funding total; bar not shown. Held for a later check, not a final rejection.
+Innosilicon	HELD, not a final rejection: innosilicon.com/about (read 2026-12-24) says "over 1300 employees" (meets the 50-staff bar; headcount stays null as a floor) and IP/ASIC design services since 2007, but no page read names its HQ city, so no record was written.
+Lite-On Technology	On companiesmarketcap's semiconductor list (2301.TW), but its main business is power supplies and optoelectronic components, not semiconductors (reason from general knowledge; no page read: a human should confirm).
+Maruwa	On companiesmarketcap's semiconductor list (5344.T), but its main business is ceramic components and lighting; borderline, left for a human call (reason from general knowledge; no page read).
+Tomen Devices Corporation	On companiesmarketcap's semiconductor list (2737.T), but it is a semiconductor distributor (excluded; reason from general knowledge, no page read).

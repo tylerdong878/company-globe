@@ -1,0 +1,11 @@
+name	reason
+Advanced Micro Foundry	en.wikipedia lead gives no founding year or founders
+GTA Semiconductor	wiki extract was a list page (fab list), not a firm page
+Substrate	wiki extract was the generic Substrate article, not the firm
+Lam Research	lamresearch.com robots.txt answers 403 behind an Incapsula bot wall (2026-12-20); not fetched further, no workaround
+Tower Semiconductor	Own technology pages (2026-12-20) name only process-type platforms (RF-SOI & RF-CMOS Platforms, SiGe BiCMOS Terabit Platform, 65nm/180nm BCD power platforms); judged too generic, a human may accept them
+SUMCO	Own product lineup page (2026-12-20) lists wafer types only (generic); no named products
+UTAC	Own homepage and menus (2026-12-20) list packaging/test service categories only (Leadframe, Laminate, SiP, WLCSP); no named products
+Allegro MicroSystems	Own sitemap (2026-12-20) product paths are generic categories (current sensor ICs, gate drivers, LED drivers); part-level pages not read
+Resonac	Own product pages (8 semiconductor pages read 2026-12-20) are titled by generic material type (ACF, high-purity BCl3/HBr/SF6 gases, thermal conductive sheets); no brand names in titles
+Sanken Electric	sanken-ele.co.jp/sitemap.xml returned 404 (2026-12-20); products not reached

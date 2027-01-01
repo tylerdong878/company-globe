@@ -1,0 +1,58 @@
+name	reason
+Toyo Tanso	recruit site https://www.toyotanso.co.jp/Recruit/ (linked from https://www.toyotanso.co.jp/) offers only new-graduate entry: its ENTRY page https://www.toyotanso.co.jp/Recruit/entry/ links a single '2027年新卒の方はこちら' button to Mynavi; /Recruit/job/ is 仕事内容 (job descriptions); no career-hire list found (2026-12-28)
+Hamamatsu Photonics	https://www.hamamatsu.com/jp/ja/our-company/recruit.html links the new-graduate site recruit.hamamatsu.com and a 通年採用 page whose 5 job areas (https://www.hamamatsu.com/jp/ja/our-company/recruit/year-round-recruitment/application/01.html and siblings) are a standing year-round programme only for final-year university students and graduates within 3 years ('通年で応募可能'); no general career-hire board found, so no count (2026-12-28)
+RS Technologies	https://www.rs-tec.jp/recruit/ says it recruits year-round through Hello Work ('ハローワークにおいて通年で募集を行っております') and shows 2 standing 若干名 job types (製造オペレーター, プロセスエンジニア) at the 三本木工場; standing, undated postings, not counted (2026-12-28)
+SK hynix	homepage https://www.skhynix.com/ (HTTP 200, 2026-12-28) has no careers or 채용 link in its served HTML; careers.skhynix.com and recruit.skhynix.com gave no robots.txt answer (treated as stay away); /eng/main.do answered 404
+NXP Semiconductors	https://www.nxp.com/company/about-nxp/careers:CAREERS answered 404 'Page not available ... error code' (2026-12-28); Workday guess nxp.wd3.myworkdayjobs.com site 'careers' answered 422; no firm-linked board read
+MediaTek	careers.mediatek.com/en answered 307 redirecting to itself (cookie loop) on 2026-12-28; not followed
+OmniVision Group	https://www.omnivision-group.com/careers gave no answer (status 0) on 2026-12-28; not retried
+Inficon	https://www.inficon.com/en/company/careers served a JavaScript cookie-challenge page (sets a cookie and reloads) on 2026-12-28: treated as a bot check, domain added to refused_hosts.txt
+Phenitec Semiconductor	recruit page https://phenitec.co.jp/recruit/ sends new graduates to Mynavi and career hires to a Recruit Agent listing (r-agent.com), an agency board, not counted (2026-12-28)
+Ajinomoto Fine-Techno	requirements page https://www.aft-website.com/careers/recruit/requirements/index.html says キャリア採用 runs year-round only through agencies (Recruit Agent, BizReach, doda) and Hello Work; no own list to count (2026-12-28)
+Nippon Micrometal	career page https://www.nmc-net.co.jp/recruits/guideline-career/ (2026-12-28) has two tabs, スタッフ職 (5 job types: quality assurance, technology development, production engineering, finance/planning, legal; 本社・入間工場) and 技能職（製造スタッフ）, whose roles are not in the served page; count would be partial, and the parent's share of group staff is unknown
+GCT Semiconductor	careers page https://www.gctsemi.com/careers (2026-12-28) is a culture page with only jobs@gctsemi.com; no list
+Trio-Tech International	careers page https://www.triotech.com/careers/ (2026-12-28) asks for CVs by email; no list
+Kepler Computing	jobs page https://keplercompute.com/jobs (2026-12-28) has only a 'JOIN KEPLER' email address; no list
+Ideal Power	careers page https://idealpower.com/careers/ (2026-12-28) says 'Our current openings are listed below' but the served HTML lists none (no iframe or job-board link); count unknown
+Vayyar	https://vayyar.com/careers redirects to apply.workable.com/vayyar/ (2026-12-28); apply.workable.com is never-contact, not followed
+Orient Semiconductor Electronics	careers page https://www.ose.com.tw/about/careers/join/ links only 104.com.tw postings (never-contact), 2026-12-28
+Halo Microelectronics	careers page https://www.halomicro.com/Career.html (2026-12-28) accepts only spontaneous email applications (analogue/digital design, sales); its tabs hold template placeholder text, no postings
+Thinkon Semiconductor	人才招募 list https://www.thinkon-cn.com/news/8/ (2026-12-28) shows postings dated 2021-12-28 and 2023-03-10, all over a year old: not openings
+Global Standard Technology	careers page https://www.gst-in.com/en/m61.php (2026-12-28) has only Talent Profile and HR Policy, no postings
+Pixelplus	채용공고 list https://www.pixelplus.com/recruitment/recruitment (2026-12-28) has one open item, a standing '연구소 채용(상시)' (R&D, 2025-12-16 to 2026-12-31, by email); the others closed in 2024; standing posting not counted
+Chipone	homepage https://www.chiponeic.com/ links 社会招聘 https://chipone.zhiye.com/social; the served page is a script shell (8 characters of text), list not readable (2026-12-28)
+Shanghai Sinyang Semiconductor Materials	homepage https://www.sinyang.com.cn/ links 社会招聘 https://shanghaisinyang.zhiye.com/social/jobs; the served page is a script shell, list not readable (2026-12-28)
+Actron Technology	careers page https://www.actron.com.tw/en/hr links 'View open jobs' to 104.com.tw (never-contact), 2026-12-28
+Leadtrend Technology	join-us page https://www.leadtrend.com.tw/en/human-resource/join-us (2026-12-28) gives only recruit@ email, no list
+MEMSensing	join page https://www.memsensing.com/Join.html links app.mokahr.com boards (never-contact), 2026-12-28
+EnSilica	https://www.ensilica.com/careers/ redirects to /life-at-ensilica/, whose 'Check our vacancies' link was not found in the served HTML (2026-12-28)
+Kojundo Chemical Laboratory	guide page https://www.kojundo.co.jp/recruit/guide/ sends new graduates to Mynavi and career hires ('中途採用の方') to a Recruit Agent listing https://www.r-agent.com/company/45752/, an agency board, not counted (2026-12-28)
+Shanghai Belling	own list https://www.belling.com.cn/recruitment.html shows 11 postings (7 Belling, 2 at 深圳市矽塔科技, 2 at 南京微盟电子) with no dates in the list; the first one's 截止日期 is 2025-12-31 (expired), so the list is stale and not counted (2026-12-28)
+Primemas	careers page https://www.primemas.com/company/job.php (2026-12-28) has a single standing post 'We Are Hiring: All Positions for SoC Dev...'; not counted
+Mobilint	careers page https://www.mobilint.com/company/careers links mobilinthire.career.greetinghr.com, which our fetcher's barred list blocks (2026-12-28); not read
+ALT	채용공고 board https://alt-s.kr/recruit/list.php?boardid=11 (2026-12-28) says '전체 17 건' but its rows are not in the served HTML (a template row only); count not readable
+Fintek	徵才資訊 page https://www.fintek.com.tw/index.php/zh-tw/mnu-art-career links only 104.com.tw (never-contact), 2026-12-28
+China Resources Microelectronics	talent page https://www.crmicro.com/talent/index.html links '人才引进' to an app on crmapp.crmicro.cn:9101, not read (2026-12-28)
+SK Siltron	homepage https://www.sksiltron.com/ returned a near-empty page (86 characters) on 2026-12-28: refusal recorded, not contacted again
+TDK-Micronas	https://www.micronas.tdk.com/ answered 403 on 2026-12-28: tdk.com recorded as refused
+Ampere Computing	homepage links careers.amperecomputing.com, which answered 403 on 2026-12-28: amperecomputing.com recorded as refused
+Allwinner Technology	homepage links 社会招聘 https://social.allwinnertech.com, which gave no robots.txt answer (2026-12-28)
+Korea Circuit	homepage links http://recruit.kcg.co.kr/, which gave no robots.txt answer (2026-12-28)
+Signetics	homepage link '인재채용' http://www.signetics.com/hr/hrnotice/index.jsp answered 404 (2026-12-28)
+Simmtech	Korean careers page https://www.simmtech.co.kr/recruit/ordinary.aspx (2026-12-28) says openings are announced on outside job sites ('취업정보 사이트에 공지'); no own list
+Wingtech Technology	homepage http://www.wingtech.com/cn links 社会招聘 http://jobs.wingtech.com/social, which gave no robots.txt answer (2026-12-28)
+AXELL	recruit page https://www.axell.co.jp/company/recruit/ (2026-12-28) has only a standing 'オープンポジション募集（技術職）' invitation through the contact form; no postings
+Piotech	人才招聘 page https://www.piotech.cn/index.php/Join/join (2026-12-28) lists postings dated 2025-04-14 to 2025-04-16, all over a year old: not openings
+Innoscience	openings page https://www.innoscience.com/careers/social?add=005&menuId=13881009 (2026-12-28) shows only search filters; the list is loaded by script, not readable
+Brite Semiconductor	careers page links 社会招聘 to a 51job listing (third-party job site, not contacted); campus page only (2026-12-28)
+GigaDevice	careers page https://www.gigadevice.com/about/career links experienced hiring to hire-r1.mokahr.com (never-contact), 2026-12-28
+Silan Microelectronics	https://www.silan.com.cn gave no robots.txt answer on 2026-12-28; not read
+Ingenic Semiconductor	https://www.ingenic.com.cn gave no robots.txt answer on 2026-12-28; not read
+C*Core Technology	https://www.china-core.com gave no robots.txt answer on 2026-12-28; not read
+Oriental Semiconductor	https://www.orientalsemi.com gave no robots.txt answer on 2026-12-28; not read
+National Silicon Industry Group	https://www.nsig.com gave no robots.txt answer on 2026-12-28; not read
+Chipmore Technology	https://www.chipmore.com.cn/join.html (2026-12-28) has no job list in its served HTML
+Silergy	https://www.silergy.com/recruitment (2026-12-28) has no dated or located postings in its served HTML
+Novosense	https://www.novosns.com/careers (2026-12-28) is a script shell; no list
+SmartSens Technology	https://www.smartsenstech.com/joinus (2026-12-28): the #jobs section has no postings in the served HTML
+Tri Chemical Laboratories	career-hire section of https://www.trichemical.com/recruit/information/ (2026-12-28) sends applicants to an outside job search (「トリケミカル研究所」 by free word); no own list

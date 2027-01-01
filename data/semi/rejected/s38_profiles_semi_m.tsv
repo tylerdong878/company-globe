@@ -1,0 +1,28 @@
+name	reason
+Etched	Founded/products not set: etched.com pages (home, media-kit, /progress posts; read 2026-12-25) are script-rendered, no static text; Wikipedia titles Etched_(company) and Etched_AI answered 404
+EdgeQ	Founded/products not set: edgeq.io company page and /our-solution (404 page) state no founding year and no product model names (only "Base Station-on-a-Chip"); no sitemap
+Lumilens	Founded/products not set: own release (2026-08-06) says "In just two years after its founding" (no stated year); no product names on pages read
+Blaize	Founded not set: company page and six press releases (read 2026-12-25); "About Blaize" paragraph states no founding year; Wikipedia Blaize_(company) and Blaize,_Inc. 404
+Eliyan	Founded not set: eight news releases read; "About Eliyan" paragraph has no year (only "under development by Farjadrad and his team since 2017", not a founding)
+Efficient Computer	Founded not set: about, team, newsroom and press-kit pages state no founding year
+Tensordyne	Founded not set: about and press pages state no year (JSON-LD names founders only)
+Neurophos	Founded not set: team, news and two releases; "About Neurophos" names founders Patrick Bowen and Andrew Traverso but no year
+SEALSQ	Founded not set: about-us says "For the last 25 years" (team history, not a founding year); releases' About paragraphs not read for a year
+Retym	Products not set: retym.com/products/ (read 2026-12-25) says "Get ready and stay tuned!!", no product names
+X-FAB	Founders not written: Wikipedia infobox names Roland Duchâtelet but our record already has founders; no founded year in infobox
+Resonac	Founded not set: Wikipedia infobox gives only "Formerly Showa Denko K.K. (1939–2023)", no Founded field
+Navitas Semiconductor	Not set: navitassemi.com homepage is a script app shell (1 KB); Wikipedia Navitas_Semiconductor answered 404
+Diodes Incorporated	Products not set: robots.txt disallows the homepage for our agents
+MACOM	Products not set: robots.txt disallows the homepage for our agents
+Amlogic	Products not set: homepage answered HTTP 500 (server error page)
+Monolithic Power Systems	Not set: homepage answered a "Client Challenge" bot check (refusal)
+Melexis	Not set: www.melexis.com answered HTTP 403 (refusal)
+Pragmatic Semiconductor	Not set: www.pragmaticsemi.com answered an empty 202 (refusal); Wikipedia page has no infobox
+Wavice	Not set: news page answered a bot check (refusal)
+Xsight Labs	Not set: HTTP 429 (refusal)
+NEXT Biometrics	Not set: a sitemap URL answered a bot-check page (refusal)
+Shanghai Fudan Microelectronics Group	Founded not set: www.fmsh.com answered HTTP 403 (refusal); cninfo annual report not reached
+KLA	Products not set: homepage static text empty (script-rendered)
+VAT Group	Products not set: solutions pages name market segments only, no valve series names in static text
+Elmos Semiconductor	Products not set: home and solutions pages show no part numbers in static text
+ACM Research	Products not set: home and WLP pages show no tool names in static text (sitemap list started, stopped at wrap-up)

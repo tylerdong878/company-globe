@@ -1,0 +1,37 @@
+name	reason
+Qualcomm	careers.qualcomm.com job API is disallowed by robots.txt; Workday guesses (wd5/wd12 External) gave no board; careers page renders by script. No sites added.
+ASML	Workday guesses 404; asml.com robots.txt answered 5xx in round 3, so not retried. No sites added.
+Lam Research	Workday guesses (LAM, Careers) 422; lamresearch.com behind Incapsula (round 3). No sites added.
+NXP Semiconductors	Workday guesses (careers, External) 422; careers page 404. Fab leads (Austin, Chandler, SSMC Singapore) still unconfirmed on a firm page.
+Vishay Intertechnology	Workday guesses 422; careers page 404; contacts page not parsed. No sites added.
+Synaptics	Contact page lists Synaptics HQ plus sales representatives (other firms), careers page names countries only. No sites added.
+Nordic Semiconductor	Careers page 403.
+Monolithic Power Systems	Careers and home pages render by script (3 KB).
+Inficon	Home and careers pages render by script (410 bytes).
+Ferrotec	Global Locations page loads entries by script; HTML has only navigation.
+Tokyo Seimitsu	Group page HTML lists countries only.
+Shibaura Mechatronics	Locations page gives postcodes only, no city names.
+Naura Technology Group	About page says nine R&D/production bases and subsidiaries in many provinces without naming cities; contact and service-network pages give no addresses.
+Carl Zeiss SMT	SMT contact page has no addresses in its HTML.
+Comet	Our-locations and careers/locations pages render by script.
+Goodix	Contact page HTML has no addresses.
+Taiwan Semiconductor	Global-locations page renders its office list by script.
+ASE Technology Holding	Homepage 403.
+WIN Semiconductors	robots.txt disallows us.
+Yangjie Technology	Contact pages are 4 KB script shells.
+ChipMOS Technologies	Contact page text has no addresses.
+Maxscend Microelectronics	All listed addresses are in Wuxi (HQ city).
+PANJIT International	R&D site listed is in Kaohsiung (HQ city).
+Nanya Technology	Contact page lists only the New Taipei HQ.
+Realtek	Homepage has no location or contact links in HTML.
+KLA	Board cities left out as field service beside customer fabs: Austin (29), Hillsboro (27+3), Pyeongtaek (16), Icheon (13), Dresden (13+7), Boise (11), Chandler (11), Phoenix (11+4), Tainan (10+2), Taichung (7), Taylor (5), Mie (5), Malta (2), Kiryat Gat (2), Rio Rancho (3).
+KLA	Totowa NJ (23 postings), Selangor (11), Jena (5), Westwood MA (4), Montbonnot (4), Lyngby (3): possibly KLA sites but not confirmed on a KLA page; left for a human.
+AMD	Cap of 15: Vancouver (9), Munich (9), Cyberjaya (8), Belfast (7), Tokyo (7), Seattle (6), Beijing (6), Shenzhen (6) left out.
+Tokyo Ohka Kogyo	Cap of 15: Milpitas corporate sales office and Ebina distribution center left out.
+Resonac	Cap of 15: further listed plants left out (Aizuwakamatsu, Kitakata, Isesaki, Chichibu, Matsudo, Toyama, Shiojiri and others) plus Fukuoka and Hamamatsu branches and overseas graphite/powder-metal subsidiaries.
+Disco Corporation	Kuwabata Plant and the US, Korea, Europe and China head-office entries have no city in the page text; other DISCO HI-TEC China branches dropped by the cap.
+Macronix	Japan office line gives only "Kanagawa Pref. 210-0005"; Belgium office gives no city.
+Lynred	A 91370 Verrieres-le-Buisson address on the contact page has no entity label in the text.
+Silergy	A New Taipei (Zhonghe) address has no label in the text.
+Shin-Etsu Chemical	An Isesaki address on the plants page has no plant name beside it in the text.
+Innoscience	Korea and Taiwan entries give no address.

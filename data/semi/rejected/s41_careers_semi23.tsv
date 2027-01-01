@@ -1,0 +1,12 @@
+name	reason
+ChipMOS Technologies	count not read: its careers page's openings link ('熱門職缺') goes to 104.com.tw, which refuses us; link-only line from wave 44 stays
+Longtu Photomask	count not read: https://www.starmask.cn/concept/job.html lists postings all dated 2024-01-05 (stale), so no current count; link-only line from wave 44 stays
+Grandit	count not read: https://www.grandit.com.cn/job_zh.html gave no answer (status 0) on 2026-12-26; not retried
+Nepes	count not read: https://www.nepes.co.kr/kr/recruit/recruit.php shows only 3 test entries dated 2020-10-26
+SK keyfoundry	count not read: https://www.skkeyfoundry.com/recruitment/recruitment_sub03.html lists 3 items that are notices and general application forms, not postings
+Goodix	count not read: https://www.goodix.com/en/about_goodix/careers/social says 'New opportunities coming soon' with no list
+SG Micro	count not read: https://www.sg-micro.com/recruitment/society loads its list by script (Next.js); no public list API found in the page
+Imagination Technologies	count not read: https://www.imaginationtech.com/careers/vacancies/ fills its list through admin-ajax.php with a nonce from the page's script (a token: not used)
+u-blox	count not read: https://www.u-blox.com/en/job-openings loads its list by script; no source found in the page
+Espressif Systems	count not read: https://www.espressif.com/en/join-us/job-search states '12 Jobs Found' but fills the list by script (job-search-new.js, not read before wrap-up); left for a later wave
+Kokusai Electric	count not read: the experienced-hire page https://www.kokusai-electric.com/recruit/information/requirements/ lists 5 job categories only; category sub-pages not read

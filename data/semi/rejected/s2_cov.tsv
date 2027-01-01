@@ -1,0 +1,90 @@
+name	reason
+Annapurna Labs	Amazon chip unit (en Wikipedia: founded in Israel 2011 by Hrvoje Bilic and Nafea Bshara) but no HQ city in the page; annapurnalabs.com not tried again (no robots answer in round 1).
+xLight	FinSMEs REST: Palo Alto laser maker for chipmaking; largest stated round USD 40m Series B (2025); no stated total of USD 50m+ and no headcount.
+Baya Systems	FinSMEs REST: Santa Clara system-IP firm; USD 36m+ Series B (Jan 2025); below USD 50m and no headcount.
+Substrate	No FinSMEs REST post found (searched "Substrate lithography"); no other allowed source reached.
+Normal Computing	FinSMEs REST: NYC, USD 50m (Mar 2026) plus USD 8.5m seed, but described as probabilistic AI and thermodynamic computing; chip products not shown.
+Efinix	FinSMEs REST has only a USD 9.5m round (2017); no headcount or listing found; no Wikipedia page.
+VSORA	No new evidence: FinSMEs REST still shows USD 46m (Apr 2025) and an undisclosed 2026 round, no stated total.
+XMOS	FinSMEs REST shows rounds up to 2019 only; no 2023+ round, headcount or listing.
+Ranovus	FinSMEs REST shows rounds from 2013-2014 only; no headcount found.
+Smart Photonics	No FinSMEs REST post on it; no new evidence.
+Okmetic	Not re-checked; no new evidence of headcount, listing or qualifying funding.
+Silex Microsystems	Not re-checked: its robots.txt disallows us (round 1).
+Untether AI	Not tried: robots.txt gave no answer in round 1 (stay away).
+Peraso	Site says it develops mmWave silicon, but no exchange listing, headcount or HQ in fetched text; no en Wikipedia page.
+Ideal Power	Site describes B-TRAN bidirectional power switches and SymCool modules, but no listing, headcount or HQ in fetched text; no en Wikipedia page.
+NVE Corporation	Site describes spintronic GMR/TMR sensors and isolators, but no listing, headcount or HQ in fetched text; no en Wikipedia page.
+Mobilint	No ko Wikipedia page and no FinSMEs REST post.
+HyperAccel	No ko Wikipedia page and no FinSMEs REST post.
+BOS Semiconductors	No ko Wikipedia page and no FinSMEs REST post found.
+Silicon Mitus	No ko Wikipedia page (실리콘마이터스 404).
+TCK	ko page "TCK" is a disambiguation page; 티씨케이 (기업) gave no company infobox.
+TSE (Korea)	ko page "TSE" is a disambiguation page; no company infobox found.
+KoMiCo	Qualifies on paper (KOSDAQ 183300, 785 staff June 2025, ko Wikipedia) but its business is precision cleaning, coating and analysis of equipment parts (own site): a service, like Frontken in round 1.
+Fidelix	ko Wikipedia gives KRX 032580, Seongnam HQ, founder 이순 (1990), but no product or business line; its homepage served an empty page.
+Ablic	ja Wikipedia エイブリック and en Ablic both 404.
+Asahi Kasei Microdevices	ja 旭化成エレクトロニクス and en titles 404.
+Tekscend Photomask	ja テクセンドフォトマスク and en titles 404.
+Gigaphoton	ja ギガフォトン and en titles 404.
+Axell	ja アクセル (企業) 404.
+Phenitec Semiconductor	ja フェニテックセミコンダクター 404.
+Sansha Electric	ja 三社電機製作所 404.
+StarPower Semiconductor	zh 斯达半导体 404; powersemi.cc robots.txt gave no answer (stay away).
+SICC (Shandong Tianyue)	Own site (sicc.cc) confirms SiC substrates but shows no listing, HQ city or headcount in fetched text; zh 天岳先进 404.
+Novosense	Own site confirms analog and mixed-signal chips but shows no listing, HQ or headcount in fetched text; zh 纳芯微 404.
+Anlogic	Own site confirms FPGAs and has an investor-relations menu, but no listing code, HQ or headcount in fetched text; zh 安路科技 404.
+Gowin Semiconductor	Own site: founded 2014, FPGA maker; no HQ city, headcount or funding in fetched text.
+Sophgo	Own site gave only its name; zh 算能科技 404.
+Canaan Inc.	Own site: maker of bitcoin-mining ASICs and machines; mining machines, not chips, look like the main line; no listing in fetched text.
+Phytium Technology	zh 飞腾信息技术 404; phytium.com.cn robots gave no answer in round 1.
+Primarius Technologies	zh 概伦电子 404; site served empty pages in round 1.
+TCL Zhonghuan	zh TCL中环 404; solar wafers may be its largest line.
+BYD Semiconductor	zh 比亚迪半导体 404.
+Yangzhou Yangjie Electronic Technology	zh 扬杰科技 404; site not tried.
+WIN Semiconductors	Listed on TPEx, whose robots.txt gave no answer (stay away); zh 穩懋半導體 404.
+Sino-American Silicon Products	TPEx-listed (robots no answer); zh 中美矽晶 404.
+Parade Technologies	TPEx-listed (robots no answer); zh 譜瑞科技 404.
+eMemory Technology	TPEx-listed (robots no answer); zh 力旺電子 404.
+Gudeng Precision	TPEx-listed (robots no answer); zh 家登精密 404.
+MPI Corporation	TPEx-listed (robots no answer); zh 旺矽科技 404.
+Etron Technology	TPEx-listed (robots no answer); zh 鈺創科技 404.
+Genesys Logic	TPEx-listed (robots no answer); zh 創惟科技 404.
+Wafer Works	TPEx-listed (robots no answer); zh 合晶科技 404.
+Elan Microelectronics	TWSE semiconductor listing (2458) but emc.com.tw pages are script-rendered (no business text); zh 義隆電子 404.
+Holtek Semiconductor	TWSE semiconductor listing (6202) but holtek.com.tw and holtek.com pages gave no business text; zh 盛群半導體 404.
+FocalTech	TWSE 3545, but its site's robots.txt disallows us; zh 敦泰電子 404.
+Ilitek (ITH-KY)	TWSE 6962; ilitekholding.com robots.txt gave no answer.
+Formosa Advanced Technologies	TWSE 8131; fatc.com.tw robots.txt disallows us.
+Foxsemicon	TWSE 3413; foxsemicon.com.tw robots.txt gave no answer.
+Advanced Power Electronics (APEC)	TWSE 8261; a-power.com.tw robots.txt disallows us.
+Richwave Technology	TWSE 4968; richwave.com.tw robots.txt disallows us.
+Goldkey Technology	TWSE 3135; goldkey.com.tw robots.txt disallows us.
+JMC (TWSE 6552)	jmct.com.tw robots.txt disallows us.
+E&R Engineering (ELASER)	TWSE 3450; elaser.com.tw robots.txt gave no answer.
+MSEC (TWSE 8162)	msec.com.tw robots.txt gave no answer.
+Skytech	TWSE 6937; skytech.com.tw robots.txt disallows us.
+M3TEK	TWSE 6799; m3tekic.com robots.txt disallows us.
+ShunSin Technology	TWSE 6451; site gave no answer.
+Sonix Technology	TWSE 5471; sonix.com.tw homepage request hung twice; not reached.
+Greatek Electronics	TWSE 2441; homepage gave no business description.
+Walton Advanced Engineering	TWSE 8110; homepage gave only the company name.
+Taiwan Asia Semiconductor (TASC)	TWSE 2340; homepage gave no business description (formerly an LED/optoelectronics maker).
+Rectron	TWSE 2302; homepage gave only the group name.
+GEM Services	TWSE 6525; homepage empty.
+Davicom Semiconductor	TWSE 3094; homepage gave no business description.
+Champion Microelectronic	TWSE 3257; homepage gave only the company name.
+Syncomm (SYNIC)	TWSE 3150; wireless audio and control products; chips vs modules not clear.
+SunplusIT	TWSE 5236; homepage describes an edge-computing platform; chip business not clear.
+iGo-KY	TWSE 7749; homepage gave no description.
+WinWay Technology	TWSE 6515; homepage gave no product text.
+SDI (Shuen Der)	TWSE 2351; semiconductor and LED lead frames, stationery hardware and stamping dies (own site); largest line not shown.
+PVI (TWSE 7768)	Chemicals and PU materials with a wafer-film unit; semiconductor line not shown to be largest.
+Danen Technology	TWSE 3686; makes multicrystalline solar wafers (own site): solar, excluded.
+Tricorn Tech (tCt)	TWSE 6909; VOC and air-quality analysis systems, not chips or chip-making tools.
+V5 Technologies	TWSE 7822; AI image-inspection systems, not chips.
+PlayNitride	TWSE 6854; micro-LED display maker (LED/display excluded); homepage not reached.
+Transcend Information	TWSE 2451 (semiconductor sector) but sells memory modules and storage products, like Longsys.
+Apacer Technology	TWSE 8271; memory modules and storage products.
+TEAM Group	TWSE 4967; memory modules and storage products.
+Transcom (Taiwan)	TWSE 5222; homepage shows GaN high-power SSPA modules for drones, counter-UAS, jamming and EW; module/defence maker, chips not shown as main line.

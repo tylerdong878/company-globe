@@ -1,0 +1,43 @@
+name	reason
+Tower Semiconductor	Workday tenant 'tower' (wd5, site 'Tower') belongs to another firm (1 posting, 'Risk Manager', Hong Kong/Shanghai); not used. Tower's count comes from its own careers site instead.
+TSMC	Personio board 'esmc' linked from TSMC's careers page is ESMC's only (European Semiconductor Manufacturing Company GmbH, Dresden, 45 postings): partial, count left null.
+Rohm	Personio board 'rohm-semiconductor' is ROHM Semiconductor GmbH's only (3 postings): partial, count left null.
+Tokyo Electron	Workday board tel/wd3/TET_Career is Tokyo Electron Taiwan's only (51 postings): partial, count left null (as in round 2).
+Cambricon Technologies	careers candidate https://www.cambricon.com/index.php?m=content&c=index&a=show&catid=127&id=5 answered 500; its Moka boards' job API answers in encrypted form.
+Iluvatar CoreX	homepage careers link is malformed (iluvatar.com/https://app.mokahr.com/...); Moka job API answers in encrypted form.
+ADTechnology	only careers candidate was a press-release page; its recruit host adtechrecruit.designpixel.or.kr gives no robots.txt answer.
+Richtek Technology	only candidate resolved to the English homepage, not a careers page.
+Novatek Microelectronics	careers page links its 104 company page; 104's job-list endpoint answers with a Cloudflare challenge (403): no count.
+Alchip	104 company page only (Cloudflare challenge on 104's job list): no count.
+ASMedia Technology	104 company page only (Cloudflare challenge): no count.
+Andes Technology	104 company page only (Cloudflare challenge): no count.
+Chipbond Technology	104 company page only (Cloudflare challenge): no count.
+GlobalWafers	two 104 company pages only (Cloudflare challenge): no count.
+Himax Technologies	104 company page only (Cloudflare challenge): no count.
+ITE Tech	104 company page only (Cloudflare challenge): no count.
+M31 Technology	104 company page only (Cloudflare challenge): no count.
+Powertech Technology	104 company page only (Cloudflare challenge): no count.
+Nuvoton	104 company page only (Cloudflare challenge): no count.
+SMIC	zhiye (Beisen) board smics.zhiye.com is JS-rendered; no total in the page.
+Naura Technology Group	zhiye board is JS-rendered: no count.
+Black Sesame Technologies	zhiye board bsthr.zhiye.com is JS-rendered: no count.
+Maxscend Microelectronics	zhiye board is JS-rendered: no count.
+Moore Threads	zhiye board mthreads.zhiye.com is JS-rendered: no count.
+Kunlunxin	zhiye board kunlunxin1.zhiye.com is JS-rendered: no count.
+Jingjia Micro	zhiye/Moka boards: JS-rendered or encrypted API: no count.
+Biren Technology	Moka boards (biren 44726/44727): job API answers in encrypted form.
+3PEAK	Moka boards (3peakic): encrypted job API: no count.
+Tecorigin	Moka boards: encrypted job API: no count.
+Advantest	careers page links a Moka board (advantest 144999, China): encrypted API, and it would be partial: no count.
+Horizon Robotics	hotjob.cn board: JS-rendered, not read.
+PDF Solutions	iCIMS board careers-pdf.icims.com: robots.txt disallows us.
+Silvaco	SmartRecruiters (Silvaco1): robots.txt disallows the API.
+Siltronic	UltiPro board recruiting.ultipro.com: robots.txt disallows us.
+Ultra Clean Holdings	UltiPro board recruiting2.ultipro.com: robots.txt disallows us.
+SiMa.ai	Jobvite board 'simaai' only loads inside a sima.ai iframe; list not read.
+BE Semiconductor Industries	job list split across category pages with no total shown: not counted.
+Ceva	jobs listed per region page (Israel, Europe, France, APAC, USA) with no total: not counted.
+Hailo	careers page lists openings as its own pages; no job board found.
+Infineon Technologies	Eightfold board: robots.txt disallows (as round 2); only an Infineon Academy CSOD link found.
+Micron Technology	careers link added; Eightfold (micron.eightfold.ai) and careers.micron.com closed by robots.txt: no count.
+Workday tenant guesses	no board under the names tried (wd1/wd3/wd5; sites External, Careers, <Name>_Careers, <Name>Careers, <Name>) for Cirrus Logic, MACOM, Diodes, Ampere, Kioxia, Advantest, Rohm, Renesas, Imagination, Sensirion, u-blox, Melexis, Nordic, OmniVision, Mobileye, Ichor, Photronics, AOS, Silicon Motion, X-FAB, Siltronic, Ampleon, Impinj, Inficon, IQE, Pixelworks, Magnachip, Socionext, Synaptics, MPS, Lam, Navitas, Amkor, Sandisk, NXP, Teledyne, Aehr, Camtek, Nova, ACM Research, Qualcomm.

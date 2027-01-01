@@ -1,0 +1,27 @@
+name	reason
+Silex Microsystems	silexmicrosystems.com robots.txt disallows our user agents (checked 2026-12-27)
+ILI Technology (Ilitek)	www.ilitek.com gave no robots.txt answer (status 0), so stayed away
+Nyquest Technology	www.nyquest.com.tw robots.txt disallows our user agents (checked 2026-12-27)
+Unity Semiconductor (UnitySC)	www.unity-sc.com redirects to merckgroup.com (metrology and inspection page): acquired by Merck KGaA, list under acquirer; merckgroup.com answered 403
+Prema Semiconductor	prema.com now serves an unrelated gambling/spam page; the firm own site was not found
+Ion Beam Services	own site (ionbeamservices.com about-us, home) read: founded 1987, HQ Peynier, sites in Bathgate, Singapore, Austin; no stated headcount or funding total, so notability not shown
+Princeton Technology	www.princeton.com.tw looped redirects and princeton.com.tw gave no robots.txt answer (status 0), so stayed away
+Swissbit	own made-in-germany page read: storage products (SSDs, e.MMC, SD cards) made from bare chips in Berlin; a storage-product maker rather than a chip firm by the schema (human call)
+Netsol Technologies	www.netsol.co.kr answered HTTP 200 with a near-empty body (refusal); stayed away
+Tower Partners Semiconductor	guessed www.tpsemico.com gave no robots.txt answer (status 0); stayed away
+SK Trichem	guessed www.sktrichem.com gave no robots.txt answer (status 0); stayed away
+Sondrel	www.sondrel.com redirects to aionsilicon.com/sondrel/, which answered HTTP 403 (refusal); acquired/rebranded, not checked further
+XMOS	www.xmos.com gave no robots.txt answer (status 0); stayed away
+Pliops	www.pliops.com answered an empty HTTP 202 (refusal); stayed away
+Pharrowtech	www.pharrowtech.com gave no robots.txt answer (status 0); stayed away
+Salland Engineering	own site (salland.com) links to Advantest corporate pages and careersatsallandengineering.com; appears to be part of Advantest (held), so listed under its acquirer; no headcount read
+Picocom	own about page read (HQ 25 King Street, Bristol); no stated headcount or funding total found
+Spectricity	own about page read (fabless, Mechelen HQ); no stated headcount or funding total found
+LioniX International	own about page read (Enschede); no stated headcount or funding total found
+PHIX	own about page read (photonic packaging; Enschede and Bozeman plants); no stated headcount or funding total found
+Sofics	own about page read; no stated headcount or funding total found
+Caeleste	own about page states a team of over 45 people (below the 50-employee bar); founded 2006 in Mechelen
+4DS Memory	www.4dsmemory.com answered HTTP 429 (refusal); stayed away
+Baya Systems	own about page read (Santa Clara); headcount and funding counters are script-filled with no values in the HTML; no stated total found
+Wavetek Microelectronics	www.wavetek.com.tw gave no robots.txt answer (status 0); stayed away
+Canaan Inc.	own about page (canaan.io/about/): dedicated to developing and selling Bitcoin mining machines and related services (HQ Singapore); a mining-machine maker rather than a chip firm by its own description (human call: Ebang precedent)

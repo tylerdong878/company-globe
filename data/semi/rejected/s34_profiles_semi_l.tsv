@@ -1,0 +1,21 @@
+name	reason
+Raydium Semiconductor	Products not set: own English product pages (rad-ic.com/en-global/product/large-display and /amoled-display, read 2026-12-22) carry no part numbers in static text (script-rendered)
+Dynex Semiconductor	Products/founded not set: own product pages are device-type categories (IGBT modules, thyristors); About-Dynex timeline (read 2026-12-22) starts "1956 Dynex Lincoln operations started", a site start, not a founding year of Dynex Semiconductor Ltd
+Vanchip	Products not set: own homepage (vanchip.com, read 2026-12-22) has no part numbers in static text; no sitemap published
+Bestechnic	Products not set: own homepage (bestechnic.com, read 2026-12-22) has no part numbers in static text; no sitemap published
+Zinitix	Products not set: own homepage (zinitix.com, read 2026-12-22) has no part numbers in static text; no sitemap published
+Iron Device	Products not set: own homepage (irondevice.com, read 2026-12-22) has no part numbers in static text
+Toyo Tanso	Products not set: own page introduction/products.html (read 2026-12-22) lists application areas only
+Micro2Nano	Products not set: own Products-Solutions page (read 2026-12-22) gave no product names in static text
+UTAC	Products not set: sitemap (351 URLs, read 2026-12-22) shows service pages (test solutions) and event news only
+Ferrotec	Products not set: sitemap (181 URLs) English pages are company/IR pages; main-products page already read by wave 37
+Shanghai Belling	Products not set: own homepage (belling.com.cn, read 2026-12-22) has no part numbers in static text; no sitemap published
+Everbright Photonics	Products not set: own product list and product pages (everbrightphotonics.com/products_list.html, /product/32/, read 2026-12-22) carry no model names in static text
+GlobalWafers	Products not set: sitemap (1,517 URLs, read 2026-12-22) English pages are news, ESG and IR releases; product pages are wafer types only (epitaxial, annealed), as wave 28 found
+Celero Communications	Not set: site celero.inc found by web search (2026-12-22) but celero.inc/about/ answered 403 with a Cloudflare "Just a moment..." check; treated as a refusal, not retried; no data taken from search snippets
+Blaize	Founded not set: own company page (blaize.com/company/, read 2026-12-22) and an OrionVM press release give no founding year
+Eliyan	Founded not set: own news releases (GSA start-up award, NuLight, $50M strategic investment; read 2026-12-22) give no founding year
+Retym	Founded/products not set: own sitemap (33 URLs) holds the March 2025 launch release (no year or product name) and template project pages
+EdgeQ	Not reached further: edgeq.io publishes no sitemap (0 URLs, 2026-12-22)
+Lumilens	Not reached further: lumilens.com publishes no sitemap (0 URLs, 2026-12-22)
+Tongfu Microelectronics	Products not set: www.tfme.com homepage answered HTTP 430 (2026-12-22); treated as a refusal, sitemap list not used

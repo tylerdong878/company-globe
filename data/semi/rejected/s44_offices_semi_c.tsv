@@ -1,0 +1,67 @@
+name	reason
+LandMark Optoelectronics	own contact page gives two plants, both in Tainan (held city); its Taipei address is its stock-transfer agent (Hua Nan Securities); nothing new
+VIA Labs	own contact pages give the Xindian (New Taipei) head office; the Taipei Chongqing S. Rd address is a stock-agent address shared with another firm; nothing new
+LeRain Technology	own contact page gives the Zhonghe (New Taipei) office; the Taipei Chongqing S. Rd address matches a stock-agent address; nothing new
+iCatch Technology	saved extract (wave 47 scan) has only the Baoshan, Hsinchu head office; nothing added
+Dongwoon Anatech	footprint page names regional offices in the US, Europe, China, Taiwan and Japan but the saved HTML extract gives no cities or addresses (map rendered by script); nothing added
+Korea Circuit	own plants are all in Ansan (held city); its overseas network page lists individual contact persons (personal e-mail, a residential-looking Scottsdale address), not offices; nothing added
+YEST	own site-guide page gives only the Pyeongtaek head office / R&D centre; nothing new
+Silicon Craft Technology	own contact page gives only the Bangkok head office; nothing new
+Multibeam	contact page says 'additional offices in Texas, Japan & Taiwan' without cities or addresses; nothing added
+LOT Vacuum	own site page gives only the Osan head office; nothing new
+Grand Process Technology	own contact page gives only the Hsinchu head office; nothing new
+Imagis Technology	own contact page gives only the Suwon office; nothing new
+Ram Technology	saved extract of its sites page has no addresses (content not in HTML); nothing added
+3ALogics	saved extract of its location page has no addresses; nothing added
+Zaram Technology	saved extract of its contact page has no addresses; nothing added
+Ferroelectric Memory Company	saved extract of its contact page has no addresses; nothing added
+HyperAccel	saved extract of its contact page has no addresses; its greetinghr careers host is barred; nothing added
+SMEE	saved extract of its contact page gives only the Shanghai Zhangjiang head office; nothing new
+Electro Static Technology	own site gives the head office and plant 2, both in Osan (held city); nothing new
+ISC	saved extract of its contact page gives only the Seongnam head office; nothing new
+Sagence AI	own contact page gives only the Santa Clara address; nothing new
+Beijing E-Town Semiconductor Technology	saved extract of its contact page gives only the Beijing head office; nothing new
+Scintil Photonics	saved extract of its contact page has no addresses; nothing added
+Samyang NC Chem	saved extract has no site list; nothing added
+Micro2Nano	saved extract has no site list; nothing added
+Volantis	saved extract of its contact page has no addresses; nothing added
+Iron Device	saved extract has no site list; nothing added
+NEMStek	saved extract has no site list; nothing added
+Jih Lin Technology	own location page lists five sites, all in Kaohsiung (held city); nothing new
+Brite Semiconductor	global-offices page content is script-rendered (not in the HTML); only the Shanghai head office; nothing added
+Sensortek Technology	own pages give the Hsinchu head office; the Taipei address is its stock-transfer agent; nothing new
+IntelliEPI	only other address on its site is its stock agent (Concord Securities, Taipei); nothing new
+ASIX Electronics	own contact page gives only the Hsinchu Science Park head office; nothing new
+CVD Equipment	addresses on its site are distributors/representatives, not its own offices; nothing added
+Anapass	own site gives only the Seoul head office; nothing new
+Semitronix	no robots.txt answer for www.semitronix.com; stayed away
+Skyverse Technology	www.skyverse.cn answered HTTP 418 to the homepage request (treated as a refusal); nothing fetched further
+China Wafer Level CSP	homepage has no office list; next request (site nav script) came back empty, treated as a refusal (wlcsp.com in refusal memory); nothing added
+Kepler Computing	homepage (keplercompute.com) has no office or contact links with addresses; nothing added
+AXELL	own company outline gives only the Tokyo (Akihabara UDX) head office; nothing new
+GlobalWafers	contact and group-profile pages carry the site list in script-rendered content (not in the HTML); only the Hsinchu head office address; nothing added
+Smart Photonics	own company and contact pages give only the Eindhoven site; nothing new
+poLight	own about and contact pages give no site list beyond the head office; nothing added
+Takatori	company page lists domestic sites only through script-built links (none in the HTML); nothing added
+Telechips	homepage is script-built (no office links in the HTML); nothing added
+ASICLAND	own about/contact pages (saved extract) give no addresses beyond the head office; nothing added
+SEMIFIVE	own contact and about pages (saved extract) give no office addresses; nothing added
+Atomera	own contact page (saved extract) gives no site list; nothing added
+Valens Semiconductor	homepage mentions global offices without cities; no contact page link found; nothing added
+Gudeng Precision	service-locations page in the saved extract has no addresses (content not in the HTML); nothing added
+Novosense	homepage is script-built (no location links in the HTML); nothing added
+Anji Microelectronics	homepage had no location/contact links in the HTML; nothing added
+Dosilicon	homepage had no location/contact links in the HTML; nothing added
+Biren Technology	homepage had one about link and no office list; nothing added
+Black Semiconductor	own pages give only the Aachen site; nothing new
+Substrate	own pages give no site list; Ashby board (api.ashbyhq.com, slug substrate) shows 7 postings, all San Francisco (held city); nothing new
+ADTechnology	saved homepage and overview extract give no site list; nothing added
+MPI Corporation	contact page text is script-rendered (no addresses in the HTML); nothing added
+Orient Semiconductor Electronics	contact page gives only its stock agent address (Taipei Chongqing S. Rd); nothing added
+Montage Technology	contact page gives only the Shanghai head office; nothing new
+Nexchip	contact page gives only the Hefei head office; nothing new
+Espressif Systems	about page redirected to a product page; footer gives only the Shanghai head office; nothing new
+Yangjie Technology	contacts pages returned HTTP 200 with no text (possible script challenge); domain added to refusal memory; nothing added
+ESMT	no robots.txt answer for www.esmt.com.tw; stayed away
+Realtek	homepage has no location/contact links in the HTML; nothing added
+Silicon Box	own about page gives only the Singapore (Tampines) address; nothing new

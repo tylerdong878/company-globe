@@ -1,0 +1,16 @@
+name	reason
+GlobalWafers	Own product menu (sas-globalwafers.com/en/products/, 2026-12-20) lists only wafer types (Polished, Epitaxial, Annealed, Diffusion, SOI, Compound Wafer, Silicon Ingot): generic material names, no brand or model names
+Tongfu Microelectronics	Own product pages (tfme.com, /product/55.html) list package families only (基板类封装, 晶圆级封装, 框架类封装, 存储级封装): generic; page body is script-rendered
+King Yuan Electronics	Own homepage (kyec.com.tw) lists test-service categories only (logic/mixed-signal, RF, SoC, MEMS testing): generic; founded/employees already present (zh.wikipedia infobox 1987, ~7,100)
+Yangjie Technology	Own product menu (21yangjie.com) lists device categories only (Schottky diodes, SiC MOSFET, IGBT, rectifier bridges): generic, no series names
+Allegro MicroSystems	Own product pages (/en/products, /en/products/sense) show only Sensors/Regulators/Drivers in static HTML; product families are script-rendered; en.wikipedia titles Allegro_MicroSystems and Allegro_Microsystems both 404
+Sanken Electric	Product lineup site is script-rendered (en/product/index.html 404); ja.wikipedia infobox gives 設立 1946 and 8,534 employees (2024-03-31), both already present; no founders named
+Ferrotec	Own /en/products/ returned an empty static page; ja.wikipedia フェローテックホールディングス infobox gives 設立 1980 and 15,983 employees (2025-03-31), both already present; no founders named
+Nexchip	Own homepage (nexchip.com.cn) returned no static links; not pursued
+Veeco	Own product menu (veeco.com, 2026-12-20; /products/ 404) names system types only (MOCVD Systems, MBE Systems, Ion Beam, ALD): generic, no product names in static HTML
+Sequans Communications	Own product menu (sequans.com, 2026-12-20; /products/ 404) names categories only (LTE-M/NB-IoT, LTE Cat 1bis, Cat 4 chipsets and modules, RF transceiver): no product names in static HTML
+Sivers Semiconductors	Own about-us page (2026-12-20) static HTML holds no founding year; no Wikipedia title tried
+Micro-Mechanics	Own about-us page (2026-12-20) shows template placeholder text ("John Doe, Founder and Chief Executive Officer"); not usable
+Acconeer	Own /about-us/ returned 404; not pursued further
+Blaize	Own /about/ returned 404; not pursued further
+SEALSQ	Own /about returned 404; not pursued further

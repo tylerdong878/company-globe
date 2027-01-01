@@ -1,0 +1,51 @@
+name	reason
+Magnachip Semiconductor	careers page /kr/about-us/career/jobs/ loads a JobBoardWP list by script; the plugin's REST list https://www.magnachip.com/wp-json/wp/v2/jb-job (2026-12-27) holds one published posting, '[Job Opening] R&D Position for SiC Power Device', dated 2025-12-19; a single year-old posting for a firm of ~900 may be stale or partial, so not counted (human check)
+Alpha and Omega Semiconductor	job board aosmd.applicantpro.com: robots.txt answered 503 (2026-12-27), so stay away; no other board found
+IMS Nanofabrication	jobs page https://www.ims.co.at/karriere/jobs/ embeds a SmartRecruiters widget (company_code IMSNanofabricationGmbH); api.smartrecruiters.com's robots.txt disallows ClaudeBot and anthropic-ai, so the list was not read
+Blaize	careers page https://www.blaize.com/careers/ links only 'All Job Listings' on LinkedIn (blocked/barred); no other board
+Kneron	careers pages https://www.kneron.com/careers/ (9 roles, San Diego) and /tw/careers/ (21 roles, Taipei) are static lists that still include fall-2024 campus open-house postings (陽明交大 2024秋季 Open House), so the lists look stale; not counted (human check)
+VIGO Photonics	job offers page https://vigophotonics.com/about-us/career/job-offers/ shows no offers in its HTML, only a general eRecruiter application form; any list may be script-loaded, so no count (not read further)
+PSK	board psk.recruiter.co.kr (linked from the careers page) is a script-rendered Next.js app with no list in its HTML; no public list API used
+PSK Holdings	same recruiter.co.kr board family as PSK (psk.recruiter.co.kr), script-rendered; not read
+KCTech	careers link goes to kc-group.recruiter.co.kr, the KC group-wide board (script-rendered); a parent group board is never counted for a unit; not read
+Hailo	careers page https://hailo.ai/company-overview/careers/ loads its job list by script (empty jobs container in HTML); no board found in the HTML
+Okmetic	careers page https://www.okmetic.com/work-with-us/ links an open-positions section but no list or job board was in its HTML; not counted
+Riber	careers page https://www.riber.com/careers/ shows no job list in its HTML (only the equality index text); not counted
+LFoundry	careers page https://www.lfoundry.com/en/careers has no job list or board link in its HTML; not counted
+EM Microelectronic	www.emmicroelectronic.com robots.txt gave no answer (status 0): stay away
+Navitas Semiconductor	homepage https://navitassemi.com/ returned a 1 KB script shell with no links; not read further
+Changchuan Technology	careers site https://career.hzcctech.com/ is a script-only app (no list or API seen in its HTML); not read
+Photronics	careers center splits by region; only the North America page links a board (ADP Workforce Now), so that board would be partial for a firm mostly in Asia; not counted
+Phison	HQ jobs page links a 104.com.tw board (never-contact); the US page (phisonenterprise.com) alone would be partial; not counted
+Egis Technology	join-us page https://www.egistec.com/join-us/ shows postings with an application deadline of October 31, 2024 (stale); not counted
+ASICLAND	recruit site https://recruit.asicland.com/ (linked from /talents) shows no postings in its HTML (list script-loaded); not read
+Leeno Industrial	careers page https://leeno.com/careers/career-five/ has no job list in its HTML
+Chips&Media	careers page https://chipsnmedia.com/en/career/index has no job list in its HTML
+Imagis Technology	careers page https://imagis.co.kr/careers is a script shell (24 characters of text)
+Dongwoon Anatech	careers link redirects to https://www.dwanatech.com/culture, which has no job list
+AP Memory	careers page links only a 104.com.tw board (never-contact)
+VIA Labs	careers page links only 104.com.tw boards (never-contact)
+MPI Corporation	careers page links only a 104.com.tw board (never-contact)
+Qualitas Semiconductor	careers page https://www.q-semi.com/careers answered 404 (2026-12-27)
+Nanya Technology	jobs pages under https://www.nanya.com/en/Jobs show no job list in their HTML
+Himax Technologies	jobs page https://www.himax.com.tw/contact/jobs/ has no job list in its HTML
+Gigaphoton	careers page https://www.gigaphoton.com/careers has no job list in its HTML
+KESM Industries	careers page https://kesmi.com/careers/ has no job list in its HTML
+Inari Amertron	careers page https://www.inari-amertron.com/career/ gives only an application e-mail address, no list
+Ichor	careers page https://www.ichorsystems.com/career has no job list or board link in its HTML
+SEMES	board https://semes.careerlink.kr is a script-only app (no list in HTML)
+GlobalWafers	careers page https://www.sas-globalwafers.com/careers-tw/ has no job list or board link in its HTML
+Axiado	careers page https://axiado.com/careers/ has no job list or board link in its HTML
+Scintil Photonics	hiring page https://www.scintil-photonics.com/hiring has no job list (Wix page, apply buttons only)
+nEye	join-us page https://www.neye.ai/join-us has no job list in its HTML
+Stathera	careers page https://stathera.com/careers is a script shell (156 characters of text)
+Sivers Semiconductors	careers page shows an Open Positions heading but no list in its HTML
+Smart Photonics	careers page https://smartphotonics.nl/careers has no list in its HTML (FAQ and talent pool only)
+Beneq	careers page http://beneq.com/careers/ shows an Open positions heading but no list in its HTML
+Samco	careers page https://www.samcointl.com/careers/ has no job list in its HTML
+Lightelligence	join-us page has no job list in its HTML
+Oppstar	jobs page https://www.oppstar.com.my/jobs (Wix) has no list in its HTML
+M31 Technology	join-us page https://www.m31tech.com/careers/join-us/ has no job list in its HTML
+OPENEDGES Technology	positions page https://www.openedges.com/positions (Wix) shows no posts
+ASMPT	careers page https://www.asmpt.com/en/career/ has no job list or board link in its static HTML
+Silicon Box	careers link goes to the MyCareersFuture company page, a script-only app (no list in HTML); not read further

@@ -1,0 +1,29 @@
+name	reason
+Powertech Technology	About page says "over 18,000 employees world wide" (lower bound, not N+); not recorded
+Taiwan Semiconductor	Company profile says "over 1,500 employees" (lower bound); not recorded
+Sitronix Technology	History page says "over 600 people" (lower bound, undated narrative); not recorded
+VIGO Photonics	About page says ">200 employees" (lower bound); not recorded
+Phison	About page counter renders 0 in HTML (script-filled); Wikipedia infobox 4000 has no citation
+Nuvoton	Wikipedia infobox 1,678 has no citation or date
+Vanguard International Semiconductor	Wikipedia infobox 6943 has no citation or date
+SilTerra	Wikipedia infobox 1500 has no citation or date
+MKS	Wikipedia infobox "10,000 (2024)" is marked citation needed
+Stella Chemifa	ja Wikipedia infobox 761 (31 Mar 2018) is stale and its citation was not captured; its own 2026年3月期 有価証券報告書 (stella-chemifa.co.jp/ir/securities/files/yhq4_2026.pdf) gives no extractable text (pdftotext returned ~100 chars; likely copy-protected); not worked around
+TESEC	ja Wikipedia infobox 219 (Mar 2019) is stale and its citation was not captured; tesec.co.jp/ir/ returned HTTP 500
+Axcelis Technologies	Wikipedia infobox 1,004 (2020) is stale
+Oppstar	Home page says "over 280 employees" (lower bound); not recorded
+Acconeer	Company page says "over 50 people" (lower bound); not recorded
+Samco	Company overview says "nearly 200 employees" (approximate upper bound); not recorded; 2026 有価証券報告書 on samco.co.jp gives no extractable text (likely copy-protected); ja Wikipedia 173 (31 Jul 2022) is stale
+Greatek Electronics	About page figure "more than 18,000 employees" is the PTI Group total, not Greatek
+Dynex Semiconductor	Companies House full accounts (to 31 Dec 2025) are image-only PDFs; no text to read
+Pragmatic Semiconductor	Companies House full accounts (to 31 Dec 2025) are image-only PDFs; no text to read
+Paragraf	Companies House group accounts (to 31 Dec 2025) are image-only PDFs; no text to read
+Edwards Vacuum	Companies House entity Edwards Limited is only the UK company of an Atlas Copco unit; not used
+Ibiden	ibiden.co.jp/ir/library/securities/ has no PDF links in its HTML; ja Wikipedia 12,958 consolidated has no date or captured citation
+Tekscend Photomask	tekscend.com/ir/ pages list no securities report in HTML
+Kaynes Semicon	site lists only MGT-7 annual returns; no headcount found
+Faraday Technology	Wikipedia infobox 950 has no citation or date
+Silicon Integrated Systems	Wikipedia infobox 1000 has no citation or date
+ASIX Electronics	Wikipedia infobox "75 people (2025)": citation not captured, not verified
+Impinj	impinj.com disallows us in robots.txt (round 3); Wikipedia 241 (2024) not usable without a verified citation
+Japan Electronic Materials	note only: ja Wikipedia gives 連結 1,234名 (2026年3月期) but its citation was not captured; 1,154 (Mar 2025) from the firm's own report was used

@@ -1,0 +1,78 @@
+name	reason
+Cadence Design Systems	robots.txt disallows our agents (ROBOTS_DENY(200)); site not read
+Diodes Incorporated	robots.txt disallows our agents (ROBOTS_DENY(200)); site not read
+MACOM	robots.txt disallows our agents (ROBOTS_DENY(200)); site not read
+Impinj	robots.txt disallows our agents (ROBOTS_DENY(200)); site not read
+Pixelworks	robots.txt disallows our agents (ROBOTS_DENY(200)); site not read
+Microchip Technology	homepage returned HTTP 403; no address read
+Silicon Labs	homepage returned HTTP 403; no address read
+Lam Research	homepage returned HTTP 403; no address read
+Monolithic Power Systems	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+Applied Materials	homepage returned HTTP 403; no address read
+Unconventional AI	robots.txt disallows our agents (ROBOTS_DENY(200)); site not read
+Celero Communications	no website in targets.tsv (or homepage fetch failed); not checked
+Sandisk	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+Ceres	no website in targets.tsv (or homepage fetch failed); not checked
+Halo Industries	no website in targets.tsv (or homepage fetch failed); not checked
+Polaris Electro-Optics	no website in targets.tsv (or homepage fetch failed); not checked
+Atomera	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+Broadcom	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+Qualcomm	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+Substrate	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+KLA	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+Altera	homepage returned HTTP 403; no address read
+Groq	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+Aehr Test Systems	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+Amlogic	homepage returned HTTP 500; no address read
+Volantis	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+Tensordyne	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+Ayar Labs	homepage returned HTTP 202; no address read
+Eliyan	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+Siemens EDA	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+Analog Devices	robots.txt disallows our agents (ROBOTS_DENY(0)); site not read
+Lapis Semiconductor	no website in targets.tsv (or homepage fetch failed); not checked
+Tekscend Photomask	no website in targets.tsv (or homepage fetch failed); not checked
+EdgeCortix	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text (site lists US and India offices only on homepage; Tokyo HQ address not in extract)
+Olix	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+Pragmatic Semiconductor	homepage returned HTTP 202; no address read
+Inficon	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+Edwards Vacuum	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+D-Robotics	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+Taalas	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text
+Kalray	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text (contact page extract showed US and Sophia-Antipolis offices only, not the Montbonnot HQ)
+RS Technologies	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text (contact page names the head office by phone only)
+STMicroelectronics	robots.txt disallows our agents (ROBOTS_DENY(0)); site not read
+EM Microelectronic	robots.txt disallows our agents (ROBOTS_DENY(0)); site not read
+Formosa Advanced Technologies	no website in targets.tsv (or homepage fetch failed); not checked
+Greatek Electronics	no website in targets.tsv (or homepage fetch failed); not checked
+Advanced Micro Foundry	no website in targets.tsv (or homepage fetch failed); not checked
+FocalTech Systems	no website in targets.tsv (or homepage fetch failed); not checked
+Foxsemicon Integrated Technology	no website in targets.tsv (or homepage fetch failed); not checked
+SilTerra	robots.txt disallows our agents (ROBOTS_DENY(200)); site not read
+Unisem	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text extract
+Mobileye	contact page extract lists Matam (Haifa), Detroit, Dusseldorf, China and Tokyo offices; the Jerusalem HQ line was not in the extract
+RichWave Technology	no website in targets.tsv (or homepage fetch failed); not checked
+Sonix Technology	no website in targets.tsv (or homepage fetch failed); not checked
+Nordic Semiconductor	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text extract
+NXP Semiconductors	homepage returned HTTP 404; no address read
+Nexperia	homepage returned HTTP 403; no address read
+Weebit Nano	contact page extract lists Germany, US and Australia offices; the Hod HaSharon HQ line was not in the extract
+Holtek Semiconductor	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text extract
+Chain Reaction	no website in targets.tsv (or homepage fetch failed); not checked
+ELAN Microelectronics	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text extract
+Camtek	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text extract
+Wiliot	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text extract
+ams OSRAM	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text extract
+Melexis	homepage returned HTTP 403; no address read
+NeuReality	robots.txt disallows our agents (ROBOTS_DENY_REDIRECT(unconv.ai)); site not read
+ASE Technology Holding	homepage returned HTTP 403; no address read
+Bosch Semiconductors	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text extract
+Micro-Mechanics	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text extract
+Speedata	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text extract
+Phison	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text extract
+Euclyd	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text extract
+Morse Micro	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text extract
+Xsight Labs	homepage returned HTTP 429; no address read
+Acrab	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text extract
+poLight	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text extract
+Tower Semiconductor	homepage and up to 2 contact/about pages fetched; no HQ street address found in JSON-LD or page text extract

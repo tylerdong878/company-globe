@@ -1,0 +1,167 @@
+name	reason
+ETS Asset Management Factory	[quant] Pozuelo de Alarcón, ES: CartoCiudad: no portal 2 match (no result)
+Futures First	[quant] Montreal, CA: no street number in address
+Boltz	[ai] London, GB: no full postcode in address; postcodes.io needs one
+Conveo	[ai] Antwerp, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+Insilico Medicine	[ai] Hong Kong, HK: ALS: no building match (MULTI-STOREY CAR PARK)
+Neural Concept	[ai] Lausanne, CH: no street number in address
+ArianeGroup	[aero] Le Haillan, FR: no house number in address
+iPronics	[ai] Valencia, ES: no portal number in address
+Darktrace	[ai] Vancouver, CA: NRCan: no street-number match (West Georgia Street, Vancouver, British Columbia/INTERPOLATED_CENTROID)
+Cohere	[ai] London, GB: no full postcode in address; postcodes.io needs one
+Robovision	[ai] Ghent, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+Model ML	[ai] Hong Kong, HK: ALS: no building match (STANLEY 11)
+Beyond Gravity	[aero] Bern, CH: no street number in address
+GMV	[aero] Boecillo, ES: no portal number in address
+Databricks	[ai] Vancouver, CA: NRCan: no street-number match (West Georgia Street, Vancouver, British Columbia/INTERPOLATED_CENTROID)
+Dexory	[ai] London, GB: no full postcode in address; postcodes.io needs one
+Spott	[ai] Leuven, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+SenseTime	[ai] Hong Kong, HK: ALS: no building match (HONG KONG SCIENCE MUSEUM)
+Beyond Gravity	[aero] Emmen, CH: no street number in address
+ArianeGroup	[aero] Saint-Médard-en-Jalles, FR: no house number in address
+GMV	[aero] Seville, ES: no portal number in address
+EliseAI	[ai] Toronto, CA: NRCan: no street-number match (357 Highway & Route 357, Clanwilliam, Manitoba/LOCATION)
+Dexory	[ai] Wallingford, GB: no full postcode in address; postcodes.io needs one
+Beyond Gravity	[aero] Nyon, CH: no street number in address
+GMV	[aero] L'Hospitalet de Llobregat, ES: no portal number in address
+Harvey	[ai] Toronto, CA: NRCan: no street-number match (Toronto Lake, Thunder Bay, Ontario (Lake)/LOCATION)
+Granola	[ai] London, GB: no full postcode in address; postcodes.io needs one
+FN Herstal	[aero] Herstal, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+Coupang	[tech] Hong Kong, HK: ALS: no building match (WANCHAI HSE)
+ArianeGroup	[aero] Vernon, FR: no house number in address
+GMV	[aero] Valencia, ES: CartoCiudad: no portal 58 match (AVENIDA CORTS VALENCIANES 18, València; AVENIDA CORTS VALENCIANES 28, València)
+Humanoid	[ai] Burnaby, CA: NRCan: no street-number match (Silver Drive, Burnaby, British Columbia/INTERPOLATED_CENTROID)
+GMV	[aero] Brussels, BE: no house number in address
+Futu	[tech] Hong Kong, HK: ALS: no building match (no result)
+ZuriQ	[quantum] Zurich, CH: geo.admin.ch: no address match (Otto-Stern-Weg 1 8049 Zürich)
+ArianeGroup	[aero] Vert-le-Petit, FR: no house number in address
+GMV	[aero] Zaragoza, ES: no portal number in address
+Ideogram	[ai] Toronto, CA: NRCan: no street-number match (Highway 320 & Rocky Bay Road & Route 320, Pondville, Nova Scotia/LOCATION)
+Model ML	[ai] London, GB: no full postcode in address; postcodes.io needs one
+John Cockerill Defense	[aero] Ans, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+Logitech	[tech] Lausanne, CH: no street number in address
+Daher	[aero] Orly, FR: IGN: no housenumber match (Avenue de l’Union 94310 Orly / street)
+GMV	[aero] Nigrán, ES: no portal number in address
+Luminance	[ai] Vancouver, CA: NRCan: no street-number match (Seymour Boulevard & Seymour Court, North Vancouver, British Columbia/LOCATION)
+SABCA	[aero] Lummen, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+Nexthink	[tech] Lausanne, CH: no street number in address
+Elixir Aircraft	[aero] La Rochelle, FR: no house number in address
+ITP Aero	[aero] Zamudio, ES: CartoCiudad: no portal 300 match (no result)
+RBC Borealis	[ai] Toronto, CA: NRCan: no street-number match (777 Highway & Route 777, Westlock County, Alberta/LOCATION)
+Reflection AI	[ai] London, GB: no full postcode in address; postcodes.io needs one
+Sonaca	[aero] Gosselies, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+Figeac Aéro	[aero] Figeac, FR: no house number in address
+Satellogic	[aero] Barcelona, ES: CartoCiudad: no portal 8 match (no result)
+RBC Borealis	[ai] Montreal, CA: NRCan: no street-number match (Saint-Urbain, Saint-Urbain; Charlevoix, Quebec (Village)/LOCATION)
+Signal AI	[ai] London, GB: no full postcode in address; postcodes.io needs one
+Spacebel	[aero] Liège, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+GMV	[aero] Toulouse, FR: IGN: no housenumber match (Toulouse / municipality)
+Satlantis	[aero] Leioa, ES: no portal number in address
+RBC Borealis	[ai] Vancouver, CA: NRCan: no street-number match (West Georgia Street, Vancouver, British Columbia/INTERPOLATED_CENTROID)
+Spacebel	[aero] Hoeilaart, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+Hemeria	[aero] La Seyne-sur-Mer, FR: IGN: no housenumber match (chemin de la farlede 83500 La Seyne-sur-Mer / street)
+Sonaca	[aero] Getafe, ES: no portal number in address
+Recursion	[ai] Montreal, CA: NRCan: no street-number match (Saint-Urbain, Saint-Urbain; Charlevoix, Quebec (Village)/LOCATION)
+Terra Drone	[aero] Antwerp, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+Howmet Aerospace	[aero] Dives-sur-Mer, FR: no house number in address
+Sonaca	[aero] Boecillo, ES: CartoCiudad: no portal 8 match (no result)
+Spellbook	[ai] St. John's, CA: NRCan: no street-number match (99 Airport Access Road, Saint John, New Brunswick/INTERPOLATED_POSITION)
+ASML	[semi] Leuven, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+Howmet Aerospace	[aero] Gennevilliers, FR: no house number in address
+Sonaca	[aero] Vitoria-Gasteiz, ES: CartoCiudad: no portal 2 match (no result)
+Superhuman	[ai] Vancouver, CA: NRCan: no street-number match (353 Highway & 353+468 Highway & Route 353, Elton, Manitoba/LOCATION)
+Goodix	[semi] Leuven, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+Howmet Aerospace	[aero] Toulouse, FR: no house number in address
+Sonaca	[aero] Miranda de Ebro, ES: CartoCiudad: no portal 22 match (no result)
+Babcock International	[aero] Ottawa, CA: no street number in address
+Innoscience	[semi] Leuven, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+KNDS	[aero] Bourges, FR: IGN: no housenumber match (Route de Guerry 18000 Bourges / street)
+Sonaca	[aero] Puerto Real, ES: no portal number in address
+Bombardier	[aero] Mississauga, CA: no street number in address
+CAE	[aero] Oxford, GB: no full postcode in address; postcodes.io needs one
+Synopsys	[semi] Leuven, BE: no house number in address
+KNDS	[aero] Limoges, FR: no house number in address
+iPronics	[semi] Valencia, ES: CartoCiudad: no portal 2 match (no result)
+CAE	[aero] Montreal, CA: NRCan: no street-number match (Chemin De La Côte-De-Liesse & Montée De Liesse, Montréal, Quebec/LOCATION)
+X-FAB	[semi] Tessenderlo-Ham, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+Korea Aerospace Industries	[aero] Blagnac, FR: IGN: no housenumber match (17 Avenue Didier Daurat 31700 Blagnac / housenumber)
+Semidynamics	[semi] Barcelona, ES: CartoCiudad: no portal 20 match (AVINGUDA JOSEP TARRADELLAS 21, Barcelona; AVINGUDA JOSEP TARRADELLAS 23, Barcelona)
+Draganfly	[aero] Saskatoon, CA: NRCan: no street-number match (235 Rue 5e Est, East Broughton, Quebec/INTERPOLATED_POSITION)
+Mazagon Dock Shipbuilders	[aero] Paris, FR: IGN: no housenumber match (Paris 15e Arrondissement / municipality)
+Bentley Systems	[tech] Madrid, ES: CartoCiudad: no portal 280 match (no result)
+Howmet Aerospace	[aero] Laval, CA: NRCan: no street-number match (Autoroute Des Laurentides, Laval, Quebec/INTERPOLATED_CENTROID)
+Odoo	[tech] Ramillies, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+MTU Aero Engines	[aero] Châtellerault, FR: no house number in address
+Cegid	[tech] Madrid, ES: CartoCiudad: no portal 8 match (no result)
+Héroux-Devtek	[aero] Longueuil, CA: no street number in address
+indie Semiconductor	[semi] Edinburgh, GB: no full postcode in address; postcodes.io needs one
+Odoo	[tech] Louvain-la-Neuve, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+The Exploration Company	[aero] Mérignac, FR: IGN: no housenumber match (Rue Marcel Issartier 33700 Mérignac / street)
+Cegid	[tech] Barcelona, ES: CartoCiudad: no portal 64 match (no result)
+Diraq	[quantum] Cambridge, GB: no full postcode in address; postcodes.io needs one
+Odoo	[tech] Antwerp, BE: outside Brussels-Capital Region; no allowed Belgian geocoder there
+Arm	[semi] Sophia Antipolis, FR: IGN: no housenumber match (Avenue Roumanille 06410 Biot / street)
+Delivery Hero	[tech] Barcelona, ES: no portal number in address
+Magellan Aerospace	[aero] Mississauga, CA: NRCan: no street-number match (Derry Road East, City Of Mississauga, Ontario/INTERPOLATED_CENTROID)
+Dolphin Semiconductor	[semi] Meylan, FR: IGN: no housenumber match (2a Chemin du Pré Carré 38240 Meylan / housenumber)
+Infor	[tech] Madrid, ES: CartoCiudad: no portal 95 match (no result)
+SSC Space	[aero] Lethbridge, CA: error TypeError("string indices must be integers, not 'str'")
+AVEVA	[tech] London, GB: no full postcode in address; postcodes.io needs one
+MEMSCAP	[semi] Bernin, FR: no house number in address
+Infor	[tech] Barcelona, ES: CartoCiudad: no portal 140 match (no result)
+Volatus Aerospace	[aero] Vaughan, CA: NRCan: no street-number match (Autoroute 427 & Highway 427 & Highway 7 & Route 7, City Of Vaughan, Ontario/LOCATION)
+Broadridge Financial Solutions	[tech] London, GB: no full postcode in address; postcodes.io needs one
+Rambus	[semi] Aix-en-Provence, FR: IGN: no housenumber match (Avenue  Jean-René Guillibert Gautier de la Lauzière 13290 Aix-en-Provence / street)
+Odoo	[tech] Valencia, ES: CartoCiudad: no portal 58 match (no result)
+Dolphin Semiconductor	[semi] Montreal, CA: no street number in address
+Canva	[tech] London, GB: no full postcode in address; postcodes.io needs one
+SEALSQ	[semi] Meyreuil, FR: no house number in address
+Rakuten Group	[tech] Barcelona, ES: CartoCiudad: no portal 60 match (no result)
+PDF Solutions	[semi] Vancouver, CA: error TypeError("string indices must be integers, not 'str'")
+Ciena	[tech] Belfast, GB: no full postcode in address; postcodes.io needs one
+Soitec	[semi] Bernin, FR: no house number in address
+Sage Group	[tech] Barcelona, ES: CartoCiudad: no portal 111 match (no result)
+Qualcomm	[semi] Vancouver, CA: NRCan: no street-number match (Virtual Way, Vancouver, British Columbia/INTERPOLATED_CENTROID)
+Embracer Group	[tech] Nottingham, GB: no full postcode in address; postcodes.io needs one
+Synaptics	[semi] Biot, FR: IGN: no housenumber match (Avenue Roumanille 06410 Biot / street)
+Sage Group	[tech] Madrid, ES: CartoCiudad: no portal 19 match (no result)
+Rambus	[semi] Vancouver, CA: NRCan: no street-number match (Virtual Way, Vancouver, British Columbia/INTERPOLATED_CENTROID)
+Technoprobe	[semi] Rousset, FR: no house number in address
+ZTE	[tech] Madrid, ES: CartoCiudad: no portal 16 match (no result)
+Rambus	[semi] Montreal, CA: NRCan: no street-number match (Saint-Pierre, Saint-Pierre; Joliette, Quebec (Town)/LOCATION)
+VeriSilicon	[semi] Sophia Antipolis, FR: IGN: no housenumber match (Rue de Sophia-Antipolis 14200 Hérouville-Saint-Clair / street)
+Samsung Electronics Device Solutions	[semi] Montreal, CA: NRCan: no street-number match (Saint-Urbain, Saint-Urbain; Charlevoix, Quebec (Village)/LOCATION)
+IQM Quantum Computers	[quantum] Paris, FR: IGN: no housenumber match (Place du Palais Royal 75001 Paris / street)
+Semtech	[semi] Richmond, CA: error TypeError("string indices must be integers, not 'str'")
+Quandela	[quantum] Palaiseau, FR: IGN: no housenumber match (Boulevard Thomas Gobert 91120 Palaiseau / street)
+Stathera	[semi] Montreal, CA: NRCan: no street-number match (400 Boulevard De Maisonneuve Ouest, Montréal, Quebec/INTERPOLATED_POSITION)
+Bentley Systems	[tech] Paris, FR: no house number in address
+Manhattan Associates	[tech] Paris, FR: no house number in address
+SS&C Technologies	[tech] London, GB: no full postcode in address; postcodes.io needs one
+1QBit	[quantum] Vancouver, CA: NRCan: no street-number match (West Pender Street, Vancouver, British Columbia/INTERPOLATED_CENTROID)
+Tipalti	[tech] London, GB: no full postcode in address; postcodes.io needs one
+BTQ Technologies	[quantum] Vancouver, CA: NRCan: no street-number match (West Georgia Street, Vancouver, British Columbia/INTERPOLATED_CENTROID)
+Xero	[tech] London, GB: no full postcode in address; postcodes.io needs one
+Quandela	[quantum] Montreal, CA: error TypeError("string indices must be integers, not 'str'")
+Xero	[tech] Manchester, GB: no full postcode in address; postcodes.io needs one
+Xanadu	[quantum] Toronto, CA: error TypeError("string indices must be integers, not 'str'")
+Xero	[tech] Milton Keynes, GB: no full postcode in address; postcodes.io needs one
+Arctic Wolf	[tech] Waterloo, CA: no street number in address
+Ciena	[tech] Ottawa, CA: error TypeError("string indices must be integers, not 'str'")
+Embracer Group	[tech] Montreal, CA: no street number in address
+Ericsson	[tech] Montreal, CA: error TypeError("string indices must be integers, not 'str'")
+Hopper	[tech] Montreal, CA: no street number in address
+iCapital	[tech] Toronto, CA: NRCan: no street-number match (Route 333, Shad Bay, Nova Scotia/INTERPOLATED_CENTROID)
+Kaseya	[tech] Vancouver, CA: NRCan: no street-number match (Glue Lake, Thunder Bay, Ontario (Lake)/LOCATION)
+Mews	[tech] Montreal, CA: no street number in address
+Nuvei	[tech] St. Catharines, CA: NRCan: no street-number match (Saint-Basile, Saint-Basile; Portneuf, Quebec (City)/LOCATION)
+Okta	[tech] Toronto, CA: NRCan: no street-number match (Toronto Lake, Thunder Bay, Ontario (Lake)/LOCATION)
+PointClickCare	[tech] Mississauga, CA: error TypeError("string indices must be integers, not 'str'")
+Proofpoint	[tech] Toronto, CA: error TypeError("string indices must be integers, not 'str'")
+Sage Group	[tech] Vancouver, CA: NRCan: no street-number match (Quinte West, Hastings; Northumberland, Ontario (City)/LOCATION)
+Samsung Electronics	[tech] Mississauga, CA: error TypeError("string indices must be integers, not 'str'")
+Shopify	[tech] Ottawa, CA: error TypeError("string indices must be integers, not 'str'")
+Tipalti	[tech] Vancouver, CA: error TypeError("string indices must be integers, not 'str'")
+Tipalti	[tech] Toronto, CA: no street number in address
+Workday	[tech] Vancouver, CA: NRCan: no street-number match (Quinte West, Hastings; Northumberland, Ontario (City)/LOCATION)
+Xero	[tech] Vancouver, CA: error TypeError("string indices must be integers, not 'str'")

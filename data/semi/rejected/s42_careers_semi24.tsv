@@ -1,0 +1,11 @@
+name	reason
+Jusung Engineering	own jobs board https://www.jusung.com/board/jobs read 2026-12-26: only one open entry, a standing 'always recruiting' posting (2024-01-01~2029-12-31); the others closed in 2024; no count written
+ESMT	careers page https://www.esmt.com.tw/tw/career/opportunity lists 6 'hot jobs' and sends the rest to 104.com.tw (refuses us): partial list, no count
+Biren Technology	join page links app.mokahr.com (never-contact list); no request sent there
+Axera	social-hiring page links zhaopin.axera-tech.com, whose robots.txt gave no answer (stay away); no count
+Camtek	careers page answered HTTP 200 with a 1-byte body in wave 45 (treated as a refusal); not contacted
+Alchip	Careers/job page says to see 'the following link' for job listings and gives only an HR email and office PDFs; no list found
+PSK	psk.recruiter.co.kr (linked from pskinc.com/career) /career/home and /career/jobs load the list by script; no public list API used; not finished at wrap-up
+Kokusai Electric	recruit/information/requirements lists 5 experienced-hire category pages (process, electricity, machine, soft, productionengineer); not read before wrap-up
+u-blox	job-openings page and its Gatsby page-data JSON hold no job list or ATS link; list loads by script; not finished at wrap-up
+NeuReality	never-contact list (wave 46 brief); skipped

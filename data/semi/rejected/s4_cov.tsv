@@ -1,0 +1,56 @@
+name	reason
+Kulicke & Soffa	HQ still not confirmed: investor.kns.com and kns.com pages fetched (2026-12-14) give Nasdaq KLIC and founding 1951 but no HQ city; contact page is script-rendered.
+Systems on Silicon Manufacturing (SSMC)	Singapore fab, JV of NXP and TSMC (ssmc.com, Wikipedia), but no stated headcount or listing; suggest adding Pasir Ris as an NXP/TSMC site instead.
+Fingerprint Cards	fpc.com now carries Precise Biometrics AB (Lund) after a merger; biometric solutions rather than a chip maker on the pages fetched.
+IDEX Biometrics	Own site: biometric cards for access and payment; a card maker, not a chip maker.
+Swissbit	Industrial flash storage products and security modules (memory-module maker, like Transcend/Apacer rejected earlier); Berlin plant has 200 staff.
+Mycronic	Täby, Nasdaq Stockholm, ~2,600 staff, but an electronics-production equipment group with four divisions; mask writers not shown as the largest line.
+Riber	Bezons MBE-equipment maker (own site, founded 1964) but listing and headcount not stated in fetched text.
+Evatec	Trübbach thin-film deposition equipment maker (own site) but no headcount, listing or funding found.
+Diotec Semiconductor	Heitersheim discrete-semiconductor maker (own site) but no headcount found.
+United Monolithic Semiconductors (UMS)	GaN/GaAs MMIC maker in Villebon-sur-Yvette (own site, since 1996) but no headcount or owner stated in fetched text.
+SCD SemiConductor Devices	Infrared detectors and laser diodes, HQ and fab at Leshem Industrial Park, Misgav (own site) but no headcount or owner stated; defence-linked, left for a human.
+Continental Device India (CDIL)	New Delhi head office, chipmaker since 1964 (own site) but no headcount found.
+RAMXEED	Renamed Fujitsu Semiconductor Memory Solution (own site); company page had no headcount, HQ or owner.
+Seiko NPC	Seiko Group semiconductor maker founded 1975 as Nippon Precision Circuits (own site) but HQ and headcount not in fetched pages.
+PEZY Computing	Tokyo HPC processor designer founded 2010 (own site, Wikipedia) but no headcount or funding found.
+Ajinomoto Fine-Techno	Kawasaki fine-chemicals company of the Ajinomoto Group (own site); semiconductor materials not shown as its main line.
+Freiberger Compound Materials	GaAs wafer maker in Freiberg (own site) but no headcount found; Wikipedia page 404.
+Aledia	MicroLED display technology (own site); display makers are excluded.
+Plessey	MicroLED displays and optical computing (own site); display technology, not chips.
+Mojo Vision	Micro-LED platform (own site; USD 75m Series B Prime Sep 2025, FinSMEs); display-adjacent, left for a human.
+Sondrel	sondrel.com redirects to aionsilicon.com/sondrel, which served HTTP 403.
+Tachyum	Homepage only; no headcount or funding found (FinSMEs REST has no post).
+Cambridge GaN Devices	Own site says over USD 65m raised in private and public investment, but no 2023+ round found in fetched sources; human check suggested.
+NeuroBlade	Own site: over USD 100m raised since 2018, Tel Aviv, but no round since 2023 found.
+Vayyar	Founded 2011, Yehud (own site, Wikipedia) but headcount on Wikipedia is undated and no 2023+ round found.
+Innatera	FinSMEs: EUR 15m and USD 21m Series A (2024); below USD 50m.
+Lumai	FinSMEs: over USD 10m (2025); below USD 50m.
+DustPhotonics	FinSMEs: USD 24m Series B follow-on (2024); no total of USD 50m+; site returned 202 with no content.
+Pliops	Site returned HTTP 202 with no content; FinSMEs REST had no 2023+ post.
+Quadric	quadric.io robots.txt disallows us; FinSMEs: USD 46m Series C (2026), below USD 50m.
+Panmnesia	panmnesia.com robots.txt disallows us; FinSMEs REST had no post.
+Akeana	akeana.com robots.txt gave no answer (stay away); FinSMEs REST had no post.
+GreenWaves Technologies	Robots.txt gave no answer (stay away).
+Sumitomo Electric Device Innovations	sedi.co.jp robots.txt gave no answer (stay away).
+Avalanche Technology	STT-MRAM maker, co-founded 2006 by Petro Estakhri (own site) but no headcount or funding found.
+Alif Semiconductor	No headcount or funding found on its site or FinSMEs.
+Saankhya Labs	Homepage had no readable facts.
+SkyeChip	Penang IP/IC design firm founded 2019 (own site); listing and headcount not stated in fetched text.
+Globetronics Technology	Bayan Lepas, Bursa 7022, over 500 staff (own site) but its business line was not described in fetched text.
+Cirtek Holdings	PSE-listed semiconductor subcontract manufacturer that also owns an antenna business (Quintel); largest line not confirmed.
+Aemulus	Homepage only; no facts beyond investor-page links.
+Mueon	FinSMEs: USD 65m Series A (Oct 2026) for a "modular semiconductor systems platform"; product category unclear, left for a human.
+Quandela	Photonic quantum computers (FinSMEs); quantum dataset, not semiconductors.
+Quobly	Silicon quantum computers (FinSMEs); quantum dataset.
+QuantWare	Quantum processors (FinSMEs); quantum dataset.
+Upscale AI	FinSMEs: USD 100m seed for an AI networking company; chip products not stated.
+Xscape Photonics	FinSMEs: USD 37m (2026); no stated total of USD 50m+.
+Netrasemi	FinSMEs: Rs 107 crore Series A (2025); below USD 50m.
+Hitachi Energy	Power-grid equipment group (Wikipedia); its semiconductor unit is not a separately named company in sources fetched.
+Majestic Labs	FinSMEs: USD 100m (Nov 2025) for memory-capacity servers for AI; servers, not chips.
+Rigaku Holdings	FinSMEs: X-ray technologies for semiconductor process control, USD 720m minority investment from Onto (Aug 2026); semiconductor metrology not shown as its largest line.
+EdgeCortix	Already held.
+Monarch Quantum	FinSMEs: integrated photonics hardware for quantum technologies (USD 55m, Apr 2026); quantum dataset.
+Cailabs	FinSMEs: Rennes photonics company (EUR 57m, Sep 2025); laser beam shaping and optical systems, not chips.
+DreamBig Semiconductor	dropped at merge: dreambigsemi.com now redirects to arm.com (absorbed by Arm), checked 2026-12-15

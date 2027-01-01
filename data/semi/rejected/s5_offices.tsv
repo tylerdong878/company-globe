@@ -1,0 +1,66 @@
+name	reason
+Enflame	Homepage returned 403 (2026-12-15); no other source tried.
+Semitronix	robots.txt disallows us.
+Puya Semiconductor	robots.txt disallows us.
+Weltrend Semiconductor	robots.txt returned 500; stayed away.
+Dosilicon	robots.txt disallows us.
+Oriental Semiconductor	robots.txt disallows us.
+Hanmi Semiconductor	Directions page (오시는 길) lists only Incheon head office and plants; brand/global.html 404.
+Taiwan Mask	HowToGo and BasisC pages give only two Hsinchu Science Park addresses (same city as HQ).
+Montage Technology	Contact page gives only the Shanghai head office.
+Ampere Computing	Contact page gives only the Santa Clara head office.
+Giantec Semiconductor	Contact page gives only a Shanghai address (same city as HQ).
+C*Core Technology	About page gives only the Suzhou head office.
+Espressif Systems	About page gives only the Shanghai head office.
+Primarius Technologies	Global branches page is script-rendered; no addresses in the text.
+Park Systems	Locations page is script-rendered; no addresses in the text.
+ESMT	Location page redirected to the homepage.
+Brite Semiconductor	Offices page shows a map image only.
+Allwinner Technology	Contact page served an anti-bot script, no content.
+Credo Technology Group	Contact page gives only the San Jose head office.
+ASMedia Technology	Contact page gives only the New Taipei head office.
+ASIX Electronics	Contact page gives only the Hsinchu head office.
+Grand Plastic Technology	Contact page gives only the Hsinchu head office.
+Dongwoon Anatech	Footprint page names regions (US, Europe, China, Taiwan, Japan) but no cities in the text.
+Genesys Logic	Contact page gives the New Taipei head office; US and China subsidiary pages not read (time).
+Atomera	Contact page had no address lines in the extracted text.
+ASICLAND	Contact page had no address in the extracted text.
+Imagis Technology	Contact page had no address in the extracted text.
+Aehr Test Systems	Contact page had no address lines in the extracted text.
+Nanya Technology	Wikipedia fab list rows are Linkou and New Taipei City, both the HQ city we hold.
+Nexchip	Wikipedia fab list rows N1-N4 are all in Hefei, the HQ city we hold.
+Advanced Wireless Semiconductor Company	Wikipedia fab list gives only Tainan, the HQ city we hold.
+Lam Research	Wikipedia page names only the Fremont HQ (a Bengaluru building appears only in an image caption); not used.
+Siltronic	Wikipedia returned 429; not retried.
+AblePrint Technology	robots.txt disallows us.
+ALi Corporation	robots.txt disallows us.
+Auros Technology	robots.txt disallows us.
+AXELL	robots.txt disallows us.
+BCnC	robots.txt disallows us.
+CYMECHS	robots.txt disallows us.
+ENF Technology	robots.txt disallows us.
+FADU	robots.txt disallows us.
+Fidelix	robots.txt disallows us.
+FocalTech Systems	robots.txt disallows us.
+Gudeng Precision	robots.txt disallows us.
+Foxsemicon Integrated Technology	robots.txt disallows us.
+Hana Materials	robots.txt disallows us.
+Impinj	robots.txt disallows us.
+HPSP	robots.txt disallows us.
+eMemory Technology	Homepage returned 403.
+Jih Lin Technology	Location page lists only Kaohsiung sites (the HQ city we hold).
+Sensortek Technology	Contact page gives only the Zhubei head office.
+MPI Corporation	Contact page had no addresses in the extracted text.
+Tokai Carbon Korea	Location page gave no answer (status 0).
+Melexis	Homepage returned 403.
+Ethernovia	Contact page gives only a San Jose address.
+Velaura AI	Contact page gives only a Santa Clara address.
+HyperLight	Contact page gives only the Cambridge, MA head office.
+Rebellions	Contact page gives only the Seongnam head office.
+Zaram Technology	Contact page gives only the Seongnam head office.
+SMEE	Contact page gives only the Shanghai head office.
+China Resources Microelectronics	Contact page gives only the Wuxi operations HQ in the extracted text.
+Scintil Photonics	Contact page gives only Grenoble.
+NuFlare Technology	Contact page gives two Yokohama addresses (the HQ city we hold).
+Richtek Technology	robots.txt disallows the contact page.
+UNISOC	Contact page redirected to the homepage.

@@ -1,0 +1,14 @@
+name	reason
+Ferrotec	location page text gives only subsidiary names (no cities or addresses); not added
+Siliconware Precision Industries	robots.txt returned 500 (stay away)
+AMEC	robots.txt returned 522 (stay away)
+Impinj	robots.txt denies our agents
+Unimicron	robots.txt denies our agents
+Melexis	homepage 403
+eMemory Technology	homepage 403
+Richtek Technology	contact page redirects to aem.richtek.com, which robots.txt denies
+Park Systems	locations page lists country names only (script-rendered)
+Black Semiconductor	Ashby board: all 31 postings in Aachen (HQ); nothing new
+QuantumDiamonds	Ashby board: 23 postings at Munich HQ, one in SF Bay Area (below 2); nothing new
+Espressif Systems	contact pages give only the Shanghai HQ address; other offices not on the pages read
+Nanya Technology	contact page gives only the New Taipei HQ

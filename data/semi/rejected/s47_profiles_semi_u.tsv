@@ -1,0 +1,15 @@
+name	reason
+Exicon	Products not set: own product list pages (exicon.co.kr/kr/product/product_list.php?part1_idx=1..4, read 2026-12-27) name only model series and part numbers (i1000 Series, i7000 Series, Gen5/Gen4 Tester Series, EX9000 Series, i2154, i2300) and a generic "Chamber type LF Tester"
+KCTech	Products not set: own semiconductor-equipment page (kctech.co.kr/page/product1.php, read 2026-12-27) gives process categories only (CMP, Wet Cleaning System) with no model names
+Southchip	Founded not set: a site-restricted search summary cites an old southchip.com about page ("2015年底成立") and newer news ("2016年开始运营"), but the old page (about.aspx?TypeId=1, read 2026-12-27) is now script-rendered with no static text, and newsinfo/701 gave no founding text; 2016 is a start of operations, not a founding year
+Southchip	Employees not set: about-us pages (read 2026-12-27) show the 2025 employee counter as a script-animated "0" in static HTML
+Eridu	Founded/founders not set: own company page (eridu.ai/company/, read 2026-12-27) says "Eridu was founded to..." with no year; the founder titles on it belong to investors (Dylan Patel, Lu Zhang)
+Corintis	Founded not set: corintis.com/about and /company answer 404 (2026-12-27); earlier waves found no year on the home page
+Etched	Founded not set: not retried this wave (earlier waves: script-rendered own pages, Wikipedia titles 404)
+EdgeQ	Founded not set: not retried this wave (earlier waves: no year on own pages, Wikipedia 404, no sitemap)
+Lumilens	Founded not set: Wikipedia title Lumilens 404 (2026-12-27); earlier waves found no stated year
+CML Microsystems	Employees not set: about-us page (read 2026-12-27) says "150+ Employees Worldwide" (floor)
+GCT Semiconductor	Employees not set: corporate page (read 2026-12-27) says "employs more than 200 employees" (floor)
+Codasip	Employees not set: company page (read 2026-12-27) has the milestone "Codasip reaches 100 employees!" in its history (a past milestone, not current headcount)
+Vayyar	Employees not set: about page counter reads "0 +" in static HTML (script-animated, and a floor)
+Mirae Corporation	Employees not set: overview page matches are disclosure-rules text only

@@ -1,0 +1,37 @@
+name	reason
+Hana Micron	robots.txt unreachable for www.hanamicron.com (no answer), so not fetched
+WIN Semiconductors	robots.txt on www.winfoundry.com disallows our agents
+Formosa SUMCO Technology	robots.txt for www.fstech.com.tw unreachable (no answer), so not fetched
+ASE Technology Holding	ase.aseglobal.com returned 403; English Wikipedia title ASE_Technology_Holding 404
+Realtek	homepage script-rendered, no location links found; English Wikipedia article has no site list
+SK Siltron	homepage script-rendered, no location links; English Wikipedia SK_Siltron 404
+Ardentec	homepage script-rendered, no location links found
+XinTec	homepage script-rendered, no location links found
+Advanced Wireless Semiconductor Company	/en/ redirected to a 404 page; homepage gave no location links
+Ferrotec	www.ferrotec.co.jp/english/ 404; /en/company/company_location.php (200) gave only subsidiary names in extracted text, no cities; English Wikipedia Ferrotec_Holdings 404
+Qualcomm (other offices)	offices page lists 207 offices but serves only 24 rows; colocation sites, Los Altos, Guangzhou and Etoy left out (data centres or cap of 15)
+Monolithic Power Systems	/en/about-mps/locations is a 3 KB script shell; English Wikipedia has no site list; IR 10-K not used (SEC rule)
+Nanya Technology	contact pages give only the New Taipei HQ; the Taipei (Neihu) address is the stock affairs unit, not an office we add
+GlobalWafers	contact page script-rendered; English Wikipedia Operations section names only Korea (MEMC Korea, no city) and Sherman, Texas; not enough time to read the annual report
+MPI Corporation	contact pages give no overseas addresses in extracted text
+ChipMOS Technologies	English pages not linked from homepage; Chinese history page names Hsinchu, Tainan, Zhubei and Shanghai plants but only in milestones, not added
+Taiwan Semiconductor (sales offices)	global-locations page loads offices via script; milestones name sales offices in Singapore, Tokyo, Munich, Seoul, Brea and plants in Tianjin and Yangxin without current status, not added
+PANJIT International (distributors)	authorized distributors on the contact page (WT Microelectronics, Brevan, Mouser) are not PANJIT sites
+Inficon	www.inficon.com/en/ pages return a 410-byte shell; no annual report link reached
+Hitachi High-Tech	not retried: wave 10 got 403 and Wikipedia 404
+LB Semicon	homepage gave no location links
+SFA Semicon	homepage gave no location links
+Signetics	English company pages give only the Paju HQ address (483 Beopheung-ri / 711 Pyeonghwa-ro, Tanhyeon-myeon)
+Wavice	contact page gives only the Hwaseong HQ (46 Samsung 1-ro 5-gil)
+ALT	location page text had no address in extracted text
+nepes ark	about pages had no address in extracted text
+Forehope Electronic	English page gives only the Yuyao address we hold (No. 22 Xingshun Road)
+Yangjie Technology	English contacts pages had no extractable addresses
+Naura Technology Group	network page had no extractable text
+Konfoong Materials International	www.kfmic.com returned 403
+Changchuan Technology	homepage gave no location links
+Lion Electronics	homepage gave no location links
+Nexchip	robots.txt for www.nexchip.com.cn unreachable, so not fetched
+Episil Holding (Hsinchu fabs)	three device foundries are in Hsinchu, the HQ city we hold; only the Shanghai office was added
+Wafer Works (Taipei)	contact-information address in Taipei (Chongqing S. Rd.) is unlabeled; not added
+Taiwan Semiconductor	Yilan site left out at merge: it rests on milestone text only (wave 11)

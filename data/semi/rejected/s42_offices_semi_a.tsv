@@ -1,0 +1,9 @@
+name	reason
+Wingtech Technology	site redirect to :80 host with no robots answer; skipped
+Unimicron	robots.txt disallows our agents
+SilTerra	robots.txt disallows our agents
+WIN Semiconductors	robots.txt disallows our agents
+GalaxyCore	no robots.txt answer; stayed away
+Inficon	near-empty 200 on homepage; treated as refusal
+Ardentec	near-empty 200 on homepage; treated as refusal
+XinTec	near-empty 200 on homepage; treated as refusal

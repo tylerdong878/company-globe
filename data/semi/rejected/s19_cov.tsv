@@ -1,0 +1,4 @@
+name	reason
+Teramount	teramount.com redirects to www.molex.com, whose robots.txt bars our crawler (ROBOTS_DENY_REDIRECT, 2026-12-19 11:47 UTC); the redirect suggests it now sits under Molex. Left out; a human could confirm an acquisition.
+Fabric8Labs	fabric8labs.com/fabric8labs-funding-nov-2025/ (read 2026-12-19 11:48 UTC): $50M round 13 Nov 2025 led by NEA and Intel Capital; founded 2015; but its business is electrochemical additive manufacturing of metal parts (cold plates, RF antennas), not chips or chip equipment. Not semiconductor by SCHEMA_semi; borderline for a human.
+Majestic Labs	majestic-labs.ai/news (read 2026-12-19 11:48 UTC): raised $100M (Nov 2025) and reports $600M in orders for its memory-pooling AI server (Dec 2026); it sells servers, and no source read says it designs its own chips. Left out as a systems maker; borderline for a human (could fit the AI or tech dataset).

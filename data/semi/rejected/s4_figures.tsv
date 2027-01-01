@@ -1,0 +1,17 @@
+name	reason
+DB HiTek	Its KRX code 000990 matched a different company's A-share code on cninfo; that report is not DB HiTek's, so nothing was written. DART and KIND unavailable.
+Powertech Technology	pti.com.tw About: "over 18,000 employees world wide" is a lower bound.
+Taiwan Semiconductor	taiwansemi.com Company Profile: "over 1,500 employees" is a lower bound.
+VIGO Photonics	vigophotonics.com: ">200 employees" is a lower bound (founded 1987 was written).
+Soitec	soitec.com key figures "+2,100 Employees" is a lower bound.
+Ichor	ichorsystems.com: "2000+ team members" and "~2400 employees and associates" (associates include non-employees).
+Entegris	entegris.com "~9,000 Employees" conflicts with "approximately 7,700" on its investor overview (round 2).
+Hermes Testing Solutions	hermes-testing.com.tw: 員工總數 430+ 人 is a lower bound.
+Sitronix Technology	sitronix.com.tw history: "over 600 people" is a lower bound.
+Weebit Nano	weebit-nano.com: "+70 employees" is a lower bound.
+AP Memory	apmemory.com partners page: "around 1300 staffs in Greater China and AS..." describes a partner network, not clearly AP Memory's own staff.
+Inari Amertron	inari-amertron.com counters render as 0 in HTML (filled by script).
+Phison	phison.com about counters render as 0 in HTML (filled by script).
+Innoscience	2024/2025 reports sit under /mtsc/uploads, which innoscience.com robots.txt disallows.
+M31 Technology	annual report found but its employee table did not parse.
+IntelliEPI	2026 annual report found; employee table read as 80/96/96 with no category sum to confirm, so not written.

@@ -1,0 +1,11 @@
+name	reason
+Snowcap Compute	Not notable yet (criteria 2-3). Only round found is the USD 23M seed of June 2025 (eenewseurope.com/en/snowcap-raises-23m-for-super-cooled-computing/, read 2026-12-20 via web search); first test chips planned for end-2026, so no product or customer yet; snowcapcompute.com (read 2026-12-20) states no headcount or later round.
+Hansol Chemical	HELD (criterion 1, largest segment not found). hansolchemical.com/en/ (read 2026-12-20 08:10 UTC) lists product lines Fine Chemicals, Display, Semiconductor and LiB Materials, and its location page gives HQ 7-8F, 513 Teheran-ro, Gangnam-gu, Seoul and factories in Wanju (Jeonju Factory, also R&D Center, 873 Gwahak-ro, Bongdong-eup), Ulsan (116 Napdo-ro, Nam-gu) and Iksan (126-25 Sandan Oryong-gil, Samgi-myeon); /en/financial-info gives no segment split and /en/ir-info is 404. Needs the business report's sales by product.
+Osaka Organic Chemical	Left out this round: www.ooc.co.jp robots.txt gave no answer (status 0, 2026-12-20 08:11 UTC), so per the brief we stay away from the site.
+SmartKem	Left out this round: smartkem.com and www.smartkem.com answer with a SiteGround captcha challenge (HTTP 202, /.well-known/sgcaptcha/, 2026-12-20 08:11 UTC); not worked around.
+Semron	Left out: semron.ai robots.txt bars us (ROBOTS_DENY, 2026-12-20 08:11 UTC).
+Pulsic	Left out this round: www.pulsic.com robots.txt gave no answer (status 0, 2026-12-20 08:11 UTC), so we stay away from the site.
+CG Semi	Already held in known_semi.tsv (CG Semi, foundry_osat, Sanand); not repeated.
+Cambridge Mechatronics	HELD for human call (main business). cambridgemechatronics.com/en/ (read 2026-12-20 08:12 UTC): CML licenses shape-memory-alloy (SMA) actuator technology for cameras and sells one controller chip (CM824 Driver IC); its main business reads as actuator IP and modules rather than chips or chip IP, so it was not written up.
+Openchip	Already held in known_semi.tsv (Openchip, fabless, Barcelona); not repeated. Its about page (openchip.com/about-us/, read 2026-12-20 08:13 UTC) says "2025. Intensive R&D Over 200 professionals" if the existing record needs a headcount.
+Racyics	Already held in known_semi.tsv (Racyics, eda_ip, Dresden); not repeated.

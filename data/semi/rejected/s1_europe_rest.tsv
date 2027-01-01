@@ -1,0 +1,37 @@
+name	reason
+Alphawave Semi	Acquired by Qualcomm: awavesemi.com now redirects to qualcomm.com/data-center, so no distinct brand; fold into Qualcomm (us agent).
+CEVA	Wikipedia gives HQ as Rockville, Maryland (US); main R&D is in Israel. Leave to the us agent.
+Peraso	Corporate HQ is San Jose, CA per its contact page (Toronto is its "Canadian headquarters"). Leave to the us agent.
+Untether AI	untether.ai robots.txt gave no answer (stay away). Reported AMD acqui-hire in 2025 not confirmed from an allowed source.
+Tenstorrent	HQ Santa Clara (US) per known_ai/ai_hardware.tsv. us agent.
+Ampere Computing	US firm (task says skip).
+GlobalFoundries Dresden	Part of GlobalFoundries (US); task says skip.
+Picosun	Now part of Applied Materials; fold (task says fold).
+Raspberry Pi	Main line is computers, not chips.
+Jenoptik	Optoelectronics/photonics group; chips are not its largest line (Wikipedia industry: optoelectronics engineering).
+PVA TePla	Wikipedia describes a materials and measurement system-engineering company; semiconductor equipment as largest line not shown in sources.
+AT&S	PCB maker with IC substrates (Wikipedia: PCBs and IC substrates); excluded as PCB maker unless substrates are shown to be the largest line.
+Trumpf	Machine-tool and laser group; no source fetched naming a distinct EUV-laser unit.
+Prodrive Technologies	No Wikipedia page; mechatronics/electronics contract-style maker; not a chip company on the evidence fetched.
+Silex Microsystems	Own site disallows crawling (robots.txt); only the Wikipedia fab list (Järfälla fab) found; no source for headcount, listing or parent.
+Okmetic	Silicon-wafer maker in Vantaa (Wikipedia, own site) but no headcount, listing or qualifying funding found; parent NSIG is a semiconductor firm, so criterion 4 does not apply. Human check suggested.
+XMOS	xmos.com returned HTTP 406 to our client; Wikipedia gives no headcount, listing or recent funding.
+Ranovus	HQ Ottawa (own contact page) but no headcount or 2023+ funding found (FinSMEs only has 2013-2014 rounds).
+VSORA	Meudon; largest stated round $46m (FinSMEs 2025) plus an undisclosed 2026 round; no stated total of $50m+ and no headcount.
+Smart Photonics	Eindhoven InP foundry, founded 2012 (own site), but no headcount or funding total found.
+NextSilicon	Own site gave no readable facts; FinSMEs REST had no NextSilicon post.
+HT Micron	São Leopoldo, Brazil (own site, Wikipedia fab list; Hana Micron group) but no headcount found; parent is a semiconductor firm.
+CEITEC	Brazilian state-owned chipmaker (Wikipedia fab list) but ceitec-sa.com robots.txt gave no answer; no source for status or headcount.
+Altair Semiconductor	Wikipedia infobox: 450 employees (undated), parent Sony Semiconductor Solutions 2016-2026; 2026 ownership change unclear.
+Wiliot	FinSMEs gives HQ San Diego, CA (R&D in Israel). us agent.
+Riber	MBE equipment maker (own site) but listing, HQ and headcount not confirmed in fetched text.
+CML Microsystems	Maldon, Essex (own site); cmlplc.com robots.txt gave no answer; listing not confirmed.
+EnSilica	Own site shows only an investor disclaimer; AIM listing and headcount not confirmed.
+Mycronic	Mask writers are one of several divisions; largest-line check not done (sv Wikipedia only).
+Teledyne Micralyne	Teledyne MEMS unit in Edmonton (fab list only); no further source.
+LFoundry (Avezzano)	Fab list says now owned by Wuxi Xichanweixin; status and notability unclear.
+Sony Semiconductor Israel	See Altair Semiconductor.
+Annapurna Labs	Amazon chip unit; HQ attribution (Austin vs Israel) left to the us agent to avoid a duplicate.
+Ubitium	Düsseldorf processor startup; $18m total seed (FinSMEs) - below $50m.
+Tendrils	Cambridge, UK processor startup; $30m seed (FinSMEs) - below $50m.
+Teramount	Acquired by Molex: teramount.com redirects to Molex's optical products page (AI dataset check, 2026-12-07), so it no longer operates as a distinct brand.

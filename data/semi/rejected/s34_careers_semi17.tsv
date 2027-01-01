@@ -1,0 +1,22 @@
+name	reason
+Project Eleven	quantum: www.projecteleven.com robots.txt bars our agents (RFC 9309 reading), 2026-12-22
+Quantum Motion	quantum: quantummotion.tech answered HTTP 202 with no content (bot check), 2026-12-22; not retried
+QuantumCTek	quantum: www.quantum-info.com gave no answer (status 0), 2026-12-22
+Fujitsu Research Quantum Laboratory	quantum: Fujitsu answers 403 (wave-38 brief list); not contacted
+Google Quantum AI	quantum: careers are on www.google.com, which is barred; not contacted
+Microsoft Azure Quantum	quantum: quantum.microsoft.com homepage (HTTP 200) has no careers link in static HTML; a division of Microsoft, whose board is not filtered by unit (2026-12-22)
+Algorithmiq	quantum: www.algorithmiq.fi homepage (HTTP 200) has no careers link in static HTML (2026-12-22)
+EPB Quantum	quantum: quantum.epb.com homepage (HTTP 200) has no careers link in static HTML (2026-12-22)
+SuperQ Quantum Computing	quantum: www.superq.co homepage (HTTP 200) has no careers link in static HTML (2026-12-22)
+Quantum Machines	quantum: qm.teamme.link is a Comeet page; Comeet's API needs a token from the page script (not used), 2026-12-22
+Sparrow Quantum	quantum: sparrowquantum.com/careers renders its Teamtailor list by script (no job links in static HTML), 2026-12-22
+Quantum eMotion	quantum: www.quantumemotion.com/careers renders its job list by script (0 rows in static HTML), 2026-12-22
+Qubit Pharmaceuticals	quantum: qubitpharmaceuticals.teamtailor.com/jobs static HTML had no job links; count not read (2026-12-22)
+ORCA Computing	quantum: orcacomputing.com/careers (HTTP 200) has no job board link or job rows in static HTML (2026-12-22)
+SEEQC	quantum: seeqc.com/careers links only a LinkedIn job (barred site); no count (2026-12-22)
+QNu Labs	quantum: www.qnulabs.com/careers (HTTP 200) has no job board link or job rows in static HTML (2026-12-22)
+Origin Quantum	quantum: originqc.com.cn/zh/join (HTTP 200) has no job board link in static HTML (2026-12-22)
+Bose Quantum	quantum: Moka board app.mokahr.com renders by script (302 to /m/ page); no count (2026-12-22)
+Edwards Vacuum	semi: join-us page (HTTP 200, 2026-12-22) names no job-site host in static HTML; no count
+TuringQ	quantum: www.turingq.com gave no answer (status 0), 2026-12-22
+OXMIQ Labs	semi: www.oxmiq.ai homepage (HTTP 200) has no careers link in static HTML (2026-12-22)

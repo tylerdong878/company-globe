@@ -1,0 +1,25 @@
+name	reason
+Qualcomm	No site list found: en/de/ja Wikipedia name only San Diego; Workday probe (qualcomm.wd5 External) returned 422; locations page unreadable in wave 9.
+ASML	investor.asml.com annual-report page returned 403; en/nl Wikipedia give only Veldhoven; only Berlin added (de Wikipedia). Wilton, San Diego, Linkou not sourced this round.
+Lam Research	Workday probes (lamresearch wd1/wd5 LAM) returned 422; 10-K is SEC-only so not used. Only Batu Kawan and Bengaluru added from Wikipedia.
+Hitachi High-Tech	en Wikipedia 404, de 404; ja Wikipedia names no plant cities (Kasado listed is Hitachi Ltd.'s).
+Ferrotec	en Wikipedia 404; ja Wikipedia gives only the Nihonbashi head office.
+Naura Technology Group	zh Wikipedia says four manufacturing bases without cities; en pages 404.
+SK Siltron	ko Wikipedia history mentions an Icheon plant bought in 1995; current status unknown, not added.
+Kioxia	Fab list rows Kaga Toshiba and Oita Operations belong to Toshiba group companies, not Kioxia; Yokkaichi and Kitakami already held.
+STMicroelectronics	Fab list row 'formerly Nortel, Rancho Bernardo, San Diego' has no date or status; not added.
+Tower Semiconductor	TPSCo Arai fab (fab list) not named in the Tower article, which lists only Uozu and Tonami; Nishiwaki ceased operations; Tacoma Nanjing halted. Not added.
+Diodes Incorporated	Fab list row 'formerly BCD Semi, China' has no city; not added.
+Carl Zeiss SMT	Dublin (USA) has no state in the article; Bar Lev (Israel) has no Wikipedia pin. Not added.
+Jiejie Microelectronics	About 40 sales-agent (代理商) addresses on the contact page are other companies; not added.
+Forehope Electronic	Both plant sites (Binhai Avenue 60 and Xingshun Road 22) are in Yuyao, the held HQ city; nothing new.
+Nanya Technology	Contact page gives only the Taishan, New Taipei HQ; fab list Linkou fab is also in New Taipei.
+Realtek	Homepage had no contact/location link in its HTML; en Wikipedia names only Hsinchu.
+Monolithic Power Systems	Homepage had no contact/location link in its HTML; Wikipedia gives no site cities. Workday probe 422.
+Yangjie Technology	Contact pages returned no address lines in extracted text.
+Konfoong Materials International	Homepage returned 403.
+Huatian Technology	Unisem (Ipoh) is a subsidiary but a separate company in our dataset; not added as a Huatian site.
+Diodes Incorporated	wave-9c merge: Greenock dropped; the only source gives no current status for the plant
+Diodes Incorporated	wave-9c merge: Lee's Summit dropped; the only source gives no current status for the plant
+Siltronic	wave-9c merge: Portland dropped; the only source gives no current status for the plant
+Huatian Technology	wave-9c merge: Nanjing dropped; the only source gives no current status for the plant

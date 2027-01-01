@@ -2,6 +2,10 @@
 
 Each vertical has its own raw/, review/, overrides.json and short_names.json under `dir`, its own merged firm file and
 its own logo folder. The web app's matching config is web/src/vertical.ts.
+
+A new vertical also starts with `<key>_count.json` ({"firms": 0}) next to its firm file. merge_firms.py keeps it up to
+date, and the web app leaves out any dataset whose count file says 0, so an empty dataset shows nowhere until its
+first firms are merged. The older verticals have no count file and are always shown.
 """
 from __future__ import annotations
 
@@ -53,6 +57,49 @@ VERTICALS = {
         "logos": "web/public/logos-tech",
         "categories": ["big_tech", "enterprise_software", "consumer_internet", "fintech", "dev_cloud", "security"],
     },
+    "bio": {
+        "dir": "data/bio",
+        "firms": "bio_firms.json",
+        "offices_csv": "bio_offices.csv",
+        "logos": "web/public/logos-bio",
+        "categories": ["big_pharma", "biotech", "generics_specialty", "cdmo_cro", "tools_dx", "techbio"],
+    },
+    "finance": {
+        "dir": "data/finance",
+        "firms": "finance_firms.json",
+        "offices_csv": "finance_offices.csv",
+        "logos": "web/public/logos-finance",
+        "categories": ["investment_bank", "universal_bank", "asset_manager", "private_capital", "hedge_fund", "market_infra"],
+    },
+    "consulting": {
+        "dir": "data/consulting",
+        "firms": "consulting_firms.json",
+        "offices_csv": "consulting_offices.csv",
+        "logos": "web/public/logos-consulting",
+        "categories": ["strategy", "audit_advisory", "tech_consulting", "economic_litigation", "engineering_design", "hr_actuarial"],
+    },
+    "auto": {
+        "dir": "data/auto",
+        "firms": "auto_firms.json",
+        "offices_csv": "auto_offices.csv",
+        "logos": "web/public/logos-auto",
+        "categories": ["automaker", "ev_maker", "supplier", "battery", "truck_offhighway", "autonomy_mobility"],
+    },
+    "energy": {
+        "dir": "data/energy",
+        "firms": "energy_firms.json",
+        "offices_csv": "energy_offices.csv",
+        "logos": "web/public/logos-energy",
+        "categories": ["oil_gas", "utility_power", "renewables", "nuclear_fusion", "grid_storage", "climate_tech"],
+    },
+    "medtech": {
+        "dir": "data/medtech",
+        "firms": "medtech_firms.json",
+        "offices_csv": "medtech_offices.csv",
+        "logos": "web/public/logos-medtech",
+        "categories": ["device_major", "cardio_surgical", "diagnostics_imaging", "digital_health", "hospital_supplies",
+                       "wearables_neuro"],
+    },
 }
 
 
@@ -71,5 +118,5 @@ def pick(argv: list[str] | None = None) -> tuple[str, dict]:
     d = ROOT / v["dir"]
     v.update(key=key, data=d, raw=d / "raw", review=d / "review", overrides=d / "overrides.json",
              short_names=d / "short_names.json", firms_path=d / v["firms"], offices_path=d / v["offices_csv"],
-             logos_dir=ROOT / v["logos"])
+             count_path=d / f"{key}_count.json", logos_dir=ROOT / v["logos"])
     return key, v

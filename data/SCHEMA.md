@@ -121,3 +121,18 @@ become the HQ; use `hq_city` to move it.
   new one isn't more precise.
 - `set_coords` overwrites `lat`, `lng` and optionally `address` / `precision` of an existing office, HQ included,
   matched by `city` + `country_code` (`scripts/check_addresses.py` finds candidates).
+
+## Several sites in one city; office caps
+
+An office may carry an optional `"site"`: a short neighbourhood, campus or building name such as `"Kendall Square"`
+or `"Building 92"` (not the city's name; at most 60 characters). Offices are one per city, except that a firm may keep
+two or more offices in one city when every one of them has a different `site` and a street-level pin
+(`"precision": "address"`, the building's coordinates) more than about 150 m from the others. Anything else in one
+city (no label, a city-centre pin, pins closer than 150 m) collapses into one office. In a new firm's record, list
+each site as its own office. To add a second site in a city a firm already has, use one review record: a
+`set_coords` entry that gives the existing office its `site`, street `address`, `lat`, `lng` and
+`"precision": "address"`, and the new office in `add_offices` with its own `site` and street pin. A `set_coords`
+entry with a `site` targets that site (or labels the city's unlabelled office); without one it targets the city's
+first office. `remove_offices` still drops every office in the city. Offices besides the HQ are capped by employees:
+15; 25 at 10,000 or more; 50 at 50,000 or more; 100 at 150,000 or more (staging trims extra adds and the checkers
+flag them).

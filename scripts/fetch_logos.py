@@ -8,7 +8,7 @@ icons that came from it before that rule was applied.
 Raster icons are normalised to PNG of at most 128 px. Icons smaller than 32 px are kept but flagged, so the app can
 prefer its monogram fallback for them.
 
-Usage: python scripts/fetch_logos.py [--only id1,id2] [--refresh]
+Usage: python scripts/fetch_logos.py [--vertical quant|ai|aero|semi|quantum|tech|bio|finance|consulting|auto|energy|medtech] [--only id1,id2] [--refresh]
 """
 import argparse
 import gzip
@@ -196,6 +196,7 @@ def save_raster(data, path):
 
 
 EXISTING: dict[str, int] = {}  # firm id -> px of the icon already on disk (retry mode never shrinks one)
+SKIP_HOSTS: set[str] = set()  # hosts from --skip-hosts files; each also covers its subdomains
 
 
 # A "website" on a shared platform carries the platform's icon, not the firm's.
@@ -209,6 +210,10 @@ def fetch(firm):
         return fid, None
     host = urllib.parse.urlparse(website).netloc.lower().removeprefix("www.")
     if any(host == h or host.endswith("." + h) for h in PLATFORM_HOSTS):
+        return fid, None
+    # A site that refused us (403, 429, a bot check) or that we never contact is not fetched again, and gets no icon
+    # from an icon service either, for the same reason as a robots bar.
+    if any(host == h or host.endswith("." + h) for h in SKIP_HOSTS):
         return fid, None
     # A site that bars us gets no icon at all: taking it from an icon service's cache would sidestep that bar.
     if not robots_ok(website):
@@ -272,7 +277,14 @@ def main():
     ap.add_argument("--retone", action="store_true", help="re-check saved PNGs: drop blank ones, mark white ones light")
     ap.add_argument("--recheck-robots", action="store_true",
                     help="drop saved logos whose source (the firm's site or an icon service) robots.txt now bars")
+    ap.add_argument("--skip-hosts", action="append", default=[],
+                    help="file of hosts not to contact, one per line (first field; '#' starts a comment)")
     args = ap.parse_args()
+    for p in args.skip_hosts:
+        for line in Path(p).read_text(encoding="utf-8").splitlines():
+            h = line.split("#", 1)[0].split()
+            if h:
+                SKIP_HOSTS.add(h[0].lower().removeprefix("www."))
     OUT.mkdir(parents=True, exist_ok=True)
     idx_path = OUT / "index.json"
     index = json.loads(idx_path.read_text(encoding="utf-8")) if idx_path.exists() and not args.refresh else {}

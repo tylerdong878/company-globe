@@ -2,15 +2,20 @@
 data/raw -> data/quant_firms.json; `--vertical ai` is data/ai/raw -> data/ai/ai_firms.json (see scripts/verticals.py).
 
 Dedup key: website domain when present, else normalized name. Records that collide are merged:
-offices are unioned (by city+country, keeping the higher-precision entry), aliases/tags/sources unioned,
+offices are unioned (by city+country, keeping the higher-precision entry; two labelled `site`s in one city with street
+pins over 150 m apart both stay, see may_share_city), aliases/tags/sources unioned,
 scalar fields taken from the higher-confidence record.
 
-Usage: python scripts/merge_firms.py [--vertical quant|ai|aero|semi|quantum|tech] [--report]
+A vertical with a <key>_count.json (a new one starts with it, see scripts/verticals.py) gets its firm count rewritten
+there, which the web app reads to leave out a dataset with no firms yet.
+
+Usage: python scripts/merge_firms.py [--vertical quant|ai|aero|semi|quantum|tech|bio|finance|consulting|auto|energy|medtech] [--report]
 """
 from __future__ import annotations
 
 import csv
 import json
+import math
 import re
 import sys
 import unicodedata
@@ -31,7 +36,7 @@ CATEGORIES = set(V["categories"])
 CITY_NAMES = {"Bangalore": "Bengaluru", "Kraków": "Krakow", "Gurgaon": "Gurugram", "Bombay": "Mumbai",
               "New York City": "New York", "NYC": "New York", "Washington, D.C.": "Washington", "Washington DC": "Washington",
               "Montréal": "Montreal", "Zürich": "Zurich", "Frankfurt am Main": "Frankfurt", "Tel Aviv-Yafo": "Tel Aviv",
-              "Taipei City": "Taipei", "Hong Kong SAR": "Hong Kong", "Kiev": "Kyiv"}
+              "Taipei City": "Taipei", "Hong Kong SAR": "Hong Kong", "Kiev": "Kyiv", "Sao Paulo": "São Paulo"}
 CONF_RANK = {"high": 3, "medium": 2, "low": 1, None: 0}
 PREC_RANK = {"address": 2, "city": 1, None: 0}
 NAME_SUFFIXES = re.compile(
@@ -95,6 +100,40 @@ def office_key(o: dict) -> tuple:
     return (city, (o.get("country_code") or o.get("country") or "").upper())
 
 
+# Several sites in one city: an office may carry a `site` label (a neighbourhood, campus or building, "Kendall Square").
+# Two offices of one firm in one city stay apart only when both are labelled sites (different labels) with street-level
+# pins more than SITE_MIN_KM apart; any other same-city pair collapses into one office, as before sites existed.
+SITE_MIN_KM = 0.15
+STREET_PRECISION = ("address", "street")
+
+
+def site_of(o: dict) -> str:
+    return " ".join(str(o.get("site") or "").split()).lower()
+
+
+def km(lat1: float, lng1: float, lat2: float, lng2: float) -> float:
+    p = math.pi / 180
+    x = math.sin((lat2 - lat1) * p / 2) ** 2 + math.cos(lat1 * p) * math.cos(lat2 * p) * math.sin((lng2 - lng1) * p / 2) ** 2
+    return 12742 * math.asin(math.sqrt(x))
+
+
+def may_share_city(a: dict, b: dict) -> bool:
+    """True when offices a and b (same firm, same city) are two distinct sites that both stay on the map."""
+    pins = all(isinstance(o.get(k), (int, float)) for o in (a, b) for k in ("lat", "lng"))
+    return bool(pins and site_of(a) and site_of(b) and site_of(a) != site_of(b)
+                and a.get("precision") in STREET_PRECISION and b.get("precision") in STREET_PRECISION
+                and km(a["lat"], a["lng"], b["lat"], b["lng"]) > SITE_MIN_KM)
+
+
+def office_for(offices: list[dict], fix: dict) -> dict | None:
+    """The office a set_coords entry means: same city; with a site, the office with that site, else the city's first
+    unlabelled office (which the entry then labels); without one, the city's first office."""
+    same = [o for o in offices if office_key(o) == office_key(fix)]
+    if not same or not site_of(fix):
+        return same[0] if same else None
+    return next((o for o in same if site_of(o) == site_of(fix)), None) or next((o for o in same if not site_of(o)), None)
+
+
 def load_raw() -> tuple[list[dict], list[str]]:
     records, problems = [], []
     for path in sorted(RAW.glob("*.jsonl")):
@@ -149,17 +188,23 @@ def merge_into(a: dict, b: dict) -> dict:
         out[k] = merged
     if secondary["name"] != primary["name"] and secondary["name"] not in out["aliases"]:
         out["aliases"].append(secondary["name"])
-    offices: dict[tuple, dict] = {}
+    # One office per city, except distinct labelled sites (may_share_city), which keep a slot each in their city.
+    offices: dict[tuple, list[dict]] = {}
     for o in (primary.get("offices") or []) + (secondary.get("offices") or []):
-        k = office_key(o)
-        cur = offices.get(k)
+        same = offices.setdefault(office_key(o), [])
+        i = next((j for j, c in enumerate(same) if not may_share_city(c, o)), None)
+        cur = same[i] if i is not None else None
         if cur is None or PREC_RANK.get(o.get("precision"), 0) > PREC_RANK.get(cur.get("precision"), 0):
             keep_hq = bool(cur and cur.get("is_hq"))
-            offices[k] = dict(o)
-            offices[k]["is_hq"] = bool(o.get("is_hq")) or keep_hq
+            new = dict(o)
+            new["is_hq"] = bool(o.get("is_hq")) or keep_hq
+            if cur is None:
+                same.append(new)
+            else:
+                same[i] = new
         elif o.get("is_hq"):
             cur["is_hq"] = True
-    out["offices"] = list(offices.values())
+    out["offices"] = [o for same in offices.values() for o in same]
     return out
 
 
@@ -264,24 +309,35 @@ def apply_overrides(firms: list[dict], problems: list[str]) -> list[dict]:
         drop_cities = {office_key({"city": c})[0] for c in p.get("remove_offices", [])}
         if drop_cities:
             f["offices"] = [o for o in f.get("offices") or [] if o.get("is_hq") or office_key(o)[0] not in drop_cities]
-        have = {office_key(o): o for o in f.get("offices") or []}
+        # A set_coords entry with a site label applies before the adds too, so one record can label a city's existing
+        # office ("Seaport") and add a second site there ("Kendall Square") without the add collapsing into it.
+        for fix in p.get("set_coords", []):
+            cur = office_for(f.get("offices") or [], fix) if site_of(fix) else None
+            for k in ("lat", "lng", "address", "precision", "site"):
+                if cur is not None and k in fix:
+                    cur[k] = fix[k]
+        have: dict[tuple, list[dict]] = {}
+        for o in f.get("offices") or []:
+            have.setdefault(office_key(o), []).append(o)
         for o in p.get("add_offices", []):
-            cur = have.get(office_key(o))
+            same = have.setdefault(office_key(o), [])
+            cur = next((c for c in reversed(same) if not may_share_city(c, o)), None)
             if cur is None:
                 new = dict(o, is_hq=False)
                 f.setdefault("offices", []).append(new)
-                have[office_key(o)] = new
+                same.append(new)
             elif PREC_RANK.get(o.get("precision"), 0) > PREC_RANK.get(cur.get("precision"), 0):
-                for k in ("address", "lat", "lng", "precision", "region"):
+                for k in ("address", "lat", "lng", "precision", "region", "site"):
                     if o.get(k) is not None:
                         cur[k] = o[k]
-        # Corrected pins for existing offices (from scripts/check_addresses.py), HQ included. Matched by city + country.
+        # Corrected pins for existing offices (from scripts/check_addresses.py), HQ included. Matched by city + country
+        # (and by site, where the entry names one: see office_for).
         for fix in p.get("set_coords", []):
-            cur = next((o for o in f.get("offices") or [] if office_key(o) == office_key(fix)), None)
+            cur = office_for(f.get("offices") or [], fix)
             if cur is None:
                 problems.append(f"override set_coords: {f['name']} has no office in {fix.get('city')}")
             else:
-                for k in ("lat", "lng", "address", "precision"):
+                for k in ("lat", "lng", "address", "precision", "site"):
                     if k in fix:
                         cur[k] = fix[k]
         if "hq_city" in p:
@@ -289,8 +345,15 @@ def apply_overrides(firms: list[dict], problems: list[str]) -> list[dict]:
             if not any(office_key(o)[0] == target for o in f.get("offices") or []):
                 problems.append(f"override hq_city: {f['name']} has no office in {p['hq_city']}")
             else:
+                prev_hq = next((o for o in f["offices"] if o.get("is_hq")), None)
                 for o in f["offices"]:
                     o["is_hq"] = office_key(o)[0] == target
+                # Several labelled sites in the HQ city: one of them is the HQ (the old HQ if it is there, else the first).
+                in_city = [o for o in f["offices"] if o["is_hq"]]
+                if len(in_city) > 1 and any(site_of(o) for o in in_city):
+                    keep = next((o for o in in_city if o is prev_hq), in_city[0])
+                    for o in in_city:
+                        o["is_hq"] = o is keep
                 f["hq_city"] = p["hq_city"]
                 # The HQ country follows the new HQ office (Insilico Medicine moved from Cambridge MA to Hong Kong).
                 new_hq = next(o for o in f["offices"] if o["is_hq"])
@@ -415,7 +478,7 @@ def main() -> None:
         problems.append(f"short_names.json: no firm named {name!r}")
     used_ids: set[str] = set()
     # The app's combined view loads every dataset at once, so ids must be unique across them. Datasets earlier in
-    # VERTICALS keep their ids (quant, then AI, aerospace, semiconductors, quantum, tech): a firm whose slug an earlier dataset has taken gets a
+    # VERTICALS keep their ids (quant, then AI, aerospace, semiconductors, quantum, tech, bio, finance, consulting, auto, energy, medtech): a firm whose slug an earlier dataset has taken gets a
     # suffix, and a new firm that collides with a later dataset's id is reported.
     order = list(VERTICALS)
     later: dict[str, set[str]] = {}
@@ -454,14 +517,18 @@ def main() -> None:
     with OUT_CSV.open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["firm_id", "firm", "category", "website", "city", "region", "country", "country_code",
-                    "address", "lat", "lng", "precision", "is_hq", "confidence"])
+                    "address", "lat", "lng", "precision", "is_hq", "confidence", "site"])
         for rec in firms:
             for o in rec.get("offices") or []:
                 w.writerow([rec["id"], rec["name"], rec.get("category"), rec.get("website"), o.get("city"),
                             o.get("region"), o.get("country"), o.get("country_code"), o.get("address"),
-                            o.get("lat"), o.get("lng"), o.get("precision"), o.get("is_hq"), rec.get("confidence")])
+                            o.get("lat"), o.get("lng"), o.get("precision"), o.get("is_hq"), rec.get("confidence"),
+                            o.get("site")])
 
     n_off = sum(len(r.get("offices") or []) for r in firms)
+    # Only a vertical that has a count file (or has no firms at all) gets one, so the older datasets' folders don't change.
+    if V["count_path"].exists() or not firms:
+        V["count_path"].write_text(json.dumps({"firms": len(firms), "offices": n_off}) + "\n", encoding="utf-8")
     print(f"raw records: {len(records)}  ->  unique firms: {len(firms)}  offices: {n_off}")
     if "--report" in sys.argv:
         from collections import Counter

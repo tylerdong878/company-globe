@@ -1,6 +1,6 @@
 # Consumer goods and retail dataset
 
-**335 companies · 1,085 offices · 421 cities · 65 countries** (3 research rounds, 2027-01-01)
+**418 companies · 1,722 offices · 568 cities · 73 countries** (4 research rounds, 2027-01-01 to 2027-01-02)
 
 Food, drink and tobacco makers, household, personal care and beauty, apparel, footwear and luxury, retailers and
 supermarkets, restaurants and hospitality groups, and travel, leisure, toys and home goods. `SCHEMA.md` has the
@@ -30,3 +30,7 @@ Three agents. 107 more firms, 60 in retail, food, personal care and fashion (AB 
 ## Round 3 (2027-01-01, wave 73)
 
 One agent, no new firms: careers links and missing facts. 283 firms now have a careers link taken from their own homepage, and 14 an open-role count (a job board's, or the total the firm's own results page prints). Products, founders, founding years or headcounts for 76 firms. Some counts include shop or restaurant jobs (Wetherspoon, SSP, Lululemon, Kering, Richemont). Walmart, Costco, Accor and Estée Lauder have no link yet.
+
+## Round 4 (2027-01-02, wave 74)
+
+Two agents. 83 more firms, 80 of them Japanese (My Basket, Ain Holdings, Compass Group Japan, Bookoff, Genda, Wacoal, Denny's Japan, Maruhan, Trial Holdings), plus Maspex, ANZCO Foods and Radeberger. 440 offices for 83 firms we held, among them JTB, Citizen Watch, Savencia, Pernod Ricard, Bestseller and Bel. Aeon Fantasy, Kakiyasu Honten, Can Do and Gourmet Kineya publish only full-time-equivalent staff, so their headcount is blank. Held: Kamei (mainly an energy trader).

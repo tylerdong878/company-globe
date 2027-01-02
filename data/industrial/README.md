@@ -1,6 +1,6 @@
 # Industrials, materials and logistics dataset
 
-**602 companies · 2,526 offices · 742 cities · 94 countries** (3 research rounds, 2027-01-01)
+**827 companies · 4,434 offices · 1056 cities · 102 countries** (4 research rounds, 2027-01-01 to 2027-01-02)
 
 Machinery and automation, chemicals and materials, metals and mining, construction and building products, logistics,
 airlines and shipping, and conglomerates and electrical groups. `SCHEMA.md` has the inclusion rule. In short, a company
@@ -31,3 +31,7 @@ Five agents. 220 more firms: 131 from a round on China (China State Construction
 ## Round 3 (2027-01-01, wave 73)
 
 Two agents, no new firms: careers links and missing facts. 439 firms now have a careers link taken from their own homepage, and 51 an open-role count (a job board's, or the total the firm's own results page prints). Products, founders, founding years or headcounts for 257 firms. Most firms without a link load their homepage by script.
+
+## Round 4 (2027-01-02, wave 74)
+
+Three agents. 225 more firms, 222 of them Japanese, from company-profile pages that give a head office and a dated headcount together (Toyota Industries, Daiwa House, Fujikura, Sankyu, Fuji Electric, Rengo, NGK, Toyo Seikan, Exeo). 859 offices for 102 firms we held, among them Mainfreight, Jungheinrich, Bekaert, Voestalpine, Knorr-Bremse, Kiewit and Yara. Syngenta's offices were left out because most of its country sites refused us. Held: Daido Steel (undated headcount) and Nabtesco (no stated head office). Korea, Taiwan, South-East Asia, Turkey and South Africa are still thin.

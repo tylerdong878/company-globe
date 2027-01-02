@@ -1,6 +1,6 @@
 # Finance dataset
 
-**361 companies · 2,304 offices · 314 cities · 79 countries** (7 research rounds, 2026-12-31 to 2027-01-01)
+**361 companies · 2,620 offices · 344 cities · 85 countries** (8 research rounds, 2026-12-31 to 2027-01-02)
 
 | Category | Companies |
 |---|---|
@@ -68,3 +68,7 @@ One agent. 13 more firms: IG Group, ODDO BHF, Clarion Partners, Kennedy Wilson, 
 ## Round 7 (2027-01-01, wave 73)
 
 One agent, no new firms: careers links and missing facts. 267 firms now have a careers link taken from their own homepage, and 13 an open-role count (a job board's, or the total the firm's own results page prints). Products, founders, founding years or headcounts for 125 firms. Synchrony's count is left blank: the 12 roles its page printed look too low.
+
+## Round 8 (2027-01-02, wave 74)
+
+One agent, no new firms: 316 offices for 45 firms we held with a single pin, among them Bank of America, Wells Fargo, ING, UOB, SIX, State Bank of India, CIBC and Brookfield. Several banks name only the city. Bank of America stops at the 15-office cap because we hold no dated exact headcount. Indian Overseas Bank's overseas units were left out as branches.

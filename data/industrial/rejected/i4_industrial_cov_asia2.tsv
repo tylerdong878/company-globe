@@ -1,0 +1,653 @@
+name	reason
+Chiyoda Corporation	own site's robots.txt gave no answer / 5xx
+Kurita Water Industries	own site's robots.txt gave no answer / 5xx
+THK	own site's robots.txt gave no answer / 5xx
+Hazama Ando	own site's robots.txt gave no answer / 5xx
+Shinryo	own site's robots.txt gave no answer / 5xx
+Sumitomo Osaka Cement	own site's robots.txt gave no answer / 5xx
+Hanwha Solutions	own site's robots.txt gave no answer / 5xx
+Lotte Chemical	own site's robots.txt gave no answer / 5xx
+DIC Corporation	only an India site linked from Wikipedia; its robots.txt gave no answer
+Fukuvi Chemical	own site's robots.txt gave no answer / 5xx
+Mitsui Home	own site's robots.txt answered 503
+Bando Chemical	own site's robots.txt answered 503
+Toyo Seikan (subsidiary)	own site's robots.txt answered 503; the group is in raw.jsonl
+Kintetsu World Express	own site's robots.txt answered 503
+Nippon Yakin Kogyo	own site's robots.txt gave no answer
+Toyo Kohan	own site's robots.txt gave no answer
+Tsubakimoto Kogyo	own site's robots.txt gave no answer
+Marubeni-Itochu Steel	own site's robots.txt gave no answer
+Mirait Technologies	own site's robots.txt gave no answer
+Pacific International Lines	own site's robots.txt gave no answer
+State Railway of Thailand	own site's robots.txt gave no answer
+Waskita Karya	own site's robots.txt gave no answer
+Aneka Tambang	own site's robots.txt bars us
+Daio Paper	own site's robots.txt bars us
+Siam Cement (SCG)	own site's robots.txt bars us
+Hanjin KAL	own site's robots.txt bars us
+Krakatau Steel	own site's robots.txt bars us
+SK Ecoplant	own site's robots.txt bars its company pages
+Token Corporation	own site's robots.txt bars us
+Korea Airports Corporation	own site's robots.txt bars us
+Chang Chun Group	own site's robots.txt bars us
+Takenaka Corporation	own site returned a block page; refused
+Kansai Paint	own site answered 403 (kansai.com and kansai.co.jp); refused
+Murata Machinery	own site answered 403; refused
+Daito Trust Construction	own site answered 403; refused
+Kitz	own site answered 403; refused
+Hirose Electric	own site answered 403; refused
+Senko Group	own site answered 403; refused
+Skymark Airlines	own site answered 403; refused
+Taikisha	own site answered 403; refused
+Yusen Logistics	own site answered 403; refused
+Sunway Group	own site answered 403; refused
+Yamada Homes	own site answered 403; refused
+Mitsui Fudosan Residential	own site answered 403; refused (also real estate)
+Caterpillar Japan	own site answered 403; refused
+Nippon Pillar	own site gave a near-empty page; refused
+Korail	own site gave a near-empty page; refused
+Semen Indonesia	own site gave a near-empty page; refused
+Chi Mei Corporation	own site returned a block page; refused
+NTN	host in barred_hosts.txt
+Takara Standard	host in barred_hosts.txt
+Kansai Airports	host in barred_hosts.txt
+Yanmar Holdings	host in barred_hosts.txt (HQ would be proven by GLEIF)
+Panasonic Homes	host in barred_hosts.txt
+Tokyu Railways	host in barred_hosts.txt
+JR East	host in barred_hosts.txt
+Formosa Petrochemical	host in barred_hosts.txt
+Sembcorp Industries	host in barred_hosts.txt
+SATS	host in barred_hosts.txt
+Seatrium	host in barred_hosts.txt
+Top Glove	host in barred_hosts.txt
+NOF Corporation	1,976 staff, below 2,000; market cap not shown at USD 5bn
+Toyo Construction	1,789 staff, below 2,000
+Totetsu Kogyo	1,921 consolidated staff, below 2,000
+Osaka Soda	1,032 consolidated staff, below 2,000
+Shinsho	1,518 consolidated staff, below 2,000
+Daiichi Jitsugyo	1,564 consolidated staff, below 2,000
+Nippon Road	1,664 staff, below 2,000
+Obayashi Road	1,081 staff, below 2,000
+Konoike Construction	1,941 staff, below 2,000
+Tsurumi Manufacturing	1,635 staff, below 2,000
+Hosokawa Micron	1,957 consolidated staff, below 2,000
+Harmonic Drive Systems	1,419 consolidated staff, below 2,000; market cap not checked
+Shin Nippon Air Technologies	1,698 consolidated staff, below 2,000
+Fuji Furukawa Engineering & Construction	1,550 consolidated staff, below 2,000
+Daitetsu Kogyo	1,315 staff, below 2,000
+Furusato Maruka Holdings	1,966 group staff, below 2,000
+Aoki Asunaro Construction	1,018 staff, below 2,000
+Yahagi Construction	1,491 consolidated staff, below 2,000
+NS United Kaiun	669 consolidated staff, below 2,000
+Nankai Tatsumura Construction	458 staff, below 2,000
+Nichiban	1,271 consolidated staff, below 2,000
+Sekisui Jushi	1,621 consolidated staff, below 2,000
+Riken Technos	1,904 consolidated staff, below 2,000
+T. Hasegawa	1,163 staff, below 2,000
+Achilles	1,175 staff, below 2,000
+Chori	1,444 consolidated staff, below 2,000
+F-LINE	1,795 staff, below 2,000
+Loginet Japan	2,316 staff includes 633 temporary staff, so 1,683 regular staff; below 2,000
+Meiko Trans	1,890 consolidated staff, below 2,000
+Keihin (warehousing)	917 consolidated staff, below 2,000
+Mitsubishi Chemical Logistics	1,422 staff, below 2,000
+Toyo Kanetsu	1,419 consolidated staff, below 2,000
+JR East Mechatronics	1,430 staff, below 2,000
+IHI Rotating Machinery Engineering	1,187 staff, below 2,000
+Mitsubishi Heavy Industries Environmental & Chemical Engineering	680 staff, below 2,000
+Nippon Steel Coated Sheet	1,430 staff, below 2,000
+Nippon Steel SG Wire	402 staff, below 2,000
+Nabco System	964 staff, below 2,000
+Kokusai Pulp & Paper	525 staff; parent KPP Group Holdings not read
+Yokogawa Bridge	1,000 staff on the subsidiary's page; group count not read
+Japan Airport Terminal	326 non-consolidated staff only
+Kumho Petrochemical	1,606 staff; market cap not shown at USD 5bn
+Nippon Electric Glass	1,778 non-consolidated staff only
+Star Micronics	527 non-consolidated staff only
+Nihon Parkerizing	906 non-consolidated staff only
+Nippon Signal	1,146 non-consolidated staff only
+K.R.S. Corporation	646 non-consolidated staff only
+Suzuyo	1,180 staff; revenue 180.1bn yen (Aug 2026) would pass bar 3 as a private firm but its HQ stands at Shimizu port and group scope was not checked; lead
+Keihan Holdings	143 staff on the holding company's page; no group count
+Kyoei Steel	1,007 non-consolidated staff only
+Tokyo Steel	below 2,000 staff
+Godo Steel	below 2,000 staff
+Kubota Chemix	below 2,000 staff
+Daewoo E&C	market cap below USD 5bn (1.09bn at end 2025, 3.65bn at end 2026); no dated headcount
+Konoike Transport	headcount stated only as about 25,000
+JFE Engineering	headcount stated only as about 11,000
+Hitachi Building Systems	headcount stated only as about 8,700
+Mitsubishi Electric Building Solutions	headcount stated only as about 13,000
+Nippon Steel Logistics	headcount stated only as about 7,900
+Swing Corporation	headcount stated only as about 4,070
+Ichijo Komuten	headcount stated only as about 7,600
+C.I. Takiron	headcount stated only as about 3,100
+Nippon Sheet Glass	headcount stated only as about 24,800
+Sime Darby	headcount stated only as more than 28,500
+Italian-Thai Development	headcount stated only as over 25,000, undated
+Sanyo Special Steel	6,104 staff, undated
+Keio Corporation	2,429 staff, undated
+Keikyu	2,921 staff, undated
+Nichirei Logistics Group	5,577 staff; page's date line belongs to the results, headcount date unclear; held, head office fine
+Nittetsu Mining	2,175 consolidated staff, undated
+Nippon Thompson (IKO)	2,637 staff, undated; head office fine
+Niigata Unyu	2,955 staff, undated; head office fine
+Takasago International	4,443 staff, undated; head office fine
+COMSYS Holdings	17,765 staff, but the address is never called a head office and the GLEIF record is LAPSED
+Nabtesco	address is never called a head office and the GLEIF record is LAPSED; full record in held.jsonl
+Daido Steel	head office and ISSUED GLEIF fine, but 12,729 staff is undated; full record in held.jsonl
+Nippon Steel Trading	6,143 staff (30 Sep 2026), but no page read gives the address as head office and the GLEIF record is LAPSED
+Asahi Kasei Homes	12,183 staff (Mar 2026), but the address is labelled only as location; no GLEIF record
+Toshiba Elevator	head office in Kawasaki read, no headcount read
+Open House Group	no headcount read; GLEIF record LAPSED
+Seino Holdings	its operating firm Seino Transportation was added instead; GLEIF record LAPSED
+Mitsubishi Electric Engineering	head office read, no headcount read
+Oriental Consultants	head office read, no headcount read
+Nikken Sekkei	head office read, no headcount read
+Arsocia Construction (ex Sumitomo Mitsui Construction)	head office read, no headcount read
+Takeuchi Manufacturing	no headcount read
+Taiyo Kenki Rental	3,602 staff (May 2026), no head office address read
+Tokyo Rope	no headcount read
+Tokushu Tokai Paper	no headcount read
+Osaka Steel	no headcount read
+Shibaura Machine	no headcount read
+Sumitomo Forestry	no headcount read
+Nachi-Fujikoshi	no headcount read
+Fukuyama Transporting	no headcount read
+Osaka Metro	no headcount read
+Nishi-Nippon Railroad	no headcount read
+Air Water	no headcount read
+Mitsubishi Logistics	no headcount read
+Tonami Holdings	no headcount read
+Daiken	no headcount read
+Unitika	no headcount read
+Taiheiyo Cement	company profile page is script-only, nothing readable
+Alps Logistics	no headcount read
+Toa Corporation	no headcount read
+Penta-Ocean Construction	home page only, no profile page found
+Kintetsu Railway	no headcount read
+Hankyu Corporation	no headcount read
+Nippon Sharyo	no headcount read
+Toyota Housing	no headcount read
+IDEC	no headcount or head office read
+Sato Holdings	no headcount or head office read
+POSCO Future M	market cap passes, but own site gave no answer and no GLEIF record
+Hyundai Steel	head office stands at the Incheon works; no dated headcount read
+Dongkuk Steel	no headcount read
+KCC Corporation	no headcount read
+OCI	no headcount read
+Hyosung	no headcount read
+GS Engineering & Construction	no headcount read
+Taihan Electric Wire	no headcount read
+DL E&C	no headcount or head office read
+Poongsan	head office read, no headcount read; also makes ammunition
+Doosan Bobcat	no dated headcount; market cap not checked
+Hoa Phat	market cap passes, but the site names only a Hanoi office and a Hung Yen address, never a head office; GLEIF LAPSED
+Gamuda	market cap passes, but only a registered office is named and the GLEIF record is LAPSED
+Formosa Plastics	market cap passes, but no head office read and no GLEIF record
+Nan Ya Plastics	market cap passes, but no head office read and the GLEIF record is LAPSED
+AirTAC	market cap passes, but no website found and no GLEIF record
+Westports	market cap passes, but no website reached and no GLEIF record
+Walsin Lihwa	Taipei head office read, no headcount read; market cap not checked
+YFY	Taipei head office read, no headcount read
+TECO Electric & Machinery	no headcount read
+IJM Corporation	no headcount read
+WBHO	Johannesburg head office read, no headcount read
+Nampak	Cape Town head office read, no headcount read
+Kalyon Holding	no headcount or head office read
+Cengiz Holding	no headcount or head office read
+Tekfen Holding	no headcount or head office read
+Alarko Holding	no headcount or head office read
+Kibar Holding	no headcount or head office read
+Arkas Holding	no headcount or head office read
+Petkim	no headcount or head office read
+Aksa Akrilik	no headcount or head office read
+Yapi Merkezi	home page only, nothing read
+Celebi Holding	home page only, nothing read
+Seiren	scope: car interior materials are the largest line, so it belongs to auto (7,291 staff, Mar 2026)
+Topy Industries	scope: wheels and vehicle parts outsell steel, so it looks like auto (5,290 staff, Mar 2026)
+Ryobi	scope: die castings for cars are the largest line, so it belongs to auto
+ShinMaywa	scope: special-purpose trucks are the largest line, so auto; also builds flying boats for the navy (7,479 staff, Sep 2026)
+Mitsubishi Heavy Industries	scope: energy systems are the largest line
+Sumitomo Electric Industries	scope: auto wiring is the largest line
+Furukawa Electric	scope: auto and energy lines are the largest
+Sumitomo Riko	scope: auto parts
+Pacific Industrial	scope: auto parts
+Daihen	scope: power equipment is the largest line (energy)
+Iwatani	scope: LPG and energy are the largest line (12,113 staff, Mar 2026; head offices Osaka and Tokyo)
+Noritz	scope: household water heaters; Rinnai is in the consumer dataset (5,934 staff, Dec 2025)
+Japan Post Holdings	scope: finance is the largest line
+Gunze	scope: apparel (consumer)
+Toppan Holdings	scope: printing and information; held for a scope call (54,371 staff, Mar 2026)
+Dai Nippon Printing	scope: printing and information; held for a scope call
+Kokuyo	already held in the consumer dataset
+Valterra Platinum	own headcount includes contractors; market cap page not found
+JFE Steel	parent JFE Holdings was refused before; the main operating firm of the same group, held for a naming call (41,654 staff, Mar 2026)
+SBS Logicom	subsidiary of SBS Holdings, which is in raw.jsonl
+SBS Toshiba Logistics	subsidiary of SBS Holdings, which is in raw.jsonl
+Kajima Road	no site of its own found (Wikipedia lists the parent's site)
+Taisei Rotec	1,216 staff, below the 2,000 bar
+Fukuda Corporation	840 staff, below the bar
+Toko Electrical Construction	1,472 staff, below the bar
+Atox	1,992 staff, below the bar
+Komatsu NTC	1,631 staff, below the bar
+Maeda Kosen	1,425 staff, below the bar
+Kurihara Kogyo	1,389 staff, below the bar
+SEC Elevator	1,100 staff, below the bar
+Sumitomo NACCO Forklift	1,550 staff, undated, below the bar
+J-TREC (Japan Transport Engineering)	1,469 staff, below the bar
+Konishi	1,561 staff, below the bar
+AIRDO	1,092 staff, below the bar
+Japan Transocean Air	945 staff, below the bar
+Sanoyas Holdings	1,028 staff, below the bar
+Oshima Shipbuilding	1,773 staff, below the bar
+Tsuneishi Shipbuilding	847 staff, below the bar
+Higashi Holdings	1,680 staff, below the bar
+Tohbu Network	419 staff, below the bar
+Enshu Truck	1,378 staff, below the bar
+Yamatane	1,087 staff, below the bar
+Nihon Yamamura Glass	773 staff, non-consolidated only
+Ishizuka Glass	1,839 staff, below the bar
+Morita Holdings	1,786 staff, below the bar
+Asahi Kogyosha	1,148 staff, below the bar
+Takada Corporation	1,421 staff, below the bar
+Tonets	856 staff, below the bar
+Sanko Metal Industrial	507 staff, below the bar
+Daiseki	1,295 staff, below the bar
+Takihyo	540 staff, below the bar; also apparel
+JR Kyushu Engineering	1,042 staff, below the bar
+Sanden Retail Systems	1,507 staff, below the bar
+Chuetsu Pulp & Paper	778 staff, below the bar
+Marusumi Paper	478 staff, below the bar
+Nippon Paper Crecia	1,035 staff, below the bar
+Nippon Steel Metal Products	1,863 staff, below the bar
+Toho Titanium	1,274 staff, below the bar
+Osaka Titanium Technologies	742 staff, below the bar
+Japan Metals & Chemicals	1,056 staff, below the bar
+Kobe Electric Railway	433 staff, below the bar
+Hanshin Electric Railway	1,552 staff, below the bar
+Enoshima Electric Railway	688 staff, below the bar
+Sanyo Electric Railway	753 staff, below the bar
+Hodogaya Chemical	965 staff, below the bar
+Chuetsu Transport	1,450 staff, below the bar
+Fujiclean	665 staff, below the bar
+JDC Corporation	1,104 staff, below the bar
+Raito Kogyo	1,028 staff, below the bar
+SHO-BOND Holdings	1,068 staff, below the bar
+Oriental Shiraishi	791 staff, below the bar
+Fudo Tetra	1,004 staff, below the bar
+Ohmoto Gumi	823 staff, below the bar
+Sato Kogyo	1,501 staff, below the bar
+Matsui Construction	771 staff, below the bar
+Sakai Heavy Industries	618 staff, below the bar
+Mitsubishi Kakoki	1,044 staff, below the bar
+Nikko	1,461 staff, below the bar
+Kato Works	932 staff, below the bar
+Nidec Machine Tool	about 1,000 staff, below the bar
+Teikoku Electric	1,175 staff, below the bar
+Nippon Fabtech	about 700 staff, below the bar
+Tomoe Corporation	390 staff, below the bar
+Alinco	1,471 staff, below the bar
+Iwasaki Electric	1,446 staff, below the bar
+Taisei Oncho	783 staff, below the bar
+DKS (Dai-ichi Kogyo Seiyaku)	1,155 staff, below the bar
+Harima Chemicals	1,691 staff, below the bar
+Toho Zinc	683 staff, below the bar
+Nakakita Seisakusho	511 staff, below the bar
+Nippon Gear	315 staff, below the bar
+The Pack	1,223 staff, below the bar
+Asahi Printing	1,111 staff, below the bar
+Chofu Seisakusho	only "about 1,400" staff
+Satake	3,000 staff, undated round figure
+Ryobi Holdings	only "about 2,100" staff
+Kokusai Kogyo	only "about 8,000" staff
+Borusan Holding	only "over 13,000" staff
+SK Kaken	2,404 staff, undated
+Nomura	2,154 staff, undated
+Leopalace21	4,342 staff, undated; also rental housing
+Kinbutsu Rex	3,025 staff, undated
+NPR-Riken	6,511 staff, undated; also car parts
+Kyokuto Kaihatsu Kogyo	scope: special-purpose trucks, belongs with auto
+Daido Metal	scope: engine bearings, belongs with auto
+Suminoe	scope: mainly car interiors
+Namura Shipbuilding	2,436 staff, but a shipbuilder; scope unclear, not added
+Fuji Kyuko	scope: mainly leisure
+Aeon Delight	scope: facility services
+Tokyu Community	scope: building management services
+Nihon Housing	scope: building management services
+Daiei Kankyo	scope: waste services
+TRE Holdings	scope: waste services; address not called head office
+Astemo	scope: auto parts
+A&D Holon	2,480 staff, but the address is only called a location
+Nichicon	4,982 staff, but makes electronic components; suits the chip dataset
+Nakabayashi	2,004 staff, but mainly stationery and albums (consumer)
+Meidensha	already in the energy dataset
+Nissin Electric	already in the energy dataset
+TPR	robots.txt denies or gives no answer
+Nippon Chorikiki	robots.txt denies or gives no answer
+Nippon Track	robots.txt denies or gives no answer
+J-Finechem	robots.txt denies or gives no answer
+Miki Pulley	robots.txt denies or gives no answer
+Daiichi Koutsu Sangyo	robots.txt denies or gives no answer
+Sugino Machine	robots.txt denies or gives no answer
+Peach Aviation	robots.txt denies or gives no answer
+Shin Kurushima Dockyard	robots.txt denies or gives no answer
+Laurel Bank Machines	robots.txt denies or gives no answer
+PS Construction	robots.txt denies or gives no answer
+Kanden Plant	robots.txt denies or gives no answer
+Yurtici Kargo	robots.txt denies or gives no answer
+Lonseal	robots.txt denies
+Nittoc Construction	robots.txt denies or gives no answer
+Showa Paxxs	robots.txt denies or gives no answer
+Shin Tokyo Group	robots.txt denies or gives no answer
+Nippon Kanzai	site refused (403)
+Sanyo Denki	site refused (403)
+Oriental Motor	site refused (403)
+JK Holdings	site refused (403)
+Woodone	site refused (403)
+Meito Transportation	site refused (403)
+Sagawa Global Logistics	site refused (403)
+Hitachi Construction Machinery Japan	barred host
+Sanko Gosei	barred host
+Seibu Holdings	386 staff, holding company only; Seibu Railway added instead
+Keisei Electric Railway	no headcount read
+Kokusai Motorcars (km)	no dated headcount read
+Okayamaken Freight Transportation	no headcount read
+Mirarth Holdings	no headcount read; real estate
+Ebara Jitsugyo	no headcount read
+Mitsubishi Power	no headcount read; energy
+Komaihaltec	no headcount read
+Miyaji Engineering Group	no headcount read
+Miwa Lock	no headcount read
+Takigami Steel	no headcount read
+Toshiba Lighting & Technology	no headcount read
+Jamco	already in the aerospace dataset
+Nihon Matai	no headcount read
+Mayekawa	no dated headcount or stated head office read
+Daiwa Can	no dated headcount or stated head office read
+Yoshino Kogyosho	no dated headcount or stated head office read
+Yoshino Gypsum	no dated headcount or stated head office read
+Hokkan	no dated headcount or stated head office read
+Mimaki Engineering	no dated headcount or stated head office read
+Kanagawa Chuo Kotsu	no dated headcount or stated head office read
+Hiroshima Electric Railway	no dated headcount or stated head office read
+Takaoka Toko	no dated headcount or stated head office read
+Imabari Shipbuilding	no dated headcount or stated head office read
+Japan Marine United	no dated headcount or stated head office read
+Solaseed Air	no dated headcount or stated head office read
+Otsuka Warehouse	no dated headcount or stated head office read
+Toll Express Japan	no dated headcount or stated head office read
+Tatsuno	no dated headcount or stated head office read
+KMEW	no dated headcount or stated head office read
+Tobishima	no dated headcount or stated head office read
+Asahi Kasei Construction Materials	no dated headcount or stated head office read
+Mitsubishi Aluminum	no dated headcount or stated head office read
+Kito	no dated headcount or stated head office read
+Meitetsu Bus	no dated headcount or stated head office read
+Osaka City Bus	no dated headcount or stated head office read
+Pelindo	no dated headcount or stated head office read
+Blue Bird Group	no dated headcount or stated head office read
+Megawide	no dated headcount or stated head office read
+Malaysia Airports	no dated headcount or stated head office read
+SIA Engineering	no dated headcount or stated head office read
+Malaysia Aviation Group	no dated headcount or stated head office read
+UEM Group	no dated headcount or stated head office read
+Asia Cement (Taiwan)	no dated headcount or stated head office read
+Tung Ho Steel	no dated headcount or stated head office read
+Ta Chen	no dated headcount or stated head office read
+Seoul Metro	no dated headcount or stated head office read
+Korea Expressway	no dated headcount or stated head office read
+HDC	no dated headcount or stated head office read
+Airports Company South Africa	no dated headcount or stated head office read
+Aras Kargo	no dated headcount or stated head office read
+Kastamonu Entegre	no dated headcount or stated head office read
+Hayat Holding	no dated headcount or stated head office read
+Toshiba Infrastructure Systems	no dated headcount or stated head office read
+Grindrod	site answered 503
+Eidai	1,454 staff, below the bar
+Zenitaka	880 staff, below the bar
+Seikitokyu Kogyo	1,011 staff, below the bar
+Hokkaido Chuo Bus	1,375 staff, below the bar
+Shizuoka Railway	597 staff, non-consolidated only
+Star Flyer	806 staff, below the bar
+Zen-Noh Logistics	1,170 staff, below the bar
+Kawasaki Kinkai Kisen	229 staff, below the bar
+Tokai Kisen	385 staff, below the bar
+AQ Group	1,663 staff with part-timers, below the bar
+ANA Airport Services	4,171 staff, but the address (at Haneda Airport) is not called head office
+ANA Trading	robots.txt gave no answer (503)
+Aichi Tokei Denki	no headcount read
+Toa Road	no headcount read
+Yasuda Logistics	no headcount read
+Shinki Bus	no headcount read
+Mie Kotsu	no headcount read
+Kanda Holdings	no headcount read
+Nippon Cargo Airlines	no profile page read
+Iino Kaiun	no profile page read
+Jetstar Japan	no headcount read
+Japan Aviation Electronics	no headcount read; electronic components
+Sweden House	no headcount read
+Odakyu Bus	1,266 staff, below the bar
+Nara Kotsu	1,510 staff, below the bar
+Niigata Kotsu	573 staff, below the bar
+Daiichi Kensetsu	1,004 staff, below the bar
+Kosei Construction	1,046 staff, below the bar
+JR Bus Kanto	815 staff, below the bar
+Kirin Group Logistics	1,882 staff, below the bar
+JAL Sky	3,344 staff (March 2026), but only airport offices given, none called head office
+Kyutetsu Kogyo	site refused (403)
+Yanmar Power Technology	barred host
+Yanmar Agribusiness	barred host
+JTEKT Machine Systems	barred host
+Mitsubishi Heavy Industries Machinery Systems	robots.txt gave no answer
+Hankyu Bus	no website in the Wikipedia infobox
+Keio Dentetsu Bus	no headcount read
+Keihan Bus	no headcount read
+JR East Technology	no profile page read
+Mitsubishi Mahindra Agricultural Machinery	no profile page read
+Kawasaki Thermal Engineering	no profile page read
+Panasonic Electric Works	no headcount read
+Hitachi Industrial Products	no headcount read
+Teijin Frontier	1,373 staff; the 6,281 figure is Teijin's textiles segment
+Nippon Seisen	594 staff, non-consolidated only
+JFE Bars & Shapes	984 staff, below the bar
+Daisue Construction	605 staff, below the bar
+Uekigumi	587 staff, below the bar
+Hokuriku Electrical Construction	1,290 staff, below the bar
+IDEA Consultants	1,112 staff, below the bar
+Asia Air Survey	1,931 staff, below the bar
+Nichiden	1,050 staff, below the bar
+Toyo Denki Seizo	1,195 staff, below the bar
+Daido Signal	917 staff, below the bar
+Togami Electric	1,105 staff, below the bar
+Kinki Sharyo	1,000 staff, below the bar
+Nakanishi Mfg	764 staff, below the bar
+Sumitomo Seika	1,438 staff, below the bar
+Maezawa Industries	759 staff, below the bar
+Mitsubishi Electric System Service	no headcount read
+Hokkai Denki Koji	robots.txt gave no answer (503)
+Kodensha	no headcount read
+Carrier Japan	no site of its own in the Wikipedia infobox
+Unipres	barred host
+Mirai Industry	no headcount read
+Kawasaki Railcar Manufacturing	the page read is the parent's
+Pasco	no profile page read
+Taiyo Nippon Sanso	no website in the Wikipedia infobox
+Hokko Chemical	629 staff, below the bar
+Sankyo Frontier	1,622 staff, below the bar
+Nissei Plastic Industrial	1,208 staff, below the bar
+Shima Seiki	1,637 staff, below the bar
+Tsudakoma	751 staff, below the bar
+Koganei	1,200 staff, below the bar
+Ishihara Sangyo	1,813 staff, below the bar
+Kanto Denka Kogyo	802 staff, below the bar
+Fujikura Kasei	1,198 staff, below the bar
+Asahi Yukizai	1,748 staff, below the bar
+Tomoegawa	1,346 staff, below the bar
+Fujibo Holdings	1,324 staff, below the bar
+Komatsu Matere	1,227 staff, below the bar
+Arakawa Chemical	1,684 staff, below the bar
+Nippon Filcon	1,273 staff, below the bar
+Kanefusa	1,369 staff, below the bar
+Espec	1,951 staff, below the bar
+DKK-TOA	639 staff, below the bar
+Nittoku	1,254 staff, below the bar
+Nippon Trex	1,092 staff, below the bar
+Sinko Industries	1,701 staff, below the bar
+Onamba	site refused (403)
+Tanaka Precious Metals	robots.txt gave no answer (503)
+Dijet	robots.txt gave no answer
+Nippon Carbon	site redirects to another domain; not followed
+Sumitomo Construction Machinery	no headcount read
+Sakai Chemical	no headcount read
+Kimura Chemical Plants	no headcount read
+Showa Aircraft Industry	about 370 staff, below the bar
+Nippon Hume	701 staff, below the bar
+Nippon Concrete Industries	1,351 staff, below the bar
+C.I. Matex	130 staff, below the bar
+Janis	140 staff, below the bar
+Danto Holdings	165 staff, below the bar
+Ono Ken	1,235 staff, below the bar
+Nanso Tsuun	697 staff, below the bar
+Sato Shoji	1,068 staff, below the bar
+Japan Insulation	352 staff, below the bar
+PHYZ Holdings	808 staff, below the bar
+Toyo Wharf & Warehouse	854 staff, below the bar
+Sakurajima Futo	73 staff, non-consolidated, below the bar
+Kuribayashi Steamship	1,110 staff, below the bar
+Inui Global Logistics	188 staff, below the bar
+Asanuma	1,264 staff, below the bar
+Shinnihon Corporation	590 staff, below the bar
+Ichiken	734 staff, below the bar
+Wakachiku Construction	881 staff, below the bar
+Tokyo Energy & Systems	1,334 staff, below the bar
+S-Line Group	robots.txt gave no answer
+Japan Oil Transportation	robots.txt gave no answer
+Mitani Sekisan	no profile page read
+Asahi Eito	no headcount read
+Tamai Steamship	no headcount read
+Meiji Shipping Group	no headcount read
+Fushiki Kairiku Unso	no headcount read
+Yamaura	458 staff, below the bar
+Komatsu Wall	1,446 staff, below the bar
+Okayama Electric Tramway	278 staff, below the bar
+Oji Logistics	892 staff, below the bar
+Mitsubishi Electric Home Appliance	about 900 staff, below the bar
+Kobelco Systems	1,938 staff, below the bar; also IT
+Niyac Corporation	no headcount read
+S-Line Gifu	robots.txt gave no answer
+Prologis Japan	site refused
+Toshiba Energy Systems	address in Wikipedia answers 404
+Toshiba Industrial Products and Systems	site redirects to another domain; not followed
+Nishitetsu Bus	no website of its own in the Wikipedia infobox
+IHI Infra-square (IHI Infrastructure Systems)	1,376 staff, below the bar
+Nippon Steel Welding & Engineering	528 staff, below the bar
+Taisei U-Lec	471 staff, below the bar
+Taisei-Yuraku Real Estate	2,921 staff, but scope: property and building management
+Sekisui House Real Estate	1,171 staff, below the bar; also property management
+Nippon Steel Pipeline & Engineering	869 staff, below the bar
+Yamato Juken	1,000 staff with part-timers, below the bar
+IHI Transport Machinery	site redirects to another domain; not followed
+Mitsui Sumiken Road	site redirects to another domain; not followed
+Takenaka Civil Engineering	site showed a block page
+Sekisui Heim	no website of its own in the Wikipedia infobox
+Daiwa House Parking	scope: car parks; no headcount read
+Iida Sangyo	1,980 staff, below the bar; parent Iida Group was added
+Toei Housing	832 staff, below the bar
+Tact Home	1,063 staff, below the bar
+Meldia (San-ei Architecture)	641 staff, below the bar
+ID Home	638 staff, below the bar
+Kume Sekkei	696 staff, below the bar
+Yachiyo Engineering	1,405 staff, below the bar
+Newjec	921 staff, below the bar
+Mitsubishi Jisho Design	892 staff, below the bar
+Nihon Sekkei	1,007 staff, below the bar
+Japan Polypropylene	437 staff, below the bar
+Eight-Japan Engineering	1,199 staff, below the bar
+Nippon Chemical Industrial	691 staff, below the bar
+Dynic	1,077 staff, below the bar
+Chuo Kagaku	1,484 staff, below the bar
+Azusa Sekkei	no profile page read
+Nihon House Holdings	no headcount read
+Docon	no headcount read
+Fukken	no headcount read
+Mitsubishi Plastics	merged firm; no website of its own in the Wikipedia infobox
+Ibiden Greentec	address in Wikipedia answers 404
+Nihon Totor	scope: betting facility services
+Sumisho Machinex	484 staff, below the bar
+Tsuchiya Holdings	679 staff, below the bar
+LIXIL Housing Research Institute (Eyeful Home)	195 staff, below the bar
+Toyota Transportation	1,111 staff, non-consolidated, below the bar
+Fujitrans	1,427 staff, below the bar
+JR West Technos	1,013 staff, below the bar
+Seibu Bus	1,853 staff, below the bar
+Meihan Kintetsu Bus	416 staff, below the bar
+Kanto Bus	964 staff, below the bar
+Sojitz Machinery	robots.txt gave no answer
+Keihin Kyuko Bus	site refused (403)
+Anabuki Komuten	no headcount read
+Tobu Bus	no headcount read
+JR Tokai Bus	no profile page read
+Sotetsu Bus	no profile page read
+Keisei Bus	no website of its own in the Wikipedia infobox
+Kokusai Kogyo Bus	no website of its own in the Wikipedia infobox
+ClassNK	no website of its own in the Wikipedia infobox; also a certification body
+Starlite Industry	no website in the Wikipedia infobox, or no article; not assessed
+Risupack	no website in the Wikipedia infobox, or no article; not assessed
+JSP	no headcount read
+Takemoto Yohki	no website in the Wikipedia infobox, or no article; not assessed
+Shinsei Pulp & Paper	550 staff, below the bar
+Nippon Paper Papylia	440 staff, below the bar
+Nippon Daishowa Paperboard	no website of its own in the Wikipedia infobox
+Oishi Sangyo	594 staff, below the bar
+Nippon Tokan Package	no website in the Wikipedia infobox, or no article; not assessed
+Kanae	544 staff, below the bar
+Tsuken	1,948 staff, below the bar
+Comany	1,260 staff, below the bar
+Nippon Fruehauf	no headcount read
+Daikin Airtechno	no headcount read
+Kyowa Electronic Instruments	no headcount read
+CKD	no website in the Wikipedia infobox or page not found; not assessed
+Fuji Corporation	no website in the Wikipedia infobox or page not found; not assessed
+Valqua	no website in the Wikipedia infobox or page not found; not assessed
+Zero	no website in the Wikipedia infobox or page not found; not assessed
+Takamiya	no website in the Wikipedia infobox or page not found; not assessed
+Aichi Machine Industry	no website in the Wikipedia infobox or page not found; not assessed
+ARE Holdings	no website in the Wikipedia infobox or page not found; not assessed
+Nichireki Group	no website in the Wikipedia infobox, or no article; not assessed
+Matsuda Sangyo	no website in the Wikipedia infobox, or no article; not assessed
+Nippon Chutetsukan	no website in the Wikipedia infobox, or no article; not assessed
+Union Tool	no website in the Wikipedia infobox, or no article; not assessed
+Altech	no website in the Wikipedia infobox, or no article; not assessed
+Oval	no website in the Wikipedia infobox, or no article; not assessed
+Mitsui Kinzoku Engineering	no website in the Wikipedia infobox, or no article; not assessed
+Okabe	no website in the Wikipedia infobox, or no article; not assessed
+Marufuji Sheet Piling	no website in the Wikipedia infobox, or no article; not assessed
+Gecoss	no website in the Wikipedia infobox, or no article; not assessed
+Hirose	no website in the Wikipedia infobox, or no article; not assessed
+Kantsu	no website in the Wikipedia infobox, or no article; not assessed
+Daiun	no website in the Wikipedia infobox, or no article; not assessed
+Daito Koun	no website in the Wikipedia infobox, or no article; not assessed
+Kyoei Tanker	no website in the Wikipedia infobox, or no article; not assessed
+Kitano Construction	no website in the Wikipedia infobox, or no article; not assessed
+Takahashi Curtain Wall	no website in the Wikipedia infobox, or no article; not assessed
+C-Cube	no website in the Wikipedia infobox, or no article; not assessed
+Hinomaru Kotsu	no website in the Wikipedia infobox, or no article; not assessed
+Seino Schenker	no website in the Wikipedia infobox, or no article; not assessed
+Shinkai Transport Systems	no website in the Wikipedia infobox, or no article; not assessed
+Logisteed East Japan	no website in the Wikipedia infobox, or no article; not assessed
+Logisteed Finenext	no website in the Wikipedia infobox, or no article; not assessed
+Yamato Staff Supply	no website in the Wikipedia infobox, or no article; not assessed
+MHI Engineering (transport and construction)	no website in the Wikipedia infobox, or no article; not assessed
+Mitsubishi Heavy Industries Thermal Systems	no website in the Wikipedia infobox, or no article; not assessed
+Mitsubishi Heavy Industries Engine & Turbocharger	no website in the Wikipedia infobox, or no article; not assessed
+IHI Plant	no website in the Wikipedia infobox, or no article; not assessed
+Kajima Kress	no website in the Wikipedia infobox, or no article; not assessed
+Daito Kentaku Partners	no website in the Wikipedia infobox, or no article; not assessed
+Union Construction	no website in the Wikipedia infobox, or no article; not assessed
+Swissport Japan	no website in the Wikipedia infobox, or no article; not assessed
+Yamato Home Convenience	no website in the Wikipedia infobox, or no article; not assessed
+Asahi Logistics	no website in the Wikipedia infobox, or no article; not assessed
+Yanmar Construction Equipment	no website in the Wikipedia infobox, or no article; not assessed
+Panasonic Industry	no website in the Wikipedia infobox, or no article; not assessed
+Max	no website in the Wikipedia infobox, or no article; not assessed

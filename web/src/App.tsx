@@ -1017,7 +1017,9 @@ export default function App() {
                           {VERTICAL.parts.some((p) => p.key === 'consumer') &&
                             ' Consumer goods and retail companies were checked against a written rule for who is in; only their offices, design studios and R&D centres are mapped, never shops, restaurants, hotels or warehouses.'}
                           {VERTICAL.parts.some((p) => p.key === 'industrial') &&
-                            ' Industrial, materials and logistics companies were checked against a written rule for who is in; mines, smelters, hazardous chemical plants, ports, airports, rail yards and depots are not mapped, and companies with a defence line show offices only.'}{' '}
+                            ' Industrial, materials and logistics companies were checked against a written rule for who is in; mines, smelters, hazardous chemical plants, ports, airports, rail yards and depots are not mapped, and companies with a defence line show offices only.'}
+                          {VERTICAL.parts.some((p) => p.key === 'media') &&
+                            ' Telecom, media and entertainment companies were checked against a written rule for who is in; exchanges, data centres, masts, ground stations, shops, printing plants and venues are not mapped.'}{' '}
                           The tier list covers quant firms only.
                         </p>
                       )}
@@ -1084,6 +1086,15 @@ export default function App() {
                       one. Offices, size and founding years come from the companies’ own sites and annual reports. Mines,
                       smelters, hazardous chemical plants, ports, airports, rail yards and depots are never mapped, and companies
                       with a defence line show their offices only. Each card lists its sources and how sure we are.
+                    </p>
+                  ) : VERTICAL.key === 'media' ? (
+                    <p className="fine">
+                      Companies were checked one by one against a written rule for who is in (listed and worth $5bn or more,
+                      2,000 or more staff, or private and valued at $1bn or more since 2021 or with $1bn or more in revenue).
+                      Streaming services, social networks, games and network-equipment makers are in the tech dataset and
+                      satellite builders in the aerospace one. Offices, size and founding years come from the companies’ own
+                      sites and annual reports. Exchanges, data centres, masts, ground stations, shops, printing plants and
+                      venues are never mapped. Each card lists its sources and how sure we are.
                     </p>
                   ) : VERTICAL.key === 'bio' ? (
                     <p className="fine">

@@ -1,7 +1,7 @@
 # Company Globe
 
-A map of company offices on a 3D globe that zooms down to street level. It covers about 6,750 companies and 30,400
-offices in fourteen datasets, from quant firms and AI labs to banks, chipmakers, retailers and airlines. Alongside
+A map of company offices on a 3D globe that zooms down to street level. It covers about 6,950 companies and 30,950
+offices in fifteen datasets, from quant firms and AI labs to banks, chipmakers, retailers and airlines. Alongside
 the map are a filterable list of every company (with a shortlist that doubles as an application tracker), a stats view,
 side-by-side comparison and an evidence-based tier list of firms as employers.
 
@@ -32,11 +32,12 @@ Company logos aren't in this repo. The app shows a placeholder for each until yo
 | Medical devices and healthtech | `data/medtech/` (`medtech_firms.json`) | 79 companies and 606 offices after 6 rounds, with careers links: large device makers, cardio, surgical and orthopaedic devices, imaging and diagnostic equipment, digital health and health IT, consumables and hospital supplies, wearables, diabetes and neurotech. See `data/medtech/SCHEMA.md`. |
 | Consumer goods and retail | `data/consumer/` (`consumer_firms.json`) | 418 companies and 1,722 offices after 4 rounds, with careers links: food, drink and tobacco, household and personal care, apparel, footwear and luxury, retailers and supermarkets, restaurants and hotels, travel, leisure, toys and home goods. Offices, design studios and R&D centres only. See `data/consumer/SCHEMA.md`. |
 | Industrials, materials and logistics | `data/industrial/` (`industrial_firms.json`) | 827 companies and 4,434 offices after 4 rounds, with careers links: machinery and automation, chemicals and materials, metals and mining, construction and building products, logistics, airlines and shipping, conglomerates and electrical groups. See `data/industrial/SCHEMA.md`. |
+| Telecom, media and entertainment | `data/media/` (`media_firms.json`) | 190 companies and 582 offices after 1 round: telecom operators, towers and fibre, broadcasters and studios, publishers and information, advertising and market research, music, live events and sports. Offices and studios only. See `data/media/SCHEMA.md`. |
 
-The app opens on all fourteen together, and the dataset picker narrows it to any combination. `?vertical=<name>` opens one
+The app opens on all fifteen together, and the dataset picker narrows it to any combination. `?vertical=<name>` opens one
 dataset alone, as does the switcher beside the brand. The scripts take `--vertical <name>` too. The names are `quant`,
 `ai`, `aero`, `semi`, `quantum`, `tech`, `bio`, `finance`, `consulting`, `auto`, `energy`, `medtech`,
-`consumer` and `industrial`.
+`consumer`, `industrial` and `media`.
 All verticals share
 the pipeline (`scripts/verticals.py`) and the app (`web/src/vertical.ts`).
 

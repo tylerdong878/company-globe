@@ -27,6 +27,8 @@ import consumerFirmsUrl from '../../data/consumer/consumer_firms.json?url';
 import consumerCareersUrl from '../../data/consumer/careers.json?url';
 import industrialFirmsUrl from '../../data/industrial/industrial_firms.json?url';
 import industrialCareersUrl from '../../data/industrial/careers.json?url';
+import mediaFirmsUrl from '../../data/media/media_firms.json?url';
+import mediaCareersUrl from '../../data/media/careers.json?url';
 
 /** One category of firm; colours come from the validated six-hue palette, in fixed order. */
 export interface Category {
@@ -41,7 +43,7 @@ export interface Category {
 /** The single datasets; the 'all' view combines them. */
 export type Sector =
   | 'quant' | 'ai' | 'aero' | 'semi' | 'quantum' | 'tech' | 'bio' | 'finance' | 'consulting' | 'auto' | 'energy' | 'medtech'
-  | 'consumer' | 'industrial';
+  | 'consumer' | 'industrial' | 'media';
 
 /** A dataset the app can show. The pipeline's matching config is scripts/verticals.py. */
 export interface Vertical {
@@ -73,8 +75,8 @@ export interface Vertical {
 }
 
 const PALETTE = ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#9887ef'];
-/** The aerospace, semiconductor, quantum, tech, biotech, finance, consulting, automotive, energy, medtech, consumer
- *  and industrial sectors' colours in the combined view (see ALL). */
+/** The aerospace, semiconductor, quantum, tech, biotech, finance, consulting, automotive, energy, medtech, consumer,
+ *  industrial and media sectors' colours in the combined view (see ALL). */
 const AERO_COLOR = '#a8f0d0';
 const SEMI_COLOR = '#e9a6ff';
 const QUANTUM_COLOR = '#f2e030';
@@ -87,6 +89,7 @@ const ENERGY_COLOR = '#3c6d18';
 const MEDTECH_COLOR = '#4040fc';
 const CONSUMER_COLOR = '#6c9856';
 const INDUSTRIAL_COLOR = '#dca600';
+const MEDIA_COLOR = '#547884';
 
 const QUANT: Vertical = {
   key: 'quant',
@@ -444,6 +447,31 @@ const INDUSTRIAL: Vertical = {
   parts: [],
 };
 INDUSTRIAL.parts = [INDUSTRIAL];
+const MEDIA: Vertical = {
+  key: 'media',
+  file: 'telecom-media-companies',
+  label: 'Telecom, media & entertainment',
+  noun: 'telecom, media and entertainment companies',
+  short: 'Telecom & media',
+  about: 'mobile, fixed and cable operators, tower and satellite-service companies, broadcasters and film studios, news, book and information publishers, music, live-event and sports companies, and advertising groups',
+  tagExamples: 'mobile_operator, books, film_studio',
+  firmsUrl: mediaFirmsUrl,
+  logos: 'logos-media',
+  tiersUrl: null,
+  careersUrl: mediaCareersUrl,
+  size: 'funding',
+  storage: 'cg-media',
+  categories: [
+    { key: 'telecom_operator', label: 'Telecom operators', short: 'Telecom', color: PALETTE[0], sector: 'media' },
+    { key: 'broadcast_studios', label: 'Broadcasters & studios', short: 'TV / film', color: PALETTE[1], sector: 'media' },
+    { key: 'publishing_information', label: 'News, books & information', short: 'Publishing', color: PALETTE[2], sector: 'media' },
+    { key: 'advertising_marketing', label: 'Advertising & market research', short: 'Advertising', color: PALETTE[3], sector: 'media' },
+    { key: 'music_live_sports', label: 'Music, live events & sports', short: 'Music / sports', color: PALETTE[4], sector: 'media' },
+    { key: 'telecom_infra', label: 'Towers, fibre & satellite services', short: 'Towers / fibre', color: PALETTE[5], sector: 'media' },
+  ],
+  parts: [],
+};
+MEDIA.parts = [MEDIA];
 
 /** Firm counts from the count files a new dataset carries (`<key>_count.json` beside its firm file, kept by
  *  scripts/merge_firms.py). A dataset whose count is 0 is left out of the switcher and the combined view until its
@@ -458,19 +486,19 @@ const SHOW_EMPTY = import.meta.env.VITE_SHOW_EMPTY_DATASETS === '1';
 const hasFirms = (v: Vertical) =>
   SHOW_EMPTY || !Object.entries(COUNTS).some(([path, c]) => path.endsWith(`/${v.key}_count.json`) && !(c.firms > 0));
 /** The single datasets with firms to show, in their fixed order. */
-const SHOWN = [QUANT, AI, AERO, SEMI, QUANTUM, TECH, BIO, FINANCE, CONSULTING, AUTO, ENERGY, MEDTECH, CONSUMER, INDUSTRIAL].filter(hasFirms);
+const SHOWN = [QUANT, AI, AERO, SEMI, QUANTUM, TECH, BIO, FINANCE, CONSULTING, AUTO, ENERGY, MEDTECH, CONSUMER, INDUSTRIAL, MEDIA].filter(hasFirms);
 
 /** A sector's colour in the combined view: its filter heading and its pins. */
 export const SECTOR_COLOR: Record<Sector, string> = {
   quant: PALETTE[0], ai: PALETTE[1], aero: AERO_COLOR, semi: SEMI_COLOR, quantum: QUANTUM_COLOR, tech: TECH_COLOR, bio: BIO_COLOR,
   finance: FINANCE_COLOR, consulting: CONSULTING_COLOR, auto: AUTO_COLOR, energy: ENERGY_COLOR, medtech: MEDTECH_COLOR,
-  consumer: CONSUMER_COLOR, industrial: INDUSTRIAL_COLOR,
+  consumer: CONSUMER_COLOR, industrial: INDUSTRIAL_COLOR, media: MEDIA_COLOR,
 };
 
 /** A sector's colour in words, for the map key. */
 const SECTOR_HUE: Record<Sector, string> = {
   quant: 'blue', ai: 'orange', aero: 'mint', semi: 'lavender', quantum: 'yellow', tech: 'green', bio: 'mauve', finance: 'red',
-  consulting: 'violet', auto: 'magenta', energy: 'olive', medtech: 'indigo', consumer: 'sage', industrial: 'amber',
+  consulting: 'violet', auto: 'magenta', energy: 'olive', medtech: 'indigo', consumer: 'sage', industrial: 'amber', media: 'slate',
 };
 
 /** "a, b and c". */
@@ -496,7 +524,7 @@ export function sectorRing(firms: readonly { sector: Sector }[]): string | undef
 /** One tag example per dataset for the combined view's filter box. */
 const ALL_TAG: Record<Sector, string> = {
   quant: 'options', ai: 'llm', aero: 'evtol', semi: 'gpu', quantum: 'qkd', tech: 'payments', bio: 'oncology', finance: 'etf',
-  consulting: 'audit', auto: 'bev', energy: 'smr', medtech: 'cgm', consumer: 'luxury', industrial: 'airline',
+  consulting: 'audit', auto: 'bev', energy: 'smr', medtech: 'cgm', consumer: 'luxury', industrial: 'airline', media: 'mobile_operator',
 };
 
 /** Every dataset on one map. Dozens of category hues can't be told apart, so colour shows the sector and each category
@@ -524,7 +552,9 @@ const ALL_TAG: Record<Sector, string> = {
  *  red) and 15.1 with normal vision (against the olive), the amber's 6.5 (deuteranopia, against the green) and 15.0
  *  with normal vision (against the yellow), at 5.6:1 and 8.6:1 on the dark surface. Both sit in the validator's 6-8
  *  band, so the text labels beside the colours matter; the amber is lighter than its lightness band, as the yellow
- *  and green are. Only datasets with firms take part (see SHOWN). */
+ *  and green are. Telecom and media takes a slate: with fourteen hues held no candidate keeps 15 with normal vision,
+ *  and this one is the furthest from all of them (13.7, against the sage; worst CVD case ΔE 6.4), at 4.0:1 on the
+ *  dark surface. Only datasets with firms take part (see SHOWN). */
 const ALL: Vertical = {
   key: 'all',
   file: 'companies',
@@ -548,7 +578,7 @@ export const VERTICALS: Vertical[] = [ALL, ...SHOWN];
 
 /** The view in the page's query string (?vertical=quant, ?vertical=ai, ?vertical=aero, ?vertical=semi,
  *  ?vertical=quantum, ?vertical=tech, ?vertical=bio, ?vertical=finance, ?vertical=consulting, ?vertical=auto,
- *  ?vertical=energy, ?vertical=medtech, ?vertical=consumer, ?vertical=industrial); all
+ *  ?vertical=energy, ?vertical=medtech, ?vertical=consumer, ?vertical=industrial, ?vertical=media); all
  *  datasets by default (and for a dataset with no firms yet). Switching reloads the page. */
 export const VERTICAL: Vertical = (() => {
   const want = typeof location === 'undefined' ? null : new URLSearchParams(location.search).get('vertical');
@@ -560,7 +590,7 @@ export const SECTOR_LABEL: Record<Sector, string> = {
   quant: 'Quant', ai: 'AI', aero: 'Aerospace', semi: 'Semiconductors', quantum: 'Quantum', tech: 'Tech', bio: 'Biotech & pharma',
   finance: 'Finance', consulting: 'Consulting & professional services', auto: 'Automotive & mobility',
   energy: 'Energy & climate', medtech: 'Medical devices & healthtech',
-  consumer: 'Consumer goods & retail', industrial: 'Industrials, materials & logistics',
+  consumer: 'Consumer goods & retail', industrial: 'Industrials, materials & logistics', media: 'Telecom, media & entertainment',
 };
 
 /** The page URL for another view (its own state starts fresh, so the hash is dropped). */

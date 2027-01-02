@@ -1,0 +1,50 @@
+lead	reason
+AT&T	att.com refused us (403)
+American Tower	site refused us (403)
+Telus	site refused us (403)
+Vivo (Telefonica Brasil)	site refused us (403)
+TDC NET	site refused us (403)
+Megacable	site refused us (403)
+Cogeco	site refused us (403)
+KPN	kpn.com refused us (403 on ir.kpn.com)
+Zegona	site refused us (403)
+Totalplay	site refused us (403)
+OTE	site answered with a block page
+Telmex	site redirects to a bot check
+Wind Tre	site redirects to a bot check
+SBA Communications	robots.txt bars us
+A1 Telekom Austria	robots.txt answers 500
+Altice Portugal (MEO)	no robots.txt answer
+GD Towers	no robots.txt answer
+GlobalConnect	no robots.txt answer
+Dycom	barred host
+NOS	1,827 staff (2024) and market cap 3.63bn: under the bars
+Cox Communications	GLEIF HQ is now Charter's St Louis address: absorbed by Charter
+Deutsche Glasfaser	about 1,700 staff
+EchoStar, SES, Eutelsat, Viasat, Iridium, Globalstar	already in the aerospace dataset
+cdn.sanity.io (TDC Brands reports)	robots.txt denies the PDFs; not fetched
+telekom.si report PDFs	robots.txt denies /media: Telekom Slovenije staff figure not readable
+altafiber (Cincinnati Bell)	"roughly 2,000" employees only; no revenue stated
+Sogetrel	"+4,500" staff only
+Open Fiber	1,836 staff at end 2025, under the bar
+Sirti	site answered 403
+Kyivstar	site answered 403
+Eltel	robots.txt bars us
+TDC Brands (Nuuday)	3,008 staff on own home page but undated; reports barred by cdn.sanity.io robots.txt
+4iG	only "more than 11,000" staff
+tigo.com.co, cnt.com.ec, antel.com.uy, movistar.cl, entel.com.bo, masorange.es, mediacomcable.com	robots.txt denies us or did not answer
+Telenor Sweden	telenor.se gave a near-empty reply; GLEIF head office is only a PO box
+Telenor Norway	no issued GLEIF record found under Telenor Norge AS; head office not sourced
+GTT	2,200 staff and USD 1bn on own site but undated
+Claro Brasil	parent report on a barred host; no dated bar source
+VodafoneThree	no own site or revenue source read
+Openreach	only "more than 23,000" staff; only a registered office found
+Odido	only "ruim 2.300" staff
+Sunrise	only "rund 2850" staff; annual report PDF is over the fetch cap
+1&1, United Internet, freenet	no allowed pin for Montabaur or Buedelsdorf
+Uniti	head office and staff only in Form 10-K
+Optimum Communications	address not called head office; GLEIF lapsed
+Liberty Latin America	head office unclear
+TDS	market cap under USD 5bn; no staff count read
+Entel Chile, Telekom Slovenije, United Group	no source read that proves both head office and bar
+izzi	bot check

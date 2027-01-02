@@ -12,7 +12,7 @@ import './filters.css';
 /** The families datasets are grouped into. A dataset not named here (a new one) lands in "More datasets". */
 const FAMILIES: { key: string; label: string; members: string[] }[] = [
   { key: 'biz', label: 'Finance & business', members: ['quant', 'finance', 'consulting'] },
-  { key: 'tech', label: 'Tech & AI', members: ['ai', 'tech'] },
+  { key: 'tech', label: 'Tech, AI & media', members: ['ai', 'tech', 'media'] },
   { key: 'hard', label: 'Hard tech', members: ['semi', 'quantum', 'aero', 'auto', 'energy'] },
   { key: 'health', label: 'Health & life sciences', members: ['bio', 'medtech'] },
   { key: 'goods', label: 'Consumer & industrial', members: ['consumer', 'industrial'] },

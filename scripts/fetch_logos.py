@@ -8,7 +8,7 @@ icons that came from it before that rule was applied.
 Raster icons are normalised to PNG of at most 128 px. Icons smaller than 32 px are kept but flagged, so the app can
 prefer its monogram fallback for them.
 
-Usage: python scripts/fetch_logos.py [--vertical quant|ai|aero|semi|quantum|tech|bio|finance|consulting|auto|energy|medtech|consumer|industrial] [--only id1,id2] [--refresh]
+Usage: python scripts/fetch_logos.py [--vertical quant|ai|aero|semi|quantum|tech|bio|finance|consulting|auto|energy|medtech|consumer|industrial|media] [--only id1,id2] [--refresh]
 """
 import argparse
 import gzip

@@ -207,7 +207,7 @@ const nameKey = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 // designer, Multiverse Computing a quantum software company) shows as that domain's, and keeps its AI category as a
 // second membership.
 const IDENTITY: Record<Sector, number> = {
-  quant: 0, aero: 1, semi: 2, quantum: 3, tech: 4, bio: 5, finance: 6, consulting: 7, auto: 8, energy: 9, medtech: 10, consumer: 11, industrial: 12, ai: 13,
+  quant: 0, aero: 1, semi: 2, quantum: 3, tech: 4, bio: 5, finance: 6, consulting: 7, auto: 8, energy: 9, medtech: 10, consumer: 11, industrial: 12, media: 13, ai: 14,
 };
 /** A unit is never merged into its parent, though they may share a website host (Microsoft Research in the AI dataset
  *  lives at microsoft.com/…/research, Microsoft in the tech dataset at microsoft.com). */

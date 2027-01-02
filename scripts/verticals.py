@@ -115,6 +115,14 @@ VERTICALS = {
         "categories": ["machinery_automation", "chemicals_materials", "metals_mining", "construction_building",
                        "logistics_transport", "conglomerate"],
     },
+    "media": {
+        "dir": "data/media",
+        "firms": "media_firms.json",
+        "offices_csv": "media_offices.csv",
+        "logos": "web/public/logos-media",
+        "categories": ["telecom_operator", "telecom_infra", "broadcast_studios", "publishing_information",
+                       "music_live_sports", "advertising_marketing"],
+    },
 }
 
 

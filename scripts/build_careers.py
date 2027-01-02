@@ -13,7 +13,7 @@ Recruiting details come from data/careers/recruiting.jsonl when it exists (see d
 internship applications opened per cycle, early programs for first- and second-year students, and the interview
 stages as the firm describes them.
 
-Run from the repo root: python scripts/build_careers.py [--vertical quant|ai|aero|semi|quantum|tech|bio|finance|consulting|auto|energy|medtech|consumer|industrial]. The
+Run from the repo root: python scripts/build_careers.py [--vertical quant|ai|aero|semi|quantum|tech|bio|finance|consulting|auto|energy|medtech|consumer|industrial|media]. The
 AI vertical reads data/ai/careers/*.jsonl and writes data/ai/careers.json; the others likewise under their own folder.
 """
 

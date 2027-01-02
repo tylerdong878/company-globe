@@ -63,6 +63,7 @@ export function onThemeChange(fn: (t: Theme) => void): () => void {
 export const LIGHT_VARIANT: Record<string, string> = {
   '#58d068': '#2f9440',
   '#6c9856': '#769e5e',
+  '#547884': '#24404c',
   '#9887ef': '#7560e0',
   '#a8f0d0': '#27916d',
   '#d28e05': '#ad7400',
